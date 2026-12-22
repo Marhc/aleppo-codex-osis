@@ -1,6 +1,6 @@
 # Método
 
-Objetivo: transcrever letras, vogais, dagesh, acentos e gaʿyot do Códice de Alepo a partir das fotografias, de modo que qualquer pessoa possa refazer o resultado e contestar cada sinal.
+Objetivo: transcrever letras, vogais, dagesh, acentos, gaʿyot e as notas de qere da margem do Códice de Alepo a partir das fotografias, de modo que qualquer pessoa possa refazer o resultado e contestar cada sinal.
 
 O método é uma proposta deste projeto. Os critérios numéricos não são padrão estabelecido.
 
@@ -29,9 +29,11 @@ O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz tex
 
 ## Etapas
 
-**1. Registrar a coluna** em `colunas.csv`: imagem, hash, região em pixels, linhas, primeiro e último versículo. Se a coluna corta um versículo, marque `parcial_inicio` ou `parcial_fim` com 1 e confira o corte na imagem: uma omissão do escriba nesse ponto passaria despercebida.
+**1. Registrar a coluna** em `colunas.csv`: imagem, hash, região em pixels (`x`, `y`, `l`, `a`), faixa horizontal que inclui as margens (`margem_x`, `margem_l`), linhas, primeiro e último versículo. Se a coluna corta um versículo, marque `parcial_inicio` ou `parcial_fim` com 1 e confira o corte na imagem: uma omissão do escriba nesse ponto passaria despercebida.
 
 **2. Duas leituras independentes** segundo `prompts/leitura.md`. Leitores diferentes, que não se veem. Sinais trocados por palpite são o maior risco com vogais e acentos, porque quem conhece a palavra adivinha a vogal; daí a ordem de ver a forma antes do nome.
+
+**2b. Duas leituras da margem** segundo `prompts/margem.md`, em `A-margem.txt` e `B-margem.txt`. É uma passada própria, para que a atenção ao texto não prejudique a margem. Quem leu e não achou qere escreve `nenhuma`; sem isso, a coluna não passa de `rascunho`.
 
 **3. Comparação automática,** letra a letra e sinal a sinal, de A com B e com o controle (Códice de Leningrado, OSHB/WLC, fixado por hash). Tipos:
 
@@ -39,7 +41,10 @@ O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz tex
 - `variante?`: A e B concordam contra o controle. É aqui que aparecem as leituras próprias de Alepo.
 - `duvida`: um leitor marcou incerteza.
 - `conferir`: sheva ou ḥaṭef em א ה ח ע. Confere-se sempre, porque a diferença é pequena na página e frequente entre códices.
+- `qere esperado`: o controle tem um qere, e nenhum leitor viu a nota. Manda olhar a margem de novo; não preenche nada.
 - `lacuna`: não pede decisão.
+
+Os itens de qere trazem `qere` na coluna `camadas`.
 
 **4. Revisão humana** em `revisao/COLUNA.html`. A página mostra o recorte da linha e as opções sem dizer de quem são. Cada revisor grava seu arquivo sem ver o do outro.
 
@@ -60,6 +65,21 @@ O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz tex
 
 Inclua páginas danificadas e informe-as em separado.
 
+## Qere
+
+De onde vem o qere, nesta ordem:
+
+1. **A nota da margem,** com `ק`. É a única fonte das letras do qere.
+2. **As vogais escritas no texto.** O escriba pôs no ketiv as vogais do qere. Vogais que não combinam com as letras são indício de que há nota.
+3. **Outros códices,** só como alerta (`qere esperado`). Alepo pode não ter a nota, ou ter outra.
+
+No OSIS, o texto traz o ketiv com os sinais que o manuscrito lhe dá, em `<seg type="x-ketiv">`, e a nota traz as letras do qere, sem vogais, como na margem. A ferramenta não monta um qere vocalizado, porque isso seria inferência.
+
+- Nota ilegível: `<rdg type="x-qere-ilegivel"/>`. Palavra escrita e não lida: `<rdg type="x-qere"/>` vazio. Palavra lida e não escrita: nota sem `<catchWord>`.
+- Se o controle espera um qere e os revisores confirmam que Alepo não o traz, isso fica registrado em `divergencias/` e `decisoes/`, e o texto sai sem nota.
+- O controle digital não dá vogais ao ketiv. Para comparar, a ferramenta passa as vogais do qere do controle às letras iguais do ketiv. Isso só muda o que é apontado como suspeita.
+- O qere perpétuo (nome divino, ירושלם, הוא por היא) não costuma ter nota e não é apontado.
+
 ## Decisões de codificação
 
 - **Sinais de mesma forma** que o Unicode separa pela função (pashta e qadma, yetiv e mahpakh, deḥi e tipeḥa, zarqa e tsinorit, qamats gadol e qatan) são comparados pela forma. O código final segue o controle, quando ele tem um sinal da mesma forma na mesma letra. Isso é convenção de codificação, não dado do manuscrito.
@@ -69,7 +89,8 @@ Inclua páginas danificadas e informe-as em separado.
 
 ## Limites conhecidos
 
-- Ficam fora: rafe, Massorá, círculos, qere da margem, e a posição da gaʿya à esquerda ou à direita da vogal.
+- Ficam fora: rafe, a Massorá que não é qere, os círculos, e a posição da gaʿya à esquerda ou à direita da vogal.
+- Vogais escritas num espaço sem letras (qere sem ketiv) não têm onde ser transcritas; só a nota da margem é registrada.
 - A divisão em versículos vem do controle. Os espaços são julgamento do leitor A.
 - O gerador do teste cego é preliminar: letras apagadas deixam borrão visível, e as "encurtadas" nem sempre são vav. Detecção alta não prova boa leitura; detecção baixa reprova.
 - Só se transcreve o que se conserva. Quase toda a Torá se perdeu.

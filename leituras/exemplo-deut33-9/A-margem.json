@@ -1,0 +1,8 @@
+{
+ "leitor": "claude-opus-5-6",
+ "versao": "conversa de 2026-12-22, sabia de que passagem se tratava",
+ "data": "2026-12-22",
+ "instrucao": "prompts/margem.md sha256:b2330eb7b901fb8927cf0e6482a14075a317c2cf0984a69238e69ab3fc8dfa44",
+ "imagem_hash": "sha1:e403dac3852eda813fb37713bb2f82282aee404e",
+ "sha256_leitura": "bacc25bc6f4c2ce8e0560718c52cbc64a45426c0ea34f0e3916a8044703a6e84"
+}

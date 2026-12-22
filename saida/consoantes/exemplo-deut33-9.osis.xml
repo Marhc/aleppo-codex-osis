@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: exemplo-deut33-9 (consoantes)</title>
+<description>Nível: rascunho. EXEMPLO de qere na margem. A leitura B é sintética e omite a nota de propósito; ninguém revisou.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.33">
+<verse osisID="Deut.33.9"><milestone type="line" n="4"/>ראיתיו ואת אחיו לא הכיר <milestone type="line" n="5"/>ואת <seg type="x-ketiv">בנו</seg><note type="variant" subType="x-incerta"><catchWord>בנו</catchWord><rdg type="x-qere"><seg type="x-duvidosa">בניו</seg></rdg></note> לא ידע כי שמרו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

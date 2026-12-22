@@ -1,4 +1,4 @@
-import csv, io, os, shutil, sys, tempfile, unittest
+import csv, io, os, shutil, sys, tempfile, unicodedata, unittest
 from contextlib import redirect_stdout
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
@@ -21,9 +21,10 @@ class Base(unittest.TestCase):
         shutil.rmtree(self.d)
 
     def troca(self, leitor, a, b):
-        p = aleppo.P('leituras', N, leitor + '.txt')
+        p = aleppo.P('leituras', self.col['coluna'], leitor + '.txt')
         with open(p, encoding='utf-8') as f:
             t = f.read()
+        a, b, t = (unicodedata.normalize('NFD', x) for x in (a, b, t))
         self.assertIn(a, t)
         aleppo.gravar(p, t.replace(a, b, 1))
 
@@ -34,6 +35,8 @@ class Base(unittest.TestCase):
         for d in aleppo.divergencias(self.col):
             if d['tipo'] != 'lacuna':
                 w.writerow([d['id'], troca.get(d['id'], d['A'] or '∅'), ''])
+        for d in aleppo.divergencias_qere(self.col)[1]:
+            w.writerow([d['id'], troca.get(d['id'], d['A']), ''])
         aleppo.gravar(aleppo.P('decisoes', N, revisor + '.csv'), s.getvalue())
 
     def silencio(self, f, *a):
@@ -126,6 +129,86 @@ class Testes(Base):
 
     def test_controle_inteiro_e_legivel(self):
         self.assertEqual(len(aleppo.controle('Deut.1.1', 'Deut.34.12')), 959)
+
+    # ---------- qere ----------
+    def usa(self, nome, inicio=None, fim=None):
+        """Passa a trabalhar com outra coluna; com intervalo, cria uma coluna fictícia a partir do controle."""
+        if inicio is None:
+            self.col = next(c for c in aleppo.colunas() if c['coluna'] == nome)
+        else:
+            self.col = dict(self.col, coluna=nome, inicio=inicio, fim=fim, parcial_inicio='', parcial_fim='')
+            t = ''
+            for _, S in aleppo.controle(inicio, fim):
+                for s in S:
+                    t += (' ' if s['novo'] and not t.endswith('\u05be') else '') + aleppo.grupo(s)
+            for l in 'AB':
+                aleppo.gravar(aleppo.P('leituras', nome, l + '.txt'), '1 ' + t.strip() + '\n')
+
+    def nota(self, a, b=None):
+        for l, x in (('A', a), ('B', a if b is None else b)):
+            aleppo.gravar(aleppo.P('leituras', self.col['coluna'], l + '-margem.txt'), x + '\n')
+
+    def itens(self):
+        return [(d['tipo'], d['A'], d['B'], d['controle']) for d in aleppo.divergencias_qere(self.col)[1]]
+
+    def test_qere_do_exemplo(self):
+        self.usa('exemplo-deut33-9')
+        self.assertEqual(aleppo.divergencias(self.col), [])      # as vogais do ketiv não geram suspeita falsa
+        self.assertEqual(self.itens(), [('leitura', 'בניו', 'sem nota', 'בניו')])
+        for quem in ('ana', 'bia'):
+            p = aleppo.P('decisoes', self.col['coluna'], quem + '.csv')
+            aleppo.gravar(p, 'id,decisao,nota\n' + aleppo.divergencias_qere(self.col)[1][0]['id'] + ',בניו,\n')
+        self.assertEqual(aleppo.resolver(self.col)[2], 'revisto')
+        nfd = lambda x: unicodedata.normalize('NFD', x)
+        self.assertIn(nfd('<seg type="x-ketiv">בָּנָ֖ו</seg><note type="variant"><catchWord>בנו</catchWord><rdg type="x-qere">בניו</rdg></note>'),
+                      nfd(aleppo.osis(self.col, 'completo')))
+
+    def test_qere_esperado_nunca_e_preenchido(self):
+        self.usa('exemplo-deut33-9')
+        self.nota('nenhuma')
+        self.assertEqual(self.itens(), [('qere esperado', 'sem nota', 'sem nota', 'בניו')])
+        self.assertNotIn('בניו', aleppo.osis(self.col, 'completo'))
+
+    def test_qere_so_de_alepo(self):
+        self.nota('11 קמיו = קמו')
+        self.assertEqual(self.itens(), [('variante?', 'קמו', 'קמו', 'sem nota')])
+
+    def test_margem_nao_lida_limita_o_nivel(self):
+        os.remove(aleppo.P('leituras', N, 'B-margem.txt'))
+        self.decide('ana')
+        self.decide('bia')
+        self.assertEqual(aleppo.resolver(self.col)[2], 'rascunho')
+
+    def test_lido_sem_estar_escrito_e_o_contrario(self):
+        aleppo.livro_controle('2Sam')
+        self.usa('t1', '2Sam.8.3', '2Sam.8.3')
+        self.nota('1 +בנהר = פרת')
+        self.assertEqual(self.itens(), [])
+        self.assertIn('<note type="variant"><rdg type="x-qere">פרת</rdg></note>', aleppo.osis(self.col, 'completo'))
+        aleppo.livro_controle('2Kgs')
+        self.usa('t2', '2Kgs.5.18', '2Kgs.5.18')
+        self.nota('1 נא = não se lê')
+        self.assertEqual(self.itens(), [])
+        self.assertIn('<catchWord>נא</catchWord><rdg type="x-qere"/>', aleppo.osis(self.col, 'completo'))
+
+    def test_nota_malfeita_e_recusada(self):
+        for ruim in ('11 xyz = קמו', '11 שלום = קמו', '11 קמיו', '14 עליו = עלו', '11 קמיו = abc'):
+            self.nota(ruim)
+            with self.assertRaises(SystemExit, msg=ruim):
+                aleppo.divergencias_qere(self.col)
+        self.nota('14 עליו#2 = עלו')
+        self.assertEqual(len(self.itens()), 1)
+
+    def test_nota_sobrevive_a_decisao_sobre_a_palavra(self):
+        self.usa('exemplo-deut33-9')
+        self.nota('5 בנו = בניו')
+        self.troca('B', 'בָּנָ֖ו', 'כָּנָ֖ו')
+        self.nota('5 בנו = בניו', '5 כנו = בניו')
+        self.assertEqual(self.itens(), [])
+        d = aleppo.divergencias(self.col)
+        self.assertEqual(len(d), 1)
+        aleppo.gravar(aleppo.P('decisoes', self.col['coluna'], 'ana.csv'), f'id,decisao,nota\n{d[0]["id"]},∅,\n')
+        self.assertIn('<rdg type="x-qere">בניו</rdg>', aleppo.osis(self.col, 'completo'))
 
     def test_limite(self):
         self.assertLess(aleppo.limite(1, 30000), .0002)

@@ -15,6 +15,7 @@ canvas{width:100%;display:block;background:#ddd;border-radius:6px}
 .he{font:2.1rem/1.9 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;direction:rtl;text-align:center}
 .ops{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl}
 button,input,.arq{font:inherit;color:inherit;background:var(--c);border:1px solid var(--b);border-radius:8px;padding:10px 14px;min-height:44px}
+.ops button.pt{font:1.05rem/1.4 system-ui,sans-serif;padding:10px 16px}
 .ops button{font:2.6rem/1.7 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;min-width:90px;padding:4px 18px 14px}
 button[aria-pressed=true]{outline:3px solid var(--d)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--d)}
@@ -38,11 +39,11 @@ label{display:block;margin:10px 0 4px}
 <p id="onde"></p>
 <div id="rolo"><canvas id="tela" width="1600" height="420" role="img" aria-label="Recorte da linha do manuscrito"></canvas></div>
 <div class="barra"><button id="zoom" aria-pressed="false">Ampliar a linha</button></div>
-<p>O espaço [ ] marca o que decidir nesta palavra:</p>
+<p id="guia"></p>
 <div class="he" id="ctx"></div>
-<p>O que está escrito na imagem?</p>
+<p id="pergunta"></p>
 <div class="ops" id="ops"></div>
-<label for="outra">Outra leitura (use ∅ para nenhuma letra; ~ depois da letra se continuar incerta)</label>
+<label for="outra" id="ajuda"></label>
 <div class="barra"><input type="text" id="outra" dir="rtl"><button id="usar">Usar</button></div>
 <label for="nota">Nota, se precisar</label>
 <div class="barra"><input type="text" id="nota"></div>
@@ -63,12 +64,15 @@ $('comecar').onclick=()=>{nome=$('nome').value.trim().toLowerCase();if(!/^[a-z0-
  if(!img)return aviso('Escolha a imagem primeiro.');if(!D.itens.length)return aviso('Nada a revisar.');
  try{dec=JSON.parse(localStorage.getItem(ch()))||{}}catch(e){dec={}}
  $('inicio').hidden=true;$('trabalho').hidden=false;aviso('');mostra()};
-function mostra(){const it=D.itens[n],[x,y,l,a]=D.regiao,[p,u]=D.linhas,h=a/(u-p+1),k=img.naturalWidth/D.largura,t=$('tela'),c=t.getContext('2d');
- const cy=y+(it.linha-p)*h-h*.45,ch2=h*1.9;t.height=Math.round(t.width*ch2/l);c.fillStyle='#ddd';c.fillRect(0,0,t.width,t.height);
+function mostra(){const it=D.itens[n],[,y,,a]=D.regiao,[x,l]=it.qere?D.margem:[D.regiao[0],D.regiao[2]],[p,u]=D.linhas,h=a/(u-p+1),k=img.naturalWidth/D.largura,t=$('tela'),c=t.getContext('2d');
+ const cy=y+(it.linha-p)*h-h*.45,ch2=h*(it.qere?2.6:1.9);t.height=Math.round(t.width*ch2/l);c.fillStyle='#ddd';c.fillRect(0,0,t.width,t.height);
  c.drawImage(img,x*k,cy*k,l*k,ch2*k,0,0,t.width,t.height);
  const d=dec[it.id];$('onde').textContent='Item '+(n+1)+' de '+D.itens.length+', linha '+it.linha+'. Decididos: '+Object.keys(dec).length+'.';
- $('ctx').textContent=it.contexto;$('outra').value=d&&!it.opcoes.includes(d.decisao)?d.decisao:'';$('nota').value=d?d.nota:'';
- $('ops').replaceChildren(...it.opcoes.map(o=>{const b=document.createElement('button');b.textContent=o;b.setAttribute('aria-pressed',!!d&&d.decisao===o);b.onclick=()=>decide(o);return b}))}
+ $('ctx').textContent=it.contexto;
+ $('guia').textContent=it.qere?'Item de margem. A palavra do texto é esta'+(it.contexto.includes('[+]')?' (a nota manda ler algo a mais depois dela):':':'):'O espaço [ ] marca o que decidir nesta palavra:';
+ $('pergunta').textContent=it.qere?'Que qere a margem traz para ela? Só vale a nota com ק. Números e outras notas da Massorá não contam.':'O que está escrito na imagem?';
+ $('ajuda').textContent=it.qere?'Outra resposta: só letras, sem vogais (? depois da letra incerta), ou "não se lê"':'Outra leitura (use ∅ para nenhuma letra; ~ depois da letra se continuar incerta)';$('outra').value=d&&!it.opcoes.includes(d.decisao)?d.decisao:'';$('nota').value=d?d.nota:'';
+ $('ops').replaceChildren(...it.opcoes.map(o=>{const b=document.createElement('button');b.textContent=o;if(/[a-z]/.test(o))b.className='pt';b.setAttribute('aria-pressed',!!d&&d.decisao===o);b.onclick=()=>decide(o);return b}))}
 function decide(o){dec[D.itens[n].id]={decisao:o,nota:$('nota').value.trim()};guarda();mostra()}
 $('usar').onclick=()=>{const o=$('outra').value.trim();if(o)decide(o)};
 $('nota').onchange=()=>{const d=dec[D.itens[n].id];if(d){d.nota=$('nota').value.trim();guarda()}};
