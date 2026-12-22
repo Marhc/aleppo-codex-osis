@@ -1,48 +1,89 @@
-# Códice de Alepo: vogais e acentos a partir das imagens
+# Aleppo Codex: vowels and accents from the images
 
-Transcrição aberta e auditável, em OSIS, em três camadas: consoantes, vogais e texto completo com acentos. O qere da margem vai em nota nas três. O raciocínio está em [METODO.md](METODO.md).
+**English** | [Português](README.pt-BR.md)
 
-**Estado:** ferramenta pronta e dois exemplos em nível `rascunho`: 9 linhas (Dt 33:11–14) e 2 linhas com um qere na margem (Dt 33:9). Demonstram o fluxo: a leitura B é sintética, e ninguém revisou.
+An open, auditable way to transcribe the Aleppo Codex from photographs, in OSIS XML. It produces three layers: consonants, vowels, and the full text with accents. Qere notes written in the margin are recorded in all three.
 
-## Quero só ajudar a revisar
+**Status:** the tool works. The content is only two examples at the `rascunho` (draft) level: 9 lines (Deut 33:11–14) and 2 lines with a marginal qere (Deut 33:9). They show the workflow: reading B is synthetic, and nobody has reviewed them. No error rate has been measured yet.
 
-Não precisa instalar nada nem saber programar. Precisa ler hebraico com vogais e acentos.
+The tool's commands, the review page and the detailed method ([METODO.md](METODO.md)) are in Portuguese. This page translates what you need to take part.
 
-1. Baixe o repositório (botão **Code**, depois **Download ZIP**) e abra `revisao/COLUNA.html` no navegador.
-2. Baixe a imagem pelo endereço que a página mostra e abra-a ali. Ela não sai do seu aparelho.
-3. Para cada item, escolha o que está escrito na imagem.
-4. Baixe o CSV e envie-o para `decisoes/COLUNA/` (no GitHub: **Add file**, **Upload files**).
+## How it works
 
-Não olhe as decisões de outro revisor antes de terminar as suas.
+1. **Two independent readings** of each column, by people or AI, sign by sign. Raw readings are sealed with a hash and never edited.
+2. **Two separate readings of the margin,** looking only for qere notes.
+3. **Automatic comparison** of the two readings with each other and with the Leningrad Codex (OSHB/WLC). Leningrad only raises suspicions; it never corrects or fills in anything.
+4. **Human review** of every disagreement, on a page that shows the line and the options without saying where each came from.
+5. **Every file states its level,** set by its weakest point:
 
-## Quero refazer tudo
-
-Requer Python 3.9 ou mais recente, sem bibliotecas extras, e internet na primeira vez.
-
-```
-python3 aleppo.py verificar
-python3 aleppo.py estado
-```
-
-## Quero transcrever uma coluna
-
-1. Acrescente-a em `colunas.csv`.
-2. `python3 aleppo.py novo COLUNA`
-3. Preencha `leituras/COLUNA/A.txt` e `B.txt` com dois leitores diferentes, usando `prompts/leitura.md`. Depois, `A-margem.txt` e `B-margem.txt`, com `prompts/margem.md`.
-4. `python3 aleppo.py registrar COLUNA A nome-do-leitor versao` e o mesmo para `B`, `A-margem` e `B-margem`.
-5. `python3 aleppo.py gerar COLUNA`
-6. Revise em `revisao/COLUNA.html`, ponha o CSV em `decisoes/COLUNA/` e rode `gerar` de novo.
-
-`estado` sempre diz qual é o próximo passo.
-
-## Pastas
-
-| Pasta | Conteúdo |
+| Level | Meaning |
 |---|---|
-| `leituras/` | leituras brutas, seladas |
-| `decisoes/` | um CSV por revisor; `desempate.csv` para a terceira pessoa |
-| `divergencias/`, `revisao/`, `saida/` | geradas; não edite |
+| `rascunho` (draft) | some item has no reviewer, the reviewers disagree, or the margin has not been read |
+| `provisorio` (provisional) | at least one human reviewer decided every item |
+| `revisto` (reviewed) | two independent reviewers agree on every item, or a third person settled it |
 
-## Licenças
+Lost text stays marked as lost. The process from readings to OSIS can be repeated byte for byte. The reading of an image cannot, so it is made auditable instead.
 
-© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.
+## I just want to help review
+
+You need to read Hebrew with vowels and accents. You don't need to install anything or know how to program.
+
+1. Download the repository (**Code**, then **Download ZIP**) and open `revisao/COLUMN.html` in your browser.
+2. Download the original image from the address on that page, then open it there. It never leaves your device.
+3. Type a reviewer name (lowercase letters, numbers, hyphens) and press **Começar** (Start).
+4. For each item, choose what is written in the image.
+5. Press **Baixar decisões (CSV)** (Download decisions) and upload the file to `decisoes/COLUMN/` (on GitHub: **Add file**, **Upload files**).
+
+Please finish before looking at another reviewer's decisions.
+
+| On the page | Meaning |
+|---|---|
+| Ampliar a linha | Enlarge the line |
+| O que está escrito na imagem? | What is written in the image? |
+| Item de margem | Margin item: which qere does the margin give for this word? Only notes with ק count |
+| sem nota / ilegível / não se lê | no note / illegible / written but not read |
+| Outra leitura, Usar | Another reading, Use it |
+| Nota, se precisar | Comment, if needed |
+| Anterior, Próxima | Previous, Next |
+
+In your own answers, `∅` means no letter, `~` after a letter means a sign is uncertain, and, in margin items, `?` after a letter means that letter is uncertain.
+
+## I want to reproduce everything
+
+Python 3.9 or later, no extra libraries. The first run needs internet access.
+
+```
+python3 aleppo.py verificar   # check integrity and rebuild every output
+python3 aleppo.py estado      # show the status and next step of each column
+```
+
+## I want to transcribe a column
+
+1. Add it to `colunas.csv`: image address and hash, region in pixels, lines, first and last verse.
+2. `python3 aleppo.py novo COLUMN` creates the files.
+3. Fill in `leituras/COLUMN/A.txt` and `B.txt` with two different readers, following `prompts/leitura.md`. Then `A-margem.txt` and `B-margem.txt`, following `prompts/margem.md`.
+4. `python3 aleppo.py registrar COLUMN A reader-name version` seals reading A. Repeat for `B`, `A-margem` and `B-margem`.
+5. `python3 aleppo.py gerar COLUMN` builds the comparison, the review page and the OSIS files.
+6. Review `revisao/COLUMN.html`, put the CSV in `decisoes/COLUMN/` and run `gerar` again.
+
+On GitHub, `gerar` runs by itself when readings or decisions reach the main branch.
+
+## Folders
+
+| Folder | Contents |
+|---|---|
+| `leituras/` | raw readings, sealed |
+| `decisoes/` | one CSV per reviewer; `desempate.csv` is for the third person |
+| `divergencias/`, `revisao/`, `saida/` | generated (disagreements, review pages, OSIS); do not edit |
+
+## Out of scope for now
+
+Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to the left or right of the vowel. The OSIS files have not been validated against the official schema.
+
+## Licenses
+
+© 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
+
+The control text (OSHB, CC BY 4.0) is downloaded, not redistributed, but short excerpts appear in `divergencias/` and `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.
+
+The repository contains no images. The rights to the photographs are stated inconsistently by their sources, and the Ben-Zvi Institute claims copyright; please do not add images or crops.
