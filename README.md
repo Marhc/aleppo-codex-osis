@@ -45,4 +45,4 @@ python3 aleppo.py estado
 
 ## Licenças
 
-Sugeridas, a confirmar por quem publicar: código em MIT, transcrição e decisões em CC0. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.
+© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.
