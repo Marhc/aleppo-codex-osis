@@ -203,6 +203,7 @@ def margem(coluna, leitor, S):
     """Notas de qere lidas na margem: {(início em S, é acréscimo): (nº de palavras, qere)}; None se ninguém leu a margem.
 
     Linhas:  5 בנו = בניו    5 בנו#2 = בניו (segunda ocorrência)    5 +בנו = פרת (lê-se a mais, depois da palavra)
+             8 אצורך = יתיר ו (letra a mais: o qere é a palavra sem ela)
              nenhuma         (a margem foi lida e não traz qere)"""
     p = P('leituras', coluna, leitor + '-margem.txt')
     if not os.path.exists(p):
@@ -228,7 +229,13 @@ def margem(coluna, leitor, S):
         chave = (achados[int(m[4] or 1) - 1], bool(m[2]))
         if chave in out:
             raise SystemExit(f'{onde}: nota repetida')
-        out[chave] = (n, valor_qere(m[5], onde))
+        valor = valor_qere(m[5], onde)
+        if valor.startswith('יתיר '):
+            sobra = valor.split()[1]
+            if alvo.count(sobra) != 1:
+                raise SystemExit(f'{onde}: a letra {sobra} aparece {alvo.count(sobra)} vez(es) na palavra; escreva o qere por extenso')
+            valor = alvo.replace(sobra, '')
+        out[chave] = (n, valor)
     return out
 
 

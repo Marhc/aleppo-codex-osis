@@ -55,6 +55,10 @@ Os itens de qere trazem `qere` na coluna `camadas`.
 
 **6. Publicação** com o nível e as taxas medidas.
 
+## Primeiro piloto
+
+Três trechos dos Profetas, lidos por uma IA e selados antes da comparação: nenhum erro em 610 letras e 517 vogais, dagesh e pontos de shin; 1 erro em 145 acentos e gaʿyot. **Não vale como taxa de erro do método:** o leitor conhecia o texto e foi ele mesmo que julgou as diferenças. Detalhes em [piloto/README.md](piloto/README.md).
+
 ## Metas propostas
 
 | Camada | Itens conferidos na amostra | Limite superior de 95% |
@@ -69,7 +73,7 @@ Inclua páginas danificadas e informe-as em separado.
 
 De onde vem o qere, nesta ordem:
 
-1. **A nota da margem,** com `ק`. É a única fonte das letras do qere.
+1. **A nota da margem,** com `ק` ou `קרי`, ou na forma `יתיר ו` ("vav a mais"), como em Jr 1:5. É a única fonte das letras do qere.
 2. **As vogais escritas no texto.** O escriba pôs no ketiv as vogais do qere. Vogais que não combinam com as letras são indício de que há nota.
 3. **Outros códices,** só como alerta (`qere esperado`). Alepo pode não ter a nota, ou ter outra.
 

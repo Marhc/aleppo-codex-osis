@@ -4,7 +4,7 @@
 
 An open, auditable way to transcribe the Aleppo Codex from photographs, in OSIS XML. It produces three layers: consonants, vowels, and the full text with accents. Qere notes written in the margin are recorded in all three.
 
-**Status:** the tool works. The content is only two examples at the `rascunho` (draft) level: 9 lines (Deut 33:11–14) and 2 lines with a marginal qere (Deut 33:9). They show the workflow: reading B is synthetic, and nobody has reviewed them. No error rate has been measured yet.
+**Status:** the tool works. The content is only two examples at the `rascunho` (draft) level: 9 lines (Deut 33:11–14) and 2 lines with a marginal qere (Deut 33:9). They show the workflow: reading B is synthetic, and nobody has reviewed them. A first [pilot](piloto/README.md) (39 lines from the Prophets, in Portuguese) found 1 wrong accent in 145 and no wrong letters or vowels, but the reader already knew the text, so this is not an error rate for the method.
 
 The tool's commands, the review page and the detailed method ([METODO.md](METODO.md)) are in Portuguese. This page translates what you need to take part.
 
@@ -40,7 +40,7 @@ Please finish before looking at another reviewer's decisions.
 |---|---|
 | Ampliar a linha | Enlarge the line |
 | O que está escrito na imagem? | What is written in the image? |
-| Item de margem | Margin item: which qere does the margin give for this word? Only notes with ק count |
+| Item de margem | Margin item: which qere does the margin give for this word? Only notes with ק or יתיר ("superfluous letter") count |
 | sem nota / ilegível / não se lê | no note / illegible / written but not read |
 | Outra leitura, Usar | Another reading, Use it |
 | Nota, se precisar | Comment, if needed |

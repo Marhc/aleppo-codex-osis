@@ -174,6 +174,13 @@ class Testes(Base):
         self.nota('11 קמיו = קמו')
         self.assertEqual(self.itens(), [('variante?', 'קמו', 'קמו', 'sem nota')])
 
+    def test_letra_a_mais(self):
+        aleppo.livro_controle('Jer')
+        self.usa('t3', 'Jer.1.5', 'Jer.1.5')
+        self.nota('1 אצורך = יתיר ו')
+        self.assertEqual(self.itens(), [])
+        self.assertIn('<catchWord>אצורך</catchWord><rdg type="x-qere">אצרך</rdg>', aleppo.osis(self.col, 'completo'))
+
     def test_margem_nao_lida_limita_o_nivel(self):
         os.remove(aleppo.P('leituras', N, 'B-margem.txt'))
         self.decide('ana')
