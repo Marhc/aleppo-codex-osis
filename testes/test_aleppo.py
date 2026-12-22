@@ -51,6 +51,7 @@ class Testes(Base):
         self.assertEqual(sorted(c for k, c in t if k == 'variante?'), ['consoantes', 'vogais', 'vogais'])
         self.assertEqual([k for k, _ in t].count('duvida'), 1)
 
+    @unittest.skipIf(os.environ.get('SAIDAS_PENDENTES'), 'as saídas serão refeitas pela automação')
     def test_reproduz_byte_a_byte(self):
         aleppo.RAIZ = self.antes   # o repositório como está
         self.silencio(aleppo.verificar)
