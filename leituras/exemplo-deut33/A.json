@@ -1,9 +1,8 @@
 {
  "leitor": "claude-opus-5-6",
- "versao": "claude-opus-5-6",
+ "versao": "conversa de 2026-12-22, sabia de que passagem se tratava",
  "data": "2026-12-22",
- "procedimento": "Leitura direta de captura de tela da imagem em tamanho original, em conversa; feita antes de existir prompts/leitura.md",
+ "instrucao": "prompts/leitura.md sha256:9bff472307490cfbbecb6c1508555beb9683c05d5f3932703b1f1d6cbb1f0173",
  "imagem_hash": "sha1:e403dac3852eda813fb37713bb2f82282aee404e",
- "observacao": "O modelo sabia de que passagem se tratava; não atende à regra de cegueira do método.",
- "sha256_leitura": "309977b0a25cfe953e2357ee665876d3e9be791607987b36419a01f0b7cc9d02"
+ "sha256_leitura": "5280f57fb3553e0a7b76d5a2af4b8cd79daee5ed2e6d36f5fd1acbf76ce4e8e1"
 }

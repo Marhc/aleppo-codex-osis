@@ -1,109 +1,136 @@
-import csv, os, shutil, sys, tempfile, unittest
+import csv, io, os, shutil, sys, tempfile, unittest
+from contextlib import redirect_stdout
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
 import aleppo
-
-
-def ler(p):
-    with open(p, encoding='utf-8') as f:
-        return f.read()
-
-
-def gravar(p, t):
-    with open(p, 'w', encoding='utf-8') as f:
-        f.write(t)
+N = 'exemplo-deut33'
 
 
 class Base(unittest.TestCase):
     def setUp(self):
         aleppo.livro_controle('Deut')
         self.d = tempfile.mkdtemp()
-        self.r = os.path.join(self.d, 'r')
-        shutil.copytree(RAIZ, self.r, ignore=shutil.ignore_patterns('.git'))
-        self.antes, aleppo.RAIZ = aleppo.RAIZ, self.r
-        self.col = aleppo.colunas()[0]
+        r = os.path.join(self.d, 'r')
+        shutil.copytree(RAIZ, r, ignore=shutil.ignore_patterns('.git'))
+        shutil.rmtree(os.path.join(r, 'decisoes'), ignore_errors=True)
+        self.antes, aleppo.RAIZ = aleppo.RAIZ, r
+        self.col = next(c for c in aleppo.colunas() if c['coluna'] == N)
 
     def tearDown(self):
         aleppo.RAIZ = self.antes
         shutil.rmtree(self.d)
 
     def troca(self, leitor, a, b):
-        p = os.path.join(self.r, 'leituras', 'exemplo-deut33', leitor + '.txt')
-        t = ler(p)
+        p = aleppo.P('leituras', N, leitor + '.txt')
+        with open(p, encoding='utf-8') as f:
+            t = f.read()
         self.assertIn(a, t)
-        gravar(p, t.replace(a, b, 1))
+        aleppo.gravar(p, t.replace(a, b, 1))
 
-    def decide(self, **por_tipo):
-        with open(os.path.join(self.r, 'decisoes', 'exemplo-deut33.csv'), 'w', encoding='utf-8', newline='') as f:
-            w = csv.writer(f); w.writerow(['id', 'decisao', 'revisor1', 'revisor2', 'nota'])
-            for d in aleppo.divergencias(self.col):
-                if d['tipo'] != 'lacuna':
-                    w.writerow([d['id'], por_tipo.get(d['tipo'], d['A'] or '∅'), 'x', 'y', ''])
+    def decide(self, revisor, **troca):
+        s = io.StringIO()
+        w = csv.writer(s)
+        w.writerow(['id', 'decisao', 'nota'])
+        for d in aleppo.divergencias(self.col):
+            if d['tipo'] != 'lacuna':
+                w.writerow([d['id'], troca.get(d['id'], d['A'] or '∅'), ''])
+        aleppo.gravar(aleppo.P('decisoes', N, revisor + '.csv'), s.getvalue())
+
+    def silencio(self, f, *a):
+        with redirect_stdout(io.StringIO()):
+            return f(*a)
 
 
 class Testes(Base):
-    def test_acha_variante_de_leningrado(self):
-        v = [d for d in aleppo.divergencias(self.col) if d['tipo'] == 'variante?']
-        self.assertEqual([(d['A'], d['controle']) for d in v], [('', 'י')])
+    def test_erros_plantados_e_variantes(self):
+        t = [(d['tipo'], d['camadas']) for d in aleppo.divergencias(self.col)]
+        self.assertEqual(sorted(c for k, c in t if k == 'leitura'), ['acentos', 'consoantes', 'vogais'])
+        self.assertEqual(sorted(c for k, c in t if k == 'variante?'), ['consoantes', 'vogais', 'vogais'])
+        self.assertEqual([k for k, _ in t].count('duvida'), 1)
 
-    def test_exemplo_e_reproduzivel(self):
-        aleppo.verificar()
+    def test_reproduz_byte_a_byte(self):
+        aleppo.RAIZ = self.antes   # o repositório como está
+        self.silencio(aleppo.verificar)
 
-    def test_sem_decisao_nao_monta(self):
-        os.remove(os.path.join(self.r, 'decisoes', 'exemplo-deut33.csv'))
+    def test_niveis(self):
+        self.assertEqual(aleppo.resolver(self.col)[2], 'rascunho')
+        self.decide('ana')
+        self.assertEqual(aleppo.resolver(self.col)[2], 'provisorio')
+        self.decide('bia')
+        _, _, n, p = aleppo.resolver(self.col)
+        self.assertEqual((n, p), ('revisto', []))
+        self.assertNotIn('x-duvidosa">כ', aleppo.osis(self.col, 'completo'))
+
+    def test_desacordo_e_desempate(self):
+        i = next(d['id'] for d in aleppo.divergencias(self.col) if d['tipo'] == 'variante?' and 'consoantes' in d['camadas'])
+        self.decide('ana')
+        self.decide('bia', **{i: 'י'})
+        self.assertEqual(aleppo.resolver(self.col)[2], 'rascunho')
+        aleppo.gravar(aleppo.P('decisoes', N, 'desempate.csv'), f'id,decisao,nota\n{i},∅,\n')
+        self.assertEqual(aleppo.resolver(self.col)[2], 'revisto')
+
+    def test_decisao_orfa_e_recusada(self):
+        aleppo.gravar(aleppo.P('decisoes', N, 'ana.csv'), 'id,decisao,nota\n0000000000,א,\n')
         with self.assertRaises(SystemExit):
-            aleppo.osis(self.col)
+            aleppo.resolver(self.col)
 
-    def test_mesmo_revisor_e_recusado(self):
-        p = os.path.join(self.r, 'decisoes', 'exemplo-deut33.csv')
-        t = ler(p).replace('exemplo-2', 'exemplo-1')
-        gravar(p, t)
+    def test_leitura_selada(self):
+        self.troca('A', 'שָׁ֑מֶשׁ', 'שָׁ֣מֶשׁ')
         with self.assertRaises(SystemExit):
-            aleppo.osis(self.col)
-
-    def test_leitura_editada_e_denunciada(self):
-        self.troca('A', 'שמש', 'שמס')
-        with self.assertRaises(SystemExit):
-            aleppo.verificar()
+            self.silencio(aleppo.verificar)
 
     def test_lacuna_nao_e_preenchida(self):
         for l in 'AB':
-            self.troca(l, 'לבטח', 'ל[2]ח')
-        self.decide()
-        x = aleppo.osis(self.col)
-        self.assertIn('ל<seg type="x-lacuna" subType="x-2">[..]</seg>ח', x)
-        self.assertNotIn('לבטח', x)
+            self.troca(l, 'לָבֶ֖טַח', 'לָ[2]ח')
+        self.assertIn('לָ<seg type="x-lacuna" subType="x-2">[..]</seg>ח', aleppo.osis(self.col, 'completo'))
 
-    def test_duvida_pede_decisao_mesmo_igual_ao_controle(self):
-        self.troca('A', 'גרש', 'גר?ש')
-        self.assertIn('duvida', [d['tipo'] for d in aleppo.divergencias(self.col)])
-        self.decide(duvida='ר?')
-        self.assertIn('ג<seg type="x-duvidosa">ר</seg>ש', aleppo.osis(self.col))
-
-    def test_letra_trocada_em_todos_os_pontos(self):
-        """Uma troca em A, em qualquer posição, sempre vira divergência."""
-        A, a, *_ = aleppo.preparar(self.col)
+    def test_perturba_cada_letra_e_cada_sinal(self):
+        """Toda troca, perda ou acréscimo em A vira divergência."""
         base = {d['id'] for d in aleppo.divergencias(self.col)}
-        original = aleppo.leitura
-        for i in range(len(a)):
-            def falsa(c, l, i=i):
+        original, casos = aleppo.leitura, 0
+        ref = original(N, 'A')
+        def testa(i, muda):
+            nonlocal casos
+            def falsa(c, l):
                 s = original(c, l)
                 if l == 'A':
-                    s[i] = dict(s[i], c='ט' if s[i]['c'] != 'ט' else 'ס')
+                    muda(s[i])
                 return s
             aleppo.leitura = falsa
             try:
                 self.assertTrue({d['id'] for d in aleppo.divergencias(self.col)} - base, i)
             finally:
                 aleppo.leitura = original
+            casos += 1
+        for i, s in enumerate(ref):
+            testa(i, lambda x: x.update(c='ט' if x['c'] != 'ט' else 'ס'))
+            for m in s['s']:
+                testa(i, lambda x: x['s'].discard(m))
+            testa(i, lambda x: x['s'].symmetric_difference_update({'\u05bd'}))   # gaʿya a mais ou a menos
+        self.assertGreater(casos, 400)
+
+    def test_mesma_forma_nao_e_divergencia(self):
+        # yetiv lido como mahpakh, por exemplo, não é erro de leitura
+        self.assertEqual(aleppo.forma({'\u059a'}), aleppo.forma({'\u05a4'}))
+
+    def test_camadas(self):
+        x = {c: aleppo.osis(self.col, c) for c in ('consoantes', 'vogais', 'completo')}
+        self.assertFalse(any(a in x['consoantes'] for a in aleppo.VOGAIS | aleppo.ACENTOS))
+        self.assertTrue(any(a in x['vogais'] for a in aleppo.VOGAIS))
+        self.assertFalse(any(a in x['vogais'] for a in aleppo.ACENTOS))
+        self.assertTrue(any(a in x['completo'] for a in aleppo.ACENTOS))
 
     def test_controle_usa_ketiv(self):
-        t = dict(aleppo.controle('Deut.2.33', 'Deut.2.33'))['Deut.2.33']
+        t = ''.join(s['c'] for s in aleppo.controle('Deut.2.33', 'Deut.2.33')[0][1])
         self.assertIn('ואתבנוואת', t)
 
+    def test_controle_inteiro_e_legivel(self):
+        self.assertEqual(len(aleppo.controle('Deut.1.1', 'Deut.34.12')), 959)
+
     def test_limite(self):
-        self.assertAlmostEqual(aleppo.limite(0, 60), 1 - .05 ** (1 / 60), 6)
-        self.assertLess(aleppo.limite(1, 30000), .00016)
+        self.assertLess(aleppo.limite(1, 30000), .0002)
+        self.assertLess(aleppo.limite(5, 10000), .0011)
+        self.assertLess(aleppo.limite(10, 10000), .0018)
 
 
 if __name__ == '__main__':

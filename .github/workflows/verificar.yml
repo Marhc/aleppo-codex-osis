@@ -11,5 +11,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
-      - run: python aleppo.py verificar
+      - run: python aleppo.py verificar --entradas
+      - run: python aleppo.py estado
       - run: python -m unittest discover testes

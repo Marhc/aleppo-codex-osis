@@ -1,31 +1,48 @@
-# Códice de Alepo: transcrição consonantal
+# Códice de Alepo: vogais e acentos a partir das imagens
 
-Transcrição auditável das consoantes do Códice de Alepo, em OSIS. O método está em [METODO.md](METODO.md).
+Transcrição aberta e auditável, em OSIS, em três camadas: consoantes, vogais e texto completo com acentos. O raciocínio está em [METODO.md](METODO.md).
 
-**Estado:** esqueleto com um exemplo de 9 linhas (Dt 33:11–14). O exemplo só demonstra o fluxo: a leitura B e as decisões são sintéticas. Nenhum texto foi revisado por pessoas.
+**Estado:** ferramenta pronta e um exemplo de 9 linhas (Dt 33:11–14) em nível `rascunho`. O exemplo demonstra o fluxo: a leitura B é sintética, e ninguém revisou.
 
-## Refazer tudo a partir de um clone
+## Quero só ajudar a revisar
 
-Requer Python 3.9 ou mais recente e internet na primeira execução.
+Não precisa instalar nada nem saber programar. Precisa ler hebraico com vogais e acentos.
+
+1. Baixe o repositório (botão **Code**, depois **Download ZIP**) e abra `revisao/COLUNA.html` no navegador.
+2. Baixe a imagem pelo endereço que a página mostra e abra-a ali. Ela não sai do seu aparelho.
+3. Para cada item, escolha o que está escrito na imagem.
+4. Baixe o CSV e envie-o para `decisoes/COLUNA/` (no GitHub: **Add file**, **Upload files**).
+
+Não olhe as decisões de outro revisor antes de terminar as suas.
+
+## Quero refazer tudo
+
+Requer Python 3.9 ou mais recente, sem bibliotecas extras, e internet na primeira vez.
 
 ```
-python3 aleppo.py controle
 python3 aleppo.py verificar
-python3 -m unittest discover testes
+python3 aleppo.py estado
 ```
 
-`verificar` confere os hashes, recalcula as divergências, exige as decisões e refaz o OSIS byte a byte.
+## Quero transcrever uma coluna
 
-## Acrescentar uma coluna
+1. Acrescente-a em `colunas.csv`.
+2. `python3 aleppo.py novo COLUNA`
+3. Preencha `leituras/COLUNA/A.txt` e `B.txt` com dois leitores diferentes, usando `prompts/leitura.md`.
+4. `python3 aleppo.py registrar COLUNA A nome-do-leitor versao` e o mesmo para B.
+5. `python3 aleppo.py gerar COLUNA`
+6. Revise em `revisao/COLUNA.html`, ponha o CSV em `decisoes/COLUNA/` e rode `gerar` de novo.
 
-1. Registre-a em `colunas.csv`.
-2. Grave `leituras/COLUNA/A.txt`, `B.txt` e os respectivos `.json`.
-3. `python3 aleppo.py comparar COLUNA`
-4. Preencha `decisoes/COLUNA.csv`.
-5. `python3 aleppo.py montar COLUNA` e `python3 aleppo.py verificar`
+`estado` sempre diz qual é o próximo passo.
 
-O teste cego requer `pip install opencv-python-headless` e uma imagem baixada por você.
+## Pastas
+
+| Pasta | Conteúdo |
+|---|---|
+| `leituras/` | leituras brutas, seladas |
+| `decisoes/` | um CSV por revisor; `desempate.csv` para a terceira pessoa |
+| `divergencias/`, `revisao/`, `saida/` | geradas; não edite |
 
 ## Licenças
 
-Sugeridas, a confirmar por quem publicar: código em MIT; transcrição e decisões em CC0. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído. As imagens não fazem parte do repositório.
+Sugeridas, a confirmar por quem publicar: código em MIT, transcrição e decisões em CC0. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.

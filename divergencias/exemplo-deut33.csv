@@ -1,4 +1,8 @@
-id,tipo,linha,contexto,A,B,controle
-ae6d8b74d5,leitura,12,יומןיקומ[ו]ןלבנימןא,ו,,ו
-931688dcbf,leitura,14,לבטחעליו[ח]פףעליוכל,ח,ה,ח
-1b57f8bf15,variante?,15,וםוביןכת[]פיושכןול,,,י
+id,tipo,camadas,linha,contexto,A,B,controle
+c4a7dc1de1,leitura,vogais,11,[קָ]מָ֛יו,קָ,קַ,קָ
+e5056a3c9d,variante?,vogais,13,יְ[ה]וָ֔ה,ה,ה,הֹ
+510a620299,leitura,consoantes,14,[חֹ]פֵ֤ף,חֹ,הֹ,חֹ
+3a5dac180e,variante?,consoantes,15,כְּתֵ[]פָ֖יו,,,י
+99b78226a5,leitura,acentos,16,מְבֹ[רֶ֥]כֶת,רֶ֥,רֶ֖,רֶ֥
+b5fc43cea9,variante?,vogais,17,יְ[ה]וָ֖ה,ה,ה,הֹ
+379111f101,duvida,vogais,18,[ו]מִתְּה֖וֹם,ו,וּ,וּ

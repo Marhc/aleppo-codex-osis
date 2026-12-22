@@ -1,2 +1,2 @@
-coluna,imagem_url,imagem_hash,largura,altura,regiao,inicio,fim,parcial_inicio,parcial_fim,nota
-exemplo-deut33,https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg,sha1:e403dac3852eda813fb37713bb2f82282aee404e,3377,3963,"coluna do meio, linhas 11 a 19",Deut.33.11,Deut.33.14,1,1,"EXEMPLO de funcionamento, sem revisão humana. A leitura B e as decisões são sintéticas."
+coluna,imagem_url,imagem_hash,largura,altura,x,y,l,a,linha_ini,linha_fim,inicio,fim,parcial_inicio,parcial_fim,nota
+exemplo-deut33,https://commons.wikimedia.org/wiki/File:Aleppo_Codex_(Deut).jpg,sha1:e403dac3852eda813fb37713bb2f82282aee404e,3377,3963,1255,1470,810,980,11,19,Deut.33.11,Deut.33.14,1,1,"EXEMPLO de funcionamento. A leitura B é sintética, com três erros plantados; ninguém revisou."
