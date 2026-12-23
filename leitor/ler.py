@@ -3,6 +3,7 @@
 
     ler.py COLUNA PASTA SAIDA
 
+A variável de ambiente MODELO aponta outro arquivo .safetensors, só para comparar modelos: essa leitura não se sela.
 Normalmente é chamado por "aleppo.py ler COLUNA B kraken-alepo", que também sela a leitura. Não lê a margem.
 Instalação: pip install -r leitor/requisitos.txt
 """
@@ -39,7 +40,7 @@ def main(nome, pasta, saida):
     os.makedirs(pasta, exist_ok=True)
     with open(os.path.join(AQUI, 'modelo.json'), encoding='utf-8') as f:
         m = json.load(f)
-    modelo = T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
+    modelo = os.environ.get('MODELO') or T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
     foto = executar.baixar_foto(col, pasta)
     ls = escolher(pagina.segmentar(cv2.imread(foto)), col)
     lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO)

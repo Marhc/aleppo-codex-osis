@@ -1,0 +1,49 @@
+# Lê colunas já registradas com um modelo treinado que não está em uso, só para comparação.
+# O resultado vai para leitor/comparacao/NOME/ e não entra em leituras/, divergencias/ nem saida/.
+name: comparar-leitor
+on:
+  workflow_dispatch:
+    inputs:
+      execucao:
+        description: número da execução de treinar-leitor que produziu o modelo
+        required: true
+      nome:
+        description: nome curto do modelo, por exemplo near-aleppo-actions
+        required: true
+      colunas:
+        description: colunas de colunas.csv, separadas por espaço
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  comparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      NOME: ${{ inputs.nome }}
+      COLUNAS: ${{ inputs.colunas }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: alepo-leitor
+          path: modelo
+          run-id: ${{ inputs.execucao }}
+          github-token: ${{ github.token }}
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - run: |
+          export MODELO=$(find "$PWD/modelo" -name '*.safetensors'); sha256sum "$MODELO"
+          mkdir -p "leitor/comparacao/$NOME"
+          for c in $COLUNAS; do python leitor/ler.py "$c" trabalho "leitor/comparacao/$NOME/$c.txt" > /dev/null; done
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leitor/comparacao
+          git diff --cached --quiet || (git commit -m "Leitura para comparar modelos: $NOME" && git pull --rebase && git push)

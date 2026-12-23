@@ -170,6 +170,8 @@ def main(nome_col, parte, nome):
     pasta = A.P('trabalho')
     os.makedirs(pasta, exist_ok=True)
     extra = {k: ficha[k] for k in ('escrita_continua', 'treinado_com') if ficha.get(k)}
+    if os.environ.get('MODELO'):
+        raise SystemExit('a variável MODELO serve só para comparar modelos; retire-a antes de fazer uma leitura que será selada')
     if ficha['tipo'] == 'api':
         if not ficha['modelo']:
             raise SystemExit(f'preencha "modelo" em leitores/{nome}.json com o nome que o serviço usa')
