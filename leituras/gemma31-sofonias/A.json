@@ -1,0 +1,12 @@
+{
+ "leitor": "gemma-4-31b-it",
+ "versao": "gemma-4-31b-it",
+ "data": "2026-12-23",
+ "instrucao": "prompts/leitura.md sha256:f7841f0b8d920c98ca2c2c8de85114ad2b5c03ef98216f3b46be23f23b74d1e1",
+ "imagem_hash": "sha1:2c8eed1b0313ebe66ec748ac8f0e10678239726d",
+ "sha256_leitura": "e659c07f5d95d3e4afe98e7408377b55a54f15162b095a36461f2707ff1eafca",
+ "parametros": {
+  "servico": "generativelanguage.googleapis.com",
+  "linhas_por_recorte": 3
+ }
+}
