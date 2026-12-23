@@ -152,7 +152,7 @@ def por_api(ficha, nome, col, parte, pasta, foto):
             A.gravar(guardado, json.dumps({'linhas': achadas, 'modelo': modelo, 'resposta': resposta}, ensure_ascii=False))
         linhas += achadas
         modelos.add(modelo)
-        print(f'linhas {i} a {f} lidas', flush=True)
+        print(f'linhas {i} a {f} lidas\n' + '\n'.join(achadas), flush=True)
     return '\n'.join(linhas or ['nenhuma']) + '\n', ' '.join(sorted(modelos))
 
 
