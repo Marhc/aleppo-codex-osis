@@ -82,7 +82,7 @@ On GitHub, `gerar` runs by itself when readings or decisions reach the main bran
 
 For an API, set `modelo` in the reader's file and put the key in the environment variable named there, never in a file. The OpenAI protocol has read a passage on a real service (Google, Gemini 3.8 Flash); the Anthropic one has only been tested against a simulated service. Image crops are sent to the service, so check its terms.
 
-The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1) is the reader `kraken-alepo`. It makes only reading `B`, and not the margins.
+The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v2) is the reader `kraken-alepo`. It makes only reading `B`, and not the margins.
 
 **Triage has to be earned.** At first every item goes to human review. A kind of item is spared only after reviewers have decided enough of them, with the same readers and control, to put the 95% upper limit for "the reviewer overruled the rule" below 5%. With no overruling, that takes 59 decisions. Even then a random 10% still goes to review, and changing a reader or the control resets the count. Places where both readers agree against the control always go to review. `python3 aleppo.py triagem` shows where each arrangement stands. Details, in Portuguese: [ARRANJOS.md](ARRANJOS.md).
 
