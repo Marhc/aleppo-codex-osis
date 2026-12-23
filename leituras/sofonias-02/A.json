@@ -1,0 +1,8 @@
+{
+ "leitor": "claude-opus-5-6",
+ "versao": "recortes ampliados da foto; sabia de que passagem se tratava; não consultou controle nem outra leitura",
+ "data": "2026-12-23",
+ "instrucao": "prompts/leitura.md sha256:f7841f0b8d920c98ca2c2c8de85114ad2b5c03ef98216f3b46be23f23b74d1e1",
+ "imagem_hash": "sha1:0ba73bf70b96fd5d807fb78201cedfe6297e90b6",
+ "sha256_leitura": "05e76ede25e26354dd7a140e8f2dca93cf6ef48b058354add91c953b9b5108c1"
+}
