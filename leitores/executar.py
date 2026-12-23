@@ -146,7 +146,7 @@ def por_api(ficha, nome, col, parte, pasta, foto):
                 achadas = aproveitar(resposta, i, f, parte)
                 if achadas is not None:
                     break
-                print(f'linhas {i} a {f}, fora do formato: {resposta[:200]!r}', flush=True)
+                print(f'linhas {i} a {f}, fora do formato: {resposta[:150]!r} ... {resposta[-500:]!r}', flush=True)
             else:
                 raise SystemExit(f'linhas {i} a {f}: o leitor não seguiu o formato em 3 tentativas. Última resposta:\n{resposta[:600]}')
             A.gravar(guardado, json.dumps({'linhas': achadas, 'modelo': modelo, 'resposta': resposta}, ensure_ascii=False))
