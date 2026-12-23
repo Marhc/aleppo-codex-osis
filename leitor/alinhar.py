@@ -1,60 +1,25 @@
-"""Associa cada linha lida (só consoantes, com erros) ao texto do MAM. Só biblioteca padrão."""
-import collections, json, os, sys
+"""Associa cada linha lida (só consoantes, com erros) ao texto do controle (Códice de Leningrado, domínio público). Só biblioteca padrão."""
+import collections, os, sys
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import aleppo as A
 
 FINAIS = str.maketrans('ךםןףץ', 'כמנפצ')
-MAM = 'https://raw.githubusercontent.com/bdenckla/MAM-basics/437f64717bdda23f2e28df0ea2eb263568e9fa4a/MAM-simple/json-vtrad-mam/{}.json'
 
 
-def palavras(dados, livros):
-    """[(osisID, [grupos], serve para treino?)]: o texto como está escrito (ketiv), sem maqqef, paseq e sof pasuq."""
+def palavras(livros):
+    """[(osisID, [grupos], serve para treino?)] do Leningrado digital, com os cortes de palavra e sem maqqef, paseq e sof pasuq.
+
+    O ketiv entra só para achar o lugar da linha: o controle não lhe dá vogais, e a linha fica fora do treino."""
     out = []
-
-    def trechos(o):
-        t = o.get('type')
-        if t == 'kq':
-            for c in o['contents']:
-                if c['type'] == 'kq-k':
-                    yield from ((x, False) for x, _ in trechos(dict(c, type='text')))
-        elif t == 'kq-k-velo-q':
-            yield ' ' + ''.join(x for x, _ in trechos(dict(o, type='text'))) + ' ', False
-        elif t in ('kq-q-velo-k', 'kq-k-velo-q-maq', 'good-ending'):
-            yield ' ', True
-        elif t in ('scrdfftar', 'cant-all-three'):
-            for c in o['contents']:
-                if c['type'] in ('sdt-target', 'cant-combined'):
-                    yield from ((x, t == 'scrdfftar' and b) for x, b in trechos(dict(c, type='text')))
-        elif 'text' in o:
-            yield o['text'], True
-        elif 'contents' in o:
-            for c in o['contents']:
-                yield from trechos(c)
-        else:
-            yield ' ', True
-
-    def verso(v):
-        at, bom = '', True
-        for x, b in list(trechos(v)) + [(' ', True)]:
-            for ch in x:
-                if ch in ' \u00a0\u2003\u05be\u05c0\u05c3\u05c6':
-                    if A.letras(at):
-                        g = [A.grupo(dict(s, s={A.FORMA.get(y, y) for y in s['s']})) for s in A.ler_sinais(at)]
-                        out.append((v['osisID'], g, bom))
-                    at, bom = '', True
-                else:
-                    at += ch
-                    bom = bom and b
-
-    def anda(o):
-        if o.get('type') == 'verse':
-            if o['osisID'].split('.')[0] in livros:
-                verso(o)
-        else:
-            for c in o.get('contents', o.get('book39s', [])):
-                anda(c)
-    anda(dados)
+    for livro in livros:
+        for v in ET.fromstring(A.livro_controle(livro)).iter(A.NS + 'verse'):
+            for e in v:
+                if e.tag == A.NS + 'w':
+                    g = [A.grupo(dict(s, s={A.FORMA.get(y, y) for y in s['s']})) for s in A.ler_sinais(''.join(e.itertext()).replace('/', ''))]
+                    if g:
+                        out.append((v.get('osisID'), g, e.get('type') != 'x-ketiv'))
     return out
 
 

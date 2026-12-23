@@ -148,8 +148,8 @@ def controle(inicio, fim, qeres=None):
                         k = None
                     elif k is None:
                         k = n
-                    t += ' ' + (e.text or '').replace('/', '')
-                    n += len(letras(e.text or ''))
+                    t += ' ' + ''.join(e.itertext()).replace('/', '')
+                    n += len(letras(''.join(e.itertext())))
                 elif e.tag == NS + 'note' and qere_do_controle(e):
                     if qeres is not None:
                         qeres.append((n if k is None else k, n, qere_do_controle(e)))   # início = fim: qere sem ketiv

@@ -107,4 +107,4 @@ No OSIS, o texto traz o ketiv com os sinais que o manuscrito lhe dá, em `<seg t
 
 O texto do códice é de domínio público. Sobre as fotografias há indicações contraditórias, e o Instituto Ben-Zvi reivindica direitos. Não inclua imagens nem recortes, credite Ardon Bar-Hama e o Instituto e, para maior segurança, peça autorização. Isto não é parecer jurídico.
 
-Não use o MAM nas leituras nem como fonte de decisões: ele é CC BY-SA, e deixaria de haver leitura independente.
+Não use o MAM nas leituras, nas decisões nem no treino do leitor: ele é CC BY-SA, e deixaria de haver leitura independente. Ele pode servir para medir o resultado por fora. O `leitor-v1` foi treinado com ele; o seguinte usa só o Leningrado, em domínio público.

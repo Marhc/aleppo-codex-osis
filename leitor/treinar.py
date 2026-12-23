@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Treina um leitor do Kraken para letras, vogais e acentos do Códice de Alepo.
 
-    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao MAM; grava leitor/treino.csv
+    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao Leningrado; grava leitor/treino.csv
     treinar.py treinar PASTA [opções]     treina a partir do BiblIA; opções extras vão para "ketos train"
     treinar.py medir PASTA MODELO         mede nas páginas de teste e nas linhas do piloto
 
@@ -45,9 +45,8 @@ def paginas(d, pasta):
     return [(n, arq(n)) for n in range(a, b + 1)]
 
 
-def texto(d, pasta):
-    with open(T.baixar(L.MAM.format(d['mam']), os.path.join(pasta, d['mam'] + '.json')), encoding='utf-8') as f:
-        return L.palavras(json.load(f), d['osis'].split())
+def texto(d):
+    return L.palavras(d['osis'].split())
 
 
 def segmentacao(arquivo, ls, cima, baixo):
@@ -93,7 +92,7 @@ def preparar(pasta, ler=None):
             ls += [x for x, _ in certo]
             lidas += [y for _, y in certo]
             print(d['livro'], n, 'linhas', len(q), 'por coluna', [sum(x['coluna'] == c for x in q) for c in (1, 2, 3)], 'exemplo', r[len(r) // 2] if r else '', flush=True)
-        P = texto(d, pasta)
+        P = texto(d)
         q = L.alinhar(lidas, P)
         por = collections.Counter()
         for x, y in zip(ls, q):
@@ -117,7 +116,7 @@ def parte(d):
 
 def treino(pasta):
     """{(livro, página): [linhas com texto]}"""
-    P = {d['livro']: texto(d, pasta) for d in livros()}
+    P = {d['livro']: texto(d) for d in livros()}
     out = collections.defaultdict(list)
     with open(os.path.join(AQUI, 'treino.csv'), encoding='utf-8') as f:
         for d in csv.DictReader(f):
@@ -127,9 +126,9 @@ def treino(pasta):
     return out
 
 
-def nome_divino(t):
-    """A linha tem o nome divino ou `אדני` com qamats ou pataḥ no nun? O MAM padroniza a vocalização dos dois."""
-    return 'יהוה' in A.letras(t) or bool(re.search('א[^א-ת]*ד[^א-ת]*נ[^א-ת]*[\u05b7\u05b8][^א-ת]*י', t))
+def tem_adonai(t):
+    """`אדני` com qamats ou pataḥ no nun: em Alepo pode faltar o ḥolam que o texto de treino traz."""
+    return bool(re.search('א[^א-ת]*ד[^א-ת]*נ[^א-ת]*[\u05b7\u05b8][^א-ת]*י', t))
 
 
 def pela_forma(t):
@@ -152,7 +151,7 @@ def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
         w, h = Image.open(os.path.join(pasta, arq + '.jpg')).size
         pt = lambda q: ' '.join(f'{x},{y}' for x, y in q)
         x = ''
-        for k, d in enumerate(d for d in ls if not nome_divino(d['texto'])):
+        for k, d in enumerate(d for d in ls if not tem_adonai(d['texto'])):
             b, c = contorno(d, CIMA, BAIXO)
             x += (f'<TextLine id="l{k}"><Coords points="{pt(c)}"/><Baseline points="{pt(b)}"/>'
                   f'<TextEquiv><Unicode>{pela_forma(d["texto"])}</Unicode></TextEquiv></TextLine>\n')
@@ -221,11 +220,11 @@ def medir(pasta, modelo, ler=None):
     for (livro, n), ls in sorted(treino(pasta).items()):
         if parte({'livro': livro, 'pagina': n}) != 'teste':
             continue
-        s = res.setdefault('páginas de teste, contra o MAM', novo())
+        s = res.setdefault('páginas de teste, contra o Leningrado', novo())
         for d, r in zip(ls, ler(os.path.join(pasta, f'{livro}-{n:02d}.jpg'), ls, CIMA, BAIXO)):
             comparar(r, d['texto'], s)
-            if not nome_divino(d['texto']):
-                comparar(r, d['texto'], res.setdefault('páginas de teste, sem as linhas com o nome divino', novo()))
+            if not tem_adonai(d['texto']):
+                comparar(r, d['texto'], res.setdefault('páginas de teste, sem as linhas com אדני', novo()))
             det.append((f"{livro} {n}/{d['coluna']}/{d['linha']}", d['texto'], r))
     por = collections.defaultdict(list)
     for d in T.linhas():

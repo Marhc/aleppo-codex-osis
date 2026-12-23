@@ -34,18 +34,17 @@ No piloto, esta leitura e a primeira (de uma IA geral) discordam em 26 das 152 p
 
 As automações são `preparar-treino`, `treinar-leitor` e `medir-leitor`. O modelo deriva do BiblIA e do MAM, ambos CC BY-SA 4.0, e segue a mesma licença.
 
-## Segundo treino: critério fixado antes do resultado
+## Segundo treino: sem o MAM
 
-Iniciado em 23/12/2026, outra vez a partir do BiblIA e com as mesmas páginas de teste. Muda o seguinte:
+Decidido em 23/12/2026, para que nada do projeto dependa da licença do MAM (CC BY-SA). Um treino iniciado antes, no mesmo dia e ainda com o MAM, foi cancelado sem que nenhum resultado fosse visto.
 
-- Os sinais de mesma forma têm um só código no texto de treino (merkha e gaʿya, pashta e qadma, e os outros do método).
-- Ficam fora do treino as linhas com o nome divino ou `אדני`, cuja vocalização o MAM padroniza: 453 das 4.546. Restam 4.093.
+- **Texto de treino:** o Códice de Leningrado digital (WLC, domínio público), o mesmo que já serve de controle.
+- **Custo da troca:** nas linhas sem o nome divino nem `אדני`, os dois textos diferem em 0,13% das letras, 0,13% das vogais e 4% dos acentos, quase sempre um traço de gaʿya. Onde Alepo e Leningrado diferem, o treino ensina o sinal errado.
+- **Sinais de mesma forma** têm um só código no treino.
+- **Linhas com `אדני`** ficam fora, porque em Alepo pode faltar o ḥolam. As do nome divino voltam, porque o Leningrado o escreve em geral sem ḥolam, como Alepo nos 4 casos do piloto.
 
-O modelo novo só substitui o `leitor-v1` se cumprir as duas condições, sempre com os sinais de mesma forma unidos:
+**Critério, fixado antes do resultado:** o modelo novo substitui o `leitor-v1` se somar no máximo 31 erros de letras, vogais e acentos nas 39 linhas do piloto, que é o que o `leitor-v1` soma com os sinais de mesma forma unidos (7 + 14 + 10). Se somar mais, a troca vira uma escolha entre qualidade e licença, a decidir. As páginas de teste passam a ser comparadas com o Leningrado e servem só de informação.
 
-| Conjunto | Erros do `leitor-v1` (letras + vogais + acentos) | Condição |
-|---|---|---|
-| Páginas de teste, sem as linhas com o nome divino (225 linhas) | 30 + 53 + 51 = 134 | menos de 134 |
-| Piloto (39 linhas) | 7 + 14 + 10 = 31 | no máximo 31 |
+**Um limite:** o leitor aprende com o Leningrado e o controle também é o Leningrado. Quando os dois concordam contra a primeira leitura, isso não vale como duas testemunhas.
 
-As linhas com o nome divino saem dessa conta porque o próprio MAM diverge da foto ali. As páginas de teste já serviram para avaliar o primeiro modelo; com esta escolha, deixam de ser um teste inteiramente novo.
+O modelo novo ainda parte do BiblIA, e por isso continua em CC BY-SA 4.0. A transcrição continua em CC0.
