@@ -7,6 +7,7 @@
     treinar.py medir PASTA MODELO         mede nas páginas de teste e nas linhas do piloto
 
 A variável de ambiente TREINO escolhe a ficha em leitor/treinos/ (padrão: leningrado).
+A variável DISPOSITIVO escolhe onde treinar: cpu (padrão) ou cuda:0, para placa NVIDIA. No Colab, use leitor/treinar_gpu.ipynb.
 As fotos, o texto e os modelos são baixados para PASTA e não ficam no repositório.
 """
 import unicodedata
@@ -163,7 +164,9 @@ def pela_forma(t):
 def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
     from PIL import Image
     pronta = os.path.join(pasta, 'base.safetensors')
-    if os.path.exists(pronta):
+    if '--resume' in extras:
+        pass                                                                     # o checkpoint já traz o modelo
+    elif os.path.exists(pronta):
         extras = ['-i', pronta, '--resize', 'union'] + extras
     elif base:
         extras = ['-i', T.baixar(T.MODELO[0], os.path.join(pasta, base), 'md5', T.MODELO[1]), '--resize', 'union'] + extras
@@ -190,7 +193,8 @@ def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
     for k, v in listas.items():
         with open(os.path.join(pasta, k + '.lst'), 'w') as f:
             f.write('\n'.join(v) + '\n')
-    subprocess.run(['ketos', '-d', 'cpu', '--threads', str(os.cpu_count()), '-s', '42', 'train', '-f', 'page', '--base-dir', 'R',
+    onde = os.environ.get('DISPOSITIVO', 'cpu')
+    subprocess.run(['ketos', '-d', onde, '--threads', str(os.cpu_count()), '--workers', '1' if onde == 'cpu' else '2', '-s', '42', 'train', '-f', 'page', '--base-dir', 'R',
                     '-t', os.path.join(pasta, 'treino.lst'), '-e', os.path.join(pasta, 'validacao.lst'), '-o', os.path.join(pasta, 'modelo')] + extras, check=True)
 
 

@@ -47,7 +47,7 @@ O endereço pode ser uma URL. Cada livro fica fixado pelo SHA-256. Formatos:
 
 Preencha a licença. Ela pode alcançar o que você publicar: trechos do controle aparecem em `divergencias/` e `revisao/`, e um modelo treinado pode herdar a licença do texto de treino.
 
-**Treinar com outro texto:** crie uma ficha em `leitor/treinos/` e rode as automações `preparar-treino` e `treinar-leitor` com o nome dela. Para aproveitar as linhas já localizadas, `TREINO=nome python3 leitor/treinar.py trocar-texto leningrado`. Em `leitor/modelo.json`, diga em `treinado_com` qual foi o texto.
+**Treinar com outro texto:** crie uma ficha em `leitor/treinos/` e rode as automações `preparar-treino` e `treinar-leitor` com o nome dela. Com GPU, sem o limite de 5 horas do GitHub, use o [caderno do Colab](https://colab.research.google.com/github/Marhc/aleppo-codex-osis/blob/main/leitor/treinar_gpu.ipynb). Para aproveitar as linhas já localizadas, `TREINO=nome python3 leitor/treinar.py trocar-texto leningrado`. Em `leitor/modelo.json`, diga em `treinado_com` qual foi o texto.
 
 ## Arranjos: `arranjos/NOME.json`
 

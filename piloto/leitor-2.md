@@ -81,3 +81,5 @@ Preparado em 23/12/2026. O [near-Aleppo](https://bdenckla.github.io/MAM-basics/n
 **Critério, fixado antes do resultado:** substitui o `leitor-v1` o que tiver menos erros no piloto (letras + vogais + acentos), desde que sejam no máximo 31. No empate, fica o do Leningrado. As páginas de teste, comparadas com o near-Aleppo nos dois casos, servem de informação. Como a escolha é feita nas mesmas 39 linhas, o vencedor será confirmado em linhas novas.
 
 **Onde o near-Aleppo não entra:** leituras, controle e decisões. Leitor e revisor não o consultam antes de selar a leitura ou decidir um ponto. Depois disso, ele pode servir de conferência por fora; com um leitor treinado nele, essa conferência deixa de ser independente da leitura B.
+
+**Comparação com GPU.** O caderno `leitor/treinar_gpu.ipynb` faz o mesmo treino no Colab, sem limite de tempo. Parte do BiblIA, e não do modelo do segundo treino, então não é uma repetição exata. Se for executado, o resultado será registrado aqui e julgado pelo mesmo critério.
