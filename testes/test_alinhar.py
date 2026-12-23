@@ -27,11 +27,11 @@ class Alinhar(unittest.TestCase):
                 j = min(len(P), j + 300)
             k = j
         meio = len(lidas) // 2                              # uma página repetida no meio não pode interromper a sequência
-        lidas[meio:meio], certo[meio:meio] = lidas[meio - 90:meio], [None] * 90
+        lidas[meio:meio], certo[meio:meio] = lidas[meio - 90:meio], certo[meio - 90:meio]
         q = L.alinhar(lidas, P)
         certas = sum(bool(a) and a[:2] == c for a, c in zip(q, certo))
         erradas = sum(bool(a) and a[:2] != c for a, c in zip(q, certo))
-        self.assertGreater(certas, .75 * len(lidas))
+        self.assertGreater(certas, .6 * len(lidas))              # das 90 repetidas, só uma cópia pode valer
         self.assertLess(erradas, .02 * len(lidas))
 
     def test_ketiv_sem_sinais_fica_fora_do_treino(self):

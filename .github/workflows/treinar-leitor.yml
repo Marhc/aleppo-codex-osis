@@ -1,0 +1,38 @@
+name: treinar-leitor
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['leitor/treino.csv', '.github/workflows/treinar-leitor.yml']
+permissions:
+  contents: read
+concurrency: treinar-leitor
+jobs:
+  treinar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      # para quando deixa de melhorar por 6 épocas, ou depois de 5 horas; vale o melhor modelo salvo
+      - run: |
+          export COLUMNS=200
+          timeout 300m python leitor/treinar.py treinar trabalho -B 4 -r 0.0005 -q early --lag 6 -N 80 > treino.log 2>&1 || true
+          tr '\r' '\n' < treino.log | grep -v '^\s*$' | tail -40
+          ls -la trabalho/modelo
+          melhor=$(ls trabalho/modelo/*.ckpt | sort -t- -k2 -n | tail -1)
+          echo "melhor: $melhor"
+          ketos convert -o alepo-leitor.safetensors "$melhor"
+      - run: python leitor/treinar.py medir trabalho alepo-leitor.safetensors
+      - run: cat trabalho/medida.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alepo-leitor
+          path: |
+            alepo-leitor.safetensors
+            trabalho/medida.md
