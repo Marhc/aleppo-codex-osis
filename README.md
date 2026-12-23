@@ -80,7 +80,7 @@ On GitHub, `gerar` runs by itself when readings or decisions reach the main bran
 | Control or training text | `textos/NAME.json` | `python3 aleppo.py texto NAME linhas "path/{livro}.txt" Jer Zeph`, one verse per line (`Jer.1.5 text`, with `{ketiv\|qere}`), or OSIS |
 | Arrangement | `arranjos/NAME.json` | Which control to use, and the triage settings; chosen per column in `colunas.csv` |
 
-For an API, set `modelo` in the reader's file and put the key in the environment variable named there, never in a file. Both protocols were tested against a simulated service, not yet against the real ones. Image crops are sent to the service, so check its terms.
+For an API, set `modelo` in the reader's file and put the key in the environment variable named there, never in a file. The OpenAI protocol has read a passage on a real service (Google, Gemini 3.8 Flash); the Anthropic one has only been tested against a simulated service. Image crops are sent to the service, so check its terms.
 
 The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1) is the reader `kraken-alepo`. It makes only reading `B`, and not the margins.
 

@@ -24,7 +24,7 @@ Um arranjo melhor ou pior muda o **trabalho** e a **taxa de erro**, que são med
 
 Outro serviço: copie uma ficha e mude `url`, `chave` e `modelo`. `protocolo` é `openai` (chat completions, que muitos serviços aceitam) ou `anthropic`. O que estiver em `extra` vai junto no pedido, por exemplo `{"temperature": 0}`.
 
-O recorte da foto é enviado ao serviço. Confira os termos dele, o preço e os direitos da imagem. Os dois protocolos foram testados com um serviço simulado; falta testá-los com os serviços reais.
+O recorte da foto é enviado ao serviço. Confira os termos dele, o preço e os direitos da imagem. O protocolo `openai` já leu uma passagem num serviço real (Google, Gemini 3.8 Flash). O `anthropic` só foi testado com um serviço simulado.
 
 **Programa local.** Com `"tipo": "programa"`, `comando` pode ser qualquer programa que escreva em `{saida}` uma linha `NÚMERO TEXTO` por linha do manuscrito. Ele pode receber `{foto}` ou `{recortes}` (pasta com um recorte por linha). Se não separa palavras, declare `"escrita_continua": true`; nesse caso só serve como B.
 
