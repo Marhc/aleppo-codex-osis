@@ -26,7 +26,7 @@ Os quatro erros, reconferidos na foto:
 
 - Decidir num ponto indicado funciona bem melhor do que procurar erro num texto pronto (8 de 18 no primeiro teste). As duas tarefas não são iguais: aqui quem escolhesse ao acaso também acertaria uma parte.
 - Um revisor só não basta: cerca de 1 decisão em 8 saiu errada. O nível `revisto` continua a exigir dois que concordem.
-- Merkha e tipeḥa são o par mais confundido nos dois testes. A página de revisão agora traz a dica: a tipeḥa se inclina, com o pé para a direita; a merkha é quase vertical.
+- Merkha e tipeḥa são o par mais confundido, somando os dois testes: 4 erros em 7 casos (3 de 3 no primeiro, 1 de 4 no segundo). A página de revisão agora traz a dica: a tipeḥa se inclina, com o pé para a direita; a merkha é quase vertical.
 
 ## Limites
 
