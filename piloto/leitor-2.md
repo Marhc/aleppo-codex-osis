@@ -60,7 +60,7 @@ O modelo novo ainda parte do BiblIA, e por isso continua em CC BY-SA 4.0. A tran
 | Acentos (145) | 10 | 15 |
 | **Total** | **31** | **37** |
 
-- **O ḥolam do nome divino sumiu:** 0 em 5 ocorrências, contra 5 em 5 no `leitor-v1`.
+- **O ḥolam do nome divino sumiu:** 0 em 5 ocorrências, contra 5 em 5 no `leitor-v1`. *Correção:* em uma das cinco, Jr 1:6 (`יְהֹוִ֔ה`), a foto mostra o ḥolam. Indevidos eram 4 em 4; nessa quinta, a falta é erro.
 - **Apareceu outro hábito:** 7 traços verticais (merkha ou gaʿya) a mais, contra 1 antes. É a diferença mais comum entre o Leningrado e o MAM no texto de treino.
 - **O treino parou no limite de 5 horas**, depois de 14 passagens, sem ter estabilizado: a melhor validação foi a da última passagem (98,2%).
 - A diferença de 6 erros em 39 linhas é pequena e pode ser acaso, mas o critério foi fixado antes e vale como está.
@@ -105,8 +105,33 @@ Preparado em 23/12/2026. O [near-Aleppo](https://bdenckla.github.io/MAM-basics/n
 O critério foi fixado antes e decide pelo piloto. Mas 39 linhas são poucas, e a diferença de 6 erros pode ser acaso. As páginas de teste são uma amostra seis vezes maior, com uma ressalva: o gabarito delas é o próprio near-Aleppo, o que favorece quem aprendeu com ele. **A escolha fica em aberto até a confirmação em linhas novas**, revistas na foto, com os dois modelos.
 
 - O hábito dos traços a mais quase sumiu: 2 no piloto, contra 7 no segundo treino.
-- O ḥolam do nome divino apareceu em 1 de 5 casos, nos dois modelos.
+- Nenhum dos dois põe ḥolam indevido no nome divino (0 em 4). O único que escrevem é o de Jr 1:6 (`יְהֹוִ֔ה`), que está na foto. *Correção:* a primeira versão desta nota contava esse caso como erro.
 - Os dois treinos pararam sozinhos, porque deixaram de melhorar: o do Leningrado na passagem 10 e o do near-Aleppo na 14 (numeradas a partir de 0).
 - O `leitor-v2` aprendeu com o mesmo texto que serve de controle. Por isso a concordância entre ele e o controle nunca dispensa a revisão ([triagem](../ARRANJOS.md)).
 
-**Comparação com GPU.** O caderno `leitor/treinar_gpu.ipynb` faz o mesmo treino no Colab, sem limite de tempo. Parte do BiblIA, e não do modelo do segundo treino, então não é uma repetição exata. Se for executado, o resultado será registrado aqui e julgado pelo mesmo critério.
+### Comparação com GPU (23/12/2026)
+
+Um revisor executou `leitor/treinar_gpu.ipynb` no Colab com o near-Aleppo. O treino partiu do BiblIA, e não do modelo do segundo treino, e por isso não é uma repetição exata. O arquivo guarda as passagens 0 a 18, com 98,7% na validação da última.
+
+**Empatou com o `leitor-v2` no piloto, com 20 erros. Pela regra fixada antes, no empate fica o do Leningrado, e o `leitor-v2` continua em uso.** O modelo do Colab não foi publicado (sha256 `61f69c5eb40c7935134a09ba824090419a348e60aae8b99cfd9e0fa96230f106`).
+
+| | `leitor-v2` (Leningrado) | near-Aleppo, Actions | near-Aleppo, Colab |
+|---|---|---|---|
+| Piloto: letras / vogais / acentos | 4 / 10 / 6 | 7 / 11 / 8 | 4 / 9 / 7 |
+| **Piloto, total** | **20** | 26 | **20** |
+| Teste: letras / vogais / acentos | 35 / 67 / 71 | 25 / 59 / 45 | 28 / 70 / 63 |
+| **Teste, total** (contra o near-Aleppo) | 173 | **129** | 161 |
+
+Intervalos de 95% para a diferença de erros, sorteando linhas de novo (5.000 vezes):
+
+| Diferença | Piloto (39 linhas) | Teste (244 linhas) |
+|---|---|---|
+| `leitor-v2` − Colab | 0 (−9 a 8) | 12 (−26 a 51) |
+| `leitor-v2` − near-Aleppo, Actions | −6 (−19 a 6) | 44 (13 a 77) |
+| near-Aleppo, Actions − Colab | 6 (−3 a 16) | −32 (−66 a 2) |
+
+- **O piloto não separa os três modelos.** Todos os intervalos incluem o zero.
+- **No teste, só o `leitor-v2` e o near-Aleppo do Actions se separam**, com a ressalva do gabarito, que é o próprio near-Aleppo.
+- **O mesmo texto deu 129 e 161 erros** em dois treinos com pontos de partida diferentes. O modo de treinar pode pesar tanto quanto o texto escolhido.
+- O Colab também não põe ḥolam indevido no nome divino (0 em 4), mas deixou de ler o de Jr 1:6.
+- A confirmação em linhas novas continua necessária.
