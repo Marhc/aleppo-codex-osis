@@ -1,0 +1,30 @@
+name: publicar-modelo
+on:
+  workflow_dispatch:
+    inputs:
+      execucao:
+        description: número da execução de treinar-leitor que produziu o modelo
+        required: true
+      versao:
+        description: etiqueta da versão, por exemplo leitor-v1
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: alepo-leitor
+          path: modelo
+          run-id: ${{ inputs.execucao }}
+          github-token: ${{ github.token }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          VERSAO: ${{ inputs.versao }}
+        run: |
+          arq=$(find modelo -name '*.safetensors'); sha256sum "$arq"
+          gh release create "$VERSAO" "$arq" --title "Leitor de Alepo ($VERSAO)" --notes-file leitor/MODELO.md

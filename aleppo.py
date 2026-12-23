@@ -182,6 +182,15 @@ def leitura(coluna, leitor):
     return out
 
 
+def continua(coluna, leitor):
+    """O leitor automático não separa palavras nem escreve maqqef, paseq e sof pasuq; o selo da leitura diz isso."""
+    p = P('leituras', coluna, leitor + '.json')
+    if not os.path.exists(p):
+        return False
+    with open(p, encoding='utf-8') as f:
+        return bool(json.load(f).get('escrita_continua'))
+
+
 def valor_qere(texto, onde=''):
     """Letras do qere (com ? nas incertas) ou uma das três expressões fixas."""
     t = ' '.join(texto.split()).replace('ilegivel', ILEGIVEL).replace('nao se le', NAO_LIDO)
@@ -281,7 +290,11 @@ def preparar(col):
         C, dono = C[:ac[-1][3]], dono[:ac[-1][3]]
         ac = alinhar(let(A), let(C))
     qeres = [(a - corte, b - corte, q) for a, b, q in qeres if a >= corte and b <= corte + len(C) and b > corte]
-    return A, B, C, dono, alinhar(let(A), let(B)), ac, qeres
+    ab = alinhar(let(A), let(B))
+    if continua(col['coluna'], 'B'):                       # o que B não lê não conta como discordância
+        for i, j in pares(ab).items():
+            B[j]['s'] = B[j]['s'] - set(FINAIS) | A[i]['s'] & set(FINAIS)
+    return A, B, C, dono, ab, ac, qeres
 
 
 def projetar(ops, j):
@@ -295,14 +308,16 @@ def projetar(ops, j):
 def divergencias_qere(col, dados=None):
     """(todas as notas {chave: (n, qere)} em que não há dúvida, itens a decidir, margem lida pelos dois?)"""
     A, B, C, dono, ab, ac, qeres = dados or preparar(col)
-    ma, mb = margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', B)
+    junto = continua(col['coluna'], 'B')                   # sem palavras em B, a nota se ancora nas de A
+    ma, mb = margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B)
     if ma is None or mb is None:
         return {}, [], False
     ps = palavras(A)
     def ancora(ops, j):
         i = projetar(ops, j)
         return next((a for a, b in ps if a <= i < b), ps[-1][0])
-    mb = {(ancora(ab, i), mais): v for (i, mais), v in mb.items()}
+    if not junto:
+        mb = {(ancora(ab, i), mais): v for (i, mais), v in mb.items()}
     mc = {}
     for a, b, q in qeres:
         n = sum(1 for x in C[a:b] if x['novo']) or 1
@@ -684,7 +699,7 @@ def registrar(nome, letra, leitor, versao):
     if not col or letra not in ('A', 'B', 'A-margem', 'B-margem'):
         raise SystemExit('uso: registrar COLUNA A|B|A-margem|B-margem LEITOR VERSAO')
     guia = 'margem.md' if 'margem' in letra else 'leitura.md'
-    S = leitura(nome, letra[0])
+    S = leitura(nome, 'A' if 'margem' in letra and continua(nome, letra[0]) else letra[0])
     if not S or guia == 'margem.md' and margem(nome, letra[0], S) is None:
         raise SystemExit('a leitura está vazia; se a margem não traz qere, escreva "nenhuma"')
     if os.path.exists(P('leituras', nome, letra + '.json')):
