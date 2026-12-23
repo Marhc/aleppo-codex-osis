@@ -2,6 +2,8 @@
 
 Objetivo: transcrever letras, vogais, dagesh, acentos, gaʿyot e as notas de qere da margem do Códice de Alepo a partir das fotografias, de modo que qualquer pessoa possa refazer o resultado e contestar cada sinal.
 
+O método não depende dos leitores nem dos textos que usamos: qualquer pessoa ou IA pode ler, e qualquer texto vocalizado pode servir de controle. Veja [ARRANJOS.md](ARRANJOS.md).
+
 O método é uma proposta deste projeto. Os critérios numéricos não são padrão estabelecido.
 
 ## Princípios
@@ -22,6 +24,7 @@ O método é uma proposta deste projeto. Os critérios numéricos não são padr
 | Nível | Condição | Uso |
 |---|---|---|
 | `rascunho` | alguma divergência sem revisor, ou revisores em desacordo | trabalho interno |
+| `triado` | um revisor humano em todas, menos nas que uma regra já provada aceitou ([triagem](ARRANJOS.md#triagem-cada-arranjo-prova-a-sua)) | leitura, com mais ressalva |
 | `provisorio` | um revisor humano em todas | leitura, com ressalva |
 | `revisto` | dois revisores independentes concordam, ou uma terceira pessoa desempatou | pesquisa, com a taxa de erro medida ao lado |
 
@@ -33,11 +36,11 @@ O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz tex
 
 **2. Duas leituras independentes** segundo `prompts/leitura.md`. Leitores diferentes, que não se veem. Sinais trocados por palpite são o maior risco com vogais e acentos, porque quem conhece a palavra adivinha a vogal; daí a ordem de ver a forma antes do nome.
 
-A leitura B pode vir do [leitor treinado em Alepo](piloto/leitor-2.md), que erra em lugares diferentes dos de uma pessoa ou de uma IA geral. Ele não separa palavras nem escreve maqqef e sof pasuq; nesses pontos a comparação usa só a leitura A e o controle. Foi treinado com o MAM e às vezes repete hábitos dele, como o ḥolam do nome divino.
+A leitura B pode vir do [leitor treinado em Alepo](piloto/leitor-2.md), que erra em lugares diferentes dos de uma pessoa ou de uma IA geral. Ele não separa palavras nem escreve maqqef e sof pasuq; nesses pontos a comparação usa só a leitura A e o controle. Um leitor treinado repete hábitos do texto com que aprendeu: o `leitor-v1`, treinado com o MAM, põe um ḥolam no nome divino que a foto não tem.
 
 **2b. Duas leituras da margem** segundo `prompts/margem.md`, em `A-margem.txt` e `B-margem.txt`. É uma passada própria, para que a atenção ao texto não prejudique a margem. Quem leu e não achou qere escreve `nenhuma`; sem isso, a coluna não passa de `rascunho`.
 
-**3. Comparação automática,** letra a letra e sinal a sinal, de A com B e com o controle (Códice de Leningrado, OSHB/WLC, fixado por hash). Tipos:
+**3. Comparação automática,** letra a letra e sinal a sinal, de A com B e com o controle (no arranjo atual, o Códice de Leningrado, OSHB/WLC), fixado por hash. Tipos:
 
 - `leitura`: A e B discordam.
 - `variante?`: A e B concordam contra o controle. É aqui que aparecem as leituras próprias de Alepo.
@@ -107,4 +110,4 @@ No OSIS, o texto traz o ketiv com os sinais que o manuscrito lhe dá, em `<seg t
 
 O texto do códice é de domínio público. Sobre as fotografias há indicações contraditórias, e o Instituto Ben-Zvi reivindica direitos. Não inclua imagens nem recortes, credite Ardon Bar-Hama e o Instituto e, para maior segurança, peça autorização. Isto não é parecer jurídico.
 
-Não use o MAM nas leituras, nas decisões nem no treino do leitor: ele é CC BY-SA, e deixaria de haver leitura independente. Ele pode servir para medir o resultado por fora. O `leitor-v1` foi treinado com ele; o seguinte usa só o Leningrado, em domínio público.
+Nosso arranjo não usa o MAM, que é CC BY-SA, nas leituras, nas decisões nem no treino, para manter a transcrição em CC0. Quem montar outro arranjo pode fazer outra escolha, respeitando a licença do texto. Em nenhum arranjo se copia de uma edição para a leitura ou para a decisão: deixaria de ser leitura independente. O `leitor-v1` foi treinado com ele; o seguinte usa só o Leningrado, em domínio público.

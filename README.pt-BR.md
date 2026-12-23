@@ -4,6 +4,8 @@
 
 Transcrição aberta e auditável, em OSIS, em três camadas: consoantes, vogais e texto completo com acentos. O qere da margem vai em nota nas três. O raciocínio está em [METODO.md](METODO.md).
 
+O projeto quer oferecer duas coisas: um **método aberto** para chegar a um texto confiável, e um texto feito com ele. O método aceita qualquer leitor (pessoa, Claude, ChatGPT, Gemini, modelo local, programa próprio) e qualquer texto de controle ou de treino. O arranjo que usamos hoje é só uma escolha: veja [ARRANJOS.md](ARRANJOS.md).
+
 **Estado:** ferramenta pronta e três trechos curtos (39 linhas) em nível `provisorio`: Jr 1:3–7, Sf 2:5–9 e 1Rs 11:23–26. Cada um tem duas leituras, a de uma IA geral e a de um [modelo treinado em Alepo](piloto/leitor-2.md), e um revisor humano decidiu todos os pontos apontados ([detalhes](piloto/revisao-3.md)). Nada está em nível `revisto`, que pede um segundo revisor. Os dois exemplos de Dt 33 só demonstram o fluxo; uma das leituras deles é sintética.
 
 ## Quero só ajudar a revisar
@@ -32,7 +34,7 @@ python3 aleppo.py estado
 2. `python3 aleppo.py novo COLUNA`
 3. Preencha `leituras/COLUNA/A.txt` e `B.txt` com dois leitores diferentes, usando `prompts/leitura.md`. Depois, `A-margem.txt` e `B-margem.txt`, com `prompts/margem.md`.
 4. `python3 aleppo.py registrar COLUNA A nome-do-leitor versao` e o mesmo para `B`, `A-margem` e `B-margem`.
-   Em vez de um segundo leitor do texto, dá para usar o [modelo treinado](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1): no GitHub, rode a automação **segunda-leitura** com o nome da coluna; ou, no seu computador, `pip install -r leitor/requisitos.txt` e `python3 leitor/ler.py COLUNA`. Ele grava e sela `B.txt`. Não lê as margens.
+   Para usar uma IA por chave de API ou um programa, troque os passos 3 e 4 por `python3 aleppo.py ler COLUNA A gemini` (ou `claude`, `chatgpt`, `local`), ou rode a automação **ler** no GitHub. O [modelo treinado em Alepo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1) chama-se `kraken-alepo`, só faz a parte `B` e, no seu computador, pede `pip install -r leitor/requisitos.txt`. Detalhes em [ARRANJOS.md](ARRANJOS.md).
 5. `python3 aleppo.py gerar COLUNA`
 6. Revise em `revisao/COLUNA.html`, ponha o CSV em `decisoes/COLUNA/` e rode `gerar` de novo.
 
@@ -44,6 +46,7 @@ python3 aleppo.py estado
 |---|---|
 | `leituras/` | leituras brutas, seladas |
 | `decisoes/` | um CSV por revisor; `desempate.csv` para a terceira pessoa |
+| `leitores/`, `textos/`, `arranjos/` | fichas das ferramentas, dos textos e das combinações usadas |
 | `divergencias/`, `revisao/`, `saida/` | geradas; não edite |
 
 ## Licenças

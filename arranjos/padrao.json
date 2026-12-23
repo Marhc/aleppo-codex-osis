@@ -1,0 +1,9 @@
+{
+ "descricao": "Escolha atual deste projeto. É um exemplo de uso do método, não parte dele.",
+ "controle": "leningrado",
+ "triagem": {
+  "limite": 0.05,
+  "amostra": 0.1,
+  "semente": "alepo-2026-12-23"
+ }
+}

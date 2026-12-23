@@ -1,8 +1,8 @@
-id,tipo,camadas,linha,contexto,A,B,controle
-c4a7dc1de1,leitura,vogais,11,[קָ]מָ֛יו,קָ,קַ,קָ
-e5056a3c9d,variante?,vogais,13,יְ[ה]וָ֔ה,ה,ה,הֹ
-510a620299,leitura,consoantes,14,[חֹ]פֵ֤ף,חֹ,הֹ,חֹ
-3a5dac180e,variante?,consoantes,15,כְּתֵ[]פָ֖יו,,,י
-99b78226a5,leitura,acentos,16,מְבֹ[רֶ֥]כֶת,רֶ֥,רֶ֖,רֶ֥
-b5fc43cea9,variante?,vogais,17,יְ[ה]וָ֖ה,ה,ה,הֹ
-379111f101,duvida,vogais,18,[ו]מִתְּה֖וֹם,ו,וּ,וּ
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c4a7dc1de1,leitura,vogais,11,[קָ]מָ֛יו,קָ,קַ,קָ,"A e controle concordam, sinais",revisar
+e5056a3c9d,variante?,vogais,13,יְ[ה]וָ֔ה,ה,ה,הֹ,,revisar
+510a620299,leitura,consoantes,14,[חֹ]פֵ֤ף,חֹ,הֹ,חֹ,"A e controle concordam, letras",revisar
+3a5dac180e,variante?,consoantes,15,כְּתֵ[]פָ֖יו,,,י,,revisar
+99b78226a5,leitura,acentos,16,מְבֹ[רֶ֥]כֶת,רֶ֥,רֶ֖,רֶ֥,"A e controle concordam, sinais",revisar
+b5fc43cea9,variante?,vogais,17,יְ[ה]וָ֖ה,ה,ה,הֹ,,revisar
+379111f101,duvida,vogais,18,[ו]מִתְּה֖וֹם,ו,וּ,וּ,,revisar

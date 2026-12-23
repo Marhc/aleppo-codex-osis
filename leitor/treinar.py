@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Treina um leitor do Kraken para letras, vogais e acentos do Códice de Alepo.
 
-    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao Leningrado; grava leitor/treino.csv
+    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao texto de leitor/treino.json; grava leitor/treino.csv
     treinar.py treinar PASTA [opções]     treina a partir do BiblIA; opções extras vão para "ketos train"
     treinar.py medir PASTA MODELO         mede nas páginas de teste e nas linhas do piloto
 
@@ -45,8 +45,13 @@ def paginas(d, pasta):
     return [(n, arq(n)) for n in range(a, b + 1)]
 
 
+def nome_do_texto():
+    with open(os.path.join(AQUI, 'treino.json'), encoding='utf-8') as f:
+        return json.load(f)['texto']
+
+
 def texto(d):
-    return L.palavras(d['osis'].split())
+    return L.palavras(d['osis'].split(), nome_do_texto())
 
 
 def segmentacao(arquivo, ls, cima, baixo):
@@ -220,7 +225,7 @@ def medir(pasta, modelo, ler=None):
     for (livro, n), ls in sorted(treino(pasta).items()):
         if parte({'livro': livro, 'pagina': n}) != 'teste':
             continue
-        s = res.setdefault('páginas de teste, contra o Leningrado', novo())
+        s = res.setdefault('páginas de teste, contra o texto de treino', novo())
         for d, r in zip(ls, ler(os.path.join(pasta, f'{livro}-{n:02d}.jpg'), ls, CIMA, BAIXO)):
             comparar(r, d['texto'], s)
             if not tem_adonai(d['texto']):

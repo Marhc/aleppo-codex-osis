@@ -1,0 +1,9 @@
+{
+ "tipo": "api",
+ "protocolo": "openai",
+ "url": "http://localhost:11434/v1/chat/completions",
+ "chave": "",
+ "modelo": "",
+ "linhas_por_recorte": 3,
+ "extra": {}
+}

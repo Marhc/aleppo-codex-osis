@@ -8,7 +8,11 @@ Uso: python3 aleppo.py <comando> [argumentos]
                       PARTE é A, B, A-margem ou B-margem
   gerar [COLUNA]      refaz divergências, páginas de revisão e textos OSIS
   verificar [--entradas]   confere integridade; sem a opção, refaz as saídas byte a byte
-  controle            baixa todo o texto de controle, fixado por commit e SHA-256
+  ler COLUNA PARTE LEITOR   lê a foto com um leitor de leitores/ (API ou programa) e sela o resultado
+  triagem             mostra o que cada arranjo já provou e o que ainda pede revisão de todos os pontos
+  controle [TEXTO]    baixa e confere um texto de textos/ (padrão: o do arranjo padrao)
+  texto NOME FORMATO ENDERECO LIVRO...   registra outro texto (osis ou linhas), com o SHA-256 de cada livro;
+                      ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
@@ -22,8 +26,8 @@ P = lambda *a: os.path.join(RAIZ, *a)
 NS = '{http://www.bibletechnologies.net/2003/OSIS/namespace}'
 LACUNA = '□'
 sha256 = lambda b: hashlib.sha256(b).hexdigest()
-CAMPOS = ['id', 'tipo', 'camadas', 'linha', 'contexto', 'A', 'B', 'controle']
-NIVEL = ['rascunho', 'provisorio', 'revisto']
+CAMPOS = ['id', 'tipo', 'camadas', 'linha', 'contexto', 'A', 'B', 'controle', 'classe', 'triagem']
+NIVEL = ['rascunho', 'triado', 'provisorio', 'revisto']
 
 VOGAIS = {chr(x) for x in range(0x5B0, 0x5BC)} | set('\u05bc\u05c1\u05c2\u05c7')
 ACENTOS = {chr(x) for x in range(0x591, 0x5AF)} | set('\u05bd\u05be\u05c0\u05c3\u05c4\u05c5')   # inclui os pontos extraordinários
@@ -92,28 +96,96 @@ def gravar(caminho, texto):
         f.write(texto)
 
 
-# ---------- controle ----------
-def trava():
-    with open(P('controle.lock.json'), encoding='utf-8') as f:
+# ---------- arranjos e textos ----------
+def ficha(pasta, nome):
+    """Uma ficha de arranjos/, textos/ ou leitores/."""
+    p = P(pasta, nome + '.json')
+    if not re.fullmatch(r'[\w.-]+', nome) or not os.path.exists(p):
+        raise SystemExit(f'não existe {pasta}/{nome}.json')
+    with open(p, encoding='utf-8') as f:
         return json.load(f)
 
 
-def livro_controle(livro):
-    t = trava()
+def arranjo(col=None):
+    nome = (col or {}).get('arranjo') or 'padrao'
+    a = ficha('arranjos', nome)
+    t = a.get('triagem')
+    if t and not (0 < t['limite'] <= .2 and .05 <= t['amostra'] <= 1 and t['semente']):
+        raise SystemExit(f'arranjos/{nome}.json: a triagem pede limite até 0.2, amostra de pelo menos 0.05 e uma semente')
+    return a
+
+
+def trava(texto=None):
+    return ficha('textos', texto or arranjo()['controle'])
+
+
+def buscar(t, livro):
+    lugar = t['url'].format(commit=t.get('commit', ''), livro=livro)
+    if '://' in lugar:
+        with urllib.request.urlopen(lugar, timeout=60) as r:
+            return r.read()
+    with open(P(lugar), 'rb') as f:
+        return f.read()
+
+
+def livro_controle(livro, texto=None):
+    """Um livro de um texto registrado, conferido pelo SHA-256 e sempre em OSIS."""
+    texto = texto or arranjo()['controle']
+    t = trava(texto)
     if livro not in t['sha256']:
-        raise SystemExit(f'livro desconhecido: {livro}')
-    destino = P('.cache', livro + '.xml')
-    if not os.path.exists(destino):
-        with urllib.request.urlopen(t['url'].format(commit=t['commit'], livro=livro), timeout=60) as r:
-            dados = r.read()
-        os.makedirs(P('.cache'), exist_ok=True)
-        with open(destino, 'wb') as f:
-            f.write(dados)
-    with open(destino, 'rb') as f:
-        dados = f.read()
+        raise SystemExit(f'livro desconhecido em textos/{texto}.json: {livro}')
+    if '://' in t['url']:
+        destino = P('.cache', texto, livro)
+        if not os.path.exists(destino):
+            dados = buscar(t, livro)
+            os.makedirs(os.path.dirname(destino), exist_ok=True)
+            with open(destino, 'wb') as f:
+                f.write(dados)
+        with open(destino, 'rb') as f:
+            dados = f.read()
+    else:
+        dados = buscar(t, livro)
     if sha256(dados) != t['sha256'][livro]:
-        raise SystemExit(f'{livro}: SHA-256 do controle não confere; apague .cache e tente de novo')
-    return dados
+        raise SystemExit(f'{texto}/{livro}: SHA-256 não confere; se o texto vem da internet, apague .cache e tente de novo')
+    return linhas_em_osis(dados, livro) if t.get('formato') == 'linhas' else dados
+
+
+def linhas_em_osis(dados, livro):
+    """Formato simples: um versículo por linha, "Jer.1.5 texto". {ketiv|qere}; {|qere} lê-se sem estar escrito; {ketiv|} não se lê."""
+    def pedacos(t, tipo=''):
+        for x in re.split('([-\u05be|\u05c0:\u05c3]|\\s+)', t):
+            y = {'-': 'maqqef', '\u05be': 'maqqef', '|': 'paseq', '\u05c0': 'paseq', ':': 'sof-pasuq', '\u05c3': 'sof-pasuq'}.get(x)
+            if y:
+                yield f'<seg type="x-{y}">{x}</seg>'
+            elif x.strip():
+                yield f'<w{tipo}>{escape(x)}</w>'
+    out = []
+    for n, bruto in enumerate(dados.decode('utf-8-sig').splitlines(), 1):
+        if not bruto.strip() or bruto.startswith('#'):
+            continue
+        m = re.match(r'(\w+\.\d+\.\d+)\s+(.+)$', bruto.strip())
+        if not m or m[1].split('.')[0] != livro:
+            raise SystemExit(f'{livro}, linha {n}: esperado "{livro}.1.1 texto"')
+        x = ''
+        for i, p in enumerate(re.split(r'(\{[^{}|]*\|[^{}]*\})', m[2])):
+            if i % 2:
+                k, q = p[1:-1].split('|', 1)
+                x += ''.join(pedacos(k, ' type="x-ketiv"')) + '<note type="variant"><rdg type="x-qere">' + ''.join(pedacos(q)) + '</rdg></note>'
+            else:
+                x += ''.join(pedacos(p))
+        out.append(f'<verse osisID="{m[1]}">{x}</verse>')
+    return (f'<osis xmlns="{NS[1:-1]}">' + ''.join(out) + '</osis>').encode()
+
+
+def registrar_texto(nome, formato, endereco, *livros):
+    if formato not in ('osis', 'linhas') or '{livro}' not in endereco or not livros:
+        raise SystemExit('uso: texto NOME osis|linhas ENDERECO_COM_{livro} LIVRO...')
+    if os.path.exists(P('textos', nome + '.json')):
+        raise SystemExit(f'textos/{nome}.json já existe; um texto registrado não muda, use outro nome')
+    t = {'nome': nome, 'licenca': 'PREENCHER', 'formato': formato, 'url': endereco}
+    t['sha256'] = {l: sha256(buscar(t, l)) for l in livros}
+    gravar(P('textos', nome + '.json'), json.dumps(t, ensure_ascii=False, indent=1) + '\n')
+    print(f'criado textos/{nome}.json; preencha a licença e confira com "controle {nome}"')
 
 
 def letras(t):
@@ -128,7 +200,7 @@ def qere_do_controle(nota):
     return None
 
 
-def controle(inicio, fim, qeres=None):
+def controle(inicio, fim, qeres=None, texto=None):
     """[(osisID, sinais)] entre dois versículos do mesmo livro.
 
     Letras do ketiv. O controle digital não lhe dá vogais, mas nos códices elas estão ali e são as do qere:
@@ -136,7 +208,7 @@ def controle(inicio, fim, qeres=None):
     if inicio.split('.')[0] != fim.split('.')[0]:
         raise SystemExit('uma coluna com dois livros deve ser registrada em duas partes')
     out, dentro, n = [], False, 0          # n: letras já passadas
-    for v in ET.fromstring(livro_controle(inicio.split('.')[0])).iter(NS + 'verse'):
+    for v in ET.fromstring(livro_controle(inicio.split('.')[0], texto)).iter(NS + 'verse'):
         i = v.get('osisID')
         dentro = dentro or i == inicio
         if dentro:
@@ -296,7 +368,9 @@ def pares(ops):
 
 def preparar(col):
     A, B, qeres, corte = leitura(col['coluna'], 'A'), leitura(col['coluna'], 'B'), [], 0
-    versos = controle(col['inicio'], col['fim'], qeres)
+    versos = controle(col['inicio'], col['fim'], qeres, arranjo(col)['controle'])
+    if continua(col['coluna'], 'A'):
+        raise SystemExit(f'{col["coluna"]}: a leitura A precisa separar as palavras; registre o leitor de escrita contínua como B')
     C = [s for _, t in versos for s in t]
     dono = [i for i, t in versos for _ in t]
     let = lambda x: ''.join(s['c'] for s in x)
@@ -420,6 +494,91 @@ def csv_divergencias(div):
     return s.getvalue()
 
 
+# ---------- triagem ----------
+# Nenhum leitor ou controle merece confiança de antemão. Um tipo de ponto só deixa de ir inteiro para revisão depois que
+# revisores decidiram bastantes pontos desse tipo, com esses leitores e esse controle, e quase nunca contrariaram a regra.
+def selo(nome, leitor):
+    p = P('leituras', nome, leitor + '.json')
+    if not os.path.exists(p):
+        return {'leitor': '', 'instrucao': ''}
+    with open(p, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def identidade(col):
+    """Quem produziu a comparação. Mudou um leitor, a instrução ou o controle, recomeça a contagem."""
+    def quem(m):
+        return ' '.join([m['leitor'], m['instrucao']] + ([json.dumps(m['parametros'], sort_keys=True)] if m.get('parametros') else []))
+    c = arranjo(col)['controle']
+    return quem(selo(col['coluna'], 'A')), quem(selo(col['coluna'], 'B')), c + ' ' + sha256(json.dumps(trava(c)['sha256'], sort_keys=True).encode())[:12]
+
+
+def classificar(d, col):
+    """(classe, valor que a regra aceitaria), ou (None, None) se o ponto vai sempre para revisão."""
+    if d['camadas'] == 'qere' or d['tipo'] not in ('leitura', 'conferir'):
+        return None, None                                  # dúvidas, lacunas, qere e tudo em que Alepo parece diferir do controle
+    v = {k: [(s['c'], forma(s['s'])) for s in ler_sinais(d[k])] for k in ('A', 'B', 'controle')}
+    quem = 'todos' if d['tipo'] == 'conferir' else 'A' if v['A'] == v['controle'] else 'B' if v['B'] == v['controle'] else None
+    if not quem or quem != 'todos' and selo(col['coluna'], quem).get('treinado_com') == arranjo(col)['controle']:
+        return None, None                                  # quem aprendeu com o controle não é outra testemunha
+    onde = 'letras' if 'consoantes' in d['camadas'] else 'sinais'
+    return ('conferência' if quem == 'todos' else f'{quem} e controle concordam') + f', {onde}', d['B' if quem == 'B' else 'A'] or '∅'
+
+
+def evidencias():
+    """{(identidade, classe): [pontos decididos por pessoas, vezes em que contrariaram a regra]}"""
+    out = {}
+    for col in filter(pronta, colunas()):
+        dec = decisoes(col['coluna'])
+        if not dec:
+            continue
+        for d in divergencias(col):
+            cl, valor = classificar(d, col)
+            votos = dict(dec.get(d['id'], {}))
+            if not cl or not votos:
+                continue
+            votos = [votos['desempate']] if 'desempate' in votos else list(votos.values())
+            r = lambda t: [] if t == '∅' else [(s['c'], forma(s['s']), s['duvida']) for s in ler_sinais(t)]
+            e = out.setdefault((identidade(col), cl), [0, 0])
+            e[0] += 1
+            e[1] += any(r(x) != r(valor) for x in votos)
+    return out
+
+
+def triar(col, div, ev=None):
+    """Preenche 'classe', 'triagem' e o valor aceito em cada divergência."""
+    t = arranjo(col).get('triagem')
+    ev = evidencias() if ev is None and t else ev or {}
+    ident = identidade(col)
+    for d in div:
+        cl, valor = classificar(d, col)
+        n, falhas = ev.get((ident, cl), (0, 0))
+        solta = bool(t and cl and n and limite(falhas, n) <= t['limite'])
+        sorteio = int(sha256(f'{t["semente"]}|{d["id"]}'.encode())[:8], 16) / 2 ** 32 if t else 0
+        d.update(classe=cl or '', _valor=valor, triagem='' if d['tipo'] == 'lacuna' else 'revisar' if not solta else 'amostra' if sorteio < t['amostra'] else 'regra')
+    return div
+
+
+def triagem():
+    ev, total = evidencias(), {}
+    for col in filter(pronta, colunas()):
+        for d in triar(col, divergencias(col) + divergencias_qere(col)[1], ev):
+            if d['tipo'] != 'lacuna':
+                x = total.setdefault((identidade(col), (col.get('arranjo') or 'padrao')), {}).setdefault(d['classe'], [0, 0])
+                x[0] += 1
+                x[1] += d['triagem'] == 'regra'
+    for (ident, nome), cs in total.items():
+        t = arranjo({'arranjo': nome}).get('triagem')
+        print(f'arranjo {nome}\n  A: {ident[0]}\n  B: {ident[1]}\n  controle: {ident[2]}')
+        for cl, (n, aceitos) in sorted(cs.items()):
+            if not cl:
+                print(f'  sempre revisão: {n} ponto(s)')
+                continue
+            k, f = ev.get((ident, cl), (0, 0))
+            print(f'  {cl}: {n} ponto(s), {k} decidido(s), {f} contra a regra, limite de 95%: {limite(f, k) if k else 1:.1%}'
+                  + (f' (pede {t["limite"]:.1%})' if t else ' (triagem desligada)') + (f'; {aceitos} aceito(s) por regra' if aceitos else ''))
+
+
 # ---------- decisões ----------
 def decisoes(nome):
     """{id: {revisor: decisão}}; cada revisor tem seu próprio arquivo decisoes/COLUNA/REVISOR.csv."""
@@ -443,28 +602,30 @@ def votar(d, dec, ler, igual, velho, incerto):
     desempate = votos.pop('desempate', None)
     v = list(votos.values())
     if desempate is not None and len(v) >= 2:
-        return 2, desempate, None
+        return 3, desempate, None
     if len(v) >= 2 and all(igual(x, v[0]) for x in v):
-        return 2, v[0], None
+        return 3, v[0], None
     if len(v) >= 2:
         return 0, incerto(velho), 'revisores discordam: falta desempate.csv'
     if v:
-        return 1, v[0], 'falta o segundo revisor'
+        return 2, v[0], 'falta o segundo revisor'
+    if d.get('triagem') == 'regra':
+        return 1, ler(d['_valor'], d['id']), None
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
-def resolver(col):
+def resolver(col, ev=None):
     """Aplica as decisões. Devolve sinais finais, donos dos versículos, nível e pendências."""
     dados = preparar(col)
     A, B, C, dono, ab, ac, _ = dados
-    div, dec = divergencias(col, dados), decisoes(col['coluna'])
+    div, dec = triar(col, divergencias(col, dados), ev), decisoes(col['coluna'])
     notas, divq, lida = divergencias_qere(col, dados)
     notas = {ch: (n, q, False) for ch, (n, q) in notas.items()}
     orfas = set(dec) - {d['id'] for d in div + divq}
     if orfas:
         raise SystemExit(f'{col["coluna"]}: decisões sem divergência correspondente: {", ".join(sorted(orfas))}')
     igual = lambda x, y: [(s['c'], s['s'], s['duvida']) for s in x] == [(s['c'], s['s'], s['duvida']) for s in y]
-    final, pos, nivel, pend = [], 0, 2 if div or divq else 0, []
+    final, pos, nivel, pend = [], 0, 3 if div or divq else 0, []
     for d in divq:
         n, q, falta = votar(d, dec, valor_qere, lambda x, y: x == y, (d['A'], False), lambda x: (x[0], True))
         q, incerto = q if isinstance(q, tuple) else (q, '?' in q)
@@ -515,7 +676,7 @@ def resolver(col):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
-    return final, donos, NIVEL[nivel], pend
+    return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
 
 
 # ---------- OSIS ----------
@@ -533,7 +694,7 @@ def nota_osis(ketiv, q):
 
 
 def osis(col, camada, res=None):
-    final, donos, nivel, _ = res or resolver(col)
+    final, donos, nivel, _, regra = res or resolver(col)
     ver = {'consoantes': set(), 'vogais': VOGAIS, 'completo': VOGAIS | ACENTOS}[camada]
     livro, cap = donos[0].split('.')[0], None
     obra = 'AleppoImg'
@@ -542,7 +703,7 @@ def osis(col, camada, res=None):
          f'<osisText osisIDWork="{obra}" osisRefWork="Bible" xml:lang="he">',
          f'<header><work osisWork="{obra}">',
          f'<title>Códice de Alepo: {escape(col["coluna"])} ({camada})</title>',
-         f'<description>Nível: {nivel}. {escape(col["nota"])}</description>',
+         f'<description>Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + f'{escape(col["nota"])}</description>',
          f'<identifier type="OSIS">Bible.{obra}</identifier><refSystem>Bible</refSystem></work></header>',
          f'<div type="book" osisID="{livro}">']
     aberto, linha, texto, i = None, None, '', 0
@@ -617,11 +778,13 @@ def pagina(col, div, divq):
     return t.replace('__TITULO__', html.escape(col['coluna'])).replace('__DADOS__', json.dumps(dados, ensure_ascii=False).replace('</', '<\\/'))
 
 
-def saidas(col):
-    div, divq = divergencias(col), divergencias_qere(col)[1]
+def saidas(col, ev=None):
+    ev = evidencias() if ev is None else ev
+    div, divq = triar(col, divergencias(col), ev), triar(col, divergencias_qere(col)[1], ev)
+    dec = decisoes(col['coluna'])
     yield P('divergencias', col['coluna'] + '.csv'), csv_divergencias(div + divq)
-    yield P('revisao', col['coluna'] + '.html'), pagina(col, div, divq)
-    res = resolver(col)
+    yield P('revisao', col['coluna'] + '.html'), pagina(col, [d for d in div if d['triagem'] != 'regra' or d['id'] in dec], divq)
+    res = resolver(col, ev)
     for cam in ('consoantes', 'vogais', 'completo'):
         yield P('saida', cam, col['coluna'] + '.osis.xml'), osis(col, cam, res)
 
@@ -661,13 +824,13 @@ def entradas(col):
 
 
 def verificar(so_entradas=False):
-    erros = []
+    erros, ev = [], evidencias()
     for col in filter(pronta, colunas()):
         e = entradas(col)
         erros += e
         if e:
             continue
-        for caminho, novo in saidas(col):   # roda sempre: acusa decisões inválidas
+        for caminho, novo in saidas(col, ev):   # roda sempre: acusa decisões inválidas
             if so_entradas:
                 continue
             rel = os.path.relpath(caminho, RAIZ)
@@ -683,16 +846,20 @@ def verificar(so_entradas=False):
 
 
 def gerar(quais):
+    ev = evidencias()
+    iguais = {identidade(c) for c in quais if pronta(c)}       # uma decisão muda a triagem de todas as colunas do mesmo arranjo
+    quais = quais + [c for c in colunas() if c not in quais and pronta(c) and identidade(c) in iguais]
     for col in quais:
         if not pronta(col):
             print(f'{col["coluna"]}: faltam leituras'); continue
-        for caminho, texto in saidas(col):
+        for caminho, texto in saidas(col, ev):
             gravar(caminho, texto)
-        r = resolver(col)
+        r = resolver(col, ev)
         print(f'{col["coluna"]}: {r[2]}, {len(r[3])} pendência(s)')
 
 
 def estado():
+    ev = evidencias()
     for col in colunas():
         n = col['coluna']
         falta = [x for x in ('A.txt', 'B.txt') if not os.path.exists(P('leituras', n, x)) or not os.path.getsize(P('leituras', n, x))]
@@ -700,7 +867,7 @@ def estado():
         if falta: print(f'{n}: escreva {" e ".join(falta)} com prompts/leitura.md')
         elif sel: print(f'{n}: sele as leituras com "registrar"')
         else:
-            _, _, nivel, pend = resolver(col)
+            _, _, nivel, pend, _ = resolver(col, ev)
             if any(p[0] == 'margem' for p in pend):
                 print(f'{n}: escreva e sele A-margem.txt e B-margem.txt com prompts/margem.md')
             print(f'{n}: {nivel}' + (f'; {len(pend)} pendência(s): abra revisao/{n}.html' if pend else '; nada pendente'))
@@ -716,7 +883,7 @@ def novo(nome):
     print(f'criados em leituras/{nome}/: A.txt e B.txt (prompts/leitura.md), A-margem.txt e B-margem.txt (prompts/margem.md)')
 
 
-def registrar(nome, letra, leitor, versao):
+def registrar(nome, letra, leitor, versao, instrucao=None, **extra):
     col = next((c for c in colunas() if c['coluna'] == nome), None)
     if not col or letra not in ('A', 'B', 'A-margem', 'B-margem'):
         raise SystemExit('uso: registrar COLUNA A|B|A-margem|B-margem LEITOR VERSAO')
@@ -728,7 +895,7 @@ def registrar(nome, letra, leitor, versao):
         raise SystemExit('leitura já selada; não se altera')
     with open(P('leituras', nome, letra + '.txt'), 'rb') as f, open(P('prompts', guia), 'rb') as g:
         meta = {'leitor': leitor, 'versao': versao, 'data': datetime.date.today().isoformat(),
-                'instrucao': f'prompts/{guia} sha256:' + sha256(g.read()), 'imagem_hash': col['imagem_hash'], 'sha256_leitura': sha256(f.read())}
+                'instrucao': instrucao or f'prompts/{guia} sha256:' + sha256(g.read()), 'imagem_hash': col['imagem_hash'], 'sha256_leitura': sha256(f.read()), **extra}
     gravar(P('leituras', nome, letra + '.json'), json.dumps(meta, ensure_ascii=False, indent=1) + '\n')
     print('selada')
 
@@ -835,11 +1002,17 @@ def main(a):
     elif cmd == 'estado': estado()
     elif cmd == 'novo' and len(r) == 1: novo(*r)
     elif cmd == 'registrar' and len(r) == 4: registrar(*r)
-    elif cmd == 'controle':
-        total = 0
-        for l in sorted(trava()['sha256']):
-            ids = [v.get('osisID') for v in ET.fromstring(livro_controle(l)).iter(NS + 'verse')]
-            total += len(controle(ids[0], ids[-1]))
+    elif cmd == 'triagem': triagem()
+    elif cmd == 'texto' and len(r) >= 4: registrar_texto(*r)
+    elif cmd == 'ler' and len(r) == 3:
+        sys.path.insert(0, P('leitores'))
+        import executar
+        executar.main(*r)
+    elif cmd == 'controle' and len(r) <= 1:
+        total, texto = 0, r[0] if r else None
+        for l in sorted(trava(texto)['sha256']):
+            ids = [v.get('osisID') for v in ET.fromstring(livro_controle(l, texto)).iter(NS + 'verse')]
+            total += len(controle(ids[0], ids[-1], None, texto))
         print(f'controle completo, conferido e legível: {total} versículos')
     elif cmd == 'cego' and len(r) == 2: cego(*r)
     elif cmd == 'medir' and len(r) == 2: medir(*r)

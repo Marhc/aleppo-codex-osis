@@ -8,17 +8,20 @@ An open, auditable way to transcribe the Aleppo Codex from photographs, in OSIS 
 
 The tool's commands, the review page and the detailed method ([METODO.md](METODO.md)) are in Portuguese. This page translates what you need to take part.
 
+**The method does not depend on our tools.** The project aims at two things: an open method for reaching a reliable text, and a text made with it. Any reader works (a person, Claude, ChatGPT, Gemini, a local model, your own program), and so does any vocalized text, as control or for training. What we use today is one arrangement among many. See [Using other tools](#using-other-tools).
+
 ## How it works
 
 1. **Two independent readings** of each column, by people or AI, sign by sign. Raw readings are sealed with a hash and never edited.
 2. **Two separate readings of the margin,** looking only for qere notes.
-3. **Automatic comparison** of the two readings with each other and with the Leningrad Codex (OSHB/WLC). Leningrad only raises suspicions; it never corrects or fills in anything.
+3. **Automatic comparison** of the two readings with each other and with a control text (today, the Leningrad Codex, OSHB/WLC). The control only raises suspicions; it never corrects or fills in anything.
 4. **Human review** of every disagreement, on a page that shows the line and the options without saying where each came from.
 5. **Every file states its level,** set by its weakest point:
 
 | Level | Meaning |
 |---|---|
 | `rascunho` (draft) | some item has no reviewer, the reviewers disagree, or the margin has not been read |
+| `triado` (triaged) | like `provisorio`, except that some items were accepted by a rule this arrangement has already proved |
 | `provisorio` (provisional) | at least one human reviewer decided every item |
 | `revisto` (reviewed) | two independent reviewers agree on every item, or a third person settled it |
 
@@ -63,11 +66,25 @@ python3 aleppo.py estado      # show the status and next step of each column
 2. `python3 aleppo.py novo COLUMN` creates the files.
 3. Fill in `leituras/COLUMN/A.txt` and `B.txt` with two different readers, following `prompts/leitura.md`. Then `A-margem.txt` and `B-margem.txt`, following `prompts/margem.md`.
 4. `python3 aleppo.py registrar COLUMN A reader-name version` seals reading A. Repeat for `B`, `A-margem` and `B-margem`.
-   Instead of a second reader for the text, you can use the [trained model](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1): on GitHub, run the **segunda-leitura** workflow with the column name; or, on your computer, `pip install -r leitor/requisitos.txt` and `python3 leitor/ler.py COLUMN`. It writes and seals `B.txt`. It does not read the margins.
+   To use an AI service or a program, replace steps 3 and 4 with `python3 aleppo.py ler COLUMN A gemini`, or run the **ler** workflow on GitHub. See [Using other tools](#using-other-tools).
 5. `python3 aleppo.py gerar COLUMN` builds the comparison, the review page and the OSIS files.
 6. Review `revisao/COLUMN.html`, put the CSV in `decisoes/COLUMN/` and run `gerar` again.
 
 On GitHub, `gerar` runs by itself when readings or decisions reach the main branch.
+
+## Using other tools
+
+| Piece | File | How |
+|---|---|---|
+| Reader | `leitores/NAME.json` | An API (`claude`, `chatgpt`, `gemini`, `local`, or any service that speaks the OpenAI or Anthropic protocol) or any program that writes one numbered line per manuscript line |
+| Control or training text | `textos/NAME.json` | `python3 aleppo.py texto NAME linhas "path/{livro}.txt" Jer Zeph`, one verse per line (`Jer.1.5 text`, with `{ketiv\|qere}`), or OSIS |
+| Arrangement | `arranjos/NAME.json` | Which control to use, and the triage settings; chosen per column in `colunas.csv` |
+
+For an API, set `modelo` in the reader's file and put the key in the environment variable named there, never in a file. Both protocols were tested against a simulated service, not yet against the real ones. Image crops are sent to the service, so check its terms.
+
+The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1) is the reader `kraken-alepo`. It makes only reading `B`, and not the margins.
+
+**Triage has to be earned.** At first every item goes to human review. A kind of item is spared only after reviewers have decided enough of them, with the same readers and control, to put the 95% upper limit for "the reviewer overruled the rule" below 5%. With no overruling, that takes 59 decisions. Even then a random 10% still goes to review, and changing a reader or the control resets the count. Places where both readers agree against the control always go to review. `python3 aleppo.py triagem` shows where each arrangement stands. Details, in Portuguese: [ARRANJOS.md](ARRANJOS.md).
 
 ## Folders
 
@@ -75,7 +92,8 @@ On GitHub, `gerar` runs by itself when readings or decisions reach the main bran
 |---|---|
 | `leituras/` | raw readings, sealed |
 | `decisoes/` | one CSV per reviewer; `desempate.csv` is for the third person |
-| `leitor/` | the automatic reader: training, measurement and use |
+| `leitor/` | the reader trained on Aleppo: training, measurement and use |
+| `leitores/`, `textos/`, `arranjos/` | description of each reader, text and arrangement |
 | `divergencias/`, `revisao/`, `saida/` | generated (disagreements, review pages, OSIS); do not edit |
 
 ## Out of scope for now

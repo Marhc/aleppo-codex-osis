@@ -61,7 +61,7 @@ class Testes(Base):
         self.decide('ana')
         self.assertEqual(aleppo.resolver(self.col)[2], 'provisorio')
         self.decide('bia')
-        _, _, n, p = aleppo.resolver(self.col)
+        _, _, n, p, _ = aleppo.resolver(self.col)
         self.assertEqual((n, p), ('revisto', []))
         self.assertNotIn('x-duvidosa">כ', aleppo.osis(self.col, 'completo'))
 

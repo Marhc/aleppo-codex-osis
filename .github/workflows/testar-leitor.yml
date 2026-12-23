@@ -20,3 +20,14 @@ jobs:
           pip install --quiet kraken==7.3
       - run: python leitor/testar.py trabalho
       - run: cat trabalho/resultado.md >> "$GITHUB_STEP_SUMMARY"
+      # o leitor treinado tem de refazer a leitura que está selada (enquanto o modelo for o mesmo)
+      - run: |
+          python - <<'PY'
+          import json, subprocess, sys
+          m, s = json.load(open('leitor/modelo.json')), json.load(open('leituras/piloto-sofonias/B.json'))
+          if s['versao'] != m['versao']:
+              sys.exit(print('selada com outra versão do modelo; nada a comparar'))
+          subprocess.run([sys.executable, 'leitor/ler.py', 'piloto-sofonias', 'trabalho', 'trabalho/b.txt'], check=True)
+          igual = open('trabalho/b.txt', encoding='utf-8').read() == open('leituras/piloto-sofonias/B.txt', encoding='utf-8').read()
+          sys.exit(0 if igual else 'a leitura refeita difere da selada')
+          PY

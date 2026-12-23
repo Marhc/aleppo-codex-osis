@@ -1,19 +1,19 @@
-id,tipo,camadas,linha,contexto,A,B,controle
-224e67e504,conferir,,4,[הֲ]דַדְעֶ֥זֶר,הֲ,הֲ,הֲ
-609f34f503,variante?,acentos,4,[מֶ]לֶךְ־,מֶ,מֶ,מֶֽ
-3596061ba9,conferir,,5,[אֲ]דֹנָֽיו,אֲ,אֲ,אֲ
-b8761e4656,variante?,acentos,5,אֲדֹנָֽי[ו],ו,ו,ו׃
-aa5702338f,conferir,,5,[אֲ]נָשִׁ֔ים,אֲ,אֲ,אֲ
-ab93b3c8c8,leitura,acentos,6,וַיְ[הִ֣]י,הִ֣,הִ֤,הִ֣
-ab4520d189,conferir,,6,בַּ[הֲ]רֹ֥ג,הֲ,הֲ,הֲ
-2d6c92f8d4,duvida,vogais,6,בַּהֲ[רֹ֥]ג,רֹ֥,ר֥,רֹ֥
-04a4e02e62,leitura,consoantes,6,בַּהֲרֹ֥[]ג,,ו,
-4a7897b40d,leitura,acentos,6,דָּ[וִ֖]ד,וִ֖,וִ,וִ֖
-f8820e1130,duvida,,6,[אֹ]תָ֑ם,אֹ,אֹ,אֹ
-76a925317e,leitura,consoantes,6,אֹתָ֑[ם],ם,ה,ם
-9b86b26755,leitura,acentos,7,דַ[מֶּ֙]שֶׂק֙,מֶּ֙,מֶּ,מֶּ֨
-e7bc046a4b,leitura,acentos,9,יְ[מֵ֥]י,מֵ֥,מֵ֣,מֵ֣
-58b89c6967,conferir,,10,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ
-233afc2973,conferir,,10,[הֲ]דָ֑ד,הֲ,הֲ,הֲ
-b72afe92d1,leitura,vogais acentos,10,הֲ[דָ֑]ד,דָ֑,דַ,דָ֑
-0c6fd85cd9,conferir,,11,[אֲ]רָֽם׃,אֲ,אֲ,אֲ
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+224e67e504,conferir,,4,[הֲ]דַדְעֶ֥זֶר,הֲ,הֲ,הֲ,"conferência, sinais",revisar
+609f34f503,variante?,acentos,4,[מֶ]לֶךְ־,מֶ,מֶ,מֶֽ,,revisar
+3596061ba9,conferir,,5,[אֲ]דֹנָֽיו,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+b8761e4656,variante?,acentos,5,אֲדֹנָֽי[ו],ו,ו,ו׃,,revisar
+aa5702338f,conferir,,5,[אֲ]נָשִׁ֔ים,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+ab93b3c8c8,leitura,acentos,6,וַיְ[הִ֣]י,הִ֣,הִ֤,הִ֣,"A e controle concordam, sinais",revisar
+ab4520d189,conferir,,6,בַּ[הֲ]רֹ֥ג,הֲ,הֲ,הֲ,"conferência, sinais",revisar
+2d6c92f8d4,duvida,vogais,6,בַּהֲ[רֹ֥]ג,רֹ֥,ר֥,רֹ֥,,revisar
+04a4e02e62,leitura,consoantes,6,בַּהֲרֹ֥[]ג,,ו,,"A e controle concordam, letras",revisar
+4a7897b40d,leitura,acentos,6,דָּ[וִ֖]ד,וִ֖,וִ,וִ֖,"A e controle concordam, sinais",revisar
+f8820e1130,duvida,,6,[אֹ]תָ֑ם,אֹ,אֹ,אֹ,,revisar
+76a925317e,leitura,consoantes,6,אֹתָ֑[ם],ם,ה,ם,"A e controle concordam, letras",revisar
+9b86b26755,leitura,acentos,7,דַ[מֶּ֙]שֶׂק֙,מֶּ֙,מֶּ,מֶּ֨,"A e controle concordam, sinais",revisar
+e7bc046a4b,leitura,acentos,9,יְ[מֵ֥]י,מֵ֥,מֵ֣,מֵ֣,"B e controle concordam, sinais",revisar
+58b89c6967,conferir,,10,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+233afc2973,conferir,,10,[הֲ]דָ֑ד,הֲ,הֲ,הֲ,"conferência, sinais",revisar
+b72afe92d1,leitura,vogais acentos,10,הֲ[דָ֑]ד,דָ֑,דַ,דָ֑,"A e controle concordam, sinais",revisar
+0c6fd85cd9,conferir,,11,[אֲ]רָֽם׃,אֲ,אֲ,אֲ,"conferência, sinais",revisar

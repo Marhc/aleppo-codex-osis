@@ -1,24 +1,19 @@
 #!/usr/bin/env python3
-"""Faz a segunda leitura (B) de uma coluna com o leitor treinado em Alepo.
+"""Lê as linhas de uma coluna com o leitor treinado em Alepo.
 
-    ler.py COLUNA [PASTA]
+    ler.py COLUNA PASTA SAIDA
 
-Baixa o modelo e a foto para PASTA (padrão: trabalho), lê as linhas registradas em colunas.csv, grava e sela
-leituras/COLUNA/B.txt. Não lê a margem: B-margem.txt precisa de outro leitor.
+Normalmente é chamado por "aleppo.py ler COLUNA B kraken-alepo", que também sela a leitura. Não lê a margem.
 Instalação: pip install -r leitor/requisitos.txt
 """
-import datetime, json, os, re, sys, urllib.parse
+import json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-sys.path[:0] = [os.path.dirname(AQUI), AQUI]
+sys.path[:0] = [os.path.dirname(AQUI), AQUI, os.path.join(os.path.dirname(AQUI), 'leitores')]
 import aleppo as A
+import executar
 import testar as T
 import treinar as R
-
-
-def endereco(url):
-    m = re.search(r'/wiki/File:(.+)$', url)
-    return 'https://commons.wikimedia.org/wiki/Special:Redirect/file/' + urllib.parse.quote(urllib.parse.unquote(m[1])) if m else url
 
 
 def escolher(achadas, col):
@@ -37,35 +32,24 @@ def escolher(achadas, col):
     return out
 
 
-def main(nome, pasta='trabalho'):
+def main(nome, pasta, saida):
     import cv2
     import pagina
-    col = next((c for c in A.colunas() if c['coluna'] == nome), None)
-    if not col:
-        raise SystemExit('registre a coluna em colunas.csv primeiro')
-    if os.path.exists(A.P('leituras', nome, 'B.json')):
-        raise SystemExit('a leitura B já está selada; não se altera')
+    col = next(c for c in A.colunas() if c['coluna'] == nome)
     os.makedirs(pasta, exist_ok=True)
     with open(os.path.join(AQUI, 'modelo.json'), encoding='utf-8') as f:
         m = json.load(f)
-    modelo = T.baixar(m['url'], os.path.join(pasta, m['arquivo']), 'sha256', m['sha256'])
-    alg, h = col['imagem_hash'].split(':')
-    foto = T.baixar(endereco(col['imagem_url']), os.path.join(pasta, nome + '.jpg'), alg, h)
+    modelo = T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
+    foto = executar.baixar_foto(col, pasta)
     ls = escolher(pagina.segmentar(cv2.imread(foto)), col)
     lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO)
     # letras e sinais só; a ordem dos sinais segue a da ferramenta
     texto = ''.join(f"{q['linha']} " + ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) + '\n' for q, t in zip(ls, lidas))
-    arq = A.P('leituras', nome, 'B.txt')
-    A.gravar(arq, texto)
-    with open(arq, 'rb') as f:
-        meta = {'leitor': 'kraken-alepo', 'versao': m['versao'], 'data': datetime.date.today().isoformat(),
-                'instrucao': 'leitor/modelo.json sha256:' + m['sha256'], 'imagem_hash': col['imagem_hash'],
-                'sha256_leitura': A.sha256(f.read()), 'escrita_continua': True}
-    A.gravar(A.P('leituras', nome, 'B.json'), json.dumps(meta, ensure_ascii=False, indent=1) + '\n')
-    print(texto + 'selada')
+    A.gravar(saida, texto)
+    print(texto)
 
 
 if __name__ == '__main__':
-    if not 2 <= len(sys.argv) <= 3:
+    if len(sys.argv) != 4:
         raise SystemExit(__doc__)
     main(*sys.argv[1:])

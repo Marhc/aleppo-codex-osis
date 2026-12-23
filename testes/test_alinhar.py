@@ -35,7 +35,7 @@ class Alinhar(unittest.TestCase):
         self.assertLess(erradas, .02 * len(lidas))
 
     def test_ketiv_sem_sinais_fica_fora_do_treino(self):
-        P = [(''.join(g[0] for g in w[1]), w[2]) for w in L.palavras(['Jer']) if w[0] == 'Jer.1.5']
+        P = [(''.join(g[0] for g in w[1]), w[2]) for w in L.palavras(['Jer'], 'leningrado') if w[0] == 'Jer.1.5']
         self.assertEqual(P[:3], [('בטרם', True), ('אצורך', False), ('בבטן', True)])
 
 

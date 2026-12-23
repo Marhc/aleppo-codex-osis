@@ -1,4 +1,4 @@
-"""Associa cada linha lida (só consoantes, com erros) ao texto do controle (Códice de Leningrado, domínio público). Só biblioteca padrão."""
+"""Associa cada linha lida (só consoantes, com erros) ao texto de treino escolhido em leitor/treino.json. Só biblioteca padrão."""
 import collections, os, sys
 import xml.etree.ElementTree as ET
 
@@ -8,13 +8,13 @@ import aleppo as A
 FINAIS = str.maketrans('ךםןףץ', 'כמנפצ')
 
 
-def palavras(livros):
-    """[(osisID, [grupos], serve para treino?)] do Leningrado digital, com os cortes de palavra e sem maqqef, paseq e sof pasuq.
+def palavras(livros, texto):
+    """[(osisID, [grupos], serve para treino?)] de um texto de textos/, com os cortes de palavra e sem maqqef, paseq e sof pasuq.
 
-    O ketiv entra só para achar o lugar da linha: o controle não lhe dá vogais, e a linha fica fora do treino."""
+    O ketiv entra só para achar o lugar da linha: as edições digitais não lhe dão vogais, e a linha fica fora do treino."""
     out = []
     for livro in livros:
-        for v in ET.fromstring(A.livro_controle(livro)).iter(A.NS + 'verse'):
+        for v in ET.fromstring(A.livro_controle(livro, texto)).iter(A.NS + 'verse'):
             for e in v:
                 if e.tag == A.NS + 'w':
                     g = [A.grupo(dict(s, s={A.FORMA.get(y, y) for y in s['s']})) for s in A.ler_sinais(''.join(e.itertext()).replace('/', ''))]

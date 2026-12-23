@@ -1,21 +1,21 @@
-id,tipo,camadas,linha,contexto,A,B,controle
-5fab493bb4,conferir,,2,וְהַ[אֲ]בַדְתִּ֖יךְ,אֲ,אֲ,אֲ
-4de2655beb,variante?,acentos,2,יוֹשֵֽׁ[ב],ב,ב,ב׃
-ab6a9122c1,leitura,acentos,3,[וְֽ]הָיְתָ֞ה,וְֽ,וְ,וְֽ
-26f7017070,leitura,consoantes,3,נְ[וֹ֛]ת,וֹ֛,יֹ֛,וֺ֛
-729af07543,conferir,,6,[עֲ]לֵיהֶ֣ם,עֲ,עֲ,עֲ
-2b4c9f32c6,leitura,vogais,8,יִפְ[קְ]דֵ֛ם,קְ,קֻ,קְ
-3f8b3f8eae,leitura,vogais,8,יְ[ה]וָ֥ה,ה,הֹ,ה
-8c6d61ae1c,conferir,,8,[אֱ]לֹהֵיהֶ֖ם,אֱ,אֱ,אֱ
-b502f2ef83,leitura,vogais,9,שְׁבִ[ו]תָֽם׃,ו,וֹ,ו
-02228d2779,conferir,,9,שָׁמַ֙[עְ]תִּי֙,עְ,עְ,עְ
-6aa227c948,variante?,vogais,10,וְגִ[דֻּ]פֵ֖י,דֻּ,דֻּ,דּ
-7a12c1becd,variante?,consoantes,10,וְגִדֻּ[]פֵ֖י,,,וּ
-ef4b630958,conferir,,11,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ
-2d62d6b4c8,variante?,acentos,12,גְּבוּלָֽ[ם],ם,ם,ם׃
-a3de0975ed,leitura,acentos,13,[אָ֡]נִי,אָ֡,אָ,אָ֡
-7df430717c,leitura,acentos,13,אָ֡[נִ]י,נִ,נִ֠,נִ
-1fc12d329a,leitura,vogais,13,יְ[ה]וָ֨ה,ה,הֹ,ה
-4ee73096b9,conferir,,14,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ
-c8597c8879,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ
-a7d1f4cf67,leitura,qere,9,שְׁבִותָֽם׃,שביתם,sem nota,שביתם
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+5fab493bb4,conferir,,2,וְהַ[אֲ]בַדְתִּ֖יךְ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+4de2655beb,variante?,acentos,2,יוֹשֵֽׁ[ב],ב,ב,ב׃,,revisar
+ab6a9122c1,leitura,acentos,3,[וְֽ]הָיְתָ֞ה,וְֽ,וְ,וְֽ,"A e controle concordam, sinais",revisar
+26f7017070,leitura,consoantes,3,נְ[וֹ֛]ת,וֹ֛,יֹ֛,וֺ֛,"A e controle concordam, letras",revisar
+729af07543,conferir,,6,[עֲ]לֵיהֶ֣ם,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+2b4c9f32c6,leitura,vogais,8,יִפְ[קְ]דֵ֛ם,קְ,קֻ,קְ,"A e controle concordam, sinais",revisar
+3f8b3f8eae,leitura,vogais,8,יְ[ה]וָ֥ה,ה,הֹ,ה,"A e controle concordam, sinais",revisar
+8c6d61ae1c,conferir,,8,[אֱ]לֹהֵיהֶ֖ם,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+b502f2ef83,leitura,vogais,9,שְׁבִ[ו]תָֽם׃,ו,וֹ,ו,"A e controle concordam, sinais",revisar
+02228d2779,conferir,,9,שָׁמַ֙[עְ]תִּי֙,עְ,עְ,עְ,"conferência, sinais",revisar
+6aa227c948,variante?,vogais,10,וְגִ[דֻּ]פֵ֖י,דֻּ,דֻּ,דּ,,revisar
+7a12c1becd,variante?,consoantes,10,וְגִדֻּ[]פֵ֖י,,,וּ,,revisar
+ef4b630958,conferir,,11,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+2d62d6b4c8,variante?,acentos,12,גְּבוּלָֽ[ם],ם,ם,ם׃,,revisar
+a3de0975ed,leitura,acentos,13,[אָ֡]נִי,אָ֡,אָ,אָ֡,"A e controle concordam, sinais",revisar
+7df430717c,leitura,acentos,13,אָ֡[נִ]י,נִ,נִ֠,נִ,"A e controle concordam, sinais",revisar
+1fc12d329a,leitura,vogais,13,יְ[ה]וָ֨ה,ה,הֹ,ה,"A e controle concordam, sinais",revisar
+4ee73096b9,conferir,,14,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+c8597c8879,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ,,revisar
+a7d1f4cf67,leitura,qere,9,שְׁבִותָֽם׃,שביתם,sem nota,שביתם,,revisar

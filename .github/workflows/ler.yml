@@ -1,0 +1,50 @@
+# Lê colunas com um leitor de leitores/ e grava leituras/COLUNA/. Quem contribui não precisa instalar nada.
+# Para os leitores de API, cadastre a chave em Settings > Secrets and variables > Actions, com o nome que está na ficha.
+name: ler
+on:
+  workflow_dispatch:
+    inputs:
+      coluna:
+        description: nome da coluna em colunas.csv (ou vários, separados por espaço)
+        required: true
+      parte:
+        description: que leitura fazer
+        type: choice
+        options: [B, A, A-margem, B-margem]
+        default: B
+      leitor:
+        description: nome da ficha em leitores/
+        required: true
+        default: kraken-alepo
+permissions:
+  contents: write
+jobs:
+  ler:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      COLUNAS: ${{ inputs.coluna }}
+      PARTE: ${{ inputs.parte }}
+      LEITOR: ${{ inputs.leitor }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          if [ "$LEITOR" = kraken-alepo ]; then
+            pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+            pip install --quiet -r leitor/requisitos.txt
+          fi
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: for c in $COLUNAS; do python aleppo.py ler "$c" "$PARTE" "$LEITOR"; done
+      - run: python aleppo.py gerar
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leituras divergencias revisao saida
+          git diff --cached --quiet || (git commit -m "Leitura automática" && git push)

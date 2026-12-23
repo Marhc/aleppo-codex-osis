@@ -1,5 +1,5 @@
-id,tipo,camadas,linha,contexto,A,B,controle
-b77f883343,duvida,,13,הַ[צְּ]רֵדָ֗ה,צְּ,צְּ,צְּ
-0c84c4405c,duvida,consoantes,13,הַצְּ[רֵ]דָ֗ה,רֵ,וּ,רֵ
-e3f8f899a4,duvida,vogais,13,[אִ]שָּׁ֣ה,אִ,אַ,אִ
-6509ad33fd,leitura,vogais,14,לִ[שְׁ]לֹמֹ֑ה,שְׁ,שְׂ,שְׁ
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+b77f883343,duvida,,13,הַ[צְּ]רֵדָ֗ה,צְּ,צְּ,צְּ,,revisar
+0c84c4405c,duvida,consoantes,13,הַצְּ[רֵ]דָ֗ה,רֵ,וּ,רֵ,,revisar
+e3f8f899a4,duvida,vogais,13,[אִ]שָּׁ֣ה,אִ,אַ,אִ,,revisar
+6509ad33fd,leitura,vogais,14,לִ[שְׁ]לֹמֹ֑ה,שְׁ,שְׂ,שְׁ,"A e controle concordam, sinais",revisar

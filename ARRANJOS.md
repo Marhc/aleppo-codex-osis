@@ -1,0 +1,75 @@
+# Usar outros leitores, textos e serviços
+
+O projeto tem dois objetivos: um **método aberto** para obter um texto confiável, e um texto feito com ele. O método não depende de nenhum modelo, texto ou empresa. O que usamos hoje é só um arranjo possível.
+
+| Peça | O que o método exige | O que usamos hoje |
+|---|---|---|
+| Leitura A | qualquer leitor que separe as palavras: pessoa, IA ou programa | Claude |
+| Leitura B | outro leitor, independente do primeiro | Kraken treinado em Alepo |
+| Controle | qualquer texto vocalizado com os mesmos versículos | Leningrado (OSHB/WLC) |
+| Texto de treino do leitor | qualquer texto vocalizado, se houver treino | `leitor/treino.json` |
+| Decisão | pessoas que leiam hebraico com vogais e acentos | um revisor |
+
+Um arranjo melhor ou pior muda o **trabalho** e a **taxa de erro**, que são medidos. Não muda as regras: leituras seladas, controle que só aponta suspeitas, decisão humana e nível declarado.
+
+## Leitores: `leitores/NOME.json`
+
+`python3 aleppo.py ler COLUNA PARTE LEITOR` baixa a foto, faz a leitura e a sela. PARTE é `A`, `B`, `A-margem` ou `B-margem`. Requer `pip install pillow`.
+
+**Serviço com chave de API.** Há fichas para `claude`, `chatgpt`, `gemini` e `local` (Ollama e parecidos, sem internet).
+
+1. Preencha `modelo` na ficha com o nome que o serviço usa. O modelo precisa aceitar imagens.
+2. Defina a chave na variável de ambiente indicada em `chave`, por exemplo `export GEMINI_API_KEY=...`. **Nunca a escreva em arquivo.** No GitHub, cadastre-a em *Settings > Secrets and variables > Actions* e rode a automação **ler**.
+3. `python3 aleppo.py ler COLUNA A gemini`
+
+Outro serviço: copie uma ficha e mude `url`, `chave` e `modelo`. `protocolo` é `openai` (chat completions, que muitos serviços aceitam) ou `anthropic`. O que estiver em `extra` vai junto no pedido, por exemplo `{"temperature": 0}`.
+
+O recorte da foto é enviado ao serviço. Confira os termos dele, o preço e os direitos da imagem. Os dois protocolos foram testados com um serviço simulado; falta testá-los com os serviços reais.
+
+**Programa local.** Com `"tipo": "programa"`, `comando` pode ser qualquer programa que escreva em `{saida}` uma linha `NÚMERO TEXTO` por linha do manuscrito. Ele pode receber `{foto}` ou `{recortes}` (pasta com um recorte por linha). Se não separa palavras, declare `"escrita_continua": true`; nesse caso só serve como B.
+
+**Pessoa, ou conversa num site.** Siga `prompts/leitura.md`, escreva o arquivo em `leituras/COLUNA/` e sele com `registrar`.
+
+## Textos: `textos/NOME.json`
+
+Servem de controle, de texto de treino ou dos dois.
+
+```
+python3 aleppo.py texto meu-texto linhas "meus-textos/{livro}.txt" Jer Zeph
+python3 aleppo.py controle meu-texto
+```
+
+O endereço pode ser uma URL. Cada livro fica fixado pelo SHA-256. Formatos:
+
+- `osis`: como o do OSHB.
+- `linhas`: um versículo por linha, `Jer.1.5 texto`, com `{ketiv|qere}` onde houver. `{|qere}` lê-se sem estar escrito; `{ketiv|}` está escrito e não se lê.
+
+Preencha a licença. Ela pode alcançar o que você publicar: trechos do controle aparecem em `divergencias/` e `revisao/`, e um modelo treinado pode herdar a licença do texto de treino.
+
+**Treinar com outro texto:** mude `texto` em `leitor/treino.json` e rode as automações `preparar-treino` e `treinar-leitor`. Em `leitor/modelo.json`, diga em `treinado_com` qual foi o texto.
+
+## Arranjos: `arranjos/NOME.json`
+
+Dizem qual é o controle e como funciona a triagem. A coluna `arranjo` de `colunas.csv` escolhe um. Para comparar dois arranjos na mesma passagem, registre-a duas vezes, com nomes diferentes.
+
+## Triagem: cada arranjo prova a sua
+
+Rever todos os pontos é seguro e caro. A triagem permite rever só uma parte, mas **nenhum leitor é tido como confiável de antemão**.
+
+1. No começo, **todos** os pontos vão para revisão.
+2. As decisões dos revisores são contadas por tipo de ponto e por arranjo. Os tipos que podem ser poupados são dois: um leitor e o controle concordam contra o outro leitor; ou os três concordam, e o ponto era só de conferência.
+3. Se o limite superior de 95% para "o revisor contrariou a regra" ficar abaixo de `limite` (5% no arranjo padrão), a regra passa a valer para aquele tipo. Sem nenhuma contradição, isso pede 59 decisões.
+4. Mesmo então, uma **amostra sorteada** (10%) continua indo para revisão. Se as contradições aparecem, o tipo volta a ser revisto inteiro, também nas colunas já feitas.
+5. Vão **sempre** para revisão: os pontos em que os dois leitores concordam contra o controle (as leituras próprias do manuscrito), os três diferentes, as dúvidas e todo qere. E também aqueles em que o único apoio do controle é um leitor treinado com o próprio controle, porque os dois não são testemunhas separadas.
+
+Trocar um leitor, o modelo, a instrução ou o controle **zera a contagem**: a prova de um arranjo não vale para outro. Uma coluna com pontos aceitos por regra fica no nível `triado`, abaixo de `provisorio`, e o OSIS diz quantos são.
+
+`python3 aleppo.py triagem` mostra a situação. Sem a chave `triagem`, tudo vai sempre para revisão.
+
+**O que a triagem não garante.** Ela mede a concordância com os revisores, que também erram, e não vê o erro que os dois leitores e o controle repitam juntos. Isso só a medição do passo 5 do [método](METODO.md) mostra. Os números 5% e 10% são escolha deste projeto, não padrão estabelecido.
+
+## O que ainda é fixo
+
+- Duas leituras e um controle por coluna, nem mais nem menos.
+- Vocalização tiberiense.
+- O treino automático supõe páginas de três colunas como as de Alepo e usa o Kraken.

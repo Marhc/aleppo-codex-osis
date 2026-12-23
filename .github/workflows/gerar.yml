@@ -3,7 +3,7 @@ name: gerar
 on:
   push:
     branches: [main]
-    paths: ['leituras/**', 'decisoes/**', 'colunas.csv', 'aleppo.py', 'revisao.modelo.html']
+    paths: ['leituras/**', 'decisoes/**', 'arranjos/**', 'textos/**', 'colunas.csv', 'aleppo.py', 'revisao.modelo.html']
   workflow_dispatch:
 permissions:
   contents: write
