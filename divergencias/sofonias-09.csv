@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d66cc3f3c6,leitura,consoantes,4,רָ[נִּ]י֙,נִּ,עִּ,נִּ,"A e controle concordam, letras",revisar
+309eaeb4af,leitura,consoantes,4,[צִ]יּ֔וֹן,צִ,אִ,צִ,"A e controle concordam, letras",revisar
+c5dae9b567,leitura,acentos,4,צִ[יּ֔]וֹן,יּ֔,יּ,יּ֔,"A e controle concordam, sinais",revisar
+da7be6bbc1,leitura,consoantes,4,[]יִשְׂרָאֵ֑ל,,ו,,"A e controle concordam, letras",revisar
+030798d421,leitura,vogais,4,יִ[שְׂ]רָאֵ֑ל,שְׂ,שִׂ,שְׂ,"A e controle concordam, sinais",revisar
+7770d3d39c,leitura,vogais,4,יִשְׂ[רָ]אֵ֑ל,רָ,ר,רָ,"A e controle concordam, sinais",revisar
+c04a790c5b,leitura,consoantes,5,שִׂמְ[חִ֤]י,חִ֤,רִ֤,חִ֤,"A e controle concordam, letras",revisar
+3d2b3ff73a,leitura,consoantes,5,[וְ]עָלְזִי֙,וְ,ןְ,וְ,"A e controle concordam, letras",revisar
+14fd1df431,leitura,acentos,5,[לֵ֔]ב,לֵ֔,לֵ,לֵ֔,"A e controle concordam, sinais",revisar
+03502dfcee,leitura,consoantes,5,לֵ֔[]ב,,ר,,"A e controle concordam, letras",revisar
+af2f38c014,leitura,vogais acentos,5,לֵ֔[ב],ב,בַּ֣,ב,"A e controle concordam, sinais",revisar
+f54e87ba7e,leitura,vogais acentos,5,[בַּ֖]ת,בַּ֖,ב,בַּ֖,"A e controle concordam, sinais",revisar
+7df7c56055,leitura,consoantes,5,בַּ֖[ת],ת,,ת,"A e controle concordam, letras",revisar
+236707a59a,leitura,vogais,6,יְרוּשָׁ[לִָֽ]ם׃,לִָֽ,לָ֥,לִָֽ,"A e controle concordam, sinais",revisar
+bd5c9c124f,leitura,consoantes,6,יְרוּשָׁלִָֽ[ם׃],ם׃,נְו,ם׃,"A e controle concordam, letras",revisar
+25785f4fcc,leitura,vogais,6,הֵ[סִ֤]יר,סִ֤,סֵ֤,סִ֤,"A e controle concordam, sinais",revisar
+58fdf36dd5,leitura,consoantes,7,מִ[שְׁ]פָּטַ֔יִךְ,שְׁ,,שְׁ,"A e controle concordam, letras",revisar
+fba9110524,leitura,acentos,7,מִשְׁפָּ[טַ֔]יִךְ,טַ֔,טַ֕,טַ֔,"A e controle concordam, sinais",revisar
+c48bafc84b,leitura,vogais,7,מִשְׁפָּטַ֔[יִ]ךְ,יִ,י,יִ,"A e controle concordam, sinais",revisar
+80c2c43674,leitura,consoantes,7,[פִּ]נָּ֖ה,פִּ,מִ,פִּ,"A e controle concordam, letras",revisar
+b79d160b82,leitura,acentos,7,[אֹֽ]יְבֵ֑ךְ,אֹֽ,אֹ֖,אֹֽ,"A e controle concordam, sinais",revisar
+f3ad47bab3,leitura,acentos,7,אֹֽיְ[בֵ֑]ךְ,בֵ֑,בֵ,בֵ֑,"A e controle concordam, sinais",revisar
+5462388eda,leitura,acentos,7,[מֶ֣]לֶךְ,מֶ֣,מֶ,מֶ֣,"A e controle concordam, sinais",revisar
+28f735f9bc,leitura,consoantes,7,מֶ֣[]לֶךְ,,מֶ֣,,"A e controle concordam, letras",revisar
+12922fe7be,leitura,consoantes,8,יִשְׂרָאֵ֤[ל׀],ל׀,,ל׀,"A e controle concordam, letras",revisar
+005cd1b1ef,leitura,consoantes,8,בְּ[קִ]רְבֵּ֔ךְ,קִ,לֶ֨,קִ,"A e controle concordam, letras",revisar
+f17b00e4de,leitura,vogais acentos,8,בְּקִרְ[בֵּ֔]ךְ,בֵּ֔,בֵ,בֵּ֔,"A e controle concordam, sinais",revisar
+c6613c8d1c,leitura,vogais,8,בְּקִרְבֵּ֔[ךְ],ךְ,ך,ךְ,"A e controle concordam, sinais",revisar
+621fa8799c,leitura,acentos,9,[לֹ]א־,לֹ,לֹ֥֒,לֹ,"A e controle concordam, sinais",revisar
+a138b8738b,leitura,acentos,9,[תִֽ]ירְאִ֥י,תִֽ,תִ,תִֽ,"A e controle concordam, sinais",revisar
+b4edfe78c1,leitura,consoantes,9,[רָ֖]ע,רָ֖,דָ֖,רָ֖,"A e controle concordam, letras",revisar
+da5806e8bb,leitura,acentos,9,[עֽ]וֹד׃,עֽ,ע,עֽ,"A e controle concordam, sinais",revisar
+f0e7463186,leitura,consoantes,9,עֽ[וֹד׃],וֹד׃,,וֹד׃,"A e controle concordam, letras",revisar

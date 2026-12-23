@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1e544dbeeb,leitura,consoantes,1,[כָזָ֔בוְ]לֹא־,כָזָ֔בוְ,עְָ,כָזָ֔בוְ,"A e controle concordam, letras",revisar
+eaf5ca4d5c,leitura,vogais acentos,1,וְ[לֹ]א־,לֹ,ל,לֹֽ,,revisar
+4a03e88771,leitura,consoantes,1,וְלֹ[א־],א־,,א־,"A e controle concordam, letras",revisar
+375355e051,leitura,consoantes,1,בְּפִי[הֶ֖]ם,הֶ֖,דֶ֖,הֶ֖,"A e controle concordam, letras",revisar
+f0ec797a1c,leitura,consoantes,2,תַּרְמִ֑י[תכִּ]י־,תכִּ,דנפִּ,תכִּֽ,,revisar
+d552095d0b,leitura,acentos,2,[הֵ֥]מָּה,הֵ֥,הֵ֔,הֵ֛,,revisar
+1eb8bd698c,leitura,consoantes,2,יִ[רְ]ע֥וּ,רְ,,רְ,"A e controle concordam, letras",revisar
+4859f952fc,leitura,vogais acentos,2,יִרְ[ע֥]וּ,ע֥,עֹֻ֣֤,ע֥,"A e controle concordam, sinais",revisar
+ba848c131a,leitura,consoantes,2,יִרְע֥[וּ],וּ,ן,וּ,"A e controle concordam, letras",revisar
+66f0ad089d,leitura,consoantes,3,וְאֵ֥י[ן],ן,ז,ן,"A e controle concordam, letras",revisar
+77b1737d9f,leitura,vogais,3,[מַ]חֲרִֽיד׃,מַ,מַּ,מַ,"A e controle concordam, sinais",revisar
+a79c21113f,leitura,consoantes,3,מַ[חֲ]רִֽיד׃,חֲ,זָ,חֲ,"A e controle concordam, letras",revisar
+d303d41e91,leitura,consoantes,3,מַחֲרִֽי[ד׃],ד׃,,ד׃,"A e controle concordam, letras",revisar

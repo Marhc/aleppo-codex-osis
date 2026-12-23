@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: sofonias-08 (vogais)</title>
+<description>Nível: rascunho. Leitura A de uma IA geral, que conhecia o texto.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.3">
+<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">כָזָב</seg> <seg type="x-duvidosa">וְלֹא</seg> יִמָּצֵא <seg type="x-duvidosa">בְּפִיהֶם</seg> <milestone type="line" n="2"/>לְשׁוֹן <seg type="x-duvidosa">תַּרְמִית</seg> <seg type="x-duvidosa">כִּי</seg> <seg type="x-duvidosa">הֵמָּה</seg> <seg type="x-duvidosa">יִרְעוּ</seg> <milestone type="line" n="3"/>וְרָבְצוּ <seg type="x-duvidosa">וְאֵין</seg> <seg type="x-duvidosa">מַחֲרִיד</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

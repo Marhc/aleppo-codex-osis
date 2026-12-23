@@ -1,0 +1,23 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9366734df3,leitura,consoantes,2,[בְּ]נֵ֣י,בְּ,ורֹּ,בְּ,"A e controle concordam, letras",revisar
+ba99361221,leitura,vogais acentos,2,בְּ[נֵ֣]י,נֵ֣,נִ֥,נֵ֣,"A e controle concordam, sinais",revisar
+9e6468c1d8,leitura,acentos,2,הַ[מֶּ֑]לֶךְ,מֶּ֑,מֶּ֖,מֶּ֑,"A e controle concordam, sinais",revisar
+2339397859,leitura,consoantes,3,[מַ]לְבּ֥וּשׁ,מַ,כַ,מַ,"A e controle concordam, letras",revisar
+1a00fd4aa0,leitura,acentos,4,הַ[דּ]וֹלֵ֛ג,דּ,דּ֨,דּ,"A e controle concordam, sinais",revisar
+b89b0b69c8,leitura,vogais,5,הַֽ[מֲ]מַלְאִ֛ים,מֲ,מַ,מְ,,revisar
+ee1286ca1e,leitura,vogais,5,הַֽמֲ[מַ]לְאִ֛ים,מַ,מַּ,מַ,"A e controle concordam, sinais",revisar
+12d97cf464,conferir,,6,[אֲ]דֹנֵיהֶ֖ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+2ee127c08d,leitura,acentos,7,יְה[וָ֗]ה,וָ֗,וָ֔,וָ֗,"A e controle concordam, sinais",revisar
+fb6fee570d,conferir,,15,[אֲ]חַפֵּ֥שׂ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+ba27bcb60b,duvida,acentos,16,עַ[ל֜־],ל֜־,ל־,ל־,,revisar
+8db6a8f824,conferir,,16,הָ[אֲ]נָשִׁ֗ים,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+539a287ab3,leitura,acentos,18,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
+ee8c8c6f09,variante?,acentos,22,יֵינָֽ[ם],ם,ם,ם׃,,revisar
+5bec374462,leitura,acentos,26,[י֧]וֹם,י֧,י֤,י֧,"A e controle concordam, sinais",revisar
+de23cfbf50,leitura,consoantes,26,י֧וֹ[ם],ם,רַ,ם,"A e controle concordam, letras",revisar
+56cb21e9dd,leitura,acentos,27,וּמְצוּ[קָ֗]ה,קָ֗,קָ֔,קָ֗,"A e controle concordam, sinais",revisar
+1b76f67349,leitura,vogais,28,[וַ]אֲפֵלָ֔ה,וַ,וְ,וַ,"A e controle concordam, sinais",revisar
+8b9a11c447,conferir,,28,וַ[אֲ]פֵלָ֔ה,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+9aa82aaae0,leitura,vogais,28,וַאֲ[פֵ]לָ֔ה,פֵ,פָ,פֵ,"A e controle concordam, sinais",revisar
+a913bda09a,leitura,vogais,28,וַאֲפֵ[לָ֔]ה,לָ֔,לֵ֔,לָ֔,"A e controle concordam, sinais",revisar
+98fa8b749e,leitura,consoantes,28,וַאֲפֵלָ֔[ה],ה,ר,ה,"A e controle concordam, letras",revisar
