@@ -134,4 +134,4 @@ Intervalos de 95% para a diferença de erros, sorteando linhas de novo (5.000 ve
 - **No teste, só o `leitor-v2` e o near-Aleppo do Actions se separam**, com a ressalva do gabarito, que é o próprio near-Aleppo.
 - **O mesmo texto deu 129 e 161 erros** em dois treinos com pontos de partida diferentes. O modo de treinar pode pesar tanto quanto o texto escolhido.
 - O Colab também não põe ḥolam indevido no nome divino (0 em 4), mas deixou de ler o de Jr 1:6.
-- A confirmação em linhas novas continua necessária.
+- A confirmação em linhas novas continua necessária. Ela está em andamento com Sofonias inteiro ([critério](../leitor/comparacao/README.md)).
