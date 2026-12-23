@@ -7,6 +7,8 @@
 
 As fotos, o texto e os modelos são baixados para PASTA e não ficam no repositório.
 """
+import unicodedata
+import re
 import collections, csv, json, os, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -125,6 +127,16 @@ def treino(pasta):
     return out
 
 
+def nome_divino(t):
+    """A linha tem o nome divino ou `אדני` com qamats ou pataḥ no nun? O MAM padroniza a vocalização dos dois."""
+    return 'יהוה' in A.letras(t) or bool(re.search('א[^א-ת]*ד[^א-ת]*נ[^א-ת]*[\u05b7\u05b8][^א-ת]*י', t))
+
+
+def pela_forma(t):
+    """Um só código para os sinais de mesma forma, como na comparação do método."""
+    return unicodedata.normalize('NFD', ''.join(A.FORMA.get(c, c) for c in t))
+
+
 def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
     from PIL import Image
     if base:
@@ -140,10 +152,10 @@ def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
         w, h = Image.open(os.path.join(pasta, arq + '.jpg')).size
         pt = lambda q: ' '.join(f'{x},{y}' for x, y in q)
         x = ''
-        for k, d in enumerate(ls):
+        for k, d in enumerate(d for d in ls if not nome_divino(d['texto'])):
             b, c = contorno(d, CIMA, BAIXO)
             x += (f'<TextLine id="l{k}"><Coords points="{pt(c)}"/><Baseline points="{pt(b)}"/>'
-                  f'<TextEquiv><Unicode>{d["texto"]}</Unicode></TextEquiv></TextLine>\n')
+                  f'<TextEquiv><Unicode>{pela_forma(d["texto"])}</Unicode></TextEquiv></TextLine>\n')
         with open(os.path.join(pasta, arq + '.xml'), 'w', encoding='utf-8') as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15">'
                     f'<Page imageFilename="{arq}.jpg" imageWidth="{w}" imageHeight="{h}"><TextRegion id="r"><Coords points="0,0 {w},0 {w},{h} 0,{h}"/>\n{x}'
@@ -212,6 +224,8 @@ def medir(pasta, modelo, ler=None):
         s = res.setdefault('páginas de teste, contra o MAM', novo())
         for d, r in zip(ls, ler(os.path.join(pasta, f'{livro}-{n:02d}.jpg'), ls, CIMA, BAIXO)):
             comparar(r, d['texto'], s)
+            if not nome_divino(d['texto']):
+                comparar(r, d['texto'], res.setdefault('páginas de teste, sem as linhas com o nome divino', novo()))
             det.append((f"{livro} {n}/{d['coluna']}/{d['linha']}", d['texto'], r))
     por = collections.defaultdict(list)
     for d in T.linhas():

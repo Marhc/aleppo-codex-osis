@@ -33,3 +33,19 @@ No piloto, esta leitura e a primeira (de uma IA geral) discordam em 26 das 152 p
 ## Repetir
 
 As automações são `preparar-treino`, `treinar-leitor` e `medir-leitor`. O modelo deriva do BiblIA e do MAM, ambos CC BY-SA 4.0, e segue a mesma licença.
+
+## Segundo treino: critério fixado antes do resultado
+
+Iniciado em 23/12/2026, outra vez a partir do BiblIA e com as mesmas páginas de teste. Muda o seguinte:
+
+- Os sinais de mesma forma têm um só código no texto de treino (merkha e gaʿya, pashta e qadma, e os outros do método).
+- Ficam fora do treino as linhas com o nome divino ou `אדני`, cuja vocalização o MAM padroniza: 453 das 4.546. Restam 4.093.
+
+O modelo novo só substitui o `leitor-v1` se cumprir as duas condições, sempre com os sinais de mesma forma unidos:
+
+| Conjunto | Erros do `leitor-v1` (letras + vogais + acentos) | Condição |
+|---|---|---|
+| Páginas de teste, sem as linhas com o nome divino (225 linhas) | 30 + 53 + 51 = 134 | menos de 134 |
+| Piloto (39 linhas) | 7 + 14 + 10 = 31 | no máximo 31 |
+
+As linhas com o nome divino saem dessa conta porque o próprio MAM diverge da foto ali. As páginas de teste já serviram para avaliar o primeiro modelo; com esta escolha, deixam de ser um teste inteiramente novo.
