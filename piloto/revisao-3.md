@@ -6,7 +6,7 @@
 
 ## Decisões
 
-- Nos 26 pontos em que as duas leituras discordam: 24 vezes a da IA geral, 2 vezes a do leitor treinado.
+- Nos 29 pontos em que as duas leituras discordam: 26 vezes a da IA geral, 2 vezes a do leitor treinado, 1 ilegível.
 - Contra o Leningrado, o revisor confirmou 9 formas em que as duas leituras concordam (por exemplo `וגדפי` sem vav, em Sf 2:8) e a falta de ḥolam em `אדני`, Jr 1:6.
 - Nome divino sem ḥolam nos 4 casos.
 - O erro conhecido da primeira leitura, `ימי` em 1Rs 11:25, foi corrigido.
