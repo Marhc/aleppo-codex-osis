@@ -63,6 +63,7 @@ python3 aleppo.py estado      # show the status and next step of each column
 2. `python3 aleppo.py novo COLUMN` creates the files.
 3. Fill in `leituras/COLUMN/A.txt` and `B.txt` with two different readers, following `prompts/leitura.md`. Then `A-margem.txt` and `B-margem.txt`, following `prompts/margem.md`.
 4. `python3 aleppo.py registrar COLUMN A reader-name version` seals reading A. Repeat for `B`, `A-margem` and `B-margem`.
+   Instead of a second reader for the text, you can use the [trained model](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1): on GitHub, run the **segunda-leitura** workflow with the column name; or, on your computer, `pip install -r leitor/requisitos.txt` and `python3 leitor/ler.py COLUMN`. It writes and seals `B.txt`. It does not read the margins.
 5. `python3 aleppo.py gerar COLUMN` builds the comparison, the review page and the OSIS files.
 6. Review `revisao/COLUMN.html`, put the CSV in `decisoes/COLUMN/` and run `gerar` again.
 
@@ -74,6 +75,7 @@ On GitHub, `gerar` runs by itself when readings or decisions reach the main bran
 |---|---|
 | `leituras/` | raw readings, sealed |
 | `decisoes/` | one CSV per reviewer; `desempate.csv` is for the third person |
+| `leitor/` | the automatic reader: training, measurement and use |
 | `divergencias/`, `revisao/`, `saida/` | generated (disagreements, review pages, OSIS); do not edit |
 
 ## Out of scope for now
@@ -82,7 +84,7 @@ Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to 
 
 ## Licenses
 
-© 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
+© 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Trained model (in Releases): CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
 
 The control text (OSHB, CC BY 4.0) is downloaded, not redistributed, but short excerpts appear in `divergencias/` and `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.
 

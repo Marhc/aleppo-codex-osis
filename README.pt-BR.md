@@ -32,6 +32,7 @@ python3 aleppo.py estado
 2. `python3 aleppo.py novo COLUNA`
 3. Preencha `leituras/COLUNA/A.txt` e `B.txt` com dois leitores diferentes, usando `prompts/leitura.md`. Depois, `A-margem.txt` e `B-margem.txt`, com `prompts/margem.md`.
 4. `python3 aleppo.py registrar COLUNA A nome-do-leitor versao` e o mesmo para `B`, `A-margem` e `B-margem`.
+   Em vez de um segundo leitor do texto, dá para usar o [modelo treinado](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v1): no GitHub, rode a automação **segunda-leitura** com o nome da coluna; ou, no seu computador, `pip install -r leitor/requisitos.txt` e `python3 leitor/ler.py COLUNA`. Ele grava e sela `B.txt`. Não lê as margens.
 5. `python3 aleppo.py gerar COLUNA`
 6. Revise em `revisao/COLUNA.html`, ponha o CSV em `decisoes/COLUNA/` e rode `gerar` de novo.
 
@@ -47,4 +48,4 @@ python3 aleppo.py estado
 
 ## Licenças
 
-© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.
+© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). O modelo treinado, em Releases, está em CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.

@@ -33,6 +33,8 @@ O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz tex
 
 **2. Duas leituras independentes** segundo `prompts/leitura.md`. Leitores diferentes, que não se veem. Sinais trocados por palpite são o maior risco com vogais e acentos, porque quem conhece a palavra adivinha a vogal; daí a ordem de ver a forma antes do nome.
 
+A leitura B pode vir do [leitor treinado em Alepo](piloto/leitor-2.md), que erra em lugares diferentes dos de uma pessoa ou de uma IA geral. Ele não separa palavras nem escreve maqqef e sof pasuq; nesses pontos a comparação usa só a leitura A e o controle. Foi treinado com o MAM e às vezes repete hábitos dele, como o ḥolam do nome divino.
+
 **2b. Duas leituras da margem** segundo `prompts/margem.md`, em `A-margem.txt` e `B-margem.txt`. É uma passada própria, para que a atenção ao texto não prejudique a margem. Quem leu e não achou qere escreve `nenhuma`; sem isso, a coluna não passa de `rascunho`.
 
 **3. Comparação automática,** letra a letra e sinal a sinal, de A com B e com o controle (Códice de Leningrado, OSHB/WLC, fixado por hash). Tipos:
