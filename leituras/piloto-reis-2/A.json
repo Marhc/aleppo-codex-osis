@@ -1,0 +1,8 @@
+{
+ "leitor": "claude-opus-5-6",
+ "versao": "piloto selado no commit fb3b245; sabia de que passagem se tratava; linhas 12 a 14 de piloto/reis.txt",
+ "data": "2026-12-22",
+ "instrucao": "prompts/leitura.md sha256:b50ad37a7ffb92a772f84ff0f5c5c18ce257d100bab9efbee7758b257901af2b",
+ "imagem_hash": "sha1:cb400b4a85bd35ba3fc716a7e27f99a4016b9863",
+ "sha256_leitura": "c1fae9c4d4e4bd87c9442b48314dbdff5045988888696bbe14a351e702f15b5b"
+}
