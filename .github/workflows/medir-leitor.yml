@@ -1,0 +1,30 @@
+name: medir-leitor
+on:
+  workflow_dispatch:
+    inputs:
+      execucao:
+        description: número da execução de treinar-leitor que produziu o modelo
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  medir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: alepo-leitor
+          path: modelo
+          run-id: ${{ inputs.execucao }}
+          github-token: ${{ github.token }}
+      - run: python leitor/treinar.py medir trabalho modelo/alepo-leitor.safetensors
+      - run: cat trabalho/medida.md >> "$GITHUB_STEP_SUMMARY"

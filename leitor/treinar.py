@@ -184,6 +184,22 @@ def comparar(lido, certo, soma):
     soma['linhas'][1] += [(c, frozenset(s)) for c, s in a] != [(c, frozenset(s)) for c, s in b]
 
 
+def como_no_treino(foto, ls):
+    """Troca o recorte manual das linhas do piloto pelo do programa que acha as linhas; a escala tem de ser a do treino."""
+    import cv2
+    import pagina
+    achadas, out = pagina.segmentar(cv2.imread(foto)), []
+    for d in ls:
+        xm, ym = (d['x0'] + d['x1']) / 2, (d['topo'] + d['base']) / 2
+        y = lambda q: (q['topo'] + q['base']) / 2 + q['g'] * (xm - q['x0'])
+        q = min((q for q in achadas if q['x0'] < xm < q['x1']), key=lambda q: abs(y(q) - ym))
+        print(d['trecho'], d['linha'], 'distância', round(abs(y(q) - ym)), 'altura', q['base'] - q['topo'])
+        out.append(dict(q, trecho=d['trecho'], linha=d['linha']))
+    if len({(q['coluna'], q['topo']) for q in out}) != len(ls):
+        raise SystemExit('duas linhas do piloto caíram na mesma linha achada')
+    return out
+
+
 def medir(pasta, modelo, ler=None):
     ler = ler or leitor(modelo)
     res, det = {}, []
@@ -199,10 +215,11 @@ def medir(pasta, modelo, ler=None):
             det.append((f"{livro} {n}/{d['coluna']}/{d['linha']}", d['texto'], r))
     por = collections.defaultdict(list)
     for d in T.linhas():
-        por[d['trecho']].append(dict(d, g=0.0))
+        por[d['trecho']].append(d)
     with open(os.path.join(AQUI, 'imagens.csv'), encoding='utf-8') as f:
         fotos = {d['trecho']: T.baixar(d['url'], os.path.join(pasta, d['trecho'] + '-piloto.jpg'), 'sha1', d['sha1']) for d in csv.DictReader(f)}
     for trecho, ls in por.items():
+        ls = como_no_treino(fotos[trecho], ls)
         with open(A.P('piloto', trecho + '.txt'), encoding='utf-8') as f:
             cert = dict(x.split(' ', 1) for x in f.read().splitlines())
         s = res.setdefault('linhas do piloto', novo())
