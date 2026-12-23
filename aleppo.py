@@ -252,6 +252,25 @@ def alinhar(a, b):
     return difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()
 
 
+def alinhar_linhas(A, B):
+    """Alinha linha por linha, para que letras a mais no fim de uma não se confundam com o começo da outra."""
+    def partes(S):
+        out = []
+        for s in S:
+            if not out or out[-1][0] != s['linha']:
+                out.append([s['linha'], ''])
+            out[-1][1] += s['c']
+        return out
+    a, b = partes(A), partes(B)
+    if [n for n, _ in a] != [n for n, _ in b]:
+        return alinhar(''.join(t for _, t in a), ''.join(t for _, t in b))
+    ops, i, j = [], 0, 0
+    for (_, x), (_, y) in zip(a, b):
+        ops += [(op, i + i1, i + i2, j + j1, j + j2) for op, i1, i2, j1, j2 in alinhar(x, y)]
+        i, j = i + len(x), j + len(y)
+    return ops
+
+
 def recorte(ops, i1, i2):
     """Intervalo de b que corresponde a a[i1:i2]."""
     js = []
@@ -290,7 +309,7 @@ def preparar(col):
         C, dono = C[:ac[-1][3]], dono[:ac[-1][3]]
         ac = alinhar(let(A), let(C))
     qeres = [(a - corte, b - corte, q) for a, b, q in qeres if a >= corte and b <= corte + len(C) and b > corte]
-    ab = alinhar(let(A), let(B))
+    ab = alinhar_linhas(A, B)
     if continua(col['coluna'], 'B'):                       # o que B não lê não conta como discordância
         for i, j in pares(ab).items():
             B[j]['s'] = B[j]['s'] - set(FINAIS) | A[i]['s'] & set(FINAIS)
@@ -376,14 +395,16 @@ def divergencias(col, dados=None):
         else:
             tipo = 'conferir'     # sheva ou hataf em gutural: confere-se sempre
         g = lambda x: ''.join(grupo(s) for s in x)
-        ini = i1
+        # letras que só B leu, no fim de uma linha, são dessa linha e não da seguinte
+        no_fim = not a and b and 0 < i1 < len(A) and b[0]['linha'] == A[i1 - 1]['linha'] != A[i1]['linha']
+        ini = i1 - 1 if no_fim else i1
         while ini > 0 and not (ini < len(A) and A[ini]['novo']):
             ini -= 1
-        fim = max(i2, ini + 1)
-        while fim < len(A) and not A[fim]['novo']:
+        fim = i2 if no_fim else max(i2, ini + 1)
+        while not no_fim and fim < len(A) and not A[fim]['novo']:
             fim += 1
         ctx = g(A[ini:i1]) + '[' + g(a) + ']' + g(A[i2:fim])
-        lin = A[min(i1, len(A) - 1)]['linha']
+        lin = A[i1 - 1 if no_fim else min(i1, len(A) - 1)]['linha']
         chave = '|'.join([col['coluna'], lin, str(i1), g(a), g(b), g(c), tipo])
         out.append({'id': sha256(chave.encode())[:10], 'tipo': tipo, 'camadas': ' '.join(cam), 'linha': lin, 'contexto': ctx,
                     'A': g(a), 'B': g(b), 'controle': g(c), '_i': (i1, i2)})

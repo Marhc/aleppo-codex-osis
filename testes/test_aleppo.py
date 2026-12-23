@@ -1,4 +1,4 @@
-import csv, io, os, shutil, sys, tempfile, unicodedata, unittest
+import csv, io, os, re, shutil, sys, tempfile, unicodedata, unittest
 from contextlib import redirect_stdout
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
@@ -217,6 +217,21 @@ class Testes(Base):
         self.assertEqual(len(d), 1)
         aleppo.gravar(aleppo.P('decisoes', self.col['coluna'], 'ana.csv'), f'id,decisao,nota\n{d[0]["id"]},∅,\n')
         self.assertIn('<rdg type="x-qere">בניו</rdg>', aleppo.osis(self.col, 'completo'))
+
+    def test_escrita_continua(self):
+        """Leitor automático: sem espaços, maqqef e sof pasuq, e com letras de enchimento no fim da linha."""
+        self.usa('t4', 'Jer.1.6', 'Jer.1.7')
+        p = aleppo.P('leituras', 't4', 'A.txt')
+        with open(p, encoding='utf-8') as f:
+            t = f.read()[2:].strip()
+        corte = t.index(' ', len(t) // 2)
+        aleppo.gravar(p, '1 ' + t[:corte] + '\n2 ' + t[corte + 1:] + '\n')
+        nu = lambda x: re.sub('[ \u05be\u05c0\u05c3]', '', x)
+        enche = aleppo.letras(t[corte:])[:3]
+        aleppo.gravar(aleppo.P('leituras', 't4', 'B.txt'), '1 ' + nu(t[:corte]) + enche + '\n2 ' + nu(t[corte:]) + '\n')
+        aleppo.gravar(aleppo.P('leituras', 't4', 'B.json'), '{"escrita_continua": true}')
+        d = [x for x in aleppo.divergencias(self.col) if x['tipo'] != 'conferir']
+        self.assertEqual([(x['A'], x['B'], x['linha']) for x in d], [('', enche, '1')])
 
     def test_limite(self):
         self.assertLess(aleppo.limite(1, 30000), .0002)
