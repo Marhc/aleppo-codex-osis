@@ -4,7 +4,7 @@
 
 An open, auditable way to transcribe the Aleppo Codex from photographs, in OSIS XML. It produces three layers: consonants, vowels, and the full text with accents. Qere notes written in the margin are recorded in all three.
 
-**Status:** the tool works. The content is only two examples at the `rascunho` (draft) level: 9 lines (Deut 33:11–14) and 2 lines with a marginal qere (Deut 33:9). They show the workflow: reading B is synthetic, and nobody has reviewed them. A first [pilot](piloto/README.md) (39 lines from the Prophets, in Portuguese) found 1 wrong accent in 145 and no wrong letters or vowels, but the reader already knew the text, so this is not an error rate for the method.
+**Status:** the tool works, and three short passages (39 lines) are at the `provisorio` (provisional) level: Jer 1:3–7, Zeph 2:5–9 and 1 Kgs 11:23–26. Each has two readings, one by a general AI and one by a [model trained on Aleppo](piloto/leitor-2.md), and one human reviewer decided every flagged point ([details](piloto/revisao-3.md), in Portuguese). Nothing is at the `revisto` level yet: that needs a second human reviewer. Two older examples from Deut 33 only show the workflow; one of their readings is synthetic.
 
 The tool's commands, the review page and the detailed method ([METODO.md](METODO.md)) are in Portuguese. This page translates what you need to take part.
 

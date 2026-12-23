@@ -14,4 +14,12 @@
 
 ## Merkha e gaʿya
 
-Um dos dois pontos decididos pelo leitor treinado é `נביא`, em Jr 1:5: gaʿya no lugar de merkha. Nesta foto os dois sinais são o mesmo traço quase vertical, e a forma não os distingue; o que os distingue é a posição na frase. O método ainda os trata como sinais diferentes. A decisão fica registrada como foi dada.
+Em `נביא`, Jr 1:5, o revisor escolheu gaʿya, e a primeira leitura trazia merkha. Nestas fotos os dois sinais são o mesmo traço quase vertical: a forma não os distingue, só a posição na frase. A pergunta estava errada, e o método mudou: contam como a mesma forma, e o código final segue o controle. Três pontos deixaram de existir por isso, com as suas decisões: `לצדקיהו` (Jr 1:3), `נביא` (Jr 1:5) e `יושב` (Sf 2:5).
+
+## Margens
+
+O revisor foi o segundo leitor das margens. Em Sofonias 2, linha 9, não viu a nota `שביתם קרי` na foto da coluna; confirmou-a depois, num recorte ampliado. Em Jeremias 1, linha 8, viu `יתיר`, e a letra e a palavra (`ו`, em `אצורך`) foram confirmadas do mesmo modo. As duas confirmações vieram depois de ele conhecer a primeira leitura, então valem como revisão, não como leitura independente.
+
+## Resultado
+
+Os trechos de Jeremias 1:3-7, Sofonias 2:5-9 e 1 Reis 11:23-26 estão em nível `provisorio`. Para `revisto`, falta um segundo revisor.

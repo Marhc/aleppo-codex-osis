@@ -19,7 +19,7 @@ No piloto, esta leitura e a primeira (de uma IA geral) discordam em 26 das 152 p
 
 ## O que ele erra
 
-- **Merkha e gaʿya**, os dois traços verticais sob a letra, são a troca mais comum.
+- **Merkha e gaʿya** eram a troca mais comum. Têm a mesma forma, e desde 23/12/2026 o método não as distingue na leitura. Com essa regra, as mesmas leituras dão 5,8% de erro nos acentos das páginas de teste (58 de 1.006) e 6,9% no piloto (10 de 145).
 - **Ele aprendeu hábitos do MAM, não só formas.** Em 4 das 26 palavras, pôs no nome divino um ḥolam que a foto não mostra, porque o MAM o escreve sempre. Fez o mesmo em `אדני` de Jr 1:6. Nesses casos ele não é testemunha independente.
 - Nas linhas borradas de 1 Reis (6 e 13) erra bem mais.
 

@@ -110,12 +110,14 @@ class Testes(Base):
             testa(i, lambda x: x.update(c='ט' if x['c'] != 'ט' else 'ס'))
             for m in s['s']:
                 testa(i, lambda x: x['s'].discard(m))
-            testa(i, lambda x: x['s'].symmetric_difference_update({'\u05bd'}))   # gaʿya a mais ou a menos
+            testa(i, lambda x: x['s'].symmetric_difference_update((x['s'] & {'\u05a5', '\u05bd'}) or {'\u05bd'}))   # traço vertical a mais ou a menos
         self.assertGreater(casos, 400)
 
     def test_mesma_forma_nao_e_divergencia(self):
         # yetiv lido como mahpakh, por exemplo, não é erro de leitura
         self.assertEqual(aleppo.forma({'\u059a'}), aleppo.forma({'\u05a4'}))
+        self.assertEqual(aleppo.forma({'\u05bd'}), aleppo.forma({'\u05a5'}))
+        self.assertNotEqual(aleppo.forma({'\u05bd'}), aleppo.forma({'\u0596'}))
 
     def test_camadas(self):
         x = {c: aleppo.osis(self.col, c) for c in ('consoantes', 'vogais', 'completo')}
@@ -173,6 +175,18 @@ class Testes(Base):
     def test_qere_so_de_alepo(self):
         self.nota('11 קמיו = קמו')
         self.assertEqual(self.itens(), [('variante?', 'קמו', 'קמו', 'sem nota')])
+
+    def test_funcao_do_traco_vertical_vem_do_controle(self):
+        """Merkha lida como gaʿya: não é divergência, e a saída traz a merkha."""
+        self.usa('t5', 'Jer.1.5', 'Jer.1.5')
+        for l in 'AB':
+            p = aleppo.P('leituras', 't5', l + '.txt')
+            with open(p, encoding='utf-8') as f:
+                t = unicodedata.normalize('NFD', f.read())
+            self.assertIn('\u05a5', t)
+            aleppo.gravar(p, t.replace('\u05a5', '\u05bd'))
+        self.assertEqual([d for d in aleppo.divergencias(self.col) if d['tipo'] != 'conferir'], [])
+        self.assertIn('\u05a5', unicodedata.normalize('NFD', aleppo.osis(self.col, 'completo')))
 
     def test_letra_a_mais(self):
         aleppo.livro_controle('Jer')

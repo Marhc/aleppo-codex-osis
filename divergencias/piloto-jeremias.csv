@@ -1,12 +1,10 @@
 id,tipo,camadas,linha,contexto,A,B,controle
 2d4d2f8ac3,leitura,acentos,1,[מֶ֣]לֶךְ,מֶ֣,מֶ֥,מֶ֣
-8e7be33ef4,leitura,acentos,3,לְצִדְקִ[יָּ֥]הוּ,יָּ֥,יָּֽ,יָּ֥
 c1eb94ac34,conferir,,6,הַ[חֲ]מִישִֽׁי׃,חֲ,חֲ,חֲ
 f18a4664e4,leitura,vogais,7,יְ[ה]וָ֖ה,ה,הֹ,ה
 f1801172fd,variante?,acentos,7,לֵאמֹֽ[ר],ר,ר,ר׃
 9e431c27da,leitura,vogais,8,אֶצָּ[ו]רְךָ֤,ו,וֹ,ו
 0fd984a637,conferir,,9,יְדַ[עְ]תִּ֔יךָ,עְ,עְ,עְ
-522417dff1,leitura,acentos,10,נָ[בִ֥]יא,בִ֥,בִֽ,בִ֥
 ee34495b84,leitura,acentos,11,וָאֹ[מַ֗]ר,מַ֗,מַ֔,מַ֗
 535e2b8460,conferir,,11,[אֲ]הָהּ֙,אֲ,אֲ,אֲ
 df22e60655,conferir,,12,[אֲ]דנָ֣י,אֲ,אֲ,אֲ

@@ -1,0 +1,8 @@
+{
+ "leitor": "revisor-1",
+ "versao": "viu a nota na foto da coluna; a letra e a palavra foram confirmadas depois, em recorte ampliado, já conhecendo a leitura A",
+ "data": "2026-12-23",
+ "instrucao": "prompts/margem.md sha256:25465e0b688da84dee8b20c29acbf5d2cedfe63e7d1f44dd289fbff62ba68fae",
+ "imagem_hash": "sha1:b83bcc37fd112d9864121c0b2d59d941b220fb66",
+ "sha256_leitura": "c64dcfe069db94da0072f402c6d01fff239c13f2245045b24622193bcc681640"
+}

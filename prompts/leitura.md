@@ -1,4 +1,4 @@
-# Instrução de leitura, versão 4
+# Instrução de leitura, versão 5
 
 Dê ao leitor (pessoa ou IA) só a imagem da coluna e o texto abaixo da linha. Não diga o livro nem o versículo. Com IA, use uma conversa nova por coluna e envie recortes ampliados de 2 ou 3 linhas, com folga acima e abaixo: um acento cortado pela borda é lido errado.
 
@@ -12,7 +12,7 @@ Faça três passadas por linha:
 
 1. **Letras.** Atenção a ו/י, ד/ר, ה/ח, ב/כ e a cada ו ou י presente ou ausente.
 2. **Vogais e dagesh.** Para cada letra, veja a forma antes do nome: traço (pataḥ), traço com ponto (qamats), dois pontos deitados (tsere), dois em pé (sheva), três em triângulo (segol), um embaixo (ḥiriq), um em cima (ḥolam), sheva com vogal ao lado (ḥaṭef). Ponto dentro da letra: dagesh, mappiq ou shureq.
-3. **Acentos e gaʿya.** Percorra acima e abaixo da linha. Registre cada traço vertical de gaʿya, inclusive onde parecer estranho, e a falta dele onde você o esperaria.
+3. **Acentos e gaʿya.** Percorra acima e abaixo da linha. O traço quase vertical sob a letra serve de merkha, gaʿya e silluq: escreva qualquer um dos três, porque a forma não os separa. Registre cada traço desses, inclusive onde parecer estranho, e a falta dele onde você o esperaria.
 
 Convenções:
 

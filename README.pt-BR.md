@@ -4,7 +4,7 @@
 
 Transcrição aberta e auditável, em OSIS, em três camadas: consoantes, vogais e texto completo com acentos. O qere da margem vai em nota nas três. O raciocínio está em [METODO.md](METODO.md).
 
-**Estado:** ferramenta pronta e dois exemplos em nível `rascunho`: 9 linhas (Dt 33:11–14) e 2 linhas com um qere na margem (Dt 33:9). Há também um [piloto](piloto/README.md) de 39 linhas dos Profetas. Os exemplos demonstram o fluxo: a leitura B é sintética, e ninguém revisou.
+**Estado:** ferramenta pronta e três trechos curtos (39 linhas) em nível `provisorio`: Jr 1:3–7, Sf 2:5–9 e 1Rs 11:23–26. Cada um tem duas leituras, a de uma IA geral e a de um [modelo treinado em Alepo](piloto/leitor-2.md), e um revisor humano decidiu todos os pontos apontados ([detalhes](piloto/revisao-3.md)). Nada está em nível `revisto`, que pede um segundo revisor. Os dois exemplos de Dt 33 só demonstram o fluxo; uma das leituras deles é sintética.
 
 ## Quero só ajudar a revisar
 
