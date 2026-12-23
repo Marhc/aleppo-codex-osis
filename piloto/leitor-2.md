@@ -82,4 +82,31 @@ Preparado em 23/12/2026. O [near-Aleppo](https://bdenckla.github.io/MAM-basics/n
 
 **Onde o near-Aleppo não entra:** leituras, controle e decisões. Leitor e revisor não o consultam antes de selar a leitura ou decidir um ponto. Depois disso, ele pode servir de conferência por fora; com um leitor treinado nele, essa conferência deixa de ser independente da leitura B.
 
+### Resultado (23/12/2026)
+
+**Os dois cumpriram o critério. O do Leningrado teve menos erros no piloto e foi publicado como `leitor-v2`.**
+
+| Piloto (39 linhas) | `leitor-v1` | **Leningrado (`leitor-v2`)** | near-Aleppo |
+|---|---|---|---|
+| Letras (610) | 7 | **4** | 7 |
+| Vogais (517) | 14 | **10** | 11 |
+| Acentos (145) | 10 | **6** | 8 |
+| **Total** | 31 | **20** | 26 |
+
+**As páginas de teste apontam o contrário.** Em 244 linhas, contra o near-Aleppo:
+
+| | Leningrado (`leitor-v2`) | near-Aleppo |
+|---|---|---|
+| Letras (4.007) | 35 (0,9%) | 25 (0,6%) |
+| Vogais (3.345) | 67 (2,0%) | 59 (1,8%) |
+| Acentos (963) | 71 (7,4%) | 45 (4,7%) |
+| **Total** | 173 | **129** |
+
+O critério foi fixado antes e decide pelo piloto. Mas 39 linhas são poucas, e a diferença de 6 erros pode ser acaso. As páginas de teste são uma amostra seis vezes maior, com uma ressalva: o gabarito delas é o próprio near-Aleppo, o que favorece quem aprendeu com ele. **A escolha fica em aberto até a confirmação em linhas novas**, revistas na foto, com os dois modelos.
+
+- O hábito dos traços a mais quase sumiu: 2 no piloto, contra 7 no segundo treino.
+- O ḥolam do nome divino apareceu em 1 de 5 casos, nos dois modelos.
+- Os dois treinos pararam sozinhos, porque deixaram de melhorar: o do Leningrado na passagem 10 e o do near-Aleppo na 14 (numeradas a partir de 0).
+- O `leitor-v2` aprendeu com o mesmo texto que serve de controle. Por isso a concordância entre ele e o controle nunca dispensa a revisão ([triagem](../ARRANJOS.md)).
+
 **Comparação com GPU.** O caderno `leitor/treinar_gpu.ipynb` faz o mesmo treino no Colab, sem limite de tempo. Parte do BiblIA, e não do modelo do segundo treino, então não é uma repetição exata. Se for executado, o resultado será registrado aqui e julgado pelo mesmo critério.

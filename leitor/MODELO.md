@@ -7,6 +7,6 @@ A Kraken 7.3 model that reads letters, vowels and accents of the Aleppo Codex. M
 Obra derivada de / derived from:
 
 - **BiblIA**, "Medieval Hebrew manuscripts version 1.0", Daniel Stökl Ben Ezra, https://doi.org/10.5281/zenodo.5468286, CC BY-SA 4.0. Alterações: ampliado e retreinado com páginas de Alepo.
-- **Miqra according to the Masorah** (MAM), texto usado no treino, CC BY-SA, via https://github.com/bdenckla/MAM-basics.
+Texto de treino / training text: **Westminster Leningrad Codex** (WLC), domínio público, via https://github.com/openscriptures/morphhb. O `leitor-v1` tinha sido treinado com o Miqra according to the Masorah (CC BY-SA); a partir do `leitor-v2`, o MAM não entra.
 
 O modelo não contém fotos do códice.
