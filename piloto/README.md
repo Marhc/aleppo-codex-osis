@@ -52,4 +52,4 @@ Em outros 5 lugares a foto difere do que trazem o MAM e o controle, e a segunda 
 
 ## Depois do piloto
 
-Um revisor humano conferiu estes trechos, com erros plantados, e depois decidiu entre opções em outros: [primeiro teste](revisao-1.md), [segundo teste](revisao-2.md). Um leitor automático, que não conhece o texto, leu as consoantes: [resultado](leitor-1.md). Depois, treinado com páginas de Alepo, leu também vogais e acentos: [resultado](leitor-2.md). Faltam um segundo leitor e páginas com texto de fato perdido.
+Um revisor humano conferiu estes trechos, com erros plantados, e depois decidiu entre opções em outros: [primeiro teste](revisao-1.md), [segundo teste](revisao-2.md). A [revisão das duas leituras](revisao-3.md) veio depois. Um leitor automático, que não conhece o texto, leu as consoantes: [resultado](leitor-1.md). Depois, treinado com páginas de Alepo, leu também vogais e acentos: [resultado](leitor-2.md). Faltam um segundo leitor e páginas com texto de fato perdido.
