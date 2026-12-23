@@ -1,0 +1,3 @@
+kraken==7.3
+pypdfium2==5.16.0
+opencv-python-headless==5.1.0.95

@@ -1,0 +1,29 @@
+name: preparar-treino
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['leitor/livros.csv', 'leitor/pagina.py', 'leitor/alinhar.py']
+permissions:
+  contents: read
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - run: python leitor/treinar.py preparar trabalho
+      - uses: actions/upload-artifact@v4       # só posições e números de palavra; as fotos não saem daqui
+        with:
+          name: treino-csv
+          path: leitor/treino.csv
+      - run: |
+          echo INICIO-CSV
+          gzip -9c leitor/treino.csv | base64 -w 3000
+          echo FIM-CSV
