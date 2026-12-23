@@ -1,0 +1,23 @@
+# Mede fotos para registrar colunas em colunas.csv: hash, tamanho e a região de cada coluna. O resultado sai no registro da execução.
+name: achar-colunas
+on:
+  workflow_dispatch:
+    inputs:
+      enderecos:
+        description: endereço da foto (ou vários, separados por espaço)
+        required: true
+permissions:
+  contents: read
+jobs:
+  achar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      ENDERECOS: ${{ inputs.enderecos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy opencv-python-headless
+      - run: python leitor/achar.py $ENDERECOS
