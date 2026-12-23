@@ -17,7 +17,7 @@ import testar as T
 
 LARGURA = 1920
 # nenhuma linha destas páginas entra no treino
-FORA = {('reis1', 20), ('jeremias', 1), ('doze', 1)}                             # páginas do piloto
+FORA = {('reis1', 20), ('jeremias', 1), ('jeremias', 2), ('doze', 1)}             # páginas do piloto (a de Jeremias é a 2 do PDF)
 TESTE = {('reis2', 10), ('reis2', 25), ('jeremias', 8), ('doze', 5)}
 VALIDACAO = {('reis1', 5), ('reis2', 18), ('jeremias', 12)}
 CIMA, BAIXO = .65, .80                                                           # folga para os sinais, em alturas de letra
