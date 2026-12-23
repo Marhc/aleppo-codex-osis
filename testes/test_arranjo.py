@@ -136,6 +136,24 @@ class OutroTexto(Base):
             aleppo.livro_controle('Deut', 'meu')
 
 
+class JsonDoMam(unittest.TestCase):
+    def osis(self, *cel):
+        d = {'book39s': [{'sub_book_name': None, 'chapters': {'1': {'1': [[], [], list(cel)]}}}]}
+        return aleppo.mam_em_osis(json.dumps(d).encode(), 'Jer', None).decode()
+
+    def test_so_o_texto_entra(self):
+        nota = {'tmpl_name': 'נוסח', 'tmpl_params': {'1': 'אָב', '2': 'nota com דד'}}
+        kq = {'tmpl_name': 'כו״ק', 'tmpl_params': {'1': 'שבותם', '2': 'שְׁבִיתָֽם', 'כתיב מנוקד': 'שְׁבִותָֽם'}}
+        x = self.osis(nota, ' ', kq, '׃')
+        self.assertNotIn('דד', x)
+        self.assertIn('<w type="x-ketiv">שבותם</w>', x)
+        self.assertIn('שְׁבִיתָֽם', x)
+
+    def test_modelo_desconhecido_e_erro(self):
+        with self.assertRaises(SystemExit):
+            self.osis({'tmpl_name': 'novo', 'tmpl_params': {'1': 'אב'}})
+
+
 class Servico(BaseHTTPRequestHandler):
     pedidos, respostas = [], []
 

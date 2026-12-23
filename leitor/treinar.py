@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Treina um leitor do Kraken para letras, vogais e acentos do Códice de Alepo.
 
-    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao texto de leitor/treino.json; grava leitor/treino.csv
-    treinar.py treinar PASTA [opções]     treina a partir do BiblIA; opções extras vão para "ketos train"
+    treinar.py preparar PASTA             acha as linhas, lê as consoantes com o BiblIA, associa ao texto; grava leitor/treinos/TREINO.csv
+    treinar.py trocar-texto ORIGEM        cria TREINO.csv com as mesmas linhas da foto do treino ORIGEM e as palavras do outro texto
+    treinar.py treinar PASTA [opções]     treina a partir de PASTA/base.safetensors, se existir, ou do BiblIA; opções extras vão para "ketos train"
     treinar.py medir PASTA MODELO         mede nas páginas de teste e nas linhas do piloto
 
+A variável de ambiente TREINO escolhe a ficha em leitor/treinos/ (padrão: leningrado).
 As fotos, o texto e os modelos são baixados para PASTA e não ficam no repositório.
 """
 import unicodedata
@@ -17,7 +19,7 @@ import aleppo as A
 import alinhar as L
 import testar as T
 
-LARGURA = 1920
+LARGURA, TREINO = 1920, os.environ.get('TREINO', 'leningrado')
 # nenhuma linha destas páginas entra no treino
 FORA = {('reis1', 20), ('jeremias', 1), ('jeremias', 2), ('doze', 1)}             # páginas do piloto (a de Jeremias é a 2 do PDF)
 TESTE = {('reis2', 10), ('reis2', 25), ('jeremias', 8), ('doze', 5)}
@@ -45,13 +47,30 @@ def paginas(d, pasta):
     return [(n, arq(n)) for n in range(a, b + 1)]
 
 
-def nome_do_texto():
-    with open(os.path.join(AQUI, 'treino.json'), encoding='utf-8') as f:
-        return json.load(f)['texto']
+def ficha(nome=None):
+    """leitor/treinos/NOME.json: que texto se ensina. NOME vem da variável TREINO."""
+    with open(os.path.join(AQUI, 'treinos', (nome or TREINO) + '.json'), encoding='utf-8') as f:
+        return json.load(f)
 
 
-def texto(d):
-    return L.palavras(d['osis'].split(), nome_do_texto())
+def texto(d, nome=None):
+    return L.palavras(d['osis'].split(), ficha(nome)['texto'])
+
+
+def trocar_texto(origem):
+    """Cria a lista de linhas de TREINO a partir da de outro treino: mesmas linhas da foto, palavras do outro texto."""
+    ls, out = treino(origem), []
+    for d in livros():
+        minhas = sorted((x for (l, _), v in ls.items() if l == d['livro'] for x in v), key=lambda x: (x['pagina'], x['coluna'], x['linha']))
+        P = texto(d)
+        for x, y in zip(minhas, L.alinhar([A.letras(x['texto']) for x in minhas], P)):
+            if y and all(w[2] for w in P[y[0]:y[1]]):
+                out.append(dict(x, ini=y[0], fim=y[1]))
+    with open(os.path.join(AQUI, 'treinos', TREINO + '.csv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, CAMPOS, extrasaction='ignore', lineterminator='\n')
+        w.writeheader()
+        w.writerows(out)
+    print(len(out), 'linhas')
 
 
 def segmentacao(arquivo, ls, cima, baixo):
@@ -106,7 +125,7 @@ def preparar(pasta, ler=None):
                 if all(w[2] for w in P[y[0]:y[1]]):
                     linhas.append(dict(x, ini=y[0], fim=y[1], custo=y[2]))
         print(d['livro'], 'lidas', len(lidas), 'associadas', sum(bool(y) for y in q), 'por página', dict(por), flush=True)
-    with open(os.path.join(AQUI, 'treino.csv'), 'w', encoding='utf-8', newline='') as f:
+    with open(os.path.join(AQUI, 'treinos', TREINO + '.csv'), 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, CAMPOS, lineterminator='\n', extrasaction='ignore')
         w.writeheader()
         w.writerows(linhas)
@@ -119,11 +138,11 @@ def parte(d):
     return 'fora' if k in FORA else 'teste' if k in TESTE else 'validacao' if k in VALIDACAO else 'treino'
 
 
-def treino(pasta):
+def treino(nome=None):
     """{(livro, página): [linhas com texto]}"""
-    P = {d['livro']: texto(d) for d in livros()}
+    P = {d['livro']: texto(d, nome) for d in livros()}
     out = collections.defaultdict(list)
-    with open(os.path.join(AQUI, 'treino.csv'), encoding='utf-8') as f:
+    with open(os.path.join(AQUI, 'treinos', (nome or TREINO) + '.csv'), encoding='utf-8') as f:
         for d in csv.DictReader(f):
             d = {k: v if k == 'livro' else float(v) if k in ('g', 'custo') else int(v) for k, v in d.items()}
             d['texto'] = ''.join(''.join(w[1]) for w in P[d['livro']][d['ini']:d['fim']])
@@ -143,12 +162,15 @@ def pela_forma(t):
 
 def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
     from PIL import Image
-    if base:
+    pronta = os.path.join(pasta, 'base.safetensors')
+    if os.path.exists(pronta):
+        extras = ['-i', pronta, '--resize', 'union'] + extras
+    elif base:
         extras = ['-i', T.baixar(T.MODELO[0], os.path.join(pasta, base), 'md5', T.MODELO[1]), '--resize', 'union'] + extras
     for d in livros():
         paginas(d, pasta)
-    listas = {'treino': [], 'validacao': []}
-    for (livro, n), ls in sorted(treino(pasta).items()):
+    listas, sem_adonai = {'treino': [], 'validacao': []}, ficha()['sem_adonai']
+    for (livro, n), ls in sorted(treino().items()):
         p = parte({'livro': livro, 'pagina': n})
         if p not in listas:
             continue
@@ -156,7 +178,7 @@ def treinar(pasta, extras, base='BiblIA_01.mlmodel'):
         w, h = Image.open(os.path.join(pasta, arq + '.jpg')).size
         pt = lambda q: ' '.join(f'{x},{y}' for x, y in q)
         x = ''
-        for k, d in enumerate(d for d in ls if not tem_adonai(d['texto'])):
+        for k, d in enumerate(d for d in ls if not (sem_adonai and tem_adonai(d['texto']))):
             b, c = contorno(d, CIMA, BAIXO)
             x += (f'<TextLine id="l{k}"><Coords points="{pt(c)}"/><Baseline points="{pt(b)}"/>'
                   f'<TextEquiv><Unicode>{pela_forma(d["texto"])}</Unicode></TextEquiv></TextLine>\n')
@@ -222,15 +244,13 @@ def medir(pasta, modelo, ler=None):
     novo = lambda: collections.defaultdict(lambda: [0, 0])
     for d in livros():
         paginas(d, pasta)
-    for (livro, n), ls in sorted(treino(pasta).items()):
+    for ref, (livro, n), ls in [(r, k, v) for r in dict.fromkeys(['near-aleppo', TREINO]) for k, v in sorted(treino(r).items())]:
         if parte({'livro': livro, 'pagina': n}) != 'teste':
             continue
-        s = res.setdefault('páginas de teste, contra o texto de treino', novo())
+        s = res.setdefault(f'páginas de teste, contra o texto {ref}', novo())
         for d, r in zip(ls, ler(os.path.join(pasta, f'{livro}-{n:02d}.jpg'), ls, CIMA, BAIXO)):
             comparar(r, d['texto'], s)
-            if not tem_adonai(d['texto']):
-                comparar(r, d['texto'], res.setdefault('páginas de teste, sem as linhas com אדני', novo()))
-            det.append((f"{livro} {n}/{d['coluna']}/{d['linha']}", d['texto'], r))
+            det.append((f"{ref} {livro} {n}/{d['coluna']}/{d['linha']}", d['texto'], r))
     por = collections.defaultdict(list)
     for d in T.linhas():
         por[d['trecho']].append(d)
@@ -261,8 +281,10 @@ def medir(pasta, modelo, ler=None):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if len(a) < 2 or a[0] not in ('preparar', 'treinar', 'medir'):
+    if len(a) < 2 or a[0] not in ('preparar', 'treinar', 'medir', 'trocar-texto'):
         raise SystemExit(__doc__)
+    if a[0] == 'trocar-texto':
+        sys.exit(trocar_texto(a[1]))
     os.makedirs(a[1], exist_ok=True)
     if a[0] == 'preparar':
         preparar(a[1])

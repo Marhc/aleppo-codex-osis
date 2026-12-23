@@ -1,4 +1,4 @@
-"""Associa cada linha lida (só consoantes, com erros) ao texto de treino escolhido em leitor/treino.json. Só biblioteca padrão."""
+"""Associa cada linha lida (só consoantes, com erros) ao texto de treino escolhido em leitor/treinos/. Só biblioteca padrão."""
 import collections, os, sys
 import xml.etree.ElementTree as ET
 

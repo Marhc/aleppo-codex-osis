@@ -66,3 +66,18 @@ O modelo novo ainda parte do BiblIA, e por isso continua em CC BY-SA 4.0. A tran
 - A diferença de 6 erros em 39 linhas é pequena e pode ser acaso, mas o critério foi fixado antes e vale como está.
 
 Nas páginas de teste, contra o Leningrado: letras 1,2%, vogais 2,4%, acentos 12,0%. Não se comparam com as do `leitor-v1`, medidas contra o MAM.
+
+## Terceiro treino: near-Aleppo e continuação do Leningrado
+
+Preparado em 23/12/2026. O [near-Aleppo](https://bdenckla.github.io/MAM-basics/near-aleppo/index.html), de Ben Denckla (CC BY-SA 4.0), parte do MAM e procura seguir o corpo do texto de Alepo.
+
+**O que medimos nele, antes de usar:**
+
+- Nas 39 linhas do piloto, nenhuma letra, vogal ou acento difere do que a foto mostra. Só traz 4 sof pasuq que faltam no fim da linha em Alepo. Ele também acusa o único erro conhecido da primeira leitura (1Rs 11:25).
+- Em 5.028 linhas de treino, o Leningrado traz 425 traços de merkha ou gaʿya que o near-Aleppo não traz, e o contrário em 135. É a origem provável dos traços a mais do segundo treino.
+
+**Os dois treinos** partem do mesmo modelo (o do segundo treino), usam as mesmas linhas da foto e o mesmo tempo. Muda o texto, e com ele algumas linhas: no do Leningrado ficam fora as que trazem `אדני`; no do near-Aleppo, as poucas em que a associação falhou ou há ketiv.
+
+**Critério, fixado antes do resultado:** substitui o `leitor-v1` o que tiver menos erros no piloto (letras + vogais + acentos), desde que sejam no máximo 31. No empate, fica o do Leningrado. As páginas de teste, comparadas com o near-Aleppo nos dois casos, servem de informação. Como a escolha é feita nas mesmas 39 linhas, o vencedor será confirmado em linhas novas.
+
+**Onde o near-Aleppo não entra:** leituras, controle e decisões. Leitor e revisor não o consultam antes de selar a leitura ou decidir um ponto. Depois disso, ele pode servir de conferência por fora; com um leitor treinado nele, essa conferência deixa de ser independente da leitura B.

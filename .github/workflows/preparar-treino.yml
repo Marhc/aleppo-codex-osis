@@ -1,15 +1,18 @@
 name: preparar-treino
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['leitor/livros.csv', 'leitor/pagina.py', 'leitor/alinhar.py']
+    inputs:
+      treino:
+        description: nome da ficha em leitor/treinos/
+        default: leningrado
 permissions:
   contents: read
 jobs:
   preparar:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    env:
+      TREINO: ${{ inputs.treino }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,8 +25,8 @@ jobs:
       - uses: actions/upload-artifact@v4       # só posições e números de palavra; as fotos não saem daqui
         with:
           name: treino-csv
-          path: leitor/treino.csv
+          path: leitor/treinos/${{ inputs.treino }}.csv
       - run: |
           echo INICIO-CSV
-          gzip -9c leitor/treino.csv | base64 -w 3000
+          gzip -9c "leitor/treinos/$TREINO.csv" | base64 -w 3000
           echo FIM-CSV

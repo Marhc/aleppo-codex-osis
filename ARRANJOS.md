@@ -7,7 +7,7 @@ O projeto tem dois objetivos: um **método aberto** para obter um texto confiáv
 | Leitura A | qualquer leitor que separe as palavras: pessoa, IA ou programa | Claude |
 | Leitura B | outro leitor, independente do primeiro | Kraken treinado em Alepo |
 | Controle | qualquer texto vocalizado com os mesmos versículos | Leningrado (OSHB/WLC) |
-| Texto de treino do leitor | qualquer texto vocalizado, se houver treino | `leitor/treino.json` |
+| Texto de treino do leitor | qualquer texto vocalizado, se houver treino | veja `leitor/treinos/` |
 | Decisão | pessoas que leiam hebraico com vogais e acentos | um revisor |
 
 Um arranjo melhor ou pior muda o **trabalho** e a **taxa de erro**, que são medidos. Não muda as regras: leituras seladas, controle que só aponta suspeitas, decisão humana e nível declarado.
@@ -42,11 +42,12 @@ python3 aleppo.py controle meu-texto
 O endereço pode ser uma URL. Cada livro fica fixado pelo SHA-256. Formatos:
 
 - `osis`: como o do OSHB.
+- `mam-json`: o do MAM-parsed-plus e do near-Aleppo.
 - `linhas`: um versículo por linha, `Jer.1.5 texto`, com `{ketiv|qere}` onde houver. `{|qere}` lê-se sem estar escrito; `{ketiv|}` está escrito e não se lê.
 
 Preencha a licença. Ela pode alcançar o que você publicar: trechos do controle aparecem em `divergencias/` e `revisao/`, e um modelo treinado pode herdar a licença do texto de treino.
 
-**Treinar com outro texto:** mude `texto` em `leitor/treino.json` e rode as automações `preparar-treino` e `treinar-leitor`. Em `leitor/modelo.json`, diga em `treinado_com` qual foi o texto.
+**Treinar com outro texto:** crie uma ficha em `leitor/treinos/` e rode as automações `preparar-treino` e `treinar-leitor` com o nome dela. Para aproveitar as linhas já localizadas, `TREINO=nome python3 leitor/treinar.py trocar-texto leningrado`. Em `leitor/modelo.json`, diga em `treinado_com` qual foi o texto.
 
 ## Arranjos: `arranjos/NOME.json`
 

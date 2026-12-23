@@ -1,0 +1,86 @@
+{
+ "nome": "near-Aleppo (Ben Denckla, a partir do MAM)",
+ "licenca": "CC BY-SA 4.0. Atribuição: Hebrew Wikisource, Miqra according to the Masorah; transformações de Ben Denckla. Usado aqui só para treinar o leitor e para medir por fora; não entra em leituras, controle nem decisões.",
+ "formato": "mam-json",
+ "url": "https://raw.githubusercontent.com/bdenckla/MAM-basics/{commit}/out/near-aleppo/plus/{livro}.json",
+ "commit": "70bb9a479b9160b62e02e17a53e07ca4ac4bfe25",
+ "arquivos": {
+  "1Kgs": [
+   "BC-Kings",
+   "מל\"א"
+  ],
+  "2Kgs": [
+   "BC-Kings",
+   "מל\"ב"
+  ],
+  "Jer": [
+   "C2-Jeremiah",
+   null
+  ],
+  "Hos": [
+   "CA-The-12-Minor-Prophets",
+   "הושע"
+  ],
+  "Joel": [
+   "CA-The-12-Minor-Prophets",
+   "יואל"
+  ],
+  "Amos": [
+   "CA-The-12-Minor-Prophets",
+   "עמוס"
+  ],
+  "Obad": [
+   "CA-The-12-Minor-Prophets",
+   "עבדיה"
+  ],
+  "Jonah": [
+   "CA-The-12-Minor-Prophets",
+   "יונה"
+  ],
+  "Mic": [
+   "CA-The-12-Minor-Prophets",
+   "מיכה"
+  ],
+  "Nah": [
+   "CA-The-12-Minor-Prophets",
+   "נחום"
+  ],
+  "Hab": [
+   "CA-The-12-Minor-Prophets",
+   "חבקוק"
+  ],
+  "Zeph": [
+   "CA-The-12-Minor-Prophets",
+   "צפניה"
+  ],
+  "Hag": [
+   "CA-The-12-Minor-Prophets",
+   "חגי"
+  ],
+  "Zech": [
+   "CA-The-12-Minor-Prophets",
+   "זכריה"
+  ],
+  "Mal": [
+   "CA-The-12-Minor-Prophets",
+   "מלאכי"
+  ]
+ },
+ "sha256": {
+  "1Kgs": "90a07b9545e9d5f574e154956beb87d1f69a5784c3cce950b4f7913d58cd5fe1",
+  "2Kgs": "90a07b9545e9d5f574e154956beb87d1f69a5784c3cce950b4f7913d58cd5fe1",
+  "Jer": "9b620d045f7567803e5ac5e0482323989122cd10cc9586daf516c83fd5200f87",
+  "Hos": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Joel": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Amos": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Obad": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Jonah": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Mic": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Nah": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Hab": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Zeph": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Hag": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Zech": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Mal": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0"
+ }
+}

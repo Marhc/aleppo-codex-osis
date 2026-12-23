@@ -120,7 +120,7 @@ def trava(texto=None):
 
 
 def buscar(t, livro):
-    lugar = t['url'].format(commit=t.get('commit', ''), livro=livro)
+    lugar = t['url'].format(commit=t.get('commit', ''), livro=t.get('arquivos', {}).get(livro, [livro])[0])
     if '://' in lugar:
         with urllib.request.urlopen(lugar, timeout=60) as r:
             return r.read()
@@ -147,7 +147,33 @@ def livro_controle(livro, texto=None):
         dados = buscar(t, livro)
     if sha256(dados) != t['sha256'][livro]:
         raise SystemExit(f'{texto}/{livro}: SHA-256 não confere; se o texto vem da internet, apague .cache e tente de novo')
+    if t.get('formato') == 'mam-json':
+        return mam_em_osis(dados, livro, t['arquivos'][livro][1])
     return linhas_em_osis(dados, livro) if t.get('formato') == 'linhas' else dados
+
+
+def mam_em_osis(dados, livro, parte):
+    """JSON do MAM-parsed-plus e do near-Aleppo. Lê só os campos de texto; um modelo desconhecido é erro, nunca palpite."""
+    def ler(x):
+        if isinstance(x, str):
+            return re.sub('[\u034f\u05af\u05bf\u05c6{}|]', '', x)
+        if isinstance(x, list):
+            return ''.join(map(ler, x))
+        n, p = x['tmpl_name'], x.get('tmpl_params', {})
+        if n.startswith('נוסח') or n.startswith('הערה-2') or n in ('מ:הערה-2', 'מ:קו״כ-אם-2', 'מ:אות-מיוחדת-במילה'):
+            return ler(p['1'])
+        if n in ('סס', 'ססס', 'פפ', 'פפפ', 'מ:ששש', 'ר0', 'ר1', 'ר2', 'ר3'):
+            return ' '
+        if n in ('כו״ק', 'קו״כ', 'מ:כו״ק מיוחד'):
+            return ' {' + letras(ler(p['1'])) + '|' + ler(p['2']) + '} '
+        if n in ('כתיב ולא קרי', 'קרי ולא כתיב'):
+            return ' {' + letras(ler(p['2'])) + '|} ' if n[0] == 'כ' else ' {|' + ler(p['2']) + '} '
+        if n in ('רווח בלי ניקוד', 'ניקוד בלי אות', 'ניקוד בלי אות ובלי רווח'):
+            return ''
+        raise SystemExit(f'{livro}: modelo desconhecido no JSON: {n}')
+    out = [f'{livro}.{c}.{v} {ler(cel[2])}' for b in json.loads(dados)['book39s'] if parte is None or b['sub_book_name'] == parte
+           for c, vs in b['chapters'].items() for v, cel in vs.items()]
+    return linhas_em_osis('\n'.join(out).encode(), livro)
 
 
 def linhas_em_osis(dados, livro):
