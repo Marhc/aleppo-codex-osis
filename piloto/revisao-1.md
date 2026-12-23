@@ -27,4 +27,4 @@ Um revisor, um dia, 18 erros. Os lugares plantados foram escolhidos onde a leitu
 
 ## Em andamento
 
-Um segundo teste mede a outra forma de revisar, a que a ferramenta usa: uma palavra por vez, com opções e sem dizer de onde vieram. São 33 palavras de outras colunas das mesmas páginas. SHA-256 do gabarito: ``.
+Um segundo teste mede a outra forma de revisar, a que a ferramenta usa: uma palavra por vez, com opções e sem dizer de onde vieram. São 33 palavras de outras colunas das mesmas páginas. SHA-256 do gabarito: `0ce3b44979766959690b7a835113be9106fe5452dff5044dc784ebc3c4d60a6b`.
