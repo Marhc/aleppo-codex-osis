@@ -1,0 +1,9 @@
+{
+ "tipo": "api",
+ "protocolo": "openai",
+ "url": "https://openrouter.ai/api/v1/chat/completions",
+ "chave": "OPENROUTER_API_KEY",
+ "modelo": "google/gemma-4-31b-it:free",
+ "linhas_por_recorte": 3,
+ "extra": {}
+}

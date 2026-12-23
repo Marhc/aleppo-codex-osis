@@ -233,6 +233,10 @@ class Leitores(Base):
         with self.assertRaises(SystemExit):
             executar.por_api(aleppo.ficha('leitores', 'teste'), 'teste', self.col, 'B', self.d, '')
 
+    def test_raciocinio_antes_da_resposta(self):
+        self.assertEqual(executar.aproveitar('<thought>1 אב talvez\n2 גד</thought>1 אָב\n2 גַּד', 1, 2, 'A'), ['1 אָב', '2 גַּד'])
+        self.assertIsNone(executar.aproveitar('<thought>1 אָב\n2 גַּד', 1, 2, 'A'))      # raciocínio que não terminou não é leitura
+
     def test_margem(self):
         self.assertEqual(executar.aproveitar('nenhuma', 4, 6, 'B-margem'), [])
         self.assertEqual(executar.aproveitar('5 בנו = בניו', 4, 6, 'B-margem'), ['5 בנו = בניו'])

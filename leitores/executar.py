@@ -100,6 +100,7 @@ def pedir(ficha, chave, texto, jpeg):
 
 def aproveitar(resposta, i, f, parte):
     """As linhas da resposta, ou None se ela não segue o formato. Nunca se corrige o que o leitor escreveu."""
+    resposta = re.sub(r"^\s*<(think|thought|thinking)>.*</\1>", "", resposta, flags=re.S)      # raciocínio que alguns modelos põem antes da resposta
     ls = [x.strip() for x in resposta.splitlines() if x.strip() and not x.strip().startswith('```')]
     if 'margem' in parte:
         if ls == ['nenhuma']:

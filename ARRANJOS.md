@@ -16,7 +16,7 @@ Um arranjo melhor ou pior muda o **trabalho** e a **taxa de erro**, que são med
 
 `python3 aleppo.py ler COLUNA PARTE LEITOR` baixa a foto, faz a leitura e a sela. PARTE é `A`, `B`, `A-margem` ou `B-margem`. Requer `pip install pillow`.
 
-**Serviço com chave de API.** Há fichas para `claude`, `chatgpt`, `gemini` e `local` (Ollama e parecidos, sem internet).
+**Serviço com chave de API.** Há fichas para `claude`, `chatgpt`, `gemini`, `openrouter-nemotron`, `openrouter-gemma` e `local` (Ollama e parecidos, sem internet).
 
 1. Preencha `modelo` na ficha com o nome que o serviço usa. O modelo precisa aceitar imagens.
 2. Defina a chave na variável de ambiente indicada em `chave`, por exemplo `export GEMINI_API_KEY=...`. **Nunca a escreva em arquivo.** No GitHub, cadastre-a em *Settings > Secrets and variables > Actions* e rode a automação **ler**.
