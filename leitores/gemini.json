@@ -3,7 +3,7 @@
  "protocolo": "openai",
  "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
  "chave": "GEMINI_API_KEY",
- "modelo": "",
+ "modelo": "gemini-4-hydrogen",
  "linhas_por_recorte": 3,
  "extra": {}
 }
