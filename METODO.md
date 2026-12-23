@@ -50,7 +50,8 @@ Os itens de qere trazem `qere` na coluna `camadas`.
 
 **5. Medição.** A comparação não vê um erro que A, B e controle repitam juntos. Por isso:
 
-- **Amostra:** uma pessoa que não participou confere todas as letras e sinais de trechos sorteados, com semente publicada antes. Conte os erros por camada e use `limite ERROS TOTAL`.
+- **Amostra:** duas pessoas que não participaram conferem, em separado, todas as letras e sinais de trechos sorteados, com semente publicada antes. Conte os erros por camada e use `limite ERROS TOTAL`.
+- **Erros plantados:** na cópia que cada uma recebe, troque sinais em lugares sorteados e publique antes o hash do gabarito. A parte que a pessoa acha mostra quanto vale o que ela confirmou. Num [teste](piloto/revisao-1.md), um revisor achou 8 de 18: sem essa medida, "nenhum erro encontrado" não significa "nenhum erro".
 - **Teste cego:** `cego` apaga letras e sinais da imagem em pontos sorteados. Publique `compromisso.txt` antes e o gabarito depois.
 
 **6. Publicação** com o nível e as taxas medidas.

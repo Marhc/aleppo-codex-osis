@@ -50,6 +50,6 @@ Em outros 5 lugares a foto difere do que trazem o MAM e o controle, e a segunda 
 3. Letras de enchimento anuladas pelo escriba (em Jr 1:6, `ידע` no fim da linha 12) não se transcrevem.
 4. Sof pasuq só quando está escrito.
 
-## Próximo passo
+## Depois do piloto
 
-Um segundo leitor e um revisor humano para os mesmos trechos, e páginas com texto de fato perdido.
+Um revisor humano conferiu estes trechos, com erros plantados: [resultado](revisao-1.md). Faltam um segundo leitor e páginas com texto de fato perdido.

@@ -1,4 +1,4 @@
-# Instrução de leitura, versão 3
+# Instrução de leitura, versão 4
 
 Dê ao leitor (pessoa ou IA) só a imagem da coluna e o texto abaixo da linha. Não diga o livro nem o versículo. Com IA, use uma conversa nova por coluna e envie recortes ampliados de 2 ou 3 linhas, com folga acima e abaixo: um acento cortado pela borda é lido errado.
 
@@ -20,6 +20,7 @@ Convenções:
 - `-` maqqef, `|` traço vertical entre palavras, `:` sof pasuq.
 - Letra incerta: escreva a mais provável e `?`. Sinal incerto ou talvez ausente: `~` depois da letra.
 - Perdido ou ilegível: `[n]`, com o número aproximado de letras. Não preencha.
+- Cuidado com a linha de cima: o sheva dela, logo acima de uma letra, parece um zaqef.
 - Sof pasuq só se estiver escrito. No fim da linha, às vezes falta.
 - Não transcreva letras de enchimento: no fim da linha, o escriba às vezes começa a palavra seguinte, anula-a com traços ou pontos em cima e a escreve inteira na linha de baixo.
 - Ignore o rafe (traço horizontal sobre a letra), os pequenos círculos da Massorá sobre as palavras, as margens e os enfeites de fim de linha.
