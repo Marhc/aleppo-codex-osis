@@ -14,7 +14,7 @@ import base64, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, u
 import aleppo as A
 
 AGENTE = 'aleppo-codex-osis/1.0 (https://github.com/Marhc/aleppo-codex-osis)'
-ESPERA = 5
+ESPERA, VEZES = 5, 10                       # até uns 10 minutos por recorte, se o serviço estiver sobrecarregado
 
 
 def endereco(url):
@@ -78,18 +78,18 @@ def pedir(ficha, chave, texto, jpeg):
     else:
         raise SystemExit(f'protocolo desconhecido: {ficha["protocolo"]}')
     dados = json.dumps({**corpo, **ficha.get('extra', {}), 'model': ficha['modelo']}).encode()
-    for vez in range(5):
+    for vez in range(VEZES):
         try:
             with urllib.request.urlopen(urllib.request.Request(ficha['url'], dados, cab), timeout=600) as r:
                 d = json.load(r)
             break
         except urllib.error.HTTPError as e:
-            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == 4:
+            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1:
                 raise SystemExit(f'o serviço recusou o pedido ({e.code}): {e.read().decode("utf-8", "replace")[:500]}')
         except urllib.error.URLError as e:
-            if vez == 4:
+            if vez == VEZES - 1:
                 raise SystemExit(f'sem resposta de {local.hostname}: {e.reason}')
-        time.sleep(ESPERA * 2 ** vez)
+        time.sleep(min(ESPERA * 2 ** vez, 120))
     try:
         t = ''.join(b.get('text', '') for b in d['content']) if ficha['protocolo'] == 'anthropic' else d['choices'][0]['message']['content']
     except (KeyError, IndexError, TypeError):
