@@ -107,7 +107,7 @@ def alinhar(lidas, P, limite=.25):
     melhor = {}
     for x, (i, c) in enumerate(cand):
         m = (1, None)
-        for y in range(max(0, x - 60), x):
+        for y in range(max(0, x - 900), x):
             j, d = cand[y]
             if j < i and c > d:
                 g = melhor[y][0] + (1 if c - d <= 40 * (i - j) + 20 else -5)     # salto: página que falta
