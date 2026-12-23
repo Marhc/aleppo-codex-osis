@@ -84,6 +84,7 @@ def pedir(ficha, chave, texto, jpeg):
                 d = json.load(r)
             break
         except urllib.error.HTTPError as e:
+            print(f'tentativa {vez + 1}: erro {e.code}', flush=True)
             if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1:
                 raise SystemExit(f'o serviço recusou o pedido ({e.code}): {e.read().decode("utf-8", "replace")[:500]}')
         except urllib.error.URLError as e:
@@ -144,6 +145,7 @@ def por_api(ficha, nome, col, parte, pasta, foto):
                 achadas = aproveitar(resposta, i, f, parte)
                 if achadas is not None:
                     break
+                print(f'linhas {i} a {f}, fora do formato: {resposta[:200]!r}', flush=True)
             else:
                 raise SystemExit(f'linhas {i} a {f}: o leitor não seguiu o formato em 3 tentativas. Última resposta:\n{resposta[:600]}')
             A.gravar(guardado, json.dumps({'linhas': achadas, 'modelo': modelo, 'resposta': resposta}, ensure_ascii=False))
