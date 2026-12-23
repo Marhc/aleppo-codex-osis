@@ -52,4 +52,4 @@ Em outros 5 lugares a foto difere do que trazem o MAM e o controle, e a segunda 
 
 ## Depois do piloto
 
-Um revisor humano conferiu estes trechos, com erros plantados: [resultado](revisao-1.md). Faltam um segundo leitor e páginas com texto de fato perdido.
+Um revisor humano conferiu estes trechos, com erros plantados, e depois decidiu entre opções em outros: [primeiro teste](revisao-1.md), [segundo teste](revisao-2.md). Faltam um segundo leitor e páginas com texto de fato perdido.

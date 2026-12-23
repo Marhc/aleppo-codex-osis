@@ -25,6 +25,6 @@ Uma única releitura de texto já escrito não serve para certificar uma coluna 
 
 Um revisor, um dia, 18 erros. Os lugares plantados foram escolhidos onde a leitura do piloto e o MAM concordam; as 10 palavras que não foram corrigidas foram reconferidas na foto por quem fez a leitura, não por terceiros.
 
-## Em andamento
+## Segundo teste
 
-Um segundo teste mede a outra forma de revisar, a que a ferramenta usa: uma palavra por vez, com opções e sem dizer de onde vieram. São 33 palavras de outras colunas das mesmas páginas. SHA-256 do gabarito: `0ce3b44979766959690b7a835113be9106fe5452dff5044dc784ebc3c4d60a6b`.
+Com opções, uma palavra por vez: [resultado](revisao-2.md).

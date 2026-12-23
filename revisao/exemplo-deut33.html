@@ -70,7 +70,7 @@ function mostra(){const it=D.itens[n],[,y,,a]=D.regiao,[x,l]=it.qere?D.margem:[D
  const d=dec[it.id];$('onde').textContent='Item '+(n+1)+' de '+D.itens.length+', linha '+it.linha+'. Decididos: '+Object.keys(dec).length+'.';
  $('ctx').textContent=it.contexto;
  $('guia').textContent=it.qere?'Item de margem. A palavra do texto é esta'+(it.contexto.includes('[+]')?' (a nota manda ler algo a mais depois dela):':':'):'O espaço [ ] marca o que decidir nesta palavra:';
- $('pergunta').textContent=it.qere?'Que qere a margem traz para ela? Só vale a nota com ק ou com יתיר (letra a mais). Números e outras notas da Massorá não contam.':'O que está escrito na imagem?';
+ $('pergunta').textContent=it.qere?'Que qere a margem traz para ela? Só vale a nota com ק ou com יתיר (letra a mais). Números e outras notas da Massorá não contam.':'O que está escrito na imagem? Na dúvida entre os traços de baixo: a tipeḥa se inclina, com o pé para a direita; a merkha é quase vertical.';
  $('ajuda').textContent=it.qere?'Outra resposta: só letras, sem vogais (? depois da letra incerta), ou "não se lê"':'Outra leitura (use ∅ para nenhuma letra; ~ depois da letra se continuar incerta)';$('outra').value=d&&!it.opcoes.includes(d.decisao)?d.decisao:'';$('nota').value=d?d.nota:'';
  $('ops').replaceChildren(...it.opcoes.map(o=>{const b=document.createElement('button');b.textContent=o;if(/[a-z]/.test(o))b.className='pt';b.setAttribute('aria-pressed',!!d&&d.decisao===o);b.onclick=()=>decide(o);return b}))}
 function decide(o){dec[D.itens[n].id]={decisao:o,nota:$('nota').value.trim()};guarda();mostra()}
