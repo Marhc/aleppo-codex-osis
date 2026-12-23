@@ -48,3 +48,21 @@ Decidido em 23/12/2026, para que nada do projeto dependa da licença do MAM (CC 
 **Um limite:** o leitor aprende com o Leningrado e o controle também é o Leningrado. Quando os dois concordam contra a primeira leitura, isso não vale como duas testemunhas.
 
 O modelo novo ainda parte do BiblIA, e por isso continua em CC BY-SA 4.0. A transcrição continua em CC0.
+
+### Resultado (23/12/2026)
+
+**O critério não foi cumprido: 37 erros no piloto, e o máximo era 31.** O `leitor-v1` continua em uso, e o modelo novo não foi publicado.
+
+| Piloto (39 linhas) | `leitor-v1` (MAM) | Novo (Leningrado) |
+|---|---|---|
+| Letras (610) | 7 | 10 |
+| Vogais (517) | 14 | 12 |
+| Acentos (145) | 10 | 15 |
+| **Total** | **31** | **37** |
+
+- **O ḥolam do nome divino sumiu:** 0 em 5 ocorrências, contra 5 em 5 no `leitor-v1`.
+- **Apareceu outro hábito:** 7 traços verticais (merkha ou gaʿya) a mais, contra 1 antes. É a diferença mais comum entre o Leningrado e o MAM no texto de treino.
+- **O treino parou no limite de 5 horas**, depois de 14 passagens, sem ter estabilizado: a melhor validação foi a da última passagem (98,2%).
+- A diferença de 6 erros em 39 linhas é pequena e pode ser acaso, mas o critério foi fixado antes e vale como está.
+
+Nas páginas de teste, contra o Leningrado: letras 1,2%, vogais 2,4%, acentos 12,0%. Não se comparam com as do `leitor-v1`, medidas contra o MAM.
