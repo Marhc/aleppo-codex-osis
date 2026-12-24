@@ -1,0 +1,15 @@
+{
+ "examinador": "claude-haiku-5-5-pensa",
+ "modelo": "claude-haiku-5-5",
+ "data": "2026-12-24",
+ "instrucao": "3947f016186b7fe14a7fa6724b7a2ffa7df36c99696aaba8d49132710c6d1188",
+ "parametros": {
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "high"
+  }
+ },
+ "sha256": "e3d91d53fc61bc15e8c33b4771858b795b9d3a48c5c6f9a637acd718d73cb268"
+}
