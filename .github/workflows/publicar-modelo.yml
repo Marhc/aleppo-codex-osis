@@ -8,6 +8,10 @@ on:
       versao:
         description: etiqueta da versão, por exemplo leitor-v1
         required: true
+      notas:
+        description: arquivo com a licença e as fontes deste modelo
+        required: true
+        default: leitor/MODELO.md
 permissions:
   contents: write
   actions: read
@@ -25,6 +29,7 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           VERSAO: ${{ inputs.versao }}
+          NOTAS: ${{ inputs.notas }}
         run: |
           arq=$(find modelo -name '*.safetensors'); sha256sum "$arq"
-          gh release create "$VERSAO" "$arq" --title "Leitor de Alepo ($VERSAO)" --notes-file leitor/MODELO.md
+          gh release create "$VERSAO" "$arq" --title "Leitor de Alepo ($VERSAO)" --notes-file "$NOTAS"
