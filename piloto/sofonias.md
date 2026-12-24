@@ -52,3 +52,5 @@ Com isso a parte 1 está encerrada: 92 pontos decididos, dos quais 3 continuam i
 | Nenhuma das opções (3:3, `אריות`: "só vejo o traço inferior") | 1 |
 
 Voltam na segunda olhada, pela mesma regra da parte 1, os 7 pontos das quatro últimas linhas da tabela e 5 sorteados. No de `אריות`, a página ganhou a opção com pataḥ, sem sheva.
+
+Em 2:9 (`גוי`), o controle tem um qere (`גויי`), e as duas leituras da margem dizem "nenhuma". A página da parte 2 não perguntava por esse ponto; ele foi levado ao revisor à parte.
