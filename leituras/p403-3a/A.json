@@ -1,0 +1,10 @@
+{
+ "leitor": "kraken-near-aleppo",
+ "versao": "leitor-near-aleppo-v1",
+ "data": "2026-12-24",
+ "instrucao": "leitor/modelo-near-aleppo.json sha256:88b2a2a335bf5ee6e3881f87200bc35ae87c4a59f096059944d0ed1f598d3f88",
+ "imagem_hash": "sha1:572071869f33fdf7a8e387a9edd26a0a1fa4397b",
+ "sha256_leitura": "27382cea2d21f125aad3ab4d2e8e17799f779e4a1dfd1337c7f6b3661eb13e9f",
+ "escrita_continua": true,
+ "treinado_com": "near-aleppo"
+}
