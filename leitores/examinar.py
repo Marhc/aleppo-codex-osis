@@ -5,6 +5,7 @@ de quem são, qual é a palavra ou qual é a do controle. As respostas ficam em 
 aleppo.py diz o que elas valem. Os recortes ficam em trabalho/, fora do repositório.
 """
 import csv, datetime, io, json, os, re, unicodedata
+from concurrent.futures import ThreadPoolExecutor
 
 import aleppo as A
 import executar as X
@@ -113,8 +114,7 @@ def main(nome_col):
     os.makedirs(pasta, exist_ok=True)
     im = Image.open(X.baixar_foto(col, pasta)).convert('RGB')
     S, div = pontos(col)
-    linhas, modelos = [], set()
-    for d in div:
+    def um(d):
         ops = opcoes(d)
         jpeg = recortar(im, S, lugares, *d['_i'])
         pedido = base + '\n\nOpções:\n\n' + '\n'.join(f'{k + 1}. {dizer(o)}' for k, (o, _) in enumerate(ops))
@@ -132,9 +132,18 @@ def main(nome_col):
                 print(f'{d["id"]}, fora do formato: {t[-200:]!r}', flush=True)
             n, nota = r or (0, 'o examinador não seguiu o formato em 3 tentativas')
             A.gravar(guardado, json.dumps([n, nota, modelo], ensure_ascii=False))
-        modelos.add(modelo)
-        linhas.append({'id': d['id'], 'escolha': ops[n - 1][1] if n else '?', 'nota': nota})
-        print(d['linha'], d['contexto'], [o for o, _ in ops], '->', linhas[-1]['escolha'], flush=True)
+        escolha = ops[n - 1][1] if n else '?'
+        print(d['linha'], d['contexto'], [o for o, _ in ops], '->', escolha, flush=True)
+        return modelo, {'id': d['id'], 'escolha': escolha, 'nota': nota}
+    with ThreadPoolExecutor(ficha.get('ao_mesmo_tempo', 4)) as ex:
+        tarefas = [ex.submit(um, d) for d in div]
+        try:
+            respostas = [t.result() for t in tarefas]
+        except BaseException:
+            for t in tarefas:
+                t.cancel()
+            raise
+    modelos, linhas = {m for m, _ in respostas}, [x for _, x in respostas]
     s = io.StringIO()
     w = csv.DictWriter(s, ['id', 'escolha', 'nota'], lineterminator='\n')
     w.writeheader(); w.writerows(linhas)
