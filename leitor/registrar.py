@@ -17,6 +17,9 @@ import aleppo as A
 
 FOTO = 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page{}-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg'
 MODELO, ARRANJO, K = 'modelo-near-aleppo.json', 'automatico', 7
+# a ordem importa: uma coluna pode ter o fim de um livro e o começo do seguinte
+ORDEM = ('Gen Exod Lev Num Deut Josh Judg 1Sam 2Sam 1Kgs 2Kgs Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal '
+         '1Chr 2Chr Ps Job Prov Ruth Song Eccl Lam Esth Dan Ezra Neh').split()
 FILA, FEITAS = os.path.join(RAIZ, 'fila.txt'), os.path.join(RAIZ, 'paginas.csv')
 
 
@@ -35,7 +38,7 @@ def pendentes():
 def biblia():
     """(letras de todo o controle, [(primeira letra, osisID)])"""
     texto, t, versos, n = A.arranjo({'arranjo': ARRANJO})['controle'], [], [], 0
-    for livro in A.trava(texto)['sha256']:
+    for livro in ORDEM:
         ids = [v.get('osisID') for v in A.ET.fromstring(A.livro_controle(livro, texto)).iter(A.NS + 'verse')]
         for i, S in A.controle(ids[0], ids[-1], None, texto):
             versos.append((n, i))
