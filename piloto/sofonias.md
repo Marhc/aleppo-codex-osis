@@ -54,3 +54,11 @@ Com isso a parte 1 está encerrada: 92 pontos decididos, dos quais 3 continuam i
 Voltam na segunda olhada, pela mesma regra da parte 1, os 7 pontos das quatro últimas linhas da tabela e 5 sorteados. No de `אריות`, a página ganhou a opção com pataḥ, sem sheva.
 
 Em 2:9 (`גוי`), o controle tem um qere (`גויי`), e as duas leituras da margem dizem "nenhuma". A página da parte 2 não perguntava por esse ponto; ele foi levado ao revisor à parte.
+
+**Segunda olhada da parte 2, 24/12/2026:**
+
+- Os 5 sorteados tiveram a mesma resposta nas duas vezes.
+- Em 3:3 (`אריות`), o revisor vê pataḥ sem sheva, contra as duas leituras e o controle (ḥaṭef pataḥ).
+- Em 2:14 (`זאת`), o revisor vê os dois acentos (gershayim e telisha gedola), como o controle. Cada leitura tinha visto só um deles.
+- Em 2:13, o `leitor-v2` lia letras a mais antes de `נינוה`; o revisor confirma que não existem.
+- Continuam incertos, com nota do revisor: 2:14 `ורבצו` (vê só o bet, sem dagesh), 3:3 `שפטיה` (há um sinal indefinido sobre o ṭet), 3:5 `בבקר` (vê só o bet com dagesh) e 3:5 `יתן` (a primeira letra "pode ser um zayin").
