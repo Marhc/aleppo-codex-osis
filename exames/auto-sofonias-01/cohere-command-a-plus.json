@@ -1,0 +1,10 @@
+{
+ "examinador": "cohere-command-a-plus",
+ "modelo": "command-a-plus-05-2026",
+ "data": "2026-12-24",
+ "instrucao": "3947f016186b7fe14a7fa6724b7a2ffa7df36c99696aaba8d49132710c6d1188",
+ "parametros": {
+  "reasoning_effort": "high"
+ },
+ "sha256": "b238bc0274eddfc010b212185ac3ebc95833feabc74fd32b8cad87dd5d11acbe"
+}
