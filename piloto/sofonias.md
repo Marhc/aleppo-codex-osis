@@ -88,3 +88,6 @@ Voltam na segunda olhada os 8 pontos das quatro últimas linhas da tabela, com `
 - Os pontos de 3:7 (`אכן`) e 3:11 (`קדשי`), prejudicados pelo recorte, foram decididos com a foto corrigida e confirmam a leitura A.
 - Continuam incertos: 3:9 `אהפך` (traço vertical sob o pe), 3:11 `אז` (sinal depois do zayin) e 3:13 `שארית` (resh).
 - Em 3:8 (`אפי`), o revisor viu gimel nas duas vezes, como o `leitor-v2`. O ponto vai a exame, ao lado de outras letras da coluna.
+- **Exame de 3:8, não cego:** depois de ver a comparação, o revisor decidiu pe, "muito descascado".
+
+Com isso a parte 3 está encerrada: 85 pontos decididos, dos quais 3 continuam incertos.
