@@ -40,3 +40,15 @@ Primeiro livro completo do projeto. Dez trechos novos (`sofonias-01` a `sofonias
 | 1:7 `קראיו` | incerto se há dagesh no qof | Remendo do pergaminho. |
 
 Com isso a parte 1 está encerrada: 92 pontos decididos, dos quais 3 continuam incertos (1:7, dois lugares, e 1:15).
+
+**Parte 2 (2:9 a 3:6), 24/12/2026:** 65 pontos respondidos por `revisor-1`, e nenhuma nota de qere nas margens.
+
+| Resposta | Pontos |
+|---|---|
+| Confirma a leitura A | 58 |
+| Confirma só a leitura B | 1 |
+| Confirma só o controle | 1 |
+| Continua incerto | 4 |
+| Nenhuma das opções (3:3, `אריות`: "só vejo o traço inferior") | 1 |
+
+Voltam na segunda olhada, pela mesma regra da parte 1, os 7 pontos das quatro últimas linhas da tabela e 5 sorteados. No de `אריות`, a página ganhou a opção com pataḥ, sem sheva.

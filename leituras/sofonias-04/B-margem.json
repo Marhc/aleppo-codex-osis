@@ -1,0 +1,8 @@
+{
+ "leitor": "revisor-1",
+ "versao": "leitura em foto da coluna com as margens",
+ "data": "2026-12-24",
+ "instrucao": "prompts/margem.md sha256:25465e0b688da84dee8b20c29acbf5d2cedfe63e7d1f44dd289fbff62ba68fae",
+ "imagem_hash": "sha1:0ba73bf70b96fd5d807fb78201cedfe6297e90b6",
+ "sha256_leitura": "a29478cc861758df0e562d77f711fd25d7e21e2e2a5b0c4f7b0617448819f1c8"
+}
