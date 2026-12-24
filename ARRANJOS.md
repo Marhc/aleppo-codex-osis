@@ -26,7 +26,7 @@ Outro serviço: copie uma ficha e mude `url`, `chave` e `modelo`. `protocolo` é
 
 O recorte da foto é enviado ao serviço. Confira os termos dele, o preço e os direitos da imagem. O protocolo `openai` já leu uma passagem num serviço real (Google, Gemini 3.8 Flash). O `anthropic` só foi testado com um serviço simulado.
 
-**Programa local.** Com `"tipo": "programa"`, `comando` pode ser qualquer programa que escreva em `{saida}` uma linha `NÚMERO TEXTO` por linha do manuscrito. Ele pode receber `{foto}` ou `{recortes}` (pasta com um recorte por linha). Se não separa palavras, declare `"escrita_continua": true`; nesse caso só serve como B.
+**Programa local.** Com `"tipo": "programa"`, `comando` pode ser qualquer programa que escreva em `{saida}` uma linha `NÚMERO TEXTO` por linha do manuscrito. Ele pode receber `{foto}` ou `{recortes}` (pasta com um recorte por linha). Se não separa palavras, declare `"escrita_continua": true`; se for a leitura A, a divisão de palavras vem do controle.
 
 **Pessoa, ou conversa num site.** Siga `prompts/leitura.md`, escreva o arquivo em `leituras/COLUNA/` e sele com `registrar`.
 
@@ -52,6 +52,17 @@ Preencha a licença. Ela pode alcançar o que você publicar: trechos do control
 ## Arranjos: `arranjos/NOME.json`
 
 Dizem qual é o controle e como funciona a triagem. A coluna `arranjo` de `colunas.csv` escolhe um. Para comparar dois arranjos na mesma passagem, registre-a duas vezes, com nomes diferentes.
+
+## O arranjo `automatico` (em teste)
+
+Dois leitores treinados fazem as leituras, uma IA geral examina o que sobra e uma pessoa decide no fim. São duas filas no GitHub Actions, que não esperam uma pela outra:
+
+- **leitores**: lê as páginas listadas em `fila.txt`. Acha as linhas, descobre os versículos comparando com o controle, registra as colunas e faz as leituras A e B. Para ler mais páginas, acrescente uma faixa ao arquivo.
+- **examinador**: pega cada coluna já lida e sem exame. Vê só o recorte e as opções embaralhadas, sem saber de quem é cada uma. As respostas ficam em `exames/`.
+
+O exame **não é uma decisão**. Só conta quando confirma o controle, e mesmo assim só depois de as decisões das pessoas provarem que esse tipo de resposta é seguro, pela mesma regra da triagem abaixo. Se contraria o controle ou fica em dúvida, decide uma pessoa.
+
+Limites próprios: a divisão de palavras, o maqqef, o paseq e o sof pasuq vêm do controle, porque os leitores não os leem; da margem, só se conferem os lugares em que o controle tem qere. O OSIS avisa disso. Para comparar outro examinador, rode a automação **examinador** com o nome da ficha.
 
 ## Triagem: cada arranjo prova a sua
 
