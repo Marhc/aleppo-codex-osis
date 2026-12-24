@@ -1,4 +1,6 @@
-"""Manda a um examinador de IA, um a um, os pontos que a triagem não resolveu. Chamado por: aleppo.py examinar COLUNA
+"""Manda a um examinador de IA, um a um, os pontos que a triagem não resolveu. Chamado por:
+
+    aleppo.py examinar COLUNA [EXAMINADOR]      sem EXAMINADOR, o do arranjo; outro serve só para comparar
 
 O examinador é uma ficha de leitores/ com tipo "api"; o arranjo diz qual. Ele vê o recorte e as opções embaralhadas, sem saber
 de quem são, qual é a palavra ou qual é a do controle. As respostas ficam em exames/COLUNA/EXAMINADOR.csv, e não são decisões:
@@ -79,13 +81,15 @@ def recortar(im, S, lugares, i1, i2):
     return b.getvalue()
 
 
-def ler_resposta(t, n):
-    """(número escolhido ou 0, descrição); None se não seguiu o formato."""
-    t = re.sub(r'^\s*<(think|thought|thinking)>.*</\1>', '', t, flags=re.S).strip()
-    m = re.search(r'RESPOSTA:\W*(\d+)\W*$', t)
-    if not m or int(m[1]) > n:
-        return None
-    return int(m[1]), ' '.join(t[:m.start()].split())[:400]
+def ler_respostas(t, ns):
+    """[(opção ou 0, descrição)] dos pontos respondidos, None nos que faltam ou fogem do formato. ns: quantas opções há em cada um."""
+    t = re.sub(r'^\s*<(think|thought|thinking)>.*</\1>', '', t, flags=re.S)
+    out = [None] * len(ns)
+    for m in re.finditer(r'^\W*PONTO\W*(\d+)\W*?[:.\-–]\s*(.*?)[\s*]*RESPOSTA\W*(\d+)\W*$', t, flags=re.M | re.S):
+        k, n = int(m[1]) - 1, int(m[3])
+        if 0 <= k < len(ns) and n <= ns[k]:
+            out[k] = (n, ' '.join(m[2].split())[:400])
+    return out
 
 
 def pontos(col):
@@ -94,10 +98,10 @@ def pontos(col):
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and d['triagem'] != 'regra']
 
 
-def main(nome_col):
+def main(nome_col, nome=None):
     from PIL import Image
     col = next((c for c in A.colunas() if c['coluna'] == nome_col), None)
-    nome = col and A.arranjo(col).get('examinador')
+    nome = nome or col and A.arranjo(col).get('examinador')
     if not nome:
         raise SystemExit('a coluna precisa estar em colunas.csv, com um arranjo que tenha "examinador"')
     ficha, alvo = A.ficha('leitores', nome), A.P('exames', nome_col, nome)
@@ -114,31 +118,41 @@ def main(nome_col):
     os.makedirs(pasta, exist_ok=True)
     im = Image.open(X.baixar_foto(col, pasta)).convert('RGB')
     S, div = pontos(col)
-    def um(d):
-        ops = opcoes(d)
-        jpeg = recortar(im, S, lugares, *d['_i'])
-        pedido = base + '\n\nOpções:\n\n' + '\n'.join(f'{k + 1}. {dizer(o)}' for k, (o, _) in enumerate(ops))
-        marca = A.sha256(json.dumps([ficha['url'], ficha['modelo'], ficha.get('extra'), pedido]).encode() + jpeg)[:16]
-        guardado = os.path.join(pasta, f'exame-{marca}.json')       # interrompido, continua de onde parou
-        if os.path.exists(guardado):
-            with open(guardado, encoding='utf-8') as g:
-                n, nota, modelo = json.load(g)
-        else:
-            for _ in range(3):
-                t, modelo = X.pedir(ficha, chave, pedido, jpeg)
-                r = ler_resposta(t, len(ops))
+    def bloco(ds):
+        """Vários pontos num pedido só, porque os serviços limitam o número de pedidos. Os sem resposta são perguntados outra vez."""
+        itens, prontos = [], {}
+        for d in ds:
+            ops, jpeg = opcoes(d), recortar(im, S, lugares, *d['_i'])
+            texto = '\n'.join(f'{k + 1}. {dizer(o)}' for k, (o, _) in enumerate(ops))
+            marca = A.sha256(json.dumps([ficha['url'], ficha['modelo'], ficha.get('extra'), base, texto]).encode() + jpeg)[:16]
+            itens.append((d, ops, jpeg, texto, os.path.join(pasta, f'exame-{marca}.json')))
+            if os.path.exists(itens[-1][4]):                        # interrompido, continua de onde parou
+                with open(itens[-1][4], encoding='utf-8') as g:
+                    prontos[d['id']] = json.load(g)
+        for _ in range(3):
+            faltam = [x for x in itens if x[0]['id'] not in prontos]
+            if not faltam:
+                break
+            pedido = base + '\n\nOpções:\n\n' + '\n\n'.join(f'PONTO {k}\n{x[3]}' for k, x in enumerate(faltam, 1))
+            t, modelo = X.pedir(ficha, chave, pedido, [(f'PONTO {k}', x[2]) for k, x in enumerate(faltam, 1)])
+            rs = ler_respostas(t, [len(x[1]) for x in faltam])
+            if None in rs:
+                print(f'{rs.count(None)} de {len(rs)} fora do formato: {t[-300:]!r}', flush=True)
+            for x, r in zip(faltam, rs):
                 if r:
-                    break
-                print(f'{d["id"]}, fora do formato: {t[-200:]!r}', flush=True)
-            n, nota = r or (0, 'o examinador não seguiu o formato em 3 tentativas')
-            A.gravar(guardado, json.dumps([n, nota, modelo], ensure_ascii=False))
-        escolha = ops[n - 1][1] if n else '?'
-        print(d['linha'], d['contexto'], [o for o, _ in ops], '->', escolha, flush=True)
-        return modelo, {'id': d['id'], 'escolha': escolha, 'nota': nota}
+                    prontos[x[0]['id']] = [*r, modelo]
+                    A.gravar(x[4], json.dumps(prontos[x[0]['id']], ensure_ascii=False))
+        out = []
+        for d, ops, *_ in itens:
+            n, nota, modelo = prontos.get(d['id'], (0, 'o examinador não seguiu o formato em 3 tentativas', ficha['modelo']))
+            out.append((modelo, {'id': d['id'], 'escolha': ops[n - 1][1] if n else '?', 'nota': nota}))
+            print(d['linha'], d['contexto'], [o for o, _ in ops], '->', out[-1][1]['escolha'], flush=True)
+        return out
+    por = ficha.get('pontos_por_pedido', 1)
     with ThreadPoolExecutor(ficha.get('ao_mesmo_tempo', 4)) as ex:
-        tarefas = [ex.submit(um, d) for d in div]
+        tarefas = [ex.submit(bloco, div[k:k + por]) for k in range(0, len(div), por)]
         try:
-            respostas = [t.result() for t in tarefas]
+            respostas = [r for t in tarefas for r in t.result()]
         except BaseException:
             for t in tarefas:
                 t.cancel()

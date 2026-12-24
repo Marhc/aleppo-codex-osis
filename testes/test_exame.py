@@ -19,10 +19,9 @@ class Exame(unittest.TestCase):
         self.assertEqual(len(E.opcoes(ponto('אֱ', 'אֱ', 'אֱ', 'conferir'))), 3)      # nunca uma pergunta de uma opção só
 
     def test_resposta(self):
-        self.assertEqual(E.ler_resposta('Vejo um traço.\n\nRESPOSTA: 2', 2), (2, 'Vejo um traço.'))
-        self.assertEqual(E.ler_resposta('**RESPOSTA: 0**', 2)[0], 0)
-        self.assertIsNone(E.ler_resposta('RESPOSTA: 3', 2))
-        self.assertIsNone(E.ler_resposta('acho que é a 2', 2))
+        t = 'PONTO 1: Vejo um traço.\nRESPOSTA: 2\n\n**PONTO 2:** Nada: só mancha.\n**RESPOSTA: 0**\n\nPONTO 3: x\nRESPOSTA: 9\n'
+        self.assertEqual(E.ler_respostas(t, [2, 3, 2, 2]), [(2, 'Vejo um traço.'), (0, 'Nada: só mancha.'), None, None])
+        self.assertEqual(E.ler_respostas('acho que é a 2', [2]), [None])
 
     def test_so_conta_quando_confirma_o_controle(self):
         d = ponto('בָ', 'בַ', 'בֶ')

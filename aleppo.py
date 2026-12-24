@@ -1078,7 +1078,7 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import executar
         executar.main(*r)
-    elif cmd == 'examinar' and len(r) == 1:
+    elif cmd == 'examinar' and len(r) in (1, 2):
         sys.path.insert(0, P('leitores'))
         import examinar
         examinar.main(*r)

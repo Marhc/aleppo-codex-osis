@@ -5,5 +5,7 @@
  "chave": "GEMINI_API_KEY",
  "modelo": "gemma-4-31b-it",
  "linhas_por_recorte": 3,
- "extra": {}
+ "extra": {},
+ "pontos_por_pedido": 6,
+ "ao_mesmo_tempo": 2
 }

@@ -61,20 +61,24 @@ def recortes(foto, col, parte, por):
 
 
 def pedir(ficha, chave, texto, jpeg):
-    """(resposta, modelo que respondeu)"""
-    b64, local = base64.b64encode(jpeg).decode(), urllib.parse.urlparse(ficha['url'])
+    """(resposta, modelo que respondeu). jpeg é uma imagem, ou uma lista de (legenda, imagem)."""
+    local = urllib.parse.urlparse(ficha['url'])
+    partes = [(None, jpeg)] if isinstance(jpeg, bytes) else jpeg
+    b64 = lambda j: base64.b64encode(j).decode()
     if local.scheme != 'https' and local.hostname not in ('localhost', '127.0.0.1', '::1'):
         raise SystemExit('só se usa http com um serviço no próprio computador')
     cab = {'Content-Type': 'application/json', 'User-Agent': AGENTE}
     if ficha['protocolo'] == 'anthropic':
         cab.update({'x-api-key': chave, 'anthropic-version': '2023-06-01'})
         corpo = {'max_tokens': 16000, 'messages': [{'role': 'user', 'content': [
-            {'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': b64}}, {'type': 'text', 'text': texto}]}]}
+            *(x for t, j in partes for x in ([{'type': 'text', 'text': t}] if t else []) + [{'type': 'image', 'source': {'type': 'base64', 'media_type': 'image/jpeg', 'data': b64(j)}}]),
+            {'type': 'text', 'text': texto}]}]}
     elif ficha['protocolo'] == 'openai':
         if chave:
             cab['Authorization'] = 'Bearer ' + chave
         corpo = {'messages': [{'role': 'user', 'content': [
-            {'type': 'text', 'text': texto}, {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + b64}}]}]}
+            {'type': 'text', 'text': texto},
+            *(x for t, j in partes for x in ([{'type': 'text', 'text': t}] if t else []) + [{'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + b64(j)}}])]}]}
     else:
         raise SystemExit(f'protocolo desconhecido: {ficha["protocolo"]}')
     dados = json.dumps({**corpo, **ficha.get('extra', {}), 'model': ficha['modelo']}).encode()
@@ -85,8 +89,9 @@ def pedir(ficha, chave, texto, jpeg):
             break
         except urllib.error.HTTPError as e:
             print(f'tentativa {vez + 1}: erro {e.code}', flush=True)
-            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1:
-                raise SystemExit(f'o serviço recusou o pedido ({e.code}): {e.read().decode("utf-8", "replace")[:500]}')
+            motivo = e.read().decode('utf-8', 'replace')
+            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1 or 'per day' in motivo or 'per-day' in motivo:
+                raise SystemExit(f'o serviço recusou o pedido ({e.code}): {motivo[:700]}')      # cota do dia: não adianta insistir
         except urllib.error.URLError as e:
             if vez == VEZES - 1:
                 raise SystemExit(f'sem resposta de {local.hostname}: {e.reason}')

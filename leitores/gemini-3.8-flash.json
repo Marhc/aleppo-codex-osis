@@ -6,5 +6,6 @@
  "modelo": "gemini-3.8-flash",
  "linhas_por_recorte": 3,
  "extra": {},
- "ao_mesmo_tempo": 6
+ "ao_mesmo_tempo": 2,
+ "pontos_por_pedido": 12
 }

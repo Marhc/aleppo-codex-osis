@@ -1,13 +1,13 @@
 # Instrução do exame
 
-Vai junto com cada recorte enviado ao examinador do arranjo. Mudar este texto recomeça a contagem de provas da triagem.
+Vai junto com os recortes enviados ao examinador do arranjo. Mudar este texto recomeça a contagem de provas da triagem.
 
 ---
-A imagem é um recorte ampliado de um manuscrito hebraico medieval com vogais e acentos (o Códice de Alepo). Em cima está o trecho ampliado; embaixo, a linha inteira, com o trecho marcado por um retângulo vermelho.
+Cada imagem, chamada PONTO 1, PONTO 2 etc., é um recorte ampliado de um manuscrito hebraico medieval com vogais e acentos (o Códice de Alepo). Em cima está o trecho ampliado; embaixo, a linha inteira, com o trecho marcado por um retângulo vermelho.
 
 Dois triângulos vermelhos, um no alto e outro na base do trecho ampliado, apontam o lugar a examinar. Podem estar um pouco deslocados.
 
-Diga qual das opções descreve o que está ESCRITO nesse lugar. Responda só pelo que se vê na tinta. Não complete pela gramática, pelo sentido nem pela lembrança de alguma edição: o manuscrito pode diferir das edições, e é justamente isso que se quer saber.
+Os pontos não têm relação entre si: examine um de cada vez, na sua imagem. Para cada um, diga qual das suas opções descreve o que está ESCRITO nesse lugar. Responda só pelo que se vê na tinta. Não complete pela gramática, pelo sentido nem pela lembrança de alguma edição: o manuscrito pode diferir das edições, e é justamente isso que se quer saber.
 
 Sobre as formas:
 
@@ -19,8 +19,9 @@ Sobre as formas:
 - Sinais das linhas de cima e de baixo invadem o recorte. Não os conte.
 - A tinta pode ter descascado, deixando só o contorno do traço.
 
-Descreva em uma ou duas frases o que vê no lugar apontado. Depois escreva, sozinha na última linha:
+Para cada ponto, descreva em uma ou duas frases o que vê no lugar apontado e dê a resposta, exatamente assim, sem pular nenhum:
 
+PONTO 1: descrição
 RESPOSTA: N
 
 N é o número da opção. Use 0 se não der para decidir ou se nenhuma opção servir. É melhor responder 0 do que adivinhar.

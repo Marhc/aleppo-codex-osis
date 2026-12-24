@@ -3,18 +3,25 @@
 name: examinador
 on:
   workflow_dispatch:
+    inputs:
+      examinador:
+        description: "só para comparar: outra ficha de leitores/ (vazio: a do arranjo, na fila)"
+      colunas:
+        description: "com outro examinador: que colunas, separadas por espaço"
   schedule:
     - cron: '43 */2 * * *'
 permissions:
   contents: write
   actions: write
-concurrency: examinador
+concurrency: examinador-${{ inputs.examinador }}
 jobs:
   examinar:
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
+      EXAMINADOR: ${{ inputs.examinador }}
+      COLUNAS: ${{ inputs.colunas }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,8 +31,8 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: trabalho/exame-*.json
-          key: exame-${{ github.run_id }}
-          restore-keys: exame-
+          key: exame-${{ inputs.examinador }}-${{ github.run_id }}
+          restore-keys: exame-${{ inputs.examinador }}-
       - name: examinar
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -38,9 +45,13 @@ jobs:
           fim=$((SECONDS + 18000))
           while [ $SECONDS -lt $fim ]; do
             git pull -q --rebase
-            c=$(python aleppo.py fila exame | head -1)
+            if [ -n "$EXAMINADOR" ]; then
+              c=$(for x in $COLUNAS; do [ -e "exames/$x/$EXAMINADOR.json" ] || echo "$x"; done | head -1)
+            else
+              c=$(python aleppo.py fila exame | head -1)
+            fi
             [ -n "$c" ] || { echo "fila vazia"; break; }
-            timeout $((fim - SECONDS + 600)) python aleppo.py examinar "$c" || { echo "::warning::parou em $c; o próximo horário retoma"; break; }
+            timeout $((fim - SECONDS + 600)) python aleppo.py examinar "$c" $EXAMINADOR || { echo "::warning::parou em $c; o próximo horário retoma"; break; }
             git add exames && git commit -qm "Exame de $c"
             for vez in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 7; done
           done
@@ -48,6 +59,6 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: trabalho/exame-*.json
-          key: exame-${{ github.run_id }}
+          key: exame-${{ inputs.examinador }}-${{ github.run_id }}
       - if: always()
         run: gh workflow run gerar.yml
