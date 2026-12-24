@@ -164,7 +164,7 @@ def mam_em_osis(dados, livro, parte):
         if isinstance(x, list):
             return ''.join(map(ler, x))
         n, p = x['tmpl_name'], x.get('tmpl_params', {})
-        if n.startswith('נוסח') or n.startswith('הערה-2') or n in ('מ:הערה-2', 'מ:קו״כ-אם-2', 'מ:אות-מיוחדת-במילה'):
+        if n.startswith('נוסח') or n.startswith('הערה-2') or n in ('מ:הערה-2', 'מ:קו״כ-אם-2', 'מ:אות-מיוחדת-במילה', 'מ:אות תלויה', 'מ:אות-ג', 'מ:אות-ק'):
             return ler(p['1'])
         if n in ('סס', 'ססס', 'פפ', 'פפפ', 'מ:ששש', 'ר0', 'ר1', 'ר2', 'ר3'):
             return ' '

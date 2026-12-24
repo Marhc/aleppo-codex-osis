@@ -1,0 +1,75 @@
+# Lê o códice inteiro com o leitor atual e associa cada linha ao texto de treino. Grava leitor/treinos/codice.csv (só posições e
+# números de palavra; as fotos não saem daqui) e chama o treino das duas metades. Ninguém precisa acompanhar.
+name: preparar-codice
+on:
+  workflow_dispatch:
+    inputs:
+      ultima: {description: última página do PDF, default: '600'}
+permissions:
+  contents: write
+  actions: write
+concurrency: preparar-codice
+jobs:
+  faixas:
+    runs-on: ubuntu-24.04
+    outputs:
+      f: ${{ steps.f.outputs.f }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        env:
+          U: ${{ inputs.ultima }}
+        run: python3 -c "import json,os;u=int(os.environ['U']);print('f='+json.dumps([f'{a}-{min(u,a+24)}' for a in range(1,u+1,25)]))" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - run: |
+          python3 aleppo.py controle leningrado
+          python3 aleppo.py controle near-aleppo
+  achar:
+    needs: faixas
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      max-parallel: 6
+      matrix:
+        faixa: ${{ fromJSON(needs.faixas.outputs.f) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - run: python leitor/codice.py achar "$F" "$F.csv"
+        env:
+          F: ${{ matrix.faixa }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linhas-${{ matrix.faixa }}
+          path: ${{ matrix.faixa }}.csv
+  juntar:
+    needs: achar
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: linhas-*
+          path: /tmp/linhas
+      - run: python3 leitor/codice.py juntar /tmp/linhas | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leitor/treinos/codice.csv
+          git diff --cached --quiet || (git commit -qm "Linhas do códice inteiro para o treino" && git pull -q --rebase && git push -q)
+          gh workflow run treinar-codice.yml -f metade=1
+          gh workflow run treinar-codice.yml -f metade=2

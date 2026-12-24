@@ -1,0 +1,58 @@
+# Treina o leitor numa metade do códice (leitor/codice.py). Um trabalho do GitHub dura no máximo 6 horas: se o treino ainda melhora
+# quando o tempo acaba, a etapa seguinte começa sozinha do melhor modelo. No fim, o modelo fica em "Artifacts"; nada é publicado.
+name: treinar-codice
+on:
+  workflow_dispatch:
+    inputs:
+      metade: {description: metade do códice, type: choice, options: ['1', '2'], required: true}
+      etapa: {description: número da etapa, default: '1'}
+      anterior: {description: execução da etapa anterior (vazio na primeira)}
+permissions:
+  contents: read
+  actions: write
+concurrency: treinar-codice-${{ inputs.metade }}
+jobs:
+  treinar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    env:
+      METADE: ${{ inputs.metade }}
+      ETAPA: ${{ inputs.etapa }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+          mkdir -p trabalho
+      - if: inputs.anterior != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: codice-${{ inputs.metade }}
+          path: base
+          run-id: ${{ inputs.anterior }}
+          github-token: ${{ github.token }}
+      - run: if [ -d base ]; then cp "$(find base -name '*.safetensors')" trabalho/base.safetensors; fi
+      - id: t
+        run: |
+          export COLUMNS=200
+          python leitor/codice.py treinar "$METADE" trabalho --so-preparar
+          passo=$([ "$ETAPA" = 1 ] && echo 0.0005 || echo 0.0002)
+          codigo=0
+          timeout 290m python leitor/codice.py treinar "$METADE" trabalho -B 4 -r $passo -q early --lag 4 -N 80 > treino.log 2>&1 || codigo=$?
+          tr '\r' '\n' < treino.log | grep -v '^\s*$' | tail -60
+          ls -la trabalho/modelo
+          melhor=$(ls trabalho/modelo/*.ckpt | sort -t- -k2 -n | tail -1)
+          echo "melhor: $melhor (código $codigo)" | tee -a "$GITHUB_STEP_SUMMARY"
+          ketos convert -o "codice-$METADE.safetensors" "$melhor"
+          sha256sum "codice-$METADE.safetensors" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: codice-${{ inputs.metade }}
+          path: codice-${{ inputs.metade }}.safetensors
+      - if: steps.t.outputs.codigo == '124' && fromJSON(inputs.etapa) < 4
+        run: gh workflow run treinar-codice.yml -f metade="$METADE" -f etapa=$((ETAPA + 1)) -f anterior="$GITHUB_RUN_ID"

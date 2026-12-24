@@ -64,6 +64,42 @@
   "Mal": [
    "CA-The-12-Minor-Prophets",
    "מלאכי"
+  ],
+  "Josh": [
+   "B1-Joshua",
+   null
+  ],
+  "Judg": [
+   "B2-Judges",
+   null
+  ],
+  "1Sam": [
+   "BA-Samuel",
+   "שמ\"א"
+  ],
+  "2Sam": [
+   "BA-Samuel",
+   "שמ\"ב"
+  ],
+  "Isa": [
+   "C1-Isaiah",
+   null
+  ],
+  "Ezek": [
+   "C3-Ezekiel",
+   null
+  ],
+  "1Chr": [
+   "FC-Chronicles",
+   "דה\"א"
+  ],
+  "2Chr": [
+   "FC-Chronicles",
+   "דה\"ב"
+  ],
+  "Deut": [
+   "A5-Deuter",
+   null
   ]
  },
  "sha256": {
@@ -81,6 +117,15 @@
   "Zeph": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
   "Hag": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
   "Zech": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
-  "Mal": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0"
+  "Mal": "efe811e815834e95707c6cc93bbe6d795d0ddd8f2455e78b4d7801cb62cf3ed0",
+  "Josh": "996088d6e8b65de653e91a242d21e0250c92cfa01a17ef8fdadf18ca68924abe",
+  "Judg": "f3791fa3fa0dc951c1f9e7f0bee4d1f026282dd703267e75ec1f43f2d8ff5c33",
+  "1Sam": "60f1e39b2cbb943fcb141571b71462154ed1df2c5cda13cfa646c94cb735891c",
+  "2Sam": "60f1e39b2cbb943fcb141571b71462154ed1df2c5cda13cfa646c94cb735891c",
+  "Isa": "746b8467e59eb6acc14c35b817b42b57238ab915b04889ad96aebb2b8273428a",
+  "Ezek": "cbe538e97084d56ebc25899a1091fb979f66cd1c78990af3b4b23fffa4974609",
+  "1Chr": "31305a0e45cc06a5660745cac7f458b01bdf5e49b905a7c007020e3102157e85",
+  "2Chr": "31305a0e45cc06a5660745cac7f458b01bdf5e49b905a7c007020e3102157e85",
+  "Deut": "a86aa5087ebdf6e85faa54ed078406a43eaef5e407f63888f01ecb5ab7f74cba"
  }
 }
