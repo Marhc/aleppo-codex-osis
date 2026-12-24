@@ -569,18 +569,14 @@ def exame(col):
 def classificar(d, col, ex=None):
     """(classe, valor que a regra aceitaria), ou (None, None) se o ponto vai sempre para revisão.
 
-    Primeiro valem as leituras. No que elas não resolvem, o exame conta só quando confirma o controle: se o contraria, ou
-    fica em dúvida, decide uma pessoa."""
+    Só as leituras contam. O exame por IA nunca faz aceitar um valor: medido em Sofonias, ele às vezes fica com o controle onde
+    Alepo difere, e isso poria no texto uma leitura que não é do manuscrito. Se todos concordam, menos o exame, decide uma pessoa."""
     cl, valor = pelas_leituras(d, col)
-    escolhas, quem = exame(col) if ex is None else ex
-    e = escolhas.get(d['id'])
-    if cl or not e or '?' in e or d['camadas'] == 'qere' or d['tipo'] == 'lacuna':
-        return cl, valor
+    e = (exame(col) if ex is None else ex)[0].get(d['id'])
     v = lambda t: [(s['c'], forma(s['s'])) for s in ler_sinais('' if t == '∅' else t)]
-    if v(e) != v(d['controle']):
+    if cl and e and ('?' in e or v(e) != v(valor)):
         return None, None
-    com = 'um leitor' if v(e) in (v(d['A']), v(d['B'])) else 'nenhum leitor'
-    return f'exame e controle concordam, com {com} ({quem})', e
+    return cl, valor
 
 
 def pelas_leituras(d, col):
