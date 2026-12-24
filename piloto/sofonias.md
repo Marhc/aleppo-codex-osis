@@ -79,3 +79,12 @@ Com isso a parte 2 está encerrada: 65 pontos e 1 qere decididos, dos quais 4 po
 **Segundo defeito dos recortes:** quando a linha termina com letras de enchimento do escriba, o programa as contava como texto, e o recorte saía deslocado. Na parte 3, isso atrapalhou pontos de 3:7 e 3:11. Na parte 4, os limites das 26 linhas foram medidos à mão antes da revisão.
 
 Voltam na segunda olhada os 8 pontos das quatro últimas linhas da tabela, com `עלילותיך` numa só pergunta, e 5 sorteados.
+
+**Segunda olhada da parte 3, 24/12/2026:**
+
+- Dos 5 sorteados, 4 tiveram a mesma resposta. No quinto (3:13 `שארית`), o revisor havia escolhido resh e passou a "incerto, parece um resh". Nas três partes, 14 de 15 sorteados saíram iguais.
+- Em 3:11, `עלילתיך` é escrito sem vav, contra a leitura A. O leitor A, que conhecia o texto, escreveu a forma plena: provável erro de memória, e o `leitor-v2` acertou.
+- Em 3:8, `לאסף` tem um acento que a leitura A não registrou; o revisor confirma a forma do controle.
+- Os pontos de 3:7 (`אכן`) e 3:11 (`קדשי`), prejudicados pelo recorte, foram decididos com a foto corrigida e confirmam a leitura A.
+- Continuam incertos: 3:9 `אהפך` (traço vertical sob o pe), 3:11 `אז` (sinal depois do zayin) e 3:13 `שארית` (resh).
+- Em 3:8 (`אפי`), o revisor viu gimel nas duas vezes, como o `leitor-v2`. O ponto vai a exame, ao lado de outras letras da coluna.
