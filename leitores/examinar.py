@@ -10,6 +10,7 @@ import aleppo as A
 import executar as X
 
 LARGURA = 1000
+HATAF, SIMPLES = '\u05b2\u05b1\u05b3', '\u05b7\u05b6\u05b8'     # patah, segol, qamats
 
 
 def dizer(t):
@@ -21,9 +22,17 @@ def dizer(t):
 
 
 def opcoes(d):
-    """As formas diferentes entre A, B e controle, numa ordem que não denuncia a origem. Maqqef, paseq e sof pasuq ficam de fora."""
-    out, vistas = [], set()
-    for t in (d['A'], d['B'], d['controle']):
+    """As formas diferentes entre A, B e controle, numa ordem que não denuncia a origem. Maqqef, paseq e sof pasuq ficam de fora.
+
+    Se todos concordam (sheva ou hataf em gutural), entram as outras formas possíveis: com uma opção só não haveria pergunta."""
+    out, vistas, todas = [], set(), [d['A'], d['B'], d['controle']]
+    iguais = {tuple((s['c'], A.forma(s['s'] - set(A.FINAIS))) for s in A.ler_sinais('' if t == '∅' else t)) for t in todas}
+    if len(iguais) == 1:
+        s = A.ler_sinais(d['controle'])[0]
+        resto = s['s'] - A.SHEVAS - set(SIMPLES)
+        plena = next((SIMPLES[k] for k in range(3) if s['s'] & {HATAF[k], SIMPLES[k]}), SIMPLES[0])
+        todas += [A.grupo({'c': s['c'], 's': resto | {v}}) for v in ('\u05b0', plena, HATAF[SIMPLES.index(plena)])]
+    for t in todas:
         S = [{'c': s['c'], 's': s['s'] - set(A.FINAIS)} for s in A.ler_sinais(t)] if t else []
         k = tuple((s['c'], A.forma(s['s'])) for s in S)
         if k not in vistas:
@@ -50,7 +59,7 @@ def recortar(im, S, lugares, i1, i2):
     xm, alt = (a + b) / 2, q['base'] - q['topo']
     meia = max(3.2 * larg, (b - a) / 2 + 2 * larg)
     ym = (q['topo'] + q['base']) / 2 + q['g'] * (xm - q['x0'])
-    x0, x1, y0, y1 = xm - meia, xm + meia, ym - 1.35 * alt, ym + 1.45 * alt
+    x0, x1, y0, y1 = xm - meia, xm + meia, ym - 1.35 * alt, ym + 1.8 * alt
     perto = im.crop(tuple(map(round, (x0, y0, x1, y1))))
     perto = perto.resize((LARGURA, round(perto.height * LARGURA / perto.width)), Image.LANCZOS)
     t = ImageDraw.Draw(perto)

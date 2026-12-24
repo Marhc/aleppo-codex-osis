@@ -1,0 +1,37 @@
+import os, sys, unittest
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [RAIZ, os.path.join(RAIZ, 'leitores')]
+import aleppo as A
+import examinar as E
+
+COL = {'coluna': 'x', 'arranjo': 'automatico'}
+
+
+def ponto(a, b, c, tipo='leitura'):
+    return {'id': 'i', 'tipo': tipo, 'camadas': 'vogais', 'A': a, 'B': b, 'controle': c}
+
+
+class Exame(unittest.TestCase):
+    def test_opcoes(self):
+        self.assertEqual({o for o, _ in E.opcoes(ponto('בָ', 'בַ', 'בָ'))}, {'בָ', 'בַ'})
+        self.assertEqual({t for _, t in E.opcoes(ponto('', 'ב', 'ב'))}, {'∅', 'ב'})
+        self.assertEqual(len(E.opcoes(ponto('אֱ', 'אֱ', 'אֱ', 'conferir'))), 3)      # nunca uma pergunta de uma opção só
+
+    def test_resposta(self):
+        self.assertEqual(E.ler_resposta('Vejo um traço.\n\nRESPOSTA: 2', 2), (2, 'Vejo um traço.'))
+        self.assertEqual(E.ler_resposta('**RESPOSTA: 0**', 2)[0], 0)
+        self.assertIsNone(E.ler_resposta('RESPOSTA: 3', 2))
+        self.assertIsNone(E.ler_resposta('acho que é a 2', 2))
+
+    def test_so_conta_quando_confirma_o_controle(self):
+        d = ponto('בָ', 'בַ', 'בֶ')
+        cl = lambda e: A.classificar(d, COL, ({'i': e}, 'm'))[0]
+        self.assertIn('com nenhum leitor', cl('בֶ'))
+        self.assertIsNone(cl('בָ'))
+        self.assertIsNone(cl('?'))
+        self.assertIsNone(A.classificar(d, COL, ({}, ''))[0])
+
+
+if __name__ == '__main__':
+    unittest.main()
