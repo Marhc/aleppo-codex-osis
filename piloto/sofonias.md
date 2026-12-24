@@ -21,3 +21,11 @@ Primeiro livro completo do projeto. Dez trechos novos (`sofonias-01` a `sofonias
 **Defeito encontrado:** nas linhas que passam da margem da coluna, o recorte cortava o fim da última palavra. Atingiu 7 pontos da parte 1. As partes 2 a 4 foram refeitas antes de serem respondidas.
 
 **Segunda olhada, com regra fixada antes:** voltam ao revisor, em foto maior e com a linha inteira, os 5 incertos, os 4 em que só a leitura B foi confirmada, o que deu razão só ao controle, os 7 atingidos (um deles já contado) pelo defeito e 5 sorteados para conferência. São 21, misturados, sem indicação do motivo nem da primeira resposta. Vale a segunda resposta. Os sorteados medem quanto o revisor repete a si mesmo. Como os pontos incertos ou contrários à leitura A têm mais chance de voltar, a segunda olhada pode favorecer a leitura A, e isso fica declarado.
+
+**Resultado da segunda olhada, 23/12/2026:**
+
+- Os 5 pontos sorteados tiveram a mesma resposta nas duas vezes.
+- Dos 7 atingidos pelo recorte, 6 ficaram iguais e 1 mudou (`פעלו`, 2:3: o atnaḥ estava na parte cortada).
+- Dos 5 incertos, 3 foram decididos e 2 continuam incertos.
+- O ponto que dava razão só ao controle (`דרשהו`, 1:6) passou a confirmar a leitura A.
+- Três respostas contrárias à leitura A e ao controle foram mantidas: 2:1 (ponto sobre o resh de `הארץ`), 2:4 (`כי` ou `בי`) e 2:5 (`חבל` ou `הבל`). Em 1:7 (`קראיו`), num remendo do pergaminho, apareceu uma quarta. Serão examinadas ao lado de outras letras da mesma coluna.
