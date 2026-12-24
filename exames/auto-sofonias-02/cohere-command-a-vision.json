@@ -1,0 +1,8 @@
+{
+ "examinador": "cohere-command-a-vision",
+ "modelo": "command-a-vision-07-2025",
+ "data": "2026-12-24",
+ "instrucao": "3947f016186b7fe14a7fa6724b7a2ffa7df36c99696aaba8d49132710c6d1188",
+ "parametros": {},
+ "sha256": "67fefa30b6e18503871aad9d406489cbcc4a3a8782899dcc6e9e746163baf02b"
+}
