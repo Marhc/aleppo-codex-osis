@@ -1,7 +1,7 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 99cd52f5cd,variante?,acentos,7,וִי[ר]וּשָׁלִָ֑ם,ר,ר,רֽ,,revisar
-3177477e02,leitura,vogais,8,קַדְמֹנִ[יֹּ֥]ת׃,יֹּ֥,יּ֥,יּֽ,,revisar
-44a0c4df3e,leitura,consoantes,8,קַדְמֹנִיֹּ֥[]ת׃,,וֹ,וֹ,,revisar
+3177477e02,leitura,vogais,8,קַדְמֹנִ[יֹּ֥]ת,יֹּ֥,יּ֥,יּֽ,,revisar
+44a0c4df3e,leitura,consoantes,8,קַדְמֹנִיֹּ֥[]ת,,וֹ,וֹ,,revisar
 866cc741e2,conferir,,9,[אֲ]לֵיכֶם֘,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 bb09c26f8b,leitura,vogais,10,מְמַ[הֵ֗]ר,הֵ֗,הֶ֗,הֵ֗,"A e controle concordam, sinais",revisar
 40be11308d,conferir,,11,וּבַמְנָ֣[אֲ]פִ֔ים,אֲ,אֲ,אֲ,"conferência, sinais",revisar

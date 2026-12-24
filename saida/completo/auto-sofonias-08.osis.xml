@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: auto-sofonias-08 (completo)</title>
-<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. PROVA do arranjo automático, na mesma passagem de sofonias-08. O texto em uso é o de sofonias-08.</description>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. PROVA do arranjo automático, na mesma passagem de sofonias-08. O texto em uso é o de sofonias-08.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
-<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">בָ</seg> <seg type="x-duvidosa">עָוְלֹה</seg> <seg type="x-duvidosa">יִ־מָּצֵ֣א</seg> <seg type="x-duvidosa">בְּפִיהֶ֖ם</seg> <milestone type="line" n="2"/><seg type="x-duvidosa">לְאׁ֣וֹן</seg> <seg type="x-duvidosa">תַּרְמִ֑ית</seg> <seg type="x-duvidosa">פִּי־דֵ֔פִּנָּ</seg> <seg type="x-duvidosa">ה</seg> <seg type="x-duvidosa">בעָ֧ז</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">יְכָבְצ֖וּ</seg> <seg type="x-duvidosa">וְאֵ֥הנַּ</seg> <seg type="x-duvidosa">זַרִֽיר׃</seg></verse>
+<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">בָ</seg> <seg type="x-duvidosa">עָוְלֹה</seg> <seg type="x-duvidosa">יִ־מָּצֵ֣א</seg> <seg type="x-duvidosa">בְּפִיהֶ֖ם</seg> <milestone type="line" n="2"/><seg type="x-duvidosa">לְאׁ֣וֹן</seg> <seg type="x-duvidosa">תַּרְמִ֑ית</seg> <seg type="x-duvidosa">פִּי־דֵ֔פִּנָּ</seg> <seg type="x-duvidosa">ה</seg> <seg type="x-duvidosa">בעָ֧ז</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">יְכָבְצ֖וּ</seg> <seg type="x-duvidosa">וְאֵ֥הנַּ</seg> <seg type="x-duvidosa">זַרִֽיר</seg></verse>
 </chapter>
 </div>
 </osisText>

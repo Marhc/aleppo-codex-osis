@@ -41,7 +41,7 @@ FORMA = {'\u05bd': '\u05a5',           # gaʿya e silluq como merkha
 ORDEM = '\u05c1\u05c2\u05bc'
 GUTURAIS = 'אהחע'
 SEM_NOTA, ILEGIVEL, NAO_LIDO = 'sem nota', 'ilegível', 'não se lê'
-AVISO_CONTINUA = 'A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. '
+AVISO_CONTINUA = 'A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. '
 AVISO_MARGEM = 'Da margem, só se conferiram os lugares em que o controle tem qere. '
 SHEVAS = set('\u05b0\u05b1\u05b2\u05b3')
 
@@ -413,6 +413,8 @@ def preparar(col):
         ac = alinhar(let(A), let(C))
     qeres = [(a - corte, b - corte, q) for a, b, q in qeres if a >= corte and b <= corte + len(C) and b > corte]
     if continua(col['coluna'], 'A'):                       # divisão de palavras e sinais que A não lê vêm do controle; a saída avisa
+        for s in C:                                        # em Alepo falta em muitos fins de versículo: copiá-lo do controle seria inventar
+            s['s'].discard('\u05c3')
         certo = pares(ac)
         inverso = {j: i for i, j in certo.items()}
         for s in A:

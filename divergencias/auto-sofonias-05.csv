@@ -2,7 +2,7 @@ id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 e8a70eb032,leitura,consoantes,1,[תִּ֥]ינִיֵּה֨,תִּ֥,תִ֥,נִֽ,,revisar
 07250b9aff,leitura,vogais,1,תִּ֥י[נִ]יֵּה֨,נִ,נְ,נְ,,revisar
 cf2099dfca,leitura,consoantes,1,תִּ֥ינִ[יֵּ]ה֨,יֵּ,יֵ,וֵ,,revisar
-0f2ea65a35,variante?,vogais,2,כַּמִּדְ[בָ֥]ר׃,בָ֥,בָ֥,בָּֽ,,revisar
+0f2ea65a35,variante?,vogais,2,כַּמִּדְ[בָ֥]ר,בָ֥,בָ֥,בָּֽ,,revisar
 995773db55,leitura,consoantes,2,וְ[יָכֻצ֗]וּ,יָכֻצ֗,יָבֹּ֔,רָבְצ֨,,revisar
 01c35741a4,leitura,vogais,2,וְיָכֻצ֗[וּ],וּ,וֹ,וּ,"A e controle concordam, sinais",revisar
 ce8713fa2f,conferir,,3,[עֲ]דָרִים֨,עֲ,עֲ,עֲ,"conferência, sinais",revisar

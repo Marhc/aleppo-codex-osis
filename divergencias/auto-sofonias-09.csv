@@ -15,8 +15,8 @@ d3c076fe85,leitura,consoantes,5,[כָּ]כָל־,כָּ,בְּ,בְּ,,revisar
 a0a9f4f8d1,variante?,consoantes,5,לֵ֔[ר]בַּ֘,ר,ר,,,revisar
 daf2a99b4d,leitura,vogais acentos,5,לֵ֔ר[בַּ֘],בַּ֘,בַּ֣,ב,,revisar
 45d3ded924,leitura,consoantes,5,לֵ֔רבַּ֘[],,ב,בַּ֖ת,,revisar
-702c269156,leitura,vogais acentos,6,יְרוּשָׁ[לָ֛]ם׃,לָ֛,לָ֥,לִָֽ,,revisar
-6fdb6098dd,leitura,consoantes,6,יְרוּשָׁלָ֛[ם׃],ם׃,נְו,ם׃,"A e controle concordam, letras",revisar
+702c269156,leitura,vogais acentos,6,יְרוּשָׁ[לָ֛]ם,לָ֛,לָ֥,לִָֽ,,revisar
+a999c494c6,leitura,consoantes,6,יְרוּשָׁלָ֛[ם],ם,נְו,ם,"A e controle concordam, letras",revisar
 7c11b372df,leitura,vogais,6,הֵ[סִ֤]יר,סִ֤,סֵ֤,סִ֤,"A e controle concordam, sinais",revisar
 4850c2e304,leitura,consoantes,6,יְהוָ[ז]ה֨,ז,,,,revisar
 d752b9cbdb,leitura,consoantes,7,מִ[ש]פָּשַׁ֔יִךְ,ש,,שְׁ,,revisar
@@ -34,5 +34,5 @@ efd2548b7f,leitura,vogais,8,בְּרְכֵ֔[ךְ],ךְ,ך,ךְ,"A e controle co
 45c965c959,leitura,consoantes,9,[לִ֥]ירְאִ֥י,לִ֥,תִ,תִֽ,,revisar
 30b943b0e9,leitura,consoantes,9,[רָ֖]עצ,רָ֖,דָ֖,רָ֖,"A e controle concordam, letras",revisar
 6cc2c98f1e,leitura,consoantes,9,רָ֖ע[צ],צ,,,,revisar
-d2022375ef,variante?,acentos,9,[ע]וֹר׃,ע,ע,עֽ,,revisar
-71c7cf8e03,leitura,consoantes,9,ע[וֹר׃],וֹר׃,,וֹד׃,,revisar
+d2022375ef,variante?,acentos,9,[ע]וֹר,ע,ע,עֽ,,revisar
+96dabb51bf,leitura,consoantes,9,ע[וֹר],וֹר,,וֹד,,revisar

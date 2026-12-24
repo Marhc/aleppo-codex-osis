@@ -60,9 +60,9 @@ Dois leitores treinados fazem as leituras, uma IA geral examina o que sobra e um
 - **leitores**: lê as páginas listadas em `fila.txt`. Acha as linhas, descobre os versículos comparando com o controle, registra as colunas e faz as leituras A e B. Para ler mais páginas, acrescente uma faixa ao arquivo.
 - **examinador**: pega cada coluna já lida e sem exame. Vê só o recorte e as opções embaralhadas, sem saber de quem é cada uma. As respostas ficam em `exames/`.
 
-O exame **não é uma decisão**. Só conta quando confirma o controle, e mesmo assim só depois de as decisões das pessoas provarem que esse tipo de resposta é seguro, pela mesma regra da triagem abaixo. Se contraria o controle ou fica em dúvida, decide uma pessoa.
+O exame **não é uma decisão**. A ideia é evitar que leituras duvidosas de Leningrado entrem no texto, sem mandar tudo para revisão. Por isso o exame só conta quando confirma o controle, e mesmo assim só depois de as decisões das pessoas provarem que esse tipo de resposta é seguro, pela mesma regra da triagem abaixo. Se contraria o controle ou fica em dúvida, decide uma pessoa.
 
-Limites próprios: a divisão de palavras, o maqqef, o paseq e o sof pasuq vêm do controle, porque os leitores não os leem; da margem, só se conferem os lugares em que o controle tem qere. O OSIS avisa disso. Para comparar outro examinador, rode a automação **examinador** com o nome da ficha.
+Limites próprios: a divisão de palavras, o maqqef e o paseq vêm do controle, porque os leitores não os leem. Em Sofonias, revisto por inteiro, isso coincidiu com Alepo em todas as 706 palavras, nos 99 maqqefs e nos 5 paseqs. O sof pasuq não é transcrito: em 17 de 48 casos, Alepo não o traz onde o Leningrado o tem; da margem, só se conferem os lugares em que o controle tem qere. O OSIS avisa disso. Para comparar outro examinador, rode a automação **examinador** com o nome da ficha.
 
 ## Triagem: cada arranjo prova a sua
 

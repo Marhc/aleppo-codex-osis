@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p404-1b (completo)</title>
-<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zech">
 <chapter osisID="Zech.12">
-<verse osisID="Zech.12.1"><milestone type="line" n="21"/>מַשָּׂ֥א דְבַר־יְהוָ֖ה עַל־יִשְׂרָאֵ֑ל <milestone type="line" n="22"/>נְאֻם־יְהוָ֗ה נֹטֶ֤ה שָׁמַ֨יִם֙ <milestone type="line" n="23"/>וְיֹסֵ֣ד אָ֔רֶץ וְיֹצֵ֥ר רֽוּחַ־אָדָ֖ם <milestone type="line" n="24"/>בְּקִרְבּֽוֹ׃</verse>
+<verse osisID="Zech.12.1"><milestone type="line" n="21"/>מַשָּׂ֥א דְבַר־יְהוָ֖ה עַל־יִשְׂרָאֵ֑ל <milestone type="line" n="22"/>נְאֻם־יְהוָ֗ה נֹטֶ֤ה שָׁמַ֨יִם֙ <milestone type="line" n="23"/>וְיֹסֵ֣ד אָ֔רֶץ וְיֹצֵ֥ר רֽוּחַ־אָדָ֖ם <milestone type="line" n="24"/>בְּקִרְבּֽוֹ</verse>
 <verse osisID="Zech.12.2">הִנֵּ֣ה אָ֠נֹכִי שָׂ֣ם <milestone type="line" n="25"/>אֶת־יְרוּשָׁלִַ֧ם סַף־רַ֛עַל לְכָל־<milestone type="line" n="26"/>הָעַמִּ֖ים סָבִ֑יב וְגַ֧ם עַל־<milestone type="line" n="27"/>יְהוּדָ֛ה <seg type="x-duvidosa">יִהְיֶ֥ה</seg> בַמָּצ֖וֹר עַל־</verse>
 </chapter>
 </div>

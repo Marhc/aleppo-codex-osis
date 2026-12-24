@@ -1,6 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-255fb8599e,conferir,,1,וַ[עֲ]רָפֶל׃,עֲ,עֲ,עֲ,"conferência, sinais",revisar
-15adb2e3bf,leitura,acentos,1,וַעֲרָ[פֶ]ל׃,פֶ,פֶ֖,פֶֽ,,revisar
+255fb8599e,conferir,,1,וַ[עֲ]רָפֶל,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+15adb2e3bf,leitura,acentos,1,וַעֲרָ[פֶ]ל,פֶ,פֶ֖,פֶֽ,,revisar
 e237cca2ae,leitura,vogais,3,הַ[פִּ]נּ֥וֹת,פִּ,פְּ,פִּ,"A e controle concordam, sinais",revisar
 3ee052614f,conferir,,3,וַ[הֲ]צֵרֹ֣תִי,הֲ,הֲ,הֲ,"conferência, sinais",revisar
 ccc8f4348e,leitura,acentos,4,וְ[הָ֥]לְכוּ֨,הָ֥,הָ,הָֽ,"A e controle concordam, sinais",revisar
@@ -12,9 +12,9 @@ c8da439f2d,variante?,acentos,6,[כֶּ]עָפָ֔ר,כֶּ,כֶּ,כֶּֽ,,revi
 b8a8814c54,leitura,acentos,11,[יַ]עֲשֶׂ֔ה,יַ,יַ֥,יַֽ,,revisar
 76b1596d92,conferir,,11,יַ[עֲ]שֶׂ֔ה,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 c989b2c0b5,leitura,acentos,11,יַעֲ[שֶׂ֔]ה,שֶׂ֔,שֶׂ,שֶׂ֔,"A e controle concordam, sinais",revisar
-fc957ba81a,leitura,acentos,12,הָאָ֥[רֶ]ץ׃,רֶ,רֶ֗,רֶ,"A e controle concordam, sinais",revisar
+fc957ba81a,leitura,acentos,12,הָאָ֥[רֶ]ץ,רֶ,רֶ֗,רֶ,"A e controle concordam, sinais",revisar
 fbdb88e650,leitura,vogais,13,הִ֥תְקוֹ[שֲׁ]שׁ֖וּ,שֲׁ,שְׁ,שְׁ,,revisar
-8616c72694,leitura,acentos,14,נִכְ[סָ֥]ף׃,סָ֥,סָ,סָֽ,"A e controle concordam, sinais",revisar
+8616c72694,leitura,acentos,14,נִכְ[סָ֥]ף,סָ֥,סָ,סָֽ,"A e controle concordam, sinais",revisar
 e597ff5609,leitura,acentos,16,[לֹ]א־,לֹ,לֹ֥,לֹ,"A e controle concordam, sinais",revisar
 6921ac83bd,conferir,,16,[עֲ]לֵיכֶ֗ם,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 3aa3743f55,conferir,,17,[חֲ]רוֹן֨,חֲ,חֲ,חֲ,"conferência, sinais",revisar

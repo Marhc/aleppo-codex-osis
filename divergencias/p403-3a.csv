@@ -1,6 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-525849f26f,conferir,,1,[עֲ]לֵיהֶ֥ן׃,עֲ,עֲ,עֲ,"conferência, sinais",revisar
-3cae990c76,leitura,consoantes,1,עֲלֵי[הֶ֥]ן׃,הֶ֥,דֶ֥,הֶֽ,"A e controle concordam, letras",revisar
+525849f26f,conferir,,1,[עֲ]לֵיהֶ֥ן,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+3cae990c76,leitura,consoantes,1,עֲלֵי[הֶ֥]ן,הֶ֥,דֶ֥,הֶֽ,"A e controle concordam, letras",revisar
 b86cb05252,conferir,,1,אֶ[חְ]מ֥וֹל,חְ,חְ,חְ,"conferência, sinais",revisar
 41b8193c62,leitura,acentos,3,וְהִנֵּ֨[ה],ה,ה֩,ה,"A e controle concordam, sinais",revisar
 a3fdcf91f2,leitura,acentos,7,[הַ]הֲרֵגָ֔ה,הַ,הַ֥,הַֽ,,revisar
@@ -19,4 +19,4 @@ db07510c9f,leitura,consoantes,16,תֹּא[כַ֕]לְנָה,כַ֕,נַ֕,כַ֕
 1d88348708,variante?,consoantes,22,וַיֵּ[רְ]ע֨וּ,רְ,רְ,דְ,,revisar
 0119e58af1,conferir,,22,[עֲ]נִזֵּ֤י,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 449a2cf5c3,leitura,consoantes,22,עֲ[נִזֵּ֤]י,נִזֵּ֤,גִוֵּ֤,נִיֵּ֤,,revisar
-8e549cc830,variante?,consoantes,23,יְהוָ֖ה[],,,הֽוּא׃,,revisar
+42689c6989,variante?,consoantes,23,יְהוָ֖ה[],,,הֽוּא,,revisar
