@@ -93,9 +93,10 @@ def ler_respostas(t, ns):
 
 
 def pontos(col):
+    """Só o que as leituras não resolvem: no resto, vale a regra das leituras, e o exame não seria usado."""
     dados = A.preparar(col)
     div = A.triar(col, A.divergencias(col, dados))
-    return dados[0], [d for d in div if d['tipo'] != 'lacuna' and d['triagem'] != 'regra']
+    return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
 
 def main(nome_col, nome=None):
