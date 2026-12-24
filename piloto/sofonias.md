@@ -103,3 +103,13 @@ Com isso a parte 3 está encerrada: 85 pontos decididos, dos quais 3 continuam i
 | Nenhuma das opções (3:17 `בקרבך` e 3:19 `מעניך`, com nota) | 2 |
 
 Voltam na segunda olhada os 8 pontos das quatro últimas linhas e 5 sorteados. Nos dois com nota, a página ganhou as opções descritas pelo revisor.
+
+**Segunda olhada da parte 4, 24/12/2026:**
+
+- Os 5 sorteados tiveram a mesma resposta. No livro todo, 19 de 20 saíram iguais.
+- 3:13 `המה` e 3:18 `נוגי` e `ממועד`: o revisor confirma os acentos do controle contra a leitura A.
+- 3:19 `מעניך`: decidido, com ḥireq sob o yod.
+- 3:15 `איבך`: incerto; "o acento é apenas um traço vertical abaixo do álef".
+- Vão a exame, ao lado de outros sinais da coluna, três respostas contrárias à leitura A e ao controle: 3:13 `ואין` (nun final ou zayin), 3:17 `בקרבך` (tsere ou segol) e 3:19 `הארץ` (resh sem segol).
+
+**Sofonias está inteiro em `provisorio`.** É o primeiro livro completo do projeto.
