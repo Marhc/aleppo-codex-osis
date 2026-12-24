@@ -1,0 +1,8 @@
+{
+ "examinador": "claude-haiku-5-5",
+ "modelo": "claude-haiku-5-5",
+ "data": "2026-12-24",
+ "instrucao": "c4942417d1ab1888240569f758bcdac2c75b5df747312b1e9d3a3e9bf2d9d56b",
+ "parametros": {},
+ "sha256": "b74ef74626a5e729fa933b6df5babb9df7cfa928886aa58e2cd3808d478add4e"
+}
