@@ -1,0 +1,10 @@
+{
+ "examinador": "gemini-3.5-flash-lite",
+ "modelo": "gemini-3.5-flash-lite",
+ "data": "2026-12-24",
+ "instrucao": "3947f016186b7fe14a7fa6724b7a2ffa7df36c99696aaba8d49132710c6d1188",
+ "parametros": {
+  "reasoning_effort": "high"
+ },
+ "sha256": "c322c7f039ba522d78b60ff62f8e7ebe455b28f554c3897869477abf0958288c"
+}
