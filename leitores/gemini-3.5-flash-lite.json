@@ -1,0 +1,13 @@
+{
+ "tipo": "api",
+ "protocolo": "openai",
+ "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+ "chave": "GEMINI_API_KEY",
+ "modelo": "gemini-3.5-flash-lite",
+ "linhas_por_recorte": 3,
+ "extra": {
+  "reasoning_effort": "high"
+ },
+ "ao_mesmo_tempo": 3,
+ "pontos_por_pedido": 4
+}
