@@ -1,0 +1,11 @@
+{
+ "tipo": "api",
+ "protocolo": "anthropic",
+ "url": "https://api.anthropic.com/v1/messages",
+ "chave": "ANTHROPIC_API_KEY",
+ "modelo": "claude-haiku-5-5",
+ "linhas_por_recorte": 3,
+ "extra": {},
+ "pontos_por_pedido": 12,
+ "ao_mesmo_tempo": 2
+}
