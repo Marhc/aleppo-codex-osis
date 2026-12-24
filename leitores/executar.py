@@ -96,6 +96,8 @@ def pedir(ficha, chave, texto, jpeg):
             if vez == VEZES - 1:
                 raise SystemExit(f'sem resposta de {local.hostname}: {e.reason}')
         time.sleep(min(ESPERA * 2 ** vez, 120))
+    u = d.get('usage') or {}
+    print(f"tokens: entrada {u.get('input_tokens', u.get('prompt_tokens'))} saída {u.get('output_tokens', u.get('completion_tokens'))}", flush=True)
     try:
         t = ''.join(b.get('text', '') for b in d['content']) if ficha['protocolo'] == 'anthropic' else d['choices'][0]['message']['content']
     except (KeyError, IndexError, TypeError):
