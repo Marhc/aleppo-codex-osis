@@ -113,3 +113,7 @@ Voltam na segunda olhada os 8 pontos das quatro últimas linhas e 5 sorteados. N
 - Vão a exame, ao lado de outros sinais da coluna, três respostas contrárias à leitura A e ao controle: 3:13 `ואין` (nun final ou zayin), 3:17 `בקרבך` (tsere ou segol) e 3:19 `הארץ` (resh sem segol).
 
 **Sofonias está inteiro em `provisorio`.** É o primeiro livro completo do projeto.
+
+**Exame dos três pontos, 24/12/2026 (não cego):** 3:13 `ואין` fica incerto entre nun final e zayin; 3:17 `בקרבך`, incerto entre tsere e segol; 3:19 `הארץ`, o revisor mantém resh sem segol, contra a leitura A e o controle.
+
+Fecho do livro: 347 pontos e 1 qere decididos, dos quais 13 continuam incertos. Para um segundo revisor, são prioritários os incertos e as respostas contrárias às duas fontes principais: 2:5 `הבל`, 3:3 `אריות` e 3:19 `הארץ`.

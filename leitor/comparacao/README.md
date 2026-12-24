@@ -15,18 +15,24 @@ Sofonias inteiro, menos as 14 linhas do piloto: 178 linhas que nenhum dos modelo
 
 ## Resultado, 24/12/2026
 
-Sofonias inteiro, 178 linhas, contra o texto decidido (`python3 leitor/placar.py sofonias-01 ... sofonias-10`). Três pontos ainda vão a exame e podem mudar os totais em poucas unidades.
+Sofonias inteiro, 178 linhas, contra o texto decidido (`python3 leitor/placar.py sofonias-01 ... sofonias-10`).
 
 | Erros | `leitor-v2` | near-Aleppo, Actions | `leitor-v2`, capturas | near-Aleppo, Colab |
 |---|---|---|---|---|
-| Letras (2.746) | 149 | 136 | 136 | 136 |
-| Vogais (2.240) | 183 | 174 | 148 | 152 |
+| Letras (2.746) | 150 | 135 | 136 | 136 |
+| Vogais (2.240) | 183 | 175 | 148 | 151 |
 | Acentos (660) | 119 | 91 | 104 | 98 |
-| **Total** | **451** | **401** | **388** | **386** |
+| **Total** | **452** | **401** | **388** | **385** |
 
-- `leitor-v2` − near-Aleppo do Actions: 50, intervalo de 95% de −8 a 111.
-- `leitor-v2` − near-Aleppo do Colab, nas mesmas capturas: 2, de −53 a 57.
+- `leitor-v2` − near-Aleppo do Actions: 51, intervalo de 95% de −6 a 112.
+- `leitor-v2` − near-Aleppo do Colab, nas mesmas capturas: 3, de −52 a 58.
 
 **Os dois intervalos incluem o zero. Pelo critério, o `leitor-v2` continua em uso.** A vantagem do near-Aleppo do Actions vem das partes nítidas (22 erros a menos nas 83 linhas da parte 1) e some nas 26 linhas mais gastas (5 a mais).
 
 O estado da foto pesa muito mais que o modelo: o `leitor-v2` errou 66 sinais nas 83 linhas da página nítida e 186 nas 26 linhas da coluna mais gasta. Por linha, são 9 vezes mais.
+
+**A leitura A (IA geral) no mesmo placar:** 12 erros em 5.646 (2 letras, 4 vogais e 6 acentos), 3 nas 97 linhas nítidas e 9 nas 81 da página gasta. Não é comparável com os modelos:
+
+- ela conhecia o texto de Sofonias, e pelo menos um erro (3:11 `עלילתיך`, escrito pleno) parece vir da memória;
+- o revisor só viu os pontos com divergência ou dúvida. Onde as leituras e o controle concordam num erro, ninguém olhou;
+- nos pontos incertos, o texto decidido conserva a forma da leitura A, que ali não conta como erro.
