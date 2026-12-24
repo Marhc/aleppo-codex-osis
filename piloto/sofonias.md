@@ -29,3 +29,14 @@ Primeiro livro completo do projeto. Dez trechos novos (`sofonias-01` a `sofonias
 - Dos 5 incertos, 3 foram decididos e 2 continuam incertos.
 - O ponto que dava razão só ao controle (`דרשהו`, 1:6) passou a confirmar a leitura A.
 - Três respostas contrárias à leitura A e ao controle foram mantidas: 2:1 (ponto sobre o resh de `הארץ`), 2:4 (`כי` ou `בי`) e 2:5 (`חבל` ou `הבל`). Em 1:7 (`קראיו`), num remendo do pergaminho, apareceu uma quarta. Serão examinadas ao lado de outras letras da mesma coluna.
+
+**Exame dos quatro pontos, 23/12/2026.** Esta etapa não foi cega: o revisor viu as comparações e a opinião do leitor A.
+
+| Lugar | Decisão do revisor | Observação |
+|---|---|---|
+| 2:4 `כי` | kaf | O bet da coluna tem calcanhar à direita; esta letra não tem. |
+| 2:5 `הבל` | **he, contra a leitura A e o controle** | A perna esquerda fica entre a posição do ḥet e a do he, e encosta no bet. O leitor A se inclina para ḥet. Ponto prioritário para um segundo revisor. |
+| 2:1 `הארץ` | mancha, sem revia | O ponto é menor e mais claro que os revia da coluna. |
+| 1:7 `קראיו` | incerto se há dagesh no qof | Remendo do pergaminho. |
+
+Com isso a parte 1 está encerrada: 92 pontos decididos, dos quais 3 continuam incertos (1:7, dois lugares, e 1:15).
