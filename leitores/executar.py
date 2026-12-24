@@ -9,7 +9,7 @@ tipo "programa": roda um comando qualquer, que escreve em {saida} uma linha "NÚ
 
 Requer pillow, só para recortar. As fotos ficam em trabalho/, fora do repositório.
 """
-import base64, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import http.client, base64, hashlib, io, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 import aleppo as A
 
@@ -92,9 +92,9 @@ def pedir(ficha, chave, texto, jpeg):
             motivo = e.read().decode('utf-8', 'replace')
             if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1 or 'per day' in motivo or 'per-day' in motivo:
                 raise SystemExit(f'o serviço recusou o pedido ({e.code}): {motivo[:700]}')      # cota do dia: não adianta insistir
-        except urllib.error.URLError as e:
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError) as e:      # inclui resposta cortada no meio
             if vez == VEZES - 1:
-                raise SystemExit(f'sem resposta de {local.hostname}: {e.reason}')
+                raise SystemExit(f'sem resposta de {local.hostname}: {getattr(e, "reason", e)!r}')
         time.sleep(min(ESPERA * 2 ** vez, 120))
     u = d.get('usage') or {}
     print(f"tokens: entrada {u.get('input_tokens', u.get('prompt_tokens'))} saída {u.get('output_tokens', u.get('completion_tokens'))}", flush=True)

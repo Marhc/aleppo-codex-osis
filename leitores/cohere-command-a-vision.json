@@ -3,11 +3,9 @@
  "protocolo": "openai",
  "url": "https://api.cohere.ai/compatibility/v1/chat/completions",
  "chave": "COHERE_API_KEY",
- "modelo": "command-a-plus-05-2026",
+ "modelo": "command-a-vision-07-2025",
  "linhas_por_recorte": 3,
- "extra": {
-  "reasoning_effort": "none"
- },
+ "extra": {},
  "pontos_por_pedido": 4,
  "ao_mesmo_tempo": 2
 }
