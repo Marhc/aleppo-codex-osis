@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão: auto-sofonias-10</title>
+<style>
+:root{color-scheme:light dark;--f:#faf9f5;--t:#1f1e1b;--c:#fff;--b:#8a8577;--d:#7a4b00}
+@media(prefers-color-scheme:dark){:root{--f:#1b1a18;--t:#efece4;--c:#262522;--b:#8f8a7d;--d:#f0b860}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:16px;background:var(--f);color:var(--t);font:17px/1.5 system-ui,sans-serif}
+h1{font-size:1.3rem;margin:.2em 0}
+#rolo{overflow-x:auto;direction:rtl}
+canvas{width:100%;display:block;background:#ddd;border-radius:6px}
+.he{font:2.1rem/1.9 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;direction:rtl;text-align:center}
+.ops{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl}
+button,input,.arq{font:inherit;color:inherit;background:var(--c);border:1px solid var(--b);border-radius:8px;padding:10px 14px;min-height:44px}
+.ops button.pt{font:1.05rem/1.4 system-ui,sans-serif;padding:10px 16px}
+.ops button{font:2.6rem/1.7 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;min-width:90px;padding:4px 18px 14px}
+button[aria-pressed=true]{outline:3px solid var(--d)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--d)}
+.barra{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}
+input[type=text]{flex:1 1 180px;min-width:0}
+#aviso{color:var(--d);min-height:1.5em}
+label{display:block;margin:10px 0 4px}
+</style>
+</head>
+<body>
+<h1>Revisão: auto-sofonias-10</h1>
+<div id="inicio">
+<p>1. Baixe a imagem: <a id="url" target="_blank" rel="noopener">página da imagem</a> (arquivo original, tamanho completo).</p>
+<label for="arq">2. Abra aqui o arquivo baixado. Ele não sai do seu aparelho.</label>
+<input class="arq" type="file" id="arq" accept="image/*">
+<label for="nome">3. Seu nome de revisor (letras, números e hífen)</label>
+<input type="text" id="nome" autocomplete="off">
+<div class="barra"><button id="comecar">Começar</button></div>
+</div>
+<div id="trabalho" hidden>
+<p id="onde"></p>
+<div id="rolo"><canvas id="tela" width="1600" height="420" role="img" aria-label="Recorte da linha do manuscrito"></canvas></div>
+<div class="barra"><button id="zoom" aria-pressed="false">Ampliar a linha</button></div>
+<p id="guia"></p>
+<div class="he" id="ctx"></div>
+<p id="pergunta"></p>
+<div class="ops" id="ops"></div>
+<label for="outra" id="ajuda"></label>
+<div class="barra"><input type="text" id="outra" dir="rtl"><button id="usar">Usar</button></div>
+<label for="nota">Nota, se precisar</label>
+<div class="barra"><input type="text" id="nota"></div>
+<div class="barra"><button id="ant">Anterior</button><button id="prox">Próxima</button><button id="baixar">Baixar decisões (CSV)</button></div>
+</div>
+<p id="aviso" role="status"></p>
+<script>
+const D={"coluna": "auto-sofonias-10", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page402-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:ecd4a6214d53ccb2bd178c95ab210525b30df336", "regiao": [161, 1713, 944, 2040], "margem": [20, 1250], "linhas": [10, 26], "largura": 3840, "itens": [{"id": "b51d05344b", "linha": "10", "contexto": "הַה֔[ ]א", "opcoes": ["וּ", "∅"]}, {"id": "e6bef3b662", "linha": "10", "contexto": "לִי[ ]וּשֻׁלַ֥ם", "opcoes": ["כ", "ר", "רֽ"]}, {"id": "b5dd37c1a8", "linha": "10", "contexto": "לִיכוּ[ ]לַ֥ם", "opcoes": ["שָׁ", "שְׁ", "שֻׁ"]}, {"id": "8432d19741", "linha": "10", "contexto": "לִיכוּשֻׁ[ ]ם", "opcoes": ["לִּ֧", "לִַ֖", "לַ֥"]}, {"id": "ecb117b009", "linha": "11", "contexto": "תִּ[ ]רָ֑אִו", "opcoes": ["י", "∅"]}, {"id": "3fac695b95", "linha": "11", "contexto": "תִּרָ֑אִ[ ]וֹן", "opcoes": ["יצִוּ֖", "יצִיּ֖", "וצִיּ֖"]}, {"id": "97df3abd22", "linha": "12", "contexto": "יְ[ ]הוָ֧ד", "opcoes": ["הוָ֧", "∅", "ה"]}, {"id": "add70c3ae5", "linha": "12", "contexto": "יְהה[ ]", "opcoes": ["∅", "וָ֧ד"]}, {"id": "fcd4c134d7", "linha": "12", "contexto": "[ ]לֹהַ֛יִךְ", "opcoes": ["אֱ"]}, {"id": "234ad852f1", "linha": "12", "contexto": "אֱלֹ[ ]יִךְ", "opcoes": ["הַ֛", "הִ֛"]}, {"id": "933c37b1ad", "linha": "13", "contexto": "בְּקִרְ[ ]ךְ", "opcoes": ["בֻּ֖", "בֵּ֖", "בַּ֖"]}, {"id": "2827714d3e", "linha": "13", "contexto": "בְּקִרְבֻּ֖[ ]", "opcoes": ["ך", "ךְ"]}, {"id": "b30e1acd85", "linha": "13", "contexto": "[ ]בּ֑וֹר", "opcoes": ["גְּ", "גִּ"]}, {"id": "b062ff800c", "linha": "13", "contexto": "גִּ[ ]וֹר", "opcoes": ["בּ", "בּ֑", "בּ֣"]}, {"id": "364e247040", "linha": "13", "contexto": "יוֹ[ ]יעַ", "opcoes": ["שִׁ֑", "שִׁ֤"]}, {"id": "00accd008d", "linha": "13", "contexto": "יוֹשִׁ֑י[ ]", "opcoes": ["ע", "עַ"]}, {"id": "f6640d8d91", "linha": "14", "contexto": "[ ]יִךְ", "opcoes": ["שׂעָלַ֜", "אָרַ֜", "עָלַ֨"]}, {"id": "e80ebee27e", "linha": "14", "contexto": "[ ]שִׂמְחָ֗זד", "opcoes": ["כְּ", "בְּ", "רְּ"]}, {"id": "15994fab32", "linha": "14", "contexto": "כְּשִׂמְחָ֗[ ]", "opcoes": ["ה", "זד"]}, {"id": "d76fb2bd39", "linha": "15", "contexto": "[ ]חֲרִישׁ", "opcoes": ["יַ", "יָ"]}, {"id": "308bd9c2f8", "linha": "15", "contexto": "יָ[ ]רִישׁ", "opcoes": ["חֲ"]}, {"id": "7bff6f0e75", "linha": "15", "contexto": "יָחֲ[ ]ישׁ", "opcoes": ["רִ", "רִ֥"]}, {"id": "ef71bec6bc", "linha": "15", "contexto": "יָחֲרִי[ ]", "opcoes": ["שׁ", "שׁ֙"]}, {"id": "9df83a5fa5", "linha": "15", "contexto": "בְּאַ֣[ ]ת֔וֹ", "opcoes": ["הֲבָ", "חֲדָ", "הֲרָ"]}, {"id": "99bcc1086e", "linha": "15", "contexto": "יָ[ ]יל", "opcoes": ["נִ֣", "גִ֥"]}, {"id": "08d38adee3", "linha": "16", "contexto": "נוּ[ ]י", "opcoes": ["נֵ֧", "נָ֧", "גֵ֧"]}, {"id": "6631e57050", "linha": "17", "contexto": "אָ[ ]פְתִּי", "opcoes": ["סַ֖", "מַ֖", "בַ֖"]}, {"id": "6a37d93036", "linha": "17", "contexto": "הָ[ ]וּ", "opcoes": ["י֑", "י"]}, {"id": "f24271b065", "linha": "18", "contexto": "עָ[ ]הָ", "opcoes": ["לֶ֛", "לֶ֖"]}, {"id": "cdbce2226e", "linha": "18", "contexto": "עָלֶ֛[ ]הָ", "opcoes": ["∅", "י"]}, {"id": "106878c68f", "linha": "19", "contexto": "מְעַנַּ֖[ ]ךְ֨", "opcoes": ["וִּ", "יִ", "יִּ"]}, {"id": "4e3e0b5ba4", "linha": "19", "contexto": "מְעַנַּ֖יִּ[ ]", "opcoes": ["ךְ", "ךְ֨"]}, {"id": "8e973da381", "linha": "20", "contexto": "הַ[ ]יא", "opcoes": ["הִ֧", "הִ֑"]}, {"id": "0446b86e54", "linha": "20", "contexto": "וְהוֹשַׁ[ ]תִּ֣י", "opcoes": ["עְ"]}, {"id": "dabf69cea4", "linha": "21", "contexto": "הַצֹּ[ ]ה", "opcoes": ["לֵָ֗", "לֵ", "לֵ֨"]}, {"id": "6b7dc6a7c5", "linha": "21", "contexto": "הַצֹּלֵָ֗[ ]ה", "opcoes": ["אָ֗", "∅", "עָ֗"]}, {"id": "b737379e2b", "linha": "21", "contexto": "וְהַנִּדָּ[ ]ה֨", "opcoes": ["חָ", "הָ"]}, {"id": "76585a6938", "linha": "21", "contexto": "[ ]קַבֵּ֔ץ", "opcoes": ["אֲ"]}, {"id": "60e8e11998", "linha": "21", "contexto": "אֲ[ ]קַבֵּ֔ץ", "opcoes": ["ל", "∅"]}, {"id": "2df26f3444", "linha": "22", "contexto": "וְשַׂמְתִּי[ ]", "opcoes": ["הּ֨", "ם֨", "ם֙"]}, {"id": "24f4f483c0", "linha": "22", "contexto": "לִ[ ]הלָּ֣ווֹ", "opcoes": ["תִ", "תְ"]}, {"id": "77bd235641", "linha": "22", "contexto": "לִתִ[ ]לָּ֣ווֹ", "opcoes": ["הִ", "ה"]}, {"id": "497cc2e6de", "linha": "22", "contexto": "לִתִהלָּ֣[ ]שֵׁ֔ם", "opcoes": ["ווֹוּלְ", "הוּלְ", "הוּרְ"]}, {"id": "6782ca7d50", "linha": "23", "contexto": "בְּ[ ]ל־", "opcoes": ["כָ", "רָ"]}, {"id": "cd70b9f7dc", "linha": "23", "contexto": "בְּרָ[ ]", "opcoes": ["לָ־", "ל־"]}, {"id": "4c59e0dea0", "linha": "23", "contexto": "[ ]אָ֑רַעְ", "opcoes": ["וָיָ", "∅", "הָ"]}, {"id": "aad177aabb", "linha": "23", "contexto": "וָיָ[ ]רַעְ", "opcoes": ["אָ֖", "אָ֑"]}, {"id": "3620de46b5", "linha": "23", "contexto": "וָיָאָ֑[ ]עְ", "opcoes": ["ר", "רֶ", "רַ"]}, {"id": "21a7d28a4c", "linha": "23", "contexto": "וָיָאָ֑רַ[ ]", "opcoes": ["ץ", "עְ"]}, {"id": "344a127bba", "linha": "23", "contexto": "בָּ[ ]תָּ֥ם׃", "opcoes": ["אְ", "שְׁ"]}, {"id": "26cec5a0b2", "linha": "23", "contexto": "בָּאְ[ ]ם׃", "opcoes": ["תָּֽ", "תָ֥", "תָּ֥"]}, {"id": "1d061992d5", "linha": "23", "contexto": "[ ]ת", "opcoes": ["בָּאֵ֧", "כָּאֵ֧", "בָּעֵ֤"]}, {"id": "e551f583c3", "linha": "24", "contexto": "הַהִי[ ]", "opcoes": ["א֨", "א֙", "אָ֨"]}, {"id": "c12fcb4c36", "linha": "24", "contexto": "[ ]יא", "opcoes": ["אָבִ֣", "אִָ֣", "דִ֣"]}, {"id": "e71b08b554", "linha": "24", "contexto": "אִָ֣י[ ]", "opcoes": ["א", "∅"]}, {"id": "9c86bb2d78", "linha": "24", "contexto": "אֶתְ[ ]", "opcoes": ["כֶ֔ם", "רֶ֔ר", "רֶ֔מ"]}, {"id": "eaba8475b6", "linha": "25", "contexto": "[ ]בְּצָי", "opcoes": ["עַ", "קַ"]}, {"id": "90e9da282c", "linha": "25", "contexto": "קַבְּ[ ]י", "opcoes": ["צָ", "צִ֣", "אֶ"]}, {"id": "286a55cd44", "linha": "25", "contexto": "[ ]בֶ֑ם", "opcoes": ["אֶ", "אְֶ"]}, {"id": "f1eb814de3", "linha": "25", "contexto": "אְֶ[ ]ם", "opcoes": ["בֶ֑", "עְבֶ֑", "תְכֶ֑"]}, {"id": "0a07f05d74", "linha": "25", "contexto": "[ ]י־", "opcoes": ["כִּ֥", "כִּֽ", "כִּ֣"]}, {"id": "cc741d46a5", "linha": "25", "contexto": "[ ]וכֵּ֨ו", "opcoes": ["אֱ", "אֶ"]}, {"id": "9c9b5cb626", "linha": "25", "contexto": "אֱ[ ]", "opcoes": ["תֵ֨ן", "וכֵּ֨ו", "תֵּ֨ן"]}, {"id": "642194f207", "linha": "25", "contexto": "[ ]תְבֶם", "opcoes": ["אֵ", "אֶ"]}, {"id": "c7c709b9e1", "linha": "25", "contexto": "אֵ[ ]ם", "opcoes": ["יְגְבֶ", "תְבֶ", "תְכֶ֜"]}, {"id": "11b9ec1bcf", "linha": "26", "contexto": "לְשֵׁ֣[ ]", "opcoes": ["מ", "ם"]}, {"id": "726e08f3b4", "linha": "26", "contexto": "בְּכֹ[ ]", "opcoes": ["ל֙", "ל֨", "ל"]}, {"id": "9cf3b92148", "linha": "26", "contexto": "[ ]מֵּ֣י", "opcoes": ["עַ", "אַ"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
+$('url').href=D.url;
+const aviso=t=>$('aviso').textContent=t,ch=()=>'aleppo:'+D.coluna+':'+nome;
+const guarda=()=>{try{localStorage.setItem(ch(),JSON.stringify(dec))}catch(e){}};
+$('arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;const i=new Image();
+ i.onload=()=>{img=i;if(i.naturalWidth!==D.largura)aviso('Atenção: a largura é '+i.naturalWidth+', e o projeto usa '+D.largura+' pixels. Baixe o arquivo original.')};
+ i.onerror=()=>aviso('Não consegui abrir este arquivo como imagem.');i.src=URL.createObjectURL(f);
+ try{const [alg,h]=D.hash.split(':'),b=await crypto.subtle.digest(alg==='sha1'?'SHA-1':'SHA-256',await f.arrayBuffer());
+ const x=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('');aviso(x===h?'Imagem conferida: é a mesma do projeto.':'Atenção: esta não é a mesma imagem registrada no projeto.')}catch(e){}};
+$('comecar').onclick=()=>{nome=$('nome').value.trim().toLowerCase();if(!/^[a-z0-9-]+$/.test(nome)||nome==='desempate'&&!confirm('"desempate" é só para a terceira pessoa. Continuar?'))return aviso('Escreva um nome só com letras sem acento, números e hífen.');
+ if(!img)return aviso('Escolha a imagem primeiro.');if(!D.itens.length)return aviso('Nada a revisar.');
+ try{dec=JSON.parse(localStorage.getItem(ch()))||{}}catch(e){dec={}}
+ $('inicio').hidden=true;$('trabalho').hidden=false;aviso('');mostra()};
+function mostra(){const it=D.itens[n],[,y,,a]=D.regiao,[x,l]=it.qere?D.margem:[D.regiao[0],D.regiao[2]],[p,u]=D.linhas,h=a/(u-p+1),k=img.naturalWidth/D.largura,t=$('tela'),c=t.getContext('2d');
+ const cy=y+(it.linha-p)*h-h*.45,ch2=h*(it.qere?2.6:1.9);t.height=Math.round(t.width*ch2/l);c.fillStyle='#ddd';c.fillRect(0,0,t.width,t.height);
+ c.drawImage(img,x*k,cy*k,l*k,ch2*k,0,0,t.width,t.height);
+ const d=dec[it.id];$('onde').textContent='Item '+(n+1)+' de '+D.itens.length+', linha '+it.linha+'. Decididos: '+Object.keys(dec).length+'.';
+ $('ctx').textContent=it.contexto;
+ $('guia').textContent=it.qere?'Item de margem. A palavra do texto é esta'+(it.contexto.includes('[+]')?' (a nota manda ler algo a mais depois dela):':':'):'O espaço [ ] marca o que decidir nesta palavra:';
+ $('pergunta').textContent=it.qere?'Que qere a margem traz para ela? Só vale a nota com ק ou com יתיר (letra a mais). Números e outras notas da Massorá não contam.':'O que está escrito na imagem? Na dúvida entre os traços de baixo: a tipeḥa se inclina, com o pé para a direita; a merkha é quase vertical.';
+ $('ajuda').textContent=it.qere?'Outra resposta: só letras, sem vogais (? depois da letra incerta), ou "não se lê"':'Outra leitura (use ∅ para nenhuma letra; ~ depois da letra se continuar incerta)';$('outra').value=d&&!it.opcoes.includes(d.decisao)?d.decisao:'';$('nota').value=d?d.nota:'';
+ $('ops').replaceChildren(...it.opcoes.map(o=>{const b=document.createElement('button');b.textContent=o;if(/[a-z]/.test(o))b.className='pt';b.setAttribute('aria-pressed',!!d&&d.decisao===o);b.onclick=()=>decide(o);return b}))}
+function decide(o){dec[D.itens[n].id]={decisao:o,nota:$('nota').value.trim()};guarda();mostra()}
+$('usar').onclick=()=>{const o=$('outra').value.trim();if(o)decide(o)};
+$('nota').onchange=()=>{const d=dec[D.itens[n].id];if(d){d.nota=$('nota').value.trim();guarda()}};
+$('ant').onclick=()=>{if(n)n--;mostra()};$('zoom').onclick=()=>{const z=$('zoom'),g=z.getAttribute('aria-pressed')!=='true';z.setAttribute('aria-pressed',g);z.textContent=g?'Reduzir a linha':'Ampliar a linha';$('tela').style.width=g?'260%':'';};$('prox').onclick=()=>{if(n<D.itens.length-1)n++;mostra()};
+$('baixar').onclick=()=>{const q=s=>'"'+String(s).replace(/"/g,'""')+'"';
+ const t='id,decisao,nota\n'+D.itens.filter(i=>dec[i.id]).map(i=>[i.id,q(dec[i.id].decisao),q(dec[i.id].nota)].join(',')).join('\n')+'\n';
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=nome+'.csv';a.click();
+ aviso('Coloque '+nome+'.csv em decisoes/'+D.coluna+'/ no repositório.')};
+</script>
+</body>
+</html>

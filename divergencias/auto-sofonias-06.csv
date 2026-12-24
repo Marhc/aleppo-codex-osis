@@ -1,0 +1,31 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e1c99200dc,leitura,consoantes,13,וְנִ[נְ]אָלָ֑ה,נְ,גְ,גְ,,revisar
+eb9c9cac99,leitura,consoantes,14,שָׁ֥מְעָ[ח֨],ח֨,ה֨,ה֙,,revisar
+14b59186cd,leitura,consoantes,15,בַּ֥י[זוָ]ה֨,זוָ,זיָ,הוָ,,revisar
+2c20018141,conferir,,16,[אֱ]לֹהֶ֖יהָ,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+a7b535a9d7,leitura,vogais,17,בְקִרְבָּ֔[הּ],הּ,ה,הּ,"A e controle concordam, sinais",revisar
+73e6460df5,conferir,,18,[אֲ]רָי֖וֹת,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+f2ce79a621,variante?,acentos,18,[שֹׁ]אֲגִ֑ים,שֹׁ,שֹׁ,שֹֽׁ,,revisar
+bb66e53cb1,conferir,,18,שֹׁ[אֲ]גִ֑ים,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+cbdcd4bf39,variante?,acentos,18,שֹׁפְ[טֶ]יהָ֨,טֶ,טֶ,טֶ֨,,revisar
+ce8846f21e,leitura,consoantes,19,לַ[בֹּ֥]קֶר׃,בֹּ֥,כֶּ֥,בֹּֽ,"A e controle concordam, letras",revisar
+4dfea46d6e,conferir,,20,פֹּ֥[חֲ]זִ֔ים,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+a37b0a69b8,leitura,consoantes,21,כֹּ[הֲנֶ֨]הָ֨,הֲנֶ֨,אֲבֶ֨,הֲנֶ֨י,,revisar
+4108375610,leitura,consoantes,22,[הָ]מְס֖וּ,הָ,חָ,חָ,,revisar
+6e0cd65368,leitura,consoantes,22,צַדִּי[ק],ק,לָ֨,ק֙,,revisar
+39a391f5c7,leitura,vogais,23,[בִּ]קִרְבָּ֔הּ,בִּ,בְּ,בְּ,,revisar
+f502375dc7,conferir,,23,יַ[עֲ]שֶׂ֖ה,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+4ab5f3e07f,leitura,consoantes,23,עַ[]לָ֑ה,,זְ,וְ,,revisar
+fa854b5731,leitura,acentos,24,בַּ[בֹּ]קֶר,בֹּ,בֹּ֕,בֹּ֨,,revisar
+150878b88c,leitura,acentos,24,מִשְׁ[פָּ֥]ל֨זּוֹ,פָּ֥,פָּ,פָּ,,revisar
+122a64ff50,leitura,consoantes,24,מִשְׁפָּ֥[ל֨זּ]וֹ,ל֨זּ,ר֨,ט֨,,revisar
+f5914b7335,leitura,consoantes,24,[אֵ֤]ן,אֵ֤,תֵ֤,יִתֵּ֤,,revisar
+bfa5fdd006,conferir,,25,נֶ[עְ]דָּ֔ר,עְ,עְ,עְ,"conferência, sinais",revisar
+606a469193,variante?,acentos,25,וְ[לֹ]א־,לֹ,לֹ,לֹֽ,,revisar
+94bfffc97a,leitura,consoantes,25,[]וֹדֵ֥עַ,,י,י,,revisar
+a0629889b3,leitura,consoantes,26,עַ[וָּ֖ל],וָּ֖ל,מָּ֖,וָּ֖ל,"A e controle concordam, letras",revisar
+0cf7d55405,leitura,vogais,26,[גּ]וֹיִ֗ם,גּ,ג,ג,,revisar
+ff42df845b,leitura,consoantes,27,[נָ]שַׁ֨מּוּ֨,נָ,רָ,נָ,"A e controle concordam, letras",revisar
+71c478d7f2,leitura,vogais acentos,27,נָ[שַׁ֨]מּוּ֨,שַׁ֨,שַׂ,שַׁ֨,"A e controle concordam, sinais",revisar
+45798644d1,variante?,vogais,27,פִּנּוֹ[תַ֔]ם,תַ֔,תַ֔,תָ֔,,revisar
+5ea1bd4ad1,conferir,,27,הֶ[חֱ]רַ֥בְתִּי,חֱ,חֱ,חֱ,"conferência, sinais",revisar

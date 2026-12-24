@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: auto-sofonias-03 (consoantes)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. PROVA do arranjo automático, na mesma passagem de sofonias-03. O texto em uso é o de sofonias-03.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.1">
+<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יום ענן <seg type="x-duvidosa">וערפל</seg></verse>
+<verse osisID="Zeph.1.16">יום שופר <milestone type="line" n="2"/>ותרועה על הערים הבצרות <milestone type="line" n="3"/>ועל <seg type="x-duvidosa">הפנות</seg> הגבהות</verse>
+<verse osisID="Zeph.1.17">והצרתי <milestone type="line" n="4"/>לאדם <seg type="x-duvidosa">והלכו</seg> כעורים כי <milestone type="line" n="5"/><seg type="x-duvidosa">ליהוה</seg> חטאו <seg type="x-duvidosa">ושפך</seg> דמם <milestone type="line" n="6"/><seg type="x-duvidosa">כעפר</seg> ולחמם כגללים</verse>
+<verse osisID="Zeph.1.18"><milestone type="line" n="7"/>גם כספם גם זהבם <seg type="x-duvidosa">לא</seg> <milestone type="line" n="8"/>יוכל להצילם ביום <milestone type="line" n="9"/>עברת יהוה ובאש קנאתו <milestone type="line" n="10"/>תאכל כל הארץ כי כלה <milestone type="line" n="11"/>אך נבהלה <seg type="x-duvidosa">יעשה</seg> את <milestone type="line" n="12"/>כל ישבי <seg type="x-duvidosa">הארץ</seg></verse>
+</chapter>
+<chapter osisID="Zeph.2">
+<verse osisID="Zeph.2.1"><milestone type="line" n="13"/><seg type="x-duvidosa">התקוששו</seg> וקושו <milestone type="line" n="14"/>הגוי לא <seg type="x-duvidosa">נכסף</seg></verse>
+<verse osisID="Zeph.2.2">בטרם <milestone type="line" n="15"/>לדת חק כמץ עבר יום <milestone type="line" n="16"/>בטרם <seg type="x-duvidosa">לא</seg> יבוא עליכם <milestone type="line" n="17"/>חרון אף יהוה בטרם <seg type="x-duvidosa">לא</seg> <milestone type="line" n="18"/>יבוא עליכם יום אף יהוה</verse>
+<verse osisID="Zeph.2.3"><milestone type="line" n="19"/>בקשו את יהוה כל <seg type="x-duvidosa">ענוי</seg> <milestone type="line" n="20"/><seg type="x-duvidosa">הארץ</seg> אשר משפטו <seg type="x-duvidosa">פעלו</seg> <milestone type="line" n="21"/>בקשו צדק בקשו ענוה <milestone type="line" n="22"/>אולי תסתרו ביום אף <milestone type="line" n="23"/>יהוה</verse>
+<verse osisID="Zeph.2.4"><seg type="x-duvidosa">בי</seg> עזה עזובה <milestone type="line" n="24"/>תהיה ואשקלון לשממה <milestone type="line" n="25"/>אשדוד בצהרים <seg type="x-duvidosa">יגרשוה</seg> <milestone type="line" n="26"/>ועקרון תעקר</verse>
+<verse osisID="Zeph.2.5"><milestone type="line" n="27"/>הוי ישבי <seg type="x-duvidosa">הבל</seg> הים <milestone type="line" n="28"/><seg type="x-duvidosa">גוי</seg> כרתים דבר <seg type="x-duvidosa">יהוה</seg> עליכם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

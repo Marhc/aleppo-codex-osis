@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: auto-sofonias-05 (completo)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. PROVA do arranjo automático, na mesma passagem de sofonias-05. O texto em uso é o de sofonias-05.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.2">
+<verse osisID="Zeph.2.13"><milestone type="line" n="1"/>אַשּׁ֑וּר וְיָשֵׂ֤ם אֶת־<seg type="x-duvidosa">תִּֽינִיֵּה֙</seg> <milestone type="line" n="2"/>לִשְׁמָמָ֔ה צִיָּ֖ה <seg type="x-duvidosa">כַּמִּדְבָֽר׃</seg></verse>
+<verse osisID="Zeph.2.14"><seg type="x-duvidosa">וְיָכֻצ֗וּ</seg> <milestone type="line" n="3"/>בְתוֹכָ֤הּ עֲדָרִים֙ כָּל־<seg type="x-duvidosa">חַזְּתוֹ־</seg><milestone type="line" n="4"/><seg type="x-duvidosa">ג֔וֹי</seg> גַּם־<seg type="x-duvidosa">קָאַת֙</seg> <seg type="x-duvidosa">גַּט־</seg>קִפֹּ֔ד <milestone type="line" n="5"/>בְּכַפְתֹּרֶ֖יהָ יָלִ֑ינוּ <seg type="x-duvidosa">קוֹל</seg> <milestone type="line" n="6"/><seg type="x-duvidosa">יְשׁוֹדֵ֤ר</seg> בַּֽחַלּוֹן֙ חֹ֣רֶב <seg type="x-duvidosa">בַּקַּ֔ף</seg> <milestone type="line" n="7"/>כִּ֥י <seg type="x-duvidosa">אַרְוָ֖ה</seg> עֵרָֽה׃</verse>
+<verse osisID="Zeph.2.15"><seg type="x-duvidosa">וְ֠את</seg> הָעִ֤יר <milestone type="line" n="8"/><seg type="x-duvidosa">הָעַלִּיוָה֙</seg> הַיּוֹשֶׁ֣בֶת <seg type="x-duvidosa">לָכֶ֔טַח</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">הָאֹֽמְלָה֙</seg> <seg type="x-duvidosa">בִּלְכָבָ֔הּ</seg> <seg type="x-duvidosa">אֲבִּ֖י</seg> וְאַפְסִ֣י <milestone type="line" n="10"/>ע֑וֹד אֵ֣יךְ׀ <seg type="x-duvidosa">הָיְתָ֣ה</seg> לְשַׁמָּ֗ה <milestone type="line" n="11"/><seg type="x-duvidosa">מַרְבֵּץ֙</seg> לַֽחַיָּ֔ה כֹּ֚ל עוֹבֵ֣ר <milestone type="line" n="12"/>עָלֶ֔יהָ יִשְׁרֹ֖ק יָנִ֥יעַ יָדֽוֹ׃</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
