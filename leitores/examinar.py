@@ -85,7 +85,7 @@ def ler_respostas(t, ns):
     """[(opção ou 0, descrição)] dos pontos respondidos, None nos que faltam ou fogem do formato. ns: quantas opções há em cada um."""
     t = re.sub(r'^\s*<(think|thought|thinking)>.*</\1>', '', t, flags=re.S)
     out = [None] * len(ns)
-    for m in re.finditer(r'^\W*PONTO\W*(\d+)\W*?[:.\-–]\s*(.*?)[\s*]*RESPOSTA\W*(\d+)\W*$', t, flags=re.M | re.S):
+    for m in re.finditer(r'^\W*PONTO\W*(\d+)\W*?[:.\-–][\s*]*(.*?)[\s*]*RESPOSTA\W*(\d+)\W*$', t, flags=re.M | re.S):
         k, n = int(m[1]) - 1, int(m[3])
         if 0 <= k < len(ns) and n <= ns[k]:
             out[k] = (n, ' '.join(m[2].split())[:400])
