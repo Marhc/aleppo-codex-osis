@@ -36,22 +36,12 @@ jobs:
           run-id: ${{ inputs.anterior }}
           github-token: ${{ github.token }}
       - run: if [ -d base ]; then cp "$(find base -name '*.safetensors')" trabalho/base.safetensors; fi
-      # fotos reduzidas, só para as etapas seguintes não as pedirem outra vez ao Commons; o cache não é público
-      - id: fotos
-        uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v4
         with:
-          path: fotos
-          key: fotos-${{ inputs.metade }}-${{ hashFiles('leitor/treinos/codice.csv') }}
-      - run: |
-          if [ -e fotos/treino.lst ]; then cp fotos/* trabalho/; else
-            python leitor/codice.py treinar "$METADE" trabalho --so-preparar
-            mkdir -p fotos; cp trabalho/*.jpg trabalho/*.xml trabalho/*.lst fotos/
-          fi
-      - if: steps.fotos.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: fotos
-          key: fotos-${{ inputs.metade }}-${{ hashFiles('leitor/treinos/codice.csv') }}
+          path: fotos-do-codice
+          key: codice-pdf
+          fail-on-cache-miss: true
+      - run: python leitor/codice.py treinar "$METADE" trabalho --so-preparar
       - id: t
         run: |
           export COLUMNS=200
