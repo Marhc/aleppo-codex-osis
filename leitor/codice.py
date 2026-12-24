@@ -26,10 +26,12 @@ LARGURA = 1920
 
 def baixar(n, destino):
     """Foto da página n do PDF; devolve o SHA-1, ou None se não existe."""
-    import executar, registrar, time
+    import time
+    import executar, registrar
     if not os.path.exists(destino):
         req = urllib.request.Request(registrar.FOTO.format(n), headers={'User-Agent': executar.AGENTE})
-        for vez in range(6):
+        for vez in range(20):                               # o Wikimedia limita os pedidos: espera o que ele mandar
+            time.sleep(2)
             try:
                 with urllib.request.urlopen(req, timeout=300) as r:
                     dados = r.read()
@@ -37,12 +39,16 @@ def baixar(n, destino):
             except urllib.error.HTTPError as e:
                 if e.code in (400, 404):
                     return None
-                if vez == 5:
+                if vez == 19:
                     raise
-            except urllib.error.URLError:
-                if vez == 5:
+                pede = e.headers.get('Retry-After') or ''
+                espera = max(int(pede) if pede.isdigit() else 0, min(30 * 2 ** vez, 300))
+                print(f'página {n}: erro {e.code}, espera {espera} s', flush=True)
+            except OSError:
+                if vez == 19:
                     raise
-            time.sleep(15 * 2 ** vez)
+                espera = 60
+            time.sleep(espera)
         with open(destino, 'wb') as f:
             f.write(dados)
     with open(destino, 'rb') as f:
