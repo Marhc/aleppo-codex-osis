@@ -62,3 +62,6 @@ Em 2:9 (`גוי`), o controle tem um qere (`גויי`), e as duas leituras da ma
 - Em 2:14 (`זאת`), o revisor vê os dois acentos (gershayim e telisha gedola), como o controle. Cada leitura tinha visto só um deles.
 - Em 2:13, o `leitor-v2` lia letras a mais antes de `נינוה`; o revisor confirma que não existem.
 - Continuam incertos, com nota do revisor: 2:14 `ורבצו` (vê só o bet, sem dagesh), 3:3 `שפטיה` (há um sinal indefinido sobre o ṭet), 3:5 `בבקר` (vê só o bet com dagesh) e 3:5 `יתן` (a primeira letra "pode ser um zayin").
+- Em 2:9 (`גוי`), o revisor confirma: não há qere na margem. O texto registra a ausência e não copia o do controle.
+
+Com isso a parte 2 está encerrada: 65 pontos e 1 qere decididos, dos quais 4 pontos continuam incertos.
