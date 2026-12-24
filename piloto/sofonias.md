@@ -91,3 +91,15 @@ Voltam na segunda olhada os 8 pontos das quatro últimas linhas da tabela, com `
 - **Exame de 3:8, não cego:** depois de ver a comparação, o revisor decidiu pe, "muito descascado".
 
 Com isso a parte 3 está encerrada: 85 pontos decididos, dos quais 3 continuam incertos.
+
+**Parte 4 (3:13 a 3:20), 24/12/2026:** 105 pontos respondidos por `revisor-1`, e nenhuma nota de qere nas margens. As fotos de margem cobrem a coluna inteira, com os três trechos.
+
+| Resposta | Pontos |
+|---|---|
+| Confirma a leitura A | 97 |
+| Confirma só a leitura B | 3 |
+| Confirma só o controle | 2 |
+| Confirma a leitura B e o controle contra A | 1 |
+| Nenhuma das opções (3:17 `בקרבך` e 3:19 `מעניך`, com nota) | 2 |
+
+Voltam na segunda olhada os 8 pontos das quatro últimas linhas e 5 sorteados. Nos dois com nota, a página ganhou as opções descritas pelo revisor.
