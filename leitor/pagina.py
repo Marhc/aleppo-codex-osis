@@ -46,7 +46,7 @@ def colunas(t, w):
     return [(x + k * passo, x + k * passo + larg) for k in (2, 1, 0)]
 
 
-def linhas(t, x0, x1):
+def linhas(t, x0, x1, tudo=False):
     """(inclinação, [(topo, base)]) das linhas de texto de uma coluna. y = topo + inclinação * (x - x0)."""
     c = t[:, x0:x1].astype(np.float32)
     h, w = c.shape
@@ -84,17 +84,18 @@ def linhas(t, x0, x1):
             at = []
         at.append(y)
     grupos.append(at)
-    at = max(grupos, key=len) if grupos else []
+    at = sum(grupos, []) if tudo else max(grupos, key=len) if grupos else []
     return float(g), [(y - alt // 2, y + alt // 2) for y in at]
 
 
-def segmentar(im):
-    """[{coluna, linha, x0, x1, topo, base, g}] na ordem de leitura."""
+def segmentar(im, tudo=False):
+    """[{coluna, linha, x0, x1, topo, base, g}] na ordem de leitura. Com tudo, também o que está longe do bloco principal:
+    a Massorá, mas também o começo de um livro depois de linhas em branco."""
     t = tinta(im)
     h, w = t.shape
     out = []
     for c, (x0, x1) in enumerate(colunas(t, w), 1):
-        g, ls = linhas(t, x0, x1)
+        g, ls = linhas(t, x0, x1, tudo)
         folga = int(w * .016)
         esq = int(w * .03)                              # à esquerda, letras que passam da margem
         for n, (a, b) in enumerate(ls, 1):

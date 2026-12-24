@@ -1,0 +1,79 @@
+# Fila dos leitores. Lê as páginas de fila.txt que faltam: registra as colunas e faz as leituras A e B, várias páginas ao mesmo
+# tempo. Não espera o exame: cada página entra no repositório assim que fica pronta, e examinador.yml a pega dali.
+name: leitores
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['fila.txt']
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency: leitores
+jobs:
+  fila:
+    runs-on: ubuntu-24.04
+    outputs:
+      paginas: ${{ steps.f.outputs.paginas }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        run: echo "paginas=$(python3 leitor/registrar.py --pendentes | python3 -c 'import json,sys; print(json.dumps(json.load(sys.stdin)[:200]))')" >> "$GITHUB_OUTPUT"
+  ler:
+    needs: fila
+    if: needs.fila.outputs.paginas != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        pagina: ${{ fromJSON(needs.fila.outputs.paginas) }}
+    env:
+      PAGINA: ${{ matrix.pagina }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - run: python leitor/registrar.py "$PAGINA"
+      - run: |
+          for c in $(grep -o "^p$PAGINA-[^,]*" colunas.csv); do
+            python aleppo.py ler "$c" A kraken-near-aleppo > /dev/null
+            python aleppo.py ler "$c" B kraken-alepo > /dev/null
+          done
+          python aleppo.py verificar --entradas
+      - name: entregar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/e/leituras
+          grep "^p$PAGINA-" colunas.csv > /tmp/e/colunas || true
+          grep "^$PAGINA," paginas.csv > /tmp/e/pagina
+          cp -r leituras/p"$PAGINA"-* /tmp/e/leituras/ 2>/dev/null || true
+          for vez in $(seq 1 15); do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -e paginas.csv ] || echo "pagina,colunas,avisos" > paginas.csv
+            cat /tmp/e/colunas >> colunas.csv; cat /tmp/e/pagina >> paginas.csv; cp -r /tmp/e/leituras/. leituras/
+            git add colunas.csv paginas.csv leituras && git commit -qm "Leituras da página $PAGINA"
+            git push -q && break
+            [ "$vez" = 15 ] && exit 1
+            sleep $((RANDOM % 15 + 2))
+          done
+      - run: gh workflow run examinador.yml
+  saidas:
+    needs: ler
+    if: always() && needs.ler.result != 'skipped'
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh workflow run gerar.yml

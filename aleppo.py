@@ -14,6 +14,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   texto NOME FORMATO ENDERECO LIVRO...   registra outro texto (osis ou linhas), com o SHA-256 de cada livro;
                       ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
+  fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
@@ -1081,6 +1082,11 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import examinar
         examinar.main(*r)
+    elif cmd == 'fila' and r == ['exame']:
+        for c in filter(pronta, colunas()):
+            nome = arranjo(c).get('examinador')
+            if nome and not os.path.exists(P('exames', c['coluna'], nome + '.json')):
+                print(c['coluna'])
     elif cmd == 'controle' and len(r) <= 1:
         total, texto = 0, r[0] if r else None
         for l in sorted(trava(texto)['sha256']):

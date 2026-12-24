@@ -1,0 +1,53 @@
+# Fila do examinador. Pega, na ordem de colunas.csv, cada coluna já lida e ainda sem exame, e grava só em exames/. Trabalha em
+# paralelo com os leitores: a cada coluna busca de novo a fila. Se a cota do serviço acaba, para, e o horário marcado retoma dali.
+name: examinador
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */2 * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency: examinador
+jobs:
+  examinar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+      - uses: actions/cache/restore@v4
+        with:
+          path: trabalho/exame-*.json
+          key: exame-${{ github.run_id }}
+          restore-keys: exame-
+      - name: examinar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          fim=$((SECONDS + 18000))
+          while [ $SECONDS -lt $fim ]; do
+            git pull -q --rebase
+            c=$(python aleppo.py fila exame | head -1)
+            [ -n "$c" ] || { echo "fila vazia"; break; }
+            timeout $((fim - SECONDS + 600)) python aleppo.py examinar "$c" || { echo "::warning::parou em $c; o próximo horário retoma"; break; }
+            git add exames && git commit -qm "Exame de $c"
+            for vez in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 7; done
+          done
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: trabalho/exame-*.json
+          key: exame-${{ github.run_id }}
+      - if: always()
+        run: gh workflow run gerar.yml
