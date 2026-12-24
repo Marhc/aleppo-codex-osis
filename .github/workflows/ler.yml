@@ -48,6 +48,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
         run: for c in $COLUNAS; do python aleppo.py ler "$c" "$PARTE" "$LEITOR"; done
       - if: always()
         uses: actions/cache/save@v4
