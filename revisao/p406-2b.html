@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão: p406-2b</title>
+<style>
+:root{color-scheme:light dark;--f:#faf9f5;--t:#1f1e1b;--c:#fff;--b:#8a8577;--d:#7a4b00}
+@media(prefers-color-scheme:dark){:root{--f:#1b1a18;--t:#efece4;--c:#262522;--b:#8f8a7d;--d:#f0b860}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:16px;background:var(--f);color:var(--t);font:17px/1.5 system-ui,sans-serif}
+h1{font-size:1.3rem;margin:.2em 0}
+#rolo{overflow-x:auto;direction:rtl}
+canvas{width:100%;display:block;background:#ddd;border-radius:6px}
+.he{font:2.1rem/1.9 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;direction:rtl;text-align:center}
+.ops{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl}
+button,input,.arq{font:inherit;color:inherit;background:var(--c);border:1px solid var(--b);border-radius:8px;padding:10px 14px;min-height:44px}
+.ops button.pt{font:1.05rem/1.4 system-ui,sans-serif;padding:10px 16px}
+.ops button{font:2.6rem/1.7 "SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;min-width:90px;padding:4px 18px 14px}
+button[aria-pressed=true]{outline:3px solid var(--d)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--d)}
+.barra{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}
+input[type=text]{flex:1 1 180px;min-width:0}
+#aviso{color:var(--d);min-height:1.5em}
+label{display:block;margin:10px 0 4px}
+</style>
+</head>
+<body>
+<h1>Revisão: p406-2b</h1>
+<div id="inicio">
+<p>1. Baixe a imagem: <a id="url" target="_blank" rel="noopener">página da imagem</a> (arquivo original, tamanho completo).</p>
+<label for="arq">2. Abra aqui o arquivo baixado. Ele não sai do seu aparelho.</label>
+<input class="arq" type="file" id="arq" accept="image/*">
+<label for="nome">3. Seu nome de revisor (letras, números e hífen)</label>
+<input type="text" id="nome" autocomplete="off">
+<div class="barra"><button id="comecar">Começar</button></div>
+</div>
+<div id="trabalho" hidden>
+<p id="onde"></p>
+<div id="rolo"><canvas id="tela" width="1600" height="420" role="img" aria-label="Recorte da linha do manuscrito"></canvas></div>
+<div class="barra"><button id="zoom" aria-pressed="false">Ampliar a linha</button></div>
+<p id="guia"></p>
+<div class="he" id="ctx"></div>
+<p id="pergunta"></p>
+<div class="ops" id="ops"></div>
+<label for="outra" id="ajuda"></label>
+<div class="barra"><input type="text" id="outra" dir="rtl"><button id="usar">Usar</button></div>
+<label for="nota">Nota, se precisar</label>
+<div class="barra"><input type="text" id="nota"></div>
+<div class="barra"><button id="ant">Anterior</button><button id="prox">Próxima</button><button id="baixar">Baixar decisões (CSV)</button></div>
+</div>
+<p id="aviso" role="status"></p>
+<script>
+const D={"coluna": "p406-2b", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page406-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:872228268cc306162a4717f575922d903a1b5008", "regiao": [1481, 1792, 768, 2089], "margem": [1321, 1250], "linhas": [6, 22], "largura": 3840, "itens": [{"id": "2258800be2", "linha": "7", "contexto": "[ ]לְאָבִ֥י׃", "opcoes": ["מַ", "מַּ"]}, {"id": "e323a10a39", "linha": "7", "contexto": "מַּלְאָ[ ]י׃", "opcoes": ["כִֽ", "כִ֥", "בִ֥"]}, {"id": "66dce32f3b", "linha": "7", "contexto": "אָהַ֤בְתִּ[ ]", "opcoes": ["י֨", "י"]}, {"id": "c6171d8f0a", "linha": "8", "contexto": "וַ[ ]מַרְתֶּ֖ם", "opcoes": ["אֲ"]}, {"id": "4eb367031d", "linha": "9", "contexto": "[ ]הַבְתָּ֑נוּ", "opcoes": ["אֲ"]}, {"id": "5f6db1bcc7", "linha": "9", "contexto": "[ ]לוֹאִ־", "opcoes": ["הֲ"]}, {"id": "1d85790232", "linha": "9", "contexto": "הֲלוֹ[ ]", "opcoes": ["א־", "אִ־"]}, {"id": "31ba21de23", "linha": "10", "contexto": "לְ[ ]עֲקֹב֨", "opcoes": ["יַֽ", "יַ֥", "יַ"]}, {"id": "cb747e850d", "linha": "10", "contexto": "לְיַ[ ]קֹב֨", "opcoes": ["עֲ"]}, {"id": "1773dfc4cc", "linha": "10", "contexto": "לְיַעֲקֹ[ ]", "opcoes": ["פ֨", "ב֙", "ב֨"]}, {"id": "ecccc7302f", "linha": "10", "contexto": "יְ[ ]וָ֔ה", "opcoes": ["הּ", "ה"]}, {"id": "4b0ee47174", "linha": "10", "contexto": "[ ]אֵ֨חַב", "opcoes": ["וָּ", "וָ"]}, {"id": "2bb55e6c04", "linha": "10", "contexto": "וָּ[ ]חַב", "opcoes": ["אֵ֨", "אֹ֞", "אֹ"]}, {"id": "c548aaad50", "linha": "10", "contexto": "וָּאֵ֨[ ]ב", "opcoes": ["הַ֖", "דַ", "חַ"]}, {"id": "01fa435787", "linha": "11", "contexto": "[ ]ת־", "opcoes": ["אֶ֖", "אֶֽ"]}, {"id": "ea441d282d", "linha": "11", "contexto": "יַ[ ]קֹ֥ב׃", "opcoes": ["עֲ"]}, {"id": "6301d755c0", "linha": "11", "contexto": "עֵשָׂ֖[ ]", "opcoes": ["וּ", "ו"]}, {"id": "6b597d2c2f", "linha": "11", "contexto": "שָׂ[ ]אתִי", "opcoes": ["נֵ֑", "נ"]}, {"id": "e6c51acefb", "linha": "11", "contexto": "שָׂנֵ֑[ ]תִי", "opcoes": ["מֵ֑י", "א"]}, {"id": "b3627976d9", "linha": "12", "contexto": "הָ[ ]יו֨", "opcoes": ["מָ", "רָ", "מָּ"]}, {"id": "fb6167d824", "linha": "12", "contexto": "שְׁ[ ]מָ֔ה", "opcoes": ["מָי", "נָ", "מָ"]}, {"id": "4f24a31391", "linha": "13", "contexto": "נַ[ ]לָת֖וֹ", "opcoes": ["חֲ"]}, {"id": "4467d22ab5", "linha": "13", "contexto": "לְתַ[ ]וֹת", "opcoes": ["נּ֥", "גּ֥"]}, {"id": "ab50d1cf20", "linha": "14", "contexto": "[ ]י־", "opcoes": ["כִּֽ", "כִּ"]}, {"id": "cc626bd4d9", "linha": "14", "contexto": "[ ]ר֜וֹם", "opcoes": ["אֱ"]}, {"id": "9bf399160c", "linha": "14", "contexto": "אֱ[ ]וֹם", "opcoes": ["ד֜", "ר֜"]}, {"id": "b4f903bf8c", "linha": "14", "contexto": "אֱר֜וֹ[ ]", "opcoes": ["ם", "םְ"]}, {"id": "e10708d52a", "linha": "14", "contexto": "[ ]שַּׁ֗שְׁנוּ", "opcoes": ["רֵ", "דֻ", "רֻ"]}, {"id": "5b7ef054e1", "linha": "15", "contexto": "[ ]רָב֔וֹת", "opcoes": ["חֳ"]}, {"id": "a2b5f16cf5", "linha": "17", "contexto": "[ ]בְנ֖וּ", "opcoes": ["יִ", "י"]}, {"id": "29f0def3ca", "linha": "17", "contexto": "וַ[ ]נִ֣י", "opcoes": ["אֲ"]}, {"id": "5a5b51efef", "linha": "17", "contexto": "אֶ[ ]הֱר֑וֹס", "opcoes": ["י", "∅", "זֶ"]}, {"id": "b99f909c00", "linha": "17", "contexto": "אֶזֶ[ ]ר֑וֹס", "opcoes": ["הֱ"]}, {"id": "2884564f6a", "linha": "17", "contexto": "אֶזֶהֱ[ ]ר֑וֹס", "opcoes": ["ו", "∅"]}, {"id": "5dcfab5b32", "linha": "18", "contexto": "לָ[ ]ם֨", "opcoes": ["הֶ", "הֶ֔", "ה"]}, {"id": "d837fe912a", "linha": "18", "contexto": "גְּב֣[ ]ל", "opcoes": ["וּ", "וּ֣"]}, {"id": "92ebdb95b0", "linha": "19", "contexto": "[ ]שֶׁר־", "opcoes": ["אֲ"]}, {"id": "19c1a9bc4c", "linha": "19", "contexto": "זָ[ ]ם", "opcoes": ["עָ֥", "עַ֥"]}, {"id": "5f83675d21", "linha": "19", "contexto": "יְה[ ]ה", "opcoes": ["וָ֖", "נָ֖"]}, {"id": "8ea7ab443f", "linha": "20", "contexto": "וְעֵ[ ]נֵיכֶ֖ם", "opcoes": ["יּ", "י"]}, {"id": "9619050b6c", "linha": "21", "contexto": "[ ]אמְרוּ֨", "opcoes": ["תֹּ", "תֹּ֥", "תֹּֽ"]}, {"id": "627cbdd7cc", "linha": "21", "contexto": "יְ[ ]וָ֔ה", "opcoes": ["ת", "ה"]}, {"id": "5f3b06bd8c", "linha": "22", "contexto": "יְ[ ]בֵּ֥ד", "opcoes": ["כַ", "בַ"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
+$('url').href=D.url;
+const aviso=t=>$('aviso').textContent=t,ch=()=>'aleppo:'+D.coluna+':'+nome;
+const guarda=()=>{try{localStorage.setItem(ch(),JSON.stringify(dec))}catch(e){}};
+$('arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;const i=new Image();
+ i.onload=()=>{img=i;if(i.naturalWidth!==D.largura)aviso('Atenção: a largura é '+i.naturalWidth+', e o projeto usa '+D.largura+' pixels. Baixe o arquivo original.')};
+ i.onerror=()=>aviso('Não consegui abrir este arquivo como imagem.');i.src=URL.createObjectURL(f);
+ try{const [alg,h]=D.hash.split(':'),b=await crypto.subtle.digest(alg==='sha1'?'SHA-1':'SHA-256',await f.arrayBuffer());
+ const x=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('');aviso(x===h?'Imagem conferida: é a mesma do projeto.':'Atenção: esta não é a mesma imagem registrada no projeto.')}catch(e){}};
+$('comecar').onclick=()=>{nome=$('nome').value.trim().toLowerCase();if(!/^[a-z0-9-]+$/.test(nome)||nome==='desempate'&&!confirm('"desempate" é só para a terceira pessoa. Continuar?'))return aviso('Escreva um nome só com letras sem acento, números e hífen.');
+ if(!img)return aviso('Escolha a imagem primeiro.');if(!D.itens.length)return aviso('Nada a revisar.');
+ try{dec=JSON.parse(localStorage.getItem(ch()))||{}}catch(e){dec={}}
+ $('inicio').hidden=true;$('trabalho').hidden=false;aviso('');mostra()};
+function mostra(){const it=D.itens[n],[,y,,a]=D.regiao,[x,l]=it.qere?D.margem:[D.regiao[0],D.regiao[2]],[p,u]=D.linhas,h=a/(u-p+1),k=img.naturalWidth/D.largura,t=$('tela'),c=t.getContext('2d');
+ const cy=y+(it.linha-p)*h-h*.45,ch2=h*(it.qere?2.6:1.9);t.height=Math.round(t.width*ch2/l);c.fillStyle='#ddd';c.fillRect(0,0,t.width,t.height);
+ c.drawImage(img,x*k,cy*k,l*k,ch2*k,0,0,t.width,t.height);
+ const d=dec[it.id];$('onde').textContent='Item '+(n+1)+' de '+D.itens.length+', linha '+it.linha+'. Decididos: '+Object.keys(dec).length+'.';
+ $('ctx').textContent=it.contexto;
+ $('guia').textContent=it.qere?'Item de margem. A palavra do texto é esta'+(it.contexto.includes('[+]')?' (a nota manda ler algo a mais depois dela):':':'):'O espaço [ ] marca o que decidir nesta palavra:';
+ $('pergunta').textContent=it.qere?'Que qere a margem traz para ela? Só vale a nota com ק ou com יתיר (letra a mais). Números e outras notas da Massorá não contam.':'O que está escrito na imagem? Na dúvida entre os traços de baixo: a tipeḥa se inclina, com o pé para a direita; a merkha é quase vertical.';
+ $('ajuda').textContent=it.qere?'Outra resposta: só letras, sem vogais (? depois da letra incerta), ou "não se lê"':'Outra leitura (use ∅ para nenhuma letra; ~ depois da letra se continuar incerta)';$('outra').value=d&&!it.opcoes.includes(d.decisao)?d.decisao:'';$('nota').value=d?d.nota:'';
+ $('ops').replaceChildren(...it.opcoes.map(o=>{const b=document.createElement('button');b.textContent=o;if(/[a-z]/.test(o))b.className='pt';b.setAttribute('aria-pressed',!!d&&d.decisao===o);b.onclick=()=>decide(o);return b}))}
+function decide(o){dec[D.itens[n].id]={decisao:o,nota:$('nota').value.trim()};guarda();mostra()}
+$('usar').onclick=()=>{const o=$('outra').value.trim();if(o)decide(o)};
+$('nota').onchange=()=>{const d=dec[D.itens[n].id];if(d){d.nota=$('nota').value.trim();guarda()}};
+$('ant').onclick=()=>{if(n)n--;mostra()};$('zoom').onclick=()=>{const z=$('zoom'),g=z.getAttribute('aria-pressed')!=='true';z.setAttribute('aria-pressed',g);z.textContent=g?'Reduzir a linha':'Ampliar a linha';$('tela').style.width=g?'260%':'';};$('prox').onclick=()=>{if(n<D.itens.length-1)n++;mostra()};
+$('baixar').onclick=()=>{const q=s=>'"'+String(s).replace(/"/g,'""')+'"';
+ const t='id,decisao,nota\n'+D.itens.filter(i=>dec[i.id]).map(i=>[i.id,q(dec[i.id].decisao),q(dec[i.id].nota)].join(',')).join('\n')+'\n';
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=nome+'.csv';a.click();
+ aviso('Coloque '+nome+'.csv em decisoes/'+D.coluna+'/ no repositório.')};
+</script>
+</body>
+</html>

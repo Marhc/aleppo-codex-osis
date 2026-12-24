@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p408-3c (consoantes)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Mal">
+<chapter osisID="Mal.3">
+<verse osisID="Mal.3.22"><milestone type="line" n="19"/>זכרו תורת משה עבדי <milestone type="line" n="20"/>אשר צויתי אותו בחרב <milestone type="line" n="21"/>על כל ישראל חקים <milestone type="line" n="22"/>ומשפטים</verse>
+<verse osisID="Mal.3.23">הנה <seg type="x-duvidosa">אנכי</seg> <milestone type="line" n="23"/>שלח לכם את אליה <milestone type="line" n="24"/>הנביא לפני בוא יום יהוה <milestone type="line" n="25"/>הגדול והנורא</verse>
+<verse osisID="Mal.3.24">והשיב <milestone type="line" n="26"/>לב אבות על בנים ולב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

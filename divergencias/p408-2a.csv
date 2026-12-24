@@ -1,0 +1,19 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+67b2fb24a2,conferir,,3,[אֲ]רֻבּ֣וֹת,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+d8458cf741,leitura,acentos,4,וַ[הֲ]רִיקֹתִ֥י,הֲ,הֲ֥,הֲ,"A e controle concordam, sinais",revisar
+2d55afb94e,leitura,acentos,6,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
+1cc3be0fde,conferir,,7,הָ[אֲ]דָמָ֑ה,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+3992cf8a8e,conferir,,10,תִ[הְ]י֤וּ,הְ,הְ,הְ,"conferência, sinais",revisar
+cb366072bf,conferir,,14,וַ[אֲ]מַרְתֶּ֕ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+788d0664cb,conferir,,15,[אֲ]מַרְתֶּ֕ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+ae6bb0d8d2,conferir,,15,[עֲ]בֹ֣ד,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+d8b5c072d6,leitura,consoantes,15,עֲבֹ֣ד[],,ד,,"A e controle concordam, letras",revisar
+3fcce9bb23,conferir,,16,[אֱ]לֹהִ֑ים,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+6bd6b9e0ae,conferir,,19,[אֲ]נַ֖חְנוּ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+6d832e5b1d,conferir,,19,אֲנַ֖[חְ]נוּ,חְ,חְ,חְ,"conferência, sinais",revisar
+a16dcdd31e,conferir,,21,בָּ[חֲ]נ֛וּ,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+fc1a14e107,conferir,,21,[אֱ]לֹהִ֖ים,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+05eeb35811,leitura,consoantes,22,אָ֧[ז],ז,ן,ז,"A e controle concordam, letras",revisar
+87fee9d08b,variante?,consoantes,23,אֶ[ל־],ל־,ל־,ת־,,revisar
+e625df4d28,conferir,,28,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+47d3a2affe,conferir,,28,[אֲ]נִ֖י,אֲ,אֲ,אֲ,"conferência, sinais",revisar

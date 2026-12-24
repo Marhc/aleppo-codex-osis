@@ -1,0 +1,51 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8d09c90f55,variante?,acentos,5,[לַ]יהוָ֑ה,לַ,לַ,לַֽ,,revisar
+28e8392a86,leitura,acentos,6,וְ[אָ]סַפְתִּ֡יו,אָ,אָ֥,אָ,"A e controle concordam, sinais",revisar
+b95d85d5fe,leitura,acentos,6,וְאָסַפְ[תִּ֡]יו,תִּ֡,תִּ֨,תִּ֨,,revisar
+44176a9b3a,leitura,consoantes,6,וְאָסַפְתִּ֡י[ו],ו,,,,revisar
+bab4e0dc61,leitura,acentos,7,הַגּ[וֹ֥]יִ֥ם׀,וֹ֥,וֹ,וֹ,,revisar
+67ddc31ed6,leitura,vogais acentos,7,יְרוּשָׁ[לִַ]ם֘,לִַ,לִ֨,לִַ,"A e controle concordam, sinais",revisar
+d25869d330,variante?,vogais acentos,10,תִּשָּׁ[גַ֑]לְנָה,גַ֑,גַ֑,ג,,revisar
+a0597741a8,variante?,vogais,10,תִּשָּׁגַ֑[לְ]נָה,לְ,לְ,ל,,revisar
+b53ff96e66,conferir,,10,[חֲ]צִ֤י,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+9f9212a21e,leitura,consoantes,12,יִכָּ[דֵ֖]ת,דֵ֖,רֵ֥,רֵ֖,,revisar
+f9b42c89fd,leitura,vogais,13,וְ[נַ]לְחַ֖ם,נַ,נִ,נִ,,revisar
+aba1ced09a,leitura,acentos,14,[הִ֥]לַּחֲמ֖וֹ,הִ֥,הִ,הִֽ,"A e controle concordam, sinais",revisar
+d89cfce79e,variante?,vogais,14,הִ֥[לַּ]חֲמ֖וֹ,לַּ,לַּ,לָּ,,revisar
+9c98bb8ac2,conferir,,14,הִ֥לַּ[חֲ]מ֖וֹ,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+2d2481af58,variante?,vogais,14,הִ֥לַּחֲמ֖[וֹ],וֹ,וֹ,ו,,revisar
+6e74418c84,leitura,vogais acentos,15,רַגְ[לָּ]הֹ֣,לָּ,לָ֣,לָ֣,,revisar
+a065078824,leitura,consoantes,15,רַגְלָּ[הֹ֣],הֹ֣,י֣ו,יו,,revisar
+ba8f29e662,leitura,vogais,15,בַּ[י]ום־,י,יּ,יּ,,revisar
+9fa6444aef,leitura,vogais,15,בַּי[ו]ם־,ו,וֹ,וֹ,,revisar
+8402a69c3a,leitura,vogais,15,[הַ֠]הוּא,הַ֠,הְ֠,הַ֠,"A e controle concordam, sinais",revisar
+7a5de9b143,leitura,consoantes,15,[דַ֨מֵּ],דַ֨מֵּ,דֵ֨רֵּ,הַ֨ר,,revisar
+8c03d812ad,leitura,vogais,16,הַ[זֶּ]יתִ֡ים,זֶּ,זֵּ,זֵּ,,revisar
+fc49714cd7,variante?,consoantes,16,הַזֶּ[י]תִ֡ים,י,י,,,revisar
+004afdd650,leitura,acentos,16,הַזֶּי[תִ֡]ים,תִ֡,תִ֜,תִ֜,,revisar
+7cd27b9cf5,conferir,,16,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+c9442de840,variante?,vogais,16,עַ[לְ־],לְ־,לְ־,ל־,,revisar
+52bc559965,variante?,acentos,16,יְ[ר֥]וּשָׁלִַם֘,ר֥,ר֥,ר,,revisar
+1a6f918317,leitura,acentos,17,מִקֶּדֶ[ם֘],ם֘,ם,ם֒,,revisar
+0d85c12de7,conferir,,19,[חֲ]צִ֥י,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+ff403087c4,variante?,consoantes,20,נֶ֥גְ[כָּ]ה֘׃,כָּ,כָּ,בָּ,,revisar
+26a0b171a2,leitura,acentos,20,נֶ֥גְכָּ[ה֘׃],ה֘׃,ה֕׃,ה׃,,revisar
+75ab6b290a,variante?,acentos,21,[גֵּ]יא־,גֵּ,גֵּ,גֵּֽ,,revisar
+2a6058c2ee,variante?,acentos,21,[כִּ]י־,כִּ,כִּ,כִּֽ,,revisar
+76c0c7fd0f,leitura,vogais,21,יַ[גִּ֣]יעַ,גִּ֣,גִ֣,גִּ֣,"A e controle concordam, sinais",revisar
+6ede8809da,variante?,acentos,21,[גֵּ֥]יי־,גֵּ֥,גֵּ֥,גֵּ,,revisar
+b1af9760dd,variante?,consoantes,21,גֵּ֥[י]י־,י,י,,,revisar
+ad3aab1de7,leitura,acentos,22,אָצַ[ל֒֨],ל֒֨,ל֒,ל֒,,revisar
+87bee488f9,leitura,acentos,22,וְנַסְ[תֶּ]ם,תֶּ,תֶּ֔,תֶּ֗,,revisar
+09bc54c51c,conferir,,23,כַּ[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+cce77825db,leitura,consoantes,24,עֻזִּ[יָּ֣]ה,יָּ֣,וָּ֣,יָּ֣,"A e controle concordam, letras",revisar
+ffc0f3c496,leitura,acentos,24,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,revisar
+a7cfbb5797,conferir,,25,[אֱ]לֹהַ֔י,אֱ,אֱ,אֱ,"conferência, sinais",revisar
+d6ec752c9c,leitura,acentos,25,אֱלֹ[הַ֔]י,הַ֔,הַ֕,הַ֔,"A e controle concordam, sinais",revisar
+b5ff287b4d,leitura,vogais,26,עִמָּ֥[ךָ׃],ךָ׃,ךְ׃,ךְ׃,,revisar
+d3909e7179,leitura,vogais acentos,26,[לֹ]א־,לֹ,ל,לֹֽ,,revisar
+aeac46badc,leitura,acentos,27,[יִ֥]הְיֶ֣ה,יִ֥,יִ,יִ,,revisar
+6644c97c02,conferir,,27,יִ֥[הְ]יֶ֣ה,הְ,הְ,הְ,"conferência, sinais",revisar
+fee99ac3cf,variante?,vogais,27,[יְ]קִפָּא֥וֹן׃,יְ,יְ,י,,revisar
+bad283cd82,qere esperado,qere,10,תִּשָּׁגַ֑לְנָה,sem nota,sem nota,תשכבנה,,revisar
+40fb869cc3,qere esperado,qere,27,יְקִפָּא֥וֹן׃,sem nota,sem nota,וקפאון,,revisar

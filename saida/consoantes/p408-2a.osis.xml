@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p408-2a (consoantes)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Mal">
+<chapter osisID="Mal.3">
+<verse osisID="Mal.3.10"><milestone type="line" n="1"/>נא בזאת אמר יהוה <milestone type="line" n="2"/>צבאות אם לא אפתח <milestone type="line" n="3"/>לכם את ארבות השמים <milestone type="line" n="4"/><seg type="x-duvidosa">והריקתי</seg> לכם ברכה <milestone type="line" n="5"/>עד בלי די</verse>
+<verse osisID="Mal.3.11">וגערתי לכם <milestone type="line" n="6"/>באכל <seg type="x-duvidosa">ולא</seg> ישחת לכם <milestone type="line" n="7"/>את פרי האדמה ולא <milestone type="line" n="8"/>תשכל לכם הגפן בשדה <milestone type="line" n="9"/>אמר יהוה צבאות</verse>
+<verse osisID="Mal.3.12">ואשרו <milestone type="line" n="10"/>אתכם כל הגוים כי תהיו <milestone type="line" n="11"/>אתם ארץ חפץ אמר <milestone type="line" n="12"/>יהוה צבאות</verse>
+<verse osisID="Mal.3.13"><milestone type="line" n="13"/>חזקו עלי דבריכם אמר <milestone type="line" n="14"/>יהוה ואמרתם מה נדברנו <milestone type="line" n="15"/>עליך</verse>
+<verse osisID="Mal.3.14">אמרתם שוא עבד <milestone type="line" n="16"/>אלהים ומה בצע כי <milestone type="line" n="17"/>שמרנו משמרתו וכי הלכנו <milestone type="line" n="18"/>קדרנית מפני יהוה צבאות</verse>
+<verse osisID="Mal.3.15"><milestone type="line" n="19"/>ועתה אנחנו מאשרים <milestone type="line" n="20"/>זדים גם נבנו עשי רשעה <milestone type="line" n="21"/>גם בחנו אלהים וימלטו</verse>
+<verse osisID="Mal.3.16"><milestone type="line" n="22"/><seg type="x-duvidosa">אז</seg> נדברו יראי יהוה <milestone type="line" n="23"/>איש <seg type="x-duvidosa">אל</seg> רעהו ויקשב <milestone type="line" n="24"/>יהוה וישמע ויכתב ספר <milestone type="line" n="25"/>זכרון לפניו ליראי יהוה <milestone type="line" n="26"/>ולחשבי שמו</verse>
+<verse osisID="Mal.3.17">והיו לי <milestone type="line" n="27"/>אמר יהוה צבאות ליום <milestone type="line" n="28"/>אשר אני עשה סגלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

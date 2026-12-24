@@ -1,0 +1,29 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+299f1ce8f6,leitura,consoantes,1,יִ[יָּ]דַ֥ע,יָּ,וָּ,וָּ,,revisar
+78153ca6a7,leitura,acentos,2,[לַ]יהוָ֖ה,לַ,לַ֥,לַֽ,,revisar
+d9b9748a9f,leitura,vogais,2,לָ֑יְ[לָּ]ה,לָּ,לָ,לָ,,revisar
+5e35779283,conferir,,3,יִ֥[הְ]יֶה־,הְ,הְ,הְ,"conferência, sinais",revisar
+5381f20f13,leitura,acentos,4,[יֵ֥]צְא֤וּ,יֵ֥,יֵ,יֵ,,revisar
+148317d01e,leitura,vogais,6,וְחֶצְ[יִ֖]ם,יִ֖,יָ֖,יָ֖,,revisar
+18b8162e36,conferir,,7,הָאַ[חֲ]ר֑וֹן,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+2abb90cd8a,variante?,acentos,8,[יִ]הְיֶ֥ה׃,יִ,יִ,יִֽ,,revisar
+8f9924d62d,conferir,,8,יִ[הְ]יֶ֥ה׃,הְ,הְ,הְ,"conferência, sinais",revisar
+635bb31e5d,conferir,,10,יִ[הְ]יֶ֧ה,הְ,הְ,הְ,"conferência, sinais",revisar
+a639973995,variante?,acentos,12,[כָּ֥]עֲרָבָה֨,כָּ֥,כָּ֥,כָּ,,revisar
+6d7a43fefe,conferir,,12,כָּ֥[עֲ]רָבָה֨,עֲ,עֲ,עֲ,"conferência, sinais",revisar
+b0f491a62b,variante?,acentos,13,יְ[ר]וּשָׁלִָ֑ם,ר,ר,רֽ,,revisar
+3417c56247,conferir,,13,וְ֥רָ[אֲ]מָה֩,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+8b549089d8,conferir,,14,תַ[חְ]תֶּ֜יהָ,חְ,חְ,חְ,"conferência, sinais",revisar
+aa64a6991c,leitura,vogais,14,בִּנְיָ[מֵ֗]ן,מֵ֗,מִ֗,מִ֗,,revisar
+d29be3440c,conferir,,17,[חֲ]נַנְאֵ֔ל,חֲ,חֲ,חֲ,"conferência, sinais",revisar
+613964b839,leitura,consoantes,18,[וִ֥]הְיֶה־,וִ֥,יִ,יִֽ,,revisar
+62decb3b0b,conferir,,18,וִ֥[הְ]יֶה־,הְ,הְ,הְ,"conferência, sinais",revisar
+8d17f57a4c,variante?,acentos,20,[תִּ]הְיֶ֣ה,תִּ,תִּ,תִּֽ,,revisar
+75ebc131d1,conferir,,20,תִּ[הְ]יֶ֣ה,הְ,הְ,הְ,"conferência, sinais",revisar
+2577ab04f1,leitura,acentos,21,הַמַּגֵּ[פָ֗]ה,פָ֗,פָ֔,פָ֗,"A e controle concordam, sinais",revisar
+1829ef0494,conferir,,21,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+3b3202e8ee,conferir,,22,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
+c25a6388bd,variante?,acentos,25,בְ[חֹ֖]רֵיהֶ֔ן,חֹ֖,חֹ֖,חֹֽ,,revisar
+dcd8fa3b55,variante?,acentos,27,[תִּ]הְיֶ֧ה,תִּ,תִּ,תִּֽ,,revisar
+f79c8b0880,conferir,,27,תִּ[הְ]יֶ֧ה,הְ,הְ,הְ,"conferência, sinais",revisar
+da7edcf3e1,conferir,,28,וְהֶ[חֱ]זִ֗יקוּ,חֱ,חֱ,חֱ,"conferência, sinais",revisar

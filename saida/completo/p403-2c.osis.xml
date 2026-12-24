@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p403-2c (completo)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zech">
+<chapter osisID="Zech.11">
+<verse osisID="Zech.11.4"><milestone type="line" n="22"/>כֹּ֥ה אָמַ֖ר יְהוָ֣ה אֱלֹהָ֑י רְעֵ֖ה <milestone type="line" n="23"/>אֶת־צֹ֥אן הַהֲרֵגָֽה׃</verse>
+<verse osisID="Zech.11.5">אֲשֶׁ֨ר <milestone type="line" n="24"/>קֹנֵיהֶ֤ן <seg type="x-duvidosa">יַהֲַרְגֶן֙</seg> וְלֹ֣א יֶאְשָׁ֔מוּ <milestone type="line" n="25"/>וּמֹכְרֵיהֶ֣ן יֹאמַ֔ר בָּר֥וּךְ יְהוָ֖ה <milestone type="line" n="26"/>וַאעְשִׁ֑ר וְרֹ֣עֵיהֶ֔ם לֹ֥א <seg type="x-duvidosa">יַחְמִ֜</seg> <seg type="x-duvidosa">ן׃ל</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
