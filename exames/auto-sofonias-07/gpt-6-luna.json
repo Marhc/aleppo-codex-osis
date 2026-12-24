@@ -1,0 +1,10 @@
+{
+ "examinador": "gpt-6-luna",
+ "modelo": "gpt-6-luna",
+ "data": "2026-12-24",
+ "instrucao": "3947f016186b7fe14a7fa6724b7a2ffa7df36c99696aaba8d49132710c6d1188",
+ "parametros": {
+  "reasoning_effort": "high"
+ },
+ "sha256": "b1478647043c2beec1d568edf575457b850f2517356a78100baf0f4cd016ef68"
+}
