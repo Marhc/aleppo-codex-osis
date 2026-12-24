@@ -65,3 +65,17 @@ Em 2:9 (`גוי`), o controle tem um qere (`גויי`), e as duas leituras da ma
 - Em 2:9 (`גוי`), o revisor confirma: não há qere na margem. O texto registra a ausência e não copia o do controle.
 
 Com isso a parte 2 está encerrada: 65 pontos e 1 qere decididos, dos quais 4 pontos continuam incertos.
+
+**Parte 3 (3:6 a 3:13), 24/12/2026:** 85 pontos respondidos por `revisor-1`, e nenhuma nota de qere nas margens.
+
+| Resposta | Pontos |
+|---|---|
+| Confirma a leitura A | 77 |
+| Confirma só a leitura B | 2 |
+| Confirma só o controle | 1 |
+| Continua incerto | 3 |
+| Nenhuma das opções (3:11, `עלילותיך`, um lugar em dois pontos: "não há vav, só o holem") | 2 |
+
+**Segundo defeito dos recortes:** quando a linha termina com letras de enchimento do escriba, o programa as contava como texto, e o recorte saía deslocado. Na parte 3, isso atrapalhou pontos de 3:7 e 3:11. Na parte 4, os limites das 26 linhas foram medidos à mão antes da revisão.
+
+Voltam na segunda olhada os 8 pontos das quatro últimas linhas da tabela, com `עלילותיך` numa só pergunta, e 5 sorteados.
