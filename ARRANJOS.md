@@ -60,7 +60,7 @@ Dois leitores treinados fazem as leituras, uma IA geral examina o que sobra e um
 - **leitores**: lê as páginas listadas em `fila.txt`. Acha as linhas, descobre os versículos comparando com o controle, registra as colunas e faz as leituras A e B. Para ler mais páginas, acrescente uma faixa ao arquivo.
 - **examinador**: pega cada coluna já lida e sem exame. Vê só o recorte e as opções embaralhadas, sem saber de quem é cada uma. As respostas ficam em `exames/`.
 
-O exame **não é uma decisão** e nunca faz aceitar um valor sem revisão. Nas medições em Sofonias, os examinadores às vezes ficaram com o controle onde Alepo difere, e aceitar isso poria no texto leituras de Leningrado ([medidas](leitor/comparacao/exame-haiku.md)). Serve só de alerta e de auxílio para quem revisa.
+O exame **não é uma decisão**. Só conta quando confirma o controle, e mesmo assim só depois de as decisões das pessoas provarem que esse tipo de resposta é seguro, pela mesma regra da triagem abaixo. Se contraria o controle ou fica em dúvida, decide uma pessoa.
 
 Limites próprios: a divisão de palavras, o maqqef, o paseq e o sof pasuq vêm do controle, porque os leitores não os leem; da margem, só se conferem os lugares em que o controle tem qere. O OSIS avisa disso. Para comparar outro examinador, rode a automação **examinador** com o nome da ficha.
 

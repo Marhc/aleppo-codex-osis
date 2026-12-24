@@ -23,10 +23,13 @@ class Exame(unittest.TestCase):
         self.assertEqual(E.ler_respostas(t, [2, 3, 2, 2]), [(2, 'Vejo um traço.'), (0, 'Nada: só mancha.'), None, None])
         self.assertEqual(E.ler_respostas('acho que é a 2', [2]), [None])
 
-    def test_exame_nunca_aceita_o_controle(self):
+    def test_so_conta_quando_confirma_o_controle(self):
         d = ponto('בָ', 'בַ', 'בֶ')
-        for e in ('בֶ', 'בָ', '?'):
-            self.assertIsNone(A.classificar(d, COL, ({'i': e}, 'm'))[0])
+        cl = lambda e: A.classificar(d, COL, ({'i': e}, 'm'))[0]
+        self.assertIn('com nenhum leitor', cl('בֶ'))
+        self.assertIsNone(cl('בָ'))
+        self.assertIsNone(cl('?'))
+        self.assertIsNone(A.classificar(d, COL, ({}, ''))[0])
 
 
 if __name__ == '__main__':
