@@ -97,9 +97,13 @@ def leitor(modelo):
     from kraken.tasks import RecognitionTaskModel
     net = RecognitionTaskModel.load_model(modelo)
 
-    def ler(arquivo, ls, cima, baixo):
-        im = Image.open(arquivo).convert('RGB')
-        return [r.prediction for r in net.predict(im, segmentacao(arquivo, ls, cima, baixo), RecognitionInferenceConfig())]
+    def ler(arquivo, ls, cima, baixo, lugares=None):
+        im, out = Image.open(arquivo).convert('RGB'), []
+        for r in net.predict(im, segmentacao(arquivo, ls, cima, baixo), RecognitionInferenceConfig()):
+            out.append(r.prediction)
+            if lugares is not None:                         # meio de cada letra na foto, na ordem da leitura
+                lugares.append([round(sum(p[0] for p in q) / len(q)) for c, q in zip(r.prediction, r.cuts) if 'א' <= c <= 'ת'])
+        return out
     return ler
 
 

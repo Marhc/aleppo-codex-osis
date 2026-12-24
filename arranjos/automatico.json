@@ -1,0 +1,11 @@
+{
+ "descricao": "Automático: dois leitores treinados, um examinador de IA para os pontos que sobram e a pessoa no fim. A divisão de palavras, o maqqef, o paseq e o sof pasuq vêm do controle, porque os leitores não os leem. Da margem, só se conferem os lugares em que o controle tem qere.",
+ "controle": "leningrado",
+ "margem": "qere do controle",
+ "examinador": "gemini-3.8-flash",
+ "triagem": {
+  "limite": 0.05,
+  "amostra": 0.1,
+  "semente": "alepo-automatico-2026-12-24"
+ }
+}

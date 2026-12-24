@@ -13,6 +13,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   controle [TEXTO]    baixa e confere um texto de textos/ (padrão: o do arranjo padrao)
   texto NOME FORMATO ENDERECO LIVRO...   registra outro texto (osis ou linhas), com o SHA-256 de cada livro;
                       ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
+  examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
@@ -39,6 +40,8 @@ FORMA = {'\u05bd': '\u05a5',           # gaʿya e silluq como merkha
 ORDEM = '\u05c1\u05c2\u05bc'
 GUTURAIS = 'אהחע'
 SEM_NOTA, ILEGIVEL, NAO_LIDO = 'sem nota', 'ilegível', 'não se lê'
+AVISO_CONTINUA = 'A divisão de palavras, o maqqef, o paseq e o sof pasuq são do controle, não lidos no manuscrito. '
+AVISO_MARGEM = 'Da margem, só se conferiram os lugares em que o controle tem qere. '
 SHEVAS = set('\u05b0\u05b1\u05b2\u05b3')
 
 
@@ -395,8 +398,6 @@ def pares(ops):
 def preparar(col):
     A, B, qeres, corte = leitura(col['coluna'], 'A'), leitura(col['coluna'], 'B'), [], 0
     versos = controle(col['inicio'], col['fim'], qeres, arranjo(col)['controle'])
-    if continua(col['coluna'], 'A'):
-        raise SystemExit(f'{col["coluna"]}: a leitura A precisa separar as palavras; registre o leitor de escrita contínua como B')
     C = [s for _, t in versos for s in t]
     dono = [i for i, t in versos for _ in t]
     let = lambda x: ''.join(s['c'] for s in x)
@@ -410,6 +411,17 @@ def preparar(col):
         C, dono = C[:ac[-1][3]], dono[:ac[-1][3]]
         ac = alinhar(let(A), let(C))
     qeres = [(a - corte, b - corte, q) for a, b, q in qeres if a >= corte and b <= corte + len(C) and b > corte]
+    if continua(col['coluna'], 'A'):                       # divisão de palavras e sinais que A não lê vêm do controle; a saída avisa
+        certo = pares(ac)
+        inverso = {j: i for i, j in certo.items()}
+        for s in A:
+            s['novo'], s['s'] = False, s['s'] - set(FINAIS)
+        for j, s in enumerate(C):
+            if s['novo'] or s['s'] & set(FINAIS):
+                i = inverso[j] if j in inverso else projetar(ac, j)
+                if i < len(A):
+                    A[i]['novo'] = A[i]['novo'] or s['novo']
+                    A[i]['s'] = A[i]['s'] | s['s'] & set(FINAIS)
     ab = alinhar_linhas(A, B)
     if continua(col['coluna'], 'B'):                       # o que B não lê não conta como discordância
         for i, j in pares(ab).items():
@@ -428,8 +440,9 @@ def projetar(ops, j):
 def divergencias_qere(col, dados=None):
     """(todas as notas {chave: (n, qere)} em que não há dúvida, itens a decidir, margem lida pelos dois?)"""
     A, B, C, dono, ab, ac, qeres = dados or preparar(col)
-    junto = continua(col['coluna'], 'B')                   # sem palavras em B, a nota se ancora nas de A
-    ma, mb = margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B)
+    so_controle = arranjo(col).get('margem') == 'qere do controle'
+    junto = so_controle or continua(col['coluna'], 'B')    # sem palavras em B, a nota se ancora nas de A
+    ma, mb = ({}, {}) if so_controle else (margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B))
     if ma is None or mb is None:
         return {}, [], False
     ps = palavras(A)
@@ -539,8 +552,37 @@ def identidade(col):
     return quem(selo(col['coluna'], 'A')), quem(selo(col['coluna'], 'B')), c + ' ' + sha256(json.dumps(trava(c)['sha256'], sort_keys=True).encode())[:12]
 
 
-def classificar(d, col):
-    """(classe, valor que a regra aceitaria), ou (None, None) se o ponto vai sempre para revisão."""
+def exame(col):
+    """({id: escolha}, quem examinou) do examinador do arranjo; vazio se ainda não houve exame."""
+    nome = arranjo(col).get('examinador')
+    p = P('exames', col['coluna'], (nome or '') + '.csv')
+    if not nome or not os.path.exists(p):
+        return {}, ''
+    with open(p, 'rb') as f, open(p[:-3] + 'json', encoding='utf-8') as g:
+        bruto, m = f.read(), json.load(g)
+    if sha256(bruto) != m['sha256']:
+        raise SystemExit(f'{p}: o exame mudou depois de gravado')
+    return {d['id']: d['escolha'] for d in ler_csv(p)}, f"{m['modelo']} {m['instrucao'][:12]}"
+
+
+def classificar(d, col, ex=None):
+    """(classe, valor que a regra aceitaria), ou (None, None) se o ponto vai sempre para revisão.
+
+    Primeiro valem as leituras. No que elas não resolvem, o exame conta só quando confirma o controle: se o contraria, ou
+    fica em dúvida, decide uma pessoa."""
+    cl, valor = pelas_leituras(d, col)
+    escolhas, quem = exame(col) if ex is None else ex
+    e = escolhas.get(d['id'])
+    if cl or not e or '?' in e or d['camadas'] == 'qere' or d['tipo'] == 'lacuna':
+        return cl, valor
+    v = lambda t: [(s['c'], forma(s['s'])) for s in ler_sinais('' if t == '∅' else t)]
+    if v(e) != v(d['controle']):
+        return None, None
+    com = 'um leitor' if v(e) in (v(d['A']), v(d['B'])) else 'nenhum leitor'
+    return f'exame e controle concordam, com {com} ({quem})', e
+
+
+def pelas_leituras(d, col):
     if d['camadas'] == 'qere' or d['tipo'] not in ('leitura', 'conferir'):
         return None, None                                  # dúvidas, lacunas, qere e tudo em que Alepo parece diferir do controle
     v = {k: [(s['c'], forma(s['s'])) for s in ler_sinais(d[k])] for k in ('A', 'B', 'controle')}
@@ -558,8 +600,9 @@ def evidencias():
         dec = decisoes(col['coluna'])
         if not dec:
             continue
+        ex = exame(col)
         for d in divergencias(col):
-            cl, valor = classificar(d, col)
+            cl, valor = classificar(d, col, ex)
             votos = dict(dec.get(d['id'], {}))
             if not cl or not votos:
                 continue
@@ -575,9 +618,9 @@ def triar(col, div, ev=None):
     """Preenche 'classe', 'triagem' e o valor aceito em cada divergência."""
     t = arranjo(col).get('triagem')
     ev = evidencias() if ev is None and t else ev or {}
-    ident = identidade(col)
+    ident, ex = identidade(col), exame(col)
     for d in div:
-        cl, valor = classificar(d, col)
+        cl, valor = classificar(d, col, ex)
         n, falhas = ev.get((ident, cl), (0, 0))
         solta = bool(t and cl and n and limite(falhas, n) <= t['limite'])
         sorteio = int(sha256(f'{t["semente"]}|{d["id"]}'.encode())[:8], 16) / 2 ** 32 if t else 0
@@ -636,7 +679,7 @@ def votar(d, dec, ler, igual, velho, incerto):
     if v:
         return 2, v[0], 'falta o segundo revisor'
     if d.get('triagem') == 'regra':
-        return 1, ler(d['_valor'], d['id']), None
+        return 1, ler(d['_valor'] or '∅', d['id']), None
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
@@ -729,7 +772,7 @@ def osis(col, camada, res=None):
          f'<osisText osisIDWork="{obra}" osisRefWork="Bible" xml:lang="he">',
          f'<header><work osisWork="{obra}">',
          f'<title>Códice de Alepo: {escape(col["coluna"])} ({camada})</title>',
-         f'<description>Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + f'{escape(col["nota"])}</description>',
+         f'<description>Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + f'{escape(col["nota"])}</description>',
          f'<identifier type="OSIS">Bible.{obra}</identifier><refSystem>Bible</refSystem></work></header>',
          f'<div type="book" osisID="{livro}">']
     aberto, linha, texto, i = None, None, '', 0
@@ -1034,6 +1077,10 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import executar
         executar.main(*r)
+    elif cmd == 'examinar' and len(r) == 1:
+        sys.path.insert(0, P('leitores'))
+        import examinar
+        examinar.main(*r)
     elif cmd == 'controle' and len(r) <= 1:
         total, texto = 0, r[0] if r else None
         for l in sorted(trava(texto)['sha256']):

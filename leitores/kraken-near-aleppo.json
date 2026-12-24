@@ -1,0 +1,17 @@
+{
+ "tipo": "programa",
+ "comando": [
+  "{python}",
+  "leitor/ler.py",
+  "{coluna}",
+  "{pasta}",
+  "{saida}",
+  "leitor/modelo-near-aleppo.json"
+ ],
+ "modelo": "leitor/modelo-near-aleppo.json",
+ "partes": [
+  "A",
+  "B"
+ ],
+ "escrita_continua": true
+}

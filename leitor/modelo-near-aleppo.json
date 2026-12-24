@@ -1,0 +1,7 @@
+{
+ "arquivo": "alepo-leitor.safetensors",
+ "versao": "leitor-near-aleppo-v1",
+ "url": "https://github.com/Marhc/aleppo-codex-osis/releases/download/leitor-near-aleppo-v1/alepo-leitor.safetensors",
+ "sha256": "88b2a2a335bf5ee6e3881f87200bc35ae87c4a59f096059944d0ed1f598d3f88",
+ "treinado_com": "near-aleppo"
+}

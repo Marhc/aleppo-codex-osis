@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Lê as linhas de uma coluna com o leitor treinado em Alepo.
 
-    ler.py COLUNA PASTA SAIDA
+    ler.py COLUNA PASTA SAIDA [MODELO.json]
+
+Ao lado de SAIDA fica SAIDA.lugares.json: onde, na foto, está cada letra lida. Serve só para recortar os pontos do exame.
 
 A variável de ambiente MODELO aponta outro arquivo .safetensors, só para comparar modelos: essa leitura não se sela.
 Normalmente é chamado por "aleppo.py ler COLUNA B kraken-alepo", que também sela a leitura. Não lê a margem.
@@ -33,24 +35,26 @@ def escolher(achadas, col):
     return out
 
 
-def main(nome, pasta, saida):
+def main(nome, pasta, saida, qual='leitor/modelo.json'):
     import cv2
     import pagina
     col = next(c for c in A.colunas() if c['coluna'] == nome)
     os.makedirs(pasta, exist_ok=True)
-    with open(os.path.join(AQUI, 'modelo.json'), encoding='utf-8') as f:
+    with open(os.path.join(os.path.dirname(AQUI), *qual.split('/')), encoding='utf-8') as f:
         m = json.load(f)
     modelo = os.environ.get('MODELO') or T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
     foto = executar.baixar_foto(col, pasta)
     ls = escolher(pagina.segmentar(cv2.imread(foto)), col)
-    lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO)
+    lugares = []
+    lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO, lugares)
     # letras e sinais só; a ordem dos sinais segue a da ferramenta
     texto = ''.join(f"{q['linha']} " + ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) + '\n' for q, t in zip(ls, lidas))
     A.gravar(saida, texto)
+    A.gravar(saida + '.lugares.json', json.dumps({q['linha']: {**{k: q[k] for k in ('x0', 'x1', 'topo', 'base', 'g')}, 'x': x} for q, x in zip(ls, lugares)}) + '\n')
     print(texto)
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 4:
+    if len(sys.argv) not in (4, 5):
         raise SystemExit(__doc__)
     main(*sys.argv[1:])

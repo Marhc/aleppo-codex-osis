@@ -1,0 +1,71 @@
+# O arranjo automático inteiro, para colunas já registradas: duas leituras com modelos treinados, comparação com o controle e
+# exame, por IA, dos pontos que sobram. Só faz o que falta: rodar de novo continua de onde parou. No fim, as pessoas revisam.
+name: automatico
+on:
+  workflow_dispatch:
+    inputs:
+      colunas:
+        description: colunas de colunas.csv com o arranjo "automatico", separadas por espaço
+        required: true
+      exame:
+        description: fazer também o exame por IA
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: automatico
+jobs:
+  tudo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      COLUNAS: ${{ inputs.colunas }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: ler
+        run: |
+          for c in $COLUNAS; do
+            [ -e "leituras/$c/A.json" ] || python aleppo.py ler "$c" A kraken-near-aleppo > /dev/null
+            [ -e "leituras/$c/B.json" ] || python aleppo.py ler "$c" B kraken-alepo > /dev/null
+          done
+          python aleppo.py gerar > /dev/null
+          git add leituras divergencias revisao saida
+          git diff --cached --quiet || (git commit -qm "Leituras automáticas" && git pull -q --rebase && git push -q)
+      - uses: actions/cache/restore@v4
+        with:
+          path: trabalho/exame-*.json
+          key: exame-${{ github.run_id }}
+          restore-keys: exame-
+      - name: examinar
+        if: inputs.exame
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          falta=0
+          for c in $COLUNAS; do
+            n=$(python -c "import aleppo as A; print(A.arranjo(next(c for c in A.colunas() if c['coluna'] == '$c'))['examinador'])")
+            [ -e "exames/$c/$n.json" ] || python aleppo.py examinar "$c" || falta=1
+          done
+          python aleppo.py gerar | grep -v "faltam leituras"
+          git add exames divergencias revisao saida
+          git diff --cached --quiet || (git commit -qm "Exame automático" && git pull -q --rebase && git push -q)
+          exit $falta
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: trabalho/exame-*.json
+          key: exame-${{ github.run_id }}
+      - if: always()
+        run: python aleppo.py triagem >> "$GITHUB_STEP_SUMMARY"

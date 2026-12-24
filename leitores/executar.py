@@ -182,6 +182,7 @@ def main(nome_col, parte, nome):
         arq, cmd = os.path.join(pasta, f'{nome_col}-{parte}-{nome}.txt'), ficha['comando']
         if os.path.exists(arq):
             os.remove(arq)
+        os.makedirs(os.path.dirname(alvo), exist_ok=True)
         troca = {'{python}': sys.executable, '{coluna}': nome_col, '{parte}': parte, '{pasta}': pasta, '{saida}': arq}
         if any('{foto}' in x or '{recortes}' in x for x in cmd):
             troca['{foto}'] = baixar_foto(col, pasta)
@@ -196,6 +197,8 @@ def main(nome_col, parte, nome):
         subprocess.run(cmd, cwd=A.RAIZ, check=True)
         with open(arq, encoding='utf-8') as f:
             saida = f.read()
+        if os.path.exists(arq + '.lugares.json'):
+            os.replace(arq + '.lugares.json', alvo + '-lugares.json')
         leitor, versao, instrucao = nome, ficha.get('versao', ''), f'leitores/{nome}.json sha256:' + A.sha256(json.dumps(ficha, sort_keys=True).encode())
         if ficha.get('modelo'):
             with open(A.P(*ficha['modelo'].split('/')), encoding='utf-8') as f:
