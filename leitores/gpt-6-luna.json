@@ -1,0 +1,13 @@
+{
+ "tipo": "api",
+ "protocolo": "openai",
+ "url": "https://api.openai.com/v1/chat/completions",
+ "chave": "OPENAI_API_KEY",
+ "modelo": "gpt-6-luna",
+ "linhas_por_recorte": 3,
+ "extra": {
+  "reasoning_effort": "high"
+ },
+ "pontos_por_pedido": 4,
+ "ao_mesmo_tempo": 3
+}
