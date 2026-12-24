@@ -1,0 +1,25 @@
+# Refaz o título e as notas de um modelo já publicado e diz qual versão fica como a mais recente. O arquivo do modelo não muda.
+name: corrigir-publicacao
+on:
+  workflow_dispatch:
+    inputs:
+      versao: {description: versão publicada, required: true}
+      titulo: {description: título, required: true}
+      notas: {description: arquivo do repositório com as notas, required: true}
+      principal: {description: versão que fica marcada como a mais recente, required: true, default: leitor-v2}
+permissions:
+  contents: write
+jobs:
+  corrigir:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSAO: ${{ inputs.versao }}
+      TITULO: ${{ inputs.titulo }}
+      NOTAS: ${{ inputs.notas }}
+      PRINCIPAL: ${{ inputs.principal }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          gh release edit "$VERSAO" --title "$TITULO" --notes-file "$NOTAS"
+          gh release edit "$PRINCIPAL" --latest
