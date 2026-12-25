@@ -491,6 +491,19 @@ def divergencias_qere(col, dados=None):
     return certos, itens, True
 
 
+def apontados(coluna, S):
+    """Posições que uma pessoa mandou rever, embora leituras e controle concordem (apontados.csv; a letra conta da direita, a partir de 1)."""
+    out = set()
+    for x in ler_csv(P('apontados.csv')):
+        if x['coluna'] != coluna:
+            continue
+        achadas = [a for a, b in palavras(S) if S[a]['linha'] == x['linha'] and ''.join(s['c'] for s in S[a:b]) == x['palavra']]
+        if len(achadas) != 1 or not 1 <= int(x['letra']) <= len(x['palavra']):
+            raise SystemExit(f'apontados.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} (letra {x["letra"]}) não se acha uma única vez')
+        out.add(achadas[0] + int(x['letra']) - 1)
+    return out
+
+
 def divergencias(col, dados=None):
     A, B, C, dono, ab, ac, _ = dados or preparar(col)
     trechos = sorted((i1, i2) for ops in (ab, ac) for op, i1, i2, _, _ in ops if op != 'equal')
@@ -521,6 +534,11 @@ def divergencias(col, dados=None):
         guarda = s['c'] in GUTURAIS and any(x['s'] & SHEVAS for x in (s, b, c))
         if cam or s['duvida'] or b['duvida'] or guarda:
             itens.append((i, i + 1, [s], [b], [c], cam))
+    marcados = apontados(col['coluna'], A)
+    cobertos = {i for i1, i2, *_ in itens for i in range(i1, i2)}
+    if marcados & cobertos:
+        raise SystemExit(f'{col["coluna"]}: apontados.csv traz letra que já é ponto de revisão')
+    itens += [(i, i + 1, [A[i]], [B[pb[i]]], [C[pc[i]]], []) for i in marcados]
     out = []
     for i1, i2, a, b, c, cam in sorted(itens, key=lambda x: x[:2]):
         ig = lambda x, y: [(s['c'], forma(s['s'])) for s in x] == [(s['c'], forma(s['s'])) for s in y]
@@ -532,6 +550,8 @@ def divergencias(col, dados=None):
             tipo = 'leitura'      # as duas leituras discordam
         elif not ig(a, c):
             tipo = 'variante?'    # concordam contra o controle
+        elif i1 in marcados:
+            tipo = 'apontado'     # todos concordam, mas uma pessoa estranhou a foto
         else:
             tipo = 'conferir'     # sheva ou hataf em gutural: confere-se sempre
         g = lambda x: ''.join(grupo(s) for s in x)
@@ -986,6 +1006,7 @@ def notas_livro(osisid):
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
+    mudou = lambda campo, titulo: f'\n- {titulo}: {livro[campo]}' if livro.get(campo) else ''
     print(f"""**Situação: {POR_EXTENSO.get(nivel, nivel)}** ({diz[0]}).
 **Status: {en}** ({diz[1]}).
 
@@ -996,7 +1017,7 @@ def notas_livro(osisid):
 - Pontos decididos por pessoas: {q['decididos']}. Aceitos por regra: {q['regra']}.
 - Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.
-- {livro['nota']}
+- {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -1006,7 +1027,7 @@ All that survives of {livro['nome_en']}, transcribed from photographs of the Ale
 - Points decided by people: {q['decididos']}. Accepted by rule: {q['regra']}.
 - Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text.
 - Letters lost in the surviving leaves: {q['lacunas']}.
-- {livro['nota_en']}
+- {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files

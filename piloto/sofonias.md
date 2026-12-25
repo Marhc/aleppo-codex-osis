@@ -131,13 +131,24 @@ As respostas estão em `decisoes/auto-sofonias-*`.
 
 ## Precisão do texto publicado (v1), 25/12/2026
 
-Comparação das 2.963 letras, 2.413 vogais e 714 acentos do livro com fontes que não participaram dele. O near-Aleppo (Ben Denckla) serviu só para medir: nada foi mudado por causa dele.
+Comparação das 2.963 letras, 2.413 vogais e 714 acentos do livro com fontes que não participaram dele. O near-Aleppo (Ben Denckla) serviu só para medir a v1; as diferenças voltaram depois à foto, que decidiu.
 
 - **near-Aleppo:** 7 diferenças em 6.090 letras e sinais (0,11%), em 1:6, 1:7 (duas), 1:12, 2:5, 3:3 e 3:19, todas em pontos em que uma das duas partes pode ter errado. Fora isso, 19 sof pasuq que o near-Aleppo traz e o texto não.
 - **Leningrado:** o texto difere dele em 31 letras ou nos sinais delas; em 26 o near-Aleppo concorda com o texto.
 - **Os dois modelos treinados no códice inteiro (etapa 2)** concordam entre si contra o texto em 21 letras. Em 17, o near-Aleppo fica com o texto; as outras quatro estão entre as sete acima.
 - **Repetições cegas do mesmo revisor:** 29 de 30 iguais.
 
-Das sete, a foto parece apoiar o texto em 1:7 (ḥaṭef segol) e 3:3 (pataḥ sem sheva). Em 1:6 `דרשהו`, uma mancha de contorno reto na foto cobre o lugar da vogal. A v1 a dava por ausente; o revisor passou a marcá-la como incerta, para a próxima edição. As outras pedem um segundo revisor.
+O revisor voltou à foto nesses pontos, com a letra marcada:
+
+| Lugar | O que viu | Texto da v2 |
+|---|---|---|
+| 1:6 `דרשהו` | mancha de contorno reto no lugar da vogal | sem vogal, incerto |
+| 1:7, o Nome | ḥolam junto da mancha, ainda visível (o ḥaṭef segol fica) | `יֱהֹוִ֑ה` |
+| 1:12 `על` | traço inclinado, a que parece faltar um pedaço | geresh, incerto |
+| 2:5 `הבל` | "pode ser um he" | he, incerto |
+| 3:3 `אריות` | só pataḥ, deslocado para a esquerda, com espaço para outro sinal à direita | pataḥ, sem mudança |
+| 3:19 `הארץ` | nenhum sinal legível sob o resh, só um sombreado | sem vogal, incerto |
+
+O ḥolam de 1:7 era um erro que as duas leituras e o controle repetiam juntos, do tipo que a comparação não vê. Entrou como ponto `apontado` (`apontados.csv`). Como foi o near-Aleppo que o revelou, a medida limpa continua a ser a da v1, com 7 diferenças; na v2 restam 6, quatro delas marcadas como incertas.
 
 Limites: um erro que o texto, o near-Aleppo e Leningrado tenham em comum não aparece aqui; a leitura A foi de uma IA que conhecia edições do texto.

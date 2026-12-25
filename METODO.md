@@ -46,6 +46,7 @@ A leitura B pode vir do [leitor treinado em Alepo](piloto/leitor-2.md), que erra
 - `variante?`: A e B concordam contra o controle. É aqui que aparecem as leituras próprias de Alepo.
 - `duvida`: um leitor marcou incerteza.
 - `conferir`: sheva ou ḥaṭef em א ה ח ע. Confere-se sempre, porque a diferença é pequena na página e frequente entre códices.
+- `apontado`: todos concordam, mas uma pessoa estranhou a foto e registrou a letra em `apontados.csv`, com o motivo. Decide-se como os outros. É a saída para um erro que A, B e controle repitam juntos.
 - `qere esperado`: o controle tem um qere, e nenhum leitor viu a nota. Manda olhar a margem de novo; não preenche nada.
 - `lacuna`: não pede decisão.
 

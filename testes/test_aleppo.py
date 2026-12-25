@@ -176,6 +176,23 @@ class Testes(Base):
         self.nota('11 קמיו = קמו')
         self.assertEqual(self.itens(), [('variante?', 'קמו', 'קמו', 'sem nota')])
 
+    def test_letra_apontada_por_uma_pessoa(self):
+        """Uma letra em que todos concordam vira ponto quando alguém a aponta; palavra que não existe na linha é erro."""
+        self.usa('t5', 'Jer.1.5', 'Jer.1.5')
+        S = aleppo.preparar(self.col)[0]
+        antes = aleppo.divergencias(self.col)
+        tomadas = {i for d in antes for i in range(*d['_i'])}
+        i, a, b = next((i, a, b) for a, b in aleppo.palavras(S) for i in range(a, b) if i not in tomadas
+                       and sum(''.join(s['c'] for s in S[x:y]) == ''.join(s['c'] for s in S[a:b]) for x, y in aleppo.palavras(S)) == 1)
+        reg = lambda p: aleppo.gravar(aleppo.P('apontados.csv'), f'coluna,linha,palavra,letra,motivo\nt5,{S[a]["linha"]},{p},{i - a + 1},teste\n')
+        reg(''.join(s['c'] for s in S[a:b]))
+        depois = aleppo.divergencias(self.col)
+        self.assertEqual([d['_i'] for d in depois if d['tipo'] == 'apontado'], [(i, i + 1)])
+        self.assertEqual([d['id'] for d in depois if d['tipo'] != 'apontado'], [d['id'] for d in antes])
+        reg('אאאא')
+        with self.assertRaises(SystemExit):
+            aleppo.divergencias(self.col)
+
     def test_funcao_do_traco_vertical_vem_do_controle(self):
         """Merkha lida como gaʿya: não é divergência, e a saída traz a merkha."""
         self.usa('t5', 'Jer.1.5', 'Jer.1.5')
