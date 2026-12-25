@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+df4ed5dcc5,variante?,vogais,6,[נָ֗]א,נָ֗,נָ֗,נָּ֗,,certeza
+78d757c350,conferir,,6,וַ[אֲ]שַׁלֵּ֛ם,אֲ,אֲ,אֲ,,certeza
+794da892ae,leitura,vogais,6,וַאֲשַׁ[לֵּ֛]ם,לֵּ֛,לִּ֛,לֵּ֛,,certeza
+b0d69821b4,conferir,,6,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+7420bd22da,variante?,acentos,7,[לַ]יהוָ֖ה,לַ,לַ,לַֽ,,certeza
+da55970c24,variante?,consoantes,8,[כִ]גְשׁ֛וּר,כִ,כִ,בִ,,certeza
+5f5e29bf3d,conferir,,9,בַּ[אֲ]רָ֖ם,אֲ,אֲ,אֲ,,certeza
+3bce98b16f,leitura,vogais,9,יָ[שׁ֨]יב,שׁ֨,שִׁ֨,שׁ֨,,certeza
+30464a8b21,leitura,vogais,10,יְר֣וּ[שָּׁ]לִַ֔ם,שָּׁ,שָׁ,שָׁ,,certeza
+0b4debc6fa,leitura,vogais,10,יְר֣וּשָּׁ[לִַ֔]ם,לִַ֔,לַ֔,לִַ֔,,certeza
+64aef07c01,leitura,consoantes,10,[וְ]עָבַדְתִּ֖י,וְ,יְ,וְ,,certeza
+16b1714250,qere esperado,qere,9,יָשׁ֨יב,sem nota,sem nota,ישוב,,revisar

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p137-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.21">
+<verse osisID="2Sam.21.19"><milestone type="line" n="1"/>ותהי עוד <seg type="x-duvidosa">ז<milestone type="line" n="2"/>ו</seg> לחמי את גלית הגתי ועץ <seg type="x-duvidosa">חניתו<milestone type="line" n="3"/>כמנורארגים</seg></verse>
+<verse osisID="2Sam.21.20"><seg type="x-duvidosa">ותהיעודמלחמהבגתויהיאישמדין</seg> <seg type="x-ketiv">ואצבעת</seg><note type="variant" subType="x-incerta"><catchWord>ואצבעת</catchWord><rdg type="x-qere-sem-nota"/></note> ידיו ואצבעת רגליו ש <milestone type="line" n="4"/><seg type="x-duvidosa">שוששעשריםו</seg> <seg type="x-duvidosa">א</seg> <seg type="x-duvidosa">רבעמספר</seg> <seg type="x-duvidosa">וגם</seg> <seg type="x-duvidosa">הוא</seg> <seg type="x-duvidosa">ילדל</seg> <seg type="x-duvidosa">הונתןבןשמעיא<milestone type="line" n="5"/>עבדיו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

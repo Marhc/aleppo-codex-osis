@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p130-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.17">
+<verse osisID="2Sam.17.12"><milestone type="line" n="1"/>ובאנו אליו <seg type="x-ketiv">באחת</seg><note type="variant" subType="x-incerta"><catchWord>באחת</catchWord><rdg type="x-qere-sem-nota"/></note> המקומת <milestone type="line" n="2"/>אשר נמצא שם ונחנו עליו <milestone type="line" n="3"/>כאשר יפל הטל על האדמה <milestone type="line" n="4"/><seg type="x-duvidosa">ולא</seg> נותר בו ובכל האנשים <milestone type="line" n="5"/>אשר אתו גם אחד</verse>
+<verse osisID="2Sam.17.13">ואם אל <milestone type="line" n="6"/>עיר יאסף והשיאו כל ישראל <milestone type="line" n="7"/>אל העיר ההיא חבלים וסחבנו <milestone type="line" n="8"/>אתו עד הנחל עד אשר <seg type="x-duvidosa">לא</seg> <milestone type="line" n="9"/>נמצא שם גם צרור</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

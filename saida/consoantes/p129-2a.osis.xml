@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p129-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.16">
+<verse osisID="2Sam.16.21"><milestone type="line" n="1"/>בוא אל <seg type="x-duvidosa">פלגשי</seg> אביך אשר <milestone type="line" n="2"/>הניח לשמור הבית ושמע <milestone type="line" n="3"/>כל ישראל כי נבאשת את <milestone type="line" n="4"/>אביך וחזקו ידי כל אשר <milestone type="line" n="5"/>אתך</verse>
+<verse osisID="2Sam.16.22">ויטו לאבשלום <milestone type="line" n="6"/>האהל על הגג ויבא <milestone type="line" n="7"/>אבשלום אל פלגשי אביו <milestone type="line" n="8"/>לעיני כל ישראל</verse>
+<verse osisID="2Sam.16.23">ועצת <milestone type="line" n="9"/>אחיתפל אשר יעץ בימים <milestone type="line" n="10"/>ההם כאשר ישאל<note type="variant" subType="x-incerta"><rdg type="x-qere-sem-nota"/></note> בדבר <milestone type="line" n="11"/>האלהים כן כל עצת <milestone type="line" n="12"/>אחיתפל גם לדוד גם <milestone type="line" n="13"/>לאבשלם</verse>
+</chapter>
+<chapter osisID="2Sam.17">
+<verse osisID="2Sam.17.1">ויאמר <milestone type="line" n="14"/>אחיתפל אל <seg type="x-duvidosa">אבשלם</seg> <milestone type="line" n="15"/>אבחרה נא שנים עשר <milestone type="line" n="16"/>אלף איש ואקומה וארדפה <milestone type="line" n="17"/><seg type="x-duvidosa">אחרי</seg> דוד הלילה</verse>
+<verse osisID="2Sam.17.2">ואבוא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

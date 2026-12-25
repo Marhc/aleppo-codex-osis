@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p134-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.19">
+<verse osisID="2Sam.19.37"><milestone type="line" n="1"/>עבר עבדך את הירדן את <milestone type="line" n="2"/>המלך ולמה יגמלני המלך <milestone type="line" n="3"/>הגמולה הזאת</verse>
+<verse osisID="2Sam.19.38">ישב נא עבדך <milestone type="line" n="4"/>ואמת בעירי עם קבר אבי <milestone type="line" n="5"/>ואמי והנה עבדך כמהם <milestone type="line" n="6"/><seg type="x-duvidosa">יעבר</seg> עם אדני המלך ועשה <milestone type="line" n="7"/>לו את אשר טוב בעיניך</verse>
+<verse osisID="2Sam.19.39"><milestone type="line" n="8"/>ויאמר המלך אתי <milestone type="line" n="9"/>יעבר כמהם ואני <seg type="x-duvidosa">אעשה</seg> <milestone type="line" n="10"/>לו את הטוב בעיניך וכל <milestone type="line" n="11"/>אשר תבחר עלי אעשה <milestone type="line" n="12"/>לך</verse>
+<verse osisID="2Sam.19.40">ויעבר כל העם את <milestone type="line" n="13"/>הירדן והמלך עבר וישק <milestone type="line" n="14"/>המלך לברזלי ויברכהו <milestone type="line" n="15"/>וישב למקמו</verse>
+<verse osisID="2Sam.19.41"><milestone type="line" n="16"/>ויעבר המלך <seg type="x-duvidosa">הגלגלה</seg> <milestone type="line" n="17"/>וכמהן עבר עמו וכל עם <milestone type="line" n="18"/><seg type="x-duvidosa">יהודה</seg> <seg type="x-ketiv"><seg type="x-duvidosa">ויעברו</seg></seg><note type="variant" subType="x-incerta"><catchWord>ויעברו</catchWord><rdg type="x-qere-sem-nota"/></note> את המלך <milestone type="line" n="19"/>וגם חצי עם ישראל</verse>
+<verse osisID="2Sam.19.42">והנה <milestone type="line" n="20"/>כל איש ישראל באים אל <milestone type="line" n="21"/>המלך ויאמרו אל המלך <milestone type="line" n="22"/>מדוע גנבוך אחינו איש <milestone type="line" n="23"/>יהודה ויעברו את המלך <milestone type="line" n="24"/><seg type="x-duvidosa">ואת</seg> ביתו את הירדן וכל <milestone type="line" n="25"/>אנשי דוד עמו</verse>
+<verse osisID="2Sam.19.43"><milestone type="line" n="26"/>ויען כל איש יהודה <milestone type="line" n="27"/>על איש ישראל <seg type="x-duvidosa">כי</seg> קרוב <milestone type="line" n="28"/>המלך אלי ולמה זה חרה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

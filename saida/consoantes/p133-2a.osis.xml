@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p133-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.19">
+<verse osisID="2Sam.19.16"><milestone type="line" n="1"/>וישב המלך ויבא עד הירדן <milestone type="line" n="2"/>ויהודה בא הגלגלה ללכת <milestone type="line" n="3"/>לקראת המלך להעביר <milestone type="line" n="4"/>את המלך את הירדן</verse>
+<verse osisID="2Sam.19.17">וימהר <milestone type="line" n="5"/>שמעי בן גרא בן הימיני <milestone type="line" n="6"/>אשר מבחורים וירד עם <milestone type="line" n="7"/>איש יהודה לקראת המלך <milestone type="line" n="8"/>דוד</verse>
+<verse osisID="2Sam.19.18">ואלף איש עמו מבנימן <milestone type="line" n="9"/>וציבא נער בית שאול וחמשת <milestone type="line" n="10"/>עשר בניו ועשרים עבדיו <milestone type="line" n="11"/>אתו וצלחו הירדן לפני <milestone type="line" n="12"/>המלך</verse>
+<verse osisID="2Sam.19.19">ועברה העברה <milestone type="line" n="13"/>לעביר את בית המלך <milestone type="line" n="14"/>ולעשות הטוב <seg type="x-ketiv">בעינו</seg><note type="variant" subType="x-incerta"><catchWord>בעינו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="15"/>ושמעי בן גרא נפל לפני <milestone type="line" n="16"/>המלך בעברו בירדן</verse>
+<verse osisID="2Sam.19.20">ויאמר <milestone type="line" n="17"/>אל המלך אל יחשב לי <milestone type="line" n="18"/>אדני עון ואל תזכר את <milestone type="line" n="19"/>אשר העוה עבדך ביום <milestone type="line" n="20"/>אשר <seg type="x-duvidosa">יצא</seg> אדני המלך <milestone type="line" n="21"/>מירושלם לשום המלך אל <milestone type="line" n="22"/>לבו</verse>
+<verse osisID="2Sam.19.21">כי ידע עבדך כי אני <milestone type="line" n="23"/>חטאתי והנה באתי היום <milestone type="line" n="24"/>ראשון לכל בית יוסף לרדת <milestone type="line" n="25"/>לקראת אדני המלך</verse>
+<verse osisID="2Sam.19.22"><milestone type="line" n="26"/>ויען אבישי בן צרויה <milestone type="line" n="27"/>ויאמר התחת זאת לא יומת <milestone type="line" n="28"/>שמעי כי קלל את משיח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

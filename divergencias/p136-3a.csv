@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+18a55161e2,conferir,,1,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+ea39be9982,leitura,consoantes,1,תְּלָ[יֻ֥]ם,יֻ֥,יִ֥,וּ,,certeza
+293a747756,variante?,acentos,1,[שָׁ]סָּ,שָׁ,שָׁ,שָׁ֨,,certeza
+6b47d73fc7,leitura,consoantes,1,שָׁ[סָּ],סָּ,םָּ,ם,,certeza
+c899d1b81c,conferir,,10,וַ֥יַּ[עֲ]שׂ֔וּ,עֲ,עֲ,עֲ,,certeza
+ff138220c1,leitura,acentos,10,וַ֥יַּעֲ[שׂ֔]וּ,שׂ֔,שׂ֕,שׂ֔,,certeza
+e8941060c7,conferir,,10,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+4727f21fb0,conferir,,11,[אֱ]לֹהִ֛ים,אֱ,אֱ,אֱ,,certeza
+ad5f7a4cee,variante?,acentos,12,[אַ]חֲרֵי־,אַ,אַ,אַֽ,,certeza
+309a218410,conferir,,12,אַ[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+e4778f6a38,conferir,,15,וַ[עֲ]בָדָ֥יו,עֲ,עֲ,עֲ,,certeza
+57efa1cedb,conferir,,15,וַיִּלָּ[חֲ]מ֥וּ,חֲ,חֲ,חֲ,,certeza
+16da92af46,leitura,acentos,16,וַיָּ֥[עַ֥]ף,עַ֥,עַ,עַ,,certeza
+7b622d8add,leitura,consoantes,16,וְיִשְׁבִּ֨[י],י,ו,ו,,certeza
+30a4d51ce4,variante?,vogais,17,[בְ]נֹ֜ב,בְ,בְ,בְּ,,certeza
+90a03fa08c,conferir,,17,[אֲ]שֶׁ֣ר׀,אֲ,אֲ,אֲ,,certeza
+a47c52b6d5,conferir,,20,[חֲ]דָשָׁ֑ה,חֲ,חֲ,חֲ,,certeza
+845561c083,leitura,consoantes,20,חֲ[דָ]שָׁ֑ה,דָ,רָ,דָ,,certeza
+b411241388,leitura,acentos,21,[וַ֥]יַּ֥עֲזָר־,וַ֥,וַ,וַ,,certeza
+8f8474dd89,leitura,acentos,21,וַ֥[יַּ֥]עֲזָר־,יַּ֥,יַּ,יַּֽ,,certeza
+924956b0c4,conferir,,21,וַ֥יַּ֥[עֲ]זָר־,עֲ,עֲ,עֲ,,certeza
+06291e301b,leitura,vogais,21,וַ֥יַּ֥עֲ[זָ]ר־,זָ,זְ,זָ,,certeza
+368e283627,leitura,vogais,21,וַ֥יַּ֥עֲזָ[ר־],ר־,רָ־,ר־,,certeza
+44b8f645cc,conferir,,21,[אֲ]בִישַׁ֣י,אֲ,אֲ,אֲ,,certeza
+2b9c1df3a4,variante?,consoantes,23,וַיְמִ[]תֵ֑הוּ,,,י,,certeza
+5a0d255c53,leitura,acentos,23,אַנְ[שֵׁ֥]י־,שֵׁ֥,שֵׁ֖,שֵׁ,,certeza
+e9dd393c90,leitura,vogais,24,[ע֤]וֹד,ע֤,עֹ֤,ע֤,,certeza
+2388c40a7d,leitura,consoantes,24,ע֤[וֹ]ד,וֹ,י,וֹ,,certeza
+3a899b6705,conferir,,27,אַ֥[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+e36a539c6d,leitura,acentos,27,[ע֧]וֹד,ע֧,ע֤,ע֧,,certeza
+4f6da4dea3,qere esperado,qere,1,תְּלָיֻ֥ם,sem nota,sem nota,תלאום,,revisar
+5801c8bb66,qere esperado,qere,1,שָׁסָּ ה֨פְּלִשְׁתִּ֔ים,sem nota,sem nota,שמה פלשתים,,revisar
+f4da4e435b,qere esperado,qere,16,וְיִשְׁבִּ֨י,sem nota,sem nota,וישבי,,revisar

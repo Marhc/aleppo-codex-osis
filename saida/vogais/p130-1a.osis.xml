@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p130-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.17">
+<verse osisID="2Sam.17.12"><milestone type="line" n="1"/>וּבָאנוּ אֵלָיו <seg type="x-ketiv">בְּאַחַת</seg><note type="variant" subType="x-incerta"><catchWord>באחת</catchWord><rdg type="x-qere-sem-nota"/></note> הַמְּקוֹמֹת <milestone type="line" n="2"/>אֲשֶׁר נִמְצָא שָׁם וְנַחְנוּ עָלָיו <milestone type="line" n="3"/>כַּאֲשֶׁר יִפֹּל הַטַּל עַל הָאֲדָמָה <milestone type="line" n="4"/><seg type="x-duvidosa">וְלֹא</seg> נוֹתַר בּוֹ וּבְכָל הָאֲנָשִׁים <milestone type="line" n="5"/>אֲשֶׁר אִתּוֹ גַּם אֶחָד</verse>
+<verse osisID="2Sam.17.13">וְאִם אֶל <milestone type="line" n="6"/>עִיר יֵאָסֵף וְהִשִּׂיאוּ כָל יִשְׂרָאֵל <milestone type="line" n="7"/>אֶל הָעִיר הַהִיא חֲבָלִים וְסָחַבְנוּ <milestone type="line" n="8"/>אֹתוֹ עַד הַנַּחַל עַד אֲשֶׁר <seg type="x-duvidosa">לֹא</seg> <milestone type="line" n="9"/>נִמְצָא שָׁם גַּם צְרוֹר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

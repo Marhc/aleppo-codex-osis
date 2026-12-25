@@ -1,0 +1,24 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0d14d0e3e6,variante?,consoantes,1,[מִּ]לְחָ,מִּ,מִּ,וַיִּשְׁ,,certeza
+d99c7bbc84,variante?,vogais acentos,1,מִּ[לְ]חָ,לְ,לְ,לַ֥,,certeza
+6eb6f00525,variante?,vogais,1,מִּלְ[חָ],חָ,חָ,ח,,certeza
+e4a4db54fa,variante?,consoantes,1,[מָ֛הבְּג֖וֹבעִםפְּלִשְׁתִּ֑יםמְנ֖וֹראֹרְגִ֥]ים,מָ֛הבְּג֖וֹבעִםפְּלִשְׁתִּ֑יםמְנ֖וֹראֹרְגִ֥,מָ֛הבְּג֖וֹבעִםפְּלִשְׁתִּ֑יםמְנ֖וֹראֹרְגִ֥,חִצִּ֖,,certeza
+fd719ff14c,variante?,consoantes,2,[תְּ]הִ,תְּ,תְּ,יְפִיצֵ֑םבָּרָ֖קוַיָּ,,certeza
+5019fbd582,variante?,vogais acentos,2,תְּ[הִ],הִ,הִ,הֹֽ,,certeza
+aa3944e97c,variante?,consoantes,2,[]יוָ,,,מםוַ,,certeza
+db7056799e,variante?,vogais acentos,2,[י]וָ,י,י,יֵּֽ,,certeza
+4c968d7dfb,leitura,consoantes,3,י[]וָ,,ן,רָא,,certeza
+f0830c078b,variante?,vogais acentos,3,י[וָ],וָ,וָ,וּ֙,,certeza
+cb476cc1b4,variante?,consoantes,3,[שֵׁ֗שׁעֶשְׂרִ֤],שֵׁ֗שׁעֶשְׂרִ֤,שֵׁ֗שׁעֶשְׂרִ֤,אֲפִ֣קֵי,,certeza
+a92e6c0173,variante?,vogais acentos,3,[י]ם,י,י,יָ֔,,certeza
+dcadc2334a,variante?,consoantes,3,[]וְאַרְבַּע֨,,,יִגָּל֖,,certeza
+48f45e5ca1,variante?,vogais,3,[וְ]אַרְבַּע֨,וְ,וְ,וּ,,certeza
+c5cabf263f,variante?,consoantes,3,וְ[אַרְבַּע֨],אַרְבַּע֨,אַרְבַּע֨,,,certeza
+9f69844210,variante?,vogais,3,[מִ]סְ,מִ,מִ,מֹ,,certeza
+aef8b5d8fb,variante?,consoantes,3,[פָּ֔],פָּ֔,פָּ֔,ד֣וֹתתֵּבֵ֑לבְּגַעֲרַ֣תיְהוָ֔המִנִּשְׁמַ֖ת,,certeza
+b74e709449,variante?,acentos,3,[ר]וִ֥י,ר,ר,ר֥,,certeza
+3c828e23bc,leitura,vogais acentos,4,ר[וִ֥]י,וִ֥,וַ,וּ,,certeza
+b80b3f5316,variante?,consoantes,4,רוִ֥[ידָ]וִ֥דאֶתאַרְבַּ֥עַתאֵ֛לֶּהיֻלְּד֥וּ,ידָ,ידָ,חַאַפּֽ,,certeza
+216110fe60,variante?,vogais acentos,4,דָ[וִ֥]דאֶתאַרְבַּ֥עַתאֵ֛לֶּהיֻלְּד֥וּ,וִ֥,וִ֥,וֹ,,certeza
+d467c26d47,leitura,consoantes,4,דָוִ֥[דאֶתאַרְבַּ֥עַתאֵ֛לֶּהיֻלְּד֥וּ],דאֶתאַרְבַּ֥עַתאֵ֛לֶּהיֻלְּד֥וּ,דאֶתאַרְבַּ֥עַתאֵ֛לֶּהיֻלְּב֥וּ,,,certeza
+d1934f6b2c,qere esperado,qere,2,תְּהִ,sem nota,sem nota,ויהם,,revisar

@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7faac6e291,variante?,vogais,6,[שִׁ],שִׁ,שִׁ,שׁ,,certeza
+67b5b4665b,variante?,consoantes,6,[]י,,,מָד֗,,certeza
+de15490323,variante?,consoantes,6,[]רָ֣,,,ןוְאֶצְבְּעֹ֣תיָדָיו֩וְאֶצְבְּעֹ֨ת,,certeza
+60af5bb29f,variante?,vogais acentos,6,[רָ֣],רָ֣,רָ֣,רַ,,certeza
+3c3b224fdf,variante?,consoantes,6,[]ה־,,,גְלָ֜יושֵׁ֣שׁוָשֵׁ֗שׁעֶשְׂרִ֤יםוְאַרְבַּע֙מִסְפָּ֔רוְגַם־,,certeza
+af5e16e1fa,variante?,acentos,6,[ה־],ה־,ה־,ה֖,,certeza
+214cb8a5f1,variante?,consoantes,6,[]הַזֹּ֑את,,,וּאיֻלַּ֥דלְ,,certeza
+08e17de944,variante?,vogais,6,[הַ]זֹּ֑את,הַ,הַ,הָ,,certeza
+c73bf6691b,variante?,consoantes,6,הַ[זֹּ֑את],זֹּ֑את,זֹּ֑את,רָפָֽה,,certeza
+3a9e512bd4,qere esperado,qere,6,י,sem nota,sem nota,מדון,,revisar

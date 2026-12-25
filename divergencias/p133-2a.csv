@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+bda04a2eba,conferir,,3,לְהַ[עֲ]בִ֥יר,עֲ,עֲ,עֲ,,certeza
+9695f46ef7,conferir,,6,[אֲ]שֶׁ֖ר,אֲ,אֲ,אֲ,,certeza
+30ec42355c,variante?,acentos,6,מִ[בַּ]חוּרִ֑ים,בַּ,בַּ,בַּֽ,,certeza
+c1529b967d,conferir,,9,וַ[חֲ]מֵ֨שֶׁת,חֲ,חֲ,חֲ,,certeza
+4b0275e009,conferir,,10,[עֲ]בָדָ֖יו,עֲ,עֲ,עֲ,,certeza
+9545f9aa46,leitura,vogais,11,[וְ]צָלְח֥וּ,וְ,וִ,וְ,,certeza
+8aecd000d9,conferir,,12,הָ[עֲ]בָרָ֗ה,עֲ,עֲ,עֲ,,certeza
+960950a957,conferir,,13,לַ֥[עֲ]בִיר֨,עֲ,עֲ,עֲ,,certeza
+5af6b88bf4,conferir,,14,וְלַ[עֲ]שׂ֥וֹת,עֲ,עֲ,עֲ,,certeza
+d6a6ec3396,variante?,acentos,14,בְּעֵי[נָ]ו,נָ,נָ,נָ֑,,certeza
+317ef00c21,leitura,vogais,15,וְשִׁמְ[עִ֣]י,עִ֣,עֵ֣,עִ֣,,certeza
+56302648df,leitura,consoantes,15,נָ[פַ]ל֨,פַ,כַ,פַ,,certeza
+d5956e7059,conferir,,17,יַ[חֲ]שָׁב־,חֲ,חֲ,חֲ,,certeza
+848c902054,conferir,,18,[אֲ]דֹנִי֘,אֲ,אֲ,אֲ,,certeza
+8e281d93ae,conferir,,19,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ff6680d157,leitura,vogais,19,[הֶ]עֱוָ֣ה,הֶ,הַ,הֶ,,certeza
+d4bac76a19,conferir,,19,הֶ[עֱ]וָ֣ה,עֱ,עֱ,עֱ,,certeza
+7592f65fd6,leitura,consoantes,19,בַּ[יּ֔]וֹם,יּ֔,וּ,יּ֕,,certeza
+8636259bdd,leitura,vogais acentos,19,בַּיּ֔[וֹ]ם,וֹ,ו֕,וֹ,,certeza
+ac32af5a87,conferir,,20,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+a46b491fe4,variante?,acentos,20,[יָ]צָ֥א,יָ,יָ,יָׄ,,certeza
+6437410b1c,variante?,acentos,20,יָ[צָ֥]א,צָ֥,צָ֥,צָ֥ׄ,,certeza
+8f491dcb99,variante?,acentos,20,יָצָ֥[א],א,א,אׄ,,certeza
+afd6e0199b,conferir,,20,[אֲ]דֹנִ֥י־,אֲ,אֲ,אֲ,,certeza
+ccee6b85aa,variante?,acentos,21,מִי[ר]וּשָׁלִָ֑ם,ר,ר,רֽ,,certeza
+afef7d7499,conferir,,22,[אֲ]נִ֣י,אֲ,אֲ,אֲ,,certeza
+71fe82bd96,variante?,acentos,23,וְהִ[נֵּ]ה־,נֵּ,נֵּ,נֵּֽ,,certeza
+87785c96db,leitura,consoantes,23,הַ[יּ֗]וֹם,יּ֗,וּ֗,יּ֗,,certeza
+b765618bd7,leitura,consoantes,24,לָרֶ֕[רֶ]ת,רֶ,דֶ,דֶ,,certeza
+dfaed8ff5c,conferir,,25,[אֲ]דֹנִ֥י,אֲ,אֲ,אֲ,,certeza
+b75fb20bf5,conferir,,26,[אֲ]בִישַׁ֤י,אֲ,אֲ,אֲ,,certeza
+faa32660c9,variante?,vogais,27,[וִ]יֹּ֔אמֶר,וִ,וִ,וַ,,certeza
+46a0ce1f07,conferir,,27,[הֲ]תַ֣חַת,הֲ,הֲ,הֲ,,certeza
+32b8b6ac58,leitura,vogais,28,מְשִׁ֥[י]חַ,י,יַ,י,,certeza
+187fada1ff,leitura,vogais,28,מְשִׁ֥י[חַ],חַ,ח,חַ,,certeza
+1ec1ea607a,qere esperado,qere,14,בְּעֵינָו,sem nota,sem nota,בעיניו,,revisar

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p129-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.16">
+<verse osisID="2Sam.16.18"><milestone type="line" n="18"/>יְהוָ֛ה וְהָעָ֥ם הַזֶּ֖ה וְכָל־אִ֣ישׁ <milestone type="line" n="19"/>יִשְׂרָאֵ֑ל <seg type="x-ketiv"><seg type="x-duvidosa">לֹ֥א</seg></seg><note type="variant" subType="x-incerta"><catchWord>לא</catchWord><rdg type="x-qere-sem-nota"/></note> אֶהְיֶ֖ה וְאִתּ֥וֹ <milestone type="line" n="20"/>אֵשֵֽׁב</verse>
+<verse osisID="2Sam.16.19">וְהַשֵּׁנִ֗ית לְמִי֙ אֲנִ֣י <milestone type="line" n="21"/>אֶעֱבֹ֔ד הֲל֖וֹא לִפְנֵ֣י בְנ֑וֹ כַּאֲשֶׁ֤ר <milestone type="line" n="22"/>עָבַ֨דְתִּי֙ לִפְנֵ֣י אָבִ֔יךָ כֵּ֖ן אֶהְיֶ֥ה <milestone type="line" n="23"/>לְפָנֶֽיךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

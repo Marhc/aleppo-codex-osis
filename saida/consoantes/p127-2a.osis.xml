@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p127-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.15">
+<verse osisID="2Sam.15.14"><milestone type="line" n="1"/>דוד לכל עבדיו אשר אתו <milestone type="line" n="2"/><seg type="x-duvidosa">בירושלם</seg> קומו ונברחה כי <milestone type="line" n="3"/>לא תהיה לנו פליטה מפני <milestone type="line" n="4"/><seg type="x-duvidosa">אבשלום</seg> מהרו ללכת פן <milestone type="line" n="5"/>ימהר והשגנו והדיח עלינו <milestone type="line" n="6"/>את הרעה והכה העיר לפי <milestone type="line" n="7"/>חרב</verse>
+<verse osisID="2Sam.15.15">ויאמרו עבדי המלך <milestone type="line" n="8"/>אל המלך ככל אשר יבחר <milestone type="line" n="9"/>אדני המלך הנה עבדיך</verse>
+<verse osisID="2Sam.15.16"><milestone type="line" n="10"/>ויצא המלך וכל ביתו ברגליו <milestone type="line" n="11"/>ויעזב המלך את עשר נשים <milestone type="line" n="12"/>פלגשים לשמר הבית</verse>
+<verse osisID="2Sam.15.17">ויצא <milestone type="line" n="13"/>המלך וכל העם ברגליו <milestone type="line" n="14"/>ויעמדו בית המרחק</verse>
+<verse osisID="2Sam.15.18">וכל <milestone type="line" n="15"/>עבדיו עברים על ידו וכל <milestone type="line" n="16"/>הכרתי וכל הפלתי וכל הגתים <milestone type="line" n="17"/>שש מאות איש אשר באו <milestone type="line" n="18"/>ברגלו מגת עברים על פני <milestone type="line" n="19"/>המלך</verse>
+<verse osisID="2Sam.15.19">ויאמר <milestone type="line" n="20"/>המלך אל אתי הגתי למה <milestone type="line" n="21"/>תלך גם אתה אתנו שוב <milestone type="line" n="22"/>ושב עם המלך כי נכרי אתה <milestone type="line" n="23"/>וגם גלה אתה למקומך</verse>
+<verse osisID="2Sam.15.20"><milestone type="line" n="24"/>תמול בואך והיום <seg type="x-ketiv">אנועך</seg><note type="variant" subType="x-incerta"><catchWord>אנועך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="25"/>עמנו ללכת ואני הולך על <milestone type="line" n="26"/>אשר אני הולך שוב והשב <milestone type="line" n="27"/>את אחיך עמך חסד ואמת</verse>
+<verse osisID="2Sam.15.21"><milestone type="line" n="28"/>ויען אתי את המלך ויאמר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

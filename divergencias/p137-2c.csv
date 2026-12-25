@@ -1,0 +1,18 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1422a818cb,leitura,consoantes,7,[וִ֖]י,וִ֖,,וַ,,certeza
+112c0589be,variante?,vogais,7,וִ֖[י],י,י,יְ,,certeza
+b942a2f6df,variante?,consoantes,7,[]אֶ,,,חָרֵ֖ף,,certeza
+7eb21469fd,variante?,consoantes,7,[קְ־]רָ֑א,קְ־,קְ־,ת־יִשְׂ,,certeza
+f625aea754,variante?,acentos,7,קְ־[רָ֑]א,רָ֑,רָ֑,רָ,,certeza
+439ea1e63c,variante?,vogais acentos,7,קְ־רָ֑[א],א,א,אֵ֑,,certeza
+5e7c07280e,variante?,consoantes,7,[]וַיִּ,,,ל,,certeza
+54c5058e78,variante?,vogais,7,וַ[יִּ],יִּ,יִּ,יַּ,,certeza
+2c407fe202,variante?,consoantes,7,[]שְׁ־מַ֤עמֵ֨,,,כֵּ֨הוּ֙יְה֣וֹנָתָ֔ןבֶּן־,,certeza
+c79fbc0390,variante?,vogais acentos,7,[שְׁ־]מַ֤עמֵ֨,שְׁ־,שְׁ־,שִׁ,,certeza
+9059837b93,variante?,vogais acentos,7,שְׁ־[מַ֤]עמֵ֨,מַ֤,מַ֤,מְ,,certeza
+7e665aade8,variante?,vogais acentos,7,שְׁ־מַ֤[ע]מֵ֨,ע,ע,עָ֖,,certeza
+0b96e26793,leitura,consoantes,7,שְׁ־מַ֤ע[מֵ֨מוֹסְ],מֵ֨מוֹסְ,מֵ֥מוֹסְ,יאֲחִ֥י,,certeza
+5840720b01,variante?,vogais acentos,8,[ד֥]וֹתזִ,ד֥,ד֥,דָ,,certeza
+a8380b4dfa,variante?,vogais acentos,8,ד֥[וֹ]תזִ,וֹ,וֹ,וִֽ,,certeza
+3061cf3bc4,leitura,consoantes,8,ד֥וֹ[תזִ],תזִ,תן,ד,,certeza
+1fd08986f2,qere esperado,qere,7,שְׁ־מַ֤עמֵ֨,sem nota,sem nota,שמעה,,revisar

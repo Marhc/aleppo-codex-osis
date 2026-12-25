@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p135-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.20">
+<verse osisID="2Sam.20.10"><milestone type="line" n="1"/>אחרי שבע בן בכרי</verse>
+<verse osisID="2Sam.20.11">ואיש <milestone type="line" n="2"/>עמד עליו <seg type="x-duvidosa">מנערי</seg> יואב <milestone type="line" n="3"/>ויאמר מי אשר חפץ ביואב <milestone type="line" n="4"/>ומי אשר לדוד אחרי יואב</verse>
+<verse osisID="2Sam.20.12"><milestone type="line" n="5"/>ועמשא מתגלל בדם בתוך <milestone type="line" n="6"/><seg type="x-duvidosa">המסלה</seg> וירא האיש כי עמד <milestone type="line" n="7"/>כל העם ויסב את עמשא <milestone type="line" n="8"/>מן <seg type="x-duvidosa">המסלה</seg> השדה וישלך <milestone type="line" n="9"/>עליו בגד כאשר ראה כל <milestone type="line" n="10"/>הבא עליו ועמד</verse>
+<verse osisID="2Sam.20.13">כאשר <milestone type="line" n="11"/>הגה מן <seg type="x-duvidosa">המסלה</seg> עבר כל <milestone type="line" n="12"/>איש אחרי יואב לרדף <milestone type="line" n="13"/>אחרי שבע בן בכרי</verse>
+<verse osisID="2Sam.20.14">ויעבר <milestone type="line" n="14"/>בכל שבטי ישראל אבלה <milestone type="line" n="15"/>ובית מעכה וכל הברים <milestone type="line" n="16"/><seg type="x-ketiv">ויקלהו</seg><note type="variant" subType="x-incerta"><catchWord>ויקלהו</catchWord><rdg type="x-qere-sem-nota"/></note> ויבאו אף <milestone type="line" n="17"/>אחריו</verse>
+<verse osisID="2Sam.20.15">ויבאו ויצרו עליו <milestone type="line" n="18"/>באבלה בית המעכה וישפכו <milestone type="line" n="19"/><seg type="x-duvidosa">סללה</seg> אל העיר ותעמד <milestone type="line" n="20"/>בחל וכל העם אשר את <milestone type="line" n="21"/>יואב משחיתם להפיל <milestone type="line" n="22"/>החומה</verse>
+<verse osisID="2Sam.20.16">ותקרא אשה חכמה <milestone type="line" n="23"/>מן העיר שמעו שמעו אמרו <milestone type="line" n="24"/>נא אל יואב קרב עד הנ <seg type="x-duvidosa">הו<milestone type="line" n="25"/>אדברה</seg> אליך</verse>
+<verse osisID="2Sam.20.17">ויקרב <seg type="x-duvidosa">אליה<milestone type="line" n="26"/>ו</seg> תאמר האשה האתה <seg type="x-duvidosa">יואב<milestone type="line" n="27"/>ו</seg> יאמר אני ותאמר לו שמע <milestone type="line" n="28"/><seg type="x-duvidosa">דברי</seg> אמתך ויאמר שמע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

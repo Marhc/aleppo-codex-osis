@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p135-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.20">
+<verse osisID="2Sam.20.4"><milestone type="line" n="1"/>עמשא הזעק לי את איש <milestone type="line" n="2"/>יהודה שלשת ימים ואתה <milestone type="line" n="3"/>פה עמד</verse>
+<verse osisID="2Sam.20.5">וילך עמשא <milestone type="line" n="4"/>להזעיק את יהודה <seg type="x-ketiv">וייחר</seg><note type="variant" subType="x-incerta"><catchWord>וייחר</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="5"/>מן המועד אשר יעדו</verse>
+<verse osisID="2Sam.20.6"><milestone type="line" n="6"/>ויאמר דוד אל אבישי <milestone type="line" n="7"/>עתה <seg type="x-duvidosa">ירע</seg> לנו שבע בן בכרי <milestone type="line" n="8"/>מן אבשלום אתה קח את <milestone type="line" n="9"/>עבדי אדניך ורדף <seg type="x-duvidosa">אחריו</seg> <milestone type="line" n="10"/>פן מצא לו ערים בצרות <milestone type="line" n="11"/>והציל עיננו</verse>
+<verse osisID="2Sam.20.7">ויצאו אחריו <milestone type="line" n="12"/>אנשי יואב והכרתי <seg type="x-duvidosa">והפלתי</seg> <milestone type="line" n="13"/>וכל הגברים ויצאו מירושלם <milestone type="line" n="14"/>לרדף אחרי שבע בן בכרי</verse>
+<verse osisID="2Sam.20.8"><milestone type="line" n="15"/>הם עם האבן הגדולה אשר <milestone type="line" n="16"/>בגבעון ועמשא בא <milestone type="line" n="17"/>לפניהם ויואב חגור מדו <milestone type="line" n="18"/><seg type="x-duvidosa">לבשו</seg> <seg type="x-ketiv">ועלו</seg><note type="variant" subType="x-incerta"><catchWord>ועלו</catchWord><rdg type="x-qere-sem-nota"/></note> חגור חרב מצמדת <milestone type="line" n="19"/>על מתניו בתערה והוא יצא <milestone type="line" n="20"/>ותפל</verse>
+<verse osisID="2Sam.20.9">ויאמר <milestone type="line" n="21"/>יואב לעמשא השלום <milestone type="line" n="22"/>אתה אחי ותחז יד ימין <milestone type="line" n="23"/>יואב בזקן עמשא לנשק <milestone type="line" n="24"/>לו</verse>
+<verse osisID="2Sam.20.10">ועמשא <seg type="x-duvidosa">לא</seg> נשמר <milestone type="line" n="25"/>בחרב אשר ביד יואב ויכהו <milestone type="line" n="26"/><seg type="x-duvidosa">בה</seg> אל החמש וישפך מעיו <milestone type="line" n="27"/>ארצה ולא שנה לו וימת <milestone type="line" n="28"/>ויואב ואבישי אחיו רדף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

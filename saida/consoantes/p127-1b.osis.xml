@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p127-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.15">
+<verse osisID="2Sam.15.7"><milestone type="line" n="4"/>ויהי מקץ ארבעים שנה ויאמר <milestone type="line" n="5"/>אבשלום אל המלך אלכה <milestone type="line" n="6"/><seg type="x-duvidosa">נא</seg> ואשלם את נדרי אשר <milestone type="line" n="7"/>נדרתי ליהוה בחברון</verse>
+<verse osisID="2Sam.15.8">כי נדר <milestone type="line" n="8"/>נדר עבדך בשבתי בגשור <milestone type="line" n="9"/>בארם לאמר אם <seg type="x-ketiv">ישיב</seg><note type="variant" subType="x-incerta"><catchWord>ישיב</catchWord><rdg type="x-qere-sem-nota"/></note> ישיבני <milestone type="line" n="10"/>יהוה ירושלם ועבדתי את <milestone type="line" n="11"/>יהוה</verse>
+<verse osisID="2Sam.15.9">ויאמר לו המלך לך <milestone type="line" n="12"/>בשלום ויקם וילך חברונה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p133-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.19">
+<verse osisID="2Sam.19.9"><milestone type="line" n="1"/>בַּשַּׁ֔עַר וַיָּבֹ֤א כָל־הָעָם֙ לִפְנֵ֣י הַמֶּ֔לֶךְ <milestone type="line" n="2"/><seg type="x-duvidosa">וְיִשְׂרָאֵ֔ל</seg> נָ֖ס אִ֥ישׁ לְאֹהָלָֽיו</verse>
+<verse osisID="2Sam.19.10"><milestone type="line" n="3"/>וַיְהִ֤י כָל־הָעָם֙ נָד֔וֹן <milestone type="line" n="4"/>בְּכָל־שִׁבְטֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר <milestone type="line" n="5"/>הַמֶּ֜לֶךְ הִצִּילָ֣נוּ׀ מִכַּ֣ף אֹיְבֵ֗ינוּ <milestone type="line" n="6"/>וְה֤וּא מִלְּטָ֨נוּ֙ מִכַּ֣ף פְּלִשְׁתִּ֔ים <milestone type="line" n="7"/>וְעַתָּ֛ה בָּרַ֥ח מִן־הָאָ֖רֶץ מֵעַ֥ל <milestone type="line" n="8"/>אַבְשָׁלֽוֹם</verse>
+<verse osisID="2Sam.19.11">וְאַבְשָׁלוֹם֙ אֲשֶׁ֣ר <milestone type="line" n="9"/>מָשַׁ֣חְנוּ עָלֵ֔ינוּ מֵ֖ת בַּמִּלְחָמָ֑ה <milestone type="line" n="10"/>וְעַתָּ֗ה לָמָ֥ה אַתֶּ֛ם מַחֲרִשִׁ֖ים <milestone type="line" n="11"/>לְהָשִׁ֥יב אֶת־הַמֶּֽלֶךְ</verse>
+<verse osisID="2Sam.19.12"><milestone type="line" n="12"/>וְהַמֶּ֣לֶךְ דָּוִ֗ד שָׁ֠לַח אֶל־<milestone type="line" n="13"/>צָד֨וֹק וְאֶל־אֶבְיָתָ֥ר הַכֹּהֲנִים֮ <milestone type="line" n="14"/>לֵאמֹר֒ דַּבְּר֞וּ אֶל־זִקְנֵ֤י יְהוּדָה֙ <milestone type="line" n="15"/>לֵאמֹ֔ר <seg type="x-duvidosa">לָ֤מָּה</seg> תִֽהְיוּ֙ אַחֲרֹנִ֔ים <milestone type="line" n="16"/>לְהָשִׁ֥יב אֶת־הַמֶּ֖לֶךְ אֶל־בֵּית֑וֹ <milestone type="line" n="17"/>וּדְבַר֙ כָּל־יִשְׂרָאֵ֔ל בָּ֥א אֶל־<milestone type="line" n="18"/>הַמֶּ֖לֶךְ אֶל־בֵּיתֽוֹ</verse>
+<verse osisID="2Sam.19.13">אַחַ֣י אַתֶּ֔ם <milestone type="line" n="19"/>עַצְמִ֥י וּבְשָׂרִ֖י אַתֶּ֑ם וְלָ֧מָּה <milestone type="line" n="20"/><seg type="x-duvidosa">תִהְי֛וּ</seg> אַחֲרֹנִ֖ים לְהָשִׁ֥יב אֶת־<milestone type="line" n="21"/>הַמֶּֽלֶךְ</verse>
+<verse osisID="2Sam.19.14"><seg type="x-duvidosa">וְלַֽעֲמָשָׂא֙</seg> תֹּֽמְר֔וּ הֲל֛וֹא <milestone type="line" n="22"/>עַצְמִ֥י וּבְשָׂרִ֖י אָ֑תָּה כֹּ֣ה <milestone type="line" n="23"/><seg type="x-duvidosa">יַעֲשֶׂה־</seg>לִּ֤י אֱלֹהִים֙ וְכֹ֣ה יוֹסִ֔יף <milestone type="line" n="24"/>אִם־לֹ֠א שַׂר־צָבָ֞א תִּהְיֶ֧ה <milestone type="line" n="25"/>לְפָנַ֛י כָּל־הַיָּמִ֖ים תַּ֥חַת יוֹאָֽב</verse>
+<verse osisID="2Sam.19.15"><milestone type="line" n="26"/>וַיַּ֛ט אֶת־לְבַ֥ב כָּל־אִישׁ־יְהוּדָ֖ה <milestone type="line" n="27"/>כְּאִ֣ישׁ אֶחָ֑ד וַֽיִּשְׁלְחוּ֙ אֶל־<milestone type="line" n="28"/>הַמֶּ֔לֶךְ שׁ֥וּב אַתָּ֖ה וְכָל־עֲבָדֶֽיךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
