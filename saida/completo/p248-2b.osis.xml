@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p248-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.51">
+<verse osisID="Isa.51.7"><milestone type="line" n="24"/>שִׁמְע֤וּ אֵלַי֙ יֹ֣דְעֵי צֶ֔דֶק עַ֖ם <milestone type="line" n="25"/>תּוֹרָתִ֣י בְלִבָּ֑ם אַל־תִּֽירְאוּ֙ <milestone type="line" n="26"/>חֶרְפַּ֣ת אֱנ֔וֹשׁ וּמִגִּדֻּפֹתָ֖ם אַל־<milestone type="line" n="27"/>תֵּחָֽתּוּ</verse>
+<verse osisID="Isa.51.8">כִּ֤י כַבֶּ֨גֶד֙ יֹאכְלֵ֣ם עָ֔שׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p248-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.50">
+<verse osisID="Isa.50.4"><milestone type="line" n="1"/>למודים לדעת לעות את <milestone type="line" n="2"/>יעף דבר יעיר בבקר בבקר <milestone type="line" n="3"/>יעיר לי אזן לשמע <milestone type="line" n="4"/>כלמודים</verse>
+<verse osisID="Isa.50.5"><seg type="x-duvidosa">אדני</seg> יהוה פתח <milestone type="line" n="5"/>לי אזן ואנכי לא מריתי <milestone type="line" n="6"/>אחור לא נסוגתי</verse>
+<verse osisID="Isa.50.6">גוי נתתי <milestone type="line" n="7"/>למכים ולחיי <seg type="x-duvidosa">למרטים</seg> פני <milestone type="line" n="8"/>לא הסתרתי מכלמות ורק</verse>
+<verse osisID="Isa.50.7"><milestone type="line" n="9"/><seg type="x-duvidosa">ואדני</seg> יהוה יעזר לי על כן <milestone type="line" n="10"/>לא נכלמתי על כן שמתי <milestone type="line" n="11"/>פני כחלמיש ואדע כי לא <milestone type="line" n="12"/>אבוש</verse>
+<verse osisID="Isa.50.8">קרוב מצדיקי מי <milestone type="line" n="13"/>יריב אתי נעמדה יחד מי <milestone type="line" n="14"/>בעל משפטי יגש אלי</verse>
+<verse osisID="Isa.50.9">הן <milestone type="line" n="15"/><seg type="x-duvidosa">אדני</seg> יהוה יעזר לי מי <milestone type="line" n="16"/>הוא ירשיעני הן כלם <milestone type="line" n="17"/>כבגד יבלו עש יאכלם</verse>
+<verse osisID="Isa.50.10"><milestone type="line" n="18"/>מי בכם ירא יהוה <milestone type="line" n="19"/>שמע בקול עבדו אשר <milestone type="line" n="20"/>הלך חשכים ואין נגה לו <milestone type="line" n="21"/>יבטח בשם יהוה וישען <milestone type="line" n="22"/>באלהיו</verse>
+<verse osisID="Isa.50.11">הן כלכם <milestone type="line" n="23"/>קדחי אש מאזרי זיקות <milestone type="line" n="24"/>לכו באור אשכם ובזיקות <milestone type="line" n="25"/>בערתם מידי היתה זאת <milestone type="line" n="26"/>לכם למעצבה תשכבון</verse>
+</chapter>
+<chapter osisID="Isa.51">
+<verse osisID="Isa.51.1"><milestone type="line" n="27"/>שמעו אלי רדפי <milestone type="line" n="28"/>צדק מבקשי יהוה הביטו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

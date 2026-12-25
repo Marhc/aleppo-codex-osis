@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p247-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.49">
+<verse osisID="Isa.49.24"><milestone type="line" n="1"/><seg type="x-duvidosa">מלקוח</seg> ואם שבי צדיק <milestone type="line" n="2"/>ימלט</verse>
+<verse osisID="Isa.49.25">כי כה <milestone type="line" n="3"/>אמר יהוה גם שבי גבור <milestone type="line" n="4"/>יקח ומלקוח עריץ ימלט <milestone type="line" n="5"/>ואת יריבך אנכי אריב <milestone type="line" n="6"/>ואת בניך אנכי אושיע</verse>
+<verse osisID="Isa.49.26"><milestone type="line" n="7"/>והאכלתי את מוניך את <milestone type="line" n="8"/>בשרם וכעסיס דמם <milestone type="line" n="9"/>ישכרון וידעו כל בשר <milestone type="line" n="10"/>כי אני יהוה מושיעך <milestone type="line" n="11"/>וגאלך אביר יעקב</verse>
+</chapter>
+<chapter osisID="Isa.50">
+<verse osisID="Isa.50.1"><milestone type="line" n="12"/>כה אמר יהוה אי <milestone type="line" n="13"/><seg type="x-duvidosa">זה</seg> ספר כריתות אמכם <milestone type="line" n="14"/>אשר שלחתיה או מי <milestone type="line" n="15"/>מנושי אשר מכרתי אתכם <milestone type="line" n="16"/>לו הן בעונתיכם נמכרתם <milestone type="line" n="17"/>ובפשעיכם שלחה אמכם</verse>
+<verse osisID="Isa.50.2"><milestone type="line" n="18"/>מדוע באתי ואין איש <milestone type="line" n="19"/>קראתי ואין עונה הקצור <milestone type="line" n="20"/>קצרה ידי מפדות ואם <milestone type="line" n="21"/>אין בי כח להציל הן <milestone type="line" n="22"/>בגערתי אחריב ים אשים <milestone type="line" n="23"/>נהרות מדבר תבאש <milestone type="line" n="24"/>דגתם מאין מים ותמת <milestone type="line" n="25"/>בצמא</verse>
+<verse osisID="Isa.50.3">אלביש שמים <milestone type="line" n="26"/>קדרות ושק אשים <seg type="x-duvidosa">כסותם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

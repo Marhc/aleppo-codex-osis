@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p250-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.53">
+<verse osisID="Isa.53.2"><milestone type="line" n="1"/>מראה ונחמדהו</verse>
+<verse osisID="Isa.53.3">נבזה וחדל <milestone type="line" n="2"/>אישים איש מכאבות <milestone type="line" n="3"/>וידוע חלי וכמסתר פנים <milestone type="line" n="4"/>ממנו נבזה ולא חשבנהו</verse>
+<verse osisID="Isa.53.4"><milestone type="line" n="5"/>אכן חלינו הוא נשא <milestone type="line" n="6"/>ומכאבינו סבלם ואנחנו <milestone type="line" n="7"/>חשבנהו נגוע מכה אלהים <milestone type="line" n="8"/>ומענה</verse>
+<verse osisID="Isa.53.5">והוא מחלל <milestone type="line" n="9"/>מפשענו מדכא מעונתינו <milestone type="line" n="10"/>מוסר שלומנו עליו <milestone type="line" n="11"/>ובחברתו נרפא לנו</verse>
+<verse osisID="Isa.53.6">כלנו <milestone type="line" n="12"/>כצאן תעינו איש לדרכו <milestone type="line" n="13"/>פנינו ויהוה הפגיע בו את <milestone type="line" n="14"/>עון כלנו</verse>
+<verse osisID="Isa.53.7">נגש והוא נענה <milestone type="line" n="15"/>ולא יפתח פיו כשה לטבח <milestone type="line" n="16"/>יובל וכרחל לפני גזזיה <milestone type="line" n="17"/>נאלמה ולא יפתח פיו</verse>
+<verse osisID="Isa.53.8"><milestone type="line" n="18"/>מעצר וממשפט לקח <milestone type="line" n="19"/>ואת דורו מי ישוחח כי <milestone type="line" n="20"/>נגזר מארץ חיים מפשע <milestone type="line" n="21"/>עמי נגע למו</verse>
+<verse osisID="Isa.53.9">ויתן את <milestone type="line" n="22"/>רשעים קברו ואת עשיר <milestone type="line" n="23"/>במתיו על לא חמס <milestone type="line" n="24"/>עשה ולא מרמה בפיו</verse>
+<verse osisID="Isa.53.10"><milestone type="line" n="25"/>ויהוה חפץ דכאו החלי <milestone type="line" n="26"/>אם תשים אשם נפשו <milestone type="line" n="27"/>יראה זרע יאריך ימים <milestone type="line" n="28"/>וחפץ יהוה בידו יצלח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

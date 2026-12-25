@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p246-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.48">
+<verse osisID="Isa.48.6"><milestone type="line" n="1"/>מעתה ונצרות ולא ידעתם</verse>
+<verse osisID="Isa.48.7"><milestone type="line" n="2"/>עתה נבראו ולא מאז ולפני <milestone type="line" n="3"/>יום ולא שמעתם פן תאמר <milestone type="line" n="4"/>הנה ידעתין</verse>
+<verse osisID="Isa.48.8">גם לא שמעת <milestone type="line" n="5"/>גם לא ידעת גם מאז לא <milestone type="line" n="6"/>פתחה אזנך כי ידעתי בגוד <milestone type="line" n="7"/>תבגוד ופשע מבטן קרא <milestone type="line" n="8"/>לך</verse>
+<verse osisID="Isa.48.9">למען שמי אאריך <milestone type="line" n="9"/>אפי ותהלתי אחטם לך <milestone type="line" n="10"/>לבלתי הכריתך</verse>
+<verse osisID="Isa.48.10">הנה <milestone type="line" n="11"/>צרפתיך ולא בכסף <milestone type="line" n="12"/>בחרתיך בכור עני</verse>
+<verse osisID="Isa.48.11">למעני <milestone type="line" n="13"/>למעני אעשה כי איך <milestone type="line" n="14"/>יחל וכבודי לאחר לא <seg type="x-duvidosa">אתן</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p258-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.65">
+<verse osisID="Isa.65.11"><milestone type="line" n="1"/><seg type="x-duvidosa">והממלאים</seg> למני ממסך</verse>
+<verse osisID="Isa.65.12"><milestone type="line" n="2"/>ומניתי אתכם לחרב וכלכם <milestone type="line" n="3"/>לטבח תכרעו יען קראתי <milestone type="line" n="4"/>ולא עניתם דברתי ולא <milestone type="line" n="5"/>שמעתם ותעשו הרע <milestone type="line" n="6"/>בעיני ובאשר לא חפצתי <milestone type="line" n="7"/>בחרתם</verse>
+<verse osisID="Isa.65.13"><milestone type="line" n="8"/>לכן כה אמר <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="9"/>הנה עבדי יאכלו ואתם <milestone type="line" n="10"/>תרעבו הנה עבדי ישתו <milestone type="line" n="11"/>ואתם תצמאו הנה עבדי <milestone type="line" n="12"/>ישמחו ואתם תבשו</verse>
+<verse osisID="Isa.65.14">הנה <milestone type="line" n="13"/>עבדי ירנו מטוב לב ואתם <milestone type="line" n="14"/>תצעקו מכאב לב ומשבר <milestone type="line" n="15"/>רוח תילילו</verse>
+<verse osisID="Isa.65.15">והנחתם <milestone type="line" n="16"/>שמכם לשבועה לבחירי <milestone type="line" n="17"/>והמיתך <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="18"/>ולעבדיו יקרא שם אחר</verse>
+<verse osisID="Isa.65.16"><milestone type="line" n="19"/>אשר המתברך בארץ <milestone type="line" n="20"/>יתברך באלהי <seg type="x-duvidosa">אמן</seg> <milestone type="line" n="21"/>והנשבע בארץ ישבע <milestone type="line" n="22"/>באלהי אמן כי נשכחו <milestone type="line" n="23"/>הצרות הראשנות וכי <milestone type="line" n="24"/>נסתרו מעיני</verse>
+<verse osisID="Isa.65.17">כי הנני <milestone type="line" n="25"/>בורא שמים חדשים וארץ <milestone type="line" n="26"/>חדשה ולא תזכרנה <milestone type="line" n="27"/>הראשנות ולא תעלינה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

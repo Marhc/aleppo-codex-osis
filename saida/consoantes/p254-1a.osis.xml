@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p254-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.59">
+<verse osisID="Isa.59.7"><milestone type="line" n="1"/>לרע ירצו וימהרו לשפך <milestone type="line" n="2"/>דם נקי <seg type="x-duvidosa">מחשבותיהם</seg> <milestone type="line" n="3"/>מחשבות און שד ושבר <milestone type="line" n="4"/>במסלותם</verse>
+<verse osisID="Isa.59.8">דרך שלום לא <milestone type="line" n="5"/>ידעו ואין משפט במעגלותם <milestone type="line" n="6"/>נתיבותיהם עקשו להם <milestone type="line" n="7"/>כל דרך בה לא ידע שלום</verse>
+<verse osisID="Isa.59.9"><milestone type="line" n="8"/>על כן רחק משפט ממנו <milestone type="line" n="9"/>ולא תשיגנו צדקה נקוה <milestone type="line" n="10"/>לאור והנה חשך לנגהות <milestone type="line" n="11"/>באפלות נהלך</verse>
+<verse osisID="Isa.59.10">נגששה <milestone type="line" n="12"/>כעורים קיר וכאין עינים <milestone type="line" n="13"/>נגששה כשלנו בצהרים <milestone type="line" n="14"/>כנשף באשמנים כמתים</verse>
+<verse osisID="Isa.59.11"><milestone type="line" n="15"/>נהמה כדבים כלנו וכיונים <milestone type="line" n="16"/>הגה נהגה נקוה למשפט <milestone type="line" n="17"/>ואין לישועה רחקה ממנו</verse>
+<verse osisID="Isa.59.12"><milestone type="line" n="18"/>כי רבו פשעינו נגדך <milestone type="line" n="19"/>וחטאותינו ענתה בנו כי <milestone type="line" n="20"/>פשעינו אתנו ועונתינו <milestone type="line" n="21"/>ידענום</verse>
+<verse osisID="Isa.59.13">פשע וכחש <milestone type="line" n="22"/>ביהוה ונסוג מאחר <milestone type="line" n="23"/>אלהינו דבר עשק וסרה <milestone type="line" n="24"/>הרו והגו מלב דברי שקר</verse>
+<verse osisID="Isa.59.14"><milestone type="line" n="25"/>והסג אחור משפט וצדקה <milestone type="line" n="26"/>מרחוק תעמד כי כשלה <milestone type="line" n="27"/>ברחוב אמת ונכחה לא <milestone type="line" n="28"/>תוכל לבוא</verse>
+<verse osisID="Isa.59.15">ותהי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

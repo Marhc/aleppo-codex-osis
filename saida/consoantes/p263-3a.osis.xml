@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p263-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.3">
+<verse osisID="Jer.3.17"><milestone type="line" n="1"/>אחרי שררות לבם הרע</verse>
+<verse osisID="Jer.3.18"><milestone type="line" n="2"/>בימים ההמה ילכו <milestone type="line" n="3"/>בית יהודה על בית ישראל <milestone type="line" n="4"/>ויבאו יחדו מארץ צפון <milestone type="line" n="5"/>על הארץ אשר הנחלתי <milestone type="line" n="6"/>את אבותיכם</verse>
+<verse osisID="Jer.3.19">ואנכי <milestone type="line" n="7"/>אמרתי איך אשיתך <milestone type="line" n="8"/>בבנים ואתן לך ארץ <milestone type="line" n="9"/>חמדה נחלת צבי צבאות <milestone type="line" n="10"/>גוים ואמר אבי <seg type="x-ketiv"><seg type="x-duvidosa">תקראו</seg></seg><note type="variant" subType="x-incerta"><catchWord>תקראו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/>לי ומאחרי לא <seg type="x-ketiv"><seg type="x-duvidosa">תשובו</seg></seg><note type="variant" subType="x-incerta"><catchWord>תשובו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.3.20"><milestone type="line" n="12"/>אכן בגדה אשה מרעה <milestone type="line" n="13"/>כן בגדתם בי בית ישראל <milestone type="line" n="14"/>נאם יהוה</verse>
+<verse osisID="Jer.3.21">קול על <milestone type="line" n="15"/>שפיים נשמע בכי תחנוני <milestone type="line" n="16"/>בני ישראל כי <seg type="x-duvidosa">העוו</seg> את <milestone type="line" n="17"/><seg type="x-duvidosa">דרכם</seg> שכחו את <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="18"/>אלהיהם</verse>
+<verse osisID="Jer.3.22">שובו בנים <milestone type="line" n="19"/>שובבים ארפה משובתיכם <milestone type="line" n="20"/>הננו אתנו לך כי אתה <milestone type="line" n="21"/><seg type="x-duvidosa">יהוה</seg> אלהינו</verse>
+<verse osisID="Jer.3.23">אכן לשקר <milestone type="line" n="22"/>מגבעות המון הרים <milestone type="line" n="23"/>אכן <seg type="x-duvidosa">ביהוה</seg> אלהינו <milestone type="line" n="24"/>תשועת ישראל</verse>
+<verse osisID="Jer.3.24">והבשת <milestone type="line" n="25"/><seg type="x-duvidosa">אכלה</seg> את יגיע אבותינו <milestone type="line" n="26"/>מנעורינו את צאנם ואת <milestone type="line" n="27"/>בקרם את בניהם ואת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

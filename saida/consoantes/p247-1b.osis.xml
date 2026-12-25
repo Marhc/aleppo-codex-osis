@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p247-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.49">
+<verse osisID="Isa.49.14"><milestone type="line" n="20"/>ותאמר ציון עזבני <milestone type="line" n="21"/>יהוה <seg type="x-duvidosa">ואדני</seg> שכחני</verse>
+<verse osisID="Isa.49.15">התשכח <milestone type="line" n="22"/>אשה עולה מרחם בן <milestone type="line" n="23"/>בטנה גם אלה תשכחנה <milestone type="line" n="24"/>ואנכי לא אשכחך</verse>
+<verse osisID="Isa.49.16">הן על <milestone type="line" n="25"/>כפים <seg type="x-duvidosa">חקתיך</seg> חומתיך <milestone type="line" n="26"/>נגדי תמיד</verse>
+<verse osisID="Isa.49.17">מהרו בניך <milestone type="line" n="27"/><seg type="x-duvidosa">מהרסיך</seg> ומחרביך <seg type="x-duvidosa">ממך</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

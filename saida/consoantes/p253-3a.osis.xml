@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p253-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.58">
+<verse osisID="Isa.58.13"><milestone type="line" n="1"/>וכבדתו מעשות דרכיך <milestone type="line" n="2"/>ממצוא חפצך ודבר דבר</verse>
+<verse osisID="Isa.58.14"><milestone type="line" n="3"/>אז תתענג על יהוה <milestone type="line" n="4"/>והרכבתיך על במותי <milestone type="line" n="5"/>ארץ והאכלתיך נחלת <milestone type="line" n="6"/>יעקב אביך כי פי יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

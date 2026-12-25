@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p259-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.66">
+<verse osisID="Isa.66.15"><milestone type="line" n="1"/><seg type="x-duvidosa">כִּֽי־</seg>הִ־נֵּ֤ה יְהוָה֙ בָּאֵ֣שׁ יָב֔וֹא <milestone type="line" n="2"/>וְכַסּוּפָ֖ה מַרְכְּבֹתָ֑יו לְהָשִׁ֤יב <milestone type="line" n="3"/>בְּחֵמָה֙ אַפּ֔וֹ וְגַעֲרָת֖וֹ בְּלַהֲבֵי־<milestone type="line" n="4"/>אֵֽשׁ</verse>
+<verse osisID="Isa.66.16">כִּ֤י בָאֵשׁ֙ יְהוָ֣ה נִשְׁפָּ֔ט <milestone type="line" n="5"/>וּבְחַרְבּ֖וֹ אֶת־כָּל־בָּשָׂ֑ר וְרַבּ֖וּ <milestone type="line" n="6"/><seg type="x-duvidosa">חַֽלְלֵ֥י</seg> יְהוָֽה</verse>
+<verse osisID="Isa.66.17">הַמִּתְקַדְּשִׁ֨ים <milestone type="line" n="7"/>וְהַמִּֽטַּהֲרִ֜ים אֶל־הַגַּנּ֗וֹת <milestone type="line" n="8"/>אַחַ֤ר <seg type="x-ketiv"><seg type="x-duvidosa">אַחַד֨</seg></seg><note type="variant" subType="x-incerta"><catchWord>אחד</catchWord><rdg type="x-qere-sem-nota"/></note> בַּתָּ֔וֶךְ אֹֽכְלֵי֙ <milestone type="line" n="9"/>בְּשַׂ֣ר הַחֲזִ֔יר <seg type="x-duvidosa">וְהַשֶּׁ֖קֶץ</seg> <milestone type="line" n="10"/>וְהָעַכְבָּ֑ר יַחְדָּ֥ו יָסֻ֖פוּ נְאֻם־<milestone type="line" n="11"/>יְהוָֽה</verse>
+<verse osisID="Isa.66.18">וְאָנֹכִ֗י <seg type="x-duvidosa">מַעֲשֵׂיהֶם֙</seg> <milestone type="line" n="12"/>וּמַחְשְׁבֹ֣תֵיהֶ֔ם בָּאָ֕ה <milestone type="line" n="13"/>לְקַבֵּ֥ץ אֶת־כָּל־הַגּוֹיִ֖ם <milestone type="line" n="14"/>וְהַלְּשֹׁנ֑וֹת וּבָ֖אוּ וְרָא֥וּ אֶת־<milestone type="line" n="15"/>כְּבוֹדִֽי</verse>
+<verse osisID="Isa.66.19">וְשַׂמְתִּ֨י בָהֶ֜ם א֗וֹת <milestone type="line" n="16"/>וְשִׁלַּחְתִּ֣י מֵהֶ֣ם׀ פְּ֠לֵיטִים <milestone type="line" n="17"/>אֶֽל־הַגּוֹיִ֞ם תַּרְשִׁ֨ישׁ <seg type="x-duvidosa">פּ֥וּל</seg> <milestone type="line" n="18"/>וְל֛וּד מֹ֥שְׁכֵי קֶ֖שֶׁת תֻּבַ֣ל <milestone type="line" n="19"/>וְיָוָ֑ן הָאִיִּ֣ים הָרְחֹקִ֗ים <milestone type="line" n="20"/>אֲשֶׁ֨ר <seg type="x-duvidosa">לֹא־</seg>שָׁמְע֤וּ אֶת־<milestone type="line" n="21"/>שִׁמְעִי֙ וְלֹא־רָא֣וּ אֶת־<milestone type="line" n="22"/><seg type="x-duvidosa">כְּבוֹדִ֔י</seg> וְהִגִּ֥ידוּ אֶת־כְּבוֹדִ֖י <milestone type="line" n="23"/>בַּגּוֹיִֽם</verse>
+<verse osisID="Isa.66.20">וְהֵבִ֣יאוּ אֶת־כָּל־<milestone type="line" n="24"/>אֲחֵיכֶ֣ם מִכָּל־הַגּוֹיִ֣ם׀ מִנְחָ֣ה׀ <milestone type="line" n="25"/><seg type="x-duvidosa">לַיהוָ֡ה</seg> בַּסּוּסִ֡ים וּ֠בָרֶכֶב <milestone type="line" n="26"/>וּבַצַּבִּ֨ים וּבַפְּרָדִ֜ים וּבַכִּרְכָּר֗וֹת <milestone type="line" n="27"/>עַ֣ל הַ֥ר קָדְשִׁ֛י יְרוּשָׁלִַ֖ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

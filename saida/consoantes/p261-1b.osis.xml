@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p261-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.2">
+<verse osisID="Jer.2.4"><milestone type="line" n="21"/>שמעו דבר יהוה בית <milestone type="line" n="22"/>יעקב וכל משפחות בית <milestone type="line" n="23"/>ישראל</verse>
+<verse osisID="Jer.2.5">כה אמר יהוה <milestone type="line" n="24"/>מה מצאו אבותיכם בי <milestone type="line" n="25"/>עול <seg type="x-duvidosa">כי</seg> רחקו מעלי <seg type="x-duvidosa">וילכו</seg> <milestone type="line" n="26"/>אחרי ההבל ויהבלו</verse>
+<verse osisID="Jer.2.6">ולא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p251-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.55">
+<verse osisID="Isa.55.5"><milestone type="line" n="1"/>יהוה אלהיך <seg type="x-duvidosa">ולקדוש</seg> <milestone type="line" n="2"/>ישראל כי פארך</verse>
+<verse osisID="Isa.55.6"><milestone type="line" n="3"/>דרשו יהוה <seg type="x-duvidosa">בהמצאו</seg> <milestone type="line" n="4"/>קראהו בהיותו קרוב</verse>
+<verse osisID="Isa.55.7"><milestone type="line" n="5"/>יעזב רשע דרכו ואיש <milestone type="line" n="6"/>און מחשבתיו וישב אל <milestone type="line" n="7"/>יהוה וירחמהו ואל אלהינו <milestone type="line" n="8"/>כי ירבה לסלוח</verse>
+<verse osisID="Isa.55.8">כי לא <milestone type="line" n="9"/>מחשבותי מחשבותיכם <milestone type="line" n="10"/>ולא דרכיכם דרכי נאם <milestone type="line" n="11"/>יהוה</verse>
+<verse osisID="Isa.55.9">כי גבהו שמים מארץ <milestone type="line" n="12"/>כן גבהו דרכי מדרכיכם <milestone type="line" n="13"/>ומחשבתי <seg type="x-duvidosa">ממחשבתיכם</seg></verse>
+<verse osisID="Isa.55.10"><milestone type="line" n="14"/>כי כאשר ירד הגשם <milestone type="line" n="15"/>והשלג מן השמים ושמה <milestone type="line" n="16"/>לא ישוב כי אם הרוה <milestone type="line" n="17"/>את הארץ והולידה <milestone type="line" n="18"/>והצמיחה ונתן זרע לזרע <milestone type="line" n="19"/>ולחם לאכל</verse>
+<verse osisID="Isa.55.11">כן יהיה <milestone type="line" n="20"/><seg type="x-duvidosa">דברי</seg> אשר יצא מפי <milestone type="line" n="21"/>לא ישוב אלי ריקם כי <milestone type="line" n="22"/>אם עשה את אשר <milestone type="line" n="23"/>חפצתי והצליח אשר <milestone type="line" n="24"/>שלחתיו</verse>
+<verse osisID="Isa.55.12">כי בשמחה <milestone type="line" n="25"/>תצאו ובשלום תובלון <milestone type="line" n="26"/>ההרים והגבעות יפצחו <milestone type="line" n="27"/>לפניכם רנה וכל עצי <milestone type="line" n="28"/>השדה ימחאו <seg type="x-duvidosa">כף</seg></verse>
+<verse osisID="Isa.55.13">תחת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+5d76989238,conferir,,22,יַ[עֲ]קֹ֑ב,עֲ,עֲ,עֲ,,certeza
+783a575f29,conferir,,24,[אֲ]בוֹתֵיכֶ֥ם,אֲ,אֲ,אֲ,,certeza
+e23bc2782b,leitura,consoantes,25,עָ֔[יֶ]ל,יֶ,יִ,וֶ,,certeza
+32b7f8dd13,leitura,vogais,25,עָ֔יֶ[ל],ל,לְ,ל,,certeza
+541fdfd641,variante?,vogais,25,[כִ֥]י,כִ֥,כִ֥,כִּ֥,,certeza
+9137e70a39,conferir,,25,רָ[חֲ]ק֖וּ,חֲ,חֲ,חֲ,,certeza
+10eb7cc5b2,leitura,acentos,25,וַ[יֵּ֥]לְכ֛וּ,יֵּ֥,יֵּ,יֵּֽ,,certeza
+34ee64abe6,leitura,acentos,26,[אַ]חֲרֵ֥י,אַ,אַ֨,אַ,,certeza
+7eefeda695,conferir,,26,אַ[חֲ]רֵ֥י,חֲ,חֲ,חֲ,,certeza
+7996e73429,conferir,,26,וַיֶּ[הְ]בָּ֥לוּ,הְ,הְ,הְ,,certeza

@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d7869bdccf,leitura,acentos,2,[שׂ֧]וֹשׂ,שׂ֧,שׂ֤,שׂ֧,,certeza
+555ff4d086,variante?,vogais,2,אָשִׂ֣י[שׁ],שׁ,שׁ,שׂ,,certeza
+af199104b4,leitura,consoantes,3,נַ[פְּ]שִׁי֨,פְּ,בְּ,פְ,,certeza
+6447bf0c48,leitura,consoantes,3,[בֵ֥]אלֹהַ֔י,בֵ֥,מֵ֥,בֵּֽ,,certeza
+4b72b721a6,leitura,vogais,4,[יֶ֔]שַׁע,יֶ֔,יֹ֔,יֶ֔,,certeza
+b44e66eed3,leitura,consoantes,5,[וְ]עָטָ֑נִי,וְ,יְ,יְ,,certeza
+5929123e68,conferir,,6,תַּ[עְ]דֶּ֥ה,עְ,עְ,עְ,,certeza
+c0fa5aeede,conferir,,9,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+51563d1f71,leitura,vogais,9,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,certeza
+0846e06c69,leitura,vogais,9,יְ[הֹ]וִ֗ה,הֹ,ה,ה,,certeza
+b97924bf36,leitura,vogais,9,יְהֹ[וִ֗]ה,וִ֗,וֹ֗,וִ֗,,certeza
+a807d995a6,leitura,vogais,9,יַצְמִ֤י[חַ],חַ,ח,חַ,,certeza
+91f6290d5e,leitura,acentos,10,וּתְהִ[לָּ֔]ה,לָּ֔,לָּ֕,לָּ֔,,certeza
+4a7fbecd4e,conferir,,11,אֶ[חֱ]שֶׁ֔ה,חֱ,חֱ,חֱ,,certeza
+925377fee4,leitura,vogais,13,כַנֹּ֨[גַּ]הּ֨,גַּ,ג,גַ,,certeza
+33358d3ded,leitura,acentos,16,וְ[קֹ֤]רָא,קֹ֤,קֹ,קֹ֤,,certeza
+828fc7f97e,conferir,,17,[אֲ]שֶׁ֛ר,אֲ,אֲ,אֲ,,certeza
+f22394a686,variante?,vogais,18,[יְ]קָּבֶ֥נּו,יְ,יְ,יִ,,certeza
+6ba86c33dd,variante?,vogais,18,יְ[קָּ]בֶ֥נּו,קָּ,קָּ,קֳּ,,certeza
+d31a2903b6,leitura,vogais,18,יְקָּבֶ֥נּ[ו],ו,וּ,וּ,,certeza
+1a0a58db81,variante?,vogais,18,וְהָיִ֛י[ת],ת,ת,תְ,,certeza
+75a7d0365f,conferir,,18,[עֲ]טֶ֥רֶת,עֲ,עֲ,עֲ,,certeza
+827f2a5a21,leitura,vogais,19,תִּ[פְ]אֶ֖רֶת,פְ,פְּ,פְ,,certeza
+41ca4e1f41,leitura,acentos,19,וּצְ[נִ֥]יף,נִ֥,נִ֜,נִ֥,,certeza
+0417533519,variante?,consoantes,19,וּצְנִ֥[י]ף,י,י,ו,,certeza
+480243381d,leitura,consoantes,20,מְלוּ[בָ֖]ה,בָ֖,כָ֖,כָ֖,,certeza
+96f5e1f73a,conferir,,20,[אֱ]לֹהָ֥יִךְ,אֱ,אֱ,אֱ,,certeza
+e9cba23354,leitura,acentos,20,[לֹ]א־,לֹ,לֹ֞,לֹֽ,,certeza
+6be0e33885,leitura,acentos,21,[ע֜]וֹד,ע֜,ע,ע֜,,certeza
+6635475552,conferir,,21,[עֲ]זוּבָ֗ה,עֲ,עֲ,עֲ,,certeza
+1cfb8fd2d3,leitura,consoantes,25,[וְ]אַרְצֵ֖ךְ,וְ,יְ,וְ,,certeza
+69b3b8024c,leitura,consoantes,26,תִּבָּעֵ֥[ל],ל,ד,ל,,certeza
+7bc2a126ee,leitura,acentos,26,[כִּ֥]י־,כִּ֥,כִּ,כִּֽ,,certeza
+429fad2583,leitura,consoantes,26,בָּ[ח]וּר֨,ח,י,ח,,certeza
+6e98aba760,leitura,vogais acentos,27,[בֶּ]תוּלָ֔ה,בֶּ,בֶּ֥,בְּ,,certeza
+7613015805,qere esperado,qere,19,וּצְנִ֥יף,sem nota,sem nota,וצניף,,revisar

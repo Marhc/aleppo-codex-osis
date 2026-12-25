@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p252-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.56">
+<verse osisID="Isa.56.6"><milestone type="line" n="1"/>את שם יהוה <seg type="x-duvidosa">להיות</seg> לו <milestone type="line" n="2"/>לעבדים כל שמר שבת <milestone type="line" n="3"/>מחללו ומחזיקים בבריתי</verse>
+<verse osisID="Isa.56.7"><milestone type="line" n="4"/>והביאותים אל הר קדשי <milestone type="line" n="5"/>ושמחתים בבית תפלתי <milestone type="line" n="6"/>עולתיהם וזבחיהם לרצון <milestone type="line" n="7"/>על מזבחי כי ביתי בית <milestone type="line" n="8"/>תפלה יקרא לכל העמים</verse>
+<verse osisID="Isa.56.8"><milestone type="line" n="9"/>נאם <seg type="x-duvidosa">אדני</seg> יהוה מקבץ <milestone type="line" n="10"/>נדחי ישראל עוד אקבץ <milestone type="line" n="11"/>עליו לנקבציו</verse>
+<verse osisID="Isa.56.9">כל חיתו <milestone type="line" n="12"/>שדי אתיו לאכל כל <milestone type="line" n="13"/>חיתו ביער</verse>
+<verse osisID="Isa.56.10"><milestone type="line" n="14"/><seg type="x-ketiv">צפו</seg><note type="variant" subType="x-incerta"><catchWord>צפו</catchWord><rdg type="x-qere-sem-nota"/></note> עורים כלם לא ידעו <milestone type="line" n="15"/>כלם כלבים <seg type="x-duvidosa">אלמים</seg> לא <milestone type="line" n="16"/>יוכלו לנבח הזים שכבים <milestone type="line" n="17"/>אהבי לנום</verse>
+<verse osisID="Isa.56.11">והכלבים עזי <milestone type="line" n="18"/>נפש לא <seg type="x-duvidosa">ידעו</seg> שבעה <milestone type="line" n="19"/>והמה רעים לא ידעו <milestone type="line" n="20"/>הבין כלם לדרכם פנו <milestone type="line" n="21"/>איש לבצעו מקצהו</verse>
+<verse osisID="Isa.56.12">אתיו <milestone type="line" n="22"/>אקחה יין ונסבאה שכר <milestone type="line" n="23"/>והיה כזה יום מחר גדול <milestone type="line" n="24"/>יתר מאד</verse>
+</chapter>
+<chapter osisID="Isa.57">
+<verse osisID="Isa.57.1"><seg type="x-duvidosa">הצדיק</seg> אבד <milestone type="line" n="25"/>ואין איש שם על לב <milestone type="line" n="26"/>ואנשי חסד נאספים באין <milestone type="line" n="27"/>מבין כי מפני הרעה <seg type="x-duvidosa">נאסף</seg> <milestone type="line" n="28"/>הצדיק</verse>
+<verse osisID="Isa.57.2">יבוא שלום ינוחו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

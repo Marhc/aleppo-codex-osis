@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p253-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.58">
+<verse osisID="Isa.58.6"><milestone type="line" n="1"/><seg type="x-duvidosa">ושלח</seg> רצוצים חפשים <milestone type="line" n="2"/>וכל מוטה תנתקו</verse>
+<verse osisID="Isa.58.7">הלוא <milestone type="line" n="3"/><seg type="x-duvidosa">פרס</seg> לרעב לחמך <seg type="x-duvidosa">ועניים</seg> <milestone type="line" n="4"/>מרודים תביא בית כי תראה <milestone type="line" n="5"/>ערם וכסיתו ומבשרך <milestone type="line" n="6"/>לא תתעלם</verse>
+<verse osisID="Isa.58.8">אז יבקע <milestone type="line" n="7"/>כשחר אורך <seg type="x-duvidosa">וארכתך</seg> <milestone type="line" n="8"/>מהרה תצמח והלך לפניך <milestone type="line" n="9"/>צדקך כבוד יהוה יאספך</verse>
+<verse osisID="Isa.58.9"><milestone type="line" n="10"/>אז תקרא ויהוה יענה <milestone type="line" n="11"/>תשוע ויאמר הנני אם <milestone type="line" n="12"/>תסיר מתוכך מוטה שלח <milestone type="line" n="13"/>אצבע ודבר און</verse>
+<verse osisID="Isa.58.10">ותפק <milestone type="line" n="14"/>לרעב נפשך ונפש נענה <milestone type="line" n="15"/>תשביע וזרח בחשך <milestone type="line" n="16"/>אורך ואפלתך <seg type="x-duvidosa">כצהרים</seg></verse>
+<verse osisID="Isa.58.11"><milestone type="line" n="17"/>ונחך יהוה תמיד והשביע <milestone type="line" n="18"/>בצחצחות נפשך ועצמתיך <milestone type="line" n="19"/>יחליץ והיית כגן רוה <milestone type="line" n="20"/>וכמוצא מים אשר <seg type="x-duvidosa">לא</seg> <milestone type="line" n="21"/>יכזבו מימיו</verse>
+<verse osisID="Isa.58.12">ובנו ממך <milestone type="line" n="22"/>חרבות עולם מוסדי דור <milestone type="line" n="23"/>ודור תקומם וקרא לך <milestone type="line" n="24"/>גדר פרץ משבב נתיבות <milestone type="line" n="25"/>לשבת</verse>
+<verse osisID="Isa.58.13">אם תשיב משבת <milestone type="line" n="26"/>רגלך עשות <seg type="x-duvidosa">חפציך</seg> ביום <milestone type="line" n="27"/>קדשי וקראת לשבת <milestone type="line" n="28"/>ענג לקדוש יהוה מכבד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

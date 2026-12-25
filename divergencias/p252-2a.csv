@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+ef341a864f,leitura,vogais,3,[עֹ]נֲנָ֑ה,עֹ,עִ,עֹ,,certeza
+c00611b99b,leitura,vogais,3,עֹ[נֲ]נָ֑ה,נֲ,נַ,נְ,,certeza
+13ce57f4d8,leitura,vogais,3,זֶ֥[ר]עַ,ר,רַ,רַ,,certeza
+ce87679752,leitura,vogais,3,זֶ֥ר[עַ],עַ,ע,ע,,certeza
+804ace4638,conferir,,5,תַּ[אֲ]רִ֣יכוּ,אֲ,אֲ,אֲ,,certeza
+1923905c2d,conferir,,6,[הֲ]לוֹא־,הֲ,הֲ,הֲ,,certeza
+61dad7122f,leitura,acentos,6,הֲ[ל]וֹא־,ל,ל֥,לֽ,,certeza
+6845891286,leitura,acentos,7,הַ[נֵּ֥]חָמִים֨,נֵּ֥,נֵּ,נֵּֽ,,certeza
+97fcb59653,leitura,acentos,8,[בָּ]אֵלִ֔ים,בָּ,בָּ֥,בָּֽ,,certeza
+3b34ae4b5d,conferir,,8,רַ[עֲ]נָ֑ן,עֲ,עֲ,עֲ,,certeza
+30af789990,conferir,,9,שֹׁ[חֲ]טֵ֤י,חֲ,חֲ,חֲ,,certeza
+b8516a1681,leitura,acentos,11,בְּחַלְּ[קֵ]י־,קֵ,קֵ֥,קֵ,,certeza
+7514a8475d,leitura,vogais acentos,11,[נָ֥]חַל,נָ֥,נַ֥,נַ֣,,certeza
+5cd424e832,leitura,vogais,12,גּוֹרָ[לֵ֑]ךְ,לֵ֑,לֶ֑,לֵ֑,,certeza
+f4963cfb44,leitura,acentos,12,לָ[הֶ֜]ם,הֶ֜,הֶ֜֞,הֶ֞,,certeza
+99f104f40a,conferir,,13,הֶ[עֱ]לִ֣ית,עֱ,עֱ,עֱ,,certeza
+65b5291909,variante?,acentos,14,גָּ[בֹ]הַּ֨,בֹ,בֹ,בֹ֨,,certeza
+c5eadbf453,leitura,vogais,14,גָּבֹ[הַּ֨],הַּ֨,הּ֨,הַּ֙,,certeza
+1aab6f0055,leitura,acentos,15,[שָׁ֧]ם,שָׁ֧,שָׁ֤,שָׁ֥,,certeza
+4effa08ed9,leitura,acentos,16,עָ[לִ֛]ית,לִ֛,לִ֔,לִ֖,,certeza
+b5f884bedd,leitura,acentos,17,זִכְרוֹ[נֵ֑]ךְ,נֵ֑,נֵ֣,נֵ֑,,certeza
+64ae16b8db,conferir,,18,וַ֥תַּ[עֲ]לִ֗י,עֲ,עֲ,עֲ,,certeza
+f4c5ef47c7,leitura,acentos,18,וַ֥תַּעֲ[לִ֗]י,לִ֗,לִ֤,לִ֗,,certeza
+d4f27c973e,leitura,vogais,22,וַ[תַּ]רְבִּ֖י,תַּ,תַ,תַּ,,certeza
+75694d9ced,variante?,vogais,23,[צְ]רַ֨יִךְ֨,צְ,צְ,צִ,,certeza
+8adece17f4,leitura,consoantes,23,צְ[רַ֨]יִךְ֨,רַ֨,דַ֨,רַ֨,,certeza
+0e3f6ba6a7,leitura,consoantes,24,[יִ]תַּשְׁפִּ֖ילִי,יִ,וַ,וַ,,certeza
+0cd8327a38,leitura,consoantes,25,[יָ]גַ֔עַתְּ,יָ,וָ,יָ,,certeza
+a1cee607fa,leitura,vogais acentos,25,יָ[גַ֔]עַתְּ,גַ֔,ג,גַ֔,,certeza
+43ca7a9431,leitura,consoantes,25,יָגַ֔[]עַתְּ,,נַ֔,,,certeza
+c95025b3e5,leitura,consoantes,28,[רָּ]אַ֤נְתְּ,רָּ,דָּ,דָּ,,certeza
+4b2d0c56bf,leitura,consoantes,28,רָּאַ֤[נְ]תְּ,נְ,גְ,גְ,,certeza
+b2a325a0d6,leitura,consoantes,28,תְכַזֵּ֔[כִ]י,כִ,בִ,בִ,,certeza

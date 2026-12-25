@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p257-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.64">
+<verse osisID="Isa.64.7"><milestone type="line" n="1"/>וְאַתָּ֣ה יֹצְרֵ֔נוּ וּמַעֲשֵׂ֥ה <milestone type="line" n="2"/>יָדְךָ֖ כֻּלָּֽנוּ</verse>
+<verse osisID="Isa.64.8">אַל־תִּקְצֹ֤ף <milestone type="line" n="3"/>יְהוָה֙ עַד־מְאֹ֔ד וְאַל־לָעַ֖ד <milestone type="line" n="4"/>תִּזְכֹּ֣ר עָוֺ֑ן הֵ֥ן הַבֶּט־נָ֖א <milestone type="line" n="5"/><seg type="x-duvidosa">עַמְּךָ֥</seg> כֻלָּֽנוּ</verse>
+<verse osisID="Isa.64.9">עָרֵ֥י קָדְשְׁךָ֖ <milestone type="line" n="6"/>הָי֣וּ מִדְבָּ֑ר צִיּוֹן֙ מִדְבָּ֣ר <milestone type="line" n="7"/>הָיָ֔תָה יְרוּשָׁלִַ֖ם שְׁמָמָֽה</verse>
+<verse osisID="Isa.64.10"><milestone type="line" n="8"/>בֵּ֧ית קָדְשֵׁ֣נוּ וְתִפְאַרְתֵּ֗נוּ <milestone type="line" n="9"/>אֲשֶׁ֤ר <seg type="x-duvidosa">הִֽלְל֨וּךָ֙</seg> אֲבֹתֵ֔ינוּ <milestone type="line" n="10"/>הָיָ֖ה לִשְׂרֵ֣פַת אֵ֑שׁ וְכָל־<milestone type="line" n="11"/>מַחֲמַדֵּ֖ינוּ הָיָ֥ה לְחָרְבָּֽה</verse>
+<verse osisID="Isa.64.11"><milestone type="line" n="12"/>הַעַל־אֵ֥לֶּה תִתְאַפַּ֖ק יְהוָ֑ה <milestone type="line" n="13"/>תֶּחֱשֶׁ֥ה וּתְעַנֵּ֖נוּ עַד־מְאֹֽד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

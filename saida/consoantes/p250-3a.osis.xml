@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p250-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.54">
+<verse osisID="Isa.54.6"><milestone type="line" n="1"/>עזובה ועצובת רוח <milestone type="line" n="2"/>קראך יהוה ואשת נעורים <milestone type="line" n="3"/>כי תמאס אמר אלהיך</verse>
+<verse osisID="Isa.54.7"><milestone type="line" n="4"/>ברגע קטן עזבתיך <milestone type="line" n="5"/>וברחמים גדלים <seg type="x-duvidosa">אקבצך</seg></verse>
+<verse osisID="Isa.54.8"><milestone type="line" n="6"/>בשצף קצף הסתרתי <milestone type="line" n="7"/>פני רגע ממך ובחסד <milestone type="line" n="8"/>עולם רחמתיך אמר <milestone type="line" n="9"/>גאלך יהוה</verse>
+<verse osisID="Isa.54.9"><milestone type="line" n="10"/><seg type="x-duvidosa">כי</seg> מי <seg type="x-duvidosa">נח</seg> זאת לי <milestone type="line" n="11"/>אשר נשבעתי מעבר <milestone type="line" n="12"/>מי נח עוד על הארץ כן <milestone type="line" n="13"/>נשבעתי מקצף עליך <milestone type="line" n="14"/>ומגער בך</verse>
+<verse osisID="Isa.54.10">כי ההרים <milestone type="line" n="15"/>ימושו והגבעות תמוטנה <milestone type="line" n="16"/>וחסדי מאתך לא ימוש <milestone type="line" n="17"/>וברית שלומי לא תמוט <milestone type="line" n="18"/>אמר מרחמך יהוה</verse>
+<verse osisID="Isa.54.11"><milestone type="line" n="19"/>עניה סערה לא <milestone type="line" n="20"/>נחמה הנה אנכי מרביץ <milestone type="line" n="21"/>בפוך אבניך <seg type="x-duvidosa">ויסדתיך</seg> <milestone type="line" n="22"/>בספירים</verse>
+<verse osisID="Isa.54.12">ושמתי כדכד <milestone type="line" n="23"/>שמשתיך ושעריך לאבני <milestone type="line" n="24"/>אקדח וכל גבולך לאבני <milestone type="line" n="25"/>חפץ</verse>
+<verse osisID="Isa.54.13">וכל בניך למודי יהוה <milestone type="line" n="26"/>ורב שלום בניך</verse>
+<verse osisID="Isa.54.14">בצדקה <milestone type="line" n="27"/>תכונני רחקי מעשק כי <milestone type="line" n="28"/>לא תיראי וממחתה כי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

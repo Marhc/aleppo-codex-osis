@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p257-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.65">
+<verse osisID="Isa.65.1"><milestone type="line" n="14"/>נדרשתי ללוא שאלו <milestone type="line" n="15"/>נמצאתי ללא בקשני <milestone type="line" n="16"/>אמרתי הנני הנני אל <milestone type="line" n="17"/>גוי לא קרא בשמי</verse>
+<verse osisID="Isa.65.2"><milestone type="line" n="18"/>פרשתי ידי כל היום אל <milestone type="line" n="19"/>עם סורר <seg type="x-duvidosa">ההלכים</seg> <milestone type="line" n="20"/>הדרך לא טוב אחר <milestone type="line" n="21"/>מחשבתיהם</verse>
+<verse osisID="Isa.65.3">העם <milestone type="line" n="22"/><seg type="x-duvidosa">המכעיסים</seg> <seg type="x-duvidosa">אותי</seg> על <seg type="x-duvidosa">פני</seg> <milestone type="line" n="23"/>תמיד זבחים בגנות <milestone type="line" n="24"/>ומקטרים על הלבנים</verse>
+<verse osisID="Isa.65.4"><milestone type="line" n="25"/>הישבים בקברים <milestone type="line" n="26"/>ובנצורים ילינו האכלים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

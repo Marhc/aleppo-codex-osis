@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p253-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.57">
+<verse osisID="Isa.57.19"><milestone type="line" n="1"/>ורפאתיו</verse>
+<verse osisID="Isa.57.20"><seg type="x-duvidosa">והרשעים</seg> כים <milestone type="line" n="2"/>נגרש כי השקט לא יוכל <milestone type="line" n="3"/>ויגרשו מימיו רפש וטיט</verse>
+<verse osisID="Isa.57.21"><milestone type="line" n="4"/>אין שלום אמר אלהי <milestone type="line" n="5"/>לרשעים</verse>
+</chapter>
+<chapter osisID="Isa.58">
+<verse osisID="Isa.58.1"><milestone type="line" n="6"/>קרא בגרון אל תחשך כשופר <milestone type="line" n="7"/>הרם קולך והגד לעמי פשעם <milestone type="line" n="8"/>ולבית יעקב חטאתם</verse>
+<verse osisID="Isa.58.2">ואותי <milestone type="line" n="9"/>יום יום ידרשון ודעת דרכי <milestone type="line" n="10"/>יחפצון כגוי אשר צדקה <milestone type="line" n="11"/>עשה ומשפט אלהיו לא <milestone type="line" n="12"/>עזב <seg type="x-duvidosa">ישאלוני</seg> משפטי צדק <milestone type="line" n="13"/>קרבת אלהים יחפצון</verse>
+<verse osisID="Isa.58.3">למה <milestone type="line" n="14"/>צמנו ולא ראית ענינו <milestone type="line" n="15"/>נפשנו ולא תדע הן ביום <milestone type="line" n="16"/><seg type="x-duvidosa">צמכם</seg> תמצאו חפץ וכל <milestone type="line" n="17"/><seg type="x-duvidosa">עצביכם</seg> תנגשו</verse>
+<verse osisID="Isa.58.4">הן לריב <milestone type="line" n="18"/>ומצה תצומו ולהכות <milestone type="line" n="19"/>באגרף רשע לא תצומו <milestone type="line" n="20"/>כיום להשמיע במרום <milestone type="line" n="21"/>קולכם</verse>
+<verse osisID="Isa.58.5">הכזה יהיה צום <milestone type="line" n="22"/>אבחרהו יום ענות אדם <milestone type="line" n="23"/>נפשו הלכף כאגמן ראשו <milestone type="line" n="24"/>ושק ואפר <seg type="x-duvidosa">יציע</seg> הלזה <milestone type="line" n="25"/>תקרא צום ויום רצון <milestone type="line" n="26"/>ליהוה</verse>
+<verse osisID="Isa.58.6">הלוא זה צום <milestone type="line" n="27"/>אבחרהו <seg type="x-duvidosa">פתח</seg> חרצבות <milestone type="line" n="28"/>רשע התר אגדות מוטה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

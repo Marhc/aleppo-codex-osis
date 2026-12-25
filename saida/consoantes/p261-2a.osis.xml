@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p261-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.2">
+<verse osisID="Jer.2.6"><milestone type="line" n="1"/><seg type="x-duvidosa">אמרו</seg> איה <seg type="x-duvidosa">יהוה</seg> המעלה <milestone type="line" n="2"/>אתנו מארץ מצרים <milestone type="line" n="3"/>המוליך אתנו במדבר <milestone type="line" n="4"/>בארץ ערבה ושוחה <milestone type="line" n="5"/>בארץ ציה וצלמות <milestone type="line" n="6"/>בארץ לא עבר בה איש <milestone type="line" n="7"/>ולא ישב אדם שם</verse>
+<verse osisID="Jer.2.7"><milestone type="line" n="8"/>ואביא אתכם אל ארץ <milestone type="line" n="9"/>הכרמל לאכל פריה <milestone type="line" n="10"/>וטובה ותבאו ותטמאו <milestone type="line" n="11"/>את ארצי ונחלתי שמתם <milestone type="line" n="12"/>לתועבה</verse>
+<verse osisID="Jer.2.8">הכהנים לא <milestone type="line" n="13"/>אמרו איה יהוה ותפשי <milestone type="line" n="14"/>התורה לא ידעוני <milestone type="line" n="15"/>והרעים פשעו בי <seg type="x-duvidosa">והנביאים</seg> <milestone type="line" n="16"/>נבאו בבעל ואחרי לא <milestone type="line" n="17"/>יועלו הלכו</verse>
+<verse osisID="Jer.2.9">לכן עד <milestone type="line" n="18"/>אריב אתכם נאם יהוה <milestone type="line" n="19"/>ואת בני בניכם אריב</verse>
+<verse osisID="Jer.2.10"><milestone type="line" n="20"/>כי עברו איי כתיים וראו <milestone type="line" n="21"/>וקדר שלחו והתבוננו <milestone type="line" n="22"/>מאד וראו הן היתה <milestone type="line" n="23"/>כזאת</verse>
+<verse osisID="Jer.2.11">ההימיר גוי אלהים <milestone type="line" n="24"/>והמה לא אלהים ועמי <milestone type="line" n="25"/>המיר כבודו בלוא יועיל</verse>
+<verse osisID="Jer.2.12"><milestone type="line" n="26"/>שמו שמים על זאת <milestone type="line" n="27"/>ושערו חרבו מאד נאם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

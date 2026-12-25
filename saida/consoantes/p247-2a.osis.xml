@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p247-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.49">
+<verse osisID="Isa.49.17"><milestone type="line" n="1"/>יצאו</verse>
+<verse osisID="Isa.49.18">שאי סביב עיניך <milestone type="line" n="2"/>וראי כלם נקבצו באו לך <milestone type="line" n="3"/>חי אני נאם יהוה כי כלם <milestone type="line" n="4"/>כעדי תלבשי ותקשרים <milestone type="line" n="5"/>ככלה</verse>
+<verse osisID="Isa.49.19">כי חרבתיך <milestone type="line" n="6"/>ושממתיך וארץ <seg type="x-duvidosa">הרסתיך</seg> <milestone type="line" n="7"/>כי עתה תצרי מיושב <milestone type="line" n="8"/>ורחקו מבלעיך</verse>
+<verse osisID="Isa.49.20">עוד <milestone type="line" n="9"/>יאמרו באזניך בני שכליך <milestone type="line" n="10"/>צר לי המקום גשה לי <milestone type="line" n="11"/>ואשבה</verse>
+<verse osisID="Isa.49.21">ואמרת בלבבך <milestone type="line" n="12"/>מי ילד לי את אלה ואני <milestone type="line" n="13"/>שכולה וגלמודה גלה <milestone type="line" n="14"/>וסורה ואלה מי גדל הן <milestone type="line" n="15"/>אני נשארתי לבדי אלה <milestone type="line" n="16"/>איפה הם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

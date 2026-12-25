@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p258-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.65">
+<verse osisID="Isa.65.4"><milestone type="line" n="1"/>בשר החזיר <seg type="x-ketiv"><seg type="x-duvidosa">ופרק</seg></seg><note type="variant" subType="x-incerta"><catchWord>ופרק</catchWord><rdg type="x-qere-sem-nota"/></note> פגלים <milestone type="line" n="2"/>כליהם</verse>
+<verse osisID="Isa.65.5">האמרים קרב אליך <milestone type="line" n="3"/>אל תגש בי כי קדשתיך <milestone type="line" n="4"/>אלה עשן באפי אש <milestone type="line" n="5"/>יקדת כל היום</verse>
+<verse osisID="Isa.65.6">הנה כתובה <milestone type="line" n="6"/>לפני לא <seg type="x-duvidosa">אחשה</seg> כי אם <milestone type="line" n="7"/>שלמתי ושלמתי על <milestone type="line" n="8"/>חיקם</verse>
+<verse osisID="Isa.65.7"><seg type="x-duvidosa">עונתיכם</seg> ועונת <milestone type="line" n="9"/>אבותיכם יחדו אמר יהוה <milestone type="line" n="10"/>אשר קטרו על ההרים <milestone type="line" n="11"/>ועל הגבעות חרפוני <milestone type="line" n="12"/>ומדתי פעלתם ראשנה <milestone type="line" n="13"/><seg type="x-ketiv"><seg type="x-duvidosa">על</seg></seg><note type="variant" subType="x-incerta"><catchWord>על</catchWord><rdg type="x-qere-sem-nota"/></note> חיקם</verse>
+<verse osisID="Isa.65.8"><milestone type="line" n="14"/>כה אמר יהוה כאשר <milestone type="line" n="15"/>ימצא התירוש באשכול <milestone type="line" n="16"/>ואמר אל תשחיתהו כי <milestone type="line" n="17"/>ברכה בו כן אעשה למען <milestone type="line" n="18"/>עבדי לבלתי <seg type="x-duvidosa">השחית</seg> <milestone type="line" n="19"/>הכל</verse>
+<verse osisID="Isa.65.9">והוצאתי מיעקב <milestone type="line" n="20"/>זרע <seg type="x-duvidosa">ומיהודה</seg> יורש הרי <milestone type="line" n="21"/>וירשוה בחירי ועבדי <milestone type="line" n="22"/>ישכנו שמה</verse>
+<verse osisID="Isa.65.10">והיה השרון <milestone type="line" n="23"/><seg type="x-duvidosa">לנוה</seg> צאן ועמק עכור <milestone type="line" n="24"/>לרבץ בקר לעמי אשר <milestone type="line" n="25"/>דרשוני</verse>
+<verse osisID="Isa.65.11">ואתם עזבי יהוה <milestone type="line" n="26"/>השכחים את הר קדשי <milestone type="line" n="27"/>הערכים לגד שלחן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
