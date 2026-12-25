@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: cal1-sofonias-03 (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Sofonias relido só para calibrar a certeza.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.1">
+<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>י֥וֹם עָנָ֖ן <seg type="x-duvidosa">וַעֲרָפֶל</seg></verse>
+<verse osisID="Zeph.1.16">י֥וֹם שׁוֹפָ֖ר <milestone type="line" n="2"/>וּתְרוּעָ֑ה עַ֚ל הֶעָרִ֣ים הַבְּצֻר֔וֹת <milestone type="line" n="3"/>וְעַ֖ל הַפִּנּ֥וֹת הַגְּבֹהֽוֹת</verse>
+<verse osisID="Zeph.1.17">וַהֲצֵרֹ֣תִי <milestone type="line" n="4"/>לָאָדָ֗ם וְהָֽלְכוּ֙ כַּֽעִוְרִ֔ים כִּ֥י <milestone type="line" n="5"/>לַֽיהוָ֖ה חָטָ֑אוּ וְשֻׁפַּ֤ךְ דָּמָם֙ <milestone type="line" n="6"/><seg type="x-duvidosa">בֶּעָפָ֔ר</seg> וּלְחֻמָ֖ם כַּגְּלָלִֽים</verse>
+<verse osisID="Zeph.1.18"><milestone type="line" n="7"/>גַּם־כַּסְפָּ֨ם גַּם־זְהָבָ֜ם לֹא־<milestone type="line" n="8"/>יוּכַ֣ל לְהַצִּילָ֗ם בְּיוֹם֙ <milestone type="line" n="9"/>עֶבְרַ֣ת יְהוָ֔ה וּבְאֵשׁ֙ קִנְאָת֔וֹ <milestone type="line" n="10"/>תֵּאָכֵ֖ל כָּל־הָאָ֑רֶץ כִּֽי־כָלָ֤ה <milestone type="line" n="11"/>אַךְ־נִבְהָלָה֙ <seg type="x-duvidosa">יַעֲשֶׂ֔ה</seg> אֵ֥ת <milestone type="line" n="12"/>כָּל־יֹשְׁבֵ֖י הָאָֽרֶץ</verse>
+</chapter>
+<chapter osisID="Zeph.2">
+<verse osisID="Zeph.2.1"><milestone type="line" n="13"/>הִֽתְקוֹשְׁשׁ֖וּ וָק֑וֹשּׁוּ <milestone type="line" n="14"/>הַגּ֖וֹי לֹ֥א נִכְסָֽף</verse>
+<verse osisID="Zeph.2.2">בְּטֶ֨רֶם֙ <milestone type="line" n="15"/>לֶ֣דֶת חֹ֔ק כְּמֹ֖ץ עָ֣בַר י֑וֹם <milestone type="line" n="16"/>בְּטֶ֣רֶם׀ לֹא־יָב֣וֹא עֲלֵיכֶ֗ם <milestone type="line" n="17"/>חֲרוֹן֙ אַף־יְהוָ֔ה בְּטֶ֨רֶם֙ לֹא־<milestone type="line" n="18"/>יָב֣וֹא עֲלֵיכֶ֔ם י֖וֹם אַף־יְהוָֽה</verse>
+<verse osisID="Zeph.2.3"><milestone type="line" n="19"/>בַּקְּשׁ֤וּ אֶת־יְהוָה֙ כָּל־עַנְוֵ֣י <milestone type="line" n="20"/>הָאָ֔רֶץ אֲשֶׁ֥ר מִשְׁפָּט֖וֹ פָּעָ֑לוּ <milestone type="line" n="21"/>בַּקְּשׁוּ־צֶ֨דֶק֙ בַּקְּשׁ֣וּ עֲנָוָ֔ה <milestone type="line" n="22"/>אוּלַי֙ תִּסָּ֣תְר֔וּ בְּי֖וֹם אַף־<milestone type="line" n="23"/>יְהוָֽה</verse>
+<verse osisID="Zeph.2.4">כִּ֤י עַזָּה֙ עֲזוּבָ֣ה <milestone type="line" n="24"/>תִֽהְיֶ֔ה וְאַשְׁקְל֖וֹן לִשְׁמָמָ֑ה <milestone type="line" n="25"/>אַשְׁדּ֗וֹד בַּֽצָּהֳרַ֨יִם֙ יְגָ֣רְשׁ֔וּהָ <milestone type="line" n="26"/>וְעֶקְר֖וֹן תֵּעָקֵֽר</verse>
+<verse osisID="Zeph.2.5"><milestone type="line" n="27"/>ה֗וֹי יֹֽשְׁבֵ֛י חֶ֥בֶל הַיָּ֖ם <milestone type="line" n="28"/><seg type="x-duvidosa">גּ֣וֹי</seg> כְּרֵתִ֑ים דְּבַר־יְהוָ֣ה עֲלֵיכֶ֗ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

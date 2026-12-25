@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+6fcca9d1b6,leitura,consoantes,4,[וָעִּ]י֨,וָעִּ,רָעִּ,רָנִּ,,certeza
+2f0c96588b,leitura,consoantes,4,[צִ]יּ֔וֹן,צִ,אִ,צִ,,certeza
+0ee66bf236,leitura,acentos,4,צִ[יּ֔]וֹן,יּ֔,יּ,יּ֔,,certeza
+ff8f407633,leitura,consoantes,4,[]יִשְׂרָאֵ֑ל,,ו,,,certeza
+f2f4bcd70c,leitura,vogais,4,יִ[שְׂ]רָאֵ֑ל,שְׂ,שִׂ,שְׂ,,certeza
+c45c1ce062,leitura,vogais,4,יִשְׂ[רָ]אֵ֑ל,רָ,ר,רָ,,certeza
+7592494a6d,leitura,consoantes,5,שִׂמְ[חִ֤]י,חִ֤,רִ֤,חִ֤,,certeza
+03aa10eae4,leitura,consoantes,5,[וְ]עָלְזִי֨,וְ,ןְ,וְ,,certeza
+b1755be46c,leitura,acentos,5,[לֵ֔]ב,לֵ֔,לֵ,לֵ֔,,certeza
+9f39edf632,leitura,consoantes,5,לֵ֔[]ב,,ר,,,certeza
+992fdf8410,leitura,vogais acentos,5,לֵ֔[ב],ב,בַּ֣,ב,,certeza
+ad7ed79440,leitura,vogais acentos,5,[בַּ],בַּ,ב,בַּ֖,,certeza
+b2ce29988a,variante?,consoantes,6,[]יְרוּשָׁלִָ֥ם,,,ת,,certeza
+7da331a749,leitura,vogais,6,יְרוּשָׁ[לִָ֥]ם,לִָ֥,לָ֥,לִָֽ,,certeza
+be6c57a126,leitura,consoantes,6,יְרוּשָׁלִָ֥[ם],ם,נְו,ם,,certeza
+3715d78d0d,leitura,vogais,6,הֵ[סִ֤]יר,סִ֤,סֵ֤,סִ֤,,certeza
+742ab0b4a7,leitura,consoantes,7,מִ[שְׁ]פָּטַ֔יִךְ,שְׁ,,שְׁ,,certeza
+29c2632dfc,leitura,acentos,7,מִשְׁפָּ[טַ֔]יִךְ,טַ֔,טַ֕,טַ֔,,certeza
+a19fecfd0d,leitura,vogais,7,מִשְׁפָּטַ֔[יִ]ךְ,יִ,י,יִ,,certeza
+a4d98f3f84,leitura,consoantes,7,[פִּ]נָּ֖ה,פִּ,מִ,פִּ,,certeza
+eeb0472835,leitura,acentos,7,[אֹ֥]זְבֵךְ,אֹ֥,אֹ֖,אֹֽ,,certeza
+8431e67c80,leitura,consoantes,7,אֹ֥[זְ]בֵךְ,זְ,יְ,יְ,,certeza
+65cf45e12e,variante?,acentos,7,אֹ֥זְ[בֵ]ךְ,בֵ,בֵ,בֵ֑,,certeza
+37111ebe20,leitura,acentos,7,[מֶ֣]לֶךְ,מֶ֣,מֶ,מֶ֣,,certeza
+925676ffab,leitura,consoantes,7,מֶ֣[]לֶךְ,,מֶ֣,,,certeza
+112877cd4d,leitura,consoantes,8,יִשְׂרָאֵ֤[ל׀],ל׀,,ל׀,,certeza
+e9915e2aa7,leitura,consoantes,8,בְּ[לַ֗]רְבֵךְ,לַ֗,לֶ֨,קִ,,certeza
+f53c498723,variante?,vogais acentos,8,בְּלַ֗רְ[בֵ]ךְ,בֵ,בֵ,בֵּ֔,,certeza
+63eab6a5dc,leitura,vogais,8,בְּלַ֗רְבֵ[ךְ],ךְ,ך,ךְ,,certeza
+315b213b15,leitura,acentos,9,[לֹ]א־,לֹ,לֹ֥֒,לֹ,,certeza
+bfde7e75e3,leitura,acentos,9,[תִ֥]ירְאִ֥י,תִ֥,תִ,תִֽ,,certeza
+49bf278901,leitura,consoantes,9,[רָ֖]ע,רָ֖,דָ֖,רָ֖,,certeza
+6720a4b0a2,leitura,acentos,9,[ע֥]וֹד,ע֥,ע,עֽ,,certeza
+b7dfac296b,leitura,consoantes,9,ע֥[וֹד],וֹד,,וֹד,,certeza

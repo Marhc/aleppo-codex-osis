@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+637a54bf9a,leitura,consoantes,1,[ךָיָב־וְ]לֹא־,ךָיָב־וְ,עְָ,רִ֨יתיִשְׂרָאֵ֜ללֹֽא־יַעֲשׂ֤וּעַוְלָה֙וְלֹא־יְדַבְּר֣וּכָזָ֔בוְ,,certeza
+536c56d2ec,leitura,vogais acentos,1,וְ[לֹ]א־,לֹ,ל,לֹֽ,,certeza
+e27814611a,leitura,consoantes,1,וְלֹ[א־],א־,,א־,,certeza
+0f19c9c535,leitura,consoantes,1,בְּפִי[הֶ֖]ם,הֶ֖,דֶ֖,הֶ֖,,certeza
+8e4c09c01c,leitura,consoantes,2,תַּרְמִ֑י[תפִּ]י־,תפִּ,דנפִּ,תכִּֽ,,certeza
+3991c295e4,leitura,acentos,2,[הֵ֥]מָּה,הֵ֥,הֵ֔,הֵ֛,,certeza
+024d323af5,leitura,consoantes,2,יִ[רְ]עָּו,רְ,,רְ,,certeza
+8d08c19b94,leitura,vogais acentos,2,יִרְ[עָּ]ו,עָּ,עֹֻ֣֤,ע֥,,certeza
+9615b0ce16,leitura,consoantes,2,יִרְעָּ[ו],ו,ן,וּ,,certeza
+4b094e7884,leitura,consoantes,3,וְאֵ֥[ה],ה,יז,ין,,certeza
+eb74d122b3,leitura,vogais,3,[מַ]חֲרִ֥יר,מַ,מַּ,מַ,,certeza
+12b0cd5a52,leitura,consoantes,3,מַ[חֲ]רִ֥יר,חֲ,זָ,חֲ,,certeza
+595570f06e,leitura,consoantes,3,מַחֲרִ֥י[ר],ר,,ד,,certeza

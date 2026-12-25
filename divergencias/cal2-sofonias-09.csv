@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a03efe5c1b,leitura,consoantes,4,[וָעִּ]י֨,וָעִּ,רָעִּ,רָנִּ,,certeza
+5c4d54fb93,leitura,consoantes,4,[צִ]יּ֗וֹן,צִ,אִ,צִ,,certeza
+22b0e0d563,leitura,acentos,4,צִ[יּ֗]וֹן,יּ֗,יּ,יּ֔,,certeza
+def7bff352,leitura,consoantes,4,[]יִשְׁרָאֵ֧ל,,ו,,,certeza
+e1c38b21bb,leitura,vogais,4,יִ[שְׁ]רָאֵ֧ל,שְׁ,שִׂ,שְׂ,,certeza
+f8d50c4d9d,leitura,vogais,4,יִשְׁ[רָ]אֵ֧ל,רָ,ר,רָ,,certeza
+66d4946332,leitura,acentos,4,יִשְׁרָ[אֵ֧]ל,אֵ֧,אֵ֑,אֵ֑,,certeza
+246293014f,leitura,consoantes,5,שִׂמְ[חִ֤]י,חִ֤,רִ֤,חִ֤,,certeza
+cc4596ca72,leitura,consoantes,5,[וְ]עָלְאִי֨,וְ,ןְ,וְ,,certeza
+288116fe2b,leitura,consoantes,5,וְעָלְ[אִ]י֨,אִ,זִ,זִ,,certeza
+656f8a7d68,leitura,acentos,5,[לֵ֔]ב,לֵ֔,לֵ,לֵ֔,,certeza
+b9b422b312,leitura,consoantes,5,לֵ֔[]ב,,ר,,,certeza
+36a1294465,leitura,vogais acentos,5,לֵ֔[ב],ב,בַּ֣,ב,,certeza
+d3b01d7123,leitura,vogais acentos,5,[בַּ]ה,בַּ,ב,בַּ֖,,certeza
+643b2c1aba,leitura,consoantes,5,בַּ[ה],ה,,ת,,certeza
+419e1e4388,leitura,vogais,6,יְרוּשָׁ[לִָ֥]ם,לִָ֥,לָ֥,לִָֽ,,certeza
+4934053b37,leitura,consoantes,6,יְרוּשָׁלִָ֥[ם],ם,נְו,ם,,certeza
+f8ca579a70,leitura,vogais,6,הֵ[סִ֤]יר,סִ֤,סֵ֤,סִ֤,,certeza
+b05e6d2ada,leitura,consoantes,7,מִ[שְׁ]פָּטַ֔יִךְ,שְׁ,,שְׁ,,certeza
+96d060f618,leitura,acentos,7,מִשְׁפָּ[טַ֔]יִךְ,טַ֔,טַ֕,טַ֔,,certeza
+5b1bc9d815,leitura,vogais,7,מִשְׁפָּטַ֔[יִ]ךְ,יִ,י,יִ,,certeza
+25319e5a6d,leitura,consoantes,7,[פִּ]נָּ֖ה,פִּ,מִ,פִּ,,certeza
+fb182d8e31,leitura,acentos,7,[אֹ֥]יְבֵךְ,אֹ֥,אֹ֖,אֹֽ,,certeza
+a33e0a911a,variante?,acentos,7,אֹ֥יְ[בֵ]ךְ,בֵ,בֵ,בֵ֑,,certeza
+d2ba54ebe1,leitura,acentos,7,[מֶ֣]לֶךְ,מֶ֣,מֶ,מֶ֣,,certeza
+bfa84c0edf,leitura,consoantes,7,מֶ֣[]לֶךְ,,מֶ֣,,,certeza
+86c095a645,leitura,consoantes,8,יִשְׂרָאֵ֤[ל׀],ל׀,,ל׀,,certeza
+be965182a2,leitura,consoantes,8,בְּ[מִ]רְבֵךְ,מִ,לֶ֨,קִ,,certeza
+6afa7cedf5,variante?,vogais acentos,8,בְּמִרְ[בֵ]ךְ,בֵ,בֵ,בֵּ֔,,certeza
+dda68e2d1b,leitura,vogais,8,בְּמִרְבֵ[ךְ],ךְ,ך,ךְ,,certeza
+b493098a63,leitura,acentos,9,[לֹ]א־,לֹ,לֹ֥֒,לֹ,,certeza
+2ef19ad8f2,leitura,acentos,9,[תִ֥]ירְאִ֥י,תִ֥,תִ,תִֽ,,certeza
+06d2bd5e98,leitura,consoantes,9,[רָ֖]ע,רָ֖,דָ֖,רָ֖,,certeza
+258e94ce99,leitura,consoantes,9,[ש֥וֹר],ש֥וֹר,ע,עֽוֹד,,certeza

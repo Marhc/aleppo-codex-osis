@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: cal1-sofonias-09 (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Sofonias relido só para calibrar a certeza.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.3">
+<verse osisID="Zeph.3.14"><milestone type="line" n="4"/>רָנִּי בַּת צִיּוֹן הָרִיעוּ יִשְׂרָאֵל <milestone type="line" n="5"/>שִׂמְחִי וְעָלְזִי בְּכָל לֵב <seg type="x-duvidosa">בַּ<milestone type="line" n="6"/>ת</seg> יְרוּשָׁלִָם</verse>
+<verse osisID="Zeph.3.15">הֵסִיר יְהוָה <milestone type="line" n="7"/>מִשְׁפָּטַיִךְ פִּנָּה <seg type="x-duvidosa">אֹיְבֵךְ</seg> מֶלֶךְ <milestone type="line" n="8"/>יִשְׂרָאֵל יְהוָה <seg type="x-duvidosa">בְּקִרְבֵךְ</seg> <milestone type="line" n="9"/>לֹא תִירְאִי רָע <seg type="x-duvidosa">עוֹד</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

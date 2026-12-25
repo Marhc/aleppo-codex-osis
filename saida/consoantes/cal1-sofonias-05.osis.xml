@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: cal1-sofonias-05 (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Sofonias relido só para calibrar a certeza.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Zeph">
+<chapter osisID="Zeph.2">
+<verse osisID="Zeph.2.13"><milestone type="line" n="1"/>אשור וישם את נינוה <milestone type="line" n="2"/>לשממה ציה <seg type="x-duvidosa">כמדבר</seg></verse>
+<verse osisID="Zeph.2.14"><seg type="x-duvidosa">ורבצו</seg> <milestone type="line" n="3"/>בתוכה עדרים כל חיתו <milestone type="line" n="4"/>גוי גם קאת גם קפד <milestone type="line" n="5"/>בכפתריה ילינו <seg type="x-duvidosa">קול</seg> <milestone type="line" n="6"/>ישורר בחלון חרב בסף <milestone type="line" n="7"/>כי ארזה ערה</verse>
+<verse osisID="Zeph.2.15"><seg type="x-duvidosa">זאת</seg> העיר <milestone type="line" n="8"/>העליזה היושבת לבטח <milestone type="line" n="9"/>האמרה בלבבה אני ואפסי <milestone type="line" n="10"/>עוד איך היתה לשמה <milestone type="line" n="11"/>מרבץ לחיה כל עובר <milestone type="line" n="12"/>עליה ישרק יניע ידו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
