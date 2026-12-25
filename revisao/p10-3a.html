@@ -51,12 +51,12 @@ label{display:block;margin:10px 0 4px}
 </div>
 <p id="aviso" role="status"></p>
 <script>
-const D={"coluna": "p10-3a", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page10-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:ae051486570fa041f876f1aa856df921fc203529", "regiao": [360, 443, 768, 3469], "margem": [200, 1250], "linhas": [1, 28], "largura": 3840, "itens": [{"id": "b89f8e8003", "linha": "5", "contexto": "וּשְׂ[ ]נֵ֖י", "opcoes": ["פֻ", "פ"]}, {"id": "563fbc3729", "linha": "8", "contexto": "וְטָז֥[ ]ף", "opcoes": ["רַ", "רַ֥"]}, {"id": "f077c6b19b", "linha": "15", "contexto": "רָ[ ]ה", "opcoes": ["צ֔", "צֹ֔"]}, {"id": "d3f6578f17", "linha": "15", "contexto": "רָצֹ֔[ ]", "opcoes": ["ה", "וֹן"]}, {"id": "08869cc06f", "linha": "20", "contexto": "מִנְ[ ]לֶ֑ךָ", "opcoes": ["עָ֜", "עָ", "עָ֑"]}, {"id": "7983ad7486", "linha": "20", "contexto": "מִנְעָ֑לֶ֑[ ]ךָ", "opcoes": ["י", "∅"]}, {"id": "937b9baf4f", "linha": "22", "contexto": "[ ]עֶזְרֶ֔ךָ", "opcoes": ["בְּ", "בְ"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
+const D={"coluna": "p10-3a", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page10-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:ae051486570fa041f876f1aa856df921fc203529", "regiao": [360, 443, 768, 3469], "margem": [200, 1250], "linhas": [1, 28], "largura": 3840, "itens": [{"id": "d3f6578f17", "linha": "15", "contexto": "רָצֹ֔[ ]", "opcoes": ["ה", "וֹן"]}, {"id": "08869cc06f", "linha": "20", "contexto": "מִנְ[ ]לֶ֑ךָ", "opcoes": ["עָ֜", "עָ", "עָ֑"]}, {"id": "7983ad7486", "linha": "20", "contexto": "מִנְעָ֑לֶ֑[ ]ךָ", "opcoes": ["י", "∅"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
 $('url').href=D.url;
 const aviso=t=>$('aviso').textContent=t,ch=()=>'aleppo:'+D.coluna+':'+nome;
 const guarda=()=>{try{localStorage.setItem(ch(),JSON.stringify(dec))}catch(e){}};
 $('arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;const i=new Image();
- i.onload=()=>{img=i;if(i.naturalWidth!==D.largura)aviso('Atenção: a largura é '+i.naturalWidth+', e o projeto usa '+D.largura+' pixels. Baixe o arquivo original.')};
+ i.onload=()=>{img=i;if(Math.abs(i.naturalWidth-D.largura)>2)aviso('Atenção: a largura é '+i.naturalWidth+', e o projeto usa '+D.largura+' pixels. Baixe o arquivo original.')};
  i.onerror=()=>aviso('Não consegui abrir este arquivo como imagem.');i.src=URL.createObjectURL(f);
  try{const [alg,h]=D.hash.split(':'),b=await crypto.subtle.digest(alg==='sha1'?'SHA-1':'SHA-256',await f.arrayBuffer());
  const x=[...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('');aviso(alg==='pdf'?'Imagem aberta.':x===h?'Imagem conferida: é a mesma do projeto.':'Atenção: esta não é a mesma imagem registrada no projeto.')}catch(e){}};

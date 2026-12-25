@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p40-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.24">
+<verse osisID="Josh.24.7"><milestone type="line" n="1"/>ויצעקו אל יהוה וישם מאפל <milestone type="line" n="2"/>ביניכם ובין המצרים ויבא <milestone type="line" n="3"/>עליו את הים ויכסהו ותראינה <milestone type="line" n="4"/>עיניכם את אשר עשיתי <milestone type="line" n="5"/>במצרים ותשבו במדבר <milestone type="line" n="6"/>ימים רבים</verse>
+<verse osisID="Josh.24.8"><seg type="x-ketiv">ואבאה</seg><note type="variant" subType="x-incerta"><catchWord>ואבאה</catchWord><rdg type="x-qere-sem-nota"/></note> אתכם <milestone type="line" n="7"/>אל ארץ האמרי היושב <milestone type="line" n="8"/>בעבר הירדן וילחמו אתכם <milestone type="line" n="9"/>ואתן אותם בידכם ותירשו <milestone type="line" n="10"/>את ארצם ואשמידם מפניכם</verse>
+<verse osisID="Josh.24.9"><milestone type="line" n="11"/>ויקם בלק בן צפור מלך <milestone type="line" n="12"/>מואב וילחם בישראל <milestone type="line" n="13"/>וישלח ויקרא לבלעם <milestone type="line" n="14"/>בן בעור לקלל אתכם</verse>
+<verse osisID="Josh.24.10"><milestone type="line" n="15"/>ולא אביתי לשמע לבלעם <milestone type="line" n="16"/>ויברך ברוך אתכם ואצל <milestone type="line" n="17"/>אתכם מידו</verse>
+<verse osisID="Josh.24.11">ותעברו את <milestone type="line" n="18"/>הירדן ותבאו אל יריחו <milestone type="line" n="19"/>וילחמו בכם בעלי יריחו <milestone type="line" n="20"/>האמרי והפרזי והכנעני <milestone type="line" n="21"/>והחתי והגרגשי החוי <milestone type="line" n="22"/>והיבוסי ואתן אותם בידכם</verse>
+<verse osisID="Josh.24.12"><milestone type="line" n="23"/>ואשלח לפניכם את הצרעה <milestone type="line" n="24"/>ותגרש אותם מפניכם שני <milestone type="line" n="25"/>מלכי האמרי לא בחרבך <milestone type="line" n="26"/>ולא בקשתך</verse>
+<verse osisID="Josh.24.13">ואתן לכם <milestone type="line" n="27"/>ארץ אשר לא יגעת בה <milestone type="line" n="28"/>וערים אשר <seg type="x-duvidosa">לא</seg> בניתם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

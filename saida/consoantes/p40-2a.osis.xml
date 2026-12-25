@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p40-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.24">
+<verse osisID="Josh.24.13"><milestone type="line" n="1"/>ותשבו בהם כרמים וזיתים <milestone type="line" n="2"/>אשר לא נטעתם אתם <milestone type="line" n="3"/>אכלים</verse>
+<verse osisID="Josh.24.14">ועתה <seg type="x-duvidosa">יראו</seg> את <milestone type="line" n="4"/>יהוה ועבדו אתו בתמים <milestone type="line" n="5"/>ובאמת והסירו את אלהים <milestone type="line" n="6"/>אשר עבדו אבותיכם בעבר <milestone type="line" n="7"/>הנהר ובמצרים ועבדו את <milestone type="line" n="8"/>יהוה</verse>
+<verse osisID="Josh.24.15">ואם רע בעיניכם <milestone type="line" n="9"/>לעבד את יהוה בחרו לכם <milestone type="line" n="10"/>היום את מי תעבדון אם <milestone type="line" n="11"/>את אלהים אשר עבדו <milestone type="line" n="12"/>אבותיכם אשר <seg type="x-ketiv"><seg type="x-duvidosa">בעבר</seg></seg><note type="variant" subType="x-incerta"><catchWord>בעבר</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="13"/>הנהר ואם את אלהי <milestone type="line" n="14"/>האמרי אשר אתם ישבים <milestone type="line" n="15"/>בארצם ואנכי וביתי נעבד <milestone type="line" n="16"/>את יהוה</verse>
+<verse osisID="Josh.24.16"><milestone type="line" n="17"/>ויען העם ויאמר חלילה <milestone type="line" n="18"/>לנו מעזב את יהוה לעבד <milestone type="line" n="19"/>אלהים אחרים</verse>
+<verse osisID="Josh.24.17">כי יהוה <milestone type="line" n="20"/>אלהינו הוא המעלה אתנו <milestone type="line" n="21"/>ואת אבותינו מארץ <milestone type="line" n="22"/>מצרים מבית עבדים ואשר <milestone type="line" n="23"/>עשה לעינינו את האתות <milestone type="line" n="24"/>הגדלות האלה וישמרנו <milestone type="line" n="25"/>בכל הדרך אשר הלכנו בה <milestone type="line" n="26"/>ובכל העמים אשר עברנו <milestone type="line" n="27"/>בקרבם</verse>
+<verse osisID="Josh.24.18">ויגרש יהוה את <milestone type="line" n="28"/>כל העמים ואת האמרי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

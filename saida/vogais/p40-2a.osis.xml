@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p40-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.24">
+<verse osisID="Josh.24.13"><milestone type="line" n="1"/>וַתֵּשְׁבוּ בָּהֶם כְּרָמִים וְזֵיתִים <milestone type="line" n="2"/>אֲשֶׁר לֹא נְטַעְתֶּם אַתֶּם <milestone type="line" n="3"/>אֹכְלִים</verse>
+<verse osisID="Josh.24.14">וְעַתָּה <seg type="x-duvidosa">יְראוּ</seg> אֶת <milestone type="line" n="4"/>יְהוָה וְעִבְדוּ אֹתוֹ בְּתָמִים <milestone type="line" n="5"/>וּבֶאֱמֶת וְהָסִירוּ אֶת אֱלֹהִים <milestone type="line" n="6"/>אֲשֶׁר עָבְדוּ אֲבוֹתֵיכֶם בְּעֵבֶר <milestone type="line" n="7"/>הַנָּהָר וּבְמִצְרַיִם וְעִבְדוּ אֶת <milestone type="line" n="8"/>יְהוָה</verse>
+<verse osisID="Josh.24.15">וְאִם רַע בְּעֵינֵיכֶם <milestone type="line" n="9"/>לַעֲבֹד אֶת יְהוָה בַּחֲרוּ לָכֶם <milestone type="line" n="10"/>הַיּוֹם אֶת מִי תַעֲבֹדוּן אִם <milestone type="line" n="11"/>אֶת אֱלֹהִים אֲשֶׁר עָבְדוּ <milestone type="line" n="12"/>אֲבוֹתֵיכֶם אֲשֶׁר <seg type="x-ketiv"><seg type="x-duvidosa">בֵעֵבֶר</seg></seg><note type="variant" subType="x-incerta"><catchWord>בעבר</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="13"/>הַנָּהָר וְאִם אֶת אֱלֹהֵי <milestone type="line" n="14"/>הָאֱמֹרִי אֲשֶׁר אַתֶּם יֹשְׁבִים <milestone type="line" n="15"/>בְּאַרְצָם וְאָנֹכִי וּבֵיתִי נַעֲבֹד <milestone type="line" n="16"/>אֶת יְהוָה</verse>
+<verse osisID="Josh.24.16"><milestone type="line" n="17"/>וַיַּעַן הָעָם וַיֹּאמֶר חָלִילָה <milestone type="line" n="18"/>לָּנוּ מֵעֲזֹב אֶת יְהוָה לַעֲבֹד <milestone type="line" n="19"/>אֱלֹהִים אֲחֵרִים</verse>
+<verse osisID="Josh.24.17">כִּי יְהוָה <milestone type="line" n="20"/>אֱלֹהֵינוּ הוּא הַמַּעֲלֶה אֹתָנוּ <milestone type="line" n="21"/>וְאֶת אֲבוֹתֵינוּ מֵאֶרֶץ <milestone type="line" n="22"/>מִצְרַיִם מִבֵּית עֲבָדִים וַאֲשֶׁר <milestone type="line" n="23"/>עָשָׂה לְעֵינֵינוּ אֶת הָאֹתוֹת <milestone type="line" n="24"/>הַגְּדֹלוֹת הָאֵלֶּה וַיִּשְׁמְרֵנוּ <milestone type="line" n="25"/>בְּכָל הַדֶּרֶךְ אֲשֶׁר הָלַכְנוּ בָהּ <milestone type="line" n="26"/>וּבְכֹל הָעַמִּים אֲשֶׁר עָבַרְנוּ <milestone type="line" n="27"/>בְּקִרְבָּם</verse>
+<verse osisID="Josh.24.18">וַיְגָרֶשׁ יְהוָה אֶת <milestone type="line" n="28"/>כָּל הָעַמִּים וְאֶת הָאֱמֹרִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

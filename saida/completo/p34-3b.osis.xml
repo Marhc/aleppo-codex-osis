@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p34-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.21">
+<verse osisID="Josh.21.1"><milestone type="line" n="26"/><seg type="x-duvidosa">וַֽיִּגְּשׁ֗וּ</seg> רָאשֵׁי֙ אֲב֣וֹת הַלְוִיִּ֔ם <milestone type="line" n="27"/>אֶל־אֶלְעָזָר֙ הַכֹּהֵ֔ן וְאֶל־</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

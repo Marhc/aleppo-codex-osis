@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p34-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.49"><milestone type="line" n="1"/>בן נון בתוכם</verse>
+<verse osisID="Josh.19.50">על פי יהוה <milestone type="line" n="2"/><seg type="x-duvidosa">נתנו</seg> לו את העיר אשר <milestone type="line" n="3"/>שאל את תמנת סרח בהר <milestone type="line" n="4"/>אפרים ויבנה את העיר <milestone type="line" n="5"/>וישב בה</verse>
+<verse osisID="Josh.19.51">אלה הנחלת <milestone type="line" n="6"/>אשר נחלו אלעזר הכהן <milestone type="line" n="7"/><seg type="x-duvidosa">ויהושע</seg> בן <seg type="x-duvidosa">נון</seg> וראשי <milestone type="line" n="8"/>האבות למטות בני ישראל <milestone type="line" n="9"/>בגורל בשלה לפני יהוה <milestone type="line" n="10"/>פתח אהל מועד ויכלו <milestone type="line" n="11"/>מחלק את הארץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p34-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.36"><milestone type="line" n="1"/>וְחָצוֹר</verse>
+<verse osisID="Josh.19.37">וְקֶדֶשׁ וְאֶדְרֶעִי וְעֵין <milestone type="line" n="2"/>חָצוֹר</verse>
+<verse osisID="Josh.19.38">וְיִרְאוֹן וּמִגְדַּל אֵל <milestone type="line" n="3"/>חֳרֵם וּבֵית עֲנָת וּבֵית שָׁמֶשׁ <milestone type="line" n="4"/>עָרִים תְּשַׁע עֶשְׂרֵה וְחַצְרֵיהֶן</verse>
+<verse osisID="Josh.19.39"><milestone type="line" n="5"/>זֹאת נַחֲלַת מַטֵּה בְנֵי נַפְתָּלִי <milestone type="line" n="6"/>לְמִשְׁפְּחֹתָם הֶעָרִים <milestone type="line" n="7"/>וְחַצְרֵיהֶן</verse>
+<verse osisID="Josh.19.40"><milestone type="line" n="8"/>לְמַטֵּה בְנֵי דָן לְמִשְׁפְּחֹתָם <milestone type="line" n="9"/>יָצָא הַגּוֹרָל הַשְּׁבִיעִי</verse>
+<verse osisID="Josh.19.41"><milestone type="line" n="10"/>וַיְהִי גְּבוּל נַחֲלָתָם צָרְעָה <milestone type="line" n="11"/>וְאֶשְׁתָּאוֹל וְעִיר שָׁמֶשׁ</verse>
+<verse osisID="Josh.19.42"><milestone type="line" n="12"/>וְשַׁעֲלַבִּין וְאַיָּלוֹן וְיִתְלָה</verse>
+<verse osisID="Josh.19.43"><milestone type="line" n="13"/>וְאֵילוֹן וְתִמְנָתָה וְעֶקְרוֹן</verse>
+<verse osisID="Josh.19.44"><milestone type="line" n="14"/>וְאֶלְתְּקֵה וְגִבְּתוֹן וּבַעֲלָת</verse>
+<verse osisID="Josh.19.45"><milestone type="line" n="15"/>וִיהֻד וּבְנֵי בְרַק וְגַת רִמּוֹן</verse>
+<verse osisID="Josh.19.46"><milestone type="line" n="16"/>וּמֵי הַיַּרְקוֹן וְהָרַקּוֹן עִם <milestone type="line" n="17"/>הַגְּבוּל מוּל יָפוֹ</verse>
+<verse osisID="Josh.19.47">וַיֵּצֵא גְבוּל <milestone type="line" n="18"/>בְּנֵי דָן מֵהֶם וַיַּעֲלוּ <seg type="x-duvidosa">בְנֵי</seg> <seg type="x-duvidosa">דָן</seg> <milestone type="line" n="19"/>וַיִּלָּחֲמוּ עִם לֶשֶׁם וַיִּלְכְּדוּ <milestone type="line" n="20"/>אוֹתָהּ וַיַּכּוּ אוֹתָהּ לְפִי חֶרֶב <milestone type="line" n="21"/>וַיִּרְשׁוּ אוֹתָהּ וַיֵּשְׁבוּ בָהּ <milestone type="line" n="22"/>וַיִּקְרְאוּ לְלֶשֶׁם דָּן כְּשֵׁם <milestone type="line" n="23"/>דָּן אֲבִיהֶם</verse>
+<verse osisID="Josh.19.48">זֹאת נַחֲלַת <milestone type="line" n="24"/>מַטֵּה בְנֵי דָן לְמִשְׁפְּחֹתָם <milestone type="line" n="25"/>הֶעָרִים הָאֵלֶּה וְחַצְרֵיהֶן</verse>
+<verse osisID="Josh.19.49"><milestone type="line" n="26"/>וַיְכַלּוּ לִנְחֹל אֶת <milestone type="line" n="27"/>הָאָרֶץ לִגְבוּלֹתֶיהָ וַיִּתְּנוּ <milestone type="line" n="28"/>בְנֵי יִשְׂרָאֵל נַחֲלָה <seg type="x-duvidosa">לִיהוֹשֻׁעַ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
