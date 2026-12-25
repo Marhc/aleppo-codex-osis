@@ -76,7 +76,11 @@ Lê o códice inteiro sem esperar por ninguém. O texto sai no nível `automatic
 4. **Texto.** Vale a opção de maior certeza. Abaixo de 0,9, a palavra sai marcada como incerta.
 5. **Revisão, quando houver.** `revisao/prioridades.csv` lista esses pontos: primeiro os de menor apoio dos examinadores, depois os de menor certeza dos leitores.
 
-**O que ele faz mal.** Nos lugares em que Alepo difere de Leningrado, acerta bem menos do que no resto: em Sofonias, os leitores sozinhos recuperaram 26 de 70 dessas leituras, contando os dois modelos. Quando erra, tende à forma do controle. A certeza foi calibrada num livro só. Livros poéticos ficam de fora, e da margem nada se lê. Os cânticos dentro da prosa (Dt 32, Jz 5, 2 Sm 22), escritos em duas partes por linha, saem com trechos fora de lugar: esses pontos ficam com certeza 0.
+6. **Colunas falsas.** O programa que acha as linhas às vezes toma por texto a Massorá, uma nota de fim de livro ou uma página em duas metades. Depois da leitura, `leitor/registrar.py --falsas` compara a coluna com os versículos em que ela foi registrada e retira a que tem acerto abaixo de 0,7, com aviso em `paginas.csv`. O trecho fica como não lido.
+7. **Livro pronto para revisão.** `python3 aleppo.py prontos` lista os livros com todas as páginas lidas, sem notas por refazer e com os pontos menos certos já examinados: um examinador, pago ou gratuito, nos que têm certeza abaixo de 0,47, e dois nos abaixo de 0,40. A automação **avisar** abre uma issue para cada um.
+8. **Publicação sem revisão.** Um livro lido por inteiro pode sair em Releases como `automático`, com as palavras incertas marcadas. `leitor/medidas.py LIVRO` o compara antes com o near-Aleppo e com Leningrado e grava o resultado em `medidas.csv`.
+
+**O que ele faz mal.** Nos lugares em que Alepo difere de Leningrado, acerta bem menos do que no resto: em Sofonias, os leitores sozinhos recuperaram 26 de 70 dessas leituras, contando os dois modelos. Quando erra, tende à forma do controle. A certeza foi calibrada num livro só. Livros poéticos ficam de fora, e da margem nada se lê. Os cânticos dentro da prosa (Dt 32, Jz 5, 2 Sm 22), escritos em duas partes por linha, e outras páginas em duas metades (Js 12) saem fora de ordem e são retirados.
 
 ## Triagem: cada arranjo prova a sua
 

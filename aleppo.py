@@ -15,7 +15,9 @@ Uso: python3 aleppo.py <comando> [argumentos]
                       ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
-  notas LIVRO         notas da publicação de um livro de livros.csv, em português e inglês
+  prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
+  livro LIVRO         refaz só os textos de um livro
+  notas LIVRO         notas da publicação de um livro, em português e inglês
   situacao LIVRO      nível do livro, nas duas línguas
   formas TEXTO        refaz a lista de palavras de um texto de controle, usada na triagem
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
@@ -980,8 +982,8 @@ def _resolver(col, ev=None):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
-    if arranjo(col).get('certeza') and visto and not div + divq:
-        nivel = 2
+    if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
+        nivel = 2 if visto else 1
     return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
 
 
@@ -1109,6 +1111,71 @@ def livros_sozinhos():
             for l, ns in por.items() if l not in tem]
 
 
+PRONTO = (0.47, 0.4)       # abaixo do primeiro corte, o ponto pede um examinador; abaixo do segundo, dois. Pago ou gratuito, tanto faz
+
+
+def faltam(livro, cs):
+    """(versículos achados, os que faltam, como '22:51-22:54, 23:1') num livro lido por programa."""
+    vs, g = _versos(livro['livro'], arranjo(cs[0])['controle']), []
+    vistos = {v for c in cs for v in vs[vs.index(c['inicio']):vs.index(c['fim']) + 1]}
+    for i, v in enumerate(vs):
+        if v not in vistos:
+            g = g[:-1] + [[g[-1][0], i]] if g and g[-1][1] == i - 1 else g + [[i, i]]
+    curto = lambda i: vs[i].split('.', 1)[1].replace('.', ':')
+    return len(vistos), ', '.join(curto(a) + ('' if a == b else '-' + curto(b)) for a, b in g)
+
+
+def por_ler(livro, cs, pg):
+    """Falta algum versículo numa página que existe, mas de que o programa retirou ou não achou um trecho (aviso em paginas.csv)?
+    Sem aviso, a falta é de folha perdida."""
+    vs = _versos(livro['livro'], arranjo(cs[0])['controle'])
+    ruido = r'p\S+ retirada \([12] linha\(s\)\).*'                       # uma ou duas linhas: Massorá ou borda
+    com = {int(x['pagina']) for x in ler_csv(P('paginas.csv')) if any(not re.fullmatch(ruido, y) for y in x['avisos'].split('; ') if y)}
+    fx = [(vs.index(c['inicio']), vs.index(c['fim']), p) for c, p in zip(cs, pg)]
+    for i in set(range(len(vs))) - {i for a, b, _ in fx for i in range(a, b + 1)}:
+        antes, depois = [p for _, b, p in fx if b < i], [p for a, _, p in fx if a > i]
+        if com & set(range(max(antes) if antes else min(pg) - 1, (min(depois) if depois else max(pg) + 1) + 1)):
+            return True
+    return False
+
+
+def sem_nota(col):
+    """Há ponto que leitor/pesar.py ainda não mediu, e poderia?"""
+    with open(P('pesos', col['coluna'] + '.json'), encoding='utf-8') as f:
+        notas, S = json.load(f), preparar(col)[0]
+    return any(d['id'] not in notas and d['tipo'] != 'lacuna' and len({x['linha'] for x in S[d['_i'][0]:d['_i'][1]]}) < 2 for d in divergencias(col))
+
+
+def faltam_exames(col, div, ex):
+    """Quantos pontos já triados ainda não tiveram os examinadores que PRONTO pede. Certeza 0 é ponto que não se pôde medir: não vai a exame."""
+    cortes = arranjo(col).get('examinadores', {})
+    viu = lambda n, d: d['id'] in ex[n] or d['certeza_leitores'] < cortes.get(n, 0)      # o examinador vê de uma vez a coluna, até o corte dele
+    return sum(sum(viu(n, d) for n in ex) < sum(d['certeza_leitores'] < c for c in PRONTO)
+               for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'])
+
+
+def prontos():
+    """Livros que uma pessoa já pode rever: todas as páginas lidas, os pontos menos certos examinados e nenhuma nota por refazer."""
+    sys.path.insert(0, P('leitor'))
+    import registrar
+    cols, falta = {c['coluna']: c for c in colunas()}, set(map(int, registrar.pendentes()))
+    for livro in livros_sozinhos():
+        cs = [cols[n] for n in livro['colunas'].split()]
+        pg = [int(re.match(r'p(\d+)', c['coluna'])[1]) for c in cs]
+        if falta & set(range(min(pg) - 1, max(pg) + 2)) or por_ler(livro, cs, pg) or any(map(sem_nota, cs)):
+            continue
+        n = 0
+        for c in cs:
+            div = triar(c, divergencias(c), {})
+            if faltam_exames(c, div, exames(c)):
+                break
+            dec = decisoes(c['coluna'])
+            n += sum(d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'] and d['id'] not in dec for d in div)
+        else:
+            vistos, g = faltam(livro, cs)
+            yield {'faltam': g, 'versiculos': vistos, 'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'paginas': f'{min(pg)}-{max(pg)}', 'pontos': n}
+
+
 def montar(livro, ev=None):
     """(letras, versículos, nível, números) de um livro inteiro de livros.csv, ou None se ainda falta leitura. O nível é o da pior coluna."""
     cols = {c['coluna']: c for c in colunas()}
@@ -1190,12 +1257,59 @@ def grupo_texto(S):
     return re.sub(LACUNA + '+', lambda m: f'[{"." * len(m[0])}]', ''.join(LACUNA if s['c'] == LACUNA else grupo(s) for s in S))
 
 
+def notas_sozinho(livro, m):
+    """Texto da publicação de um livro que nenhuma pessoa reviu."""
+    final, _, nivel, q = m
+    if nivel != 'automatico':
+        raise SystemExit(f'{livro["livro"]}: nível {nivel}; não se publica por aqui')
+    cols, L = {c['coluna']: c for c in colunas()}, livro['livro']
+    cs = [cols[n] for n in livro['colunas'].split()]
+    _, falta = faltam(livro, cs)
+    ler = falta and por_ler(livro, cs, [int(re.match(r'p(\d+)', c['coluna'])[1]) for c in cs])
+    cortes, inc, mil = sum(bool(s.get('buraco')) for s in final), len(q['duvidas']), lambda n, p: f'{n:,}'.replace(',', p)
+    x = next((x for x in ler_csv(P('medidas.csv')) if x['livro'] == L), None)
+    pc = lambda n: f'{100 - 100 * int(n) / int(x["sinais"]):.2f}%'
+    print(f"""**Situação: automático** (lido e decidido por programas; nenhuma pessoa reviu).
+**Status: automatic** (read and decided by programs; no person has reviewed it).
+
+## Português
+
+{livro['nome']}, {'o que os leitores acharam nas fotografias' if ler else 'em tudo o que resta dele, transcrito das fotografias' if falta else 'inteiro, transcrito das fotografias'} do Códice de Alepo: {mil(q['versiculos'], '.')} versículos, {mil(q['palavras'], '.')} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
+
+- **Pode ter erros.** Serve para consulta e para quem quiser ajudar a rever; não o cite como leitura segura do códice.
+- Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
+- Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}
+""" + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o near-Aleppo e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O near-Aleppo serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
+- O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
+
+## English
+
+{livro['nome_en']}, {'as far as the readers found it in the photographs' if ler else 'all that survives of it, transcribed from photographs' if falta else 'complete, transcribed from photographs'} of the Aleppo Codex: {mil(q['versiculos'], ',')} verses, {mil(q['palavras'], ',')} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
+
+- **It may contain errors.** Use it for consultation, or to help review it; do not cite it as a secure reading of the codex.
+- Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
+- Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}
+""" + (f"- Measure: {pc(x['near'])} agreement with near-Aleppo and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). Near-Aleppo was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
+- The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
+
+## Arquivos / Files
+
+- `{L}.completo.osis.xml`: texto completo / full text
+- `{L}.vogais.osis.xml`: sem acentos / without accents
+- `{L}.consoantes.osis.xml`: só consoantes / consonants only
+- `{L}.txt`: um versículo por linha / one verse per line
+
+Licença / License: CC0 1.0.""")
+
+
 def notas_livro(osisid):
     """Texto da publicação de um livro, nas duas línguas."""
-    livro = next((x for x in livros() if x['livro'] == osisid), None)
+    livro = next((x for x in livros() + livros_sozinhos() if x['livro'] == osisid), None)
     m = livro and montar(livro)
     if not m:
-        raise SystemExit(f'{osisid}: não está em livros.csv, ou falta leitura')
+        raise SystemExit(f'{osisid}: não está em livros.csv nem foi lido por programa, ou falta leitura')
+    if livro.get('sozinho'):
+        return notas_sozinho(livro, m)
     _, _, nivel, q = m
     if nivel == 'rascunho':
         raise SystemExit(f'{osisid} ainda é rascunho; não se publica')
@@ -1534,19 +1648,23 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import examinar
         examinar.main(*r)
+    elif cmd == 'prontos' and not r:
+        for x in prontos():
+            print(json.dumps(x, ensure_ascii=False), flush=True)
+    elif cmd == 'livro' and len(r) == 1:
+        for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
+            gravar(caminho, texto)
     elif cmd == 'notas' and len(r) == 1:
         notas_livro(*r)
     elif cmd == 'situacao' and len(r) == 1:
-        n = montar(next(x for x in livros() if x['livro'] == r[0]))[2]
+        n = montar(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0]))[2]
         print(POR_EXTENSO.get(n, n), SITUACAO[n])
     elif cmd == 'formas' and len(r) == 1:
         gravar_formas(*r)
     elif cmd == 'fila' and r == ['pesos']:
         for c in filter(pronta, colunas()):
             if arranjo(c).get('certeza'):
-                with open(P('pesos', c['coluna'] + '.json'), encoding='utf-8') as f:
-                    notas = json.load(f)
-                if any(d['id'] not in notas and d['tipo'] != 'lacuna' and len({x['linha'] for x in preparar(c)[0][d['_i'][0]:d['_i'][1]]}) < 2 for d in divergencias(c)):
+                if sem_nota(c):
                     print(c['coluna'])
     elif cmd == 'fila' and r[:1] == ['exame'] and len(r) == 2:
         for c in filter(pronta, colunas()):

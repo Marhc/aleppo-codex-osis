@@ -61,6 +61,8 @@ jobs:
       - run: |
           for c in $(grep -o "^p$PAGINA-[^,]*" colunas.csv); do
             python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null
+            python leitor/registrar.py --falsas "$c"             # não é texto bíblico: sai, com aviso em paginas.csv
+            [ -d "leituras/$c" ] || continue
             python aleppo.py ler "$c" B kraken-alepo > /dev/null
             python leitor/pesar.py "$c"
           done

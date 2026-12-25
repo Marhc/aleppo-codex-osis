@@ -1,0 +1,39 @@
+# Abre uma issue quando um livro lido só por programas já pode ir a revisão: todas as páginas dele foram lidas, os pontos com certeza
+# abaixo de 0,47 passaram por um examinador e os abaixo de 0,40 por dois, pagos ou gratuitos, e não há nota por refazer.
+# Cada livro tem uma issue só, aberta ou fechada.
+name: avisar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7 */2 * * *'
+permissions:
+  contents: read
+  issues: write
+concurrency: avisar
+jobs:
+  avisar:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DONO: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          gh issue list --state all --limit 200 --json title --jq '.[].title' > /tmp/titulos
+          python aleppo.py prontos > /tmp/prontos; cat /tmp/prontos
+          while IFS= read -r x; do
+            v() { jq -r ".$1" <<< "$x"; }
+            t="Pronto para revisão / Ready for review: $(v nome) / $(v nome_en)"
+            grep -qxF "$t" /tmp/titulos && continue
+            {
+              echo "**$(v nome)** ($(v livro)), páginas $(v paginas) do PDF: $(v versiculos) versículos lidos e **$(v pontos) pontos** com certeza abaixo de 0,9."
+              [ -z "$(v faltam)" ] || echo "Faltam no códice / Missing from the codex: $(v faltam)."
+              echo; echo "**$(v nome_en)**, PDF pages $(v paginas): $(v versiculos) verses read and **$(v pontos) points** with certainty below 0.9."
+              echo; echo "Lista dos pontos / List of points: [revisao/prioridades.csv](https://github.com/$GH_REPO/blob/main/revisao/prioridades.csv)"
+            } > /tmp/corpo.md
+            gh issue create --title "$t" --body-file /tmp/corpo.md --assignee "$DONO"
+          done < /tmp/prontos

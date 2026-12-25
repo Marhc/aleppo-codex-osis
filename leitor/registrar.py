@@ -4,12 +4,13 @@ e descobre, comparando com o controle, que versículos estão ali.
 
     registrar.py PÁGINA [PÁGINA ...]        número da página no PDF do Commons (ver FOTO)
     registrar.py --pendentes                páginas de fila.txt que ainda não estão em paginas.csv
+    registrar.py --falsas [COLUNA ...]      tira de colunas.csv as já lidas que não são texto bíblico (todas, se não se diz qual)
     registrar.py --leitor COLUNA            que leitor A usar: o que não treinou com o livro da coluna
 
 Onde há linhas em branco, ou onde começa outro livro, a coluna é dividida. Linhas que não batem com o texto da região (Massorá)
 ficam de fora. Só serve para páginas de três colunas. Requer numpy, opencv e kraken.
 """
-import collections, csv, json, os, sys
+import collections, csv, json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -35,6 +36,47 @@ def pendentes():
                 a, _, b = x.partition('-')
                 out += [str(n) for n in range(int(a), int(b or a) + 1) if str(n) not in feitas and str(n) not in out]
     return out
+
+
+def acerto(c):
+    """Fração das letras da leitura A que batem, na ordem, com os versículos em que a coluna foi registrada, menos as quebras: num
+    versículo comprido, letras soltas sempre se acham."""
+    a = ''.join(s['c'] for s in A.leitura(c['coluna'], 'A'))
+    k = ''.join(s['c'] for _, t in A.controle(c['inicio'], c['fim'], None, A.arranjo(c)['controle']) for s in t)
+    b = [i2 - i1 for op, i1, i2, _, _ in A.alinhar(a, k) if op == 'equal']
+    return (sum(b) - max(0, len(b) - 1)) / max(1, len(a))
+
+
+def falsas(nomes=()):
+    """Tira as colunas que não são o texto que se pensou: Massorá, notas de fim de livro, ruído, e linhas em duas metades, como nos
+    cânticos, que saem fora de ordem. Nas 1.340 primeiras colunas, as verdadeiras passaram de 0,74 e as falsas ficaram abaixo de 0,6."""
+    import shutil
+    fora = {}
+    for c in A.colunas():
+        if re.match(r'p\d+-', c['coluna']) and (not nomes or c['coluna'] in nomes) and A.pronta(c) and not A.decisoes(c['coluna']):
+            x = acerto(c)
+            if x < .7:
+                fora[c['coluna']] = f'{c["coluna"]}: retirada ({int(c["linha_fim"]) - int(c["linha_ini"]) + 1} linha(s)), acerto de {x:.0%} com {c["inicio"]}-{c["fim"]}'
+    if not fora:
+        return
+    with open(os.path.join(RAIZ, 'colunas.csv'), encoding='utf-8', newline='') as f:
+        ls = f.read().split('\n')
+    with open(os.path.join(RAIZ, 'colunas.csv'), 'w', encoding='utf-8', newline='') as f:
+        f.write('\n'.join(l for l in ls if l.split(',')[0] not in fora))
+    pg = A.ler_csv(FEITAS)
+    with open(FEITAS, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, ['pagina', 'colunas', 'avisos'], lineterminator='\n')
+        w.writeheader()
+        for x in pg:
+            tira = [n for n in x['colunas'].split() if n in fora]
+            w.writerow(dict(x, colunas=' '.join(n for n in x['colunas'].split() if n not in fora), avisos='; '.join(filter(None, [x['avisos'], *map(fora.get, tira)]))))
+    for n in fora:
+        for q in ('leituras', 'exames', 'decisoes'):
+            shutil.rmtree(os.path.join(RAIZ, q, n), ignore_errors=True)
+        for q in ('pesos/{}.json', 'divergencias/{}.csv', 'revisao/{}.html', 'saida/completo/{}.osis.xml', 'saida/vogais/{}.osis.xml', 'saida/consoantes/{}.osis.xml'):
+            if os.path.exists(os.path.join(RAIZ, q.format(n))):
+                os.remove(os.path.join(RAIZ, q.format(n)))
+        print(fora[n])
 
 
 def leitor_de(coluna):
@@ -201,4 +243,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else main(sys.argv[1:])
+    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else falsas(sys.argv[2:]) if sys.argv[1] == '--falsas' else main(sys.argv[1:])
