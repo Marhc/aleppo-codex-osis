@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p448-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.6">
+<verse osisID="2Chr.6.8"><milestone type="line" n="1"/>לבנות בית לשמי הטיבות <milestone type="line" n="2"/>כי היה עם לבבך</verse>
+<verse osisID="2Chr.6.9">רק <milestone type="line" n="3"/>אתה לא תבנה הבית <milestone type="line" n="4"/>כי בנך <seg type="x-duvidosa">היוצא</seg> מחלציך <milestone type="line" n="5"/><seg type="x-duvidosa">הוא</seg> יבנה הבית לשמי</verse>
+<verse osisID="2Chr.6.10"><milestone type="line" n="6"/>ויקם יהוה את דברו <milestone type="line" n="7"/>אשר דבר ואקום תחת <milestone type="line" n="8"/>דויד אבי ואשב על <milestone type="line" n="9"/>כסא ישראל <seg type="x-duvidosa">כאשר</seg> <milestone type="line" n="10"/>דבר יהוה ואבנה הבית <milestone type="line" n="11"/>לשם יהוה אלהי ישראל</verse>
+<verse osisID="2Chr.6.11"><milestone type="line" n="12"/>ואשים שם את הארון <milestone type="line" n="13"/>אשר שם ברית יהוה <milestone type="line" n="14"/>אשר כרת עם בני ישראל</verse>
+<verse osisID="2Chr.6.12"><milestone type="line" n="15"/>ויעמד לפני מזבח יהוה <milestone type="line" n="16"/>נגד כל קהל ישראל <milestone type="line" n="17"/>ויפרש כפיו</verse>
+<verse osisID="2Chr.6.13"><seg type="x-duvidosa">כי</seg> עשה <milestone type="line" n="18"/>שלמה כיור נחשת ויתנהו <milestone type="line" n="19"/>בתוך העזרה חמש אמות <milestone type="line" n="20"/>ארכו וחמש אמות רחבו <milestone type="line" n="21"/>ואמות שלוש קומתו <milestone type="line" n="22"/>ויעמד עליו ויברך על <milestone type="line" n="23"/>ברכיו נגד כל קהל <milestone type="line" n="24"/>ישראל ויפרש כפיו <milestone type="line" n="25"/><seg type="x-duvidosa">השמימה</seg></verse>
+<verse osisID="2Chr.6.14"><milestone type="line" n="26"/>ויאמר <milestone type="line" n="27"/>יהוה אלהי ישראל אין <milestone type="line" n="28"/>כמוך אלהים בשמים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p445-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.2">
+<verse osisID="2Chr.2.11"><milestone type="line" n="1"/>יִשְׂרָאֵ֔ל אֲשֶׁ֣ר עָשָׂ֔ה אֶת־<milestone type="line" n="2"/>הַשָּׁמַ֖יִם וְאֶת־הָאָ֑רֶץ אֲשֶׁ֣ר <milestone type="line" n="3"/>נָתַן֩ לְדָוִ֨יד הַמֶּ֜לֶךְ בֵּ֣ן חָכָ֗ם <milestone type="line" n="4"/><seg type="x-duvidosa">יוֹדֵ֨עַ֙</seg> שֵׂ֣כֶל וּבִינָ֔ה אֲשֶׁ֤ר <milestone type="line" n="5"/>יִבְנֶה־בַּ֨יִת֙ לַיהוָ֔ה וּבַ֖יִת <milestone type="line" n="6"/>לְמַלְכוּתֽוֹ</verse>
+<verse osisID="2Chr.2.12">וְעַתָּ֗ה שָׁלַ֧חְתִּי <milestone type="line" n="7"/>אִישׁ־חָכָ֛ם יוֹדֵ֥עַ בִּינָ֖ה <milestone type="line" n="8"/>לְחוּרָ֥ם אָבִֽי</verse>
+<verse osisID="2Chr.2.13">בֶּן־אִשָּׁ֞ה מִן־<milestone type="line" n="9"/>בְּנ֣וֹת דָּ֗ן וְאָבִ֣יו אִישׁ־צֹרִ֡י <milestone type="line" n="10"/>יוֹדֵ֡עַ לַעֲשׂ֣וֹת <seg type="x-duvidosa">בַּזָּֽהָב־</seg><milestone type="line" n="11"/>וּ֠בַכֶּסֶף בַּנְּחֹ֨שֶׁת בַּבַּרְזֶ֜ל <milestone type="line" n="12"/>בָּאֲבָנִ֣ים וּבָעֵצִ֗ים בָּאַרְגָּמָ֤ן <milestone type="line" n="13"/>בַּתְּכֵ֨לֶת֙ וּבַבּ֣וּץ וּבַכַּרְמִ֔יל <milestone type="line" n="14"/><seg type="x-duvidosa">וּלְפַתֵּ֨חַ֙</seg> כָּל־פִּתּ֔וּחַ וְלַחְשֹׁ֖ב <milestone type="line" n="15"/>כָּל־מַחֲשָׁ֑בֶת אֲשֶׁ֤ר יִנָּֽתֶן־<milestone type="line" n="16"/>לוֹ֙ עִם־חֲכָמֶ֔יךָ וְֽחַכְמֵ֔י אֲדֹנִ֖י <milestone type="line" n="17"/>דָּוִ֥יד אָבִֽיךָ</verse>
+<verse osisID="2Chr.2.14">וְ֠עַתָּה הַחִטִּ֨ים <milestone type="line" n="18"/>וְהַשְּׂעֹרִ֜ים הַשֶּׁ֤מֶן וְהַיַּ֨יִן֙ <milestone type="line" n="19"/>אֲשֶׁ֣ר אָמַ֣ר אֲדֹנִ֔י יִשְׁלַ֖ח <milestone type="line" n="20"/>לַעֲבָדָֽיו</verse>
+<verse osisID="2Chr.2.15">וַ֠אֲנַחְנוּ נִכְרֹ֨ת <milestone type="line" n="21"/>עֵצִ֤ים מִן־הַלְּבָנוֹן֙ כְּכָל־<milestone type="line" n="22"/>צָרְכֶּ֔ךָ וּנְבִיאֵ֥ם לְךָ֛ רַפְסֹד֖וֹת <milestone type="line" n="23"/>עַל־יָ֣ם יָפ֑וֹ וְאַתָּ֛ה תַּעֲלֶ֥ה <milestone type="line" n="24"/>אֹתָ֖ם יְרוּשָׁלִָֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
