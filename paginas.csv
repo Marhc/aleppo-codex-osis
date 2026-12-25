@@ -59,7 +59,7 @@ pagina,colunas,avisos
 47,,"p47-2a: p47-2a: não achei a linha 4 perto de y=1275; confira a região em colunas.csv; p47-1a: retirada (11 linha(s)), acerto de 33% com Judg.5.10-Judg.5.11; p47-1b: retirada (16 linha(s)), acerto de 14% com Judg.5.12-Judg.5.14; p47-3a: retirada (7 linha(s)), acerto de 19% com Judg.5.14-Judg.5.15; p47-3b: retirada (5 linha(s)), acerto de 41% com Judg.5.15-Judg.5.15; p47-3c: retirada (3 linha(s)), acerto de 18% com Judg.5.16-Judg.5.16; p47-3d: retirada (1 linha(s)), acerto de 22% com Judg.5.16-Judg.5.16; p47-3e: retirada (1 linha(s)), acerto de 15% com Judg.5.16-Judg.5.16; p47-3f: retirada (5 linha(s)), acerto de 8% com Judg.5.16-Judg.5.16"
 44,p44-1a p44-1b p44-2a p44-2b p44-3a,"p44-3b: retirada (1 linha(s)), acerto de 33% com Judg.3.20-Judg.3.20"
 48,,"p48-1a: retirada (5 linha(s)), acerto de 15% com Judg.6.3-Judg.6.4; p48-1b: retirada (3 linha(s)), acerto de 18% com Judg.6.4-Judg.6.4; p48-1c: retirada (4 linha(s)), acerto de 14% com Judg.6.4-Judg.6.4; p48-1d: retirada (12 linha(s)), acerto de 41% com Judg.6.5-Judg.6.8; p48-2a: retirada (1 linha(s)), acerto de 27% com Judg.6.5-Judg.6.5; p48-2b: retirada (1 linha(s)), acerto de 8% com Judg.6.5-Judg.6.5; p48-2c: retirada (3 linha(s)), acerto de 9% com Judg.6.5-Judg.6.6; p48-2d: retirada (1 linha(s)), acerto de 29% com Judg.6.6-Judg.6.6; p48-2e: retirada (1 linha(s)), acerto de 9% com Judg.6.6-Judg.6.6; p48-2f: retirada (1 linha(s)), acerto de 11% com Judg.6.6-Judg.6.6; p48-2g: retirada (6 linha(s)), acerto de 22% com Judg.6.6-Judg.6.8; p48-2h: retirada (5 linha(s)), acerto de 33% com Judg.6.8-Judg.6.8; p48-3a: retirada (1 linha(s)), acerto de 46% com Judg.5.30-Judg.5.30; p48-3b: retirada (1 linha(s)), acerto de 9% com Judg.5.30-Judg.5.30; p48-3c: retirada (8 linha(s)), acerto de 52% com Judg.5.30-Judg.5.31; p48-3d: retirada (6 linha(s)), acerto de 7% com Judg.5.31-Judg.6.1; p48-3e: retirada (5 linha(s)), acerto de 17% com Judg.6.1-Judg.6.2"
-54,p54-1a p54-2a p54-2b p54-2c p54-3a,
+54,p54-1a p54-2a p54-2b p54-2c p54-3a p54-2d,
 58,p58-1a p58-1b p58-2a p58-2b p58-3a,
 63,p63-1a p63-2a p63-3a p63-3b,
 55,p55-1a p55-2a p55-2b p55-3a p55-3b,
@@ -203,7 +203,7 @@ pagina,colunas,avisos
 192,p192-1a p192-2a p192-3a,
 194,p194-1a p194-1b p194-2a p194-3a p194-3b,
 198,p198-1a p198-1b p198-2a p198-3a,
-197,p197-1a p197-1b p197-2a p197-2b p197-3a p197-3b,
+197,p197-1a p197-1b p197-2a p197-2b p197-3a p197-3b p197-1c,
 199,p199-1b p199-1c p199-2a p199-3a,"p199-1a: retirada (1 linha(s)), acerto de 67% com 2Kgs.18.13-2Kgs.18.13"
 201,p201-1a p201-2a p201-3a p201-3b,
 205,p205-1a p205-2a p205-3a,
@@ -299,7 +299,7 @@ pagina,colunas,avisos
 290,p290-1a p290-2a p290-3a,
 292,p292-1a p292-2a p292-3a,
 294,p294-1a p294-1b p294-2a p294-2b p294-3a,
-293,p293-1a p293-2a p293-2b p293-3a,
+293,p293-1a p293-2a p293-2b p293-3a p293-2c,
 295,p295-1a p295-1b p295-2a p295-3a,
 296,p296-1a p296-2a p296-3a,
 298,p298-1a p298-2a p298-3a,
@@ -331,7 +331,7 @@ pagina,colunas,avisos
 322,p322-1a p322-1b p322-2a p322-3a p322-3b,
 326,p326-1a p326-1b p326-2a p326-2b p326-3a p326-3b,
 325,p325-1a p325-2a p325-3a p325-3b,
-324,p324-1a p324-1b p324-2a p324-2c p324-3a,"p324-2b: retirada (1 linha(s)), acerto de 42% com Ezek.1.1-Ezek.1.1"
+324,p324-1a p324-1b p324-2a p324-2c p324-3a p324-1c,"p324-2b: retirada (1 linha(s)), acerto de 42% com Ezek.1.1-Ezek.1.1"
 328,p328-1a p328-2a p328-2b p328-3a,
 327,p327-1a p327-1b p327-1c p327-2a p327-2b p327-3a,
 329,p329-1a p329-2a p329-2b p329-3a p329-3b p329-3c,
