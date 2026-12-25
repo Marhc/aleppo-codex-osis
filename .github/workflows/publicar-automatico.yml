@@ -1,0 +1,39 @@
+# Publica sozinha a primeira edição automática de cada livro lido só por programas, quando ele cumpre o critério de "avisar" e não
+# parece faltar nenhuma linha na leitura. Só a primeira: as edições seguintes, e as revistas por uma pessoa, continuam com o proprietário,
+# em publicar-texto. Só funciona se o proprietário ligar: Settings > Secrets and variables > Actions > Variables,
+# PUBLICAR_AUTOMATICO = sim. Apagar a variável desliga.
+name: publicar-automatico
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 */2 * * *'
+permissions:
+  contents: read
+  actions: write
+concurrency: publicar-automatico
+jobs:
+  publicar:
+    if: vars.PUBLICAR_AUTOMATICO == 'sim'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          gh release list --limit 200 --json tagName --jq '.[].tagName' > /tmp/etiquetas
+          python aleppo.py prontos > /tmp/prontos
+          sha=$(git rev-parse HEAD)
+          while IFS= read -r x; do
+            livro=$(jq -r .livro <<< "$x"); curtos=$(jq -r .curtos <<< "$x")
+            grep -q "^texto-$livro-" /tmp/etiquetas && continue
+            if [ -n "$curtos" ]; then echo "$livro: não publicado, parecem faltar palavras em $curtos"; continue; fi
+            # se esta mesma versão do projeto já foi tentada, espera-se a próxima
+            n=$(gh run list -w publicar-texto.yml --limit 50 --json displayTitle,headSha | jq --arg t "publicar-texto $livro v1" --arg s "$sha" 'map(select(.displayTitle == $t and .headSha == $s)) | length')
+            [ "$n" = 0 ] || { echo "$livro: já tentado nesta versão"; continue; }
+            gh workflow run publicar-texto.yml -f livro="$livro" -f edicao=1; echo "$livro: mandado publicar"
+          done < /tmp/prontos

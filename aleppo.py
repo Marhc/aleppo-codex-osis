@@ -28,7 +28,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
 """
-import csv, datetime, difflib, hashlib, html, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import collections, csv, datetime, difflib, hashlib, html, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
@@ -1196,6 +1196,18 @@ def faltam_exames(col, div, ex):
                for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'])
 
 
+def curtos(livro):
+    """Versículos em que a leitura tem 10 letras ou mais a menos que o controle: quase sempre uma linha que o programa não achou na foto.
+    Ficam fora os que têm lacuna e os vizinhos de folha perdida."""
+    final, donos = montar(livro)[:2]
+    tem = collections.Counter(v for s, v in zip(final, donos) if 'א' <= s['c'] <= 'ת')
+    lac = {v for s, v in zip(final, donos) if s['c'] == LACUNA}
+    texto = lambda e: '' if e.tag == NS + 'note' else (e.text or '') + ''.join(texto(x) + (x.tail or '') for x in e)
+    vs = [(v.get('osisID'), len(re.findall('[א-ת]', texto(v)))) for v in ET.fromstring(livro_controle(livro['livro'], arranjo(next(c for c in colunas() if c['coluna'] == livro['colunas'].split()[0]))['controle'])).iter(NS + 'verse')]
+    borda = lambda i: any(v not in tem for v, _ in vs[max(i - 1, 0):i + 2])
+    return [v.split('.', 1)[1].replace('.', ':') for i, (v, n) in enumerate(vs) if v in tem and n - tem[v] >= 10 and v not in lac and not borda(i)]
+
+
 def prontos():
     """Livros que uma pessoa já pode rever: todas as páginas lidas, os pontos menos certos examinados e nenhuma nota por refazer."""
     sys.path.insert(0, P('leitor'))
@@ -1215,7 +1227,7 @@ def prontos():
             n += sum(d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'] and d['id'] not in dec for d in div)
         else:
             vistos, g = faltam(livro, cs)
-            yield {'faltam': g, 'versiculos': vistos, 'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'paginas': f'{min(pg)}-{max(pg)}', 'pontos': n}
+            yield {'faltam': g, 'curtos': ', '.join(curtos(livro)), 'versiculos': vistos, 'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'paginas': f'{min(pg)}-{max(pg)}', 'pontos': n}
 
 
 def montar(livro, ev=None):

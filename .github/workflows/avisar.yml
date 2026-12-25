@@ -27,13 +27,17 @@ jobs:
           python aleppo.py prontos > /tmp/prontos; cat /tmp/prontos
           while IFS= read -r x; do
             v() { jq -r ".$1" <<< "$x"; }
-            t="Pronto para revisão / Ready for review: $(v nome) / $(v nome_en)"
+            t="Primeira revisão (só o proprietário) / First review (owner only): $(v nome) / $(v nome_en)"
             grep -qxF "$t" /tmp/titulos && continue
             {
-              echo "**$(v nome)** ($(v livro)), páginas $(v paginas) do PDF: $(v versiculos) versículos lidos e **$(v pontos) pontos** com certeza abaixo de 0,9."
+              echo "Aviso ao proprietário do projeto, que faz a primeira revisão. Quem quiser ajudar encontra as revisões abertas a todos nas issues \"Segunda revisão\"."
+              echo; echo "This is for the project owner, who does the first review. If you would like to help, see the issues titled \"Segunda revisão / Second review\"."
+              echo; echo "**$(v nome)** ($(v livro)), páginas $(v paginas) do PDF: $(v versiculos) versículos lidos e **$(v pontos) pontos** com certeza abaixo de 0,9."
               [ -z "$(v faltam)" ] || echo "Faltam no códice / Missing from the codex: $(v faltam)."
+              [ -z "$(v curtos)" ] || echo "Parecem faltar palavras na leitura / Words seem to be missing from the reading: $(v curtos)."
               echo; echo "**$(v nome_en)**, PDF pages $(v paginas): $(v versiculos) verses read and **$(v pontos) points** with certainty below 0.9."
               echo; echo "Lista dos pontos / List of points: [revisao/prioridades.csv](https://github.com/$GH_REPO/blob/main/revisao/prioridades.csv)"
             } > /tmp/corpo.md
-            gh issue create --title "$t" --body-file /tmp/corpo.md --assignee "$DONO"
+            gh issue create --title "$t" --body-file /tmp/corpo.md --assignee "$DONO" > /tmp/url; cat /tmp/url
+            gh issue lock "$(basename "$(cat /tmp/url)")"          # trancada, só o proprietário comenta
           done < /tmp/prontos
