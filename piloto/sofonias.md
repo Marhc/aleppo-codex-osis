@@ -138,6 +138,6 @@ Comparação das 2.963 letras, 2.413 vogais e 714 acentos do livro com fontes qu
 - **Os dois modelos treinados no códice inteiro (etapa 2)** concordam entre si contra o texto em 21 letras. Em 17, o near-Aleppo fica com o texto; as outras quatro estão entre as sete acima.
 - **Repetições cegas do mesmo revisor:** 29 de 30 iguais.
 
-Das sete, a foto parece apoiar o texto em 1:7 (ḥaṭef segol) e 3:3 (pataḥ sem sheva). Em 1:6 `דרשהו`, um remendo na imagem cobre o lugar da vogal: o texto a dá por ausente, mas o certo talvez seja marcá-la como ilegível. As outras pedem um segundo revisor.
+Das sete, a foto parece apoiar o texto em 1:7 (ḥaṭef segol) e 3:3 (pataḥ sem sheva). Em 1:6 `דרשהו`, uma mancha de contorno reto na foto cobre o lugar da vogal. A v1 a dava por ausente; o revisor passou a marcá-la como incerta, para a próxima edição. As outras pedem um segundo revisor.
 
 Limites: um erro que o texto, o near-Aleppo e Leningrado tenham em comum não aparece aqui; a leitura A foi de uma IA que conhecia edições do texto.
