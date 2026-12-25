@@ -4,6 +4,8 @@ e descobre, comparando com o controle, que versículos estão ali.
 
     registrar.py PÁGINA [PÁGINA ...]        número da página no PDF do Commons (ver FOTO)
     registrar.py --pendentes                páginas de fila.txt que ainda não estão em paginas.csv
+    registrar.py --vaos PÁGINA ...          acrescenta às páginas já registradas as linhas que ficaram de fora entre as partes
+    registrar.py --anotar COLUNA ...        põe em paginas.csv as colunas que --vaos acrescentou
     registrar.py --falsas [COLUNA ...]      tira de colunas.csv as já lidas que não são texto bíblico (todas, se não se diz qual)
     registrar.py --leitor COLUNA            que leitor A usar: o que não treinou com o livro da coluna
 
@@ -23,6 +25,7 @@ POETICOS = {'Ps', 'Job', 'Prov'}                             # outro arranjo de 
 # a ordem importa: uma coluna pode ter o fim de um livro e o começo do seguinte
 ORDEM = ('Gen Exod Lev Num Deut Josh Judg 1Sam 2Sam 1Kgs 2Kgs Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal '
          '1Chr 2Chr Ps Job Prov Ruth Song Eccl Lam Esth Dan Ezra Neh').split()
+SOLTA = 'Linha curta, apagada ou de letras emendadas'          # vaos() já conferiu que é do texto
 FILA, FEITAS = os.path.join(RAIZ, 'fila.txt'), os.path.join(RAIZ, 'paginas.csv')
 
 
@@ -53,7 +56,7 @@ def falsas(nomes=()):
     import shutil
     fora = {}
     for c in A.colunas():
-        if re.match(r'p\d+-', c['coluna']) and (not nomes or c['coluna'] in nomes) and A.pronta(c) and not A.decisoes(c['coluna']):
+        if re.match(r'p\d+-', c['coluna']) and not c['nota'].startswith(SOLTA) and (not nomes or c['coluna'] in nomes) and A.pronta(c) and not A.decisoes(c['coluna']):
             x = acerto(c)
             if x < .7:
                 fora[c['coluna']] = f'{c["coluna"]}: retirada ({int(c["linha_fim"]) - int(c["linha_ini"]) + 1} linha(s)), acerto de {x:.0%} com {c["inicio"]}-{c["fim"]}'
@@ -170,6 +173,143 @@ def partes(ls, onde, versos):
     return out, passo
 
 
+def parecida(s, t):
+    """(fração das letras de s que batem com o melhor lugar dela em t, começo, fim)."""
+    if not s or not t:
+        return 0, 0, 0
+    l = encaixar(s, t)
+    certas = sum(j < len(t) and t[j] == c and (not i or l[i - 1] < j) for i, (c, j) in enumerate(zip(s, l)))
+    return certas / len(s), l[0], min(len(t), l[-1] + 1)
+
+
+def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
+    """Partes novas com as linhas da foto que nenhuma parte registrada cobre: as curtas, apagadas ou de letras emendadas, que a divisão da
+    página deixou passar, e as das pontas que não se reconheceram. O controle só diz onde falta texto e se a linha parece ser dali;
+    o que ela diz sai da foto. Nada do que já estava registrado muda."""
+    import ler, treinar as R
+    larg = int(cols[0]['largura']) if cols else 0
+    meio = lambda q, xm: (q['topo'] + q['base']) / 2 + q['g'] * (xm - q['x0'])
+    por, usadas = {}, {}
+    for c in cols:
+        k = int(re.match(r'p\d+-(\d)', c['coluna'])[1])
+        try:
+            por.setdefault(k, []).extend((q['topo'], c) for q in ler.escolher(achadas, {a: str(b) for a, b in c.items()}))
+        except SystemExit as e:
+            print(e)
+            return []
+    faixa = {}
+    for k, qs in por.items():                               # onde, no controle, está cada linha já registrada
+        usadas[k] = {t: c for t, c in qs}
+        ls = [q for q in achadas if q['coluna'] == k and q['topo'] in usadas[k]]
+        lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, ls, R.CIMA, R.BAIXO)]
+        faixa[k] = [(q, o) for q, o in zip(ls, localizar(lidas, texto, indice)) if o]
+    if not all(faixa.values()):
+        return []
+    altura = max(q['base'] for q in achadas)
+    out = []
+    for k in sorted(por):
+        certas = faixa[k]
+        difs = sorted(b[0]['topo'] - a[0]['topo'] for a, b in zip(certas, certas[1:]))
+        passo = difs[len(difs) // 2] if difs else 125
+        soltas = [q for q in achadas if q['coluna'] == k and q['topo'] not in usadas[k] and .08 * altura < q['topo'] < .89 * altura]
+        grupos = []
+        for q in soltas:
+            if grupos and q['topo'] - grupos[-1][-1]['topo'] < 1.4 * passo and not any(grupos[-1][-1]['topo'] < t < q['topo'] for t in usadas[k]):
+                grupos[-1].append(q)
+            else:
+                grupos.append([q])
+        for g in grupos:
+            antes = [x for x in certas if x[0]['topo'] < g[0]['topo']] or faixa.get(k - 1, [])
+            depois = [x for x in certas if x[0]['topo'] > g[-1]['topo']] or faixa.get(k + 1, [])
+            a = antes[-1][1][1] if antes else None
+            b = depois[0][1][0] if depois else None
+            if a is None and b is None:
+                continue
+            dentro = a is not None and b is not None and -5 < b - a < 1200
+            b = max(a, b) if dentro else b
+            livre = 45 * len(g) + 30
+            i, j = (a, b) if dentro else (max(0, b - livre), b) if a is None or b is not None and abs(certas[0][0]['topo'] - g[-1]['topo']) < 1.5 * passo else (a, a + livre)
+            lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, g, R.CIMA, R.BAIXO)]
+            # um vão menor que a linha: as vizinhas tomaram letras dela ao se alinharem, e o lugar se procura mais ao largo
+            sobra = max(0, sum(map(len, lidas)) - (j - i)) if dentro else 0
+            de = max(0, i - 3 - sobra)
+            janela = texto[de:j + 3 + sobra]
+            boas = [(q, t, parecida(t, janela)) for q, t in zip(g, lidas)]
+            print(f'  vão p{n}-{k} topo={g[0]["topo"]}', 'faltam', j - i if dentro else '?', [(t, round(s[0], 2)) for _, t, s in boas], 'texto', texto[i:j][:60], flush=True)
+            # quanto menos se sabe do lugar, mais a leitura tem de se parecer com o texto dali
+            boas = [x for x in boas if len(x[1]) >= 8 and x[2][0] >= .6 or len(x[1]) >= 4 and x[2][0] >= .9
+                    or dentro and j - i >= 2 and sobra <= 3 and len(x[1]) >= 2 and x[2][0] >= .5]
+            if not boas or dentro and sum(len(x[1]) for x in boas) < .5 * (j - i):
+                continue
+            ini0, fim0 = de + boas[0][2][1], de + boas[-1][2][2]
+            if dentro and not sobra:                                      # o trecho que falta é o do vão
+                ini0, fim0 = (a if ini0 - a < 6 else ini0), (b if b - fim0 < 6 else fim0)
+            if fim0 - ini0 < 2:
+                continue
+            ini, fim, pi, pf = versiculos(ini0, fim0, versos, len(texto))
+            if ini.split('.')[0] != fim.split('.')[0]:
+                continue
+            q0, q1, ref = boas[0][0], boas[-1][0], usadas[k][certas[0][0]['topo']]
+            x, l = int(ref['x']), int(ref['l'])
+            desvio, folga = q0['g'] * (x + l / 2 - q0['x0']), (passo - q0['base'] + q0['topo']) / 2
+            daqui = [c for c in cols + out if c['coluna'].startswith(f'p{n}-{k}')]
+            letra = chr(max(ord(c['coluna'][-1]) for c in daqui) + 1)
+            p = max(int(c['linha_fim']) for c in daqui) + 1
+            col = dict.fromkeys(campos, '')
+            col.update(ref, coluna=f'p{n}-{k}{letra}', y=max(0, round(q0['topo'] - folga + desvio)), a=round(q1['base'] - q0['topo'] + 2 * folga),
+                       linha_ini=p, linha_fim=p + len(boas) - 1, inicio=ini, fim=fim, parcial_inicio=pi, parcial_fim=pf,
+                       nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.')
+            try:
+                if letra > 'z' or [q['topo'] for q in ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})] != [q['topo'] for q, _, _ in boas]:
+                    continue
+            except SystemExit as e:
+                print(e)
+                continue
+            out.append(col)
+            print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(boas), flush=True)
+    return out
+
+
+def anotar(nomes):
+    """Põe colunas novas na linha da sua página em paginas.csv."""
+    pg = A.ler_csv(FEITAS)
+    with open(FEITAS, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, ['pagina', 'colunas', 'avisos'], lineterminator='\n')
+        w.writeheader()
+        for x in pg:
+            tem = x['colunas'].split()
+            w.writerow(dict(x, colunas=' '.join(tem + [n for n in nomes if n.split('-')[0] == 'p' + x['pagina'] and n not in tem])))
+
+
+def completar(paginas):
+    """vaos() nas páginas já registradas."""
+    import cv2
+    import codice, pagina as P, testar as T, treinar as R
+    with open(os.path.join(AQUI, MODELO), encoding='utf-8') as f:
+        m = json.load(f)
+    pasta = os.path.join(RAIZ, 'trabalho')
+    os.makedirs(pasta, exist_ok=True)
+    texto, versos = biblia()
+    indice = collections.defaultdict(list)
+    for i in range(len(texto) - K + 1):
+        indice[texto[i:i + K]].append(i)
+    leitor = R.leitor(T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256']))
+    with open(os.path.join(RAIZ, 'colunas.csv'), encoding='utf-8') as f:
+        campos = next(csv.reader(f))
+    for n in paginas:
+        cols = [c for c in A.colunas() if re.match(rf'p{n}-\d\w$', c['coluna']) and c['arranjo'] == ARRANJO]
+        if not cols or {c['inicio'].split('.')[0] for c in cols} & {x['livro'] for x in A.livros()} or any(c['nota'].startswith(SOLTA) for c in cols):
+            continue                                        # livro já revisto por uma pessoa, ou página já completada
+        foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
+        novas = vaos(n, foto, P.segmentar(cv2.imread(foto), True, True), cols, leitor, texto, versos, indice, campos)
+        os.remove(foto)
+        if novas:
+            with open(os.path.join(RAIZ, 'colunas.csv'), 'a', encoding='utf-8', newline='') as f:
+                csv.DictWriter(f, campos, lineterminator='\n').writerows(novas)
+            anotar([c['coluna'] for c in novas])
+        print(f'página {n}: {len(novas)} parte(s) nova(s)', flush=True)
+
+
 def main(paginas):
     import cv2
     import codice, ler, pagina as P, testar as T, treinar as R
@@ -194,12 +334,12 @@ def main(paginas):
         im = cv2.imread(foto)
         alt, larg = im.shape[:2]
         try:
-            achadas = P.segmentar(im, True)
+            achadas = P.segmentar(im, True, True)
         except Exception as e:                              # capa, folha sem texto, página que não tem três colunas
             achadas = []
             avisos.append(f'sem três colunas de texto ({type(e).__name__})')
         for c in (1, 2, 3):
-            ls = [q for q in achadas if q['coluna'] == c]
+            ls = [q for q in achadas if q['coluna'] == c and not q.get('fraca')]
             lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, ls, R.CIMA, R.BAIXO)] if ls else []
             ls, lidas = [q for q, t in zip(ls, lidas) if t], [t for t in lidas if t]
             trechos, passo = partes(ls, localizar(lidas, texto, indice), versos)
@@ -229,6 +369,7 @@ def main(paginas):
                     continue
                 novas.append(col)
                 print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(tr), flush=True)
+        novas += vaos(n, foto, achadas, novas, leitor, texto, versos, indice, campos) if achadas else []
         with open(os.path.join(RAIZ, 'colunas.csv'), 'a', encoding='utf-8', newline='') as f:
             csv.DictWriter(f, campos, lineterminator='\n').writerows(novas)
         existe = os.path.exists(FEITAS)
@@ -243,4 +384,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else falsas(sys.argv[2:]) if sys.argv[1] == '--falsas' else main(sys.argv[1:])
+    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else falsas(sys.argv[2:]) if sys.argv[1] == '--falsas' else completar(sys.argv[2:]) if sys.argv[1] == '--vaos' else anotar(sys.argv[2:]) if sys.argv[1] == '--anotar' else main(sys.argv[1:])

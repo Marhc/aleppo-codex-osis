@@ -44,7 +44,7 @@ def main(nome, pasta, saida, qual='leitor/modelo.json'):
         m = json.load(f)
     modelo = os.environ.get('MODELO') or T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
     foto = executar.baixar_foto(col, pasta)
-    ls = escolher(pagina.segmentar(cv2.imread(foto), True), col)
+    ls = escolher(pagina.segmentar(cv2.imread(foto), True, True), col)
     lugares = []
     lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO, lugares)
     # letras e sinais só; a ordem dos sinais segue a da ferramenta

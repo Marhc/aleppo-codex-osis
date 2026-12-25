@@ -3,8 +3,9 @@ import cv2
 import numpy as np
 
 
-def tinta(im):
-    """Fração de tinta por pixel (0 ou 1), com o fundo compensado."""
+def tinta(im, emendadas=False):
+    """Fração de tinta por pixel (0 ou 1), com o fundo compensado. Com emendadas, devolve também a mesma tinta com as manchas largas,
+    que podem ser linhas de letras que se tocam."""
     c = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
     k = max(31, im.shape[1] // 25 | 1)
     fundo = cv2.morphologyEx(cv2.GaussianBlur(c, (5, 5), 0), cv2.MORPH_CLOSE, np.ones((k, k), np.uint8))
@@ -13,8 +14,15 @@ def tinta(im):
     q, lab, st, _ = cv2.connectedComponentsWithStats(t, connectivity=8)
     grande = (st[:, 2] > im.shape[1] * .12) | (st[:, 3] > im.shape[1] * .12) | (st[:, 4] < 6)     # manchas, bordas e poeira
     grande[0] = True
+    w = im.shape[1]
+    linha = (st[:, 2] < w * .3) & (st[:, 3] > w * .01) & (st[:, 3] < w * .25)
+    linha[0] = False
+    t2 = t.copy() if emendadas else None
     t[grande[lab]] = 0
-    return t
+    if not emendadas:
+        return t
+    t2[(grande & ~linha)[lab]] = 0
+    return t, t2
 
 
 def suave(v, n):
@@ -46,8 +54,9 @@ def colunas(t, w):
     return [(x + k * passo, x + k * passo + larg) for k in (2, 1, 0)]
 
 
-def linhas(t, x0, x1, tudo=False):
-    """(inclinação, [(topo, base)]) das linhas de texto de uma coluna. y = topo + inclinação * (x - x0)."""
+def linhas(t, x0, x1, tudo=False, fracas=None):
+    """(inclinação, [(topo, base)]) das linhas de texto de uma coluna. y = topo + inclinação * (x - x0).
+    Com fracas (a tinta com as linhas emendadas), também as curtas, apagadas ou emendadas que cabem entre as outras, à parte: quem chama decide se são texto."""
     c = t[:, x0:x1].astype(np.float32)
     h, w = c.shape
     ys, xs = np.nonzero(c)
@@ -85,19 +94,30 @@ def linhas(t, x0, x1, tudo=False):
         at.append(y)
     grupos.append(at)
     at = sum(grupos, []) if tudo else max(grupos, key=len) if grupos else []
-    return float(g), [(y - alt // 2, y + alt // 2) for y in at]
+    faixas = lambda v: [(y - alt // 2, y + alt // 2) for y in v]
+    if fracas is None:
+        return float(g), faixas(at)
+    ys, xs = np.nonzero(fracas[:, x0:x1])
+    faixa, leves = suave(np.bincount(np.clip((ys - g * xs).round().astype(int), 0, h - 1), minlength=h) / w, alt), []
+    for y in np.argsort(-faixa):
+        if faixa[y] < lim * .3:
+            break
+        if h * .09 < y < h * .88 and all(abs(y - z) > passo * .62 for z in picos + leves):
+            leves.append(int(y))
+    return float(g), faixas(at), faixas(sorted(leves))
 
 
-def segmentar(im, tudo=False):
+def segmentar(im, tudo=False, fracas=False):
     """[{coluna, linha, x0, x1, topo, base, g}] na ordem de leitura. Com tudo, também o que está longe do bloco principal:
-    a Massorá, mas também o começo de um livro depois de linhas em branco."""
-    t = tinta(im)
+    a Massorá, mas também o começo de um livro depois de linhas em branco. Com fracas, também as linhas de pouca tinta ou de letras emendadas, marcadas com 'fraca'."""
+    t, t2 = tinta(im, True) if fracas else (tinta(im), None)
     h, w = t.shape
     out = []
     for c, (x0, x1) in enumerate(colunas(t, w), 1):
-        g, ls = linhas(t, x0, x1, tudo)
+        g, ls, *leves = linhas(t, x0, x1, tudo, t2)
+        leves = leves[0] if leves else []
         folga = int(w * .016)
         esq = int(w * .03)                              # à esquerda, letras que passam da margem
-        for n, (a, b) in enumerate(ls, 1):
-            out.append({'coluna': c, 'linha': n, 'x0': max(0, x0 - esq), 'x1': min(w - 1, x1 + folga), 'topo': int(a - g * esq), 'base': int(b - g * esq), 'g': round(g, 4)})
+        for n, (a, b) in enumerate(sorted(ls + leves), 1):
+            out.append({**({'fraca': True} if (a, b) in leves else {}), 'coluna': c, 'linha': n, 'x0': max(0, x0 - esq), 'x1': min(w - 1, x1 + folga), 'topo': int(a - g * esq), 'base': int(b - g * esq), 'g': round(g, 4)})
     return out

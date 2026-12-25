@@ -1143,9 +1143,9 @@ NOMES = {'Deut': ('Deuteronômio', 'Deuteronomy'), 'Josh': ('Josué', 'Joshua'),
 def livros_sozinhos():
     """Livros que os leitores leram página a página, na ordem do códice. Podem ter buracos: folhas perdidas ou trechos não lidos."""
     por, tem = {}, {x['livro'] for x in livros()}
-    ordem = lambda n: (lambda m: (int(m[1]), int(m[2]), m[3]))(re.match(r'p(\d+)-(\d)(\w)$', n))
+    ordem = lambda c: (lambda m: (int(m[1]), int(m[2]), int(c['y'])))(re.match(r'p(\d+)-(\d)(\w)$', c['coluna']))
     cols = [c for c in colunas() if re.match(r'p\d+-\d\w$', c['coluna']) and arranjo(c).get('certeza') and pronta(c)]
-    for c in sorted(cols, key=lambda c: ordem(c['coluna'])):
+    for c in sorted(cols, key=ordem):
         por.setdefault(c['inicio'].split('.')[0], []).append(c['coluna'])
     return [{'livro': l, 'nome': NOMES.get(l, (l, l))[0], 'nome_en': NOMES.get(l, (l, l))[1], 'colunas': ' '.join(ns), 'sozinho': '1',
              'nota': 'Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.',

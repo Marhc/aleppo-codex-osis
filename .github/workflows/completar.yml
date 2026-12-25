@@ -1,0 +1,73 @@
+# Procura, nas páginas já registradas, as linhas que a divisão da página deixou passar (curtas, apagadas ou de letras emendadas), e as
+# lê com os dois leitores. Só acrescenta partes novas: nada do que já foi lido, examinado ou revisto muda. As páginas novas não
+# precisam disto: leitores.yml já faz a mesma busca ao registrá-las.
+name: completar
+on:
+  workflow_dispatch:
+    inputs:
+      paginas: {description: 'páginas, separadas por espaço (vazio: todas as já lidas)', default: ''}
+permissions:
+  contents: write
+  actions: write
+concurrency: completar
+jobs:
+  ler:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      PARTE: ${{ matrix.parte }}
+      PAGINAS: ${{ inputs.paginas }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
+      - run: |
+          wc -l < colunas.csv > /tmp/antes
+          { if [ -n "$PAGINAS" ]; then printf '%s\n' $PAGINAS; else tail -n +2 paginas.csv | cut -d, -f1; fi; } | awk -v p="$PARTE" 'NR % 16 == p' | grep -E '^[0-9]+$' > /tmp/lista || true
+          [ -s /tmp/lista ] || exit 0
+          python leitor/registrar.py --vaos $(cat /tmp/lista)
+          mkdir -p /tmp/e/leituras /tmp/e/pesos
+          tail -n +$(($(cat /tmp/antes) + 1)) colunas.csv > /tmp/e/colunas
+          for c in $(cut -d, -f1 /tmp/e/colunas); do
+            python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null && python aleppo.py ler "$c" B kraken-alepo > /dev/null && python leitor/pesar.py "$c" \
+              || { echo "::warning::$c não se leu"; sed -i "/^$c,/d" /tmp/e/colunas; rm -rf "leituras/$c"; continue; }
+            cp -r "leituras/$c" /tmp/e/leituras/; cp "pesos/$c".* /tmp/e/pesos/
+          done
+          [ -s /tmp/e/colunas ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for vez in $(seq 1 20); do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cat /tmp/e/colunas >> colunas.csv; python leitor/registrar.py --anotar $(cut -d, -f1 /tmp/e/colunas)
+            cp -r /tmp/e/leituras/. leituras/; cp -r /tmp/e/pesos/. pesos/
+            git add colunas.csv paginas.csv leituras pesos && git commit -qm "Linhas que faltavam (parte $PARTE)"
+            git push -q && break
+            [ "$vez" = 20 ] && exit 1
+            sleep $((RANDOM % 15 + 2))
+          done
+  saidas:
+    needs: ler
+    if: always()
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh workflow run gerar.yml; gh workflow run examinador.yml
