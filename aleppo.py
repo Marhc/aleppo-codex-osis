@@ -1251,31 +1251,24 @@ def entradas(col):
 
 
 def verificar(so_entradas=False):
+    """Refaz tudo e compara. No arranjo sem revisor os robôs gravam leituras a toda hora, e as saídas podem estar um passo atrás:
+    ali a diferença se avisa, mas não é falha."""
     global _FEITAS
     _FEITAS = {}
-    erros, ev = [], evidencias()
-    for col in filter(pronta, colunas()):
-        e = entradas(col)
-        erros += e
-        if e:
-            continue
-        for caminho, novo in saidas(col, ev):   # roda sempre: acusa decisões inválidas
-            if so_entradas:
-                continue
-            rel = os.path.relpath(caminho, RAIZ)
-            if not os.path.exists(caminho):
-                erros.append(f'falta {rel}; rode "gerar"')
-            else:
-                with open(caminho, encoding='utf-8', newline='') as f:
-                    if f.read() != novo:
-                        erros.append(f'{rel} difere do que os dados geram; rode "gerar"')
-    for caminho, novo in finais(ev) if not erros else ():
-            rel = os.path.relpath(caminho, RAIZ)
-            if not so_entradas and (not os.path.exists(caminho) or sem_mudar(caminho) != novo):
-                erros.append(f'{rel} falta ou difere do que os dados geram; rode "gerar"')
+    try:
+        erros, atras, ev = [], [], evidencias()
+        feitas = [(c, *x) for c in filter(pronta, colunas()) if not (erros.extend(e := entradas(c)) or e) for x in saidas(c, ev)]   # roda sempre: acusa decisões inválidas
+        if not so_entradas and not erros:
+            for col, caminho, novo in feitas + [(None, *x) for x in finais(ev)]:
+                rel = os.path.relpath(caminho, RAIZ)
+                if not os.path.exists(caminho) or sem_mudar(caminho) != novo:
+                    robo = arranjo(col).get('certeza') if col else not any(os.path.basename(caminho).startswith(x['livro'] + '.') for x in livros())
+                    (atras if robo else erros).append(f'{rel} falta ou difere do que os dados geram; rode "gerar"')
+    finally:
+        _FEITAS = None
     if erros:
         raise SystemExit('FALHOU\n  ' + '\n  '.join(erros))
-    print('OK: entradas íntegras' + ('' if so_entradas else '; saídas reproduzidas byte a byte'))
+    print('OK: entradas íntegras' + ('' if so_entradas else '; saídas reproduzidas byte a byte') + (f' ({len(atras)} do arranjo sem revisor ainda por refazer)' if atras else ''))
 
 
 def sem_mudar(caminho):
@@ -1329,6 +1322,7 @@ def gerar(quais):
         print(f'{col["coluna"]}: {r[2]}, {len(r[3])} pendência(s)')
     for caminho, texto in finais(ev):
         gravar(caminho, texto)
+    _FEITAS = None
 
 
 def estado():
