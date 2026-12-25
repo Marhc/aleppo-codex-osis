@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p33-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.7"><milestone type="line" n="1"/>וחצריהן</verse>
+<verse osisID="Josh.19.8">וכל החצרים אשר <milestone type="line" n="2"/>סביבות הערים האלה <milestone type="line" n="3"/>עד בעלת באר ראמת <milestone type="line" n="4"/>נגב זאת נחלת מטה בני <milestone type="line" n="5"/>שמעון למשפחתם</verse>
+<verse osisID="Josh.19.9">מחבל <milestone type="line" n="6"/>בני יהודה נחלת בני <milestone type="line" n="7"/>שמעון כי היה חלק בני <milestone type="line" n="8"/>יהודה רב מהם וינחלו בני <milestone type="line" n="9"/>שמעון בתוך נחלתם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p30-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.15">
+<verse osisID="Josh.15.53"><milestone type="line" n="1"/>תפוח ואפקה</verse>
+<verse osisID="Josh.15.54"><seg type="x-duvidosa">וחמטה</seg> וקרית <milestone type="line" n="2"/>ארבע היא חברון וציער <milestone type="line" n="3"/>ערים תשע וחצריהן</verse>
+<verse osisID="Josh.15.55"><milestone type="line" n="4"/>מעון כרמל וזיף ויוטה</verse>
+<verse osisID="Josh.15.56"><milestone type="line" n="5"/>ויזרעאל ויקדעם וזנוח</verse>
+<verse osisID="Josh.15.57"><milestone type="line" n="6"/>הקין גבעה ותמנה ערים <milestone type="line" n="7"/>עשר וחצריהן</verse>
+<verse osisID="Josh.15.58"><milestone type="line" n="8"/>חלחול בית צור וגדור</verse>
+<verse osisID="Josh.15.59"><milestone type="line" n="9"/>ומערת ובית ענות <seg type="x-duvidosa">ואלתקן</seg> <milestone type="line" n="10"/>ערים שש וחצריהן</verse>
+<verse osisID="Josh.15.60"><milestone type="line" n="11"/>קרית בעל היא קרית יערים <milestone type="line" n="12"/>והרבה ערים שתים וחצריהן</verse>
+<verse osisID="Josh.15.61"><milestone type="line" n="13"/>במדבר בית הערבה <milestone type="line" n="14"/>מדין <seg type="x-duvidosa">וסככה</seg></verse>
+<verse osisID="Josh.15.62">והנבשן ועיר <milestone type="line" n="15"/>המלח ועין גדי ערים שש <milestone type="line" n="16"/>וחצריהן</verse>
+<verse osisID="Josh.15.63">ואת היבוסי <milestone type="line" n="17"/>יושבי ירושלם לא <seg type="x-ketiv">יוכלו</seg><note type="variant" subType="x-incerta"><catchWord>יוכלו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/><seg type="x-duvidosa">בני</seg> יהודה להורישם וישב <milestone type="line" n="19"/>היבוסי את בני יהודה <milestone type="line" n="20"/>בירושלם עד היום הזה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

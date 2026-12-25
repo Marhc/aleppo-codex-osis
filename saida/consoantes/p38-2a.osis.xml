@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p38-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.22">
+<verse osisID="Josh.22.28"><milestone type="line" n="1"/>אלינו ואל דרתינו מחר <milestone type="line" n="2"/>ואמרנו ראו את תבנית <milestone type="line" n="3"/>מזבח יהוה אשר עשו <milestone type="line" n="4"/>אבותינו לא לעולה ולא <milestone type="line" n="5"/>לזבח <seg type="x-duvidosa">כי</seg> עד הוא בינינו <milestone type="line" n="6"/>וביניכם</verse>
+<verse osisID="Josh.22.29">חלילה לנו ממנו <milestone type="line" n="7"/>למרד ביהוה ולשוב <milestone type="line" n="8"/>היום מאחרי יהוה לבנות <milestone type="line" n="9"/>מזבח לעלה למנחה <milestone type="line" n="10"/>ולזבח מלבד מזבח יהוה <milestone type="line" n="11"/>אלהינו אשר לפני משכנו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

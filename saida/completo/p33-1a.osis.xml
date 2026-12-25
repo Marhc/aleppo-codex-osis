@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p33-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.7"><milestone type="line" n="1"/>וְחַצְרֵיהֶֽן</verse>
+<verse osisID="Josh.19.8">וְכָל־הַחֲצֵרִ֗ים אֲשֶׁ֤ר <milestone type="line" n="2"/>סְבִיבוֹת֙ הֶעָרִ֣ים הָאֵ֔לֶּה <milestone type="line" n="3"/>עַד־בַּֽעֲלַת בְּאֵ֖ר רָ֣אמַת <milestone type="line" n="4"/>נֶ֑גֶב זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־<milestone type="line" n="5"/>שִׁמְע֖וֹן לְמִשְׁפְּחֹתָֽם</verse>
+<verse osisID="Josh.19.9">מֵחֶ֨בֶל֙ <milestone type="line" n="6"/>בְּנֵ֣י יְהוּדָ֔ה נַחֲלַ֖ת בְּנֵ֣י <milestone type="line" n="7"/>שִׁמְע֑וֹן כִּֽי־הָיָ֞ה חֵ֤לֶק בְּנֵֽי־<milestone type="line" n="8"/>יְהוּדָה֙ רַ֣ב מֵהֶ֔ם וַיִּנְחֲל֥וּ בְנֵֽי־<milestone type="line" n="9"/>שִׁמְע֖וֹן בְּת֥וֹךְ נַחֲלָתָֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

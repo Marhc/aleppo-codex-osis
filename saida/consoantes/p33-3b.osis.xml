@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p33-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.32"><milestone type="line" n="14"/>לבני נפתלי יצא הגורל <milestone type="line" n="15"/>הששי לבני נפתלי <milestone type="line" n="16"/>למשפחתם</verse>
+<verse osisID="Josh.19.33">ויהי גבולם <milestone type="line" n="17"/>מחלף מאלון בצעננים <milestone type="line" n="18"/>ואדמי הנקב ויבנאל <milestone type="line" n="19"/>עד לקום ויהי תצאתיו <milestone type="line" n="20"/>הירדן</verse>
+<verse osisID="Josh.19.34">ושב הגבול ימה <milestone type="line" n="21"/>אזנות תבור ויצא משם <milestone type="line" n="22"/>חוקקה ופגע בזבלון <milestone type="line" n="23"/>מנגב ובאשר פגע מים <milestone type="line" n="24"/>וביהודה הירדן מזרח <milestone type="line" n="25"/>השמש</verse>
+<verse osisID="Josh.19.35">וערי מבצר <milestone type="line" n="26"/>הצדים צר וחמת רקת <milestone type="line" n="27"/>וכנרת</verse>
+<verse osisID="Josh.19.36">ואדמה והרמה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p33-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.32"><milestone type="line" n="14"/>לִבְנֵ֣י נַפְתָּלִ֔י יָצָ֖א הַגּוֹרָ֣ל <milestone type="line" n="15"/>הַשִּׁשִּׁ֑י לִבְנֵ֥י נַפְתָּלִ֖י <milestone type="line" n="16"/>לְמִשְׁפְּחֹתָֽם</verse>
+<verse osisID="Josh.19.33">וַיְהִ֣י גְבוּלָ֗ם <milestone type="line" n="17"/>מֵחֵ֨לֶף מֵאֵל֜וֹן בְּצַעֲנַנִּ֗ים <milestone type="line" n="18"/>וַאֲדָמִ֥י הַנֶּ֛קֶב וְיַבְנְאֵ֖ל <milestone type="line" n="19"/>עַד־לַקּ֑וּם וַיְהִ֥י תֹצְאֹתָ֖יו <milestone type="line" n="20"/>הַיַּרְדֵּֽן</verse>
+<verse osisID="Josh.19.34">וְשָׁ֨ב הַגְּב֥וּל יָ֨מָּה֙ <milestone type="line" n="21"/>אַזְנ֣וֹת תָּב֔וֹר וְיָצָ֥א מִשָּׁ֖ם <milestone type="line" n="22"/>חוּקֹ֑קָה וּפָגַ֨ע בִּזְבֻל֜וּן <milestone type="line" n="23"/>מִנֶּ֗גֶב וּבְאָשֵׁר֙ פָּגַ֣ע מִיָּ֔ם <milestone type="line" n="24"/>וּבִ֣יהוּדָ֔ה הַיַּרְדֵּ֖ן מִזְרַ֥ח <milestone type="line" n="25"/>הַשָּֽׁמֶשׁ</verse>
+<verse osisID="Josh.19.35">וְעָרֵ֖י מִבְצָ֑ר <milestone type="line" n="26"/>הַצִּדִּ֣ים צֵ֔ר וְחַמַּ֖ת רַקַּ֥ת <milestone type="line" n="27"/>וְכִנָּֽרֶת</verse>
+<verse osisID="Josh.19.36">וַאֲדָמָ֥ה וְהָרָמָ֖ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p41-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.24">
+<verse osisID="Josh.24.26"><milestone type="line" n="1"/>אשר במקדש יהוה</verse>
+<verse osisID="Josh.24.27"><milestone type="line" n="2"/>ויאמר יהושע אל כל העם <milestone type="line" n="3"/>הנה האבן הזאת תהיה בנו <milestone type="line" n="4"/>לעדה כי היא <seg type="x-duvidosa">שמעה</seg> את <milestone type="line" n="5"/>כל אמרי יהוה <seg type="x-duvidosa">אשר</seg> דבר <milestone type="line" n="6"/>עמנו והיתה בכם לעדה פן <milestone type="line" n="7"/>תכחשון באלהיכם</verse>
+<verse osisID="Josh.24.28">וישלח <milestone type="line" n="8"/><seg type="x-duvidosa">יהושע</seg> את העם איש לנחלתו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p26-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.12">
+<verse osisID="Josh.12.16"><milestone type="line" n="20"/><seg type="x-duvidosa">קדה</seg> <seg type="x-duvidosa">אחדמלך</seg> <seg type="x-duvidosa">ביתאלאחד</seg></verse>
+<verse osisID="Josh.12.17"><seg type="x-duvidosa">מל</seg> <seg type="x-duvidosa">ךתפוח</seg> <seg type="x-duvidosa">אחד</seg> <seg type="x-duvidosa">מלךחפ</seg> <seg type="x-duvidosa">ריה<milestone type="line" n="21"/>וה</seg> <seg type="x-duvidosa">אחד</seg></verse>
+<verse osisID="Josh.12.18"><seg type="x-duvidosa">מלך</seg> <seg type="x-duvidosa">אפק</seg> <seg type="x-duvidosa">אחד</seg> <seg type="x-duvidosa">מלרז<milestone type="line" n="22"/>הפ</seg> <seg type="x-duvidosa">לשתיםוכלהגשורימןהשי<milestone type="line" n="23"/>עקרוןאחד</seg></verse>
+<verse osisID="Josh.12.19"><seg type="x-duvidosa">מלךמדוןאחדמלךח</seg> <seg type="x-duvidosa">צור</seg> <seg type="x-duvidosa">אחד</seg></verse>
+<verse osisID="Josh.12.20"><seg type="x-duvidosa">מלך</seg> <seg type="x-duvidosa">שבר<milestone type="line" n="24"/>האשקלתיהגתיוהעקרוניוה<milestone type="line" n="25"/>אשרלצידניםעדאפקהעד<milestone type="line" n="26"/>הלבנון</seg> <seg type="x-duvidosa">מראוןא</seg> <seg type="x-duvidosa">ח</seg> <seg type="x-duvidosa">דמלךאכשףאחד</seg></verse>
+<verse osisID="Josh.12.21"><seg type="x-duvidosa">מ</seg> <seg type="x-duvidosa">לךתענךאחד</seg> <seg type="x-duvidosa">מלךמ</seg> <seg type="x-duvidosa">ג</seg> <seg type="x-duvidosa">דואחד</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

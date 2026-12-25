@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p25-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.11">
+<verse osisID="Josh.11.18"><milestone type="line" n="1"/>עָשָׂה יְהוֹשֻׁעַ אֶת כָּל הַמְּלָכִים <milestone type="line" n="2"/>הָאֵלֶּה מִלְחָמָה</verse>
+<verse osisID="Josh.11.19">לֹא הָיְתָה <milestone type="line" n="3"/>עִיר אֲשֶׁר הִשְׁלִימָה אֶל <milestone type="line" n="4"/>בְּנֵי יִשְׂרָאֵל בִּלְתִּי הַחִוִּי <milestone type="line" n="5"/>יֹשְׁבֵי גִבְעוֹן אֶת הַכֹּל לָקְחוּ <milestone type="line" n="6"/>בַמִּלְחָמָה</verse>
+<verse osisID="Josh.11.20">כִּי מֵאֵת יְהוָה <milestone type="line" n="7"/>הָיְתָה לְחַזֵּק אֶת לִבָּם <milestone type="line" n="8"/>לִקְרַאת הַמִּלְחָמָה אֶת <milestone type="line" n="9"/>יִשְׂרָאֵל לְמַעַן הַחֲרִימָם <milestone type="line" n="10"/>לְבִלְתִּי הֱיוֹת לָהֶם תְּחִנָּה <milestone type="line" n="11"/>כִּי לְמַעַן הַשְׁמִידָם כַּאֲשֶׁר <milestone type="line" n="12"/>צִוָּה יְהוָה אֶת מֹשֶׁה</verse>
+<verse osisID="Josh.11.21"><milestone type="line" n="13"/>וַיָּבֹא יְהוֹשֻׁעַ בָּעֵת <milestone type="line" n="14"/>הַהִיא וַיַּכְרֵת אֶת הָעֲנָקִים <milestone type="line" n="15"/>מִן הָהָר מִן חֶבְרוֹן מִן דְּבִר <milestone type="line" n="16"/>מִן עֲנָב וּמִכֹּל הַר יְהוּדָה <milestone type="line" n="17"/>וּמִכֹּל הַר יִשְׂרָאֵל עִם <milestone type="line" n="18"/>עָרֵיהֶם הֶחֱרִימָם יְהוֹשֻׁעַ</verse>
+<verse osisID="Josh.11.22"><milestone type="line" n="19"/>לֹא נוֹתַר עֲנָקִים בְּאֶרֶץ בְּנֵי <milestone type="line" n="20"/>יִשְׂרָאֵל רַק בְּעַזָּה בְּגַת <milestone type="line" n="21"/>וּבְאַשְׁדּוֹד נִשְׁאָרוּ</verse>
+<verse osisID="Josh.11.23">וַיִּקַּח <milestone type="line" n="22"/>יְהוֹשֻׁעַ אֶת כָּל הָאָרֶץ <milestone type="line" n="23"/>כְּכֹל אֲשֶׁר דִּבֶּר יְהוָה אֶל <milestone type="line" n="24"/>מֹשֶׁה וַיִּתְּנָהּ יְהוֹשֻׁעַ לְנַחֲלָה <milestone type="line" n="25"/>לְיִשְׂרָאֵל כְּמַחְלְקֹתָם <milestone type="line" n="26"/>לְשִׁבְטֵיהֶם וְהָאָרֶץ שָׁקְטָה <milestone type="line" n="27"/>מִמִּלְחָמָה</verse>
+</chapter>
+<chapter osisID="Josh.12">
+<verse osisID="Josh.12.1">וְאֵלֶּה מַלְכֵי <milestone type="line" n="28"/>הָאָרֶץ אֲשֶׁר הִכּוּ בְנֵי יִשְׂרָאֵל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

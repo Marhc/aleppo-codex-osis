@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p49-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.6">
+<verse osisID="Judg.6.11"><milestone type="line" n="1"/>ויבא מלאך יהוה וישב תחת <milestone type="line" n="2"/>האלה אשר בעפרה אשר <milestone type="line" n="3"/>ליואש אבי העזרי וגדעון <milestone type="line" n="4"/>בנו חבט חטים בגת להניס <milestone type="line" n="5"/>מפני מדין</verse>
+<verse osisID="Judg.6.12">וירא אליו <seg type="x-duvidosa">מלאך</seg> <milestone type="line" n="6"/>יהוה ויאמר אליו יהוה עמך <milestone type="line" n="7"/>גבור החיל</verse>
+<verse osisID="Judg.6.13">ויאמר אליו <milestone type="line" n="8"/>גדעון בי אדני ויש יהוה <milestone type="line" n="9"/>עמנו ולמה <seg type="x-duvidosa">מצאתנו</seg> כל <milestone type="line" n="10"/>זאת ואיה כל נפלאתיו <milestone type="line" n="11"/>אשר ספרו לנו אבותינו <milestone type="line" n="12"/>לאמר הלא ממצרים העלנו <milestone type="line" n="13"/>יהוה ועתה נטשנו יהוה <milestone type="line" n="14"/><seg type="x-duvidosa">ויתננו</seg> בכף מדין</verse>
+<verse osisID="Judg.6.14"><seg type="x-duvidosa">ויפן</seg> אליו <milestone type="line" n="15"/>יהוה ויאמר לך בכחך זה <milestone type="line" n="16"/>והושעת את ישראל מכף <milestone type="line" n="17"/>מדין הלא שלחתיך</verse>
+<verse osisID="Judg.6.15">ויאמר <milestone type="line" n="18"/>אליו בי <seg type="x-duvidosa">אדני</seg> במה אושיע <milestone type="line" n="19"/>את ישראל הנה אלפי <milestone type="line" n="20"/>הדל במנשה ואנכי הצעיר <milestone type="line" n="21"/>בבית אבי</verse>
+<verse osisID="Judg.6.16">ויאמר אליו <milestone type="line" n="22"/>יהוה כי אהיה עמך והכית <milestone type="line" n="23"/>את מדין כאיש אחד</verse>
+<verse osisID="Judg.6.17">ויאמר <milestone type="line" n="24"/>אליו אם נא מצאתי חן <milestone type="line" n="25"/>בעיניך ועשית לי אות <milestone type="line" n="26"/>שאתה מדבר עמי</verse>
+<verse osisID="Judg.6.18">אל נא <milestone type="line" n="27"/>תמש מזה עד באי אליך <milestone type="line" n="28"/>והצאתי את מנחתי <seg type="x-duvidosa">והנחתי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

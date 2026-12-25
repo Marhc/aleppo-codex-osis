@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p30-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.17">
+<verse osisID="Josh.17.1"><milestone type="line" n="1"/>כִּי הוּא הָיָה אִישׁ מִלְחָמָה <milestone type="line" n="2"/>וַיְהִי לוֹ הַגִּלְעָד וְהַבָּשָׁן</verse>
+<verse osisID="Josh.17.2"><milestone type="line" n="3"/>וַיְהִי לִבְנֵי מְנַשֶּׁה <seg type="x-duvidosa">הַנּוֹתָרִים</seg> <milestone type="line" n="4"/>לְמִשְׁפְּחֹתָם לִבְנֵי אֲבִיעֶזֶר <milestone type="line" n="5"/>וְלִבְנֵי חֵלֶק וְלִבְנֵי אַשְׂרִיאֵל <milestone type="line" n="6"/>וְלִבְנֵי שֶׁכֶם וְלִבְנֵי חֵפֶר <milestone type="line" n="7"/>וְלִבְנֵי שְׁמִידָע אֵלֶּה בְּנֵי <milestone type="line" n="8"/>מְנַשֶּׁה <seg type="x-duvidosa">בֶן</seg> יוֹסֵף הַזְּכָרִים <milestone type="line" n="9"/>לְמִשְׁפְּחֹתָם</verse>
+<verse osisID="Josh.17.3">וְלִצְלָפְחָד <seg type="x-duvidosa">בֶּן</seg> <milestone type="line" n="10"/>חֵפֶר בֶּן גִּלְעָד בֶּן מָכִיר בֶּן <milestone type="line" n="11"/>מְנַשֶּׁה לֹא הָיוּ לוֹ בָּנִים כִּי <milestone type="line" n="12"/>אִם בָּנוֹת וְאֵלֶּה שְׁמוֹת <milestone type="line" n="13"/>בְּנֹתָיו מַחְלָה וְנֹעָה חָגְלָה <milestone type="line" n="14"/>מִלְכָּה וְתִרְצָה</verse>
+<verse osisID="Josh.17.4">וַתִּקְרַבְנָה <milestone type="line" n="15"/>לִפְנֵי אֶלְעָזָר הַכֹּהֵן וְלִפְנֵי <milestone type="line" n="16"/>יְהוֹשֻׁעַ בִּן נוּן וְלִפְנֵי הַנְּשִׂיאִים <milestone type="line" n="17"/>לֵאמֹר יְהוָה צִוָּה אֶת מֹשֶׁה <milestone type="line" n="18"/>לָתֶת <seg type="x-duvidosa">לָנוּ</seg> נַחֲלָה בְּתוֹךְ אַחֵינוּ <milestone type="line" n="19"/>וַיִּתֵּן לָהֶם אֶל פִּי יְהוָה נַחֲלָה <milestone type="line" n="20"/>בְּתוֹךְ אֲחֵי אֲבִיהֶן</verse>
+<verse osisID="Josh.17.5">וַיִּפְּלוּ <milestone type="line" n="21"/>חַבְלֵי מְנַשֶּׁה עֲשָׂרָה לְבַד <milestone type="line" n="22"/>מֵאֶרֶץ הַגִּלְעָד וְהַבָּשָׁן <milestone type="line" n="23"/>אֲשֶׁר מֵעֵבֶר <seg type="x-duvidosa">לַיַּרְדֵּן</seg></verse>
+<verse osisID="Josh.17.6">כִּי <milestone type="line" n="24"/>בְּנוֹת <seg type="x-duvidosa">מְנַשֶּׁה</seg> נָחֲלוּ נַחֲלָה <milestone type="line" n="25"/>בְּתוֹךְ בָּנָיו וְאֶרֶץ הַגִּלְעָד <milestone type="line" n="26"/><seg type="x-duvidosa">הָיְתָה</seg> <seg type="x-duvidosa">לִבְנֵי</seg> <seg type="x-duvidosa">מְנַשֶּׁה</seg> הַנּוֹתָרִים</verse>
+<verse osisID="Josh.17.7"><milestone type="line" n="27"/>וַיְהִי גְבוּל מְנַשֶּׁה מֵאָשֵׁר <milestone type="line" n="28"/>הַמִּכְמְתָת אֲשֶׁר עַל פְּנֵי שְׁכֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

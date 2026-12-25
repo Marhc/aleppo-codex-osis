@@ -1,0 +1,8 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+63a3f77025,leitura,consoantes,1,[הָהָ֥רהֶחָלָ֖קהָעֹלֶ֣השֵׂעִ֑ירָהוַיִּתְּכְּמַחְלְקֹתָ֥ם],הָהָ֥רהֶחָלָ֖קהָעֹלֶ֣השֵׂעִ֑ירָהוַיִּתְּכְּמַחְלְקֹתָ֥ם,הָהָ֥רֹהֶחָלָ֖קהָעֹלֶ֣השֵׂעִ֑ירָהוַיִּ֥הְּכְּמַחְלְקֹתָ֥ם,,,certeza
+b7d4da5af0,conferir,,2,וּבָ֥[עֲ],עֲ,עֲ,עֲ,,certeza
+5094f9677d,variante?,consoantes,3,[]הָאֱמֹרִ֔י,,,רָבָה֙וּבָ֣אֲשֵׁד֔וֹתוּבַמִּדְבָּ֖רוּבַנֶּ֑גֶבהַֽחִתִּי֙,,certeza
+6abe0f3794,variante?,acentos,3,[הָ]אֱמֹרִ֔י,הָ,הָ,הָֽ,,certeza
+a8eebec208,conferir,,3,הָ[אֱ]מֹרִ֔י,אֱ,אֱ,אֱ,,certeza
+539a07a755,conferir,,3,וְהַ֥כְּנַ[עֲ]נִי֨,עֲ,עֲ,עֲ,,certeza
+e6f6bd73ef,leitura,consoantes,3,וְ[הַ],הַ,ז,הַ,,certeza

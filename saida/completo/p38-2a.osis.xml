@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p38-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.22">
+<verse osisID="Josh.22.28"><milestone type="line" n="1"/>אֵלֵ֛ינוּ וְאֶל־דֹּרֹתֵ֖ינוּ מָחָ֑ר <milestone type="line" n="2"/>וְאָמַ֡רְנוּ רְא֣וּ אֶת־תַּבְנִית֩ <milestone type="line" n="3"/>מִזְבַּ֨ח יְהוָ֜ה אֲשֶׁר־עָשׂ֣וּ <milestone type="line" n="4"/>אֲבוֹתֵ֗ינוּ לֹ֤א לְעוֹלָה֙ וְלֹ֣א <milestone type="line" n="5"/>לְזֶ֔בַח <seg type="x-duvidosa">כִּי־</seg>עֵ֣ד ה֔וּא בֵּינֵ֖ינוּ <milestone type="line" n="6"/>וּבֵינֵיכֶֽם</verse>
+<verse osisID="Josh.22.29">חָלִילָה֩ לָּ֨נוּ מִמֶּ֜נּוּ <milestone type="line" n="7"/>לִמְרֹ֣ד בַּֽיהוָ֗ה וְלָשׁ֤וּב <milestone type="line" n="8"/>הַיּוֹם֙ מֵאַחֲרֵ֣י יְהוָ֔ה לִבְנ֣וֹת <milestone type="line" n="9"/>מִזְבֵּ֔חַ לְעֹלָ֖ה לְמִנְחָ֣ה <milestone type="line" n="10"/>וּלְזָ֑בַח מִלְּבַ֗ד מִזְבַּח֙ יְהוָ֣ה <milestone type="line" n="11"/>אֱלֹהֵ֔ינוּ אֲשֶׁ֖ר לִפְנֵ֥י מִשְׁכָּנֽוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

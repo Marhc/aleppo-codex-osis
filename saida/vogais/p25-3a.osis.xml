@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p25-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.12">
+<verse osisID="Josh.12.1"><milestone type="line" n="1"/>וַיִּרְשׁוּ אֶת אַרְצָם בְּעֵבֶר הַיַּרְדֵּן <milestone type="line" n="2"/>מִזְרְחָה הַשָּׁמֶשׁ מִנַּחַל אַרְנוֹן <milestone type="line" n="3"/>עַד הַר חֶרְמוֹן וְכָל הָעֲרָבָה <milestone type="line" n="4"/>מִזְרָחָה</verse>
+<verse osisID="Josh.12.2">סִיחוֹן מֶלֶךְ הָאֱמֹרִי <milestone type="line" n="5"/>הַיּוֹשֵׁב בְּחֶשְׁבּוֹן מֹשֵׁל <milestone type="line" n="6"/>מֵעֲרוֹעֵר אֲשֶׁר עַל שְׂפַת <milestone type="line" n="7"/>נַחַל אַרְנוֹן וְתוֹךְ הַנַּחַל וַחֲצִי <milestone type="line" n="8"/>הַגִּלְעָד וְעַד יַבֹּק הַנַּחַל <milestone type="line" n="9"/>גְּבוּל בְּנֵי עַמּוֹן</verse>
+<verse osisID="Josh.12.3">וְהָעֲרָבָה <milestone type="line" n="10"/>עַד יָם כִּנְרוֹת מִזְרָחָה וְעַד <milestone type="line" n="11"/>יָם הָעֲרָבָה יָם הַמֶּלַח מִזְרָחָה <milestone type="line" n="12"/>דֶּרֶךְ בֵּית הַיְשִׁמוֹת וּמִתֵּימָן <milestone type="line" n="13"/>תַּחַת אַשְׁדּוֹת הַפִּסְגָּה</verse>
+<verse osisID="Josh.12.4">וּגְבוּל <milestone type="line" n="14"/>עוֹג מֶלֶךְ הַבָּשָׁן מִיֶּתֶר <milestone type="line" n="15"/>הָרְפָאִים הַיּוֹשֵׁב בְּעַשְׁתָּרוֹת <milestone type="line" n="16"/>וּבְאֶדְרֶעִי</verse>
+<verse osisID="Josh.12.5">וּמֹשֵׁל בְּהַר חֶרְמוֹן <milestone type="line" n="17"/>וּבְסַלְכָה וּבְכָל הַבָּשָׁן עַד <milestone type="line" n="18"/>גְּבוּל הַגְּשׁוּרִי וְהַמַּעֲכָתִי <milestone type="line" n="19"/><seg type="x-duvidosa">וַחֲצִי</seg> הַגִּלְעָד גְּבוּל סִיחוֹן <milestone type="line" n="20"/>מֶלֶךְ חֶשְׁבּוֹן</verse>
+<verse osisID="Josh.12.6">מֹשֶׁה עֶבֶד <milestone type="line" n="21"/>יְהוָה וּבְנֵי יִשְׂרָאֵל הִכּוּם <milestone type="line" n="22"/><seg type="x-duvidosa">וַיִּתְּנָהּ</seg> מֹשֶׁה עֶבֶד יְהוָה <milestone type="line" n="23"/>יְרֻשָּׁה <seg type="x-duvidosa">לָרֻאוּבֵנִי</seg> וְלַגָּדִי וְלַחֲצִי <milestone type="line" n="24"/>שֵׁבֶט הַמְנַשֶּׁה</verse>
+<verse osisID="Josh.12.7"><milestone type="line" n="25"/>וְאֵלֶּה מַלְכֵי הָאָרֶץ אֲשֶׁר <milestone type="line" n="26"/>הִכָּה יְהוֹשֻׁעַ וּבְנֵי יִשְׂרָאֵל <milestone type="line" n="27"/>בְּעֵבֶר הַיַּרְדֵּן <seg type="x-duvidosa">יָמָּה</seg> מִבַּעַל <milestone type="line" n="28"/>גָּד בְּבִקְעַת הַלְּבָנוֹן וְעַד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p30-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.16">
+<verse osisID="Josh.16.1"><milestone type="line" n="21"/>וַיֵּצֵ֨א הַגּוֹרָ֜ל לִבְנֵ֤י יוֹסֵף֙ <milestone type="line" n="22"/>מִיַּרְדֵּ֣ן יְרִיח֔וֹ לְמֵ֥י יְרִיח֖וֹ <milestone type="line" n="23"/>מִזְרָ֑חָה הַמִּדְבָּ֗ר עֹלֶ֧ה <milestone type="line" n="24"/>מִירִיח֛וֹ בָּהָ֖ר בֵּֽית־אֵֽל</verse>
+<verse osisID="Josh.16.2">וְיָצָ֥א <milestone type="line" n="25"/>מִבֵּֽית־אֵ֖ל ל֑וּזָה וְעָבַ֛ר אֶל־<milestone type="line" n="26"/>גְּב֥וּל הָאַרְכִּ֖י עֲטָרֽוֹת</verse>
+<verse osisID="Josh.16.3">וְיָֽרַד־<milestone type="line" n="27"/>יָ֜מָּה אֶל־גְּב֣וּל הַיַּפְלֵטִ֗י עַ֣ד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

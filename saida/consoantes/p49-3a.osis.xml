@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p49-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.6">
+<verse osisID="Judg.6.25"><milestone type="line" n="1"/>ויאמר לו יהוה קח את פר <milestone type="line" n="2"/>השור אשר לאביך ופר <milestone type="line" n="3"/>השני שבע שנים והרסת <milestone type="line" n="4"/>את מזבח הבעל אשר <milestone type="line" n="5"/>לאביך ואת האשרה אשר <milestone type="line" n="6"/>עליו תכרת</verse>
+<verse osisID="Judg.6.26">ובנית מזבח <milestone type="line" n="7"/>ליהוה אלהיך על ראש <milestone type="line" n="8"/>המעוז הזה במערכה <milestone type="line" n="9"/>ולקחת את הפר השני <milestone type="line" n="10"/>והעלית עולה בעצי <milestone type="line" n="11"/>האשרה אשר תכרת</verse>
+<verse osisID="Judg.6.27">ויקח <milestone type="line" n="12"/>גדעון עשרה אנשים <milestone type="line" n="13"/>מעבדיו ויעש כאשר דבר <milestone type="line" n="14"/>אליו יהוה ויהי כאשר ירא <milestone type="line" n="15"/>את בית אביו ואת אנשי <milestone type="line" n="16"/>העיר מעשות יומם ויעש <milestone type="line" n="17"/>לילה</verse>
+<verse osisID="Judg.6.28">וישכימו אנשי <milestone type="line" n="18"/>העיר בבקר והנה נתץ <milestone type="line" n="19"/>מזבח הבעל והאשרה <milestone type="line" n="20"/>אשר עליו כרתה ואת <milestone type="line" n="21"/>הפר השני העלה על <milestone type="line" n="22"/>המזבח הבנוי</verse>
+<verse osisID="Judg.6.29">ויאמרו <milestone type="line" n="23"/>איש אל רעהו מי עשה <milestone type="line" n="24"/>הדבר הזה וידרשו ויבקשו <milestone type="line" n="25"/>ויאמרו גדעון בן יואש <milestone type="line" n="26"/>עשה הדבר הזה</verse>
+<verse osisID="Judg.6.30">ויאמרו <milestone type="line" n="27"/>אנשי העיר אל יואש הוצא <milestone type="line" n="28"/>את בנך וימת כי נתץ א</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

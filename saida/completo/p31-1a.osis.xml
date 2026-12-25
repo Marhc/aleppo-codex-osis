@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p31-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.17">
+<verse osisID="Josh.17.7"><milestone type="line" n="1"/>וְהָלַ֤ךְ הַגְּבוּל֙ אֶל־הַיָּמִ֔ין אֶל־<milestone type="line" n="2"/>יֹשְׁבֵ֖י עֵ֥ין תַּפּֽוּחַ</verse>
+<verse osisID="Josh.17.8">לִמְנַשֶּׁ֕ה <milestone type="line" n="3"/>הָיְתָ֖ה אֶ֣רֶץ <seg type="x-duvidosa">תַּפּ֑וּחַ</seg> וְתַפּ֛וּחַ אֶל־<seg type="x-duvidosa">גְּב֥וּל</seg> <milestone type="line" n="4"/>מְנַשֶּׁ֖ה לִבְנֵ֥י אֶפְרָֽיִם</verse>
+<verse osisID="Josh.17.9">וְיָרַ֣ד <milestone type="line" n="5"/>הַגְּבוּל֩ נַ֨חַל קָנָ֜ה נֶ֣גְבָּה לַנַּ֗חַל <milestone type="line" n="6"/>עָרִ֤ים הָאֵ֨לֶּה֙ לְאֶפְרַ֔יִם בְּת֖וֹךְ <milestone type="line" n="7"/>עָרֵ֣י מְנַשֶּׁ֑ה וּגְב֤וּל מְנַשֶּׁה֙ <milestone type="line" n="8"/>מִצְּפ֣וֹן לַנַּ֔חַל וַיְהִ֥י תֹצְאֹתָ֖יו <milestone type="line" n="9"/><seg type="x-duvidosa">הַיָּמָּה</seg></verse>
+<verse osisID="Josh.17.10">נֶ֣גְבָּה לְאֶפְרַ֗יִם וְצָפ֨וֹנָה֙ <milestone type="line" n="10"/>לִמְנַשֶּׁ֔ה וַיְהִ֥י הַיָּ֖ם גְּבוּל֑וֹ <milestone type="line" n="11"/>וּבְאָשֵׁר֙ יִפְגְּע֣וּן מִצָּפ֔וֹן <milestone type="line" n="12"/>וּבְיִשָּׂשכָ֖ר מִמִּזְרָֽח</verse>
+<verse osisID="Josh.17.11">וַיְהִ֨י <milestone type="line" n="13"/>לִמְנַשֶּׁ֜ה בְּיִשָּׂשכָ֣ר וּבְאָשֵׁ֗ר <milestone type="line" n="14"/>בֵּית־שְׁאָ֣ן וּ֠בְנוֹתֶיהָ וְיִבְלְעָ֨ם <milestone type="line" n="15"/>וּבְנוֹתֶ֜יהָ וְֽאֶת־יֹשְׁבֵ֧י דֹ֣אר <milestone type="line" n="16"/>וּבְנוֹתֶ֗יהָ וְיֹשְׁבֵ֤י עֵֽין־דֹּר֙ <milestone type="line" n="17"/><seg type="x-duvidosa">וּבְנֹתֶ֔יהָ</seg> וְיֹשְׁבֵ֤י תַעְנַךְ֙ <milestone type="line" n="18"/>וּבְנֹתֶ֔יהָ וְיֹשְׁבֵ֥י מְגִדּ֖וֹ וּבְנוֹתֶ֑יהָ <milestone type="line" n="19"/>שְׁלֹ֖שֶׁת הַנָּֽפֶת</verse>
+<verse osisID="Josh.17.12">וְלֹ֤א <seg type="x-duvidosa">יָכְלוּ֙</seg> <milestone type="line" n="20"/>בְּנֵ֣י מְנַשֶּׁ֔ה לְהוֹרִ֖ישׁ אֶת־<milestone type="line" n="21"/>הֶעָרִ֣ים הָאֵ֑לֶּה וַיּ֨וֹאֶל֙ <milestone type="line" n="22"/>הַֽכְּנַעֲנִ֔י לָשֶׁ֖בֶת בָּאָ֥רֶץ <milestone type="line" n="23"/>הַזֹּֽאת</verse>
+<verse osisID="Josh.17.13">וַיְהִ֗י כִּ֤י חָֽזְקוּ֙ בְּנֵ֣י <milestone type="line" n="24"/>יִשְׂרָאֵ֔ל וַיִּתְּנ֥וּ אֶת־הַֽכְּנַעֲנִ֖י <milestone type="line" n="25"/>לָמַ֑ס וְהוֹרֵ֖שׁ לֹ֥א הוֹרִישֽׁוֹ</verse>
+<verse osisID="Josh.17.14"><milestone type="line" n="26"/>וַֽיְדַבְּרוּ֙ בְּנֵ֣י יוֹסֵ֔ף <milestone type="line" n="27"/>אֶת־יְהוֹשֻׁ֖עַ לֵאמֹ֑ר מַדּוּעַ֩ <milestone type="line" n="28"/>נָתַ֨תָּה לִּ֜י נַחֲלָ֗ה גּוֹרָ֤ל אֶחָד֙</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
