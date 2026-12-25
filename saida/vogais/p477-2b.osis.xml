@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p477-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.31">
+<verse osisID="2Chr.31.15"><milestone type="line" n="29"/><seg type="x-duvidosa">י</seg> <seg type="x-duvidosa">הַכֹּהֲנִים</seg> <seg type="x-duvidosa">בֶּאֱמוּנָה</seg> <seg type="x-duvidosa">לָתֵת</seg> <seg type="x-duvidosa">לַאֲחֵיהֶם</seg> <seg type="x-duvidosa">בְּמַחְלְקוֹתכַּ</seg> <seg type="x-duvidosa">גָּדוֹל</seg> <seg type="x-duvidosa">כַּקָּטָן</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
