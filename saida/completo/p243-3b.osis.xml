@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p243-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.45">
+<verse osisID="Isa.45.8"><milestone type="line" n="15"/>הַרְעִ֤יפוּ שָׁמַ֨יִם֙ מִמַּ֔עַל <milestone type="line" n="16"/>וּשְׁחָקִ֖ים יִזְּלוּ־צֶ֑דֶק תִּפְתַּח־<milestone type="line" n="17"/>אֶ֣רֶץ וְיִפְרוּ־יֶ֗שַׁע <seg type="x-duvidosa">וּצְדָקָ֤ה</seg> <milestone type="line" n="18"/>תַצְמִ֨יחַ֙ יַ֔חַד אֲנִ֥י יְהוָ֖ה <milestone type="line" n="19"/>בְּרָאתִֽיו</verse>
+<verse osisID="Isa.45.9">ה֗וֹי <milestone type="line" n="20"/>רָ֚ב אֶת־יֹ֣צְר֔וֹ חֶ֖רֶשׂ אֶת־<milestone type="line" n="21"/>חַרְשֵׂ֣י אֲדָמָ֑ה הֲיֹאמַ֨ר <milestone type="line" n="22"/>חֹ֤מֶר לְיֹֽצְרוֹ֙ מַֽה־תַּעֲשֶׂ֔ה <milestone type="line" n="23"/>וּפָעָלְךָ֖ אֵין־יָדַ֥יִם לֽוֹ</verse>
+<verse osisID="Isa.45.10"><milestone type="line" n="24"/>ה֛וֹי אֹמֵ֥ר לְאָ֖ב מַה־<milestone type="line" n="25"/>תּוֹלִ֑יד וּלְאִשָּׁ֖ה מַה־תְּחִילִֽין</verse>
+<verse osisID="Isa.45.11"><milestone type="line" n="26"/>כֹּה־אָמַ֧ר יְהוָ֛ה קְד֥וֹשׁ <milestone type="line" n="27"/>יִשְׂרָאֵ֖ל וְיֹצְר֑וֹ הָאֹתִיּ֣וֹת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

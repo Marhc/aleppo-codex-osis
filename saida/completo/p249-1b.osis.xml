@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p249-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.51">
+<verse osisID="Isa.51.22"><milestone type="line" n="20"/>כֹּה־אָמַ֞ר אֲדֹנַ֣יִךְ יְהוָ֗ה <milestone type="line" n="21"/>וֵאלֹהַ֨יִךְ֙ יָרִ֣יב עַמּ֔וֹ הִנֵּ֥ה <milestone type="line" n="22"/>לָקַ֛חְתִּי מִיָּדֵ֖ךְ אֶת־כּ֣וֹס <milestone type="line" n="23"/>הַתַּרְעֵלָ֑ה אֶת־קֻבַּ֨עַת֙ כּ֣וֹס <milestone type="line" n="24"/>חֲמָתִ֔י לֹא־תוֹסִ֥יפִי לִשְׁתּוֹתָ֖הּ <milestone type="line" n="25"/>עֽוֹד</verse>
+<verse osisID="Isa.51.23">וְשַׂמְתִּ֨יהָ֙ בְּיַד־מוֹגַ֔יִךְ <milestone type="line" n="26"/>אֲשֶׁר־אָמְר֥וּ לְנַפְשֵׁ֖ךְ שְׁחִ֣י <milestone type="line" n="27"/>וְנַעֲבֹ֑רָה וַתָּשִׂ֤ימִי כָאָ֨רֶץ֙</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

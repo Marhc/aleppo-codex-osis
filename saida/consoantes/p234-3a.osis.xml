@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p234-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.36">
+<verse osisID="Isa.36.12"><milestone type="line" n="1"/>לדבר את הדברים האלה <milestone type="line" n="2"/>הלא על האנשים הישבים <milestone type="line" n="3"/>על החומה לאכל את <milestone type="line" n="4"/><seg type="x-ketiv"><seg type="x-duvidosa">חראיהם</seg></seg><note type="variant" subType="x-incerta"><catchWord>חראיהם</catchWord><rdg type="x-qere-sem-nota"/></note> ולשתות את <milestone type="line" n="5"/><seg type="x-ketiv"><seg type="x-duvidosa">שיניהם</seg></seg><note type="variant" subType="x-incerta"><catchWord>שיניהם</catchWord><rdg type="x-qere-sem-nota"/></note> עמכם</verse>
+<verse osisID="Isa.36.13">ויעמד <milestone type="line" n="6"/><seg type="x-duvidosa">רב</seg> שקה ויקרא בקול <milestone type="line" n="7"/>גדול יהודית ויאמר שמעו <milestone type="line" n="8"/>את דברי המלך הגדול <milestone type="line" n="9"/>מלך אשור</verse>
+<verse osisID="Isa.36.14">כה אמר המלך <milestone type="line" n="10"/>אל ישא לכם חזקיהו כי <milestone type="line" n="11"/>לא יוכל להציל אתכם</verse>
+<verse osisID="Isa.36.15"><milestone type="line" n="12"/>ואל יבטח אתכם חזקיהו <milestone type="line" n="13"/>אל יהוה לאמר הצל <milestone type="line" n="14"/>יצילנו יהוה לא תנתן <milestone type="line" n="15"/>העיר הזאת ביד מלך <milestone type="line" n="16"/>אשור</verse>
+<verse osisID="Isa.36.16">אל תשמעו אל <milestone type="line" n="17"/>חזקיהו <milestone type="line" n="18"/>כי כה אמר המלך אשור <milestone type="line" n="19"/>עשו אתי ברכה וצאו אלי <milestone type="line" n="20"/>ואכלו איש גפנו ואיש <milestone type="line" n="21"/><seg type="x-duvidosa">תאנתו</seg> ושתו איש מי בורו</verse>
+<verse osisID="Isa.36.17"><milestone type="line" n="22"/>עד באי ולקחתי אתכם <milestone type="line" n="23"/>אל ארץ כארצכם ארץ <milestone type="line" n="24"/>דגן ותירוש ארץ לחם <milestone type="line" n="25"/>וכרמים</verse>
+<verse osisID="Isa.36.18">פן יסית אתכם <milestone type="line" n="26"/>חזקיהו לאמר יהוה יצילנו <milestone type="line" n="27"/>ההצילו אלהי הגוים <milestone type="line" n="28"/>איש את ארצו מיד מלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

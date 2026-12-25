@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d5e435ee60,leitura,acentos,17,[כֹּ]ה־,כֹּ,כֹּ֥,כֹּ,,certeza
+50a1ffb45b,conferir,,18,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+ef79e36892,conferir,,18,הֶ[חֱ]זַ֥קְתִּי,חֱ,חֱ,חֱ,,certeza
+c92f75229b,leitura,acentos,18,הֶחֱ[זַ֥]קְתִּי,זַ֥,זַ,זַ֣,,certeza
+faf0fb7175,variante?,acentos,19,[בִ]ימִינ֗וֹ,בִ,בִ,בִֽ,,certeza
+fcc7859d8f,conferir,,20,[אֲ]פַתֵּ֑חַ,אֲ,אֲ,אֲ,,certeza
+31957eb669,conferir,,22,[אֲ]נִי֨,אֲ,אֲ,אֲ,,certeza
+6195bb9b20,conferir,,23,וַ[הֲ]דוּרִ֖ים,הֲ,הֲ,הֲ,,certeza
+d2c693372d,conferir,,24,[אֲ]וַשֵּׁ֑ר,אֲ,אֲ,אֲ,,certeza
+3dd27ba1a7,variante?,vogais,24,אֲ[וַ]שֵּׁ֑ר,וַ,וַ,ו,,certeza
+572c467ec1,conferir,,25,[אֲ]שַׁבֵּ֔ר,אֲ,אֲ,אֲ,,certeza
+fe682dbf5e,conferir,,26,[אֲ]גַדֵּ֥עַ,אֲ,אֲ,אֲ,,certeza
+1491f750c8,qere esperado,qere,24,אֲוַשֵּׁ֑ר,sem nota,sem nota,אישר,,revisar

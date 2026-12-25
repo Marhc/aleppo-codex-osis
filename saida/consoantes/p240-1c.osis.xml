@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p240-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.41">
+<verse osisID="Isa.41.25"><milestone type="line" n="17"/>העירותי מצפון ויאת <milestone type="line" n="18"/>ממזרח שמש יקרא בשמי <milestone type="line" n="19"/>ויבא סגנים כמו חמר וכמו <milestone type="line" n="20"/>יוצר ירמס טיט</verse>
+<verse osisID="Isa.41.26">מי הגיד <milestone type="line" n="21"/>מראש ונדעה ומלפנים <milestone type="line" n="22"/>ונאמר צדיק אף אין מגיד <milestone type="line" n="23"/>אף אין משמיע אף אין <milestone type="line" n="24"/>שמע אמריכם</verse>
+<verse osisID="Isa.41.27">ראשון <milestone type="line" n="25"/>לציון הנה הנם ולירושלם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.2">
-<verse osisID="1Kgs.2.42"><milestone type="line" n="1"/><seg type="x-duvidosa">שוֹב</seg> הַדָּבָר שָׁמָעְתִּי</verse>
+<verse osisID="1Kgs.2.42"><milestone type="line" n="1"/>טוֹב הַדָּבָר שָׁמָעְתִּי</verse>
 <verse osisID="1Kgs.2.43">וּמַדּוּעַ <milestone type="line" n="2"/>לֹא שָׁמַרְתָּ אֵת שְׁבֻעַת יְהוָה <milestone type="line" n="3"/>וְאֶת הַמִּצְוָה אֲשֶׁר צִוִּיתִי <milestone type="line" n="4"/>עָלֶיךָ</verse>
 <verse osisID="1Kgs.2.44">וַיֹּאמֶר הַמֶּלֶךְ אֶל שִׁמְעִי <milestone type="line" n="5"/>אַתָּה <seg type="x-duvidosa">יָדַעְתָּ</seg> אֵת כָּל הָרָעָה <milestone type="line" n="6"/>אֲשֶׁר יָדַע לְבָבְךָ אֲשֶׁר <milestone type="line" n="7"/>עָשִׂיתָ לְדָוִד אָבִי וְהֵשִׁיב <milestone type="line" n="8"/>יְהוָה אֶת רָעָתְךָ בְּרֹאשֶׁךָ</verse>
 <verse osisID="1Kgs.2.45"><milestone type="line" n="9"/>וְהַמֶּלֶךְ שְׁלֹמֹה בָּרוּךְ וְכִסֵּא <milestone type="line" n="10"/>דָוִד יִהְיֶה נָכוֹן לִפְנֵי יְהוָה <milestone type="line" n="11"/>עַד עוֹלָם</verse>
@@ -16,7 +16,7 @@
 <chapter osisID="1Kgs.3">
 <verse osisID="1Kgs.3.1">וַיִּתְחַתֵּן <milestone type="line" n="15"/>שְׁלֹמֹה אֶת פַּרְעֹה מֶלֶךְ <milestone type="line" n="16"/>מִצְרָיִם וַיִּקַּח אֶת בַּת פַּרְעֹה <milestone type="line" n="17"/><seg type="x-duvidosa">וַיְבִיאֶהָ</seg> אֶל עִיר דָּוִד עַד <milestone type="line" n="18"/>כַּלֹּתוֹ לִבְנוֹת אֶת בֵּיתוֹ וְאֶת <milestone type="line" n="19"/>בֵּית יְהוָה וְאֶת חוֹמַת <milestone type="line" n="20"/>יְרוּשָׁלִַם סָבִיב</verse>
 <verse osisID="1Kgs.3.2">רַק הָעָם <milestone type="line" n="21"/>מְזַבְּחִים בַּבָּמוֹת כִּי <seg type="x-duvidosa">לֹא</seg> <milestone type="line" n="22"/>נִבְנָה בַיִת לְשֵׁם יְהוָה עַד <milestone type="line" n="23"/>הַיָּמִים הָהֵם</verse>
-<verse osisID="1Kgs.3.3"><milestone type="line" n="24"/>וַיֶּאֱהַב שְׁלֹמֹה אֶת יְהוָה <milestone type="line" n="25"/>לָלֶכֶת בְּחֻקּוֹת דָּוִד אָבִיו <milestone type="line" n="26"/>רַק בַּבָּמוֹת הוּא מְזַבֵּחַ <milestone type="line" n="27"/>וּמַקְטִיר</verse>
+<verse osisID="1Kgs.3.3"><milestone type="line" n="24"/><seg type="x-duvidosa">וַיֶּאֱהַב</seg> שְׁלֹמֹה אֶת יְהוָה <milestone type="line" n="25"/>לָלֶכֶת בְּחֻקּוֹת דָּוִד אָבִיו <milestone type="line" n="26"/>רַק בַּבָּמוֹת הוּא מְזַבֵּחַ <milestone type="line" n="27"/>וּמַקְטִיר</verse>
 <verse osisID="1Kgs.3.4">וַיֵּלֶךְ הַמֶּלֶךְ גִּבְעֹנָה <milestone type="line" n="28"/><seg type="x-duvidosa">לִזְבֹּחַ</seg> שָׁם כִּי הִיא הַבָּמָה</verse>
 </chapter>
 </div>

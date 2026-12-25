@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p233-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.34">
+<verse osisID="Isa.34.17"><milestone type="line" n="1"/>לְד֥וֹר וָד֖וֹר יִשְׁכְּנוּ־בָֽהּ</verse>
+</chapter>
+<chapter osisID="Isa.35">
+<verse osisID="Isa.35.1"><milestone type="line" n="2"/>יְשֻׂשׂ֥וּם מִדְבָּ֖ר וְצִיָּ֑ה <milestone type="line" n="3"/>וְתָגֵ֧ל עֲרָבָ֛ה וְתִפְרַ֖ח כַּחֲבַצָּֽלֶת</verse>
+<verse osisID="Isa.35.2"><milestone type="line" n="4"/>פָּרֹ֨חַ תִּפְרַ֜ח וְתָגֵ֗ל אַ֚ף גִּילַ֣ת <milestone type="line" n="5"/>וְרַנֵּ֔ן כְּב֤וֹד הַלְּבָנוֹן֙ נִתַּן־לָ֔הּ <milestone type="line" n="6"/>הֲדַ֥ר הַכַּרְמֶ֖ל וְהַשָּׁר֑וֹן הֵ֛מָּה <milestone type="line" n="7"/>יִרְא֥וּ כְבוֹד־יְהוָ֖ה הֲדַ֥ר אֱלֹהֵֽינוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

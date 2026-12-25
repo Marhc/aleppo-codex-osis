@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p233-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.34">
+<verse osisID="Isa.34.9"><milestone type="line" n="1"/>נחליה לזפת ועפרה לגפרית <milestone type="line" n="2"/>והיתה ארצה לזפת בערה</verse>
+<verse osisID="Isa.34.10"><milestone type="line" n="3"/>לילה ויומם לא תכבה <milestone type="line" n="4"/>לעולם יעלה עשנה מדור <milestone type="line" n="5"/>לדור תחרב לנצח נצחים <milestone type="line" n="6"/>אין עבר בה</verse>
+<verse osisID="Isa.34.11">וירשוה קאת <milestone type="line" n="7"/>וקפוד וינשוף וערב ישכנו <milestone type="line" n="8"/>בה ונטה עליה קו תהו <milestone type="line" n="9"/>ואבני בהו</verse>
+<verse osisID="Isa.34.12">חריה ואין שם <milestone type="line" n="10"/>מלוכה יקראו וכל שריה <milestone type="line" n="11"/>יהיו אפס</verse>
+<verse osisID="Isa.34.13">ועלתה ארמנתיה <milestone type="line" n="12"/>סירים קמוש וחוח <milestone type="line" n="13"/>במבצריה <seg type="x-duvidosa">והיתה</seg> נוה <milestone type="line" n="14"/>תנים חציר לבנות יענה</verse>
+<verse osisID="Isa.34.14"><milestone type="line" n="15"/>ופגשו ציים את איים <milestone type="line" n="16"/>ושעיר על רעהו יקרא <milestone type="line" n="17"/>אך שם הרגיעה לילית <milestone type="line" n="18"/>ומצאה לה מנוח</verse>
+<verse osisID="Isa.34.15">שמה <milestone type="line" n="19"/>קננה קפוז <seg type="x-duvidosa">ותמלט</seg> ובקעה <milestone type="line" n="20"/>ודגרה בצלה אך שם <milestone type="line" n="21"/>נקבצו דיות אשה רעותה</verse>
+<verse osisID="Isa.34.16"><milestone type="line" n="22"/>דרשו מעל ספר יהוה <milestone type="line" n="23"/><seg type="x-duvidosa">וקראו</seg> אחת מהנה לא <milestone type="line" n="24"/>נעדרה אשה רעותה לא <milestone type="line" n="25"/>פקדו כי פי הוא צוה ורוחו <milestone type="line" n="26"/>הוא קבצן</verse>
+<verse osisID="Isa.34.17">והוא הפיל להן <milestone type="line" n="27"/>גורל וידו חלקתה להם <milestone type="line" n="28"/><seg type="x-duvidosa">בקו</seg> עד עולם יירשוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

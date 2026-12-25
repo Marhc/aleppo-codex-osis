@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.21">
-<verse osisID="2Sam.21.21"><milestone type="line" n="1"/><seg type="x-duvidosa">אזהכהסבכ</seg> <seg type="x-duvidosa">יהחשתיאתסףא<milestone type="line" n="2"/>ויךאלחנן</seg> בן <seg type="x-ketiv"><seg type="x-duvidosa">יערי</seg></seg><note type="variant" subType="x-incerta"><catchWord>יערי</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">ארגי</seg> <seg type="x-duvidosa">םבית<milestone type="line" n="3"/>עוד</seg> <seg type="x-duvidosa">מ</seg></verse>
-<verse osisID="2Sam.21.22"><seg type="x-duvidosa">לחמהבגתויהיאישמד<milestone type="line" n="4"/>וגםהוא</seg> <seg type="x-duvidosa">ילדלהרפהויחרףא</seg> <milestone type="line" n="5"/>להרפה בגת ויפלו ביד דוד <seg type="x-duvidosa">וביד</seg> <seg type="x-duvidosa">עבדיו</seg></verse>
+<verse osisID="2Sam.21.21"><milestone type="line" n="1"/><seg type="x-duvidosa">אתישראל</seg> <seg type="x-duvidosa">ויכהו</seg> <seg type="x-duvidosa">יהונתיאתסףא<milestone type="line" n="2"/>ויךאלחנן</seg> בן <seg type="x-ketiv"><seg type="x-duvidosa">שמעי</seg></seg><note type="variant" subType="x-incerta"><catchWord>שמעי</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">אחי</seg> <seg type="x-duvidosa">םבית<milestone type="line" n="3"/>עוד</seg></verse>
+<verse osisID="2Sam.21.22"><seg type="x-duvidosa">את</seg> <seg type="x-duvidosa">ארבעת</seg> <seg type="x-duvidosa">אלהבגתויהיאישמד<milestone type="line" n="4"/>וגםהוא</seg> <seg type="x-duvidosa">ילדו</seg> <milestone type="line" n="5"/>להרפה בגת ויפלו ביד דוד <seg type="x-duvidosa">וביד</seg> <seg type="x-duvidosa">עבדיו</seg></verse>
 </chapter>
 </div>
 </osisText>

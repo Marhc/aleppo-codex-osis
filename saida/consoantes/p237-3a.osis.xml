@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p237-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.39">
+<verse osisID="Isa.39.1"><milestone type="line" n="1"/>מרדך בלאדן בן בלאדן <milestone type="line" n="2"/><seg type="x-duvidosa">מלך</seg> בבל ספרים ומנחה אל <milestone type="line" n="3"/>חזקיהו וישמע כי חלה <milestone type="line" n="4"/><seg type="x-duvidosa">ויחזק</seg></verse>
+<verse osisID="Isa.39.2">וישמח עליהם <milestone type="line" n="5"/>חזקיהו ויראם את בית <milestone type="line" n="6"/><seg type="x-ketiv"><seg type="x-duvidosa">נכתה</seg></seg><note type="variant" subType="x-incerta"><catchWord>נכתה</catchWord><rdg type="x-qere-sem-nota"/></note> את הכסף ואת הזהב <milestone type="line" n="7"/>ואת הבשמים ואת השמן <milestone type="line" n="8"/>הטוב ואת כל בית כליו <milestone type="line" n="9"/>ואת כל אשר נמצא באצרתיו <milestone type="line" n="10"/>לא היה דבר <seg type="x-duvidosa">אשר</seg> לא <seg type="x-duvidosa">הראם</seg> <milestone type="line" n="11"/>חזקיהו בביתו ובכל ממשלתו</verse>
+<verse osisID="Isa.39.3"><milestone type="line" n="12"/>ויבא <seg type="x-duvidosa">ישעיהו</seg> הנביא <milestone type="line" n="13"/>אל המלך חזקיהו ויאמר <milestone type="line" n="14"/>אליו מה אמרו האנשים <milestone type="line" n="15"/>האלה ומאין יבאו אליך <milestone type="line" n="16"/>ויאמר חזקיהו מארץ <milestone type="line" n="17"/>רחוקה באו אלי מבבל</verse>
+<verse osisID="Isa.39.4"><milestone type="line" n="18"/>ויאמר מה ראו בביתך <milestone type="line" n="19"/>ויאמר חזקיהו את כל <milestone type="line" n="20"/>אשר בביתי ראו לא היה <milestone type="line" n="21"/>דבר אשר לא הראיתים <milestone type="line" n="22"/>באוצרתי</verse>
+<verse osisID="Isa.39.5">ויאמר <seg type="x-duvidosa">ישעיהו</seg> <milestone type="line" n="23"/>אל חזקיהו שמע דבר <milestone type="line" n="24"/>יהוה צבאות</verse>
+<verse osisID="Isa.39.6">הנה ימים <milestone type="line" n="25"/>באים ונשא כל אשר בביתך <milestone type="line" n="26"/>ואשר אצרו אבתיך עד <milestone type="line" n="27"/>היום הזה בבל לא יותר <milestone type="line" n="28"/>דבר אמר יהוה</verse>
+<verse osisID="Isa.39.7">ומבניך אשר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

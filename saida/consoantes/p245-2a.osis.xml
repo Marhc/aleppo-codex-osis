@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p245-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.47">
+<verse osisID="Isa.47.6"><milestone type="line" n="1"/>עלך מאד</verse>
+<verse osisID="Isa.47.7">ותאמרי לעולם <milestone type="line" n="2"/>אהיה גברת עד לא שמת <milestone type="line" n="3"/>אלה על לבך לא זכרת <milestone type="line" n="4"/>אחריתה</verse>
+<verse osisID="Isa.47.8"><milestone type="line" n="5"/>ועתה שמעי זאת עדינה <milestone type="line" n="6"/>היושבת לבטח האמרה <milestone type="line" n="7"/><seg type="x-duvidosa">בלבבה</seg> אני ואפסי עוד <milestone type="line" n="8"/>לא אשב אלמנה ולא <milestone type="line" n="9"/>אדע שכול</verse>
+<verse osisID="Isa.47.9">ותבאנה לך <milestone type="line" n="10"/>שתי אלה רגע ביום אחד <milestone type="line" n="11"/>שכול ואלמן כתמם באו <milestone type="line" n="12"/>עליך ברב כשפיך בעצמת <milestone type="line" n="13"/>חבריך מאד</verse>
+<verse osisID="Isa.47.10">ותבטחי <milestone type="line" n="14"/>ברעתך אמרת אין ראני <milestone type="line" n="15"/>חכמתך ודעתך היא <milestone type="line" n="16"/><seg type="x-duvidosa">שובבתך</seg> ותאמרי בלבך <milestone type="line" n="17"/>אני ואפסי עוד</verse>
+<verse osisID="Isa.47.11">ובא עליך <milestone type="line" n="18"/>רעה לא <seg type="x-duvidosa">תדעי</seg> שחרה <milestone type="line" n="19"/>ותפל עליך <seg type="x-duvidosa">הוה</seg> לא תוכלי <milestone type="line" n="20"/>כפרה ותבא עליך פתאם <milestone type="line" n="21"/><seg type="x-duvidosa">שואה</seg> לא תדעי</verse>
+<verse osisID="Isa.47.12">עמדי <milestone type="line" n="22"/>נא בחבריך וברב כשפיך <milestone type="line" n="23"/>באשר יגעת מנעוריך <milestone type="line" n="24"/>אולי תוכלי הועיל אולי <milestone type="line" n="25"/>תערוצי</verse>
+<verse osisID="Isa.47.13">נלאית ברב <milestone type="line" n="26"/>עצתיך יעמדו נא ויושיעך <milestone type="line" n="27"/><seg type="x-ketiv">הברו</seg><note type="variant" subType="x-incerta"><catchWord>הברו</catchWord><rdg type="x-qere-sem-nota"/></note> שמים החזים <milestone type="line" n="28"/>בכוכבים <seg type="x-duvidosa">מודיעם</seg> לחדשים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

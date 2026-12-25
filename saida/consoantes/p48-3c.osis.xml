@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.30"><milestone type="line" n="3"/><seg type="x-duvidosa">מדועבששרכבו<milestone type="line" n="4"/>חכמות<milestone type="line" n="5"/>פהיאתשיבאמריה<milestone type="line" n="6"/>רחם</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">שלל</seg> <seg type="x-duvidosa">צ</seg></verse>
-<verse osisID="Judg.5.31"><seg type="x-duvidosa">בעים<milestone type="line" n="8"/>צבע<milestone type="line" n="9"/>ו</seg> כל אויביך <seg type="x-duvidosa">יהוה<milestone type="line" n="10"/>הארץארבעיםשנה</seg></verse>
+<verse osisID="Judg.5.30"><milestone type="line" n="3"/><seg type="x-duvidosa">מה</seg> <seg type="x-duvidosa">צבע</seg> <seg type="x-duvidosa">רקמתים</seg> <seg type="x-duvidosa">לצועבששרכבו<milestone type="line" n="4"/>חכמות<milestone type="line" n="5"/>פהיאריה<milestone type="line" n="6"/>רחם</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">שלל</seg></verse>
+<verse osisID="Judg.5.31"><seg type="x-duvidosa">כן</seg> <seg type="x-duvidosa">יאבעים<milestone type="line" n="8"/>צבע<milestone type="line" n="9"/>ו</seg> כל אויביך יהוה <milestone type="line" n="10"/><seg type="x-duvidosa">ואהביו</seg> <seg type="x-duvidosa">כצא</seg></verse>
 </chapter>
 </div>
 </osisText>

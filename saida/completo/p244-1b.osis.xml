@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p244-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.45">
+<verse osisID="Isa.45.18"><milestone type="line" n="24"/>כִּ֣י כֹ֣ה אָֽמַר־יְ֠הוָה בּוֹרֵ֨א <milestone type="line" n="25"/>הַשָּׁמַ֜יִם ה֣וּא הָאֱלֹהִ֗ים <milestone type="line" n="26"/>יֹצֵ֨ר הָאָ֤רֶץ וְעֹשָׂהּ֙ ה֣וּא <milestone type="line" n="27"/>כֽוֹנְנָ֔הּ לֹא־תֹ֥הוּ בְרָאָ֖הּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

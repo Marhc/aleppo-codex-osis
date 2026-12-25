@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p238-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.39">
+<verse osisID="Isa.39.7"><milestone type="line" n="1"/>יֵצְאוּ מִמְּךָ אֲשֶׁר תּוֹלִיד יִקָּחוּ <milestone type="line" n="2"/>וְהָיוּ סָרִיסִים בְּהֵיכַל מֶלֶךְ <milestone type="line" n="3"/>בָּבֶל</verse>
+<verse osisID="Isa.39.8">וַיֹּאמֶר חִזְקִיָּהוּ אֶל <milestone type="line" n="4"/>יְשַׁעְיָהוּ טוֹב דְּבַר יְהוָה <milestone type="line" n="5"/>אֲשֶׁר דִּבַּרְתָּ וַיֹּאמֶר כִּי יִהְיֶה <milestone type="line" n="6"/>שָׁלוֹם וֶאֱמֶת בְּיָמָי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

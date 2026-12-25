@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.28">
-<verse osisID="Isa.28.10"><milestone type="line" n="1"/><seg type="x-duvidosa">צַ֖י</seg> לָצָ֔ו <seg type="x-duvidosa">קַ֥ו</seg> לָקָ֖ו קַ֣ו לָקָ֑ו זְעֵ֥יר <milestone type="line" n="2"/>שָׁ֖ם זְעֵ֥יר שָֽׁם</verse>
+<verse osisID="Isa.28.10"><milestone type="line" n="1"/>צַ֣ו לָצָ֔ו <seg type="x-duvidosa">קַ֥ו</seg> לָקָ֖ו קַ֣ו לָקָ֑ו זְעֵ֥יר <milestone type="line" n="2"/>שָׁ֖ם זְעֵ֥יר שָֽׁם</verse>
 <verse osisID="Isa.28.11">כִּ֚י בְּלַעֲגֵ֣י <milestone type="line" n="3"/>שָׂפָ֔ה וּבְלָשׁ֖וֹן אַחֶ֑רֶת יְדַבֵּ֖ר <milestone type="line" n="4"/>אֶל־הָעָ֥ם הַזֶּֽה</verse>
 <verse osisID="Isa.28.12">אֲשֶׁ֣ר׀ אָמַ֣ר <milestone type="line" n="5"/>אֲלֵיהֶ֗ם זֹ֤את הַמְּנוּחָה֙ הָנִ֣יחוּ <milestone type="line" n="6"/>לֶעָיֵ֔ף וְזֹ֖את הַמַּרְגֵּעָ֑ה וְלֹ֥א <milestone type="line" n="7"/>אָב֖וּא שְׁמֽוֹעַ</verse>
 <verse osisID="Isa.28.13">וְהָיָ֨ה לָהֶ֜ם <milestone type="line" n="8"/>דְּבַר־יְהוָ֗ה צַ֣ו לָצָ֞ו צַ֤ו לָצָו֙ <milestone type="line" n="9"/>קַ֤ו לָקָו֙ קַ֣ו לָקָ֔ו זְעֵ֥יר שָׁ֖ם <milestone type="line" n="10"/>זְעֵ֣יר שָׁ֑ם לְמַ֨עַן יֵלְכ֜וּ וְכָשְׁל֤וּ <milestone type="line" n="11"/>אָחוֹר֙ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ <milestone type="line" n="12"/>וְנִלְכָּֽדוּ</verse>

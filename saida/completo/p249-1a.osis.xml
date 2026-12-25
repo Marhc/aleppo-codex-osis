@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p249-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.51">
+<verse osisID="Isa.51.15"><milestone type="line" n="1"/>צְבָא֖וֹת שְׁמֽוֹ</verse>
+<verse osisID="Isa.51.16">וָאָשִׂ֤ים דְּבָרַי֙ <milestone type="line" n="2"/><seg type="x-duvidosa">בְּפִ֔יךָ</seg> וּבְצֵ֥ל יָדִ֖י כִּסִּיתִ֑יךָ <milestone type="line" n="3"/>לִנְטֹ֤עַ שָׁמַ֨יִם֙ וְלִיסֹ֣ד אָ֔רֶץ <milestone type="line" n="4"/>וְלֵאמֹ֥ר לְצִיּ֖וֹן עַמִּי־אָֽתָּה</verse>
+<verse osisID="Isa.51.17"><milestone type="line" n="5"/>הִתְעוֹרְרִ֣י <seg type="x-duvidosa">הִֽתְעוֹרְרִ֗י</seg> <milestone type="line" n="6"/>ק֚וּמִי יְר֣וּשָׁלִַ֔ם אֲשֶׁ֥ר שָׁתִ֛ית <milestone type="line" n="7"/>מִיַּ֥ד יְהוָ֖ה אֶת־כּ֣וֹס חֲמָת֑וֹ אֶת־<milestone type="line" n="8"/>קֻבַּ֜עַת כּ֧וֹס הַתַּרְעֵלָ֛ה <milestone type="line" n="9"/>שָׁתִ֖ית מָצִֽית</verse>
+<verse osisID="Isa.51.18">אֵין־מְנַהֵ֣ל <milestone type="line" n="10"/>לָ֔הּ מִכָּל־בָּנִ֖ים יָלָ֑דָה וְאֵ֤ין <milestone type="line" n="11"/>מַחֲזִיק֙ בְּיָדָ֔הּ מִכָּל־בָּנִ֖ים <milestone type="line" n="12"/>גִּדֵּֽלָה</verse>
+<verse osisID="Isa.51.19">שְׁתַּ֤יִם הֵ֨נָּה֙ קֹרְאֹתַ֔יִךְ <milestone type="line" n="13"/>מִ֖י יָנ֣וּד לָ֑ךְ הַשֹּׁ֧ד וְהַשֶּׁ֛בֶר <milestone type="line" n="14"/>וְהָרָעָ֥ב וְהַחֶ֖רֶב מִ֥י אֲנַחֲמֵֽךְ</verse>
+<verse osisID="Isa.51.20"><milestone type="line" n="15"/>בָּנַ֜יִךְ עֻלְּפ֥וּ שָׁכְב֛וּ בְּרֹ֥אשׁ <milestone type="line" n="16"/>כָּל־חוּצ֖וֹת כְּת֣וֹא מִכְמָ֑ר <milestone type="line" n="17"/><seg type="x-duvidosa">הַֽמְלֵאִ֥ים</seg> חֲמַת־יְהוָ֖ה גַּעֲרַ֥ת <milestone type="line" n="18"/>אֱלֹהָֽיִךְ</verse>
+<verse osisID="Isa.51.21">לָכֵ֛ן שִׁמְעִי־נָ֥א <milestone type="line" n="19"/>זֹ֖את עֲנִיָּ֑ה וּשְׁכֻרַ֖ת וְלֹ֥א</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

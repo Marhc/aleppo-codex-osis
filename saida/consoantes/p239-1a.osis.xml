@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p239-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.40">
+<verse osisID="Isa.40.26"><milestone type="line" n="1"/>המוציא במספר צבאם לכלם <milestone type="line" n="2"/>בשם יקרא מרב אונים <milestone type="line" n="3"/>ואמיץ כח איש לא נעדר</verse>
+<verse osisID="Isa.40.27"><milestone type="line" n="4"/>למה תאמר יעקב <milestone type="line" n="5"/>ותדבר ישראל נסתרה <milestone type="line" n="6"/>דרכי <seg type="x-duvidosa">מיהוה</seg> ומאלהי משפטי <milestone type="line" n="7"/>יעבור</verse>
+<verse osisID="Isa.40.28">הלוא ידעת אם <milestone type="line" n="8"/>לא שמעת אלהי עולם <milestone type="line" n="9"/>יהוה בורא קצות הארץ <milestone type="line" n="10"/>לא ייעף ולא ייגע אין <milestone type="line" n="11"/>חקר לתבונתו</verse>
+<verse osisID="Isa.40.29">נתן ליעף <milestone type="line" n="12"/>כח ולאין אונים עצמה <milestone type="line" n="13"/>ירבה</verse>
+<verse osisID="Isa.40.30">ויעפו נערים ויגעו <milestone type="line" n="14"/>ובחורים כשול יכשלו</verse>
+<verse osisID="Isa.40.31">וקוי <milestone type="line" n="15"/>יהוה יחליפו כח יעלו אבר <milestone type="line" n="16"/>כנשרים ירוצו ולא ייגעו <milestone type="line" n="17"/>ילכו ולא ייעפו</verse>
+</chapter>
+<chapter osisID="Isa.41">
+<verse osisID="Isa.41.1"><milestone type="line" n="18"/>החרישו אלי איים <milestone type="line" n="19"/>ולאמים יחליפו כח יגשו <milestone type="line" n="20"/>אז ידברו יחדו למשפט <milestone type="line" n="21"/>נקרבה</verse>
+<verse osisID="Isa.41.2">מי העיר ממזרח <milestone type="line" n="22"/><seg type="x-duvidosa">צדק</seg> יקראהו לרגלו יתן <milestone type="line" n="23"/>לפניו גוים ומלכים ירד יתן <milestone type="line" n="24"/>כעפר חרבו כקש נדף <milestone type="line" n="25"/>קשתו</verse>
+<verse osisID="Isa.41.3">ירדפם יעבור שלום <milestone type="line" n="26"/>ארח ברגליו לא יבוא</verse>
+<verse osisID="Isa.41.4">מי <milestone type="line" n="27"/>פעל ועשה קרא הדרות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

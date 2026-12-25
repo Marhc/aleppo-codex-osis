@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p242-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.44">
+<verse osisID="Isa.44.9"><milestone type="line" n="1"/>וְעֵדֵיהֶ֣ם <seg type="x-duvidosa">הֵ֗מָּה</seg> בַּל־יִרְא֛וּ <milestone type="line" n="2"/>וּבַל־יֵדְע֖וּ לְמַ֥עַן יֵבֹֽשׁוּ</verse>
+<verse osisID="Isa.44.10"><milestone type="line" n="3"/>מִֽי־יָצַ֥ר אֵ֖ל וּפֶ֣סֶל נָסָ֑ךְ <milestone type="line" n="4"/>לְבִלְתִּ֖י הוֹעִֽיל</verse>
+<verse osisID="Isa.44.11">הֵ֤ן כָּל־<milestone type="line" n="5"/>חֲבֵרָיו֙ יֵבֹ֔שׁוּ וְחָרָשִׁ֥ים <milestone type="line" n="6"/>הֵ֖מָּה מֵאָדָ֑ם יִֽתְקַבְּצ֤וּ <milestone type="line" n="7"/>כֻלָּם֙ יַעֲמֹ֔דוּ יִפְחֲד֖וּ יֵבֹ֥שׁוּ <milestone type="line" n="8"/>יָֽחַד</verse>
+<verse osisID="Isa.44.12">חָרַ֤שׁ בַּרְזֶל֙ מַֽעֲצָ֔ד <milestone type="line" n="9"/>וּפָעַל֙ בַּפֶּחָ֔ם וּבַמַּקָּב֖וֹת <milestone type="line" n="10"/>יִצְּרֵ֑הוּ וַיִּפְעָלֵ֨הוּ֙ בִּזְר֣וֹעַ <milestone type="line" n="11"/>כֹּח֔וֹ גַּם־רָעֵב֙ וְאֵ֣ין כֹּ֔חַ לֹא־<milestone type="line" n="12"/>שָׁ֥תָה מַ֖יִם וַיִּיעָֽף</verse>
+<verse osisID="Isa.44.13">חָרַ֣שׁ <milestone type="line" n="13"/>עֵצִים֮ נָ֣טָה קָו֒ יְתָאֲרֵ֣הוּ <milestone type="line" n="14"/>בַשֶּׂ֔רֶד יַעֲשֵׂ֨הוּ֙ בַּמַּקְצֻע֔וֹת <milestone type="line" n="15"/>וּבַמְּחוּגָ֖ה יְתָאֳרֵ֑הוּ וַֽיַּעֲשֵׂ֨הוּ֙ <milestone type="line" n="16"/>כְּתַבְנִ֣ית אִ֔ישׁ כְּתִפְאֶ֥רֶת <milestone type="line" n="17"/>אָדָ֖ם לָשֶׁ֥בֶת בָּֽיִת</verse>
+<verse osisID="Isa.44.14">לִכְרָת־<milestone type="line" n="18"/>ל֣וֹ אֲרָזִ֔ים וַיִּקַּ֤ח תִּרְזָה֙ <milestone type="line" n="19"/>וְאַלּ֔וֹן וַיְאַמֶּץ־ל֖וֹ בַּעֲצֵי־<milestone type="line" n="20"/>יָ֑עַר נָטַ֥ע אֹ֖רֶן וְגֶ֥שֶׁם <milestone type="line" n="21"/>יְגַדֵּֽל</verse>
+<verse osisID="Isa.44.15">וְהָיָ֤ה לְאָדָם֙ לְבָעֵ֔ר <milestone type="line" n="22"/>וַיִּקַּ֤ח מֵהֶם֙ וַיָּ֔חָם אַף־יַשִּׂ֖יק <milestone type="line" n="23"/>וְאָ֣פָה לָ֑חֶם אַף־יִפְעַל־אֵל֙ <milestone type="line" n="24"/>וַיִּשְׁתָּ֔חוּ עָשָׂ֥הוּ פֶ֖סֶל <milestone type="line" n="25"/>וַיִּסְגָּד־לָֽמוֹ</verse>
+<verse osisID="Isa.44.16">חֶצְיוֹ֙ שָׂרַ֣ף <milestone type="line" n="26"/>בְּמוֹ־אֵ֔שׁ עַל־חֶצְיוֹ֙ בָּשָׂ֣ר <milestone type="line" n="27"/>יֹאכֵ֔ל יִצְלֶ֥ה צָלִ֖י וְיִשְׂבָּ֑ע <milestone type="line" n="28"/>אַף־יָחֹם֙ וְיֹאמַ֣ר הֶאָ֔ח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

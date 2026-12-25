@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p238-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.40">
+<verse osisID="Isa.40.16"><milestone type="line" n="1"/>אֵ֥ין דֵּ֖י עוֹלָֽה</verse>
+<verse osisID="Isa.40.17"><milestone type="line" n="2"/>כָּל־הַגּוֹיִ֖ם כְּאַ֣יִן נֶגְדּ֑וֹ מֵאֶ֥פֶס <milestone type="line" n="3"/>וָתֹ֖הוּ נֶחְשְׁבוּ־לֽוֹ</verse>
+<verse osisID="Isa.40.18">וְאֶל־מִ֖י <milestone type="line" n="4"/>תְּדַמְּי֣וּן אֵ֑ל וּמַה־דְּמ֖וּת <milestone type="line" n="5"/>תַּ֥עַרְכוּ לֽוֹ</verse>
+<verse osisID="Isa.40.19">הַפֶּ֨סֶל֙ נָסַ֣ךְ <milestone type="line" n="6"/>חָרָ֔שׁ וְצֹרֵ֖ף בַּזָּהָ֣ב יְרַקְּעֶ֑נּוּ <milestone type="line" n="7"/>וּרְתֻק֥וֹת כֶּ֖סֶף צוֹרֵֽף</verse>
+<verse osisID="Isa.40.20"><milestone type="line" n="8"/><seg type="x-duvidosa">הַֽמְסֻכָּ֣ן</seg> תְּרוּמָ֔ה עֵ֥ץ לֹא־<milestone type="line" n="9"/>יִרְקַ֖ב יִבְחָ֑ר חָרָ֤שׁ חָכָם֙ <milestone type="line" n="10"/>יְבַקֶּשׁ־ל֔וֹ לְהָכִ֥ין פֶּ֖סֶל <milestone type="line" n="11"/>לֹ֥א יִמּֽוֹט</verse>
+<verse osisID="Isa.40.21"><milestone type="line" n="12"/>הֲל֤וֹא תֵֽדְעוּ֙ הֲל֣וֹא <milestone type="line" n="13"/>תִשְׁמָ֔עוּ הֲל֛וֹא הֻגַּ֥ד <milestone type="line" n="14"/>מֵרֹ֖אשׁ לָכֶ֑ם הֲלוֹא֙ <milestone type="line" n="15"/><seg type="x-duvidosa">הֲבִ֣ינתֶ֔ם</seg> מוֹסְד֖וֹת הָאָֽרֶץ</verse>
+<verse osisID="Isa.40.22"><milestone type="line" n="16"/>הַיֹּשֵׁב֙ עַל־ח֣וּג הָאָ֔רֶץ <milestone type="line" n="17"/>וְיֹשְׁבֶ֖יהָ כַּחֲגָבִ֑ים הַנּוֹטֶ֤ה <milestone type="line" n="18"/>כַדֹּק֙ שָׁמַ֔יִם וַיִּמְתָּחֵ֥ם <milestone type="line" n="19"/>כָּאֹ֖הֶל לָשָֽׁבֶת</verse>
+<verse osisID="Isa.40.23">הַנּוֹתֵ֥ן <milestone type="line" n="20"/>רוֹזְנִ֖ים לְאָ֑יִן <seg type="x-duvidosa">שֹׁ֥פְטֵי</seg> אֶ֖רֶץ <milestone type="line" n="21"/>כַּתֹּ֥הוּ עָשָֽׂה</verse>
+<verse osisID="Isa.40.24">אַ֣ף בַּל־נִטָּ֗עוּ <milestone type="line" n="22"/>אַ֚ף בַּל־זֹרָ֔עוּ אַ֛ף בַּל־<milestone type="line" n="23"/>שֹׁרֵ֥שׁ בָּאָ֖רֶץ גִּזְעָ֑ם וְגַם־<milestone type="line" n="24"/>נָשַׁ֤ף בָּהֶם֙ וַיִּבָ֔שׁוּ וּסְעָרָ֖ה <milestone type="line" n="25"/><seg type="x-duvidosa">כַּקַּ֣שׁ</seg> תִּשָּׂאֵֽם</verse>
+<verse osisID="Isa.40.25">וְאֶל־<milestone type="line" n="26"/><seg type="x-duvidosa">מִ֥י</seg> <seg type="x-duvidosa">תְדַמְּיוּנִי</seg> וְאֶשְׁוֶ֑ה יֹאמַ֖ר <milestone type="line" n="27"/><seg type="x-duvidosa">קָדֽוֹשׁ</seg></verse>
+<verse osisID="Isa.40.26">שְׂאוּ־מָר֨וֹם <milestone type="line" n="28"/>עֵינֵיכֶ֤ם וּרְאוּ֙ <seg type="x-duvidosa">מִי־</seg>בָרָ֣א אֵ֔לֶּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

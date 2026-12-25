@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p240-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.41">
+<verse osisID="Isa.41.25"><milestone type="line" n="17"/>הַעִירוֹתִי מִצָּפוֹן וַיַּאת <milestone type="line" n="18"/>מִמִּזְרַח שֶׁמֶשׁ יִקְרָא בִשְׁמִי <milestone type="line" n="19"/>וְיָבֹא סְגָנִים כְּמוֹ חֹמֶר וּכְמוֹ <milestone type="line" n="20"/>יוֹצֵר יִרְמָס טִיט</verse>
+<verse osisID="Isa.41.26">מִי הִגִּיד <milestone type="line" n="21"/>מֵרֹאשׁ וְנֵדָעָה וּמִלְּפָנִים <milestone type="line" n="22"/>וְנֹאמַר צַדִּיק אַף אֵין מַגִּיד <milestone type="line" n="23"/>אַף אֵין מַשְׁמִיעַ אַף אֵין <milestone type="line" n="24"/>שֹׁמֵעַ אִמְרֵיכֶם</verse>
+<verse osisID="Isa.41.27">רִאשׁוֹן <milestone type="line" n="25"/>לְצִיּוֹן הִנֵּה הִנָּם וְלִירוּשָׁלִַם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

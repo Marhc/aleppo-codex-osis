@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p242-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.44">
+<verse osisID="Isa.44.9"><milestone type="line" n="1"/>ועדיהם <seg type="x-duvidosa">המה</seg> בל יראו <milestone type="line" n="2"/>ובל ידעו למען יבשו</verse>
+<verse osisID="Isa.44.10"><milestone type="line" n="3"/>מי יצר אל ופסל נסך <milestone type="line" n="4"/>לבלתי הועיל</verse>
+<verse osisID="Isa.44.11">הן כל <milestone type="line" n="5"/>חבריו יבשו וחרשים <milestone type="line" n="6"/>המה מאדם יתקבצו <milestone type="line" n="7"/>כלם יעמדו יפחדו יבשו <milestone type="line" n="8"/>יחד</verse>
+<verse osisID="Isa.44.12">חרש ברזל מעצד <milestone type="line" n="9"/>ופעל בפחם ובמקבות <milestone type="line" n="10"/>יצרהו ויפעלהו בזרוע <milestone type="line" n="11"/>כחו גם רעב ואין כח לא <milestone type="line" n="12"/>שתה מים וייעף</verse>
+<verse osisID="Isa.44.13">חרש <milestone type="line" n="13"/>עצים נטה קו יתארהו <milestone type="line" n="14"/>בשרד יעשהו במקצעות <milestone type="line" n="15"/>ובמחוגה יתארהו ויעשהו <milestone type="line" n="16"/>כתבנית איש כתפארת <milestone type="line" n="17"/>אדם לשבת בית</verse>
+<verse osisID="Isa.44.14">לכרת <milestone type="line" n="18"/>לו ארזים ויקח תרזה <milestone type="line" n="19"/>ואלון ויאמץ לו בעצי <milestone type="line" n="20"/>יער נטע ארן וגשם <milestone type="line" n="21"/>יגדל</verse>
+<verse osisID="Isa.44.15">והיה לאדם לבער <milestone type="line" n="22"/>ויקח מהם ויחם אף ישיק <milestone type="line" n="23"/>ואפה לחם אף יפעל אל <milestone type="line" n="24"/>וישתחו עשהו פסל <milestone type="line" n="25"/>ויסגד למו</verse>
+<verse osisID="Isa.44.16">חציו שרף <milestone type="line" n="26"/>במו אש על חציו בשר <milestone type="line" n="27"/>יאכל יצלה צלי וישבע <milestone type="line" n="28"/>אף יחם ויאמר האח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

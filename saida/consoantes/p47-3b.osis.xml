@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.15"><milestone type="line" n="8"/><seg type="x-duvidosa">זבולןמשכיםבשבט</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">ויששכר</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">כן</seg> <seg type="x-duvidosa">ברק</seg> <seg type="x-duvidosa">בעמק</seg> <seg type="x-duvidosa">שלח</seg> <seg type="x-duvidosa">ברגליו</seg> <seg type="x-duvidosa">בפלגות</seg> ראובן גדלים חקקי <milestone type="line" n="11"/><seg type="x-duvidosa">לשמע<milestone type="line" n="12"/>ראובןגדוליםחקרי</seg></verse>
+<verse osisID="Judg.5.15"><milestone type="line" n="8"/><seg type="x-duvidosa">רה</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">ויששכר</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">כן</seg> <seg type="x-duvidosa">ברק</seg> <seg type="x-duvidosa">בעמק</seg> <seg type="x-duvidosa">שלח</seg> <seg type="x-duvidosa">ברגליו</seg> <seg type="x-duvidosa">בפלגות</seg> ראובן גדלים חקקי <milestone type="line" n="11"/><seg type="x-duvidosa">לשמע<milestone type="line" n="12"/>ראובןגדוליםחקרי</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p249-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.52">
+<verse osisID="Isa.52.8"><milestone type="line" n="1"/>יִרְאוּ בְּשׁוּב יְהוָה צִיּוֹן</verse>
+<verse osisID="Isa.52.9">פִּצְחוּ <milestone type="line" n="2"/>רַנְּנוּ יַחְדָּו חָרְבוֹת יְרוּשָׁלִָם <milestone type="line" n="3"/>כִּי נִחַם יְהוָה עַמּוֹ גָּאַל <milestone type="line" n="4"/>יְרוּשָׁלִָם</verse>
+<verse osisID="Isa.52.10">חָשַׂף יְהוָה אֶת <milestone type="line" n="5"/>זְרוֹעַ קָדְשׁוֹ לְעֵינֵי כָּל <milestone type="line" n="6"/><seg type="x-duvidosa">הַגּוֹיִם</seg> וְרָאוּ כָּל אַפְסֵי אָרֶץ <milestone type="line" n="7"/>אֵת יְשׁוּעַת אֱלֹהֵינוּ</verse>
+<verse osisID="Isa.52.11"><milestone type="line" n="8"/>סוּרוּ סוּרוּ צְאוּ <seg type="x-duvidosa">מִשָּׁם</seg> <milestone type="line" n="9"/>טָמֵא אַל תִּגָּעוּ צְאוּ <milestone type="line" n="10"/>מִתּוֹכָהּ הִבָּרוּ נֹשְׂאֵי כְּלֵי <milestone type="line" n="11"/>יְהוָה</verse>
+<verse osisID="Isa.52.12">כִּי לֹא בְחִפָּזוֹן תֵּצֵאוּ <milestone type="line" n="12"/>וּבִמְנוּסָה לֹא תֵלֵכוּן כִּי <milestone type="line" n="13"/>הֹלֵךְ לִפְנֵיכֶם יְהוָה <milestone type="line" n="14"/>וּמְאַסִּפְכֶם אֱלֹהֵי יִשְׂרָאֵל</verse>
+<verse osisID="Isa.52.13"><milestone type="line" n="15"/>הִנֵּה יַשְׂכִּיל עַבְדִּי <milestone type="line" n="16"/>יָרוּם וְנִשָּׂא וְגָבַהּ מְאֹד</verse>
+<verse osisID="Isa.52.14"><milestone type="line" n="17"/>כַּאֲשֶׁר שָׁמְמוּ עָלֶיךָ רַבִּים <milestone type="line" n="18"/>כֵּן מִשְׁחַת מֵאִישׁ מַרְאֵהוּ <milestone type="line" n="19"/>וְתֹאֲרוֹ מִבְּנֵי אָדָם</verse>
+<verse osisID="Isa.52.15">כֵּן יַזֶּה <milestone type="line" n="20"/>גּוֹיִם רַבִּים עָלָיו יִקְפְּצוּ <milestone type="line" n="21"/>מְלָכִים פִּיהֶם כִּי אֲשֶׁר לֹא <milestone type="line" n="22"/>סֻפַּר לָהֶם רָאוּ וַאֲשֶׁר <seg type="x-duvidosa">לֹא</seg> <milestone type="line" n="23"/>שָׁמְעוּ הִתְבּוֹנָנוּ</verse>
+</chapter>
+<chapter osisID="Isa.53">
+<verse osisID="Isa.53.1"><milestone type="line" n="24"/>מִי הֶאֱמִין לִשְׁמֻעָתֵנוּ <milestone type="line" n="25"/>וּזְרוֹעַ יְהוָה עַל מִי נִגְלָתָה</verse>
+<verse osisID="Isa.53.2"><milestone type="line" n="26"/>וַיַּעַל כַּיּוֹנֵק לְפָנָיו וְכַשֹּׁרֶשׁ <milestone type="line" n="27"/>מֵאֶרֶץ צִיָּה לֹא תֹאַר לוֹ <milestone type="line" n="28"/>וְלֹא הָדָר וְנִרְאֵהוּ וְלֹא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

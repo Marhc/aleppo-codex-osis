@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p231-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.32">
+<verse osisID="Isa.32.2"><milestone type="line" n="1"/>בארץ עיפה</verse>
+<verse osisID="Isa.32.3">ולא תשעינה <milestone type="line" n="2"/>עיני ראים ואזני שמעים <milestone type="line" n="3"/>תקשבנה</verse>
+<verse osisID="Isa.32.4">ולבב נמהרים <milestone type="line" n="4"/>יבין לדעת ולשון עלגים <milestone type="line" n="5"/>תמהר לדבר צחות</verse>
+<verse osisID="Isa.32.5">לא <milestone type="line" n="6"/>יקרא עוד לנבל נדיב <milestone type="line" n="7"/>ולכילי לא יאמר שוע</verse>
+<verse osisID="Isa.32.6"><milestone type="line" n="8"/>כי נבל נבלה ידבר ולבו <milestone type="line" n="9"/>יעשה און לעשות חנף <milestone type="line" n="10"/>ולדבר אל יהוה תועה <milestone type="line" n="11"/>להריק נפש רעב ומשקה <milestone type="line" n="12"/>צמא יחסיר</verse>
+<verse osisID="Isa.32.7">וכלי כליו <milestone type="line" n="13"/>רעים הוא זמות יעץ <milestone type="line" n="14"/>לחבל <seg type="x-ketiv">ענוים</seg><note type="variant" subType="x-incerta"><catchWord>ענוים</catchWord><rdg type="x-qere-sem-nota"/></note> באמרי שקר <milestone type="line" n="15"/>ובדבר אביון משפט</verse>
+<verse osisID="Isa.32.8">ונדיב <milestone type="line" n="16"/>נדיבות יעץ והוא על <milestone type="line" n="17"/>נדיבות יקום</verse>
+<verse osisID="Isa.32.9"><milestone type="line" n="18"/>נשים שאננות קמנה <milestone type="line" n="19"/>שמענה קולי בנות <milestone type="line" n="20"/><seg type="x-duvidosa">בטחות</seg> האזנה אמרתי</verse>
+<verse osisID="Isa.32.10"><milestone type="line" n="21"/>ימים על שנה תרגזנה <milestone type="line" n="22"/>בטחות כי כלה בציר אסף <milestone type="line" n="23"/>בלי יבוא</verse>
+<verse osisID="Isa.32.11">חרדו שאננות <milestone type="line" n="24"/>רגזה בטחות פשטה וערה <milestone type="line" n="25"/>וחגורה על חלצים</verse>
+<verse osisID="Isa.32.12">על <milestone type="line" n="26"/>שדים ספדים על שדי <milestone type="line" n="27"/>חמד על גפן פריה</verse>
+<verse osisID="Isa.32.13">על <milestone type="line" n="28"/>אדמת עמי קוץ שמיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

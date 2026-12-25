@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+16c01a9161,leitura,acentos,4,[רִ֥]יבְכֶ֖ם,רִ֥,רִ,רִֽ,,certeza
+f268028831,leitura,acentos,5,הַ[גִּ֨]ישׁוּ֨,גִּ֨,גִּ,גִּ֨,,certeza
+a0f60e4f36,leitura,vogais,5,[עַ]צֻמ֣וֹתֵיכֶ֔ם,עַ,עֲ,עֲ,,certeza
+6d60aa250f,conferir,,6,יַ[עֲ]קֹ֥ב,עֲ,עֲ,עֲ,,certeza
+86f1e30b8b,leitura,acentos,6,יַ[גִּ֨]ישׁוּ֨,גִּ֨,גִּ,גִּ֨,,certeza
+322bdc9fc9,conferir,,7,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+3b96c64a51,conferir,,10,אַ[חֲ]רִיתָ֔ן,חֲ,חֲ,חֲ,,certeza
+e0d73e2250,leitura,vogais,11,הַשְׁמִי[עֻ֥]נוּ,עֻ֥,עֶ֥,עֻֽ,,certeza
+e68fcd1a8c,leitura,acentos,11,הַגִּ֨יד[וּ֨],וּ֨,וּ,וּ֙,,certeza
+782e6550ce,conferir,,12,[אֱ]לֹהִ֖ים,אֱ,אֱ,אֱ,,certeza
+9291cc0968,variante?,consoantes,14,[תִ]רְאֶ֥,תִ,תִ,וְנִ,,certeza
+59ef9b7894,conferir,,14,יַ[חְ]דָּ֥ו,חְ,חְ,חְ,,certeza
+088ccb6287,qere esperado,qere,14,תִרְאֶ֥,sem nota,sem nota,ונראה,,revisar

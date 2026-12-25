@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p231-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.30">
+<verse osisID="Isa.30.30"><milestone type="line" n="1"/>בְּזַעַף אַף וְלַהַב אֵשׁ אוֹכֵלָה <milestone type="line" n="2"/>נֶפֶץ וָזֶרֶם וְאֶבֶן בָּרָד</verse>
+<verse osisID="Isa.30.31">כִּי <milestone type="line" n="3"/>מִקּוֹל יְהוָה יֵחַת אַשּׁוּר <milestone type="line" n="4"/>בַּשֵּׁבֶט יַכֶּה</verse>
+<verse osisID="Isa.30.32">וְהָיָה כֹּל <seg type="x-duvidosa">מַעֲבַר</seg> <milestone type="line" n="5"/>מַטֵּה מוּסָדָה אֲשֶׁר יָנִיחַ <milestone type="line" n="6"/>יְהוָה עָלָיו בְּתֻפִּים וּבְכִנֹּרוֹת <milestone type="line" n="7"/>וּבְמִלְחֲמוֹת תְּנוּפָה נִלְחַם <milestone type="line" n="8"/><seg type="x-ketiv">בָּה</seg><note type="variant" subType="x-incerta"><catchWord>בה</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Isa.30.33">כִּי עָרוּךְ מֵאֶתְמוּל תָּפְתֶּה <milestone type="line" n="9"/>גַּם <seg type="x-ketiv">הִוא</seg><note type="variant" subType="x-incerta"><catchWord>הוא</catchWord><rdg type="x-qere-sem-nota"/></note> לַמֶּלֶךְ הוּכָן הֶעְמִיק <milestone type="line" n="10"/>הִרְחִב מְדֻרָתָהּ אֵשׁ וְעֵצִים <milestone type="line" n="11"/>הַרְבֵּה נִשְׁמַת יְהוָה כְּנַחַל <milestone type="line" n="12"/>גָּפְרִית בֹּעֲרָה בָּהּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

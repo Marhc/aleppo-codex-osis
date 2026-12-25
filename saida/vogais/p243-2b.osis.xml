@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p243-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.45">
+<verse osisID="Isa.45.1"><milestone type="line" n="17"/>כֹּה אָמַר יְהוָה לִמְשִׁיחוֹ <milestone type="line" n="18"/>לְכוֹרֶשׁ אֲשֶׁר <seg type="x-duvidosa">הֶחֱזַקְתִּי</seg> <milestone type="line" n="19"/>בִימִינוֹ לְרַד לְפָנָיו גּוֹיִם <milestone type="line" n="20"/>וּמָתְנֵי מְלָכִים אֲפַתֵּחַ <milestone type="line" n="21"/>לִפְתֹּחַ לְפָנָיו דְּלָתַיִם <milestone type="line" n="22"/>וּשְׁעָרִים לֹא יִסָּגֵרוּ</verse>
+<verse osisID="Isa.45.2">אֲנִי <milestone type="line" n="23"/>לְפָנֶיךָ אֵלֵךְ וַהֲדוּרִים <milestone type="line" n="24"/><seg type="x-ketiv"><seg type="x-duvidosa">אֲוַשֵּׁר</seg></seg><note type="variant" subType="x-incerta"><catchWord>אושר</catchWord><rdg type="x-qere-sem-nota"/></note> דַּלְתוֹת נְחוּשָׁה <milestone type="line" n="25"/>אֲשַׁבֵּר וּבְרִיחֵי בַרְזֶל <milestone type="line" n="26"/>אֲגַדֵּעַ</verse>
+<verse osisID="Isa.45.3">וְנָתַתִּי לְךָ אוֹצְרוֹת <milestone type="line" n="27"/>חֹשֶׁךְ וּמַטְמֻנֵי מִסְתָּרִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

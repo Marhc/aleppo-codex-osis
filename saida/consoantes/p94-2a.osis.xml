@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.18">
-<verse osisID="1Sam.18.21"><milestone type="line" n="1"/><seg type="x-duvidosa">נתחתן</seg> בי היום</verse>
+<verse osisID="1Sam.18.21"><milestone type="line" n="1"/>תתחתן בי היום</verse>
 <verse osisID="1Sam.18.22">ויצו שאול <milestone type="line" n="2"/>את עבדו דברו אל דוד <milestone type="line" n="3"/>בלט לאמר הנה חפץ בך <milestone type="line" n="4"/>המלך וכל עבדיו אהבוך <milestone type="line" n="5"/>ועתה התחתן במלך</verse>
 <verse osisID="1Sam.18.23">וידברו <milestone type="line" n="6"/>עבדי שאול באזני דוד <milestone type="line" n="7"/>את הדברים האלה ויאמר <milestone type="line" n="8"/>דוד <seg type="x-duvidosa">הנקלה</seg> בעיניכם <milestone type="line" n="9"/>התחתן במלך ואנכי איש <milestone type="line" n="10"/>רש ונקלה</verse>
 <verse osisID="1Sam.18.24">ויגדו עבדי <milestone type="line" n="11"/>שאול לו לאמר כדברים <milestone type="line" n="12"/>האלה דבר דוד</verse>

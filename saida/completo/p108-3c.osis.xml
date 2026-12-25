@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.30">
-<verse osisID="1Sam.30.19"><milestone type="line" n="14"/><seg type="x-duvidosa">דָיִֽד</seg></verse>
+<verse osisID="1Sam.30.19"><milestone type="line" n="14"/>דָּוִֽד</verse>
 <verse osisID="1Sam.30.20">וַיִּקַּ֣ח <seg type="x-duvidosa">דָּוִ֔ד</seg> אֶת־כָּל־<milestone type="line" n="15"/>הַצֹּ֖אן וְהַבָּקָ֑ר <seg type="x-duvidosa">נָהֲג֗וּ</seg> לִפְנֵי֙ <milestone type="line" n="16"/>הַמִּקְנֶ֣ה הַה֔וּא וַיֹּ֣אמְר֔וּ <milestone type="line" n="17"/>זֶ֖ה שְׁלַ֥ל דָּוִֽד</verse>
 <verse osisID="1Sam.30.21">וַיָּבֹ֣א דָוִ֗ד <milestone type="line" n="18"/>אֶל־מָאתַ֨יִם הָאֲנָשִׁ֜ים <milestone type="line" n="19"/>אֲשֶֽׁר־פִּגְּר֣וּ׀ מִלֶּ֣כֶת׀ אַחֲרֵ֣י <milestone type="line" n="20"/>דָוִ֗ד וַיֹּֽשִׁיבֻם֙ בְּנַ֣חַל הַבְּשׂ֔וֹר <milestone type="line" n="21"/>וַיֵּֽצְאוּ֙ לִקְרַ֣את דָּוִ֔ד <milestone type="line" n="22"/>וְלִקְרַ֖את הָעָ֣ם אֲשֶׁר־אִתּ֑וֹ <milestone type="line" n="23"/>וַיִּגַּ֤שׁ דָּוִד֙ אֶת־הָעָ֔ם וַיִּשְׁאַ֥ל <milestone type="line" n="24"/>לָהֶ֖ם לְשָׁלֽוֹם</verse>
 <verse osisID="1Sam.30.22"><milestone type="line" n="25"/>וַיַּ֜עַן כָּל־אִֽישׁ־רָ֣ע <seg type="x-duvidosa">וּבְלִיעַל</seg></verse>

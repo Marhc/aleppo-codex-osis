@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p230-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.30">
+<verse osisID="Isa.30.27"><milestone type="line" n="15"/>הנה שם יהוה בא ממרחק <milestone type="line" n="16"/>בער אפו וכבד משאה <milestone type="line" n="17"/>שפתיו מלאו זעם ולשונו <milestone type="line" n="18"/><seg type="x-duvidosa">כאש</seg> אכלת</verse>
+<verse osisID="Isa.30.28">ורוחו כנחל <milestone type="line" n="19"/>שוטף עד צואר יחצה <milestone type="line" n="20"/>להנפה גוים בנפת שוא <milestone type="line" n="21"/>ורסן מתעה על לחיי <seg type="x-duvidosa">עמים</seg></verse>
+<verse osisID="Isa.30.29"><milestone type="line" n="22"/>השיר יהיה לכם כליל <milestone type="line" n="23"/>התקדש חג ושמחת לבב <milestone type="line" n="24"/>כהולך בחליל לבוא בהר <milestone type="line" n="25"/>יהוה אל צור ישראל</verse>
+<verse osisID="Isa.30.30"><milestone type="line" n="26"/>והשמיע יהוה את הוד <milestone type="line" n="27"/>קולו ונחת זרועו יראה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

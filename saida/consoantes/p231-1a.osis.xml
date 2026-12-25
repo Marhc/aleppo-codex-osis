@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p231-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.30">
+<verse osisID="Isa.30.30"><milestone type="line" n="1"/>בזעף אף ולהב אש אוכלה <milestone type="line" n="2"/>נפץ וזרם ואבן ברד</verse>
+<verse osisID="Isa.30.31">כי <milestone type="line" n="3"/>מקול יהוה יחת אשור <milestone type="line" n="4"/>בשבט יכה</verse>
+<verse osisID="Isa.30.32">והיה כל <seg type="x-duvidosa">מעבר</seg> <milestone type="line" n="5"/>מטה מוסדה אשר יניח <milestone type="line" n="6"/>יהוה עליו בתפים ובכנרות <milestone type="line" n="7"/>ובמלחמות תנופה נלחם <milestone type="line" n="8"/><seg type="x-ketiv">בה</seg><note type="variant" subType="x-incerta"><catchWord>בה</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Isa.30.33">כי ערוך מאתמול תפתה <milestone type="line" n="9"/>גם <seg type="x-ketiv">הוא</seg><note type="variant" subType="x-incerta"><catchWord>הוא</catchWord><rdg type="x-qere-sem-nota"/></note> למלך הוכן העמיק <milestone type="line" n="10"/>הרחב מדרתה אש ועצים <milestone type="line" n="11"/>הרבה נשמת יהוה כנחל <milestone type="line" n="12"/>גפרית בערה בה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

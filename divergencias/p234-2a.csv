@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1fce39ee7d,variante?,acentos,1,וְ[כִ֥]י־,כִ֥,כִ֥,כִ,,certeza
+18315ba80e,conferir,,2,[אֱ]לֹהֵ֖ינוּ,אֱ,אֱ,אֱ,,certeza
+8c76ad071e,leitura,acentos,2,אֱלֹ[הֵ֖]ינוּ,הֵ֖,הֵ֑,הֵ֖,,certeza
+560c3a0ae6,conferir,,3,בָּטָ֑[חְ]נוּ,חְ,חְ,חְ,,certeza
+f6a6e1e7dd,conferir,,3,[הֲ]לוֹא־,הֲ,הֲ,הֲ,,certeza
+d0ffafc0b1,conferir,,3,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+219c50f895,leitura,consoantes,4,חִזְקִיָּ֨[ה]וּ֨,ה,ח,ה,,certeza
+807a5398bb,leitura,vogais,5,וַ[יֹּ֤]אמֶר,יֹּ֤,יֹ֤,יֹּ֤,,certeza
+2c0af50ab5,leitura,acentos,6,[לִ]יהוּדָה֨,לִ,לִ֥,לִֽ,,certeza
+94b67a0df4,conferir,,7,תִּ֥שְׁתַּ[חֲ]ו֥וּ,חֲ,חֲ,חֲ,,certeza
+1e406025ca,leitura,consoantes,7,תִּ֥שְׁתַּחֲ[]ו֥וּ,,ר֥,,,certeza
+977683510f,leitura,vogais acentos,7,תִּ֥שְׁתַּחֲ[ו֥]וּ,ו֥,וּ,וֽ,,certeza
+083ec2c17c,leitura,consoantes,7,תִּ֥שְׁתַּחֲו֥[וּ],וּ,,וּ,,certeza
+1af6522c9c,conferir,,9,[אֲ]דֹנִ֖י,אֲ,אֲ,אֲ,,certeza
+8f2604d6e4,leitura,acentos,9,וְאֶתְּ[נָ֤]ה,נָ֤,נָ,נָ֤,,certeza
+87712ddb32,conferir,,12,[עֲ]לֵיהֶ֥ם,עֲ,עֲ,עֲ,,certeza
+897ed9590d,variante?,acentos,12,[אֵ]ת,אֵ,אֵ,אֵ֠,,certeza
+44e4600c8a,conferir,,13,[אֲ]דֹנִ֖י,אֲ,אֲ,אֲ,,certeza
+c9853e16e4,variante?,vogais,14,הַ[קְּ]טַנִּ֑ים,קְּ,קְּ,קְ,,certeza
+0058cd35b4,conferir,,16,[הֲ]מִבַּלְעֲדֵ֣י,הֲ,הֲ,הֲ,,certeza
+6583cae7d5,conferir,,16,הֲמִבַּלְ[עֲ]דֵ֣י,עֲ,עֲ,עֲ,,certeza
+ea1e688282,variante?,acentos,18,לְהַשְׁחִי[תָ֤]הּ,תָ֤,תָ֤,תָ֑,,certeza
+b17dc470f4,conferir,,19,[עֲ]לֵ֛ה,עֲ,עֲ,עֲ,,certeza
+919cf08c8a,variante?,vogais,22,רַ[בְ־],בְ־,בְ־,ב־,,certeza
+b36624c5bb,conferir,,23,[עֲ]בָדֶ֨יךָ֨,עֲ,עֲ,עֲ,,certeza
+40dfe25dfc,conferir,,23,[אֲ]רָמִ֔ית,אֲ,אֲ,אֲ,,certeza
+1832367c7d,conferir,,24,[אֲ]נָ֑חְנוּ,אֲ,אֲ,אֲ,,certeza
+7ddce6193d,conferir,,24,אֲנָ֑[חְ]נוּ,חְ,חְ,חְ,,certeza
+9dc2be7a5d,conferir,,26,[אֲ]שֶׁ֖ר,אֲ,אֲ,אֲ,,certeza
+640c454281,variante?,vogais,27,רַ[בְ־],בְ־,בְ־,ב־,,certeza
+0918ea985a,conferir,,28,[אֲ]דֹנֶ֤יךָ,אֲ,אֲ,אֲ,,certeza
+058c9ca160,variante?,vogais acentos,28,שְׁלָ[חָ]נִי,חָ,חָ,חַ֣,,certeza
+2ddd879477,conferir,,28,[אֲ]דֹנִ֔י,אֲ,אֲ,אֲ,,certeza

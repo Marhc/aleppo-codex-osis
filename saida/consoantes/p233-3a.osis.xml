@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p233-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.34">
+<verse osisID="Isa.34.17"><milestone type="line" n="1"/>לדור ודור ישכנו בה</verse>
+</chapter>
+<chapter osisID="Isa.35">
+<verse osisID="Isa.35.1"><milestone type="line" n="2"/>יששום מדבר וציה <milestone type="line" n="3"/>ותגל ערבה ותפרח כחבצלת</verse>
+<verse osisID="Isa.35.2"><milestone type="line" n="4"/>פרח תפרח ותגל אף גילת <milestone type="line" n="5"/>ורנן כבוד הלבנון נתן לה <milestone type="line" n="6"/>הדר הכרמל והשרון המה <milestone type="line" n="7"/>יראו כבוד יהוה הדר אלהינו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

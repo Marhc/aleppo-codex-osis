@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p236-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.37">
+<verse osisID="Isa.37.34"><milestone type="line" n="1"/>ואל העיר הזאת לא יבוא <milestone type="line" n="2"/>נאם יהוה</verse>
+<verse osisID="Isa.37.35">וגנותי על העיר <milestone type="line" n="3"/>הזאת להושיעה למעני <milestone type="line" n="4"/>ולמען דוד עבדי</verse>
+<verse osisID="Isa.37.36"><milestone type="line" n="5"/>ויצא מלאך יהוה <milestone type="line" n="6"/>ויכה במחנה אשור מאה <milestone type="line" n="7"/>ושמנים וחמשה אלף <milestone type="line" n="8"/>וישכימו בבקר והנה <seg type="x-duvidosa">כלם</seg> <milestone type="line" n="9"/>פגרים מתים</verse>
+<verse osisID="Isa.37.37">ויסע וילך <milestone type="line" n="10"/>וישב סנחריב <seg type="x-duvidosa">מלך</seg> אשור <milestone type="line" n="11"/>וישב בנינוה</verse>
+<verse osisID="Isa.37.38">ויהי הוא <milestone type="line" n="12"/>משתחוה בית נסרך אלהיו <milestone type="line" n="13"/><seg type="x-duvidosa">ואדרמלך</seg> ושראצר בניו <milestone type="line" n="14"/>הכהו בחרב והמה נמלטו <milestone type="line" n="15"/>ארץ אררט וימלך אסר <milestone type="line" n="16"/>חדן בנו תחתיו</verse>
+</chapter>
+<chapter osisID="Isa.38">
+<verse osisID="Isa.38.1"><milestone type="line" n="17"/>בימים ההם חלה <milestone type="line" n="18"/>חזקיהו למות ויבוא אליו <milestone type="line" n="19"/><seg type="x-duvidosa">ישעיהו</seg> בן אמוץ הנביא <milestone type="line" n="20"/>ויאמר אליו כה אמר יהוה <milestone type="line" n="21"/>צו לביתך כי מת אתה <milestone type="line" n="22"/>ולא תחיה</verse>
+<verse osisID="Isa.38.2">ויסב <seg type="x-duvidosa">חזקיהו</seg> <milestone type="line" n="23"/>פניו אל הקיר ויתפלל <milestone type="line" n="24"/>אל יהוה</verse>
+<verse osisID="Isa.38.3">ויאמר אנה יהוה <milestone type="line" n="25"/>זכר נא את אשר התהלכתי <milestone type="line" n="26"/>לפניך באמת ובלב שלם <milestone type="line" n="27"/>והטוב בעיניך עשיתי <milestone type="line" n="28"/><seg type="x-duvidosa">ויבך</seg> חזקיהו בכי גדול</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

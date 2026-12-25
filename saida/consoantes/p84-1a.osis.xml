@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.12">
-<verse osisID="1Sam.12.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וכאבתיכם</seg></verse>
+<verse osisID="1Sam.12.15"><milestone type="line" n="1"/>ובאבתיכם</verse>
 <verse osisID="1Sam.12.16">גם עתה התיצבו <milestone type="line" n="2"/>וראו את הדבר הגדול הזה <milestone type="line" n="3"/>אשר יהוה עשה לעיניכם</verse>
 <verse osisID="1Sam.12.17"><milestone type="line" n="4"/>הלוא קציר חטים היום <milestone type="line" n="5"/>אקרא אל יהוה ויתן קלות <milestone type="line" n="6"/>ומטר ודעו וראו כי רעתכם <milestone type="line" n="7"/>רבה אשר עשיתם בעיני <milestone type="line" n="8"/>יהוה לשאול לכם מלך</verse>
 <verse osisID="1Sam.12.18"><milestone type="line" n="9"/>ויקרא שמואל אל <milestone type="line" n="10"/>יהוה ויתן יהוה קלת ומטר <milestone type="line" n="11"/>ביום ההוא ויירא כל העם <milestone type="line" n="12"/>מאד את יהוה ואת שמואל</verse>

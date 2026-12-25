@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p239-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.41">
+<verse osisID="Isa.41.13"><milestone type="line" n="1"/>כי אני יהוה אלהיך מחזיק <milestone type="line" n="2"/>ימינך <seg type="x-duvidosa">האמר</seg> לך אל <milestone type="line" n="3"/>תירא אני עזרתיך</verse>
+<verse osisID="Isa.41.14"><milestone type="line" n="4"/>אל תיראי תולעת <milestone type="line" n="5"/>יעקב מתי ישראל אני <milestone type="line" n="6"/>עזרתיך נאם יהוה וגאלך <milestone type="line" n="7"/>קדוש ישראל</verse>
+<verse osisID="Isa.41.15">הנה <milestone type="line" n="8"/>שמתיך למורג חרוץ <milestone type="line" n="9"/>חדש בעל פיפיות תדוש <milestone type="line" n="10"/>הרים ותדק וגבעות כמץ <milestone type="line" n="11"/>תשים</verse>
+<verse osisID="Isa.41.16">תזרם ורוח תשאם <milestone type="line" n="12"/>וסערה תפיץ אותם ואתה <milestone type="line" n="13"/>תגיל ביהוה בקדוש <milestone type="line" n="14"/>ישראל תתהלל</verse>
+<verse osisID="Isa.41.17"><milestone type="line" n="15"/>העניים והאביונים <milestone type="line" n="16"/>מבקשים מים ואין <milestone type="line" n="17"/>לשונם בצמא נשתה <milestone type="line" n="18"/>אני יהוה אענם אלהי <milestone type="line" n="19"/>ישראל לא אעזבם</verse>
+<verse osisID="Isa.41.18"><milestone type="line" n="20"/>אפתח על שפיים נהרות <milestone type="line" n="21"/>ובתוך בקעות מעינות <milestone type="line" n="22"/>אשים מדבר לאגם מים <milestone type="line" n="23"/>וארץ ציה למוצאי מים</verse>
+<verse osisID="Isa.41.19"><milestone type="line" n="24"/>אתן במדבר ארז שטה <milestone type="line" n="25"/>והדס ועץ שמן אשים <milestone type="line" n="26"/>בערבה ברוש תדהר <milestone type="line" n="27"/>ותאשור יחדו</verse>
+<verse osisID="Isa.41.20">למען יראו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p231-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.32">
+<verse osisID="Isa.32.1"><milestone type="line" n="23"/>הֵ֥ן לְצֶ֖דֶק יִמְלָךְ־מֶ֑לֶךְ <milestone type="line" n="24"/>וּלְשָׂרִ֖ים לְמִשְׁפָּ֥ט יָשֹֽׂרוּ</verse>
+<verse osisID="Isa.32.2"><milestone type="line" n="25"/>וְהָיָה־אִ֥ישׁ כְּמַחֲבֵא־ר֖וּחַ <milestone type="line" n="26"/>וְסֵ֣תֶר זָ֑רֶם כְּפַלְגֵי־מַ֣יִם <milestone type="line" n="27"/>בְּצָי֔וֹן כְּצֵ֥ל סֶלַע־כָּבֵ֖ד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

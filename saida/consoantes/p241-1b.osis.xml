@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p241-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.42">
+<verse osisID="Isa.42.18"><milestone type="line" n="6"/>החרשים שמעו והעורים <milestone type="line" n="7"/>הביטו לראות</verse>
+<verse osisID="Isa.42.19">מי עור כי <milestone type="line" n="8"/>אם עבדי וחרש כמלאכי <milestone type="line" n="9"/>אשלח מי עור כמשלם <milestone type="line" n="10"/>ועור כעבד יהוה</verse>
+<verse osisID="Isa.42.20"><seg type="x-ketiv"><seg type="x-duvidosa">ראית</seg></seg><note type="variant" subType="x-incerta"><catchWord>ראית</catchWord><rdg type="x-qere-sem-nota"/></note> רבות <milestone type="line" n="11"/>ולא תשמר פקוח אזנים <milestone type="line" n="12"/>ולא ישמע</verse>
+<verse osisID="Isa.42.21">יהוה חפץ <milestone type="line" n="13"/>למען צדקו יגדיל תורה <milestone type="line" n="14"/>ויאדיר</verse>
+<verse osisID="Isa.42.22">והוא עם בזוז <milestone type="line" n="15"/>ושסוי הפח בחורים כלם <milestone type="line" n="16"/>ובבתי כלאים החבאו היו <milestone type="line" n="17"/>לבז ואין מציל משסה <milestone type="line" n="18"/>ואין אמר השב</verse>
+<verse osisID="Isa.42.23">מי בכם <milestone type="line" n="19"/>יאזין זאת יקשב וישמע <milestone type="line" n="20"/>לאחור</verse>
+<verse osisID="Isa.42.24">מי נתן <seg type="x-ketiv">למשוסה</seg><note type="variant" subType="x-incerta"><catchWord>למשוסה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="21"/>יעקב וישראל <seg type="x-duvidosa">לבזזים</seg> <milestone type="line" n="22"/>הלוא יהוה זו חטאנו לו <milestone type="line" n="23"/>ולא אבו בדרכיו הלוך <milestone type="line" n="24"/>ולא שמעו בתורתו</verse>
+<verse osisID="Isa.42.25">וישפך <milestone type="line" n="25"/>עליו חמה אפו ועזוז מלחמה <milestone type="line" n="26"/>ותלהטהו מסביב ולא ידע <milestone type="line" n="27"/>ותבער בו ולא ישים <seg type="x-duvidosa">על</seg> <seg type="x-duvidosa">לב</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

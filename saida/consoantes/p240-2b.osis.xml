@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p240-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.42">
+<verse osisID="Isa.42.1"><milestone type="line" n="6"/>הן עבדי אתמך בו בחירי <milestone type="line" n="7"/>רצתה נפשי נתתי רוחי <milestone type="line" n="8"/>עליו משפט לגוים יוציא</verse>
+<verse osisID="Isa.42.2"><milestone type="line" n="9"/>לא יצעק ולא ישא ולא <milestone type="line" n="10"/>ישמיע בחוץ קולו</verse>
+<verse osisID="Isa.42.3">קנה <milestone type="line" n="11"/>רצוץ לא ישבור ופשתה <milestone type="line" n="12"/>כהה לא יכבנה לאמת <milestone type="line" n="13"/>יוציא משפט</verse>
+<verse osisID="Isa.42.4">לא יכהה <milestone type="line" n="14"/>ולא ירוץ עד ישים <milestone type="line" n="15"/>בארץ משפט ולתורתו <milestone type="line" n="16"/>איים <seg type="x-duvidosa">ייחילו</seg></verse>
+<verse osisID="Isa.42.5"><milestone type="line" n="17"/>כה אמר האל יהוה בורא <milestone type="line" n="18"/>השמים ונוטיהם רקע <milestone type="line" n="19"/>הארץ וצאצאיה נתן <milestone type="line" n="20"/>נשמה לעם עליה ורוח <milestone type="line" n="21"/>להלכים בה</verse>
+<verse osisID="Isa.42.6">אני יהוה <milestone type="line" n="22"/>קראתיך בצדק ואחזק <milestone type="line" n="23"/>בידך ואצרך ואתנך לברית <milestone type="line" n="24"/>עם לאור גוים</verse>
+<verse osisID="Isa.42.7">לפקח עינים <milestone type="line" n="25"/>עורות להוציא ממסגר <milestone type="line" n="26"/>אסיר מבית כלא ישבי חשך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

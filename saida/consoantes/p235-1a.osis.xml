@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p235-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.36">
+<verse osisID="Isa.36.18"><milestone type="line" n="1"/>אשור</verse>
+<verse osisID="Isa.36.19">איה אלהי חמת וארפד <milestone type="line" n="2"/>איה אלהי ספרוים וכי הצילו <milestone type="line" n="3"/>את שמרון מידי</verse>
+<verse osisID="Isa.36.20">מי בכל <milestone type="line" n="4"/>אלהי הארצות האלה אשר <milestone type="line" n="5"/>הצילו את ארצם מידי <milestone type="line" n="6"/>כי יציל יהוה את ירושלם <milestone type="line" n="7"/>מידי</verse>
+<verse osisID="Isa.36.21">ויחרישו ולא ענו <milestone type="line" n="8"/>אתו דבר כי מצות המלך <milestone type="line" n="9"/>היא לאמר לא תענהו</verse>
+<verse osisID="Isa.36.22"><milestone type="line" n="10"/>ויבא אליקים בן חלקיהו <milestone type="line" n="11"/>אשר על <seg type="x-duvidosa">הבית</seg> ושבנא <milestone type="line" n="12"/><seg type="x-duvidosa">הסופר</seg> ויואח בן אסף המזכיר <milestone type="line" n="13"/>אל חזקיהו קרועי בגדים <milestone type="line" n="14"/>ויגידו לו את דברי <seg type="x-duvidosa">רב</seg> שקה</verse>
+</chapter>
+<chapter osisID="Isa.37">
+<verse osisID="Isa.37.1"><milestone type="line" n="15"/><seg type="x-duvidosa">ויהי</seg> <seg type="x-duvidosa">כשמע</seg> המלך <milestone type="line" n="16"/>חזקיהו ויקרע את בגדיו <milestone type="line" n="17"/>ויתכס בשק ויבא בית יהוה</verse>
+<verse osisID="Isa.37.2"><milestone type="line" n="18"/>וישלח את אליקים אשר <milestone type="line" n="19"/>על הבית ואת שבנא <milestone type="line" n="20"/>הסופר ואת זקני הכהנים <milestone type="line" n="21"/>מתכסים בשקים אל <milestone type="line" n="22"/>ישעיהו בן אמוץ הנביא</verse>
+<verse osisID="Isa.37.3"><milestone type="line" n="23"/>ויאמרו אליו כה אמר <milestone type="line" n="24"/>חזקיהו יום צרה ותוכחה <milestone type="line" n="25"/>ונאצה היום הזה כי באו <milestone type="line" n="26"/>בנים עד משבר וכח אין <milestone type="line" n="27"/>ללדה</verse>
+<verse osisID="Isa.37.4">אולי ישמע יהוה <milestone type="line" n="28"/>אלהיך את דברי <seg type="x-duvidosa">רב</seg> שקה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

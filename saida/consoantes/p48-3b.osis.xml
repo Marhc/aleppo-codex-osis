@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.30"><milestone type="line" n="2"/><seg type="x-duvidosa">בר</seg> <seg type="x-duvidosa">שלל</seg> <seg type="x-duvidosa">צבעים</seg> <seg type="x-duvidosa">לסיסרא</seg> <seg type="x-duvidosa">שלל</seg> <seg type="x-duvidosa">צבעים</seg> <seg type="x-duvidosa">רקמה</seg> <seg type="x-duvidosa">כרע</seg></verse>
+<verse osisID="Judg.5.30"><milestone type="line" n="2"/><seg type="x-duvidosa">בר</seg> <seg type="x-duvidosa">שלל</seg> <seg type="x-duvidosa">צבעים</seg> <seg type="x-duvidosa">לסיסרא</seg> <seg type="x-duvidosa">שלל</seg> <seg type="x-duvidosa">צבעים</seg> <seg type="x-duvidosa">רקמה</seg> <seg type="x-duvidosa">צבע</seg></verse>
 </chapter>
 </div>
 </osisText>

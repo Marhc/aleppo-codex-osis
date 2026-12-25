@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p249-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.52">
+<verse osisID="Isa.52.1"><milestone type="line" n="2"/>עורי עורי לבשי <seg type="x-duvidosa">עזך</seg> ציון <milestone type="line" n="3"/>לבשי בגדי תפארתך <milestone type="line" n="4"/><seg type="x-duvidosa">ירושלם</seg> עיר הקדש כי <milestone type="line" n="5"/>לא יוסיף יבא בך עוד <milestone type="line" n="6"/>ערל וטמא</verse>
+<verse osisID="Isa.52.2">התנערי <milestone type="line" n="7"/>מעפר קומי שבי ירושלם <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">התפתחו</seg></seg><note type="variant" subType="x-incerta"><catchWord>התפתחו</catchWord><rdg type="x-qere-sem-nota"/></note> מוסרי צוארך <milestone type="line" n="9"/>שביה בת ציון</verse>
+<verse osisID="Isa.52.3"><milestone type="line" n="10"/>כי כה אמר יהוה חנם <milestone type="line" n="11"/>נמכרתם ולא בכסף תגאלו</verse>
+<verse osisID="Isa.52.4"><milestone type="line" n="12"/>כי כה אמר <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="13"/>יהוה מצרים ירד עמי <milestone type="line" n="14"/>בראשנה לגור שם ואשור <milestone type="line" n="15"/>באפס עשקו</verse>
+<verse osisID="Isa.52.5">ועתה <seg type="x-ketiv"><seg type="x-duvidosa">מי</seg></seg> <milestone type="line" n="16"/><seg type="x-ketiv">לי</seg><note type="variant" subType="x-incerta"><catchWord>מי לי</catchWord><rdg type="x-qere-sem-nota"/></note> פה נאם יהוה כי לקח <milestone type="line" n="17"/>עמי חנם <seg type="x-ketiv">משלו</seg><note type="variant" subType="x-incerta"><catchWord>משלו</catchWord><rdg type="x-qere-sem-nota"/></note> יהילילו <milestone type="line" n="18"/>נאם יהוה ותמיד כל היום <milestone type="line" n="19"/>שמי מנאץ</verse>
+<verse osisID="Isa.52.6">לכן ידע עמי <milestone type="line" n="20"/>שמי לכן ביום ההוא כי אני <milestone type="line" n="21"/>הוא <seg type="x-duvidosa">המדבר</seg> הנני</verse>
+<verse osisID="Isa.52.7"><milestone type="line" n="22"/>מה נאוו על ההרים <milestone type="line" n="23"/>רגלי מבשר משמיע שלום <milestone type="line" n="24"/>מבשר טוב משמיע <milestone type="line" n="25"/>ישועה אמר לציון מלך <milestone type="line" n="26"/>אלהיך</verse>
+<verse osisID="Isa.52.8">קול צפיך נשאו <milestone type="line" n="27"/>קול יחדו ירננו כי עין בעין</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

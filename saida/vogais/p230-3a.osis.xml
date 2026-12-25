@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p230-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.30">
+<verse osisID="Isa.30.23"><milestone type="line" n="1"/><seg type="x-duvidosa">הָאֲדָמָה</seg> וְהָיָה דָשֵׁן וְשָׁמֵן <milestone type="line" n="2"/>יִרְעֶה מִקְנֶיךָ בַּיּוֹם הַהוּא <milestone type="line" n="3"/>כַּר נִרְחָב</verse>
+<verse osisID="Isa.30.24">וְהָאֲלָפִים וְהָעֲיָרִים <milestone type="line" n="4"/>עֹבְדֵי הָאֲדָמָה בְּלִיל <milestone type="line" n="5"/>חָמִיץ יֹאכֵלוּ אֲשֶׁר זֹרֶה <milestone type="line" n="6"/>בָרַחַת וּבַמִּזְרֶה</verse>
+<verse osisID="Isa.30.25">וְהָיָה עַל <milestone type="line" n="7"/>כָּל הַר גָּבֹהַ וְעַל כָּל גִּבְעָה <milestone type="line" n="8"/>נִשָּׂאָה פְּלָגִים יִבְלֵי מָיִם <milestone type="line" n="9"/>בְּיוֹם הֶרֶג רָב בִּנְפֹל מִגְדָּלִים</verse>
+<verse osisID="Isa.30.26"><milestone type="line" n="10"/>וְהָיָה <seg type="x-duvidosa">אוֹר</seg> הַלְּבָנָה כְּאוֹר <milestone type="line" n="11"/>הַחַמָּה וְאוֹר הַחַמָּה <seg type="x-duvidosa">יִהְיֶה</seg> <milestone type="line" n="12"/>שִׁבְעָתַיִם כְּאוֹר שִׁבְעַת <milestone type="line" n="13"/>הַיָּמִים בְּיוֹם חֲבֹשׁ יְהוָה <milestone type="line" n="14"/>אֶת שֶׁבֶר עַמּוֹ <seg type="x-duvidosa">וּמַחַץ</seg> מַכָּתוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

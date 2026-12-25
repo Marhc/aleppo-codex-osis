@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p237-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.38">
+<verse osisID="Isa.38.4"><milestone type="line" n="2"/>ויהי דבר יהוה אל <milestone type="line" n="3"/>ישעיהו לאמר</verse>
+<verse osisID="Isa.38.5">הלוך <milestone type="line" n="4"/>ואמרת אל חזקיהו כה אמר <milestone type="line" n="5"/>יהוה אלהי דוד אביך <milestone type="line" n="6"/>שמעתי את תפלתך ראיתי <milestone type="line" n="7"/>את דמעתך הנני יוסף על <milestone type="line" n="8"/>ימיך חמש עשרה שנה</verse>
+<verse osisID="Isa.38.6"><milestone type="line" n="9"/>ומכף מלך אשור אצילך <milestone type="line" n="10"/>ואת העיר הזאת וגנותי <milestone type="line" n="11"/>על העיר הזאת</verse>
+<verse osisID="Isa.38.7">וזה לך <milestone type="line" n="12"/>האות מאת יהוה אשר <milestone type="line" n="13"/>יעשה יהוה את הדבר הזה <milestone type="line" n="14"/>אשר דבר</verse>
+<verse osisID="Isa.38.8">הנני משיב את <milestone type="line" n="15"/>צל המעלות אשר ירדה <milestone type="line" n="16"/>במעלות אחז בשמש <milestone type="line" n="17"/>אחרנית עשר מעלות ותשב <milestone type="line" n="18"/>השמש עשר מעלות <milestone type="line" n="19"/>במעלות אשר ירדה</verse>
+<verse osisID="Isa.38.9"><milestone type="line" n="20"/>מכתב לחזקיהו <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="21"/><seg type="x-duvidosa">יהודה</seg> בחלתו ויחי מחליו</verse>
+<verse osisID="Isa.38.10"><milestone type="line" n="22"/>אני <seg type="x-duvidosa">אמרתי</seg> בדמי ימי <milestone type="line" n="23"/><seg type="x-duvidosa">אלכה</seg> בשערי שאול <milestone type="line" n="24"/>פקדתי יתר שנותי</verse>
+<verse osisID="Isa.38.11">אמרתי <milestone type="line" n="25"/>לא אראה יה יה בארץ <milestone type="line" n="26"/>החיים לא אביט אדם עוד <milestone type="line" n="27"/>עם יושבי חדל</verse>
+<verse osisID="Isa.38.12"><seg type="x-duvidosa">דורי</seg> נסע <milestone type="line" n="28"/>ונגלה מני כאהל רעי <milestone type="line" n="29"/>קפדתי כארג חיי מדלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
