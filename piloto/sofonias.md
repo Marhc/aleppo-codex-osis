@@ -37,7 +37,7 @@ Primeiro livro completo do projeto. Dez trechos novos (`sofonias-01` a `sofonias
 | 2:4 `כי` | kaf | O bet da coluna tem calcanhar à direita; esta letra não tem. |
 | 2:5 `הבל` | **he, contra a leitura A e o controle** | A perna esquerda fica entre a posição do ḥet e a do he, e encosta no bet. O leitor A se inclina para ḥet. Ponto prioritário para um segundo revisor. |
 | 2:1 `הארץ` | mancha, sem revia | O ponto é menor e mais claro que os revia da coluna. |
-| 1:7 `קראיו` | incerto se há dagesh no qof | Remendo do pergaminho. |
+| 1:7 `קראיו` | incerto se há dagesh no qof | Área escura e irregular na foto sobre a letra. |
 
 Com isso a parte 1 está encerrada: 92 pontos decididos, dos quais 3 continuam incertos (1:7, dois lugares, e 1:15).
 
