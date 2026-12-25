@@ -131,7 +131,7 @@ pagina,colunas,avisos
 122,p122-1a p122-1b p122-2a p122-3a,"p122-1c: retirada (1 linha(s)), acerto de 50% com 2Sam.12.6-2Sam.12.6"
 124,p124-1a p124-2a p124-3a p124-3b,
 125,p125-1a p125-2a p125-3a p125-3b,
-126,p126-1a p126-2a p126-2b p126-2c p126-3a,
+126,p126-1a p126-2a p126-2b p126-2c p126-3a p126-2d,
 128,p128-1a p128-2a p128-3a,
 132,p132-1a p132-2a p132-3a,
 129,p129-1a p129-1b p129-2a p129-2b p129-2c p129-2d p129-2e p129-3a,
@@ -179,7 +179,7 @@ pagina,colunas,avisos
 172,p172-1a p172-2a p172-3a,
 170,p170-1a p170-2a p170-3a p170-3b,
 173,p173-1a p173-2a p173-3a p173-3b,
-174,p174-1a p174-2a p174-3a p174-3b,
+174,p174-1a p174-2a p174-3a p174-3b p174-3c,
 175,p175-1a p175-2a p175-3a,
 177,p177-1a p177-2a p177-2b p177-2c p177-3a,
 178,p178-1a p178-2a p178-3a,
@@ -195,7 +195,7 @@ pagina,colunas,avisos
 186,p186-1a p186-2a p186-3a,
 188,p188-1a p188-1b p188-2a p188-2b p188-3a,
 193,p193-1a p193-2a p193-2b p193-3a p193-3b,
-189,p189-1a p189-2a p189-3a p189-3b,
+189,p189-1a p189-2a p189-3a p189-3b p189-3c,
 191,p191-1a p191-2a p191-3a,
 195,p195-1a p195-2a p195-2b p195-3a p195-2c,
 190,p190-1b p190-2a p190-3a,"p190-1a: retirada (1 linha(s)), acerto de 25% com 2Kgs.8.9-2Kgs.8.9"
@@ -243,7 +243,7 @@ pagina,colunas,avisos
 239,p239-1a p239-2a p239-3a,
 233,p233-1a p233-2a p233-3a p233-3b,
 230,p230-1a p230-2a p230-3a p230-3b,
-232,p232-1a p232-2a p232-2b p232-2c p232-3a,
+232,p232-1a p232-2a p232-2b p232-2c p232-3a p232-2d,
 237,p237-1b p237-2a p237-3a,"p237-1a: retirada (1 linha(s)), acerto de 60% com Isa.38.3-Isa.38.3"
 241,p241-1a p241-1b p241-2a p241-3a,
 240,p240-1a p240-1b p240-1c p240-2a p240-2b p240-3a,
@@ -451,7 +451,7 @@ pagina,colunas,avisos
 451,p451-1a p451-2a p451-2b p451-3a,
 459,p459-1a p459-2a p459-3a,
 457,p457-3a p457-3b p457-3c,p457-1a: p457-1a: não achei a linha 16 perto de y=2376; confira a região em colunas.csv; p457-2a: p457-2a: não achei a linha 14 perto de y=2134; confira a região em colunas.csv
-455,p455-1a p455-1b p455-2a p455-3a,"p455-2b: retirada (2 linha(s)), acerto de 29% com 2Chr.11.18-2Chr.11.18; p455-3b: retirada (3 linha(s)), acerto de 62% com 2Chr.12.2-2Chr.12.2"
+455,p455-1a p455-1b p455-2a p455-3a p455-3b,"p455-2b: retirada (2 linha(s)), acerto de 29% com 2Chr.11.18-2Chr.11.18; p455-3b: retirada (3 linha(s)), acerto de 62% com 2Chr.12.2-2Chr.12.2"
 454,p454-1a p454-1b p454-2a p454-2b p454-3a,
 460,p460-1a p460-1b p460-2a p460-3a,
 456,p456-1a p456-2a p456-3a,
