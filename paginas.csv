@@ -152,7 +152,7 @@ pagina,colunas,avisos
 145,p145-1a p145-1b p145-2a p145-3a,
 147,p147-1a p147-1b p147-2a p147-3a,
 148,p148-1a p148-2a p148-3a,
-140,p140-1a p140-1b p140-1c p140-2a p140-3a p140-3b,"p140-2b: retirada (1 linha(s)), acerto de 14% com 2Sam.24.8-2Sam.24.8"
+140,p140-1a p140-1b p140-1c p140-2a p140-3a p140-3b p140-1d,"p140-2b: retirada (1 linha(s)), acerto de 14% com 2Sam.24.8-2Sam.24.8"
 144,p144-1a p144-2a p144-2b p144-3a p144-3b,
 149,p149-1a p149-2a p149-3a,
 150,p150-1a p150-2a p150-3a,
@@ -248,7 +248,7 @@ pagina,colunas,avisos
 241,p241-1a p241-1b p241-2a p241-3a,
 240,p240-1a p240-1b p240-1c p240-2a p240-2b p240-3a,
 244,p244-1a p244-1b p244-2a p244-3a,
-242,p242-1a p242-2a p242-2b p242-3a,"p242-2c: retirada (1 linha(s)), acerto de 11% com Isa.44.9-Isa.44.9"
+242,p242-1a p242-2a p242-2b p242-3a p242-2c,"p242-2c: retirada (1 linha(s)), acerto de 11% com Isa.44.9-Isa.44.9"
 249,p249-1a p249-1b p249-2a p249-2b p249-3a p249-1c,
 243,p243-1a p243-2a p243-2b p243-3a p243-3b,
 245,p245-1a p245-1b p245-2a p245-3b,"p245-3a: retirada (1 linha(s)), acerto de 33% com Isa.47.13-Isa.47.13"
@@ -280,7 +280,7 @@ pagina,colunas,avisos
 270,p270-1a p270-2a p270-3a p270-3b p270-3c,
 272,p272-1a p272-2a p272-2b p272-3a p272-3b p272-3c,
 275,p275-1a p275-2a p275-2b p275-3a p275-3b p275-3c,
-274,p274-1a p274-2a p274-2b p274-3a p274-3b,"p274-1b: retirada (1 linha(s)), acerto de 40% com Jer.11.14-Jer.11.14"
+274,p274-1a p274-2a p274-2b p274-3a p274-3b p274-3c,"p274-1b: retirada (1 linha(s)), acerto de 40% com Jer.11.14-Jer.11.14"
 277,p277-1a p277-2a p277-2b p277-3a,
 273,p273-1a p273-2a p273-2b p273-2c p273-3a p273-3b,"p273-1b: retirada (1 linha(s)), acerto de 50% com Jer.10.21-Jer.10.21; p273-2d: retirada (2 linha(s)), acerto de 29% com Jer.11.3-Jer.11.3"
 280,p280-1a p280-2a p280-3a p280-3b,
@@ -424,7 +424,7 @@ pagina,colunas,avisos
 426,p426-1a p426-2a p426-2b p426-3a,
 427,p427-1a p427-2a p427-2b p427-2c p427-3a,
 429,p429-3a,"p429-1a: retirada (10 linha(s)), acerto de 9% com 1Chr.16.39-1Chr.16.40; p429-1b: retirada (10 linha(s)), acerto de 40% com 1Chr.16.41-1Chr.16.43; p429-1c: retirada (3 linha(s)), acerto de 67% com 1Chr.16.43-1Chr.17.1; p429-1d: retirada (2 linha(s)), acerto de 18% com 1Chr.17.1-1Chr.17.1; p429-2a: retirada (10 linha(s)), acerto de 15% com 1Chr.16.40-1Chr.16.42; p429-2b: retirada (10 linha(s)), acerto de 30% com 1Chr.16.42-1Chr.17.1; p429-2c: retirada (6 linha(s)), acerto de 38% com 1Chr.17.2-1Chr.17.3"
-428,p428-1a p428-1b,"p428-2a: retirada (5 linha(s)), acerto de 68% com 1Chr.16.5-1Chr.16.6; p428-2b: retirada (15 linha(s)), acerto de 17% com 1Chr.16.6-1Chr.16.9; p428-2c: retirada (6 linha(s)), acerto de 13% com 1Chr.16.10-1Chr.16.11; p428-3a: retirada (5 linha(s)), acerto de 51% com 1Chr.16.5-1Chr.16.5; p428-3b: retirada (15 linha(s)), acerto de 8% com 1Chr.16.5-1Chr.16.8; p428-3c: retirada (6 linha(s)), acerto de 20% com 1Chr.16.9-1Chr.16.11"
+428,p428-1a p428-1b p428-1c,"p428-2a: retirada (5 linha(s)), acerto de 68% com 1Chr.16.5-1Chr.16.6; p428-2b: retirada (15 linha(s)), acerto de 17% com 1Chr.16.6-1Chr.16.9; p428-2c: retirada (6 linha(s)), acerto de 13% com 1Chr.16.10-1Chr.16.11; p428-3a: retirada (5 linha(s)), acerto de 51% com 1Chr.16.5-1Chr.16.5; p428-3b: retirada (15 linha(s)), acerto de 8% com 1Chr.16.5-1Chr.16.8; p428-3c: retirada (6 linha(s)), acerto de 20% com 1Chr.16.9-1Chr.16.11"
 430,p430-1a p430-1b p430-2a p430-3a p430-1c,
 431,p431-1a p431-2a p431-3a,
 432,p432-1a p432-2a p432-3a,
@@ -440,7 +440,7 @@ pagina,colunas,avisos
 440,p440-1a p440-2a p440-3a p440-3b,
 444,p444-1a p444-2a,p444-3a: p444-3a: não achei a linha 6 perto de y=1117; confira a região em colunas.csv
 447,p447-1a p447-2a p447-3a p447-3b,
-439,p439-1a p439-1b p439-1c p439-2a p439-2b p439-3a,
+439,p439-1a p439-1b p439-1c p439-2a p439-2b p439-3a p439-1d,
 446,p446-1a p446-2a p446-3a,
 449,p449-1a p449-2a p449-2b p449-3a,
 443,p443-1a p443-2a p443-2b p443-3a,
