@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
-<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">י</seg> <seg type="x-duvidosa">ת</seg> <seg type="x-duvidosa">ישראללאיעשועולהולאידברוכזבולא</seg> ימצא בפיהם <milestone type="line" n="2"/>לשון <seg type="x-duvidosa">תרמית</seg> <seg type="x-duvidosa">כי</seg> המה ירעו <milestone type="line" n="3"/>ורבצו ואין <seg type="x-duvidosa">מחריד</seg></verse>
+<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">י</seg> <seg type="x-duvidosa">ת</seg> <seg type="x-duvidosa">ישראללאיעשועולהולאידברוכזבולא</seg> ימצא בפיהם <milestone type="line" n="2"/>לשון <seg type="x-duvidosa">תרמית</seg> <seg type="x-duvidosa">כי</seg> המה <seg type="x-duvidosa">ירעו</seg> <milestone type="line" n="3"/>ורבצו ואין <seg type="x-duvidosa">מחריד</seg></verse>
 </chapter>
 </div>
 </osisText>
