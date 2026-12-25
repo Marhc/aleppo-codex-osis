@@ -128,3 +128,16 @@ Na revisão do livro, só foram perguntados os pontos em que a leitura A (IA ger
 - Nas 32 trocas de letra, o leitor near-Aleppo estava sempre errado. Nas diferenças só de sinais, o controle estava errado em 9 de 39.
 
 As respostas estão em `decisoes/auto-sofonias-*`.
+
+## Precisão do texto publicado (v1), 25/12/2026
+
+Comparação das 2.963 letras, 2.413 vogais e 714 acentos do livro com fontes que não participaram dele. O near-Aleppo (Ben Denckla) serviu só para medir: nada foi mudado por causa dele.
+
+- **near-Aleppo:** 7 diferenças em 6.090 letras e sinais (0,11%), em 1:6, 1:7 (duas), 1:12, 2:5, 3:3 e 3:19, todas em pontos em que uma das duas partes pode ter errado. Fora isso, 19 sof pasuq que o near-Aleppo traz e o texto não.
+- **Leningrado:** o texto difere dele em 31 letras ou nos sinais delas; em 26 o near-Aleppo concorda com o texto.
+- **Os dois modelos treinados no códice inteiro (etapa 2)** concordam entre si contra o texto em 21 letras. Em 17, o near-Aleppo fica com o texto; as outras quatro estão entre as sete acima.
+- **Repetições cegas do mesmo revisor:** 29 de 30 iguais.
+
+Das sete, a foto parece apoiar o texto em 1:7 (ḥaṭef segol) e 3:3 (pataḥ sem sheva). Em 1:6 `דרשהו`, um remendo na imagem cobre o lugar da vogal: o texto a dá por ausente, mas o certo talvez seja marcá-la como ilegível. As outras pedem um segundo revisor.
+
+Limites: um erro que o texto, o near-Aleppo e Leningrado tenham em comum não aparece aqui; a leitura A foi de uma IA que conhecia edições do texto.
