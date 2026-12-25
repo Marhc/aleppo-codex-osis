@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: Amós / Aleppo Codex: Amos (consoantes)</title>
+<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.1">
+<verse osisID="Amos.1.1"><milestone type="column" n="389.3"/><milestone type="line" n="12"/>דברי עמוס אשר היה <milestone type="line" n="13"/>בנקדים מתקוע אשר <seg type="x-duvidosa">חזה</seg> <milestone type="line" n="14"/>על ישראל בימי <seg type="x-duvidosa">עזיה</seg> <milestone type="line" n="15"/><seg type="x-duvidosa">מלך</seg> יהודה ובימי ירבעם <milestone type="line" n="16"/>בן יואש מלך ישראל <milestone type="line" n="17"/>שנתים לפני הרעש</verse>
+<verse osisID="Amos.1.2">ויאמר <milestone type="line" n="18"/>יהוה מציון ישאג <seg type="x-duvidosa">ומירושלם</seg> <milestone type="line" n="19"/>יתן קולו ואבלו נאות <milestone type="line" n="20"/>הרעים ויבש ראש הכרמל</verse>
+<verse osisID="Amos.1.3"><milestone type="line" n="21"/>כה אמר יהוה על שלשה <milestone type="line" n="22"/>פשעי דמשק ועל ארבעה <milestone type="line" n="23"/>לא אשיבנו על דושם <milestone type="line" n="24"/>בחרצות הברזל את הגלעד</verse>
+<verse osisID="Amos.1.4"><milestone type="column" n="390.1"/><milestone type="line" n="1"/>ושלחתי אש בבית חזאל <milestone type="line" n="2"/>ואכלה ארמנות בן הדד</verse>
+<verse osisID="Amos.1.5"><milestone type="line" n="3"/>ושברתי בריח דמשק <milestone type="line" n="4"/>והכרתי יושב מבקעת <milestone type="line" n="5"/>און ותומך שבט מבית <milestone type="line" n="6"/>עדן וגלו עם ארם קירה <milestone type="line" n="7"/>אמר יהוה</verse>
+<verse osisID="Amos.1.6"><milestone type="line" n="8"/>כה אמר יהוה על שלשה <milestone type="line" n="9"/>פשעי עזה ועל ארבעה <milestone type="line" n="10"/>לא אשיבנו על הגלותם <milestone type="line" n="11"/>גלות שלמה להסגיר <milestone type="line" n="12"/>לאדום</verse>
+<verse osisID="Amos.1.7">ושלחתי אש בחומת <milestone type="line" n="13"/>עזה ואכלה ארמנתיה</verse>
+<verse osisID="Amos.1.8"><milestone type="line" n="14"/>והכרתי יושב מאשדוד <milestone type="line" n="15"/>ותומך שבט מאשקלון <milestone type="line" n="16"/>והשיבותי ידי על <seg type="x-duvidosa">עקרון</seg> <milestone type="line" n="17"/>ואבדו שארית פלשתים <milestone type="line" n="18"/>אמר <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Amos.1.9"><milestone type="line" n="19"/>כה אמר יהוה על שלשה <milestone type="line" n="20"/>פשעי צר ועל ארבעה <milestone type="line" n="21"/>לא אשיבנו על הסגירם <milestone type="line" n="22"/>גלות שלמה לאדום ולא <milestone type="line" n="23"/>זכרו ברית אחים</verse>
+<verse osisID="Amos.1.10">ושלחתי <milestone type="line" n="24"/>אש בחומת צר ואכלה <milestone type="line" n="25"/><seg type="x-duvidosa">ארמנתיה</seg></verse>
+<verse osisID="Amos.1.11"><milestone type="line" n="26"/>כה אמר יהוה על שלשה <milestone type="line" n="27"/>פשעי אדום ועל ארבעה <milestone type="column" n="390.2"/><milestone type="line" n="1"/>לא אשיבנו על רדפו בחרב <milestone type="line" n="2"/>אחיו ושחת רחמיו ויטרף <milestone type="line" n="3"/>לעד אפו ועברתו שמרה <milestone type="line" n="4"/>נצח</verse>
+<verse osisID="Amos.1.12">ושלחתי אש בתימן <milestone type="line" n="5"/>ואכלה ארמנות בצרה</verse>
+<verse osisID="Amos.1.13"><milestone type="line" n="6"/>כה אמר יהוה על שלשה <milestone type="line" n="7"/>פשעי בני עמון ועל <milestone type="line" n="8"/>ארבעה לא אשיבנו על <milestone type="line" n="9"/>בקעם הרות הגלעד למען <milestone type="line" n="10"/>הרחיב את גבולם</verse>
+<verse osisID="Amos.1.14">והצתי <milestone type="line" n="11"/>אש בחומת רבה ואכלה <milestone type="line" n="12"/>ארמנותיה בתרועה ביום <milestone type="line" n="13"/>מלחמה בסער ביום סופה</verse>
+<verse osisID="Amos.1.15"><milestone type="line" n="14"/>והלך מלכם בגולה הוא <milestone type="line" n="15"/>ושריו יחדו אמר יהוה</verse>
+</chapter>
+<chapter osisID="Amos.2">
+<verse osisID="Amos.2.1"><milestone type="line" n="16"/>כה אמר יהוה על שלשה <milestone type="line" n="17"/>פשעי מואב ועל ארבעה <milestone type="line" n="18"/>לא אשיבנו על שרפו <milestone type="line" n="19"/>עצמות <seg type="x-duvidosa">מלך</seg> אדום לשיד</verse>
+<verse osisID="Amos.2.2"><milestone type="line" n="20"/>ושלחתי אש במואב <milestone type="line" n="21"/>ואכלה ארמנות הקריות <milestone type="line" n="22"/>ומת בשאון מואב <milestone type="line" n="23"/>בתרועה בקול שופר</verse>
+<verse osisID="Amos.2.3"><milestone type="line" n="24"/>והכרתי שופט מקרבה <milestone type="line" n="25"/>וכל שריה אהרוג עמו <milestone type="line" n="26"/>אמר יהוה</verse>
+<verse osisID="Amos.2.4"><milestone type="column" n="390.3"/><milestone type="line" n="1"/>כה אמר יהוה על שלשה <milestone type="line" n="2"/>פשעי יהודה ועל ארבעה <milestone type="line" n="3"/>לא אשיבנו על מאסם <milestone type="line" n="4"/>את תורת יהוה וחקיו לא <milestone type="line" n="5"/>שמרו ויתעום כזביהם <milestone type="line" n="6"/>אשר הלכו אבותם <milestone type="line" n="7"/>אחריהם</verse>
+<verse osisID="Amos.2.5">ושלחתי אש <milestone type="line" n="8"/>ביהודה ואכלה ארמנות <milestone type="line" n="9"/>ירושלם</verse>
+<verse osisID="Amos.2.6"><milestone type="line" n="10"/>כה אמר יהוה על שלשה <milestone type="line" n="11"/>פשעי ישראל ועל ארבעה <milestone type="line" n="12"/>לא אשיבנו על מכרם <milestone type="line" n="13"/>בכסף צדיק ואביון בעבור <milestone type="line" n="14"/>נעלים</verse>
+<verse osisID="Amos.2.7">השאפים על עפר <milestone type="line" n="15"/>ארץ בראש דלים ודרך <milestone type="line" n="16"/>ענוים יטו ואיש ואביו <milestone type="line" n="17"/>ילכו אל הנערה למען <milestone type="line" n="18"/>חלל את שם קדשי</verse>
+<verse osisID="Amos.2.8">ועל <milestone type="line" n="19"/>בגדים חבלים יטו אצל <milestone type="line" n="20"/>כל מזבח ויין ענושים ישתו <milestone type="line" n="21"/>בית אלהיהם</verse>
+<verse osisID="Amos.2.9">ואנכי השמדתי <milestone type="line" n="22"/>את <seg type="x-duvidosa">האמרי</seg> מפניהם אשר <milestone type="line" n="23"/>כגבה ארזים גבהו וחסן הוא <milestone type="line" n="24"/>כאלונים ואשמיד פריו <milestone type="line" n="25"/>ממעל ושרשיו מתחת</verse>
+<verse osisID="Amos.2.10">ואנכי <milestone type="line" n="26"/>העליתי אתכם מארץ <milestone type="line" n="27"/>מצרים <seg type="x-duvidosa">ואולך</seg> אתכם <milestone type="line" n="28"/>במדבר ארבעים שנה <milestone type="column" n="391.1"/><milestone type="line" n="1"/>לרשת את ארץ האמרי</verse>
+<verse osisID="Amos.2.11"><milestone type="line" n="2"/>ואקים מבניכם לנביאים <milestone type="line" n="3"/>ומבחוריכם לנזרים האף <milestone type="line" n="4"/>אין זאת בני ישראל נאם <milestone type="line" n="5"/>יהוה</verse>
+<verse osisID="Amos.2.12">ותשקו את הנזרים יין <milestone type="line" n="6"/>ועל הנביאים צויתם לאמר <milestone type="line" n="7"/>לא תנבאו</verse>
+<verse osisID="Amos.2.13">הנה אנכי מעיק <milestone type="line" n="8"/>תחתיכם כאשר תעיק <milestone type="line" n="9"/><seg type="x-duvidosa">העגלה</seg> <seg type="x-duvidosa">המלאה</seg> לה עמיר</verse>
+<verse osisID="Amos.2.14"><milestone type="line" n="10"/>ואבד מנוס מקל וחזק לא <milestone type="line" n="11"/>יאמץ כחו וגבור לא ימלט <milestone type="line" n="12"/>נפשו</verse>
+<verse osisID="Amos.2.15">ותפש הקשת לא <milestone type="line" n="13"/>יעמד וקל ברגליו לא ימלט <milestone type="line" n="14"/>ורכב הסוס לא ימלט נפשו</verse>
+<verse osisID="Amos.2.16"><milestone type="line" n="15"/>ואמיץ לבו בגבורים ערום <milestone type="line" n="16"/>ינוס ביום ההוא נאם יהוה</verse>
+</chapter>
+<chapter osisID="Amos.3">
+<verse osisID="Amos.3.1"><milestone type="line" n="17"/>שמעו את הדבר הזה אשר <milestone type="line" n="18"/>דבר יהוה עליכם בני ישראל <milestone type="line" n="19"/>על כל המשפחה אשר <milestone type="line" n="20"/>העליתי מארץ מצרים <milestone type="line" n="21"/>לאמר</verse>
+<verse osisID="Amos.3.2">רק אתכם ידעתי <milestone type="line" n="22"/>מכל משפחות האדמה על <milestone type="line" n="23"/>כן אפקד עליכם את כל <milestone type="line" n="24"/>עונתיכם</verse>
+<verse osisID="Amos.3.3">הילכו שנים יחדו <milestone type="line" n="25"/>בלתי אם נועדו</verse>
+<verse osisID="Amos.3.4">הישאג <milestone type="line" n="26"/>אריה ביער וטרף אין לו <milestone type="line" n="27"/>היתן כפיר קולו ממענתו <milestone type="column" n="391.2"/><milestone type="line" n="1"/>בלתי אם לכד</verse>
+<verse osisID="Amos.3.5">התפל צפור <milestone type="line" n="2"/>על פח הארץ ומוקש אין <milestone type="line" n="3"/>לה היעלה פח מן האדמה <milestone type="line" n="4"/>ולכוד לא ילכוד</verse>
+<verse osisID="Amos.3.6">אם יתקע <milestone type="line" n="5"/>שופר בעיר ועם לא יחרדו <milestone type="line" n="6"/>אם <seg type="x-duvidosa">תהיה</seg> רעה בעיר ויהוה <milestone type="line" n="7"/>לא עשה</verse>
+<verse osisID="Amos.3.7">כי לא יעשה <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">יהוה</seg> דבר כי אם גלה סודו <milestone type="line" n="9"/>אל עבדיו הנביאים</verse>
+<verse osisID="Amos.3.8">אריה <milestone type="line" n="10"/>שאג מי לא יירא <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="11"/>דבר מי לא ינבא</verse>
+<verse osisID="Amos.3.9">השמיעו <milestone type="line" n="12"/>על ארמנות באשדוד ועל <milestone type="line" n="13"/>ארמנות בארץ מצרים <milestone type="line" n="14"/>ואמרו האספו על הרי <milestone type="line" n="15"/>שמרון וראו מהומת רבות <milestone type="line" n="16"/>בתוכה ועשוקים בקרבה</verse>
+<verse osisID="Amos.3.10"><milestone type="line" n="17"/>ולא ידעו עשות נכחה <milestone type="line" n="18"/>נאם יהוה האוצרים חמס <milestone type="line" n="19"/>ושד בארמנותיהם</verse>
+<verse osisID="Amos.3.11"><milestone type="line" n="20"/>לכן כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="21"/>צר וסביב הארץ והורד <milestone type="line" n="22"/>ממך עזך ונבזו ארמנותיך</verse>
+<verse osisID="Amos.3.12"><milestone type="line" n="23"/>כה אמר יהוה כאשר יציל <milestone type="line" n="24"/>הרעה מפי הארי שתי כרעים <milestone type="line" n="25"/>או בדל אזן כן ינצלו בני <milestone type="line" n="26"/>ישראל הישבים בשמרון <milestone type="line" n="27"/>בפאת מטה ובדמשק ערש</verse>
+<verse osisID="Amos.3.13"><milestone type="column" n="391.3"/><milestone type="line" n="1"/>שמעו והעידו בבית יעקב <milestone type="line" n="2"/>נאם <seg type="x-duvidosa">אדני</seg> יהוה אלהי <milestone type="line" n="3"/>הצבאות</verse>
+<verse osisID="Amos.3.14">כי ביום פקדי <milestone type="line" n="4"/>פשעי ישראל עליו ופקדתי <milestone type="line" n="5"/>על מזבחות בית אל ונגדעו <milestone type="line" n="6"/>קרנות המזבח ונפלו <milestone type="line" n="7"/>לארץ</verse>
+<verse osisID="Amos.3.15">והכיתי בית החרף <milestone type="line" n="8"/>על בית הקיץ ואבדו בתי <milestone type="line" n="9"/>השן וספו בתים רבים נאם</verse>
+</chapter>
+<chapter osisID="Amos.4">
+<verse osisID="Amos.4.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="10"/>שמעו הדבר הזה <milestone type="line" n="11"/>פרות הבשן אשר בהר <milestone type="line" n="12"/>שמרון העשקות דלים <milestone type="line" n="13"/>הרצצות אביונים האמרת <milestone type="line" n="14"/>לאדניהם הביאה ונשתה</verse>
+<verse osisID="Amos.4.2"><milestone type="line" n="15"/>נשבע <seg type="x-duvidosa">אדני</seg> יהוה בקדשו <milestone type="line" n="16"/>כי הנה ימים באים עליכם <milestone type="line" n="17"/>ונשא אתכם בצנות <seg type="x-duvidosa">ואחריתכן</seg> <milestone type="line" n="18"/>בסירות דוגה</verse>
+<verse osisID="Amos.4.3">ופרצים <milestone type="line" n="19"/>תצאנה אשה נגדה <milestone type="line" n="20"/>והשלכתנה ההרמונה <milestone type="line" n="21"/>נאם יהוה</verse>
+<verse osisID="Amos.4.4">באו בית אל ופשעו <milestone type="line" n="22"/>הגלגל הרבו לפשע והביאו <milestone type="line" n="23"/>לבקר זבחיכם לשלשת ימים <milestone type="line" n="24"/>מעשרתיכם</verse>
+<verse osisID="Amos.4.5">וקטר מחמץ <milestone type="line" n="25"/>תודה וקראו נדבות השמיעו <milestone type="line" n="26"/>כי כן אהבתם בני ישראל <milestone type="line" n="27"/>נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Amos.4.6">וגם אני נתת <milestone type="column" n="392.1"/><milestone type="line" n="1"/>לכם נקיון שנים בכל עריכם <milestone type="line" n="2"/>וחסר לחם בכל מקומתיכם <milestone type="line" n="3"/>ולא שבתם עדי נאם יהוה</verse>
+<verse osisID="Amos.4.7">וגם <milestone type="line" n="4"/>אנכי מנעתי מכם את הגשם <milestone type="line" n="5"/>בעוד שלשה חדשים לקציר <milestone type="line" n="6"/>והמטרתי על עיר אחת ועל <milestone type="line" n="7"/>עיר אחת לא אמטיר חלקה <milestone type="line" n="8"/>אחת תמטר וחלקה אשר <milestone type="line" n="9"/>לא תמטיר עליה תיבש</verse>
+<verse osisID="Amos.4.8"><milestone type="line" n="10"/>ונעו שתים שלש ערים <milestone type="line" n="11"/>אל עיר אחת לשתות מים <milestone type="line" n="12"/>ולא ישבעו ולא שבתם <milestone type="line" n="13"/>עדי נאם יהוה</verse>
+<verse osisID="Amos.4.9">הכיתי אתכם <milestone type="line" n="14"/>בשדפון ובירקון הרבות <milestone type="line" n="15"/>גנותיכם וכרמיכם ותאניכם <milestone type="line" n="16"/>וזיתיכם יאכל הגזם ולא <milestone type="line" n="17"/>שבתם עדי נאם יהוה</verse>
+<verse osisID="Amos.4.10"><milestone type="line" n="18"/>שלחתי בכם דבר בדרך <milestone type="line" n="19"/>מצרים הרגתי בחרב בחוריכם <milestone type="line" n="20"/>עם שבי סוסיכם ואעלה <milestone type="line" n="21"/>באש <seg type="x-duvidosa">מחניכם</seg> <seg type="x-duvidosa">ובאפכם</seg> ולא <milestone type="line" n="22"/>שבתם עדי נאם יהוה</verse>
+<verse osisID="Amos.4.11">הפכתי <milestone type="line" n="23"/>בכם כמהפכת אלהים את <milestone type="line" n="24"/>סדם ואת עמרה ותהיו כאוד <milestone type="line" n="25"/>מצל <seg type="x-duvidosa">משרפה</seg> ולא שבתם עדי <milestone type="line" n="26"/>נאם יהוה</verse>
+<verse osisID="Amos.4.12">לכן כה אעשה <milestone type="line" n="27"/>לך ישראל עקב כי זאת <milestone type="line" n="28"/>אעשה לך הכון לקראת <milestone type="column" n="392.2"/><milestone type="line" n="1"/>אלהיך ישראל</verse>
+<verse osisID="Amos.4.13">כי הנה יוצר <milestone type="line" n="2"/>הרים וברא רוח ומגיד לאדם <milestone type="line" n="3"/>מה שחו עשה שחר עיפה <milestone type="line" n="4"/><seg type="x-duvidosa">ודרך</seg> על במתי ארץ יהוה <milestone type="line" n="5"/>אלהי צבאות שמו</verse>
+</chapter>
+<chapter osisID="Amos.5">
+<verse osisID="Amos.5.1"><milestone type="line" n="6"/>שמעו את הדבר הזה אשר <milestone type="line" n="7"/>אנכי נשא עליכם קינה בית <milestone type="line" n="8"/>ישראל</verse>
+<verse osisID="Amos.5.2"><seg type="x-duvidosa">נפלה</seg> לא תוסיף קום <milestone type="line" n="9"/>בתולת ישראל נטשה על <milestone type="line" n="10"/>אדמתה אין מקימה</verse>
+<verse osisID="Amos.5.3">כי כה <milestone type="line" n="11"/>אמר <seg type="x-duvidosa">אדני</seg> יהוה העיר היצאת <milestone type="line" n="12"/>אלף תשאיר מאה והיוצאת <milestone type="line" n="13"/>מאה תשאיר עשרה לבית <milestone type="line" n="14"/>ישראל</verse>
+<verse osisID="Amos.5.4">כי כה אמר יהוה <milestone type="line" n="15"/>לבית ישראל דרשוני <seg type="x-duvidosa">וחיו</seg></verse>
+<verse osisID="Amos.5.5"><milestone type="line" n="16"/>ואל תדרשו בית אל והגלגל <milestone type="line" n="17"/>לא תבאו ובאר שבע לא <milestone type="line" n="18"/>תעברו כי הגלגל גלה יגלה <milestone type="line" n="19"/>ובית אל יהיה לאון</verse>
+<verse osisID="Amos.5.6">דרשו <milestone type="line" n="20"/>את יהוה <seg type="x-duvidosa">וחיו</seg> <seg type="x-duvidosa">פן</seg> יצלח כאש בית <milestone type="line" n="21"/>יוסף ואכלה ואין מכבה לבית <milestone type="line" n="22"/>אל</verse>
+<verse osisID="Amos.5.7">ההפכים ללענה משפט <milestone type="line" n="23"/>וצדקה לארץ הניחו</verse>
+<verse osisID="Amos.5.8">עשה כימה <milestone type="line" n="24"/>וכסיל והפך לבקר צלמות ויום <milestone type="line" n="25"/>לילה החשיך הקורא למי <milestone type="line" n="26"/>הים וישפכם על פני הארץ <milestone type="line" n="27"/>יהוה שמו</verse>
+<verse osisID="Amos.5.9">המבליג שד על עז <milestone type="line" n="28"/>ושד <seg type="x-duvidosa">על</seg> מבצר יבוא</verse>
+<verse osisID="Amos.5.10">שנאו <milestone type="column" n="392.3"/><milestone type="line" n="1"/>בשער מוכיח ודבר תמים <milestone type="line" n="2"/><seg type="x-duvidosa">יתעבו</seg></verse>
+<verse osisID="Amos.5.11">לכן יען בושסכם <milestone type="line" n="3"/>על דל ומשאת בר תקחו <milestone type="line" n="4"/>ממנו בתי <seg type="x-duvidosa">גזית</seg> בניתם ולא <milestone type="line" n="5"/>תשבו בם כרמי חמד נטעתם <milestone type="line" n="6"/>ולא תשתו את יינם</verse>
+<verse osisID="Amos.5.12">כי ידעתי <milestone type="line" n="7"/>רבים פשעיכם ועצמים <milestone type="line" n="8"/>חטאתיכם <seg type="x-duvidosa">צררי</seg> צדיק <milestone type="line" n="9"/>לקחי כפר ואביונים בשער <milestone type="line" n="10"/>הטו</verse>
+<verse osisID="Amos.5.13">לכן המשכיל בעת <milestone type="line" n="11"/>ההיא ידם כי עת רעה היא</verse>
+<verse osisID="Amos.5.14"><milestone type="line" n="12"/>דרשו טוב ואל רע למען <milestone type="line" n="13"/>תחיו ויהי כן יהוה אלהי <milestone type="line" n="14"/>צבאות אתכם כאשר אמרתם</verse>
+<verse osisID="Amos.5.15"><milestone type="line" n="15"/>שנאו רע ואהבו טוב <milestone type="line" n="16"/>והציגו בשער משפט אולי <milestone type="line" n="17"/><seg type="x-duvidosa">יחנן</seg> יהוה אלהי צבאות <milestone type="line" n="18"/>שארית יוסף</verse>
+<verse osisID="Amos.5.16">לכן <milestone type="line" n="19"/>כה אמר יהוה אלהי צבאות <milestone type="line" n="20"/><seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">בכל</seg> רחבות מספד <milestone type="line" n="21"/>ובכל חוצות יאמרו הו הו <milestone type="line" n="22"/>וקראו אכר אל אבל ומספד <milestone type="line" n="23"/>אל יודעי נהי</verse>
+<verse osisID="Amos.5.17">ובכל כרמים <milestone type="line" n="24"/>מספד כי אעבר בקרבך <milestone type="line" n="25"/>אמר יהוה</verse>
+<verse osisID="Amos.5.18"><milestone type="line" n="26"/><seg type="x-duvidosa">הוי</seg> המתאוים את יום יהוה <milestone type="line" n="27"/>למה זה לכם יום יהוה הוא <milestone type="line" n="28"/>חשך ולא אור</verse>
+<verse osisID="Amos.5.19">כאשר ינוס <milestone type="column" n="393.1"/><milestone type="line" n="1"/>איש מפני הארי ופגעו הדב <milestone type="line" n="2"/>ובא הבית וסמך ידו על הקיר <milestone type="line" n="3"/>ונשכו הנחש</verse>
+<verse osisID="Amos.5.20">הלא חשך יום <milestone type="line" n="4"/>יהוה ולא אור ואפל ולא <milestone type="line" n="5"/><seg type="x-duvidosa">נגה</seg> לו</verse>
+<verse osisID="Amos.5.21">שנאתי מאסתי <milestone type="line" n="6"/>חגיכם ולא אריח בעצרתיכם</verse>
+<verse osisID="Amos.5.22"><milestone type="line" n="7"/>כי אם תעלו לי עלות <milestone type="line" n="8"/>ומנחתיכם לא ארצה ושלם <milestone type="line" n="9"/>מריאיכם לא אביט</verse>
+<verse osisID="Amos.5.23">הסר <milestone type="line" n="10"/>מעלי המון שריך וזמרת <milestone type="line" n="11"/>נבליך לא אשמע</verse>
+<verse osisID="Amos.5.24">ויגל כמים <milestone type="line" n="12"/>משפט וצדקה כנחל איתן</verse>
+<verse osisID="Amos.5.25"><milestone type="line" n="13"/>הזבחים ומנחה הגשתם לי <milestone type="line" n="14"/>במדבר ארבעים שנה בית <milestone type="line" n="15"/>ישראל</verse>
+<verse osisID="Amos.5.26">ונשאתם את סכות <milestone type="line" n="16"/>מלככם ואת כיון צלמיכם <milestone type="line" n="17"/>כוכב אלהיכם אשר עשיתם <milestone type="line" n="18"/>לכם</verse>
+<verse osisID="Amos.5.27">והגליתי אתכם מהלאה <milestone type="line" n="19"/>לדמשק אמר יהוה אלהי <milestone type="line" n="20"/>צבאות שמו</verse>
+</chapter>
+<chapter osisID="Amos.6">
+<verse osisID="Amos.6.1"><milestone type="line" n="21"/>הוי השאננים בציון והבטחים <milestone type="line" n="22"/>בהר שמרון נקבי ראשית <milestone type="line" n="23"/>הגוים ובאו להם בית ישראל</verse>
+<verse osisID="Amos.6.2"><milestone type="line" n="24"/>עברו כלנה <seg type="x-duvidosa">וראו</seg> ולכו משם <milestone type="line" n="25"/>חמת רבה ורדו גת <seg type="x-duvidosa">פלשתים</seg> <milestone type="line" n="26"/>הטובים מן הממלכות האלה <milestone type="line" n="27"/>אם רב גבולם מגבלכם</verse>
+<verse osisID="Amos.6.3"><milestone type="line" n="28"/><seg type="x-duvidosa">המנדים</seg> ליום רע <seg type="x-duvidosa">ותגישון</seg> <milestone type="column" n="393.2"/><milestone type="line" n="1"/>שבת חמס</verse>
+<verse osisID="Amos.6.4">השכבים על <milestone type="line" n="2"/>מטות שן וסרחים על <milestone type="line" n="3"/>ערשותם ואכלים כרים <milestone type="line" n="4"/>מצאן ועגלים מתוך מרבק</verse>
+<verse osisID="Amos.6.5"><milestone type="line" n="5"/>הפרטים על פי הנבל כדויד <milestone type="line" n="6"/>חשבו להם כלי שיר</verse>
+<verse osisID="Amos.6.6">השתים <milestone type="line" n="7"/>במזרקי יין וראשית שמנים <milestone type="line" n="8"/>ימשחו ולא נחלו על שבר <milestone type="line" n="9"/>יוסף</verse>
+<verse osisID="Amos.6.7">לכן עתה יגלו בראש <milestone type="line" n="10"/>גלים וסר מרזח סרוחים</verse>
+<verse osisID="Amos.6.8"><milestone type="line" n="11"/>נשבע אדני <seg type="x-duvidosa">יהוה</seg> בנפשו <milestone type="line" n="12"/>נאם יהוה אלהי צבאות <milestone type="line" n="13"/>מתאב אנכי את גאון יעקב <milestone type="line" n="14"/>וארמנתיו שנאתי והסגרתי <milestone type="line" n="15"/>עיר ומלאה</verse>
+<verse osisID="Amos.6.9">והיה אם <milestone type="line" n="16"/>יותרו עשרה אנשים בבית <milestone type="line" n="17"/>אחד ומתו</verse>
+<verse osisID="Amos.6.10">ונשאו דודו <milestone type="line" n="18"/><seg type="x-duvidosa">ומסרפו</seg> להוציא <seg type="x-duvidosa">עצמים</seg> <milestone type="line" n="19"/>מן הבית ואמר לאשר <milestone type="line" n="20"/>בירכתי הבית העוד עמך <milestone type="line" n="21"/>ואמר אפס ואמר הס כי לא <milestone type="line" n="22"/>להזכיר בשם יהוה</verse>
+<verse osisID="Amos.6.11"><milestone type="line" n="23"/>כי הנה יהוה מצוה <milestone type="line" n="24"/>והכה הבית הגדול רסיסים <milestone type="line" n="25"/>והבית הקטן בקעים</verse>
+<verse osisID="Amos.6.12"><milestone type="line" n="26"/>הירצון בסלע סוסים אם <milestone type="line" n="27"/>יחרוש בבקרים כי הפכתם <milestone type="line" n="28"/>לראש משפט ופרי צדקה <milestone type="column" n="393.3"/><milestone type="line" n="1"/>ללענה</verse>
+<verse osisID="Amos.6.13">השמחים ללא <milestone type="line" n="2"/>דבר האמרים הלוא בחזקנו <milestone type="line" n="3"/>לקחנו לנו קרנים</verse>
+<verse osisID="Amos.6.14">כי הנני <milestone type="line" n="4"/>מקים <seg type="x-duvidosa">עליכם</seg> בית ישראל <milestone type="line" n="5"/>נאם יהוה אלהי הצבאות <milestone type="line" n="6"/>גוי ולחצו אתכם מלבוא <milestone type="line" n="7"/>חמת עד נחל הערבה</verse>
+</chapter>
+<chapter osisID="Amos.7">
+<verse osisID="Amos.7.1"><milestone type="line" n="8"/>כה הראני <seg type="x-duvidosa">אדני</seg> יהוה והנה <milestone type="line" n="9"/>יוצר גבי בתחלת עלות <milestone type="line" n="10"/>הלקש והנה לקש אחר <milestone type="line" n="11"/><seg type="x-duvidosa">גזי</seg> המלך</verse>
+<verse osisID="Amos.7.2">והיה אם כלה <milestone type="line" n="12"/><seg type="x-duvidosa">לאכול</seg> את עשב הארץ <milestone type="line" n="13"/><seg type="x-duvidosa">ואמר</seg> <seg type="x-duvidosa">אדני</seg> יהוה <seg type="x-duvidosa">סלח</seg> נא <milestone type="line" n="14"/>מי יקום יעקב כי קטן הוא</verse>
+<verse osisID="Amos.7.3"><milestone type="line" n="15"/>נחם יהוה על זאת לא <milestone type="line" n="16"/><seg type="x-duvidosa">תהיה</seg> אמר יהוה</verse>
+<verse osisID="Amos.7.4">כה <milestone type="line" n="17"/>הראני <seg type="x-duvidosa">אדני</seg> יהוה והנה <milestone type="line" n="18"/>קרא לרב באש <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="19"/>ותאכל את תהום רבה <milestone type="line" n="20"/><seg type="x-duvidosa">ואכלה</seg> את החלק</verse>
+<verse osisID="Amos.7.5">ואמר <milestone type="line" n="21"/>אדני יהוה חדל נא מי <milestone type="line" n="22"/>יקום יעקב כי קטן הוא</verse>
+<verse osisID="Amos.7.6"><milestone type="line" n="23"/><seg type="x-duvidosa">נחם</seg> יהוה על זאת גם היא <milestone type="line" n="24"/>לא <seg type="x-duvidosa">תהיה</seg> אמר אדני <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Amos.7.7"><milestone type="line" n="25"/>כה הראני והנה <seg type="x-duvidosa">אדני</seg> נצב <milestone type="line" n="26"/>על חומת אנך ובידו אנך <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

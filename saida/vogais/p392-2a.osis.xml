@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p392-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.4">
+<verse osisID="Amos.4.12"><milestone type="line" n="1"/>אֱלֹהֶיךָ יִשְׂרָאֵל</verse>
+<verse osisID="Amos.4.13">כִּי הִנֵּה יוֹצֵר <milestone type="line" n="2"/>הָרִים וּבֹרֵא רוּחַ וּמַגִּיד לְאָדָם <milestone type="line" n="3"/>מַה שֵּׂחוֹ עֹשֵׂה שַׁחַר עֵיפָה <milestone type="line" n="4"/><seg type="x-duvidosa">וְדֹרֵךְ</seg> עַל בָּמֳתֵי אָרֶץ יְהוָה <milestone type="line" n="5"/>אֱלֹהֵי צְבָאוֹת שְׁמוֹ</verse>
+</chapter>
+<chapter osisID="Amos.5">
+<verse osisID="Amos.5.1"><milestone type="line" n="6"/>שִׁמְעוּ אֶת הַדָּבָר הַזֶּה אֲשֶׁר <milestone type="line" n="7"/>אָנֹכִי נֹשֵׂא עֲלֵיכֶם קִינָה בֵּית <milestone type="line" n="8"/>יִשְׂרָאֵל</verse>
+<verse osisID="Amos.5.2"><seg type="x-duvidosa">נָפְלָה</seg> לֹא תוֹסִיף קוּם <milestone type="line" n="9"/>בְּתוּלַת יִשְׂרָאֵל נִטְּשָׁה עַל <milestone type="line" n="10"/>אַדְמָתָהּ אֵין מְקִימָהּ</verse>
+<verse osisID="Amos.5.3">כִּי כֹה <milestone type="line" n="11"/>אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה הָעִיר הַיֹּצֵאת <milestone type="line" n="12"/>אֶלֶף תַּשְׁאִיר מֵאָה וְהַיּוֹצֵאת <milestone type="line" n="13"/>מֵאָה תַּשְׁאִיר עֲשָׂרָה לְבֵית <milestone type="line" n="14"/>יִשְׂרָאֵל</verse>
+<verse osisID="Amos.5.4">כִּי כֹה אָמַר יְהוָה <milestone type="line" n="15"/>לְבֵית יִשְׂרָאֵל דִּרְשׁוּנִי <seg type="x-duvidosa">וִחְיוּ</seg></verse>
+<verse osisID="Amos.5.5"><milestone type="line" n="16"/>וְאַל תִּדְרְשׁוּ בֵּית אֵל וְהַגִּלְגָּל <milestone type="line" n="17"/>לֹא תָבֹאוּ וּבְאֵר שֶׁבַע לֹא <milestone type="line" n="18"/>תַעֲבֹרוּ כִּי הַגִּלְגָּל גָּלֹה יִגְלֶה <milestone type="line" n="19"/>וּבֵית אֵל יִהְיֶה לְאָוֶן</verse>
+<verse osisID="Amos.5.6">דִּרְשׁוּ <milestone type="line" n="20"/>אֶת יְהוָה <seg type="x-duvidosa">וִחְיוּ</seg> <seg type="x-duvidosa">פֶּן</seg> יִצְלַח כָּאֵשׁ בֵּית <milestone type="line" n="21"/>יוֹסֵף וְאָכְלָה וְאֵין מְכַבֶּה לְבֵית <milestone type="line" n="22"/>אֵל</verse>
+<verse osisID="Amos.5.7">הַהֹפְכִים לְלַעֲנָה מִשְׁפָּט <milestone type="line" n="23"/>וּצְדָקָה לָאָרֶץ הִנִּיחוּ</verse>
+<verse osisID="Amos.5.8">עֹשֵׂה כִימָה <milestone type="line" n="24"/>וּכְסִיל וְהֹפֵךְ לַבֹּקֶר צַלְמָוֶת וְיוֹם <milestone type="line" n="25"/>לַיְלָה הֶחְשִׁיךְ הַקּוֹרֵא לְמֵי <milestone type="line" n="26"/>הַיָּם וַיִּשְׁפְּכֵם עַל פְּנֵי הָאָרֶץ <milestone type="line" n="27"/>יְהוָה שְׁמוֹ</verse>
+<verse osisID="Amos.5.9">הַמַּבְלִיג שֹׁד עַל עָז <milestone type="line" n="28"/>וְשֹׁד <seg type="x-duvidosa">עַל</seg> מִבְצָר יָבוֹא</verse>
+<verse osisID="Amos.5.10">שָׂנְאוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

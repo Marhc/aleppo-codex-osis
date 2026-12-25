@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p379-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.1">
+<verse osisID="Hos.1.1"><milestone type="line" n="6"/>דבר יהוה אשר היה אל <milestone type="line" n="7"/><seg type="x-duvidosa">הושע</seg> בן בארי בימי עזיה <milestone type="line" n="8"/>יותם אחז יחזקיה מלכי <milestone type="line" n="9"/>יהודה ובימי ירבעם בן <milestone type="line" n="10"/>יואש מלך ישראל</verse>
+<verse osisID="Hos.1.2">תחלת <milestone type="line" n="11"/>דבר יהוה בהושע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

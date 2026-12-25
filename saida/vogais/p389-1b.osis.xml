@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p389-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Joel">
+<chapter osisID="Joel.4">
+<verse osisID="Joel.4.9"><milestone type="line" n="25"/>קִרְאוּ זֹאת בַּגּוֹיִם קַדְּשׁוּ <milestone type="line" n="26"/>מִלְחָמָה הָעִירוּ הַגִּבּוֹרִים <milestone type="line" n="27"/>יִגְּשׁוּ יַעֲלוּ כֹּל אַנְשֵׁי הַמִּלְחָמָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

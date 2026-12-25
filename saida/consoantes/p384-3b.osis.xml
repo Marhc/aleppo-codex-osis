@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p384-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.10">
+<verse osisID="Hos.10.9"><milestone type="line" n="18"/>מימי הגבעה חטאת <milestone type="line" n="19"/>ישראל שם עמדו לא <milestone type="line" n="20"/>תשיגם בגבעה מלחמה על <milestone type="line" n="21"/>בני עלוה</verse>
+<verse osisID="Hos.10.10">באותי ואסרם <milestone type="line" n="22"/>ואספו עליהם עמים <milestone type="line" n="23"/>באסרם לשתי <seg type="x-ketiv">עינתם</seg><note type="variant" subType="x-incerta"><catchWord>עינתם</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Hos.10.11"><milestone type="line" n="24"/>ואפרים עגלה מלמדה <milestone type="line" n="25"/>אהבתי לדוש ואני עברתי <milestone type="line" n="26"/>על טוב צוארה ארכיב <milestone type="line" n="27"/>אפרים יחרוש יהודה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

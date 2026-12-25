@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p390-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.1">
+<verse osisID="Amos.1.9"><milestone type="line" n="19"/>כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ <milestone type="line" n="20"/>פִּשְׁעֵי־צֹ֔ר וְעַל־אַרְבָּעָ֖ה <milestone type="line" n="21"/>לֹ֣א אֲשִׁיבֶ֑נּוּ עַֽל־הַסְגִּירָ֞ם <milestone type="line" n="22"/>גָּל֤וּת שְׁלֵמָה֙ לֶאֱד֔וֹם וְלֹ֥א <milestone type="line" n="23"/>זָכְר֖וּ בְּרִ֥ית אַחִֽים</verse>
+<verse osisID="Amos.1.10">וְשִׁלַּ֥חְתִּי <milestone type="line" n="24"/>אֵ֖שׁ בְּח֣וֹמַת צֹ֑ר וְאָכְלָ֖ה <milestone type="line" n="25"/><seg type="x-duvidosa">אַרְמְנתֶֽיהָ</seg></verse>
+<verse osisID="Amos.1.11"><milestone type="line" n="26"/>כֹּ֚ה אָמַ֣ר יְהוָ֔ה עַל־שְׁלֹשָׁה֙ <milestone type="line" n="27"/>פִּשְׁעֵ֣י אֱד֔וֹם וְעַל־אַרְבָּעָ֖ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

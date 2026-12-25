@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p382-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.4">
+<verse osisID="Hos.4.16"><milestone type="line" n="1"/>עַתָּה יִרְעֵם יְהוָה כְּכֶבֶשׂ <milestone type="line" n="2"/>בַּמֶּרְחָב</verse>
+<verse osisID="Hos.4.17">חֲבוּר עֲצַבִּים אֶפְרָיִם <milestone type="line" n="3"/>הַנַּח לוֹ</verse>
+<verse osisID="Hos.4.18">סָר סָבְאָם <seg type="x-duvidosa">הַזְנֵה</seg> <milestone type="line" n="4"/>הִזְנוּ אָהֲבוּ הֵבוּ קָלוֹן מָגִנֶּיהָ</verse>
+<verse osisID="Hos.4.19"><milestone type="line" n="5"/>צָרַר רוּחַ אוֹתָהּ <seg type="x-duvidosa">בִּכְנָפֶיהָ</seg> <milestone type="line" n="6"/>וְיֵבֹשׁוּ מִזִּבְחוֹתָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

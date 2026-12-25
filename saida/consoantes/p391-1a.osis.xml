@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p391-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.2">
+<verse osisID="Amos.2.10"><milestone type="line" n="1"/>לרשת את ארץ האמרי</verse>
+<verse osisID="Amos.2.11"><milestone type="line" n="2"/>ואקים מבניכם לנביאים <milestone type="line" n="3"/>ומבחוריכם לנזרים האף <milestone type="line" n="4"/>אין זאת בני ישראל נאם <milestone type="line" n="5"/>יהוה</verse>
+<verse osisID="Amos.2.12">ותשקו את הנזרים יין <milestone type="line" n="6"/>ועל הנביאים צויתם לאמר <milestone type="line" n="7"/>לא תנבאו</verse>
+<verse osisID="Amos.2.13">הנה אנכי מעיק <milestone type="line" n="8"/>תחתיכם כאשר תעיק <milestone type="line" n="9"/><seg type="x-duvidosa">העגלה</seg> <seg type="x-duvidosa">המלאה</seg> לה עמיר</verse>
+<verse osisID="Amos.2.14"><milestone type="line" n="10"/>ואבד מנוס מקל וחזק לא <milestone type="line" n="11"/>יאמץ כחו וגבור לא ימלט <milestone type="line" n="12"/>נפשו</verse>
+<verse osisID="Amos.2.15">ותפש הקשת לא <milestone type="line" n="13"/>יעמד וקל ברגליו לא ימלט <milestone type="line" n="14"/>ורכב הסוס לא ימלט נפשו</verse>
+<verse osisID="Amos.2.16"><milestone type="line" n="15"/>ואמיץ לבו בגבורים ערום <milestone type="line" n="16"/>ינוס ביום ההוא נאם יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

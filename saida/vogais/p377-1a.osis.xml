@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p377-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.46">
+<verse osisID="Ezek.46.24"><milestone type="line" n="1"/>וַיֹּאמֶר אֵלָי אֵלֶּה בֵּית <seg type="x-duvidosa">הַמְבַשְּׁלִים</seg> <milestone type="line" n="2"/>אֲשֶׁר יְבַשְּׁלוּ שָׁם מְשָׁרְתֵי הַבַּיִת <milestone type="line" n="3"/>אֶת <seg type="x-duvidosa">זֶבַח</seg> הָעָם</verse>
+</chapter>
+<chapter osisID="Ezek.47">
+<verse osisID="Ezek.47.1">וַיְשִׁבֵנִי אֶל פֶּתַח <milestone type="line" n="4"/>הַבַּיִת וְהִנֵּה מַיִם יֹצְאִים מִתַּחַת <milestone type="line" n="5"/>מִפְתַּן הַבַּיִת קָדִימָה כִּי פְנֵי <milestone type="line" n="6"/>הַבַּיִת קָדִים וְהַמַּיִם יֹרְדִים <milestone type="line" n="7"/>מִתַּחַת מִכֶּתֶף הַבַּיִת <milestone type="line" n="8"/>הַיְמָנִית מִנֶּגֶב לַמִּזְבֵּחַ</verse>
+<verse osisID="Ezek.47.2"><milestone type="line" n="9"/><seg type="x-duvidosa">וַיּוֹצִאֵנִי</seg> דֶּרֶךְ שַׁעַר צָפוֹנָה <milestone type="line" n="10"/>וַיְסִבֵּנִי דֶּרֶךְ חוּץ אֶל שַׁעַר <milestone type="line" n="11"/>הַחוּץ דֶּרֶךְ הַפּוֹנֶה קָדִים <milestone type="line" n="12"/>וְהִנֵּה מַיִם מְפַכִּים מִן הַכָּתֵף <milestone type="line" n="13"/>הַיְמָנִית</verse>
+<verse osisID="Ezek.47.3">בְּצֵאת הָאִישׁ <milestone type="line" n="14"/>קָדִים וְקָו בְּיָדוֹ וַיָּמָד אֶלֶף <milestone type="line" n="15"/>בָּאַמָּה וַיַּעֲבִרֵנִי בַמַּיִם מֵי <milestone type="line" n="16"/>אָפְסָיִם</verse>
+<verse osisID="Ezek.47.4">וַיָּמָד אֶלֶף וַיַּעֲבִרֵנִי <milestone type="line" n="17"/>בַמַּיִם מַיִם בִּרְכָּיִם וַיָּמָד אֶלֶף <milestone type="line" n="18"/>וַיַּעֲבִרֵנִי מֵי <seg type="x-duvidosa">מָתְנָיִם</seg></verse>
+<verse osisID="Ezek.47.5">וַיָּמָד <milestone type="line" n="19"/>אֶלֶף נַחַל אֲשֶׁר <seg type="x-duvidosa">לֹא</seg> אוּכַל <milestone type="line" n="20"/>לַעֲבֹר כִּי גָאוּ הַמַּיִם מֵי <milestone type="line" n="21"/>שָׂחוּ נַחַל אֲשֶׁר לֹא יֵעָבֵר</verse>
+<verse osisID="Ezek.47.6"><milestone type="line" n="22"/>וַיֹּאמֶר אֵלַי הֲרָאִיתָ בֶן אָדָם <milestone type="line" n="23"/>וַיּוֹלִכֵנִי וַיְשִׁבֵנִי שְׂפַת הַנָּחַל</verse>
+<verse osisID="Ezek.47.7"><milestone type="line" n="24"/>בְּשׁוּבֵנִי וְהִנֵּה אֶל שְׂפַת <milestone type="line" n="25"/>הַנַּחַל עֵץ רַב מְאֹד מִזֶּה <milestone type="line" n="26"/>וּמִזֶּה</verse>
+<verse osisID="Ezek.47.8">וַיֹּאמֶר אֵלַי הַמַּיִם <milestone type="line" n="27"/>הָאֵלֶּה יוֹצְאִים אֶל הַגְּלִילָה <milestone type="line" n="28"/>הַקַּדְמוֹנָה וְיָרְדוּ עַל הָעֲרָבָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

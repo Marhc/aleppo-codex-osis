@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p374-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.44">
+<verse osisID="Ezek.44.19"><milestone type="line" n="1"/>המה משרתם בם והניחו <milestone type="line" n="2"/>אותם <seg type="x-duvidosa">בלשכת</seg> הקדש <milestone type="line" n="3"/>ולבשו בגדים אחרים ולא <milestone type="line" n="4"/>יקדשו את העם בבגדיהם</verse>
+<verse osisID="Ezek.44.20"><milestone type="line" n="5"/>וראשם לא יגלחו ופרע <milestone type="line" n="6"/>לא ישלחו כסום יכסמו <milestone type="line" n="7"/>את ראשיהם</verse>
+<verse osisID="Ezek.44.21">ויין לא <milestone type="line" n="8"/>ישתו כל כהן בבואם אל <milestone type="line" n="9"/>החצר הפנימית</verse>
+<verse osisID="Ezek.44.22">ואלמנה <milestone type="line" n="10"/>וגרושה לא יקחו להם <milestone type="line" n="11"/>לנשים כי אם בתולת מזרע <milestone type="line" n="12"/>בית ישראל והאלמנה <milestone type="line" n="13"/>אשר תהיה אלמנה <milestone type="line" n="14"/>מכהן יקחו</verse>
+<verse osisID="Ezek.44.23">ואת עמי <milestone type="line" n="15"/>יורו בין קדש לחל ובין <milestone type="line" n="16"/>טמא לטהור יודעם</verse>
+<verse osisID="Ezek.44.24">ועל <milestone type="line" n="17"/>ריב המה יעמדו <seg type="x-ketiv">לשפט</seg><note type="variant" subType="x-incerta"><catchWord>לשפט</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/><seg type="x-duvidosa">במשפטי</seg> <seg type="x-ketiv"><seg type="x-duvidosa">ושפטהו</seg></seg><note type="variant" subType="x-incerta"><catchWord>ושפטהו</catchWord><rdg type="x-qere-sem-nota"/></note> ואת <milestone type="line" n="19"/><seg type="x-duvidosa">תורתי</seg> ואת חקתי בכל <milestone type="line" n="20"/>מועדי ישמרו ואת <milestone type="line" n="21"/>שבתותי יקדשו</verse>
+<verse osisID="Ezek.44.25">ואל <milestone type="line" n="22"/>מת אדם לא יבוא <milestone type="line" n="23"/>לטמאה כי אם לאב <milestone type="line" n="24"/>ולאם ולבן ולבת לאח <milestone type="line" n="25"/>ולאחות אשר לא היתה <milestone type="line" n="26"/>לאיש יטמאו</verse>
+<verse osisID="Ezek.44.26">ואחרי <milestone type="line" n="27"/>טהרתו שבעת ימים <milestone type="line" n="28"/>יספרו לו</verse>
+<verse osisID="Ezek.44.27">וביום באו אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

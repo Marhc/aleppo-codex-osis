@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p381-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.2">
+<verse osisID="Hos.2.20"><milestone type="line" n="1"/>ומלחמה אשבור מן הארץ <milestone type="line" n="2"/>והשכבתים לבטח</verse>
+<verse osisID="Hos.2.21"><milestone type="line" n="3"/>וארשתיך לי לעולם <milestone type="line" n="4"/>וארשתיך לי בצדק <milestone type="line" n="5"/>ובמשפט ובחסד <seg type="x-duvidosa">וברחמים</seg></verse>
+<verse osisID="Hos.2.22"><milestone type="line" n="6"/>וארשתיך לי באמונה <milestone type="line" n="7"/>וידעת את יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

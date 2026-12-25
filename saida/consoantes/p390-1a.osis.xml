@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p390-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.1">
+<verse osisID="Amos.1.4"><milestone type="line" n="1"/>ושלחתי אש בבית חזאל <milestone type="line" n="2"/>ואכלה ארמנות בן הדד</verse>
+<verse osisID="Amos.1.5"><milestone type="line" n="3"/>ושברתי בריח דמשק <milestone type="line" n="4"/>והכרתי יושב מבקעת <milestone type="line" n="5"/>און ותומך שבט מבית <milestone type="line" n="6"/>עדן וגלו עם ארם קירה <milestone type="line" n="7"/>אמר יהוה</verse>
+<verse osisID="Amos.1.6"><milestone type="line" n="8"/>כה אמר יהוה על שלשה <milestone type="line" n="9"/>פשעי עזה ועל ארבעה <milestone type="line" n="10"/>לא אשיבנו על הגלותם <milestone type="line" n="11"/>גלות שלמה להסגיר <milestone type="line" n="12"/>לאדום</verse>
+<verse osisID="Amos.1.7">ושלחתי אש בחומת <milestone type="line" n="13"/>עזה ואכלה ארמנתיה</verse>
+<verse osisID="Amos.1.8"><milestone type="line" n="14"/>והכרתי יושב מאשדוד <milestone type="line" n="15"/>ותומך שבט מאשקלון <milestone type="line" n="16"/>והשיבותי ידי על <seg type="x-duvidosa">עקרון</seg> <milestone type="line" n="17"/>ואבדו שארית פלשתים <milestone type="line" n="18"/>אמר <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

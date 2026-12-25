@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p386-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.14">
+<verse osisID="Hos.14.2"><milestone type="line" n="20"/>שׁוּבָה יִשְׂרָאֵל עַד יְהוָה <milestone type="line" n="21"/>אֱלֹהֶיךָ כִּי כָשַׁלְתָּ בַּעֲוֺנֶךָ</verse>
+<verse osisID="Hos.14.3"><milestone type="line" n="22"/>קְחוּ עִמָּכֶם דְּבָרִים וְשׁוּבוּ <milestone type="line" n="23"/>אֶל יְהוָה אִמְרוּ אֵלָיו כָּל <milestone type="line" n="24"/>תִּשָּׂא עָוֺן וְקַח טוֹב <seg type="x-duvidosa">וּנְשַׁלְּמָה</seg> <milestone type="line" n="25"/>פָרִים שְׂפָתֵינוּ</verse>
+<verse osisID="Hos.14.4">אַשּׁוּר לֹא <milestone type="line" n="26"/>יוֹשִׁיעֵנוּ עַל סוּס לֹא נִרְכָּב <milestone type="line" n="27"/>וְלֹא נֹאמַר עוֹד אֱלֹהֵינוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

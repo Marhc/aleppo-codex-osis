@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p392-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.5">
+<verse osisID="Amos.5.10"><milestone type="line" n="1"/>בשער מוכיח ודבר תמים <milestone type="line" n="2"/><seg type="x-duvidosa">יתעבו</seg></verse>
+<verse osisID="Amos.5.11">לכן יען בושסכם <milestone type="line" n="3"/>על דל ומשאת בר תקחו <milestone type="line" n="4"/>ממנו בתי <seg type="x-duvidosa">גזית</seg> בניתם ולא <milestone type="line" n="5"/>תשבו בם כרמי חמד נטעתם <milestone type="line" n="6"/>ולא תשתו את יינם</verse>
+<verse osisID="Amos.5.12">כי ידעתי <milestone type="line" n="7"/>רבים פשעיכם ועצמים <milestone type="line" n="8"/>חטאתיכם <seg type="x-duvidosa">צררי</seg> צדיק <milestone type="line" n="9"/>לקחי כפר ואביונים בשער <milestone type="line" n="10"/>הטו</verse>
+<verse osisID="Amos.5.13">לכן המשכיל בעת <milestone type="line" n="11"/>ההיא ידם כי עת רעה היא</verse>
+<verse osisID="Amos.5.14"><milestone type="line" n="12"/>דרשו טוב ואל רע למען <milestone type="line" n="13"/>תחיו ויהי כן יהוה אלהי <milestone type="line" n="14"/>צבאות אתכם כאשר אמרתם</verse>
+<verse osisID="Amos.5.15"><milestone type="line" n="15"/>שנאו רע ואהבו טוב <milestone type="line" n="16"/>והציגו בשער משפט אולי <milestone type="line" n="17"/><seg type="x-duvidosa">יחנן</seg> יהוה אלהי צבאות <milestone type="line" n="18"/>שארית יוסף</verse>
+<verse osisID="Amos.5.16">לכן <milestone type="line" n="19"/>כה אמר יהוה אלהי צבאות <milestone type="line" n="20"/><seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">בכל</seg> רחבות מספד <milestone type="line" n="21"/>ובכל חוצות יאמרו הו הו <milestone type="line" n="22"/>וקראו אכר אל אבל ומספד <milestone type="line" n="23"/>אל יודעי נהי</verse>
+<verse osisID="Amos.5.17">ובכל כרמים <milestone type="line" n="24"/>מספד כי אעבר בקרבך <milestone type="line" n="25"/>אמר יהוה</verse>
+<verse osisID="Amos.5.18"><milestone type="line" n="26"/><seg type="x-duvidosa">הוי</seg> המתאוים את יום יהוה <milestone type="line" n="27"/>למה זה לכם יום יהוה הוא <milestone type="line" n="28"/>חשך ולא אור</verse>
+<verse osisID="Amos.5.19">כאשר ינוס</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

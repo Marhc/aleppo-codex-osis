@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p386-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.14">
+<verse osisID="Hos.14.4"><milestone type="line" n="1"/>לְמַעֲשֵׂה יָדֵינוּ אֲשֶׁר בְּךָ <milestone type="line" n="2"/>יְרֻחַם יָתוֹם</verse>
+<verse osisID="Hos.14.5">אֶרְפָּא מְשׁוּבָתָם <milestone type="line" n="3"/>אֹהֲבֵם נְדָבָה כִּי שָׁב אַפִּי <milestone type="line" n="4"/>מִמֶּנּוּ</verse>
+<verse osisID="Hos.14.6">אֶהְיֶה כַטַּל לְיִשְׂרָאֵל <milestone type="line" n="5"/>יִפְרַח <seg type="x-duvidosa">כַּשּׁוֹשַׁנָּה</seg> וְיַךְ שָׁרָשָׁיו <milestone type="line" n="6"/>כַּלְּבָנוֹן</verse>
+<verse osisID="Hos.14.7">יֵלְכוּ יֹנְקוֹתָיו וִיהִי <milestone type="line" n="7"/>כַזַּיִת הוֹדוֹ <seg type="x-duvidosa">וְרֵיחַ</seg> לוֹ כַּלְּבָנוֹן</verse>
+<verse osisID="Hos.14.8"><milestone type="line" n="8"/>יָשֻׁבוּ יֹשְׁבֵי בְצִלּוֹ יְחַיּוּ דָגָן <milestone type="line" n="9"/>וְיִפְרְחוּ כַגָּפֶן זִכְרוֹ כְּיֵין <milestone type="line" n="10"/>לְבָנוֹן</verse>
+<verse osisID="Hos.14.9">אֶפְרַיִם מַה לִּי עוֹד <milestone type="line" n="11"/>לָעֲצַבִּים אֲנִי עָנִיתִי <milestone type="line" n="12"/>וַאֲשׁוּרֶנּוּ אֲנִי כִּבְרוֹשׁ <milestone type="line" n="13"/>רַעֲנָן מִמֶּנִּי פֶּרְיְךָ נִמְצָא</verse>
+<verse osisID="Hos.14.10"><milestone type="line" n="14"/>מִי חָכָם וְיָבֵן אֵלֶּה נָבוֹן <milestone type="line" n="15"/>וְיֵדָעֵם כִּי יְשָׁרִים דַּרְכֵי <milestone type="line" n="16"/>יְהוָה וְצַדִּקִים יֵלְכוּ בָם <milestone type="line" n="17"/>וּפֹשְׁעִים יִכָּשְׁלוּ בָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

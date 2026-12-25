@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p380-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.1">
+<verse osisID="Hos.1.6"><milestone type="line" n="1"/>לֹא רֻחָמָה כִּי לֹא אוֹסִיף עוֹד <milestone type="line" n="2"/>אֲרַחֵם אֶת בֵּית יִשְׂרָאֵל כִּי <milestone type="line" n="3"/>נָשֹׂא אֶשָּׂא לָהֶם</verse>
+<verse osisID="Hos.1.7">וְאֶת בֵּית <milestone type="line" n="4"/>יְהוּדָה אֲרַחֵם וְהוֹשַׁעְתִּים <milestone type="line" n="5"/>בַּיהוָה אֱלֹהֵיהֶם וְלֹא <milestone type="line" n="6"/>אוֹשִׁיעֵם בְּקֶשֶׁת וּבְחֶרֶב <milestone type="line" n="7"/>וּבְמִלְחָמָה בְּסוּסִים וּבְפָרָשִׁים</verse>
+<verse osisID="Hos.1.8"><milestone type="line" n="8"/>וַתִּגְמֹל אֶת לֹא רֻחָמָה <milestone type="line" n="9"/>וַתַּהַר וַתֵּלֶד בֵּן</verse>
+<verse osisID="Hos.1.9">וַיֹּאמֶר קְרָא <milestone type="line" n="10"/>שְׁמוֹ לֹא עַמִּי כִּי אַתֶּם לֹא <milestone type="line" n="11"/>עַמִּי וְאָנֹכִי לֹא אֶהְיֶה לָכֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

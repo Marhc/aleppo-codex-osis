@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p382-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.6">
+<verse osisID="Hos.6.2"><milestone type="line" n="1"/>לפניו</verse>
+<verse osisID="Hos.6.3">ונדעה נרדפה לדעת <milestone type="line" n="2"/>את יהוה כשחר נכון <seg type="x-duvidosa">מוצאו</seg> <milestone type="line" n="3"/>ויבוא כגשם לנו כמלקוש <milestone type="line" n="4"/>יורה ארץ</verse>
+<verse osisID="Hos.6.4">מה אעשה לך <milestone type="line" n="5"/>אפרים מה אעשה לך <milestone type="line" n="6"/>יהודה וחסדכם כענן <milestone type="line" n="7"/>בקר וכטל משכים הלך</verse>
+<verse osisID="Hos.6.5"><milestone type="line" n="8"/>על כן חצבתי בנביאים <milestone type="line" n="9"/>הרגתים באמרי פי <milestone type="line" n="10"/>ומשפטיך אור יצא</verse>
+<verse osisID="Hos.6.6">כי <milestone type="line" n="11"/>חסד חפצתי ולא זבח <milestone type="line" n="12"/>ודעת אלהים מעלות</verse>
+<verse osisID="Hos.6.7"><milestone type="line" n="13"/>והמה כאדם עברו ברית <milestone type="line" n="14"/>שם בגדו בי</verse>
+<verse osisID="Hos.6.8">גלעד קרית <milestone type="line" n="15"/>פעלי און עקבה מדם</verse>
+<verse osisID="Hos.6.9"><milestone type="line" n="16"/>וכחכי איש גדודים חבר <milestone type="line" n="17"/>כהנים דרך ירצחו שכמה <milestone type="line" n="18"/>כי זמה עשו</verse>
+<verse osisID="Hos.6.10">בבית ישראל <milestone type="line" n="19"/>ראיתי <seg type="x-ketiv"><seg type="x-duvidosa">שעריריה</seg></seg><note type="variant" subType="x-incerta"><catchWord>שעריריה</catchWord><rdg type="x-qere-sem-nota"/></note> שם <milestone type="line" n="20"/>זנות לאפרים נטמא <milestone type="line" n="21"/>ישראל</verse>
+<verse osisID="Hos.6.11">גם יהודה שת <milestone type="line" n="22"/>קציר לך בשובי שבות <milestone type="line" n="23"/>עמי</verse>
+</chapter>
+<chapter osisID="Hos.7">
+<verse osisID="Hos.7.1"><milestone type="line" n="24"/>כרפאי לישראל ונגלה <milestone type="line" n="25"/>עון אפרים ורעות שמרון <milestone type="line" n="26"/>כי פעלו שקר וגנב יבוא <milestone type="line" n="27"/>פשט גדוד בחוץ</verse>
+<verse osisID="Hos.7.2">ובל <milestone type="line" n="28"/>יאמרו ללבבם כל רעתם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

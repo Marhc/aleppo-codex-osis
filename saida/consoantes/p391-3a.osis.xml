@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p391-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.3">
+<verse osisID="Amos.3.13"><milestone type="line" n="1"/>שמעו והעידו בבית יעקב <milestone type="line" n="2"/>נאם <seg type="x-duvidosa">אדני</seg> יהוה אלהי <milestone type="line" n="3"/>הצבאות</verse>
+<verse osisID="Amos.3.14">כי ביום פקדי <milestone type="line" n="4"/>פשעי ישראל עליו ופקדתי <milestone type="line" n="5"/>על מזבחות בית אל ונגדעו <milestone type="line" n="6"/>קרנות המזבח ונפלו <milestone type="line" n="7"/>לארץ</verse>
+<verse osisID="Amos.3.15">והכיתי בית החרף <milestone type="line" n="8"/>על בית הקיץ ואבדו בתי <milestone type="line" n="9"/>השן וספו בתים רבים נאם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

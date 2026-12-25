@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p390-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.1">
+<verse osisID="Amos.1.9"><milestone type="line" n="19"/>כה אמר יהוה על שלשה <milestone type="line" n="20"/>פשעי צר ועל ארבעה <milestone type="line" n="21"/>לא אשיבנו על הסגירם <milestone type="line" n="22"/>גלות שלמה לאדום ולא <milestone type="line" n="23"/>זכרו ברית אחים</verse>
+<verse osisID="Amos.1.10">ושלחתי <milestone type="line" n="24"/>אש בחומת צר ואכלה <milestone type="line" n="25"/><seg type="x-duvidosa">ארמנתיה</seg></verse>
+<verse osisID="Amos.1.11"><milestone type="line" n="26"/>כה אמר יהוה על שלשה <milestone type="line" n="27"/>פשעי אדום ועל ארבעה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

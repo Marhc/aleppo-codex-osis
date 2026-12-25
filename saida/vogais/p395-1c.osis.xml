@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p395-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Mic">
+<chapter osisID="Mic.5">
+<verse osisID="Mic.5.6"><milestone type="line" n="15"/>וְהָיָה שְׁאֵרִית יַעֲקֹב בְּקֶרֶב <milestone type="line" n="16"/>עַמִּים רַבִּים כְּטַל מֵאֵת <milestone type="line" n="17"/>יְהוָה כִּרְבִיבִים עֲלֵי עֵשֶׂב <milestone type="line" n="18"/>אֲשֶׁר לֹא יְקַוֶּה לְאִישׁ וְלֹא <milestone type="line" n="19"/>יְיַחֵל לִבְנֵי אָדָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

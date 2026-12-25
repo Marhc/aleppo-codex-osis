@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p376-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.46">
+<verse osisID="Ezek.46.12"><milestone type="line" n="2"/>וְכִי יַעֲשֶׂה הַנָּשִׂיא נְדָבָה <milestone type="line" n="3"/>עוֹלָה אוֹ שְׁלָמִים נְדָבָה <milestone type="line" n="4"/>לַיהוָה <seg type="x-duvidosa">וּפָתַח</seg> לוֹ אֶת הַשַּׁעַר <milestone type="line" n="5"/>הַפֹּנֶה קָדִים וְעָשָׂה אֶת <milestone type="line" n="6"/>עֹלָתוֹ וְאֶת שְׁלָמָיו כַּאֲשֶׁר <milestone type="line" n="7"/>יַעֲשֶׂה בְּיוֹם הַשַּׁבָּת <seg type="x-duvidosa">וְיָצָא</seg> <milestone type="line" n="8"/>וְסָגַר אֶת הַשַּׁעַר אַחֲרֵי <milestone type="line" n="9"/>צֵאתוֹ</verse>
+<verse osisID="Ezek.46.13">וְכֶבֶשׂ בֶּן שְׁנָתוֹ <milestone type="line" n="10"/>תָּמִים תַּעֲשֶׂה עוֹלָה לַיּוֹם <milestone type="line" n="11"/><seg type="x-duvidosa">לַיהוָה</seg> בַּבֹּקֶר בַּבֹּקֶר <milestone type="line" n="12"/>תַּעֲשֶׂה אֹתוֹ</verse>
+<verse osisID="Ezek.46.14">וּמִנְחָה תַעֲשֶׂה <milestone type="line" n="13"/>עָלָיו בַּבֹּקֶר בַּבֹּקֶר שִׁשִּׁית <milestone type="line" n="14"/>הָאֵיפָה וְשֶׁמֶן שְׁלִישִׁית <milestone type="line" n="15"/>הַהִין לָרֹס אֶת הַסֹּלֶת מִנְחָה <milestone type="line" n="16"/><seg type="x-duvidosa">לַיהוָה</seg> חֻקּוֹת עוֹלָם תָּמִיד</verse>
+<verse osisID="Ezek.46.15"><seg type="x-ketiv"><seg type="x-duvidosa">וַעֲשׂוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>ועשו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="17"/>אֶת הַכֶּבֶשׂ וְאֶת <seg type="x-duvidosa">הַמִּנְחָה</seg> <milestone type="line" n="18"/>וְאֶת הַשֶּׁמֶן בַּבֹּקֶר בַּבֹּקֶר <milestone type="line" n="19"/>עוֹלַת תָּמִיד</verse>
+<verse osisID="Ezek.46.16"><milestone type="line" n="20"/>כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהֹוִה <milestone type="line" n="21"/>כִּי יִתֵּן הַנָּשִׂיא מַתָּנָה לְאִישׁ <milestone type="line" n="22"/>מִבָּנָיו נַחֲלָתוֹ הִיא לְבָנָיו <milestone type="line" n="23"/>תִּהְיֶה אֲחֻזָּתָם הִיא בְּנַחֲלָה</verse>
+<verse osisID="Ezek.46.17"><milestone type="line" n="24"/>וְכִי יִתֵּן מַתָּנָה <milestone type="line" n="25"/>מִנַּחֲלָתוֹ לְאַחַד מֵעֲבָדָיו <milestone type="line" n="26"/>וְהָיְתָה לּוֹ עַד שְׁנַת הַדְּרוֹר <milestone type="line" n="27"/>וְשָׁבַת לַנָּשִׂיא אַךְ נַחֲלָתוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

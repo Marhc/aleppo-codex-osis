@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p374-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.45">
+<verse osisID="Ezek.45.2"><milestone type="line" n="1"/>מגרש לו סביב</verse>
+<verse osisID="Ezek.45.3">ומן המדה <milestone type="line" n="2"/>הזאת תמוד ארך <seg type="x-ketiv">חמש</seg><note type="variant" subType="x-incerta"><catchWord>חמש</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="3"/>ועשרים אלף ורחב <milestone type="line" n="4"/>עשרת אלפים <seg type="x-duvidosa">ובו</seg> יהיה <milestone type="line" n="5"/>המקדש קדש קדשים</verse>
+<verse osisID="Ezek.45.4"><milestone type="line" n="6"/>קדש מן הארץ הוא <milestone type="line" n="7"/>לכהנים משרתי המקדש <milestone type="line" n="8"/><seg type="x-duvidosa">יהיה</seg> הקרבים לשרת <milestone type="line" n="9"/>את יהוה והיה להם מקום <milestone type="line" n="10"/>לבתים ומקדש למקדש</verse>
+<verse osisID="Ezek.45.5"><milestone type="line" n="11"/>וחמשה ועשרים אלף <milestone type="line" n="12"/>ארך ועשרת אלפים <milestone type="line" n="13"/>רחב <seg type="x-ketiv"><seg type="x-duvidosa">יהיה</seg></seg><note type="variant" subType="x-incerta"><catchWord>יהיה</catchWord><rdg type="x-qere-sem-nota"/></note> ללוים משרתי <milestone type="line" n="14"/>הבית להם לאחזה עשרים <milestone type="line" n="15"/>לשכת</verse>
+<verse osisID="Ezek.45.6">ואחזת העיר תתנו <milestone type="line" n="16"/>חמשת אלפים רחב וארך <milestone type="line" n="17"/>חמשה ועשרים אלף <milestone type="line" n="18"/>לעמת תרומת הקדש <milestone type="line" n="19"/>לכל בית ישראל יהיה</verse>
+<verse osisID="Ezek.45.7"><milestone type="line" n="20"/>ולנשיא מזה ומזה <milestone type="line" n="21"/>לתרומת הקדש <seg type="x-duvidosa">ולאחזת</seg> <milestone type="line" n="22"/>העיר אל פני תרומת <milestone type="line" n="23"/>הקדש ואל פני אחזת <milestone type="line" n="24"/>העיר מפאת ים <seg type="x-duvidosa">ימה</seg> <milestone type="line" n="25"/>ומפאת קדמה קדימה <milestone type="line" n="26"/>וארך <seg type="x-duvidosa">לעמות</seg> אחד <milestone type="line" n="27"/>החלקים מגבול ים אל <milestone type="line" n="28"/>גבול קדימה</verse>
+<verse osisID="Ezek.45.8">לארץ יהיה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,7 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7447acfd82,leitura,vogais,15,שְׁ[אִ]רִ֣ית,אִ,אֵ,אֵ,,certeza
+9332dca109,conferir,,15,יַ[עֲ]קֹ֗ב,עֲ,עֲ,עֲ,,certeza
+58b31adace,leitura,vogais,17,[כִּ]רְבִיבִ֖ים,כִּ,כִ,כִּ,,certeza
+17ee49e335,conferir,,17,[עֲ]לֵי־,עֲ,עֲ,עֲ,,certeza
+7558634db7,leitura,vogais,17,עֲ[לֵ]י־,לֵ,לַ,לֵ,,certeza
+678f1215b5,conferir,,18,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza

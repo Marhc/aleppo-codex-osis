@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p390-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.2">
+<verse osisID="Amos.2.1"><milestone type="line" n="16"/>כה אמר יהוה על שלשה <milestone type="line" n="17"/>פשעי מואב ועל ארבעה <milestone type="line" n="18"/>לא אשיבנו על שרפו <milestone type="line" n="19"/>עצמות <seg type="x-duvidosa">מלך</seg> אדום לשיד</verse>
+<verse osisID="Amos.2.2"><milestone type="line" n="20"/>ושלחתי אש במואב <milestone type="line" n="21"/>ואכלה ארמנות הקריות <milestone type="line" n="22"/>ומת בשאון מואב <milestone type="line" n="23"/>בתרועה בקול שופר</verse>
+<verse osisID="Amos.2.3"><milestone type="line" n="24"/>והכרתי שופט מקרבה <milestone type="line" n="25"/>וכל שריה אהרוג עמו <milestone type="line" n="26"/>אמר יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

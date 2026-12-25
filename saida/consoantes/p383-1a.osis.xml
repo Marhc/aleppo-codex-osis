@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p383-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.7">
+<verse osisID="Hos.7.2"><milestone type="line" n="1"/>זכרתי עתה סבבום מעלליהם <milestone type="line" n="2"/>נגד פני היו</verse>
+<verse osisID="Hos.7.3">ברעתם ישמחו <milestone type="line" n="3"/>מלך ובכחשיהם שרים</verse>
+<verse osisID="Hos.7.4"><milestone type="line" n="4"/>כלם מנאפים כמו <seg type="x-duvidosa">תנור</seg> בערה <milestone type="line" n="5"/>מאפה ישבות מעיר מלוש <milestone type="line" n="6"/>בצק עד חמצתו</verse>
+<verse osisID="Hos.7.5">יום מלכנו <milestone type="line" n="7"/>החלו שרים חמת מיין <milestone type="line" n="8"/>משך ידו את לצצים</verse>
+<verse osisID="Hos.7.6">כי <milestone type="line" n="9"/>קרבו כתנור לבם בארבם <milestone type="line" n="10"/>כל הלילה ישן אפהם <milestone type="line" n="11"/>בקר הוא בער כאש להבה</verse>
+<verse osisID="Hos.7.7"><milestone type="line" n="12"/>כלם יחמו כתנור ואכלו <milestone type="line" n="13"/>את שפטיהם כל מלכיהם <milestone type="line" n="14"/>נפלו אין קרא בהם אלי</verse>
+<verse osisID="Hos.7.8"><milestone type="line" n="15"/>אפרים בעמים הוא יתבולל <milestone type="line" n="16"/>אפרים היה עגה בלי <milestone type="line" n="17"/>הפוכה</verse>
+<verse osisID="Hos.7.9">אכלו זרים כחו <milestone type="line" n="18"/>והוא לא ידע גם שיבה <milestone type="line" n="19"/>זרקה בו והוא לא ידע</verse>
+<verse osisID="Hos.7.10"><milestone type="line" n="20"/>וענה גאון ישראל בפניו <milestone type="line" n="21"/>ולא שבו אל יהוה אלהיהם <milestone type="line" n="22"/>ולא בקשהו בכל זאת</verse>
+<verse osisID="Hos.7.11"><milestone type="line" n="23"/>ויהי אפרים כיונה פותה <milestone type="line" n="24"/>אין לב מצרים קראו אשור <milestone type="line" n="25"/>הלכו</verse>
+<verse osisID="Hos.7.12">כאשר ילכו אפרוש <milestone type="line" n="26"/>עליהם רשתי כעוף השמים <milestone type="line" n="27"/>אורידם איסרם כשמע <milestone type="line" n="28"/>לעדתם</verse>
+<verse osisID="Hos.7.13">אוי להם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

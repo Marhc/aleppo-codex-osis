@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+2b36477401,conferir,,1,רָ[חְ]בָּ֑ן,חְ,חְ,חְ,,certeza
+09ee338b6c,conferir,,3,[אֲ]שֶׁר֨,אֲ,אֲ,אֲ,,certeza
+e9c78aa11c,conferir,,6,[הֲ]גִינָ֔ה,הֲ,הֲ,הֲ,,certeza
+97a8ee7eea,leitura,consoantes,6,בְּבוֹאָ֥[ן],ן,ז,ן,,certeza
+1bac6c67c9,leitura,acentos,7,וַ[יֹּ]אמֶר,יֹּ,יֹּ֣,יֹּ֣,,certeza
+b1d442286d,leitura,acentos,7,[לִ֥]שְׁכ֨וֹת,לִ֥,לִ,לִֽ,,certeza
+57945cf3eb,leitura,acentos,8,[לִ֥]שְׁכ֣וֹת,לִ֥,לִ,לִֽ,,certeza
+2ff37610c4,conferir,,8,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+404baf2246,leitura,acentos,9,הַגִּזְרָ[ה֒],ה֒,ה֘,ה֒,,certeza
+efa9ead168,leitura,acentos,9,[לִ֥]שְׁכ֣וֹת,לִ֥,לִ,לִֽ,,certeza
+e3cf61fdbf,conferir,,10,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+db4929382c,leitura,acentos,10,[שָׁ֧]ם,שָׁ֧,שָׁ֤,שָׁ֧,,certeza
+1cb6752f04,leitura,acentos,11,הַ[כֹּ]הֲנִ֛ים,כֹּ,כֹּ֥,כֹּ,,certeza
+460434c044,conferir,,11,הַכֹּ[הֲ]נִ֛ים,הֲ,הֲ,הֲ,,certeza
+80d52538ba,conferir,,11,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+ac9ae82671,leitura,acentos,12,[לַ]יהוָ֖ה,לַ,לַ֥,לַֽ,,certeza
+592da4fd6e,leitura,acentos,13,הַקֳּדָ[שִׁ֗]ים,שִׁ֗,שִׁ֔,שִׁ֗,,certeza
+8b7684ae7c,leitura,acentos,16,הַ[כֹּ]הֲנִ֗ים,כֹּ,כֹּ֥,כֹּ,,certeza
+c7bfe9d61e,conferir,,16,הַכֹּ[הֲ]נִ֗ים,הֲ,הֲ,הֲ,,certeza
+d373e85cdd,conferir,,18,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+1c1bc71d06,leitura,vogais,18,[יְ]שָׁרְת֥וּ,יְ,יִ,יְ,,certeza
+2b86e0a432,variante?,vogais,19,[יְ]לָ֥בְשׁוּ֨,יְ,יְ,י,,certeza
+e17dc4bd97,variante?,acentos,19,יְ[לָ֥]בְשׁוּ֨,לָ֥,לָ֥,לָ,,certeza
+3f14063448,conferir,,20,[אֲ]חֵרִ֔ים,אֲ,אֲ,אֲ,,certeza
+6387a0a734,conferir,,21,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+f1cb18626a,conferir,,23,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+459b2afd4b,conferir,,26,[חֲ]מֵשׁ־,חֲ,חֲ,חֲ,,certeza
+275ce15a8e,variante?,vogais,26,[אֹ֥]מֵות,אֹ֥,אֹ֥,א֥,,certeza
+e01de7de6c,variante?,vogais,26,אֹ֥[מֵ]ות,מֵ,מֵ,מ,,certeza
+f9b3b85a41,leitura,consoantes,26,אֹ֥מֵ[ו]ת,ו,י,וֹ,,certeza
+e84ecb7375,leitura,consoantes,28,מָ[דַ֖]ד,דַ֖,רַ֖,דַ֖,,certeza
+681642b23e,conferir,,28,[חֲ]מֵשׁ־,חֲ,חֲ,חֲ,,certeza
+e4ace7eac5,qere esperado,qere,19,יְלָ֥בְשׁוּ֨,sem nota,sem nota,ולבשו,,revisar
+12bba60c34,qere esperado,qere,26,אֹ֥מֵות,sem nota,sem nota,מאות,,revisar

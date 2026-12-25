@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p381-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hos">
+<chapter osisID="Hos.2">
+<verse osisID="Hos.2.23"><milestone type="line" n="8"/>וְהָיָה בַּיּוֹם הַהוּא אֶעֱנֶה <milestone type="line" n="9"/>נְאֻם יְהוָה אֶעֱנֶה אֶת <milestone type="line" n="10"/>הַשָּׁמָיִם וְהֵם יַעֲנוּ אֶת הָאָרֶץ</verse>
+<verse osisID="Hos.2.24"><milestone type="line" n="11"/>וְהָאָרֶץ תַּעֲנֶה אֶת הַדָּגָן <milestone type="line" n="12"/>וְאֶת הַתִּירוֹשׁ וְאֶת הַיִּצְהָר <milestone type="line" n="13"/>וְהֵם יַעֲנוּ אֶת <seg type="x-duvidosa">יִזְרְעֶאל</seg></verse>
+<verse osisID="Hos.2.25"><milestone type="line" n="14"/><seg type="x-duvidosa">וּזְרַעְתִּיהָ</seg> לִּי בָּאָרֶץ וְרִחַמְתִּי <milestone type="line" n="15"/>אֶת לֹא רֻחָמָה וְאָמַרְתִּי <milestone type="line" n="16"/>לְלֹא עַמִּי עַמִּי אַתָּה וְהוּא <milestone type="line" n="17"/>יֹאמַר אֱלֹהָי</verse>
+</chapter>
+<chapter osisID="Hos.3">
+<verse osisID="Hos.3.1"><milestone type="line" n="18"/>וַיֹּאמֶר יְהוָה אֵלַי עוֹד לֵךְ <milestone type="line" n="19"/><seg type="x-duvidosa">אֱהַב</seg> אִשָּׁה אֲהֻבַת רֵעַ <milestone type="line" n="20"/>וּמְנָאָפֶת כְּאַהֲבַת יְהוָה <milestone type="line" n="21"/>אֶת בְּנֵי יִשְׂרָאֵל וְהֵם פֹּנִים <milestone type="line" n="22"/>אֶל אֱלֹהִים אֲחֵרִים וְאֹהֲבֵי <milestone type="line" n="23"/>אֲשִׁישֵׁי עֲנָבִים</verse>
+<verse osisID="Hos.3.2">וָאֶכְּרֶהָ <milestone type="line" n="24"/>לִּי בַּחֲמִשָּׁה עָשָׂר כָּסֶף <milestone type="line" n="25"/>וְחֹמֶר שְׂעֹרִים וְלֵתֶךְ <milestone type="line" n="26"/>שְׂעֹרִים</verse>
+<verse osisID="Hos.3.3">וָאֹמַר אֵלֶיהָ יָמִים <milestone type="line" n="27"/>רַבִּים תֵּשְׁבִי לִי לֹא תִזְנִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

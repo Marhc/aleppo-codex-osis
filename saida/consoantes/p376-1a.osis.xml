@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p376-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.46">
+<verse osisID="Ezek.46.3"><milestone type="line" n="1"/>השער ההוא בשבתות <milestone type="line" n="2"/>ובחדשים לפני יהוה</verse>
+<verse osisID="Ezek.46.4">והעלה <milestone type="line" n="3"/>אשר יקרב הנשיא ליהוה <milestone type="line" n="4"/>ביום השבת ששה כבשים <milestone type="line" n="5"/>תמימם ואיל תמים</verse>
+<verse osisID="Ezek.46.5"><milestone type="line" n="6"/>ומנחה איפה לאיל <milestone type="line" n="7"/>ולכבשים מנחה מתת ידו <milestone type="line" n="8"/>ושמן הין לאיפה</verse>
+<verse osisID="Ezek.46.6"><milestone type="line" n="9"/>וביום החדש פר בן <milestone type="line" n="10"/><seg type="x-duvidosa">בקר</seg> תמימם וששת <milestone type="line" n="11"/>כבשם ואיל תמימם יהיו</verse>
+<verse osisID="Ezek.46.7"><milestone type="line" n="12"/>ואיפה לפר ואיפה לאיל <milestone type="line" n="13"/>יעשה מנחה ולכבשים <milestone type="line" n="14"/>כאשר תשיג ידו ושמן הין <milestone type="line" n="15"/>לאיפה</verse>
+<verse osisID="Ezek.46.8">ובבוא הנשיא דרך <milestone type="line" n="16"/>אולם השער יבוא ובדרכו <milestone type="line" n="17"/>יצא</verse>
+<verse osisID="Ezek.46.9">ובבוא עם הארץ <milestone type="line" n="18"/>לפני יהוה במועדים הבא <milestone type="line" n="19"/>דרך שער צפון להשתחות <milestone type="line" n="20"/>יצא דרך שער נגב והבא <milestone type="line" n="21"/>דרך שער נגב יצא דרך <milestone type="line" n="22"/>שער צפונה לא ישוב <milestone type="line" n="23"/>דרך השער אשר בא בו <milestone type="line" n="24"/>כי נכחו <seg type="x-ketiv">יצאו</seg><note type="variant" subType="x-incerta"><catchWord>יצאו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ezek.46.10"><seg type="x-duvidosa">והנשיא</seg> <milestone type="line" n="25"/>בתוכם בבואם יבוא ובצאתם <milestone type="line" n="26"/>יצאו</verse>
+<verse osisID="Ezek.46.11">ובחגים ובמועדים <milestone type="line" n="27"/>תהיה המנחה איפה לפר <milestone type="line" n="28"/>ואיפה לאיל ולכבשים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p391-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.3">
+<verse osisID="Amos.3.1"><milestone type="line" n="17"/>שִׁמְעוּ אֶת הַדָּבָר הַזֶּה אֲשֶׁר <milestone type="line" n="18"/>דִּבֶּר יְהוָה עֲלֵיכֶם בְּנֵי יִשְׂרָאֵל <milestone type="line" n="19"/>עַל כָּל הַמִּשְׁפָּחָה אֲשֶׁר <milestone type="line" n="20"/>הֶעֱלֵיתִי מֵאֶרֶץ מִצְרַיִם <milestone type="line" n="21"/>לֵאמֹר</verse>
+<verse osisID="Amos.3.2">רַק אֶתְכֶם יָדַעְתִּי <milestone type="line" n="22"/>מִכֹּל מִשְׁפְּחוֹת הָאֲדָמָה עַל <milestone type="line" n="23"/>כֵּן אֶפְקֹד עֲלֵיכֶם אֵת כָּל <milestone type="line" n="24"/>עֲוֺנֹתֵיכֶם</verse>
+<verse osisID="Amos.3.3">הֲיֵלְכוּ שְׁנַיִם יַחְדָּו <milestone type="line" n="25"/>בִּלְתִּי אִם נוֹעָדוּ</verse>
+<verse osisID="Amos.3.4">הֲיִשְׁאַג <milestone type="line" n="26"/>אַרְיֵה בַּיַּעַר וְטֶרֶף אֵין לוֹ <milestone type="line" n="27"/>הֲיִתֵּן כְּפִיר קוֹלוֹ מִמְּעֹנָתוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
