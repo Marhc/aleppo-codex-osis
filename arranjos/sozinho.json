@@ -7,7 +7,7 @@
   "marca": 0.9
  },
  "examinadores": {
-  "gpt-6.2-sol": 0.75,
+  "gpt-6.2-sol": 0.7,
   "claude-sonnet-5-6": 0.57,
   "gemini-3.8-flash": 0.95
  }

@@ -847,6 +847,19 @@ def votar(d, dec, ler, igual, velho, incerto):
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
+def inverter(ops):
+    troca = {'insert': 'delete', 'delete': 'insert'}
+    return [(troca.get(op, op), j1, j2, i1, i2) for op, i1, i2, j1, j2 in ops]
+
+
+def com_controle(nota, col, C, j):
+    """Toda nota termina com a palavra do controle naquele lugar, para comparar."""
+    nome = {'leningrado': ('Leningrado', 'Leningrad')}.get(arranjo(col)['controle'], (arranjo(col)['controle'],) * 2)
+    a, b = next((a, b) for a, b in palavras(C) if a <= j < b)
+    palavra = ''.join(grupo(dict(s, s=s['s'] - set(FINAIS) | s['s'] & {'\u05c0'})) for s in C[a:b])
+    return tuple(f'{t} {n}: {palavra}.' for t, n in zip(nota, nome))
+
+
 _FEITAS = None                                              # em gerar e verificar, cada coluna se resolve uma vez só
 
 
@@ -904,7 +917,7 @@ def _resolver(col, ev=None):
             base = velho[k] if k < len(velho) else {'novo': False, 'linha': d['linha']}
             final.append(dict(s, linha=base['linha'], novo=base['novo'], qere=base.get('qere', [])))
         if d['id'] in explica and final:
-            final[-1]['notas'] = final[-1].get('notas', []) + [explica[d['id']]]
+            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1))]
         resto = [q for s in velho[len(novo):] for q in s.get('qere', [])]   # a letra que levava a nota caiu
         if resto and pos < len(A):
             A[pos] = dict(A[pos], qere=resto + A[pos].get('qere', []))

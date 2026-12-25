@@ -6,8 +6,7 @@
  "chave": "OPENAI_API_KEY",
  "modelo": "gpt-6.2-sol",
  "extra": {
-  "reasoning_effort": "low",
-  "service_tier": "flex"
+  "reasoning_effort": "low"
  },
  "pontos_por_pedido": 12,
  "ao_mesmo_tempo": 3

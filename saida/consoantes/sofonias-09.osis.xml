@@ -8,7 +8,7 @@
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
 <verse osisID="Zeph.3.14"><milestone type="line" n="4"/>רני בת ציון הריעו ישראל <milestone type="line" n="5"/>שמחי ועלזי בכל לב בת <milestone type="line" n="6"/>ירושלם</verse>
-<verse osisID="Zeph.3.15">הסיר יהוה <milestone type="line" n="7"/>משפטיך פנה <seg type="x-duvidosa">איבך</seg><note type="x-leitura" xml:lang="pt">Sob o alef vê-se só um traço vertical; o acento é incerto.</note><note type="x-leitura" xml:lang="en">Only a vertical stroke is visible under the alef; the accent is uncertain.</note> מלך <milestone type="line" n="8"/>ישראל יהוה בקרבך <milestone type="line" n="9"/>לא תיראי רע עוד</verse>
+<verse osisID="Zeph.3.15">הסיר יהוה <milestone type="line" n="7"/>משפטיך פנה <seg type="x-duvidosa">איבך</seg><note type="x-leitura" xml:lang="pt">Sob o alef vê-se só um traço vertical; o acento é incerto. Leningrado: אֹֽיְבֵ֑ךְ.</note><note type="x-leitura" xml:lang="en">Only a vertical stroke is visible under the alef; the accent is uncertain. Leningrad: אֹֽיְבֵ֑ךְ.</note> מלך <milestone type="line" n="8"/>ישראל יהוה בקרבך <milestone type="line" n="9"/>לא תיראי רע עוד</verse>
 </chapter>
 </div>
 </osisText>
