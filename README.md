@@ -104,6 +104,8 @@ Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to 
 
 © 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Trained model (in Releases): CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
 
+**Use of AI.** The code and documents were written with Claude (Anthropic), under the direction of Marcio Henrique Coutinho. Decisions about the text are made by human reviewers and recorded in `decisoes/`; each reading in `leituras/` names the person, model or service that made it. Commits up to 25 December 2026 carry Claude's name as author; later ones name Claude as co-author.
+
 The control text (OSHB, CC BY 4.0) is downloaded, not redistributed, but short excerpts appear in `divergencias/` and `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.
 
 The repository contains no images. The rights to the photographs are stated inconsistently by their sources, and the Ben-Zvi Institute claims copyright; please do not add images or crops.
