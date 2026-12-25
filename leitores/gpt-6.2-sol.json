@@ -1,0 +1,13 @@
+{
+ "tipo": "api",
+ "linhas_por_recorte": 3,
+ "protocolo": "openai",
+ "url": "https://api.openai.com/v1/chat/completions",
+ "chave": "OPENAI_API_KEY",
+ "modelo": "gpt-6.2-sol",
+ "extra": {
+  "reasoning_effort": "low"
+ },
+ "pontos_por_pedido": 12,
+ "ao_mesmo_tempo": 3
+}

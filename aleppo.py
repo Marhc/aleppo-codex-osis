@@ -825,7 +825,19 @@ def votar(d, dec, ler, igual, velho, incerto):
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
+_FEITAS = None                                              # em gerar e verificar, cada coluna se resolve uma vez só
+
+
 def resolver(col, ev=None):
+    if _FEITAS is None:
+        return _resolver(col, ev)
+    if col['coluna'] not in _FEITAS:
+        _FEITAS[col['coluna']] = _resolver(col, ev)
+    f, *resto = _FEITAS[col['coluna']]
+    return ([dict(s, s=set(s['s'])) for s in f], *resto)
+
+
+def _resolver(col, ev=None):
     """Aplica as decisões. Devolve sinais finais, donos dos versículos, nível e pendências."""
     dados = preparar(col)
     A, B, C, dono, ab, ac, _ = dados
@@ -917,7 +929,7 @@ def osis(col, camada, res=None):
                    f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
 
 
-FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'
+FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'   # nos livros lidos por programa, também trecho não achado
 
 
 def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
@@ -952,7 +964,7 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
                     L.append('</chapter>')
                 cap = aberto.split('.')[1]
                 L.append(f'<chapter osisID="{livro}.{cap}">')
-        p, dentro = '', ''
+        p, dentro = FOLHA_PERDIDA + ' ' if final[i].get('buraco') else '', ''
         for s in final[i:k]:
             if (s.get('pagina'), s['linha']) != (onde, linha):
                 marco = f'<milestone type="column" n="{escape(s["pagina"])}"/>' if s.get('pagina') != onde else ''
@@ -1001,6 +1013,26 @@ def livros():
     return ler_csv(p) if os.path.exists(p) else []
 
 
+NOMES = {'Deut': ('Deuteronômio', 'Deuteronomy'), 'Josh': ('Josué', 'Joshua'), 'Judg': ('Juízes', 'Judges'), '1Sam': ('1 Samuel', '1 Samuel'), '2Sam': ('2 Samuel', '2 Samuel'),
+         '1Kgs': ('1 Reis', '1 Kings'), '2Kgs': ('2 Reis', '2 Kings'), 'Isa': ('Isaías', 'Isaiah'), 'Jer': ('Jeremias', 'Jeremiah'), 'Ezek': ('Ezequiel', 'Ezekiel'),
+         'Hos': ('Oseias', 'Hosea'), 'Joel': ('Joel', 'Joel'), 'Amos': ('Amós', 'Amos'), 'Obad': ('Obadias', 'Obadiah'), 'Jonah': ('Jonas', 'Jonah'), 'Mic': ('Miqueias', 'Micah'),
+         'Nah': ('Naum', 'Nahum'), 'Hab': ('Habacuque', 'Habakkuk'), 'Hag': ('Ageu', 'Haggai'), 'Zech': ('Zacarias', 'Zechariah'), 'Mal': ('Malaquias', 'Malachi'),
+         '1Chr': ('1 Crônicas', '1 Chronicles'), '2Chr': ('2 Crônicas', '2 Chronicles'), 'Ruth': ('Rute', 'Ruth'), 'Song': ('Cântico dos Cânticos', 'Song of Songs')}
+
+
+def livros_sozinhos():
+    """Livros que os leitores leram página a página, na ordem do códice. Podem ter buracos: folhas perdidas ou trechos não lidos."""
+    por, tem = {}, {x['livro'] for x in livros()}
+    ordem = lambda n: (lambda m: (int(m[1]), int(m[2]), m[3]))(re.match(r'p(\d+)-(\d)(\w)$', n))
+    cols = [c for c in colunas() if re.match(r'p\d+-\d\w$', c['coluna']) and arranjo(c).get('certeza') and pronta(c)]
+    for c in sorted(cols, key=lambda c: ordem(c['coluna'])):
+        por.setdefault(c['inicio'].split('.')[0], []).append(c['coluna'])
+    return [{'livro': l, 'nome': NOMES.get(l, (l, l))[0], 'nome_en': NOMES.get(l, (l, l))[1], 'colunas': ' '.join(ns), 'sozinho': '1',
+             'nota': 'Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.',
+             'nota_en': 'Read and decided by programs, with no human review. […] marks what is missing: a lost leaf or a passage the readers did not find.'}
+            for l, ns in por.items() if l not in tem]
+
+
 def montar(livro, ev=None):
     """(letras, versículos, nível, números) de um livro inteiro de livros.csv, ou None se ainda falta leitura. O nível é o da pior coluna."""
     cols = {c['coluna']: c for c in colunas()}
@@ -1010,6 +1042,9 @@ def montar(livro, ev=None):
     final, donos, niveis, regra, dec, folha = [], [], [], 0, 0, '?'
     for c in partes:
         f, d, n, _, r = resolver(c, ev)
+        if livro.get('sozinho') and f:
+            f[0]['buraco'] = bool(donos) and not emenda(livro, anterior, c, partes)
+            anterior = c
         pg = re.search(r'/page(\d+)-', c['imagem_url'])
         k = 3 - int((int(c['x']) + int(c['l']) / 2) / int(c['largura']) * 3)
         folha = pg[1] if pg else folha                      # recorte avulso: está na mesma página da parte anterior
@@ -1021,13 +1056,30 @@ def montar(livro, ev=None):
         regra += r
         dec += len(decisoes(c['coluna']))
     vistos = [v for i, v in enumerate(donos) if not i or donos[i - 1] != v]
+    inteiro = lambda k, c, v: '1' if c['parcial_' + k] or c[k] != v else ''
     todos = [v.get('osisID') for v in ET.fromstring(livro_controle(livro['livro'], arranjo(partes[0])['controle'])).iter(NS + 'verse')]
-    if vistos != todos:
+    if vistos != todos and not livro.get('sozinho'):
         raise SystemExit(f'livros.csv, {livro["livro"]}: faltam ou sobram versículos: {sorted(set(vistos) ^ set(todos)) or "fora de ordem"}')
     nivel = min(niveis, key=list(SITUACAO).index)
     duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
     lac = sum(s['c'] == LACUNA for s in final)
-    return final, donos, nivel, {'versiculos': len(todos), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'duvidas': duv, 'lacunas': lac, 'corte': (partes[0]['parcial_inicio'], partes[-1]['parcial_fim'])}
+    return final, donos, nivel, {'versiculos': len(todos) if not livro.get('sozinho') else len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
+
+
+def emenda(livro, a, b, partes):
+    """A coluna b continua a coluna a, sem que falte versículo entre as duas?"""
+    ids = _versos(livro['livro'], arranjo(partes[0])['controle'])
+    i, j = ids.index(a['fim']), ids.index(b['inicio'])
+    return i == j and a['parcial_fim'] == b['parcial_inicio'] == '1' or j == i + 1 and not a['parcial_fim'] and not b['parcial_inicio']
+
+
+_VERSOS = {}
+
+
+def _versos(livro, texto):
+    if (livro, texto) not in _VERSOS:
+        _VERSOS[livro, texto] = [v.get('osisID') for v in ET.fromstring(livro_controle(livro, texto)).iter(NS + 'verse')]
+    return _VERSOS[livro, texto]
 
 
 def saidas_livro(livro, ev=None):
@@ -1040,10 +1092,10 @@ def saidas_livro(livro, ev=None):
                 + ''.join(a for a, ha in ((AVISO_CONTINUA, any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'])
-    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf', '']
+    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *(['# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
     porv = {}
     for a, b in palavras(final):
-        t = grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
+        t = ('[…] ' if final[a].get('buraco') else '') + grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
         v = porv.setdefault(donos[a], '')
         porv[donos[a]] = v + ('' if not v or v.endswith('\u05be') else ' ') + t
     rodape = [f'# {donos[a].replace(".", " ", 1).replace(".", ":")} {grupo_texto(final[a:b])}: {pt} / {en}' for a, b in palavras(final) for s in final[a:b] for pt, en in s.get('notas', [])]
@@ -1135,7 +1187,7 @@ def saidas(col, ev=None):
     div, divq = triar(col, divergencias(col), ev), triar(col, divergencias_qere(col)[1], ev)
     dec = decisoes(col['coluna'])
     yield P('divergencias', col['coluna'] + '.csv'), csv_divergencias(div + divq)
-    yield P('revisao', col['coluna'] + '.html'), pagina(col, [d for d in div if d['triagem'] != 'regra' or d['id'] in dec], divq)
+    yield P('revisao', col['coluna'] + '.html'), pagina(col, [d for d in div if d['id'] in dec or d['triagem'] != 'regra' and not (d['triagem'] == 'certeza' and d['certeza'] >= d['_marca'])], divq)
     res = resolver(col, ev)
     for cam in ('consoantes', 'vogais', 'completo'):
         yield P('saida', cam, col['coluna'] + '.osis.xml'), osis(col, cam, res)
@@ -1177,6 +1229,8 @@ def entradas(col):
 
 
 def verificar(so_entradas=False):
+    global _FEITAS
+    _FEITAS = {}
     erros, ev = [], evidencias()
     for col in filter(pronta, colunas()):
         e = entradas(col)
@@ -1193,17 +1247,54 @@ def verificar(so_entradas=False):
                 with open(caminho, encoding='utf-8', newline='') as f:
                     if f.read() != novo:
                         erros.append(f'{rel} difere do que os dados geram; rode "gerar"')
-    for livro in livros() if not erros else ():
-        for caminho, novo in saidas_livro(livro, ev):
+    for caminho, novo in finais(ev) if not erros else ():
             rel = os.path.relpath(caminho, RAIZ)
-            if not so_entradas and (not os.path.exists(caminho) or open(caminho, encoding='utf-8', newline='').read() != novo):
+            if not so_entradas and (not os.path.exists(caminho) or sem_mudar(caminho) != novo):
                 erros.append(f'{rel} falta ou difere do que os dados geram; rode "gerar"')
     if erros:
         raise SystemExit('FALHOU\n  ' + '\n  '.join(erros))
     print('OK: entradas íntegras' + ('' if so_entradas else '; saídas reproduzidas byte a byte'))
 
 
+def sem_mudar(caminho):
+    with open(caminho, encoding='utf-8', newline='') as f:
+        return f.read()
+
+
+def finais(ev=None):
+    """O que se faz com todas as colunas juntas: os livros e a lista de pontos a rever primeiro."""
+    for livro in livros() + livros_sozinhos():
+        yield from saidas_livro(livro, ev)
+    t = prioridades(ev)
+    if t:
+        yield P('revisao', 'prioridades.csv'), t
+
+
+def prioridades(ev=None):
+    """Pontos do arranjo sem revisor que ninguém decidiu e cuja certeza não alcança a marca: primeiro os de menor segurança do
+    examinador, depois os de menor certeza dos leitores. Os que o examinador ainda não viu ficam no fim."""
+    out = []
+    for col in colunas():
+        if not col['coluna'].startswith('p') or not arranjo(col).get('certeza') or not pronta(col):
+            continue
+        dec, dados = decisoes(col['coluna']), preparar(col)
+        for d in triar(col, divergencias(col, dados), ev):
+            if d.get('triagem') == 'certeza' and d['id'] not in dec and d['certeza'] < d['_marca']:
+                q = d['certeza_exame']
+                out.append(dict(d, coluna=col['coluna'], _ordem=(q == '', float(q or 0), d['certeza_leitores'], col['coluna'], int(d['linha'])),
+                                versos=col['inicio'] + '-' + col['fim'], valor=d['_valor'], foto=col['imagem_url']))
+    if not out:
+        return ''
+    s = io.StringIO()
+    w = csv.DictWriter(s, ['coluna', 'linha', 'versos', 'contexto', 'valor', 'certeza_exame', 'certeza_leitores', 'certeza', 'A', 'B', 'controle', 'id', 'foto'], extrasaction='ignore', lineterminator='\n')
+    w.writeheader()
+    w.writerows(sorted(out, key=lambda x: x['_ordem']))
+    return s.getvalue()
+
+
 def gerar(quais):
+    global _FEITAS
+    _FEITAS = {}
     ev = evidencias()
     iguais = {identidade(c) for c in quais if pronta(c)}       # uma decisão muda a triagem de todas as colunas do mesmo arranjo
     quais = quais + [c for c in colunas() if c not in quais and pronta(c) and identidade(c) in iguais]
@@ -1214,9 +1305,8 @@ def gerar(quais):
             gravar(caminho, texto)
         r = resolver(col, ev)
         print(f'{col["coluna"]}: {r[2]}, {len(r[3])} pendência(s)')
-    for livro in livros():
-        for caminho, texto in saidas_livro(livro, ev):
-            gravar(caminho, texto)
+    for caminho, texto in finais(ev):
+        gravar(caminho, texto)
 
 
 def estado():

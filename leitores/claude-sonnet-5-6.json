@@ -1,0 +1,18 @@
+{
+ "tipo": "api",
+ "linhas_por_recorte": 3,
+ "protocolo": "anthropic",
+ "url": "https://api.anthropic.com/v1/messages",
+ "chave": "ANTHROPIC_API_KEY",
+ "modelo": "claude-sonnet-5-6",
+ "extra": {
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "low"
+  }
+ },
+ "pontos_por_pedido": 12,
+ "ao_mesmo_tempo": 3
+}
