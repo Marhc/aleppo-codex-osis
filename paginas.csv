@@ -15,7 +15,7 @@ pagina,colunas,avisos
 6,p6-1a p6-1b p6-2a p6-3a p6-3b p6-3c p6-3d p6-3e,
 4,p4-1a p4-2a p4-3a,
 10,p10-1a p10-1b p10-1c p10-2a p10-3a,
-9,p9-3b,"p9-1a: retirada (18 linha(s)), acerto de 37% com Deut.32.40-Deut.32.43; p9-1b: retirada (5 linha(s)), acerto de 30% com Deut.32.43-Deut.32.44; p9-1c: retirada (3 linha(s)), acerto de 28% com Deut.32.44-Deut.32.45; p9-2a: retirada (1 linha(s)), acerto de 40% com Deut.32.47-Deut.32.47; p9-2b: retirada (5 linha(s)), acerto de 35% com Deut.32.47-Deut.32.48; p9-2c: retirada (3 linha(s)), acerto de 67% com Deut.32.48-Deut.32.49; p9-3a: retirada (18 linha(s)), acerto de 30% com Deut.32.41-Deut.32.44; p9-3c: retirada (2 linha(s)), acerto de 21% com Deut.32.46-Deut.32.46"
+9,p9-3b p9-3c,"p9-1a: retirada (18 linha(s)), acerto de 37% com Deut.32.40-Deut.32.43; p9-1b: retirada (5 linha(s)), acerto de 30% com Deut.32.43-Deut.32.44; p9-1c: retirada (3 linha(s)), acerto de 28% com Deut.32.44-Deut.32.45; p9-2a: retirada (1 linha(s)), acerto de 40% com Deut.32.47-Deut.32.47; p9-2b: retirada (5 linha(s)), acerto de 35% com Deut.32.47-Deut.32.48; p9-2c: retirada (3 linha(s)), acerto de 67% com Deut.32.48-Deut.32.49; p9-3a: retirada (18 linha(s)), acerto de 30% com Deut.32.41-Deut.32.44; p9-3c: retirada (2 linha(s)), acerto de 21% com Deut.32.46-Deut.32.46"
 11,p11-1a p11-2a p11-2b p11-2c p11-2d p11-2e,"p11-3a: retirada (2 linha(s)), acerto de 57% com 1Kgs.18.19-1Kgs.18.19"
 12,p12-1a p12-2a p12-2b p12-3a p12-3b,
 14,p14-1a p14-2a p14-3a,
@@ -127,7 +127,7 @@ pagina,colunas,avisos
 119,p119-1a p119-2a p119-3a p119-3b p119-3c,
 120,p120-1a p120-2a p120-3a p120-3b p120-3c,
 121,p121-1a p121-2a p121-3a,
-123,p123-1a p123-1b p123-2a p123-3a,
+123,p123-1a p123-1b p123-2a p123-3a p123-1c,
 122,p122-1a p122-1b p122-2a p122-3a,"p122-1c: retirada (1 linha(s)), acerto de 50% com 2Sam.12.6-2Sam.12.6"
 124,p124-1a p124-2a p124-3a p124-3b p124-3c,
 125,p125-1a p125-2a p125-3a p125-3b,
@@ -287,7 +287,7 @@ pagina,colunas,avisos
 278,p278-1b p278-1c p278-2a p278-3a,"p278-1a: retirada (1 linha(s)), acerto de 33% com Jer.14.20-Jer.14.20"
 279,p279-1a p279-2a p279-3a p279-3b,
 283,p283-1a p283-2a p283-3a p283-3b,
-282,p282-1a p282-1b p282-2a p282-3a p282-3b,
+282,p282-1a p282-1b p282-2a p282-3a p282-3b p282-3c,
 285,p285-1a p285-2a p285-2b p285-3a p285-2c,
 281,p281-1a p281-2a p281-2b p281-3a,
 287,p287-1a p287-1b p287-2a p287-3a,
@@ -319,7 +319,7 @@ pagina,colunas,avisos
 311,p311-1a p311-2a p311-3b,"p311-3a: retirada (1 linha(s)), acerto de 50% com Jer.44.14-Jer.44.14"
 315,p315-1a p315-2a p315-3a,
 310,p310-1a p310-2a p310-3a p310-3b p310-3c,
-312,p312-1a p312-2a p312-3a p312-3b p312-3c,
+312,p312-1a p312-2a p312-3a p312-3b p312-3c p312-3d,
 316,p316-1a p316-2a p316-2b p316-3a,
 317,p317-1a p317-1b p317-2a p317-2b p317-3a,
 314,p314-1a p314-1b p314-1c p314-2a p314-2b p314-3a,
@@ -351,7 +351,7 @@ pagina,colunas,avisos
 340,p340-1a p340-2a p340-2b p340-3a p340-3b,
 343,p343-1a p343-1b p343-2a p343-3a,
 349,p349-1a p349-2a p349-3a,
-348,p348-1a p348-2a p348-3a p348-3b,
+348,p348-1a p348-2a p348-3a p348-3b p348-3c,
 345,p345-1a p345-2a p345-2b p345-3a p345-3b p345-3c p345-3d,
 346,p346-1a p346-1b p346-2b p346-2c p346-3a p346-3b,"p346-2a: retirada (1 linha(s)), acerto de 17% com Ezek.21.28-Ezek.21.28"
 347,p347-1a p347-1b p347-2a p347-3a p347-3b,
@@ -415,7 +415,7 @@ pagina,colunas,avisos
 415,p415-1a p415-2a p415-3a p415-3b,
 421,p421-1a p421-2b p421-3a,"p421-2a: retirada (1 linha(s)), acerto de 29% com 1Chr.9.23-1Chr.9.23"
 417,p417-1a p417-1b p417-2a p417-3a,
-418,p418-1a p418-2a p418-3a,"p418-2b: retirada (1 linha(s)), acerto de 12% com 1Chr.7.8-1Chr.7.8"
+418,p418-1a p418-2a p418-3a p418-1b,"p418-2b: retirada (1 linha(s)), acerto de 12% com 1Chr.7.8-1Chr.7.8"
 420,p420-1a p420-2a p420-2b p420-3a,
 425,p425-1a p425-2a p425-3a p425-3b,
 424,p424-1a p424-2a p424-3a p424-3b,
@@ -479,7 +479,7 @@ pagina,colunas,avisos
 483,p483-2a,"p483-1b: as linhas da região não são as que foram lidas; p483-3a: as linhas da região não são as que foram lidas; p483-1a: retirada (15 linha(s)), acerto de 50% com 2Chr.35.7-2Chr.35.10; p483-1c: retirada (1 linha(s)), acerto de 50% com 2Chr.35.13-2Chr.35.13"
 486,,"p486-1a: Ps é livro poético, fora do alcance dos leitores; p486-1b: Ps é livro poético, fora do alcance dos leitores; p486-1c: Ps é livro poético, fora do alcance dos leitores; p486-2a: Ps é livro poético, fora do alcance dos leitores; p486-2b: Ps é livro poético, fora do alcance dos leitores; p486-3a: Ps é livro poético, fora do alcance dos leitores; p486-3b: Ps é livro poético, fora do alcance dos leitores"
 481,p481-1a p481-1b p481-2a p481-3a,
-482,p482-1a p482-2a p482-3a p482-3b,"p482-3c: retirada (1 linha(s)), acerto de 25% com 2Chr.35.7-2Chr.35.7"
+482,p482-1a p482-2a p482-3a p482-3b p482-3c,"p482-3c: retirada (1 linha(s)), acerto de 25% com 2Chr.35.7-2Chr.35.7"
 485,,"p485-1a: dois livros na mesma parte; p485-1b: Ps é livro poético, fora do alcance dos leitores; p485-1c: Ps é livro poético, fora do alcance dos leitores; p485-1d: Ps é livro poético, fora do alcance dos leitores; p485-2a: Ps é livro poético, fora do alcance dos leitores; p485-2b: Ps é livro poético, fora do alcance dos leitores; p485-2c: Ps é livro poético, fora do alcance dos leitores; p485-3a: Ps é livro poético, fora do alcance dos leitores; p485-3b: Ps é livro poético, fora do alcance dos leitores; p485-3c: Ps é livro poético, fora do alcance dos leitores"
 487,,"p487-1a: Ps é livro poético, fora do alcance dos leitores; p487-1b: Ps é livro poético, fora do alcance dos leitores; p487-2a: Ps é livro poético, fora do alcance dos leitores; p487-2b: Ps é livro poético, fora do alcance dos leitores; p487-3a: Ps é livro poético, fora do alcance dos leitores; p487-3b: Ps é livro poético, fora do alcance dos leitores"
 484,p484-1a p484-1b p484-2a p484-2b p484-3a,
