@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p412-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.2">
+<verse osisID="1Chr.2.52"><milestone type="line" n="1"/>חצי המנחות</verse>
+<verse osisID="1Chr.2.53">ומשפחות <milestone type="line" n="2"/>קרית יערים היתרי <milestone type="line" n="3"/>והפותי והשמתי והמשרעי <milestone type="line" n="4"/>מאלה <seg type="x-duvidosa">יצאו</seg> הצרעתי <milestone type="line" n="5"/><seg type="x-duvidosa">והאשתאלי</seg></verse>
+<verse osisID="1Chr.2.54"><milestone type="line" n="6"/>בני שלמא בית <milestone type="line" n="7"/>לחם ונטופתי עטרות <milestone type="line" n="8"/>בית יואב וחצי המנחתי <milestone type="line" n="9"/><seg type="x-duvidosa">הצרעי</seg></verse>
+<verse osisID="1Chr.2.55">ומשפחות <seg type="x-duvidosa">ספרים</seg> <milestone type="line" n="10"/><seg type="x-ketiv">ישבו</seg><note type="variant" subType="x-incerta"><catchWord>ישבו</catchWord><rdg type="x-qere-sem-nota"/></note> יעבץ תרעתים <milestone type="line" n="11"/>שמעתים שוכתים המה <milestone type="line" n="12"/>הקינים הבאים מחמת <milestone type="line" n="13"/>אבי בית רכב</verse>
+</chapter>
+<chapter osisID="1Chr.3">
+<verse osisID="1Chr.3.1"><milestone type="line" n="14"/>ואלה היו בני <seg type="x-duvidosa">דויד</seg> <milestone type="line" n="15"/>אשר <seg type="x-duvidosa">נולד</seg> לו בחברון <milestone type="line" n="16"/>הבכור אמנן לאחינעם <milestone type="line" n="17"/>היזרעאלית שני דניאל <milestone type="line" n="18"/>לאביגיל הכרמלית</verse>
+<verse osisID="1Chr.3.2"><milestone type="line" n="19"/>השלשי לאבשלום בן <milestone type="line" n="20"/>מעכה בת תלמי מלך <milestone type="line" n="21"/>גשור הרביעי אדניה בן <milestone type="line" n="22"/>חגית</verse>
+<verse osisID="1Chr.3.3">החמישי שפטיה <milestone type="line" n="23"/>לאביטל הששי יתרעם <milestone type="line" n="24"/>לעגלה אשתו</verse>
+<verse osisID="1Chr.3.4">ששה <milestone type="line" n="25"/><seg type="x-duvidosa">נולד</seg> לו בחברון וימלך <milestone type="line" n="26"/>שם שבע שנים וששה <milestone type="line" n="27"/>חדשים ושלשים ושלוש <milestone type="line" n="28"/>שנה מלך בירושלם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

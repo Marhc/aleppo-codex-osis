@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p424-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.11">
+<verse osisID="1Chr.11.40"><milestone type="line" n="1"/>היתרי גרב <milestone type="line" n="2"/>היתרי</verse>
+<verse osisID="1Chr.11.41"><seg type="x-duvidosa">אוריה</seg> <milestone type="line" n="3"/>החתי זבד <milestone type="line" n="4"/>בן אחלי</verse>
+<verse osisID="1Chr.11.42">עדינא <milestone type="line" n="5"/>בן שיזא <seg type="x-duvidosa">הראובני</seg> ראש <milestone type="line" n="6"/><seg type="x-duvidosa">לראובני</seg> ועליו <seg type="x-duvidosa">שלושים</seg></verse>
+<verse osisID="1Chr.11.43"><milestone type="line" n="7"/>חנן בן מעכה ויושפט <milestone type="line" n="8"/>המתני</verse>
+<verse osisID="1Chr.11.44">עזיא <milestone type="line" n="9"/><seg type="x-duvidosa">העשתרתי</seg> שמע <milestone type="line" n="10"/><seg type="x-ketiv">ויעואל</seg><note type="variant" subType="x-incerta"><catchWord>ויעואל</catchWord><rdg type="x-qere-sem-nota"/></note> בני חותם הערערי</verse>
+<verse osisID="1Chr.11.45"><milestone type="line" n="11"/>ידיעאל בן שמרי <milestone type="line" n="12"/>ויחא אחיו התיצי</verse>
+<verse osisID="1Chr.11.46"><milestone type="line" n="13"/>אליאל המחוים ויריבי <milestone type="line" n="14"/>ויושויה בני אלנעם <milestone type="line" n="15"/>ויתמה המואבי</verse>
+<verse osisID="1Chr.11.47">אליאל <milestone type="line" n="16"/>ועובד ויעשיאל <milestone type="line" n="17"/>המצביה</verse>
+</chapter>
+<chapter osisID="1Chr.12">
+<verse osisID="1Chr.12.1"><milestone type="line" n="18"/>ואלה הבאים אל דויד <milestone type="line" n="19"/>לציקלג עוד עצור מפני <milestone type="line" n="20"/>שאול בן קיש והמה <milestone type="line" n="21"/>בגבורים <seg type="x-duvidosa">עזרי</seg> המלחמה</verse>
+<verse osisID="1Chr.12.2"><milestone type="line" n="22"/>נשקי קשת מימינים <milestone type="line" n="23"/>ומשמאלים <seg type="x-duvidosa">באבנים</seg> ובחצים <milestone type="line" n="24"/>בקשת מאחי שאול <seg type="x-duvidosa">מבנימן</seg></verse>
+<verse osisID="1Chr.12.3"><milestone type="line" n="25"/>הראש אחיעזר ויואש בני <milestone type="line" n="26"/>השמעה הגבעתי <seg type="x-ketiv">ויזואל</seg><note type="variant" subType="x-incerta"><catchWord>ויזואל</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="27"/>ופלט בני עזמות וברכה <milestone type="line" n="28"/>ויהוא <seg type="x-duvidosa">הענתתי</seg></verse>
+<verse osisID="1Chr.12.4"><seg type="x-duvidosa">וישמעיה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

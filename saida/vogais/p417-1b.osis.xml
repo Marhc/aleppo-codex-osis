@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p417-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.6">
+<verse osisID="1Chr.6.35"><milestone type="line" n="13"/>וְאֵלֶּה בְּנֵי אַהֲרֹן אֶלְעָזָר <milestone type="line" n="14"/>בְּנוֹ פִּינְחָס בְּנוֹ אֲבִישׁוּעַ <milestone type="line" n="15"/>בְּנוֹ</verse>
+<verse osisID="1Chr.6.36">בֻּקִּי בְנוֹ עֻזִּי בְנוֹ <seg type="x-duvidosa">זְרַחְיָה</seg> <milestone type="line" n="16"/>בְנוֹ</verse>
+<verse osisID="1Chr.6.37">מְרָיוֹת בְּנוֹ אֲמַרְיָה <milestone type="line" n="17"/>בְנוֹ אֲחִיטוּב בְּנוֹ</verse>
+<verse osisID="1Chr.6.38">צָדוֹק <milestone type="line" n="18"/>בְּנוֹ אֲחִימַעַץ בְּנוֹ</verse>
+<verse osisID="1Chr.6.39"><milestone type="line" n="19"/>וְאֵלֶּה <seg type="x-duvidosa">מוֹשְׁבוֹתָם</seg> <milestone type="line" n="20"/>לְטִירוֹתָם בִּגְבוּלָם לִבְנֵי <milestone type="line" n="21"/><seg type="x-duvidosa">אַהֲרֹן</seg> <seg type="x-duvidosa">לְמִשְׁפַּחַת</seg> הַקְּהָתִי <milestone type="line" n="22"/>כִּי לָהֶם הָיָה הַגּוֹרָל</verse>
+<verse osisID="1Chr.6.40"><seg type="x-duvidosa">וַיִּתְּנוּ</seg> <milestone type="line" n="23"/>לָהֶם אֶת חֶבְרוֹן בְּאֶרֶץ <milestone type="line" n="24"/>יְהוּדָה וְאֶת מִגְרָשֶׁיהָ <milestone type="line" n="25"/>סְבִיבֹתֶיהָ</verse>
+<verse osisID="1Chr.6.41">וְאֶת שְׂדֵה הָעִיר <milestone type="line" n="26"/>וְאֶת חֲצֵרֶיהָ נָתְנוּ לְכָלֵב <milestone type="line" n="27"/>בֶּן יְפֻנֶּה</verse>
+<verse osisID="1Chr.6.42">וְלִבְנֵי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

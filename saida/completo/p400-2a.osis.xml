@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p400-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hab">
+<chapter osisID="Hab.3">
+<verse osisID="Hab.3.11"><milestone type="line" n="1"/>לְא֤וֹר חִצֶּ֨יךָ֙ יְהַלֵּ֔כוּ לְנֹ֖גַהּ <milestone type="line" n="2"/>בְּרַ֥ק חֲנִיתֶֽךָ</verse>
+<verse osisID="Hab.3.12">בְּזַ֖עַם תִּצְעַד־<milestone type="line" n="3"/>אָ֑רֶץ בְּאַ֖ף תָּד֥וּשׁ גּוֹיִֽם</verse>
+<verse osisID="Hab.3.13"><milestone type="line" n="4"/>יָצָ֨אתָ֙ לְיֵ֣שַׁע עַמֶּ֔ךָ <milestone type="line" n="5"/>לְיֵ֖שַׁע אֶת־מְשִׁיחֶ֑ךָ מָחַ֤צְתָּ <milestone type="line" n="6"/>רֹּאשׁ֙ מִבֵּ֣ית רָשָׁ֔ע עָר֛וֹת <milestone type="line" n="7"/>יְס֥וֹד עַד־צַוָּ֖אר סֶֽלָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

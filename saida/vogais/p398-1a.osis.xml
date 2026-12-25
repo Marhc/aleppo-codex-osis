@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p398-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Nah">
+<chapter osisID="Nah.3">
+<verse osisID="Nah.3.4"><milestone type="line" n="1"/>טוֹבַת חֵן בַּעֲלַת כְּשָׁפִים <milestone type="line" n="2"/>הַמֹּכֶרֶת גּוֹיִם בִּזְנוּנֶיהָ <milestone type="line" n="3"/>וּמִשְׁפָּחוֹת בִּכְשָׁפֶיהָ</verse>
+<verse osisID="Nah.3.5">הִנְנִי <milestone type="line" n="4"/>אֵלַיִךְ נְאֻם יְהוָה צְבָאוֹת <milestone type="line" n="5"/>וְגִלֵּיתִי שׁוּלַיִךְ עַל פָּנָיִךְ <milestone type="line" n="6"/>וְהַרְאֵיתִי גוֹיִם מַעְרֵךְ <milestone type="line" n="7"/>וּמַמְלָכוֹת קְלוֹנֵךְ</verse>
+<verse osisID="Nah.3.6">וְהִשְׁלַכְתִּי <milestone type="line" n="8"/>עָלַיִךְ שִׁקֻּצִים וְנִבַּלְתִּיךְ <milestone type="line" n="9"/>וְשַׂמְתִּיךְ כְּרֹאִי</verse>
+<verse osisID="Nah.3.7">וְהָיָה כָל <milestone type="line" n="10"/>רֹאַיִךְ יִדּוֹד מִמֵּךְ וְאָמַר <milestone type="line" n="11"/>שָׁדְּדָה נִינְוֵה מִי יָנוּד לָהּ <milestone type="line" n="12"/>מֵאַיִן אֲבַקֵּשׁ מְנַחֲמִים לָךְ</verse>
+<verse osisID="Nah.3.8"><milestone type="line" n="13"/>הֲתֵיטְבִי מִנֹּא אָמוֹן <milestone type="line" n="14"/>הַיֹּשְׁבָה בַּיְאֹרִים מַיִם סָבִיב <milestone type="line" n="15"/>לָהּ אֲשֶׁר חֵיל יָם מִיָּם <milestone type="line" n="16"/>חוֹמָתָהּ</verse>
+<verse osisID="Nah.3.9">כּוּשׁ עָצְמָה וּמִצְרַיִם <milestone type="line" n="17"/>וְאֵין קֵצֶה פּוּט וְלוּבִים הָיוּ <milestone type="line" n="18"/>בְּעֶזְרָתֵךְ</verse>
+<verse osisID="Nah.3.10">גַּם הִיא לַגֹּלָה <milestone type="line" n="19"/>הָלְכָה בַשֶּׁבִי גַּם עֹלָלֶיהָ <milestone type="line" n="20"/>יְרֻטְּשׁוּ בְּרֹאשׁ כָּל חוּצוֹת <milestone type="line" n="21"/>וְעַל נִכְבַּדֶּיהָ יַדּוּ גוֹרָל וְכָל <milestone type="line" n="22"/>גְּדוֹלֶיהָ רֻתְּקוּ בַזִּקִּים</verse>
+<verse osisID="Nah.3.11">גַּם <milestone type="line" n="23"/>אַתְּ תִּשְׁכְּרִי תְּהִי נַעֲלָמָה <milestone type="line" n="24"/>גַּם אַתְּ תְּבַקְשִׁי מָעוֹז <seg type="x-duvidosa">מֵאוֹיֵב</seg></verse>
+<verse osisID="Nah.3.12"><milestone type="line" n="25"/>כָּל <seg type="x-duvidosa">מִבְצָרַיִךְ</seg> <seg type="x-duvidosa">תְּאֵנִים</seg> עִם <milestone type="line" n="26"/>בִּכּוּרִים אִם יִנּוֹעוּ וְנָפְלוּ <milestone type="line" n="27"/>עַל פִּי אוֹכֵל</verse>
+<verse osisID="Nah.3.13">הִנֵּה עַמֵּךְ <milestone type="line" n="28"/>נָשִׁים בְּקִרְבֵּךְ לְאֹיְבַיִךְ פָּתוֹחַ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

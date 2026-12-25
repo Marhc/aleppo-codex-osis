@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p417-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.6">
+<verse osisID="1Chr.6.30"><milestone type="line" n="1"/>חִלְקִיָּה</verse>
+<verse osisID="1Chr.6.31">בֶּן אַמְצִי בֶן בָּנִי בֶּן <milestone type="line" n="2"/>שָׁמֶר</verse>
+<verse osisID="1Chr.6.32">בֶּן מַחְלִי בֶּן מוּשִׁי <milestone type="line" n="3"/>בֶּן מְרָרִי בֶּן לֵוִי</verse>
+<verse osisID="1Chr.6.33"><milestone type="line" n="4"/>וַאֲחֵיהֶם הַלְוִיִּם נְתוּנִים <milestone type="line" n="5"/>לְכָל עֲבוֹדַת מִשְׁכַּן בֵּית <milestone type="line" n="6"/>הָאֱלֹהִים</verse>
+<verse osisID="1Chr.6.34">וְאַהֲרֹן וּבָנָיו <milestone type="line" n="7"/>מַקְטִירִים עַל מִזְבַּח <milestone type="line" n="8"/><seg type="x-duvidosa">הָעוֹלָה</seg> וְעַל מִזְבַּח הַקְּטֹרֶת <milestone type="line" n="9"/>לְכֹל מְלֶאכֶת קֹדֶשׁ <milestone type="line" n="10"/>הַקֳּדָשִׁים וּלְכַפֵּר עַל <milestone type="line" n="11"/>יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה <milestone type="line" n="12"/>מֹשֶׁה עֶבֶד הָאֱלֹהִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

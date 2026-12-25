@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+ac898183cb,leitura,consoantes,22,[זֹ֕]את,זֹ֕,חֹ֕,זֹ֕,,certeza
+3245825814,conferir,,22,הַשֹּׁ[אֲ]פִ֖ים,אֲ,אֲ,אֲ,,certeza
+7618acca0c,conferir,,23,[עֲ]נִוֵּי־,עֲ,עֲ,עֲ,,certeza
+939540d46a,leitura,vogais,23,עֲנִ[וֵּ]י־,וֵּ,וּ,ו,,certeza
+0a40392cfa,variante?,vogais,23,עֲנִוֵּ[י־],י־,י־,יֵּ־,,certeza
+2175262771,leitura,acentos,23,לֵא[מֹ֗]ר,מֹ֗,מֹ֔,מֹ֗,,certeza
+de9c60edcd,conferir,,24,יַ[עֲ]בֹ֤ר,עֲ,עֲ,עֲ,,certeza
+64f28613a5,leitura,consoantes,24,הַחֹ֨[דֶ]שׁ֨,דֶ,רֶ,דֶ,,certeza
+85818187a4,leitura,vogais,25,[שֶׁ֔]בֶר,שֶׁ֔,שֶּׁ֔,שֶּׁ֔,,certeza
+57e4161518,qere esperado,qere,23,עֲנִוֵּי־,sem nota,sem nota,עניי,,revisar

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p426-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.13">
+<verse osisID="1Chr.13.4"><milestone type="line" n="1"/>כָֽל־הַקָּהָ֖ל לַעֲשׂ֣וֹת כֵּ֑ן כִּֽי־<milestone type="line" n="2"/>יָשַׁ֥ר הַדָּבָ֖ר בְּעֵינֵ֥י כָל־הָעָֽם</verse>
+<verse osisID="1Chr.13.5"><milestone type="line" n="3"/>וַיַּקְהֵ֤ל דָּוִיד֙ אֶת־כָּל־יִשְׂרָאֵ֔ל <milestone type="line" n="4"/>מִן־שִׁיח֥וֹר מִצְרַ֖יִם וְעַד־לְב֣וֹא <milestone type="line" n="5"/>חֲמָ֑ת לְהָבִיא֙ אֶת־אֲר֣וֹן <milestone type="line" n="6"/>הָאֱלֹהִ֔ים מִקִּרְיַ֖ת יְעָרִֽים</verse>
+<verse osisID="1Chr.13.6"><milestone type="line" n="7"/>וַיַּ֨עַל דָּוִ֤יד וְכָל־יִשְׂרָאֵל֙ בַּעֲלָ֔תָה <milestone type="line" n="8"/>אֶל־קִרְיַ֥ת יְעָרִ֖ים אֲשֶׁ֣ר <milestone type="line" n="9"/><seg type="x-duvidosa">לִיהוּדָ֑ה</seg> לְהַעֲל֣וֹת מִשָּׁ֗ם אֵת֩ <milestone type="line" n="10"/>אֲר֨וֹן הָאֱלֹהִ֧ים׀ יְהוָ֛ה יוֹשֵׁ֥ב <milestone type="line" n="11"/>הַכְּרוּבִ֖ים אֲשֶׁר־נִקְרָ֥א שֵֽׁם</verse>
+<verse osisID="1Chr.13.7"><milestone type="line" n="12"/>וַיַּרְכִּ֜יבוּ אֶת־אֲר֤וֹן הָאֱלֹהִים֙ <milestone type="line" n="13"/>עַל־עֲגָלָ֣ה חֲדָשָׁ֔ה מִבֵּ֖ית <milestone type="line" n="14"/>אֲבִינָדָ֑ב וְעֻזָּ֣א וְאַחְי֔וֹ נֹהֲגִ֖ים <milestone type="line" n="15"/>בָּעֲגָלָֽה</verse>
+<verse osisID="1Chr.13.8">וְדָוִ֣יד וְכָל־יִשְׂרָאֵ֗ל <milestone type="line" n="16"/>מְשַׂחֲקִ֛ים לִפְנֵ֥י הָאֱלֹהִ֖ים <milestone type="line" n="17"/>בְּכָל־עֹ֑ז וּבְשִׁירִ֤ים וּבְכִנֹּרוֹת֙ <milestone type="line" n="18"/>וּבִנְבָלִ֣ים וּבְתֻפִּ֔ים וּבִמְצִלְתַּ֖יִם <milestone type="line" n="19"/>וּבַחֲצֹצְרֽוֹת</verse>
+<verse osisID="1Chr.13.9">וַיָּבֹ֖אוּ עַד־גֹּ֣רֶן <milestone type="line" n="20"/><seg type="x-duvidosa">כִּידֹ֑ן</seg> וַיִּשְׁלַ֨ח עֻזָּ֜א אֶת־יָד֗וֹ <milestone type="line" n="21"/>לֶאֱחֹז֙ אֶת־הָ֣אָר֔וֹן כִּ֥י שָֽׁמְט֖וּ <milestone type="line" n="22"/>הַבָּקָֽר</verse>
+<verse osisID="1Chr.13.10"><seg type="x-duvidosa">וַיִּֽחַר־</seg>אַ֤ף יְהוָה֙ בְּעֻזָּ֔א <milestone type="line" n="23"/>וַיַּכֵּ֕הוּ עַ֛ל אֲשֶׁר־שָׁלַ֥ח יָד֖וֹ עַל־<milestone type="line" n="24"/>הָאָר֑וֹן וַיָּ֥מָת שָׁ֖ם לִפְנֵ֥י אֱלֹהִֽים</verse>
+<verse osisID="1Chr.13.11"><milestone type="line" n="25"/>וַיִּ֣חַר לְדָוִ֔יד כִּֽי־פָרַ֧ץ יְהוָ֛ה <milestone type="line" n="26"/>פֶּ֖רֶץ בְּעֻזָּ֑א וַיִּקְרָ֞א לַמָּק֤וֹם <milestone type="line" n="27"/>הַהוּא֙ פֶּ֣רֶץ עֻזָּ֔א עַ֖ד הַיּ֥וֹם <milestone type="line" n="28"/>הַזֶּֽה</verse>
+<verse osisID="1Chr.13.12">וַיִּירָ֤א דָוִיד֙ אֶת־הָ֣אֱלֹהִ֔ים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

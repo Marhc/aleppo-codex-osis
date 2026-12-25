@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p420-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.9">
+<verse osisID="1Chr.9.1"><milestone type="line" n="21"/>וְכָל־יִשְׂרָאֵל֙ הִתְיַחְשׂ֔וּ וְהִנָּ֣ם <milestone type="line" n="22"/>כְּתוּבִ֔ים עַל־סֵ֖פֶר מַלְכֵ֣י <milestone type="line" n="23"/>יִשְׂרָאֵ֑ל וִיהוּדָ֛ה הָגְל֥וּ לְבָבֶ֖ל <milestone type="line" n="24"/>בְּמַעֲלָֽם</verse>
+<verse osisID="1Chr.9.2"><seg type="x-duvidosa">וְהַיּוֹשְׁבִים֙</seg> <milestone type="line" n="25"/>הָרִ֣אשֹׁנִ֔ים אֲשֶׁ֥ר בַּאֲחֻזָּתָ֖ם <milestone type="line" n="26"/>בְּעָרֵיהֶ֑ם יִשְׂרָאֵל֙ הַכֹּ֣הֲנִ֔ים <milestone type="line" n="27"/>הַלְוִיִּ֖ם <seg type="x-duvidosa">וְהַנְּתִינִֽים</seg></verse>
+<verse osisID="1Chr.9.3"><seg type="x-duvidosa">וּבִירוּשָׁלִַ֨ם֙</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

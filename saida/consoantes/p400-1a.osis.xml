@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p400-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hab">
+<chapter osisID="Hab.3">
+<verse osisID="Hab.3.1"><milestone type="line" n="1"/>על שגינות</verse>
+<verse osisID="Hab.3.2">יהוה שמעתי <milestone type="line" n="2"/>שמעך יראתי יהוה פעלך <milestone type="line" n="3"/>בקרב שנים חייהו בקרב <milestone type="line" n="4"/>שנים תודיע ברגז רחם <milestone type="line" n="5"/>תזכור</verse>
+<verse osisID="Hab.3.3"><seg type="x-duvidosa">אלוה</seg> מתימן יבוא <milestone type="line" n="6"/>וקדוש מהר פארן סלה <milestone type="line" n="7"/>כסה שמים הודו ותהלתו <milestone type="line" n="8"/>מלאה הארץ</verse>
+<verse osisID="Hab.3.4">ונגה כאור <milestone type="line" n="9"/>תהיה קרנים מידו לו <milestone type="line" n="10"/>ושם חביון עזה</verse>
+<verse osisID="Hab.3.5">לפניו <milestone type="line" n="11"/>ילך דבר ויצא רשף <milestone type="line" n="12"/>לרגליו</verse>
+<verse osisID="Hab.3.6">עמד וימדד ארץ <milestone type="line" n="13"/>ראה ויתר גוים ויתפצצו <milestone type="line" n="14"/>הררי עד שחו גבעות <milestone type="line" n="15"/>עולם <seg type="x-duvidosa">הליכות</seg> עולם לו</verse>
+<verse osisID="Hab.3.7"><milestone type="line" n="16"/>תחת און ראיתי אהלי <milestone type="line" n="17"/>כושן ירגזון יריעות ארץ <milestone type="line" n="18"/>מדין</verse>
+<verse osisID="Hab.3.8">הבנהרים חרה <milestone type="line" n="19"/>יהוה אם בנהרים אפך <milestone type="line" n="20"/>אם בים עברתך כי תרכב <milestone type="line" n="21"/>על סוסיך מרכבתיך <milestone type="line" n="22"/>ישועה</verse>
+<verse osisID="Hab.3.9">עריה תעור <milestone type="line" n="23"/>קשתך שבעות מטות <milestone type="line" n="24"/>אמר סלה נהרות תבקע <milestone type="line" n="25"/>ארץ</verse>
+<verse osisID="Hab.3.10">ראוך יחילו הרים <milestone type="line" n="26"/>זרם מים עבר נתן תהום <milestone type="line" n="27"/>קולו רום ידיהו נשא</verse>
+<verse osisID="Hab.3.11"><milestone type="line" n="28"/>שמש ירח עמד זבלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

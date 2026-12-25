@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p436-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.24">
+<verse osisID="1Chr.24.18"><milestone type="line" n="1"/>וְעֶשְׂרִֽים</verse>
+<verse osisID="1Chr.24.19"><milestone type="line" n="2"/>אֵ֣לֶּה פְקֻדָּתָ֞ם לַעֲבֹדָתָ֗ם <milestone type="line" n="3"/>לָב֤וֹא לְבֵית־יְהוָה֙ כְּמִשְׁפָּטָ֔ם <milestone type="line" n="4"/>בְּיַ֖ד אַהֲרֹ֣ן אֲבִיהֶ֑ם כַּאֲשֶׁ֣ר <milestone type="line" n="5"/>צִוָּ֔הוּ יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

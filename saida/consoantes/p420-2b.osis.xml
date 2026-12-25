@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p420-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.9">
+<verse osisID="1Chr.9.1"><milestone type="line" n="21"/>וכל ישראל התיחשו והנם <milestone type="line" n="22"/>כתובים על ספר מלכי <milestone type="line" n="23"/>ישראל ויהודה הגלו לבבל <milestone type="line" n="24"/>במעלם</verse>
+<verse osisID="1Chr.9.2"><seg type="x-duvidosa">והיושבים</seg> <milestone type="line" n="25"/>הראשנים אשר באחזתם <milestone type="line" n="26"/>בעריהם ישראל הכהנים <milestone type="line" n="27"/>הלוים <seg type="x-duvidosa">והנתינים</seg></verse>
+<verse osisID="1Chr.9.3"><seg type="x-duvidosa">ובירושלם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

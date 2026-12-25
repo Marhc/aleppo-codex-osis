@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p415-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.5">
+<verse osisID="1Chr.5.22"><milestone type="line" n="1"/>המלחמה וישבו תחתיהם <milestone type="line" n="2"/>עד הגלה</verse>
+<verse osisID="1Chr.5.23"><milestone type="line" n="3"/>ובני חצי שבט מנשה <milestone type="line" n="4"/>ישבו בארץ מבשן עד <milestone type="line" n="5"/>בעל חרמון ושניר והר <milestone type="line" n="6"/>חרמון המה רבו</verse>
+<verse osisID="1Chr.5.24">ואלה <milestone type="line" n="7"/>ראשי בית אבותם ועפר <milestone type="line" n="8"/>וישעי ואליאל ועזריאל <milestone type="line" n="9"/>וירמיה והודויה ויחדיאל <milestone type="line" n="10"/>אנשים גבורי חיל אנשי <milestone type="line" n="11"/>שמות ראשים לבית <milestone type="line" n="12"/>אבותם</verse>
+<verse osisID="1Chr.5.25"><seg type="x-duvidosa">וימעלו</seg> באלהי <milestone type="line" n="13"/><seg type="x-duvidosa">אבותיהם</seg> ויזנו <seg type="x-duvidosa">אחרי</seg> אלהי <milestone type="line" n="14"/><seg type="x-duvidosa">עמי</seg> הארץ אשר השמיד <milestone type="line" n="15"/>אלהים מפניהם</verse>
+<verse osisID="1Chr.5.26">ויער אלהי <milestone type="line" n="16"/>ישראל את רוח פול <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="17"/>אשור ואת רוח <seg type="x-duvidosa">תלגת</seg> <milestone type="line" n="18"/>פלנסר מלך אשור ויגלם <milestone type="line" n="19"/>לראובני ולגדי ולחצי <milestone type="line" n="20"/>שבט מנשה ויביאם לחלח <milestone type="line" n="21"/>וחבור והרא ונהר גוזן <milestone type="line" n="22"/>עד היום הזה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p419-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.7">
+<verse osisID="1Chr.7.30"><milestone type="line" n="2"/>בְּנֵי אָשֵׁר יִמְנָה וְיִשְׁוָה <milestone type="line" n="3"/>וְיִשְׁוִי וּבְרִיעָה וְשֶׂרַח <milestone type="line" n="4"/>אֲחוֹתָם</verse>
+<verse osisID="1Chr.7.31">וּבְנֵי בְרִיעָה חֶבֶר <milestone type="line" n="5"/>וּמַלְכִּיאֵל הוּא אֲבִי <seg type="x-ketiv"><seg type="x-duvidosa">בִרְזָות</seg></seg><note type="variant" subType="x-incerta"><catchWord>ברזות</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="1Chr.7.32"><milestone type="line" n="6"/>וְחֶבֶר הוֹלִיד אֶת יַפְלֵט <milestone type="line" n="7"/>וְאֶת שׁוֹמֵר וְאֶת חוֹתָם וְאֵת <milestone type="line" n="8"/>שׁוּעָא אֲחוֹתָם</verse>
+<verse osisID="1Chr.7.33">וּבְנֵי יַפְלֵט <milestone type="line" n="9"/>פָּסַךְ וּבִמְהָל וְעַשְׁוָת אֵלֶּה <milestone type="line" n="10"/>בְּנֵי יַפְלֵט</verse>
+<verse osisID="1Chr.7.34">וּבְנֵי שָׁמֶר אֲחִי <milestone type="line" n="11"/><seg type="x-ketiv"><seg type="x-duvidosa">וְרָוהְגָּה</seg></seg><note type="variant" subType="x-incerta"><catchWord>ורוהגה</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv"><seg type="x-duvidosa">יחֻבָּה</seg></seg><note type="variant" subType="x-incerta"><catchWord>יחבה</catchWord><rdg type="x-qere-sem-nota"/></note> וַאֲרָם</verse>
+<verse osisID="1Chr.7.35">וּבֶן <milestone type="line" n="12"/>הֵלֶם אָחִיו צוֹפַח וְיִמְנָע <milestone type="line" n="13"/>וְשֵׁלֶשׁ וְעָמָל</verse>
+<verse osisID="1Chr.7.36">בְּנֵי צוֹפָח <milestone type="line" n="14"/>סוּחַ <seg type="x-duvidosa">וְחַרְנֶפֶר</seg> וְשׁוּעָל <milestone type="line" n="15"/>וּבֵרִי וְיִמְרָה</verse>
+<verse osisID="1Chr.7.37">בֶּצֶר וָהוֹד <milestone type="line" n="16"/>וְשַׁמָּא וְשִׁלְשָׁה וְיִתְרָן <milestone type="line" n="17"/>וּבְאֵרָא</verse>
+<verse osisID="1Chr.7.38">וּבְנֵי יֶתֶר יְפֻנֶּה <milestone type="line" n="18"/>וּפִסְפָּה וַאְרָא</verse>
+<verse osisID="1Chr.7.39">וּבְנֵי עֻלָּא <milestone type="line" n="19"/>אָרַח וְחַנִּיאֵל וְרִצְיָא</verse>
+<verse osisID="1Chr.7.40">כָּל <milestone type="line" n="20"/>אֵלֶּה <seg type="x-duvidosa">בְנֵי</seg> אָשֵׁר רָאשֵׁי בֵית <milestone type="line" n="21"/><seg type="x-duvidosa">הָאָבוֹת</seg> בְּרוּרִים גִּבּוֹרֵי <milestone type="line" n="22"/>חֲיָלִים רָאשֵׁי הַנְּשִׂיאִים <milestone type="line" n="23"/>וְהִתְיַחְשָׂם בַּצָּבָא בַּמִּלְחָמָה <milestone type="line" n="24"/>מִסְפָּרָם אֲנָשִׁים עֶשְׂרִים <milestone type="line" n="25"/>וְשִׁשָּׁה אָלֶף</verse>
+</chapter>
+<chapter osisID="1Chr.8">
+<verse osisID="1Chr.8.1"><milestone type="line" n="26"/>וּבִנְיָמִן הוֹלִיד אֶת <milestone type="line" n="27"/>בֶּלַע בְּכֹרוֹ <seg type="x-duvidosa">אַשְׁבֵּל</seg> הַשֵּׁנִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

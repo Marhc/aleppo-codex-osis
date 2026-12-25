@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+4d43535583,leitura,vogais,1,[מִ]אֶ֥רֶץ,מִ,מֵ,מֵ,,certeza
+b2b2dc3bd8,conferir,,2,תַּ[חְ]תָ֜יו,חְ,חְ,חְ,,certeza
+bf3b4b3580,variante?,vogais,2,תַּחְ[תָ֜]יו,תָ֜,תָ֜,תָּ֜,,certeza
+3dc23f3c15,conferir,,2,[הֲ]דַ֣ד,הֲ,הֲ,הֲ,,certeza
+271cc7416f,leitura,vogais,3,הַ[מִּ]כֶּ֤ה,מִּ,מַּ,מַּ,,certeza
+87fcf8627a,leitura,vogais,3,הַמִּ[כֶּ֤]ה,כֶּ֤,כֵּ֤,כֶּ֤,,certeza
+bf9fa7cdd0,conferir,,4,[עֲ]יִ֥וֹת,עֲ,עֲ,עֲ,,certeza
+ef40a7bf06,leitura,vogais acentos,4,עֲ[יִ֥]וֹת,יִ֥,יִ,י,,certeza
+be662076a4,leitura,vogais,4,עֲיִ֥[וֹ]ת,וֹ,וִ,ו,,certeza
+d6b642d5c5,leitura,vogais,4,וַיָּ֖[מִ]ת,מִ,מָ,מָ,,certeza
+f5a887d1d2,conferir,,5,[הֲ]רָ֑ד,הֲ,הֲ,הֲ,,certeza
+9cca044118,variante?,consoantes,5,הֲ[רָ֑]ד,רָ֑,רָ֑,דָ֑,,certeza
+512b9498be,leitura,vogais,5,וַ[יִּ]מְלֹ֣ךְ,יִּ,יַּ,יִּ,,certeza
+fc6015bbd4,leitura,acentos,5,וַיִּמְ[לֹ֣]ךְ,לֹ֣,לֹ֛,לֹ֣,,certeza
+bf8badb295,conferir,,5,תַּ[חְ]תָּ֔יו,חְ,חְ,חְ,,certeza
+d4724eae94,leitura,vogais,5,תַּחְ[תָּ֔]יו,תָּ֔,תָ֔,תָּ֔,,certeza
+bd9e462a67,variante?,acentos,6,מִמַּשְׂרֵ[קָ]ה,קָ,קָ,קָֽ,,certeza
+bdeef3dbef,variante?,acentos,6,שַׂמְ[לָ]ה,לָ,לָ,לָ֑,,certeza
+3e35b2bedd,conferir,,7,תַּ[חְ]תָּ֔יו,חְ,חְ,חְ,,certeza
+cfa0a0f1ca,leitura,acentos,7,שָׁ[א֖]וּל,א֖,א,א֖,,certeza
+90e91d7afa,leitura,vogais,8,[מֵ]רְחֹב֥וֹת,מֵ,מִ,מֵ,,certeza
+d781cec1f8,leitura,vogais,9,[תַ]חְתָּ֔יו,תַ,תַּ,תַּ,,certeza
+493541b7f7,conferir,,9,תַ[חְ]תָּ֔יו,חְ,חְ,חְ,,certeza
+213f2c3163,leitura,vogais,9,תַחְ[תָּ֔]יו,תָּ֔,תִּ֔,תָּ֔,,certeza
+60b2e12d11,leitura,vogais,10,עַכְ[ב֥]וֹר,ב֥,בּ֥,בּֽ,,certeza
+54a0e0107d,leitura,consoantes,10,[הָ]נָ֔ן,הָ,חָ,חָ,,certeza
+5d591e1662,conferir,,11,תַּ[חְ]תָּיו֨,חְ,חְ,חְ,,certeza
+eaf459c9e1,conferir,,11,[הֲ]דַ֔ד,הֲ,הֲ,הֲ,,certeza
+61fec870b5,leitura,acentos,12,[פָּ֑]עִי,פָּ֑,פָּ,פָּ֑,,certeza
+bcacb4e1a2,leitura,vogais,12,אִשְׁ[תּ֤]וֹ,תּ֤,ת֤,תּ֤,,certeza
+7227866786,variante?,vogais acentos,12,מְ[הִ֥]יטַבְאֵל֨,הִ֥,הִ֥,הֵ,,certeza
+b2a863843c,leitura,vogais,13,מַטְ[רֵ֔]ד,רֵ֔,רִ֔,רֵ֔,,certeza
+47475d1a26,leitura,vogais,13,[מֵ֥]י,מֵ֥,מִ֥,מֵ֥,,certeza
+0e1b4c58f0,qere esperado,qere,4,עֲיִ֥וֹת,sem nota,sem nota,עוית,,revisar

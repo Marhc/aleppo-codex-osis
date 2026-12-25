@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+fec8b63f42,leitura,acentos,1,[אֶ֗]לֶף,אֶ֗,אֶ,אֶ֜,,certeza
+3bed611884,leitura,acentos,1,[מַ֥]עֲכָה֨,מַ֥,מַ,מַ,,certeza
+52d6a8757e,conferir,,1,מַ֥[עֲ]כָה֨,עֲ,עֲ,עֲ,,certeza
+995f01cead,conferir,,2,וַ֥יַּ[חֲ]נ֖וּ,חֲ,חֲ,חֲ,,certeza
+8db2a7eb32,variante?,acentos,3,[מֵ֥]ידְבָ֑א,מֵ֥,מֵ֥,מֵ,,certeza
+bfdb05c90d,variante?,acentos,4,[נֶ֥]אֶסְפוּ֨,נֶ֥,נֶ֥,נֶ,,certeza
+bdfab9b701,leitura,acentos,7,וַ[יֵּ֥]צְאוּ֨,יֵּ֥,יֵּ,יֵּ,,certeza
+67dc1642ec,variante?,acentos,8,וַ[יַּ]עַרְכ֥וּ,יַּ,יַּ,יַּֽ,,certeza
+ff15e19880,conferir,,9,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+6f4916875f,variante?,acentos,11,פְ[נֵ֥]י־,נֵ֥,נֵ֥,נֵ,,certeza
+a4a11a4fea,conferir,,13,וַ֥יַּ[עֲ]רֹ֖ךְ,עֲ,עֲ,עֲ,,certeza
+274baf9eb0,conferir,,14,[אֲ]רָ֥ם,אֲ,אֲ,אֲ,,certeza
+86750852df,conferir,,17,תֶּ[חֱ]יַ֤ק,חֱ,חֱ,חֱ,,certeza
+de008d2beb,leitura,consoantes,17,תֶּחֱ[יַ֤]ק,יַ֤,נַ֤,זַ֤,,certeza
+52b3ecce93,conferir,,17,[אֲ]רָ֔ם,אֲ,אֲ,אֲ,,certeza
+cae346694a,variante?,acentos,19,[יֶ]חֶזְק֥וּ,יֶ,יֶ,יֶֽ,,certeza
+e71e969efa,conferir,,20,וְהוֹשַׁ[עְ]תִּ֥יךָ,עְ,עְ,עְ,,certeza
+01225e0b40,conferir,,20,[חֲ]זַק,חֲ,חֲ,חֲ,,certeza
+01e194999c,leitura,acentos,20,חֲ[זַ]ק,זַ,זַ֤,זַ֤,,certeza
+dfc85f3de0,conferir,,22,[אֱ]לֹהֵ֑ינוּ,אֱ,אֱ,אֱ,,certeza
+52d1b5a7ec,leitura,vogais acentos,22,[וַ֥]יהוָ֔ה,וַ֥,ו,וַֽ,,certeza
+9043b399f5,leitura,vogais acentos,22,וַ֥[י]הוָ֔ה,י,יַ֥,י,,certeza
+b423833ff9,leitura,consoantes,22,וַ֥י[]הוָ֔ה,,יְ,,,certeza
+c3ffbfa77e,conferir,,23,יַ[עֲ]שֶׂ֥ה,עֲ,עֲ,עֲ,,certeza
+4183e75265,leitura,consoantes,24,[וְ]הָעָ֧ם,וְ,,וְ,,certeza
+1bfc305972,conferir,,24,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+e2688d7ee1,conferir,,24,[אֲ]רָ֖ם,אֲ,אֲ,אֲ,,certeza
+beecd8eb65,variante?,acentos,26,[כִּ֥]י־,כִּ֥,כִּ֥,כִּ,,certeza
+c8a8b8fdc2,conferir,,26,[אֲ]רָ֔ם,אֲ,אֲ,אֲ,,certeza
+c14a727d25,leitura,acentos,26,וַיָּ[נ֣]וּסוּ,נ֣,נ,נ֣,,certeza
+6b508a2979,leitura,consoantes,26,וַיָּנ֣[]וּסוּ,,מ֣,,,certeza
+e4c8a14405,leitura,consoantes,27,[נֵ]ם־,נֵ,גַ,גַ,,certeza
+020d6bfe79,variante?,vogais,28,[הַ]עִ֑ירָה,הַ,הַ,הָ,,certeza

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p417-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.6">
+<verse osisID="1Chr.6.35"><milestone type="line" n="13"/>וְאֵ֖לֶּה בְּנֵ֣י אַהֲרֹ֑ן אֶלְעָזָ֥ר <milestone type="line" n="14"/>בְּנ֛וֹ פִּֽינְחָ֥ס בְּנ֖וֹ אֲבִישׁ֥וּעַ <milestone type="line" n="15"/>בְּנֽוֹ</verse>
+<verse osisID="1Chr.6.36">בֻּקִּ֥י בְנ֛וֹ עֻזִּ֥י בְנ֖וֹ <seg type="x-duvidosa">זְרַחְיָ֥ה</seg> <milestone type="line" n="16"/>בְנֽוֹ</verse>
+<verse osisID="1Chr.6.37">מְרָי֥וֹת בְּנ֛וֹ אֲמַרְיָ֥ה <milestone type="line" n="17"/>בְנ֖וֹ אֲחִיט֥וּב בְּנֽוֹ</verse>
+<verse osisID="1Chr.6.38">צָד֥וֹק <milestone type="line" n="18"/>בְּנ֖וֹ אֲחִימַ֥עַץ בְּנֽוֹ</verse>
+<verse osisID="1Chr.6.39"><milestone type="line" n="19"/>וְאֵ֨לֶּה֙ <seg type="x-duvidosa">מוֹשְׁבוֹתָ֔ם</seg> <milestone type="line" n="20"/>לְטִירוֹתָ֖ם בִּגְבוּלָ֑ם לִבְנֵ֤י <milestone type="line" n="21"/><seg type="x-duvidosa">אַהֲרֹן֙</seg> <seg type="x-duvidosa">לְמִשְׁפַּ֣חַת</seg> הַקְּהָתִ֔י <milestone type="line" n="22"/>כִּ֥י לָהֶ֖ם הָיָ֥ה הַגּוֹרָֽל</verse>
+<verse osisID="1Chr.6.40"><seg type="x-duvidosa">וַֽיִּתְּנ֥וּ</seg> <milestone type="line" n="23"/>לָהֶ֛ם אֶת־חֶבְר֖וֹן בְּאֶ֣רֶץ <milestone type="line" n="24"/>יְהוּדָ֑ה וְאֶת־מִגְרָשֶׁ֖יהָ <milestone type="line" n="25"/>סְבִיבֹתֶֽיהָ</verse>
+<verse osisID="1Chr.6.41">וְאֶת־שְׂדֵ֥ה הָעִ֖יר <milestone type="line" n="26"/>וְאֶת־חֲצֵרֶ֑יהָ נָתְנ֖וּ לְכָלֵ֥ב <milestone type="line" n="27"/>בֶּן־יְפֻנֶּֽה</verse>
+<verse osisID="1Chr.6.42">וְלִבְנֵ֣י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

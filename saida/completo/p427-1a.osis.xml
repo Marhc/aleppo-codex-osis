@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p427-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.14">
+<verse osisID="1Chr.14.16"><milestone type="line" n="1"/>וְעַד־<seg type="x-duvidosa">גָּֽזְרָה</seg></verse>
+<verse osisID="1Chr.14.17">וַיֵּצֵ֥א שֵׁם־דָּוִ֖יד <milestone type="line" n="2"/>בְּכָל־הָאֲרָצ֑וֹת וַיהוָ֛ה נָתַ֥ן <milestone type="line" n="3"/>אֶת־פַּחְדּ֖וֹ עַל־כָּל־הַגּוֹיִֽם</verse>
+</chapter>
+<chapter osisID="1Chr.15">
+<verse osisID="1Chr.15.1"><milestone type="line" n="4"/><seg type="x-duvidosa">וַיַּעַשׂ־</seg><seg type="x-duvidosa">ל֥וֹ</seg> בָתִּ֖ים בְּעִ֣יר דָּוִ֑יד <milestone type="line" n="5"/>וַיָּ֤כֶן מָקוֹם֙ לַאֲר֣וֹן הָאֱלֹהִ֔ים <milestone type="line" n="6"/>וַיֶּט־ל֖וֹ אֹֽהֶל</verse>
+<verse osisID="1Chr.15.2">אָ֚ז אָמַ֣ר דָּוִ֔יד <milestone type="line" n="7"/>לֹ֤א לָשֵׂאת֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים <milestone type="line" n="8"/>כִּ֖י אִם־הַלְוִיִּ֑ם <seg type="x-duvidosa">כִּי־</seg>בָ֣ם׀ בָּחַ֣ר <milestone type="line" n="9"/>יְהוָ֗ה לָשֵׂ֞את אֶת־אֲר֧וֹן יְהוָ֛ה <milestone type="line" n="10"/>וּֽלְשָׁרְת֖וֹ עַד־עוֹלָֽם</verse>
+<verse osisID="1Chr.15.3"><milestone type="line" n="11"/>וַיַּקְהֵ֥ל דָּוִ֛יד אֶת־כָּל־יִשְׂרָאֵ֖ל <milestone type="line" n="12"/>אֶל־יְרוּשָׁלִָ֑ם <seg type="x-duvidosa">לְהַעֲלוֹת֙</seg> אֶת־<milestone type="line" n="13"/>אֲר֣וֹן יְהוָ֔ה אֶל־מְקוֹמ֖וֹ אֲשֶׁר־<milestone type="line" n="14"/>הֵכִ֥ין לֽוֹ</verse>
+<verse osisID="1Chr.15.4">וַיֶּאֱסֹ֥ף דָּוִ֛יד אֶת־<milestone type="line" n="15"/>בְּנֵ֥י <seg type="x-duvidosa">אַהֲרֹ֖ן</seg> וְאֶת־הַלְוִיִּֽם</verse>
+<verse osisID="1Chr.15.5"><milestone type="line" n="16"/>לִבְנֵ֖י קְהָ֑ת אוּרִיאֵ֣ל <milestone type="line" n="17"/>הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וְעֶשְׂרִֽים</verse>
+<verse osisID="1Chr.15.6"><milestone type="line" n="18"/>לִבְנֵ֖י מְרָרִ֑י עֲשָׂיָ֣ה <milestone type="line" n="19"/>הַשָּׂ֔ר וְאֶחָ֖יו מָאתַ֥יִם וְעֶשְׂרִֽים</verse>
+<verse osisID="1Chr.15.7"><milestone type="line" n="20"/>לִבְנֵ֖י גֵּרְשׁ֑וֹם יוֹאֵ֣ל <milestone type="line" n="21"/>הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וּשְׁלֹשִֽׁים</verse>
+<verse osisID="1Chr.15.8"><milestone type="line" n="22"/>לִבְנֵ֖י אֱלִיצָפָ֑ן <milestone type="line" n="23"/><seg type="x-duvidosa">שְׁמַֽעְיָ֥ה</seg> הַשָּׂ֖ר וְאֶחָ֥יו מָאתָֽיִם</verse>
+<verse osisID="1Chr.15.9"><milestone type="line" n="24"/>לִבְנֵ֖י חֶבְר֑וֹן אֱלִיאֵ֥ל <milestone type="line" n="25"/>הַשָּׂ֖ר וְאֶחָ֥יו שְׁמוֹנִֽים</verse>
+<verse osisID="1Chr.15.10">לִבְנֵ֖י <milestone type="line" n="26"/>עֻזִּיאֵ֑ל עַמִּינָדָ֣ב הַשָּׂ֔ר וְאֶחָ֕יו <milestone type="line" n="27"/>מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר</verse>
+<verse osisID="1Chr.15.11"><milestone type="line" n="28"/>וַיִּקְרָ֣א דָוִ֔יד לְצָד֥וֹק וּלְאֶבְיָתָ֖ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

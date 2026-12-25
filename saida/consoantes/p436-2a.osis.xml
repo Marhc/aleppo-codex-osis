@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p436-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.24">
+<verse osisID="1Chr.24.6"><milestone type="line" n="1"/>וללוים בית אב אחד אחז <milestone type="line" n="2"/>לאלעזר ואחז אחז <milestone type="line" n="3"/>לאיתמר</verse>
+<verse osisID="1Chr.24.7"><milestone type="line" n="4"/>ויצא הגורל <seg type="x-duvidosa">הראשון</seg> <milestone type="line" n="5"/>ליהויריב לידעיה <milestone type="line" n="6"/>השני</verse>
+<verse osisID="1Chr.24.8">לחרם <milestone type="line" n="7"/>השלישי לשערים <milestone type="line" n="8"/>הרבעי</verse>
+<verse osisID="1Chr.24.9">למלכיה <milestone type="line" n="9"/>החמישי למימן <milestone type="line" n="10"/>הששי</verse>
+<verse osisID="1Chr.24.10">להקוץ <milestone type="line" n="11"/>השבעי לאביה <milestone type="line" n="12"/>השמיני</verse>
+<verse osisID="1Chr.24.11">לישוע <milestone type="line" n="13"/>התשעי לשכניהו <milestone type="line" n="14"/>העשרי</verse>
+<verse osisID="1Chr.24.12">לאלישיב עשתי <milestone type="line" n="15"/>עשר ליקים שנים <milestone type="line" n="16"/>עשר</verse>
+<verse osisID="1Chr.24.13">לחפה שלשה <milestone type="line" n="17"/>עשר לישבאב ארבעה <milestone type="line" n="18"/>עשר</verse>
+<verse osisID="1Chr.24.14">לבלגה <milestone type="line" n="19"/>חמשה עשר לאמר <milestone type="line" n="20"/>ששה עשר</verse>
+<verse osisID="1Chr.24.15">לחזיר שבעה <milestone type="line" n="21"/>עשר להפצץ שמונה <milestone type="line" n="22"/>עשר</verse>
+<verse osisID="1Chr.24.16">לפתחיה תשעה <milestone type="line" n="23"/>עשר ליחזקאל <milestone type="line" n="24"/>העשרים</verse>
+<verse osisID="1Chr.24.17">ליכין <milestone type="line" n="25"/>אחד ועשרים לגמול <milestone type="line" n="26"/>שנים ועשרים</verse>
+<verse osisID="1Chr.24.18">לדליהו <milestone type="line" n="27"/>שלשה ועשרים <milestone type="line" n="28"/>למעזיהו ארבעה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

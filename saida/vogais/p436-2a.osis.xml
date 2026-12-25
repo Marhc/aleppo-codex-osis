@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p436-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.24">
+<verse osisID="1Chr.24.6"><milestone type="line" n="1"/>וְלַלְוִיִּם בֵּית אָב אֶחָד אָחֻז <milestone type="line" n="2"/>לְאֶלְעָזָר וְאָחֻז אָחֻז <milestone type="line" n="3"/>לְאִיתָמָר</verse>
+<verse osisID="1Chr.24.7"><milestone type="line" n="4"/>וַיֵּצֵא הַגּוֹרָל <seg type="x-duvidosa">הָרִאשׁוֹן</seg> <milestone type="line" n="5"/>לִיהוֹיָרִיב לִידַעְיָה <milestone type="line" n="6"/>הַשֵּׁנִי</verse>
+<verse osisID="1Chr.24.8">לְחָרִם <milestone type="line" n="7"/>הַשְּׁלִישִׁי לִשְׂעֹרִים <milestone type="line" n="8"/>הָרְבִעִי</verse>
+<verse osisID="1Chr.24.9">לְמַלְכִּיָּה <milestone type="line" n="9"/>הַחֲמִישִׁי לְמִיָּמִן <milestone type="line" n="10"/>הַשִּׁשִּׁי</verse>
+<verse osisID="1Chr.24.10">לְהַקּוֹץ <milestone type="line" n="11"/>הַשְּׁבִעִי לַאֲבִיָּה <milestone type="line" n="12"/>הַשְּׁמִינִי</verse>
+<verse osisID="1Chr.24.11">לְיֵשׁוּעַ <milestone type="line" n="13"/>הַתְּשִׁעִי לִשְׁכַנְיָהוּ <milestone type="line" n="14"/>הָעֲשִׂרִי</verse>
+<verse osisID="1Chr.24.12">לְאֶלְיָשִׁיב עַשְׁתֵּי <milestone type="line" n="15"/>עָשָׂר לְיָקִים שְׁנֵים <milestone type="line" n="16"/>עָשָׂר</verse>
+<verse osisID="1Chr.24.13">לְחֻפָּה שְׁלֹשָׁה <milestone type="line" n="17"/>עָשָׂר לְיֶשֶׁבְאָב אַרְבָּעָה <milestone type="line" n="18"/>עָשָׂר</verse>
+<verse osisID="1Chr.24.14">לְבִלְגָּה <milestone type="line" n="19"/>חֲמִשָּׁה עָשָׂר לְאִמֵּר <milestone type="line" n="20"/>שִׁשָּׁה עָשָׂר</verse>
+<verse osisID="1Chr.24.15">לְחֵזִיר שִׁבְעָה <milestone type="line" n="21"/>עָשָׂר לְהַפִּצֵּץ שְׁמוֹנָה <milestone type="line" n="22"/>עָשָׂר</verse>
+<verse osisID="1Chr.24.16">לִפְתַחְיָה תִּשְׁעָה <milestone type="line" n="23"/>עָשָׂר לִיחֶזְקֵאל <milestone type="line" n="24"/>הָעֶשְׂרִים</verse>
+<verse osisID="1Chr.24.17">לְיָכִין <milestone type="line" n="25"/>אֶחָד וְעֶשְׂרִים לְגָמוּל <milestone type="line" n="26"/>שְׁנַיִם וְעֶשְׂרִים</verse>
+<verse osisID="1Chr.24.18">לִדְלָיָהוּ <milestone type="line" n="27"/>שְׁלֹשָׁה וְעֶשְׂרִים <milestone type="line" n="28"/>לְמַעַזְיָהוּ אַרְבָּעָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p430-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.18">
+<verse osisID="1Chr.18.1"><milestone type="line" n="1"/>פלשתים ויכניעם <seg type="x-duvidosa">ויקח</seg> את <milestone type="line" n="2"/>גת ובנתיה מיד פלשתים</verse>
+<verse osisID="1Chr.18.2"><milestone type="line" n="3"/>ויך את מואב ויהיו מואב <milestone type="line" n="4"/>עבדים לדויד נשאי <seg type="x-duvidosa">מנחה</seg></verse>
+<verse osisID="1Chr.18.3"><milestone type="line" n="5"/>ויך דויד את הדדעזר <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="6"/>צובה חמתה בלכתו להציב <milestone type="line" n="7"/>ידו בנהר פרת</verse>
+<verse osisID="1Chr.18.4">וילכד דויד <milestone type="line" n="8"/>ממנו אלף רכב ושבעת <milestone type="line" n="9"/>אלפים פרשים ועשרים אלף <milestone type="line" n="10"/>איש רגלי ויעקר דויד את <milestone type="line" n="11"/>כל הרכב ויותר ממנו מאה <milestone type="line" n="12"/>רכב</verse>
+<verse osisID="1Chr.18.5">ויבא ארם דרמשק <milestone type="line" n="13"/>לעזור להדדעזר מלך צובה <milestone type="line" n="14"/>ויך דויד בארם עשרים ושנים <milestone type="line" n="15"/>אלף איש</verse>
+<verse osisID="1Chr.18.6">וישם דויד בארם <milestone type="line" n="16"/>דרמשק ויהי ארם לדויד <milestone type="line" n="17"/>עבדים נשאי מנחה ויושע <milestone type="line" n="18"/>יהוה לדויד בכל אשר <milestone type="line" n="19"/>הלך</verse>
+<verse osisID="1Chr.18.7">ויקח דויד את שלטי <milestone type="line" n="20"/>הזהב אשר היו על <seg type="x-duvidosa">עבדי</seg> <milestone type="line" n="21"/>הדדעזר ויביאם ירושלם</verse>
+<verse osisID="1Chr.18.8"><milestone type="line" n="22"/>ומטבחת ומכון ערי <seg type="x-duvidosa">הדדעזר</seg> <milestone type="line" n="23"/>לקח דויד נחשת רבה מאד <milestone type="line" n="24"/>בה עשה שלמה את ים <milestone type="line" n="25"/>הנחשת ואת העמודים ואת <milestone type="line" n="26"/>כלי הנחשת</verse>
+<verse osisID="1Chr.18.9"><milestone type="line" n="27"/>וישמע תעו מלך חמת כי <milestone type="line" n="28"/>הכה דויד את כל חיל <seg type="x-duvidosa">הדדעזר</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

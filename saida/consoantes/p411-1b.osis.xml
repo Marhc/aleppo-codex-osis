@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p411-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.1">
+<verse osisID="1Chr.1.51"><milestone type="line" n="14"/><seg type="x-duvidosa">ויהיו</seg> אלופי אדום אלוף <milestone type="line" n="15"/><seg type="x-duvidosa">תמנע</seg> אלוף <seg type="x-ketiv">עליה</seg><note type="variant" subType="x-incerta"><catchWord>עליה</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">אלוף</seg> <milestone type="line" n="16"/>יתת</verse>
+<verse osisID="1Chr.1.52">אלוף <seg type="x-duvidosa">אהליבמה</seg> אלוף <milestone type="line" n="17"/>אלה אלוף פינן</verse>
+<verse osisID="1Chr.1.53"><seg type="x-duvidosa">אלוף</seg> קנז <milestone type="line" n="18"/><seg type="x-duvidosa">אלוף</seg> תימן <seg type="x-duvidosa">אלוף</seg> מבצר</verse>
+<verse osisID="1Chr.1.54"><milestone type="line" n="19"/><seg type="x-duvidosa">אלוף</seg> <seg type="x-duvidosa">מגדיאל</seg> אלוף עירם <milestone type="line" n="20"/>אלה <seg type="x-duvidosa">אלופי</seg> אדום</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

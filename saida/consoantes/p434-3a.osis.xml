@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p434-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.22">
+<verse osisID="1Chr.22.14"><milestone type="line" n="1"/>בעניי הכינותי לבית יהוה <milestone type="line" n="2"/>זהב ככרים מאה אלף <milestone type="line" n="3"/>וכסף אלף אלפים ככרים <milestone type="line" n="4"/>ולנחשת ולברזל אין <milestone type="line" n="5"/>משקל כי לרב היה ועצים <milestone type="line" n="6"/><seg type="x-duvidosa">ואבנים</seg> הכינותי ועליהם <milestone type="line" n="7"/>תוסיף</verse>
+<verse osisID="1Chr.22.15">ועמך לרב עשי <milestone type="line" n="8"/>מלאכה חצבים וחרשי <milestone type="line" n="9"/>אבן ועץ וכל חכם בכל <milestone type="line" n="10"/>מלאכה</verse>
+<verse osisID="1Chr.22.16">לזהב לכסף <milestone type="line" n="11"/>ולנחשת ולברזל אין <milestone type="line" n="12"/>מספר קום ועשה ויהי <milestone type="line" n="13"/>יהוה עמך</verse>
+<verse osisID="1Chr.22.17"><seg type="x-duvidosa">ויצו</seg> דויד לכל <milestone type="line" n="14"/>שרי ישראל לעזר <milestone type="line" n="15"/>לשלמה בנו</verse>
+<verse osisID="1Chr.22.18"><seg type="x-duvidosa">הלא</seg> <milestone type="line" n="16"/>יהוה אלהיכם עמכם <milestone type="line" n="17"/>והניח לכם מסביב כי נתן <milestone type="line" n="18"/>בידי את ישבי הארץ <milestone type="line" n="19"/>ונכבשה הארץ לפני יהוה <milestone type="line" n="20"/>ולפני עמו</verse>
+<verse osisID="1Chr.22.19">עתה תנו לבבכם <milestone type="line" n="21"/>ונפשכם לדרוש <seg type="x-duvidosa">ליהוה</seg> <milestone type="line" n="22"/>אלהיכם וקומו ובנו את <milestone type="line" n="23"/>מקדש יהוה האלהים <milestone type="line" n="24"/>להביא את ארון ברית <milestone type="line" n="25"/>יהוה וכלי קדש האלהים <milestone type="line" n="26"/>לבית הנבנה לשם יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

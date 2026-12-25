@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p435-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.23">
+<verse osisID="1Chr.23.24"><milestone type="line" n="1"/><seg type="x-duvidosa">אבתיהם</seg> ראשי האבות <milestone type="line" n="2"/>לפקודיהם במספר שמות <milestone type="line" n="3"/>לגלגלתם עשה המלאכה <milestone type="line" n="4"/>לעבדת בית יהוה מבן <milestone type="line" n="5"/>עשרים שנה ומעלה</verse>
+<verse osisID="1Chr.23.25">כי <milestone type="line" n="6"/>אמר דויד הניח יהוה <milestone type="line" n="7"/>אלהי ישראל לעמו וישכן <milestone type="line" n="8"/>בירושלם עד לעולם</verse>
+<verse osisID="1Chr.23.26">וגם <milestone type="line" n="9"/>ללוים אין לשאת את <milestone type="line" n="10"/>המשכן ואת כל כליו <milestone type="line" n="11"/>לעבדתו</verse>
+<verse osisID="1Chr.23.27">כי בדברי דויד <milestone type="line" n="12"/><seg type="x-duvidosa">האחרנים</seg> המה מספר <seg type="x-duvidosa">בני</seg> <milestone type="line" n="13"/>לוי מבן עשרים שנה ולמעלה</verse>
+<verse osisID="1Chr.23.28"><milestone type="line" n="14"/>כי מעמדם ליד בני אהרן <milestone type="line" n="15"/><seg type="x-duvidosa">לעבדת</seg> בית יהוה על <milestone type="line" n="16"/><seg type="x-duvidosa">החצרות</seg> ועל הלשכות <milestone type="line" n="17"/>ועל טהרת לכל קדש <milestone type="line" n="18"/>ומעשה עבדת בית <seg type="x-duvidosa">האלהים</seg></verse>
+<verse osisID="1Chr.23.29"><milestone type="line" n="19"/><seg type="x-duvidosa">וללחם</seg> המערכת ולסלת <milestone type="line" n="20"/>למנחה ולרקיקי המצות <milestone type="line" n="21"/>ולמחבת ולמרבכת ולכל <milestone type="line" n="22"/>משורה ומדה</verse>
+<verse osisID="1Chr.23.30">ולעמד <milestone type="line" n="23"/>בבקר בבקר <seg type="x-duvidosa">להדות</seg> <seg type="x-duvidosa">ולהלל</seg> <milestone type="line" n="24"/><seg type="x-duvidosa">ליהוה</seg> וכן לערב</verse>
+<verse osisID="1Chr.23.31">ולכל <milestone type="line" n="25"/>העלות עלות <seg type="x-duvidosa">ליהוה</seg> <milestone type="line" n="26"/><seg type="x-duvidosa">לשבתות</seg> לחדשים ולמעדים <milestone type="line" n="27"/>במספר כמשפט עליהם <milestone type="line" n="28"/>תמיד לפני יהוה</verse>
+<verse osisID="1Chr.23.32">ושמרו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

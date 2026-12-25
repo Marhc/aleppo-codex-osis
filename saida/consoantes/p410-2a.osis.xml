@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p410-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.1">
+<verse osisID="1Chr.1.18"><milestone type="line" n="1"/>ילד את שלח ושלח ילד <milestone type="line" n="2"/>את עבר</verse>
+<verse osisID="1Chr.1.19">ולעבר ילד שני <milestone type="line" n="3"/>בנים שם האחד פלג כי <milestone type="line" n="4"/>בימיו נפלגה הארץ ושם <milestone type="line" n="5"/>אחיו יקטן</verse>
+<verse osisID="1Chr.1.20">ויקטן ילד <milestone type="line" n="6"/>את אלמודד ואת שלף <milestone type="line" n="7"/>ואת חצרמות ואת ירח</verse>
+<verse osisID="1Chr.1.21"><milestone type="line" n="8"/>ואת הדורם ואת אוזל ואת <milestone type="line" n="9"/>דקלה</verse>
+<verse osisID="1Chr.1.22">ואת עיבל ואת <milestone type="line" n="10"/><seg type="x-duvidosa">אבימאל</seg> ואת שבא</verse>
+<verse osisID="1Chr.1.23">ואת <milestone type="line" n="11"/>אופיר ואת חוילה ואת <milestone type="line" n="12"/>יובב כל אלה בני יקטן</verse>
+<verse osisID="1Chr.1.24"><milestone type="line" n="13"/>שם ארפכשד שלח</verse>
+<verse osisID="1Chr.1.25"><milestone type="line" n="14"/>עבר פלג רעו</verse>
+<verse osisID="1Chr.1.26">שרוג נחור <milestone type="line" n="15"/>תרח</verse>
+<verse osisID="1Chr.1.27">אברם הוא אברהם</verse>
+<verse osisID="1Chr.1.28"><milestone type="line" n="16"/><seg type="x-duvidosa">בני</seg> אברהם יצחק <milestone type="line" n="17"/>וישמעאל</verse>
+<verse osisID="1Chr.1.29">אלה תלדותם <milestone type="line" n="18"/>בכור ישמעאל נביות וקדר <milestone type="line" n="19"/>ואדבאל ומבשם</verse>
+<verse osisID="1Chr.1.30">משמע <milestone type="line" n="20"/>ודומה משא חדד ותימא</verse>
+<verse osisID="1Chr.1.31"><milestone type="line" n="21"/>יטור נפיש וקדמה אלה <milestone type="line" n="22"/><seg type="x-duvidosa">הם</seg> בני ישמעאל</verse>
+<verse osisID="1Chr.1.32"><milestone type="line" n="23"/>ובני קטורה פילגש <milestone type="line" n="24"/>אברהם ילדה את זמרן <milestone type="line" n="25"/>ויקשן ומדן <seg type="x-duvidosa">ומדין</seg> וישבק <milestone type="line" n="26"/>ושוח ובני יקשן שבא ודדן</verse>
+<verse osisID="1Chr.1.33"><milestone type="line" n="27"/>ובני מדין עיפה ועפר <milestone type="line" n="28"/><seg type="x-duvidosa">וחנוך</seg> ואבידע <seg type="x-duvidosa">ואלדעה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

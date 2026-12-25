@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p413-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.3">
+<verse osisID="1Chr.3.20"><milestone type="line" n="1"/>י֥וּשַׁב חֶ֖סֶד חָמֵֽשׁ</verse>
+<verse osisID="1Chr.3.21">וּבֶן־<seg type="x-duvidosa">חֲנַנְָ֖יָ֖ה</seg> <milestone type="line" n="2"/>פְּלַטְיָ֣ה <seg type="x-duvidosa">וִישַֽׁעְיָ֑ה</seg> בְּנֵ֤י רְפָיָה֙ <milestone type="line" n="3"/>בְּנֵ֣י אַרְנָ֔ן בְּנֵ֥י עֹבַדְיָ֖ה בְּנֵ֥י <milestone type="line" n="4"/><seg type="x-duvidosa">שְׁכַנְיָֽה</seg></verse>
+<verse osisID="1Chr.3.22">וּבְנֵ֥י שְׁכַנְיָ֖ה <seg type="x-duvidosa">שְׁמַעְיָ֑ה</seg> <milestone type="line" n="5"/>וּבְנֵ֣י <seg type="x-duvidosa">שְׁמַעְיָ֗ה</seg> חַטּ֡וּשׁ וְ֠יִגְאָל <milestone type="line" n="6"/>וּבָרִ֧יחַ וּנְעַרְיָ֛ה וְשָׁפָ֖ט שִׁשָּֽׁה</verse>
+<verse osisID="1Chr.3.23"><milestone type="line" n="7"/>וּבֶן־נְעַרְיָ֗ה אֶלְיוֹעֵינַ֧י וְחִזְקִיָּ֛ה <milestone type="line" n="8"/>וְעַזְרִיקָ֖ם שְׁלֹשָֽׁה</verse>
+<verse osisID="1Chr.3.24"><milestone type="line" n="9"/>וּבְנֵ֣י אֶלְיוֹעֵינַ֗י <milestone type="line" n="10"/><seg type="x-ketiv"><seg type="x-duvidosa">הדיוהוֹ</seg></seg><note type="variant" subType="x-incerta"><catchWord>הדיוהו</catchWord><rdg type="x-qere-sem-nota"/></note> וְאֶלְיָשִׁ֡יב וּפְלָיָ֡ה <milestone type="line" n="11"/>וְ֠עַקּוּב וְיוֹחָנָ֧ן וּדְלָיָ֛ה וַעֲנָ֖נִי <milestone type="line" n="12"/>שִׁבְעָֽה</verse>
+</chapter>
+<chapter osisID="1Chr.4">
+<verse osisID="1Chr.4.1">בְּנֵ֖י יְהוּדָ֑ה <milestone type="line" n="13"/>פֶּ֧רֶץ חֶצְר֛וֹן וְכַרְמִ֖י וְח֥וּר <milestone type="line" n="14"/>וְשׁוֹבָֽל</verse>
+<verse osisID="1Chr.4.2">וּרְאָיָ֤ה בֶן־שׁוֹבָל֙ <milestone type="line" n="15"/><seg type="x-duvidosa">הוֹלִ֣יד</seg> אֶת־יַ֔חַת וְיַ֣חַת הֹלִ֔יד <milestone type="line" n="16"/>אֶת־אֲחוּמַ֖י וְאֶת־לָ֑הַד <milestone type="line" n="17"/>אֵ֖לֶּה מִשְׁפְּח֥וֹת הַצָּֽרְעָתִֽי</verse>
+<verse osisID="1Chr.4.3"><milestone type="line" n="18"/>וְאֵ֨לֶּה֙ אֲבִ֣י עֵיטָ֔ם <milestone type="line" n="19"/>יִזְרְעֶ֥אל וְיִשְׁמָ֖א וְיִדְבָּ֑שׁ <milestone type="line" n="20"/>וְשֵׁ֥ם אֲחוֹתָ֖ם הַצְלֶלְפּֽוֹנִי</verse>
+<verse osisID="1Chr.4.4"><milestone type="line" n="21"/>וּפְנוּאֵל֙ אֲבִ֣י גְדֹ֔ר וְעֵ֖זֶר <milestone type="line" n="22"/>אֲבִ֣י חוּשָׁ֑ה אֵ֤לֶּה בְנֵי־חוּר֙ <milestone type="line" n="23"/>בְּכ֣וֹר אֶפְרָ֔תָה אֲבִ֖י בֵּ֥ית <milestone type="line" n="24"/>לָֽחֶם</verse>
+<verse osisID="1Chr.4.5">וּלְאַשְׁחוּר֙ אֲבִ֣י תְק֔וֹעַ <milestone type="line" n="25"/>הָי֖וּ שְׁתֵּ֣י נָשִׁ֑ים חֶלְאָ֖ה <milestone type="line" n="26"/>וְנַעֲרָֽה</verse>
+<verse osisID="1Chr.4.6">וַתֵּ֨לֶד ל֤וֹ <seg type="x-duvidosa">נַעֲרָה֙</seg> <milestone type="line" n="27"/>אֶת־אֲחֻזָּ֣ם וְאֶת־חֵ֔פֶר וְאֶת־<milestone type="line" n="28"/><seg type="x-duvidosa">תֵּימְנִ֖י</seg> וְאֶת־הָאֲחַשְׁתָּרִ֑י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

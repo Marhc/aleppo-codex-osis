@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p430-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.17">
+<verse osisID="1Chr.17.11"><milestone type="line" n="1"/>והקימותי את זרעך אחריך <milestone type="line" n="2"/>אשר יהיה מבניך והכינותי <milestone type="line" n="3"/>את מלכותו</verse>
+<verse osisID="1Chr.17.12">הוא יבנה לי בית <milestone type="line" n="4"/>וכננתי את כסאו עד עולם</verse>
+<verse osisID="1Chr.17.13"><milestone type="line" n="5"/>אני אהיה לו לאב והוא <milestone type="line" n="6"/>יהיה לי לבן וחסדי לא אסיר <milestone type="line" n="7"/>מעמו כאשר הסירותי <milestone type="line" n="8"/>מאשר היה לפניך</verse>
+<verse osisID="1Chr.17.14">והעמדתיהו <milestone type="line" n="9"/>בביתי ובמלכותי עד העולם <milestone type="line" n="10"/>וכסאו יהיה נכון עד עולם</verse>
+<verse osisID="1Chr.17.15"><milestone type="line" n="11"/>ככל הדברים האלה וככל <milestone type="line" n="12"/>החזון הזה כן דבר נתן אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

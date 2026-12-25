@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p434-1c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.22">
+<verse osisID="1Chr.22.5"><milestone type="line" n="18"/>וַיֹּ֣אמֶר דָּוִ֗יד שְׁלֹמֹ֣ה <seg type="x-duvidosa">בְנִי֮</seg> <milestone type="line" n="19"/>נַ֣עַר וָרָךְ֒ וְהַבַּ֜יִת לִבְנ֣וֹת <milestone type="line" n="20"/><seg type="x-duvidosa">לַיהוָ֗ה</seg> לְהַגְדִּ֨יל׀ לְמַ֜עְלָה <milestone type="line" n="21"/>לְשֵׁ֤ם וּלְתִפְאֶ֨רֶת֙ לְכָל־<milestone type="line" n="22"/>הָ֣אֲרָצ֔וֹת אָכִ֥ינָה נָּ֖א ל֑וֹ <milestone type="line" n="23"/>וַיָּ֧כֶן דָּוִ֛יד לָרֹ֖ב לִפְנֵ֥י מוֹתֽוֹ</verse>
+<verse osisID="1Chr.22.6"><milestone type="line" n="24"/>וַיִּקְרָ֖א לִשְׁלֹמֹ֣ה בְנ֑וֹ וַיְצַוֵּ֨הוּ֙ <milestone type="line" n="25"/>לִבְנ֣וֹת בַּ֔יִת לַיהוָ֖ה אֱלֹהֵ֥י <milestone type="line" n="26"/>יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.22.7">וַיֹּ֥אמֶר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p410-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.1">
+<verse osisID="1Chr.1.1"><milestone type="line" n="1"/>אדם שת אנוש</verse>
+<verse osisID="1Chr.1.2">קינן מהללאל <milestone type="line" n="2"/>ירד</verse>
+<verse osisID="1Chr.1.3">חנוך מתושלח למך</verse>
+<verse osisID="1Chr.1.4">נח <milestone type="line" n="3"/>שם חם ויפת</verse>
+<verse osisID="1Chr.1.5">בני יפת <milestone type="line" n="4"/>גמר ומגוג ומדי <seg type="x-duvidosa">ויון</seg> ותבל <milestone type="line" n="5"/>ומשך ותירס</verse>
+<verse osisID="1Chr.1.6">ובני גמר <milestone type="line" n="6"/><seg type="x-duvidosa">אשכנז</seg> ודיפת ותוגרמה</verse>
+<verse osisID="1Chr.1.7"><milestone type="line" n="7"/>ובני יון אלישה ותרשישה <milestone type="line" n="8"/>כתים ורודנים</verse>
+<verse osisID="1Chr.1.8">בני חם <milestone type="line" n="9"/>כוש ומצרים פוט וכנען</verse>
+<verse osisID="1Chr.1.9">ובני <milestone type="line" n="10"/>כוש סבא <seg type="x-duvidosa">וחוילה</seg> וסבתא <milestone type="line" n="11"/>ורעמא וסבתכא ובני רעמא <milestone type="line" n="12"/>שבא ודדן</verse>
+<verse osisID="1Chr.1.10">וכוש ילד <milestone type="line" n="13"/>את נמרוד הוא החל <seg type="x-duvidosa">להיות</seg> <milestone type="line" n="14"/>גבור בארץ</verse>
+<verse osisID="1Chr.1.11">ומצרים <milestone type="line" n="15"/>ילד את <seg type="x-ketiv">לודיים</seg><note type="variant" subType="x-incerta"><catchWord>לודיים</catchWord><rdg type="x-qere-sem-nota"/></note> ואת ענמים <milestone type="line" n="16"/>ואת להבים ואת נפתחים</verse>
+<verse osisID="1Chr.1.12"><milestone type="line" n="17"/><seg type="x-duvidosa">ואת</seg> פתרסים ואת כסלחים <milestone type="line" n="18"/>אשר יצאו משם פלשתים <milestone type="line" n="19"/>ואת <seg type="x-duvidosa">כפתרים</seg></verse>
+<verse osisID="1Chr.1.13"><seg type="x-duvidosa">וכנען</seg> <milestone type="line" n="20"/>ילד את צידון בכרו ואת חת</verse>
+<verse osisID="1Chr.1.14"><milestone type="line" n="21"/>ואת היבוסי ואת האמרי <milestone type="line" n="22"/><seg type="x-duvidosa">ואת</seg> <seg type="x-duvidosa">הגרגשי</seg></verse>
+<verse osisID="1Chr.1.15">ואת החוי ואת <milestone type="line" n="23"/><seg type="x-duvidosa">הערקי</seg> ואת הסיני</verse>
+<verse osisID="1Chr.1.16">ואת <milestone type="line" n="24"/>הארודי ואת הצמרי ואת <milestone type="line" n="25"/><seg type="x-duvidosa">החמתי</seg></verse>
+<verse osisID="1Chr.1.17">בני שם <milestone type="line" n="26"/><seg type="x-duvidosa">עילם</seg> ואשור וארפכשד<milestone type="line" n="27"/>ולוד וארם <seg type="x-duvidosa">ועוץ</seg> וחול <seg type="x-duvidosa">וגתר<milestone type="line" n="28"/>ומשך</seg></verse>
+<verse osisID="1Chr.1.18">וארפכשד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

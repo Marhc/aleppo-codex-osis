@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f197e68c3a,leitura,acentos,18,[דָּ֑]וִ֗יד,דָּ֑,דָּ,דָּ,,certeza
+35abe4223c,variante?,acentos,18,בְנִ[י֩],י֩,י֩,י֮,,certeza
+d36b5af90f,leitura,acentos,19,וָרָ[ךְ֒],ךְ֒,ךְ,ךְ֒,,certeza
+6c25efe5c3,variante?,acentos,20,[לַ֥]יהוָ֗ה,לַ֥,לַ֥,לַ,,certeza
+92fbed6a1c,leitura,consoantes,20,לְהַגְ[דִּ֨]יל׀וּ,דִּ֨,יִּ֨,דִּ֨,,certeza
+bf08e0e70e,leitura,vogais,20,לְהַגְדִּ֨י[ל׀]וּ,ל׀,לַ׀,ל׀,,certeza
+7251c55a0e,leitura,consoantes,20,לְהַגְדִּ֨יל׀[וּ],וּ,י,,,certeza
+86eda3c07d,conferir,,20,לְמַ֜[עְ]לָה,עְ,עְ,עְ,,certeza
+ba6d99914f,leitura,consoantes,22,[הָ֣]אֲרָע֔וֹת,הָ֣,יָ֣,הָ֣,,certeza
+a0925e224b,conferir,,22,הָ֣[אֲ]רָע֔וֹת,אֲ,אֲ,אֲ,,certeza
+45f6aac1c9,leitura,consoantes,22,הָ֣אֲרָ[ע֔]וֹת,ע֔,צ֔,צ֔,,certeza
+5c35835b41,variante?,consoantes,23,וַיָּ֧[בֶ]ן,בֶ,בֶ,כֶ,,certeza
+a9418a22db,leitura,consoantes,23,דָּ[וִ֛]יד,וִ֛,יִ֛,וִ֛,,certeza
+c86bf00b13,conferir,,25,[אֱ]לֹהֵ֥י,אֱ,אֱ,אֱ,,certeza

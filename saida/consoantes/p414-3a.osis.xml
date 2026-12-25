@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p414-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.4">
+<verse osisID="1Chr.4.38"><milestone type="line" n="1"/>ובית אבותיהם פרצו לרוב</verse>
+<verse osisID="1Chr.4.39"><milestone type="line" n="2"/><seg type="x-duvidosa">וילכו</seg> למבוא גדר עד <milestone type="line" n="3"/>למזרח הגיא לבקש מרעה <milestone type="line" n="4"/>לצאנם</verse>
+<verse osisID="1Chr.4.40">וימצאו מרעה <milestone type="line" n="5"/>שמן וטוב והארץ רחבת <milestone type="line" n="6"/>ידים ושקטת ושלוה כי <milestone type="line" n="7"/>מן חם הישבים שם לפנים</verse>
+<verse osisID="1Chr.4.41"><milestone type="line" n="8"/>ויבאו אלה הכתובים <milestone type="line" n="9"/>בשמות בימי יחזקיהו <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">יהודה</seg> ויכו את <seg type="x-duvidosa">אהליהם</seg> <milestone type="line" n="11"/>ואת <seg type="x-ketiv"><seg type="x-duvidosa">המעינים</seg></seg><note type="variant" subType="x-incerta"><catchWord>המעינים</catchWord><rdg type="x-qere-sem-nota"/></note> אשר <seg type="x-duvidosa">נמצאו</seg> <milestone type="line" n="12"/>שמה <seg type="x-duvidosa">ויחרימם</seg> עד היום <milestone type="line" n="13"/>הזה וישבו תחתיהם <seg type="x-duvidosa">כי</seg> <milestone type="line" n="14"/>מרעה לצאנם שם</verse>
+<verse osisID="1Chr.4.42">ומהם <milestone type="line" n="15"/>מן בני שמעון <seg type="x-duvidosa">הלכו</seg> להר <milestone type="line" n="16"/>שעיר אנשים חמש מאות <milestone type="line" n="17"/>ופלטיה ונעריה ורפיה <milestone type="line" n="18"/>ועזיאל בני ישעי בראשם</verse>
+<verse osisID="1Chr.4.43"><milestone type="line" n="19"/>ויכו את שארית הפלטה <milestone type="line" n="20"/>לעמלק וישבו שם עד <milestone type="line" n="21"/>היום הזה</verse>
+</chapter>
+<chapter osisID="1Chr.5">
+<verse osisID="1Chr.5.1"><milestone type="line" n="22"/>ובני ראובן בכור ישראל <milestone type="line" n="23"/>כי הוא הבכור <seg type="x-duvidosa">ובחללו</seg> <milestone type="line" n="24"/>יצועי אביו נתנה בכרתו <milestone type="line" n="25"/>לבני יוסף בן ישראל ולא <milestone type="line" n="26"/>להתיחש לבכרה</verse>
+<verse osisID="1Chr.5.2">כי <milestone type="line" n="27"/>יהודה גבר באחיו ולנגיד <milestone type="line" n="28"/><seg type="x-duvidosa">ממנו</seg> והבכרה ליוסף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p394-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.8">
+<verse osisID="Amos.8.1"><milestone type="line" n="12"/>כֹּה הִרְאַנִי <seg type="x-duvidosa">אֲדֹנָי</seg> <seg type="x-duvidosa">יְהוִה</seg> וְהִנֵּה <milestone type="line" n="13"/>כְּלוּב קָיִץ</verse>
+<verse osisID="Amos.8.2">וַיֹּאמֶר מָה <milestone type="line" n="14"/>אַתָּה רֹאֶה עָמוֹס וָאֹמַר <milestone type="line" n="15"/>כְּלוּב קָיִץ וַיֹּאמֶר יְהוָה <milestone type="line" n="16"/>אֵלַי בָּא הַקֵּץ אֶל עַמִּי <milestone type="line" n="17"/>יִשְׂרָאֵל לֹא אוֹסִיף עוֹד <milestone type="line" n="18"/>עֲבוֹר לוֹ</verse>
+<verse osisID="Amos.8.3">וְהֵילִילוּ שִׁירוֹת <milestone type="line" n="19"/>הֵיכָל בַּיּוֹם הַהוּא נְאֻם <milestone type="line" n="20"/><seg type="x-duvidosa">אֲדֹנָי</seg> <seg type="x-duvidosa">יְהוִה</seg> רַב הַפֶּגֶר בְּכָל <milestone type="line" n="21"/>מָקוֹם הִשְׁלִיךְ הָס</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p394-2c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.8">
+<verse osisID="Amos.8.4"><milestone type="line" n="22"/>שִׁמְעוּ זֹאת הַשֹּׁאֲפִים אֶבְיוֹן <milestone type="line" n="23"/>וְלַשְׁבִּית <seg type="x-ketiv"><seg type="x-duvidosa">עֲנִוֵּי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ענוי</catchWord><rdg type="x-qere-sem-nota"/></note> אָרֶץ</verse>
+<verse osisID="Amos.8.5">לֵאמֹר <milestone type="line" n="24"/>מָתַי יַעֲבֹר הַחֹדֶשׁ וְנַשְׁבִּירָה <milestone type="line" n="25"/><seg type="x-duvidosa">שֶּׁבֶר</seg> וְהַשַּׁבָּת וְנִפְתְּחָה בָּר <milestone type="line" n="26"/>לְהַקְטִין אֵיפָה וּלְהַגְדִּיל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

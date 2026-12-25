@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p424-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.12">
+<verse osisID="1Chr.12.4"><milestone type="line" n="1"/>הגבעוני גבור בשלשים <milestone type="line" n="2"/>ועל השלשים</verse>
+<verse osisID="1Chr.12.5">וירמיה <milestone type="line" n="3"/>ויחזיאל ויוחנן ויוזבד <milestone type="line" n="4"/>הגדרתי</verse>
+<verse osisID="1Chr.12.6">אלעוזי <milestone type="line" n="5"/><seg type="x-duvidosa">וירימות</seg> ובעליה ושמריהו <milestone type="line" n="6"/>ושפטיהו <seg type="x-ketiv">החריפי</seg><note type="variant" subType="x-incerta"><catchWord>החריפי</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="1Chr.12.7">אלקנה <milestone type="line" n="7"/>וישיהו ועזראל ויועזר <milestone type="line" n="8"/>וישבעם הקרחים</verse>
+<verse osisID="1Chr.12.8">ויועאלה <milestone type="line" n="9"/>וזבדיה בני ירחם <seg type="x-duvidosa">מן</seg> הגדור</verse>
+<verse osisID="1Chr.12.9"><milestone type="line" n="10"/>ומן הגדי נבדלו אל דויד <milestone type="line" n="11"/>למצד מדברה גברי החיל <milestone type="line" n="12"/>אנשי צבא למלחמה <milestone type="line" n="13"/>ערכי צנה ורמח ופני <milestone type="line" n="14"/>אריה פניהם וכצבאים <milestone type="line" n="15"/>על ההרים למהר</verse>
+<verse osisID="1Chr.12.10">עזר <milestone type="line" n="16"/>הראש <seg type="x-duvidosa">עבדיה</seg> השני <milestone type="line" n="17"/>אליאב השלשי</verse>
+<verse osisID="1Chr.12.11">משמנה <milestone type="line" n="18"/>הרביעי ירמיה החמשי</verse>
+<verse osisID="1Chr.12.12"><milestone type="line" n="19"/>עתי הששי אליאל <milestone type="line" n="20"/>השבעי</verse>
+<verse osisID="1Chr.12.13">יוחנן השמיני <milestone type="line" n="21"/>אלזבד התשיעי</verse>
+<verse osisID="1Chr.12.14">ירמיהו <milestone type="line" n="22"/>העשירי מכבני עשתי <milestone type="line" n="23"/>עשר</verse>
+<verse osisID="1Chr.12.15">אלה מבני <milestone type="line" n="24"/>גד ראשי הצבא אחד <milestone type="line" n="25"/>למאה הקטן והגדול <milestone type="line" n="26"/>לאלף</verse>
+<verse osisID="1Chr.12.16">אלה הם אשר <milestone type="line" n="27"/><seg type="x-duvidosa">עברו</seg> את הירדן בחדש <milestone type="line" n="28"/>הראשון והוא ממלא על</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

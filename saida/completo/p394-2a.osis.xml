@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p394-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Amos">
+<chapter osisID="Amos.7">
+<verse osisID="Amos.7.15"><milestone type="line" n="1"/>וַיֹּ֤אמֶר אֵלַי֙ יְהוָ֔ה <seg type="x-duvidosa">לֵּ֥ךְ</seg> הִנָּבֵ֖א <milestone type="line" n="2"/>אֶל־עַמִּ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="Amos.7.16">וְעַתָּ֖ה <milestone type="line" n="3"/>שְׁמַ֣ע דְּבַר־יְהוָ֑ה אַתָּ֣ה אֹמֵ֗ר <milestone type="line" n="4"/>לֹ֤א תִנָּבֵא֙ עַל־יִשְׂרָאֵ֔ל <milestone type="line" n="5"/>וְלֹ֥א תַטִּ֖יף עַל־בֵּ֥ית יִשְׂחָֽק</verse>
+<verse osisID="Amos.7.17"><milestone type="line" n="6"/>לָכֵ֞ן כֹּה־אָמַ֣ר יְהוָ֗ה אִשְׁתְּךָ֞ <milestone type="line" n="7"/>בָּעִ֤יר תִּזְנֶה֙ וּבָנֶ֤יךָ וּבְנֹתֶ֨יךָ֙ <milestone type="line" n="8"/>בַּחֶ֣רֶב יִפֹּ֔לוּ וְאַדְמָתְךָ֖ בַּחֶ֣בֶל <milestone type="line" n="9"/>תְּחֻלָּ֑ק וְאַתָּ֗ה עַל־אֲדָמָ֤ה <milestone type="line" n="10"/>טְמֵאָה֙ תָּמ֔וּת וְיִ֨שְׂרָאֵ֔ל <milestone type="line" n="11"/>גָּלֹ֥ה יִגְלֶ֖ה מֵעַ֥ל אַדְמָתֽוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

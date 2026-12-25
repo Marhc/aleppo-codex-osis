@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p411-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.1">
+<verse osisID="1Chr.1.45"><milestone type="line" n="1"/>מארץ התימני</verse>
+<verse osisID="1Chr.1.46">וימת חושם <milestone type="line" n="2"/>וימלך <seg type="x-duvidosa">תחתיו</seg> הדד בן בדד <milestone type="line" n="3"/>המכה את מדין בשדה <milestone type="line" n="4"/>מואב ושם עירו <seg type="x-ketiv"><seg type="x-duvidosa">עיות</seg></seg><note type="variant" subType="x-incerta"><catchWord>עיות</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="1Chr.1.47">וימת <milestone type="line" n="5"/>הדד וימלך תחתיו שמלה <milestone type="line" n="6"/><seg type="x-duvidosa">ממשרקה</seg></verse>
+<verse osisID="1Chr.1.48">וימת <seg type="x-duvidosa">שמלה</seg> <milestone type="line" n="7"/>וימלך תחתיו שאול <milestone type="line" n="8"/>מרחבות הנהר</verse>
+<verse osisID="1Chr.1.49">וימת שאול <milestone type="line" n="9"/>וימלך <seg type="x-duvidosa">תחתיו</seg> בעל חנן בן <milestone type="line" n="10"/><seg type="x-duvidosa">עכבור</seg></verse>
+<verse osisID="1Chr.1.50">וימת בעל חנן וימלך <milestone type="line" n="11"/>תחתיו הדד ושם עירו <milestone type="line" n="12"/>פעי ושם אשתו <seg type="x-duvidosa">מהיטבאל</seg> <milestone type="line" n="13"/>בת מטרד בת מי זהב</verse>
+<verse osisID="1Chr.1.51">וימת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

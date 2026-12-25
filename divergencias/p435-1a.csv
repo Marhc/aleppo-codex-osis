@@ -1,0 +1,42 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9f46472de8,leitura,acentos,2,וַ[יֶּ֥]אֶסֶף֨,יֶּ֥,יֶּ֖,יֶּ,,certeza
+34cb3e035c,leitura,vogais,2,וַיֶּ֥[אֶ]סֶף֨,אֶ,אֱ,אֱ,,certeza
+2dca316460,variante?,vogais,2,וַיֶּ֥אֶ[סֶ]ף֨,סֶ,סֶ,סֹ,,certeza
+4dd041121f,conferir,,3,וְהַכֹּ[הֲ]נִ֖ים,הֲ,הֲ,הֲ,,certeza
+9298c81825,leitura,acentos,3,וַיִּ[סָּ֥]פְרוּ֨,סָּ֥,סָּ,סָּֽ,,certeza
+fb59c909da,conferir,,5,וָמָ֑[עְ]לָה,עְ,עְ,עְ,,certeza
+69fbe38330,leitura,acentos,5,לְ[גֻ]לְגְּלֹתָ֗ם,גֻ,גֻ֖,גֻ,,certeza
+45cb07fc2d,leitura,acentos,5,לְגֻלְגְּלֹ[תָ֗]ם,תָ֗,תָ,תָ,,certeza
+793490c196,leitura,acentos,5,לְגֻלְגְּלֹתָ֗[ם],ם,ם֨,ם֙,,certeza
+2032aaacfc,variante?,acentos,7,לְנַ[צֵּ]חַ֨,צֵּ,צֵּ,צֵּ֨,,certeza
+93bbb4284a,leitura,consoantes,8,[כֵּ]ית־,כֵּ,בֵּ,בֵּ,,certeza
+d6316f456c,conferir,,10,[אֲ]לָפִ֥ים,אֲ,אֲ,אֲ,,certeza
+418ea3296a,conferir,,11,[אֲ]לָפִ֖ים,אֲ,אֲ,אֲ,,certeza
+f564fe2131,conferir,,11,שֹׁ[עֲ]רִ֑ים,עֲ,עֲ,עֲ,,certeza
+2f4345f769,conferir,,12,[אֲ]לָפִים֨,אֲ,אֲ,אֲ,,certeza
+952080a8f1,leitura,consoantes,12,מְהַ֥לְ[לִ֣]ים,לִ֣,רִ֣,לִ֣,,certeza
+c15ca4b0a7,conferir,,13,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+3ed8942463,leitura,vogais acentos,14,וַ[יֶ]חָלְקֵ֥ם,יֶ,יְ,יֶּֽ,,certeza
+c777a2ffb0,conferir,,15,מַ[חְ]לְק֑וֹת,חְ,חְ,חְ,,certeza
+bbf5932d52,leitura,acentos,15,מַחְלְ[ק֑]וֹת,ק֑,ק֛,ק֑,,certeza
+c915d8a49c,leitura,vogais,16,[קֳ]הָ֥ת,קֳ,קָ,קְ,,certeza
+760aafea3d,conferir,,17,לַ[עְ]דָּ֥ן,עְ,עְ,עְ,,certeza
+b437d13c0c,leitura,consoantes,18,[בְּ]נֵ֣י,בְּ,כְּ,בְּ,,certeza
+e5d0f54d8f,conferir,,18,לַ[עְ]דָּ֗ן,עְ,עְ,עְ,,certeza
+5678b5014b,leitura,vogais,18,לַעְ[דָּ֗]ן,דָּ֗,דַ֗,דָּ֗,,certeza
+c5a296aca4,leitura,consoantes,18,[וְ]חִיאֵ֛ל,וְ,יְ,יְ,,certeza
+b5d72f86cd,variante?,vogais,20,שְׁ[לֹ]מִ֧ות,לֹ,לֹ,ל,,certeza
+22c0e976b0,leitura,acentos,20,שְׁלֹ[מִ֧]ות,מִ֧,מִ֤,מִ֧,,certeza
+9a7c6a3f71,conferir,,21,וַ[חֲ]זִיאֵ֛ל,חֲ,חֲ,חֲ,,certeza
+35fef867fb,leitura,consoantes,21,וַחֲ[זִ]יאֵ֛ל,זִ,יִ,זִ,,certeza
+2703b5e041,conferir,,22,לְלַ[עְ]דָּ֥ן,עְ,עְ,עְ,,certeza
+d27c304a7d,variante?,acentos,24,בְ[נֵ֥]י־,נֵ֥,נֵ֥,נֵ,,certeza
+552a93eba6,variante?,vogais,25,שִׁ[מְּ]עִ֖י,מְּ,מְּ,מְ,,certeza
+a9f2731f19,variante?,acentos,25,[וַ]יְהִי־,וַ,וַ,וַֽ,,certeza
+8ce460d4f8,leitura,vogais acentos,26,וְזִ[יָ]זָ֖ה,יָ,יָ֖,י,,certeza
+1afcae7ef1,leitura,acentos,26,וִי[ע֤]וּשׁ,ע֤,ע,ע֤,,certeza
+1bb6284087,leitura,acentos,27,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+d5dde1367f,conferir,,28,וַיִּ֥[הְ]יוּ֨,הְ,הְ,הְ,,certeza
+a991acf794,leitura,vogais acentos,28,[אֶ]חָ֥ת,אֶ,אֶָ֥,אֶ,,certeza
+4dff2ceabe,leitura,consoantes,28,אֶ[חָ֥]ת,חָ֥,,חָֽ,,certeza
+8e072d3faa,qere esperado,qere,20,שְׁלֹמִ֧ות,sem nota,sem nota,שלומית,,revisar

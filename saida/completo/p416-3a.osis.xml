@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p416-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.6">
+<verse osisID="1Chr.6.16"><milestone type="line" n="1"/>עַל־יְדֵי־שִׁ֖יר בֵּ֣ית יְהוָ֑ה <milestone type="line" n="2"/>מִמְּנ֖וֹחַ הָאָרֽוֹן</verse>
+<verse osisID="1Chr.6.17"><seg type="x-duvidosa">וַיִּהְי֨וּ</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">מְשָׁרְתִ֜ים</seg> לִפְנֵ֨י מִשְׁכַּ֤ן אֹֽהֶל־<milestone type="line" n="4"/>מוֹעֵד֙ בַּשִּׁ֔יר עַד־בְּנ֧וֹת שְׁלֹמֹ֛ה <milestone type="line" n="5"/>אֶת־בֵּ֥ית יְהוָ֖ה בִּירוּשָׁלִָ֑ם <milestone type="line" n="6"/>וַיַּעַמְד֥וּ כְמִשְׁפָּטָ֖ם עַל־<milestone type="line" n="7"/>עֲבוֹדָתָֽם</verse>
+<verse osisID="1Chr.6.18">וְאֵ֥לֶּה הָעֹמְדִ֖ים <milestone type="line" n="8"/>וּבְנֵיהֶ֑ם מִבְּנֵי֙ <seg type="x-duvidosa">הַקְּהָתִ֔י</seg> הֵימָן֙ <milestone type="line" n="9"/>הַמְשׁוֹרֵ֔ר בֶּן־יוֹאֵ֖ל בֶּן־<milestone type="line" n="10"/>שְׁמוּאֵֽל</verse>
+<verse osisID="1Chr.6.19">בֶּן־אֶלְקָנָה֙ בֶּן־<milestone type="line" n="11"/>יְרֹחָ֔ם בֶּן־אֱלִיאֵ֖ל בֶּן־תּֽוֹחַ</verse>
+<verse osisID="1Chr.6.20"><milestone type="line" n="12"/>בֶּן־<seg type="x-ketiv"><seg type="x-duvidosa">ציף֙</seg></seg><note type="variant" subType="x-incerta"><catchWord>ציף</catchWord><rdg type="x-qere-sem-nota"/></note> בֶּן־אֶלְקָנָ֔ה בֶּן־מַ֖חַת <milestone type="line" n="13"/>בֶּן־עֲמָשָֽׂי</verse>
+<verse osisID="1Chr.6.21">בֶּן־אֶלְקָנָה֙ בֶּן־<milestone type="line" n="14"/>יוֹאֵ֔ל בֶּן־עֲזַרְיָ֖ה בֶּן־צְפַנְיָֽה</verse>
+<verse osisID="1Chr.6.22"><milestone type="line" n="15"/>בֶּן־תַּ֨חַת֙ בֶּן־אַסִּ֔יר בֶּן־אֶבְיָסָ֖ף <milestone type="line" n="16"/>בֶּן־קֹֽרַח</verse>
+<verse osisID="1Chr.6.23">בֶּן־יִצְהָ֣ר בֶּן־<seg type="x-duvidosa">קְהָ֔ת</seg> <milestone type="line" n="17"/>בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.6.24"><milestone type="line" n="18"/>וְאָחִ֣יו אָסָ֔ף הָעֹמֵ֖ד <milestone type="line" n="19"/>עַל־יְמִינ֑וֹ אָסָ֥ף בֶּן־בֶּרֶכְיָ֖הוּ <milestone type="line" n="20"/>בֶּן־שִׁמְעָֽא</verse>
+<verse osisID="1Chr.6.25">בֶּן־מִיכָאֵ֥ל בֶּן־<milestone type="line" n="21"/>בַּעֲשֵׂיָ֖ה בֶּן־מַלְכִּיָּֽה</verse>
+<verse osisID="1Chr.6.26">בֶּן־<milestone type="line" n="22"/>אֶתְנִ֥י בֶן־זֶ֖רַח בֶּן־עֲדָיָֽה</verse>
+<verse osisID="1Chr.6.27"><milestone type="line" n="23"/>בֶּן־אֵיתָ֥ן בֶּן־זִמָּ֖ה בֶּן־שִׁמְעִֽי</verse>
+<verse osisID="1Chr.6.28"><milestone type="line" n="24"/>בֶּן־יַ֥חַת בֶּן־גֵּרְשֹׁ֖ם בֶּן־לֵוִֽי</verse>
+<verse osisID="1Chr.6.29"><milestone type="line" n="25"/>וּבְנֵ֧י מְרָרִ֛י אֲחֵיהֶ֖ם <milestone type="line" n="26"/>עַֽל־הַשְּׂמֹ֑אול אֵיתָן֙ בֶּן־<milestone type="line" n="27"/>קִישִׁ֔י בֶּן־עַבְדִּ֖י בֶּן־מַלּֽוּךְ</verse>
+<verse osisID="1Chr.6.30"><milestone type="line" n="28"/>בֶּן־חֲשַׁבְיָ֥ה בֶן־אֲמַצְיָ֖ה בֶּן־</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

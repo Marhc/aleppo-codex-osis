@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+56c6f86429,leitura,acentos,3,חָ[גִּ֧]י,גִּ֧,גִּ֤,גִּ֧,,certeza
+af01410e85,variante?,acentos,5,[לַ]עֲבָור־,לַ,לַ,לַֽ,,certeza
+ab1ab3e734,conferir,,5,לַ[עֲ]בָור־,עֲ,עֲ,עֲ,,certeza
+9807795254,leitura,acentos,7,פָּ[נַ֖]יִךְ,נַ֖,נַ֥,נַ֖,,certeza
+bab92b6dbc,variante?,vogais,7,מְ[צ]וּרָ֑ה,צ,צ,צֻ,,certeza
+6f1ad61cce,variante?,consoantes,7,מְצ[וּ]רָ֑ה,וּ,וּ,,,certeza
+7dc8a35155,leitura,acentos,7,צַ[פֵּ֥]ה־,פֵּ֥,פֵּ֖,פֵּ,,certeza
+6582e5f919,variante?,consoantes,9,יְהוָ[ה֨]ה,ה֨,ה֨,,,certeza
+8c3f276e94,variante?,acentos,9,יְהוָה֨[ה],ה,ה,ה֙,,certeza
+58cd21aa28,conferir,,10,יַ[עֲ]קֹ֔ב,עֲ,עֲ,עֲ,,certeza
+41e48d0656,leitura,vogais,11,בֹּ֥[קֲ]קִ֔ים,קֲ,קְ,קְ,,certeza
+377aef679f,leitura,vogais,12,[שֻׁ]חֵ֥תוּ,שֻׁ,שִׁ,שִׁ,,certeza
+b03d93df47,variante?,acentos,13,אַנְ[שֵׁ֥]י־,שֵׁ֥,שֵׁ֥,שֵׁ,,certeza
+aff5d0f39b,variante?,vogais,14,פְּלָ[דֹ֥]ת,דֹ֥,דֹ֥,ד֥,,certeza
+ee688e3d5e,variante?,consoantes,14,פְּלָדֹ֥[]ת,,,וֹ,,certeza
+e898161380,conferir,,15,[הֲ]כִינ֑וֹ,הֲ,הֲ,הֲ,,certeza
+30c7bc6947,variante?,acentos,16,[בַּ]חוּצוֹת֨,בַּ,בַּ,בַּֽ,,certeza
+328372b65c,variante?,vogais,16,יִתְהוֹ[לֲ]ל֣וּ,לֲ,לֲ,לְ,,certeza
+6d530dbbf3,variante?,consoantes,18,כַּלַּפִּידִ֔[י]ם,י,י,,,certeza
+80813c9611,leitura,consoantes,20,[וִ]כָּשְׁל֖וּ,וִ,יִ,יִ,,certeza
+825603036d,conferir,,20,בַּ[הֲ]לִכָותָ֑ם,הֲ,הֲ,הֲ,,certeza
+a306d4463e,variante?,acentos,20,בַּהֲ[לִ]כָותָ֑ם,לִ,לִ,לִֽ,,certeza
+f044e63450,leitura,vogais acentos,20,בַּהֲלִכָ[ו]תָ֑ם,ו,וְ֩,ו,,certeza
+396172fd1c,conferir,,21,יְמַ֥[הֲ]רוּ֨,הֲ,הֲ,הֲ,,certeza
+2d7cfc7191,conferir,,22,שַׁ[עֲ]רֵ֥י,עֲ,עֲ,עֲ,,certeza
+974c050bc5,variante?,acentos,23,וְ[הַ]הֵיכָ֖ל,הַ,הַ,הַֽ,,certeza
+2f5b032c6e,conferir,,24,הֹ֥[עֲ]לָ֑תָה,עֲ,עֲ,עֲ,,certeza
+c65d636966,leitura,vogais acentos,24,מְ[נַ]הֲגוֹת֨,נַ,נָ֥,נַֽ,,certeza
+2bffa08491,conferir,,24,מְנַ[הֲ]גוֹת֨,הֲ,הֲ,הֲ,,certeza
+b2c6ae6c4b,variante?,vogais,25,מְתֹ[פֲ]פֹ֖ת,פֲ,פֲ,פְ,,certeza
+13388ce1ed,variante?,acentos,26,וְ[נִ֥]ינְוֵ֥ה,נִ֥,נִ֥,נִ,,certeza
+2ead517169,variante?,acentos,26,כִבְ[רֵ]כַת־,רֵ,רֵ,רֵֽ,,certeza
+62277e9674,conferir,,28,[עֲ]מֹ֖דוּ,עֲ,עֲ,עֲ,,certeza
+dc3e61384f,qere esperado,qere,5,לַעֲבָור־,sem nota,sem nota,לעבר,,revisar
+142cc93bf0,qere esperado,qere,20,בַּהֲלִכָותָ֑ם,sem nota,sem nota,בהליכתם,,revisar

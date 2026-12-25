@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p434-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.22">
+<verse osisID="1Chr.22.5"><milestone type="line" n="18"/>ויאמר דויד שלמה <seg type="x-duvidosa">בני</seg> <milestone type="line" n="19"/>נער ורך והבית לבנות <milestone type="line" n="20"/><seg type="x-duvidosa">ליהוה</seg> להגדיל למעלה <milestone type="line" n="21"/>לשם ולתפארת לכל <milestone type="line" n="22"/>הארצות אכינה נא לו <milestone type="line" n="23"/>ויכן דויד לרב לפני מותו</verse>
+<verse osisID="1Chr.22.6"><milestone type="line" n="24"/>ויקרא לשלמה בנו ויצוהו <milestone type="line" n="25"/>לבנות בית ליהוה אלהי <milestone type="line" n="26"/>ישראל</verse>
+<verse osisID="1Chr.22.7">ויאמר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

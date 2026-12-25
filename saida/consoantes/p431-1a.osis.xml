@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p431-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.18">
+<verse osisID="1Chr.18.9"><milestone type="line" n="1"/><seg type="x-duvidosa">מלך</seg> צובה</verse>
+<verse osisID="1Chr.18.10">וישלח את הדורם <milestone type="line" n="2"/>בנו אל המלך דויד <seg type="x-ketiv">לשאול</seg><note type="variant" subType="x-incerta"><catchWord>לשאול</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="3"/>לו לשלום <seg type="x-duvidosa">ולברכו</seg> על אשר <milestone type="line" n="4"/>נלחם בהדדעזר ויכהו כי <milestone type="line" n="5"/>איש מלחמות תעו היה <milestone type="line" n="6"/>הדדעזר וכל כלי זהב וכסף <milestone type="line" n="7"/>ונחשת</verse>
+<verse osisID="1Chr.18.11">גם אתם הקדיש <milestone type="line" n="8"/>המלך דויד <seg type="x-duvidosa">ליהוה</seg> עם <milestone type="line" n="9"/>הכסף והזהב אשר נשא <milestone type="line" n="10"/>מכל הגוים מאדום וממואב <milestone type="line" n="11"/>ומבני עמון ומפלשתים <milestone type="line" n="12"/>ומעמלק</verse>
+<verse osisID="1Chr.18.12">ואבשי בן <seg type="x-duvidosa">צרויה</seg> <milestone type="line" n="13"/>הכה את אדום בגיא המלח <milestone type="line" n="14"/>שמונה עשר אלף</verse>
+<verse osisID="1Chr.18.13">וישם <milestone type="line" n="15"/><seg type="x-duvidosa">באדום</seg> נציבים ויהיו כל <milestone type="line" n="16"/>אדום עבדים לדויד ויושע <milestone type="line" n="17"/>יהוה את דויד בכל אשר <milestone type="line" n="18"/>הלך</verse>
+<verse osisID="1Chr.18.14">וימלך דויד על כל <milestone type="line" n="19"/>ישראל ויהי עשה משפט <milestone type="line" n="20"/>וצדקה לכל עמו</verse>
+<verse osisID="1Chr.18.15">ויואב בן <milestone type="line" n="21"/>צרויה על הצבא ויהושפט <milestone type="line" n="22"/>בן אחילוד מזכיר</verse>
+<verse osisID="1Chr.18.16">וצדוק <milestone type="line" n="23"/>בן אחיטוב ואבימלך בן <milestone type="line" n="24"/>אביתר כהנים ושושא סופר</verse>
+<verse osisID="1Chr.18.17"><milestone type="line" n="25"/>ובניהו בן יהוידע על הכרתי <milestone type="line" n="26"/>והפלתי ובני דויד <seg type="x-duvidosa">הראשנים</seg> <milestone type="line" n="27"/>ליד המלך</verse>
+</chapter>
+<chapter osisID="1Chr.19">
+<verse osisID="1Chr.19.1"><milestone type="line" n="28"/><seg type="x-duvidosa">ויהי</seg> אחרי כן וימת נחש מלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

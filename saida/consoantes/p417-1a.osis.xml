@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p417-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.6">
+<verse osisID="1Chr.6.30"><milestone type="line" n="1"/>חלקיה</verse>
+<verse osisID="1Chr.6.31">בן אמצי בן בני בן <milestone type="line" n="2"/>שמר</verse>
+<verse osisID="1Chr.6.32">בן מחלי בן מושי <milestone type="line" n="3"/>בן מררי בן לוי</verse>
+<verse osisID="1Chr.6.33"><milestone type="line" n="4"/>ואחיהם הלוים נתונים <milestone type="line" n="5"/>לכל עבודת משכן בית <milestone type="line" n="6"/>האלהים</verse>
+<verse osisID="1Chr.6.34">ואהרן ובניו <milestone type="line" n="7"/>מקטירים על מזבח <milestone type="line" n="8"/><seg type="x-duvidosa">העולה</seg> ועל מזבח הקטרת <milestone type="line" n="9"/>לכל מלאכת קדש <milestone type="line" n="10"/>הקדשים ולכפר על <milestone type="line" n="11"/>ישראל ככל אשר צוה <milestone type="line" n="12"/>משה עבד האלהים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

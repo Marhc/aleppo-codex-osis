@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p427-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.15">
+<verse osisID="1Chr.15.16"><milestone type="line" n="17"/>ויאמר דויד לשרי הלוים <milestone type="line" n="18"/>להעמיד את אחיהם <milestone type="line" n="19"/>המשררים בכלי שיר נבלים <milestone type="line" n="20"/>וכנרות ומצלתים משמיעים <milestone type="line" n="21"/>להרים בקול לשמחה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p425-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.12">
+<verse osisID="1Chr.12.39"><milestone type="line" n="1"/><seg type="x-duvidosa">כָּל־</seg>אֵ֜־לֶּה אַנְשֵׁ֣י מִלְחָמָה֮ עֹדְרֵ֣י <milestone type="line" n="2"/>מַעֲרָכָה֒ בְּלֵבָ֤ב שָׁלֵם֙ בָּ֣אוּ <milestone type="line" n="3"/>חֶבְר֔וֹנָה לְהַמְלִ֥יךְ אֶת־דָּוִ֖יד <milestone type="line" n="4"/>עַל־כָּל־יִשְׂרָאֵ֑ל וְ֠גַם כָּל־<milestone type="line" n="5"/>שֵׁרִ֧ית יִשְׂרָאֵ֛ל לֵ֥ב אֶחָ֖ד <milestone type="line" n="6"/>לְהַמְלִ֥יךְ אֶת־דָּוִֽיד</verse>
+<verse osisID="1Chr.12.40"><seg type="x-duvidosa">וַיִּהְיוּ־</seg><milestone type="line" n="7"/>שָׁ֤ם עִם־דָּוִיד֙ יָמִ֣ים שְׁלוֹשָׁ֔ה <milestone type="line" n="8"/>אֹכְלִ֖ים וְשׁוֹתִ֑ים כִּי־הֵכִ֥ינוּ <milestone type="line" n="9"/>לָהֶ֖ם אֲחֵיהֶֽם</verse>
+<verse osisID="1Chr.12.41">וְגַ֣ם הַקְּרֽוֹבִים־<milestone type="line" n="10"/>אֲ֠לֵיהֶם עַד־<seg type="x-duvidosa">יִשָׂשכָ֨ר</seg> וּזְבֻל֜וּן <milestone type="line" n="11"/>וְנַפְתָּלִ֗י מְבִיאִ֣ים לֶ֡חֶם <milestone type="line" n="12"/>בַּחֲמוֹרִ֣ים וּבַגְּמַלִּ֣ים וּבַפְּרָדִ֣ים׀ <milestone type="line" n="13"/><seg type="x-duvidosa">וּֽבַבָּקָ֡ר</seg> מַאֲכָ֡ל קֶ֠מַח דְּבֵלִ֨ים <milestone type="line" n="14"/>וְצִמּוּקִ֧ים <seg type="x-duvidosa">וְיַיִן־</seg>וְשֶׁ֛מֶן וּבָקָ֥ר <milestone type="line" n="15"/>וְצֹ֖אן לָרֹ֑ב כִּ֥י שִׂמְחָ֖ה בְּיִשְׂרָאֵֽל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

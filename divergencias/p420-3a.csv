@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+fec5894a34,variante?,acentos,1,[יָ֥]שְׁב֔וּ,יָ֥,יָ֥,יָ,,certeza
+50261ce7c9,variante?,acentos,1,בְּ[נֵ֖]י,נֵ֖,נֵ֖,נֵ֣,,certeza
+e2903d998f,leitura,consoantes,2,בִנְ[יָ]מִ֑ן,יָ,רָ,יָ,,certeza
+238d24c507,leitura,acentos,4,[פֶ֣]רֶץ,פֶ֣,פֶ֖,פֶ֖,,certeza
+73436ced6c,conferir,,6,[עֲ]שָׂיָ֥ה,עֲ,עֲ,עֲ,,certeza
+6c3ac68431,leitura,acentos,6,עֲשָׂ[יָ֥]ה,יָ֥,יָ֛,יָ֥,,certeza
+db607e6f00,conferir,,7,וַ[אֲ]חֵיהֶ֖ם,אֲ,אֲ,אֲ,,certeza
+f84b102a2c,leitura,acentos,12,וּמְשֻׁלָּ[ם֨],ם֨,ם,ם֙,,certeza
+f6d7911592,leitura,consoantes,12,שְׁפַטְ[יָ֔]ה,יָ֔,וָ֔,יָ֔,,certeza
+47b5fc9dc8,leitura,acentos,13,[וַ֥]אֲחֵיהֶם֨,וַ֥,וַ,וַ,,certeza
+f2edbe9dca,conferir,,13,וַ֥[אֲ]חֵיהֶם֨,אֲ,אֲ,אֲ,,certeza
+2ae05ff814,leitura,vogais,13,וַ֥אֲחֵי[הֶ]ם֨,הֶ,הְ,הֶ,,certeza
+ddd1d244ef,conferir,,15,וַ[חֲ]מִשִּׁ֣ים,חֲ,חֲ,חֲ,,certeza
+5e51776ae2,conferir,,16,[אֲ]נָשִׁ֔ים,אֲ,אֲ,אֲ,,certeza
+1ee2ab0057,conferir,,17,[אֲ]בֹתֵיהֶ֥ם,אֲ,אֲ,אֲ,,certeza
+8325ff3869,conferir,,17,הַ֥כֹּ[הֲ]נִ֑ים,הֲ,הֲ,הֲ,,certeza
+53900aa5b3,variante?,acentos,18,יְ[דַ]עְיָ֥ה,דַ,דַ,דַֽ,,certeza
+a3a5165ab1,leitura,vogais,18,יְדַ[עְ]יָ֥ה,עְ,עֲ,עְ,,certeza
+ee86df3a20,leitura,acentos,18,[וִ]יהוֹיָרִ֖יב,וִ,וִ֥,וִ,,certeza
+23777c15fb,leitura,consoantes,18,וְיָכִ֥ין[],,וְעַז,,,certeza
+752c758239,conferir,,19,וַ[עֲ]זַרְיָ֨ה,עֲ,עֲ,עֲ,,certeza
+21d263712f,conferir,,21,[אֲ]חִיט֔וּב,אֲ,אֲ,אֲ,,certeza
+101a616345,conferir,,21,הָ[אֱ]לֹהִ֥ים,אֱ,אֱ,אֱ,,certeza
+3c13b48707,conferir,,22,וַ[עֲ]דָיָה֨,עֲ,עֲ,עֲ,,certeza
+4e0a9cec9a,leitura,vogais,23,מַלְכִּ[יָּ֑]ה,יָּ֑,יּ֑,יָּ֑,,certeza
+7c55df4eff,conferir,,23,וּמַ[עְ]שַׂ֨י,עְ,עְ,עְ,,certeza
+0a5d277031,conferir,,24,[עֲ]דִיאֵ֧ל,עֲ,עֲ,עֲ,,certeza
+c7fe892c29,conferir,,24,יַ[חְ]זֶ֛רָה,חְ,חְ,חְ,,certeza
+64b26cf253,leitura,vogais acentos,24,יַחְ[זֶ֛]רָה,זֶ֛,זֶ֥,זֵ֛,,certeza
+8ed6b5c314,leitura,vogais acentos,25,מְשִׁ[לֵּ]מִ֖ית,לֵּ,לִּ֨,לֵּ,,certeza
+112eacf6b4,leitura,vogais,26,[וַ]אֲחֵיהֶ֗ם,וַ,וְ,וַ,,certeza
+9d70cc32c5,conferir,,26,וַ[אֲ]חֵיהֶ֗ם,אֲ,אֲ,אֲ,,certeza
+c4f9d2b7a8,conferir,,27,[אֲ]בוֹתָ֔ם,אֲ,אֲ,אֲ,,certeza
+40791e7f02,leitura,consoantes,27,וּשְׁבַ֥[ע],ע,ץ,ע,,certeza
+029b6b01a4,variante?,vogais,28,[גִ]בּ֣וֹרֵי,גִ,גִ,גִּ,,certeza
+6d23305b6a,qere esperado,qere,4,בָּנִ֔ימִן־,sem nota,sem nota,בני מן,,revisar

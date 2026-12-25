@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p416-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.5">
+<verse osisID="1Chr.5.29"><milestone type="line" n="1"/><seg type="x-duvidosa">אַהֲרֹן</seg> נָדָב וַאֲבִיהוּא אֶלְעָזָר <milestone type="line" n="2"/>וְאִיתָמָר</verse>
+<verse osisID="1Chr.5.30">אֶלְעָזָר הוֹלִיד אֶת <milestone type="line" n="3"/>פִּינְחָס פִּינְחָס הֹלִיד אֶת <milestone type="line" n="4"/>אֲבִישׁוּעַ</verse>
+<verse osisID="1Chr.5.31">וַאֲבִישׁוּעַ הוֹלִיד <milestone type="line" n="5"/>אֶת בֻּקִּי וּבֻקִּי הוֹלִיד אֶת <milestone type="line" n="6"/>עֻזִּי</verse>
+<verse osisID="1Chr.5.32">וְעֻזִּי הוֹלִיד אֶת <seg type="x-duvidosa">זְרַחְיָה</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">וּזְרַחְיָה</seg> הוֹלִיד אֶת מְרָיוֹת</verse>
+<verse osisID="1Chr.5.33"><milestone type="line" n="8"/>מְרָיוֹת הוֹלִיד אֶת אֲמַרְיָה <milestone type="line" n="9"/>וַאֲמַרְיָה הוֹלִיד אֶת <milestone type="line" n="10"/>אֲחִיטוּב</verse>
+<verse osisID="1Chr.5.34"><seg type="x-duvidosa">וַאֲחִיטוּב</seg> הוֹלִיד <milestone type="line" n="11"/>אֶת צָדוֹק וְצָדוֹק הוֹלִיד <milestone type="line" n="12"/>אֶת אֲחִימָעַץ</verse>
+<verse osisID="1Chr.5.35">וַאֲחִימַעַץ <milestone type="line" n="13"/>הוֹלִיד אֶת עֲזַרְיָה וַעֲזַרְיָה <milestone type="line" n="14"/>הוֹלִיד אֶת יוֹחָנָן</verse>
+<verse osisID="1Chr.5.36">וְיוֹחָנָן <milestone type="line" n="15"/>הוֹלִיד אֶת עֲזַרְיָה הוּא <milestone type="line" n="16"/>אֲשֶׁר כִּהֵן בַּבַּיִת אֲשֶׁר <milestone type="line" n="17"/>בָּנָה שְׁלֹמֹה בִּירוּשָׁלִָם</verse>
+<verse osisID="1Chr.5.37"><milestone type="line" n="18"/>וַיּוֹלֶד עֲזַרְיָה אֶת אֲמַרְיָה <milestone type="line" n="19"/>וַאֲמַרְיָה הוֹלִיד אֶת <milestone type="line" n="20"/>אֲחִיטוּב</verse>
+<verse osisID="1Chr.5.38"><seg type="x-duvidosa">וַאֲחִיטוּב</seg> הוֹלִיד <milestone type="line" n="21"/>אֶת צָדוֹק וְצָדוֹק הוֹלִיד <milestone type="line" n="22"/>אֶת שַׁלּוּם</verse>
+<verse osisID="1Chr.5.39">וְשַׁלּוּם הוֹלִיד <milestone type="line" n="23"/>אֶת חִלְקִיָּה וְחִלְקִיָּה <milestone type="line" n="24"/>הוֹלִיד אֶת עֲזַרְיָה</verse>
+<verse osisID="1Chr.5.40">וַעֲזַרְיָה <milestone type="line" n="25"/>הוֹלִיד אֶת שְׂרָיָה וּשְׂרָיָה <milestone type="line" n="26"/>הוֹלִיד אֶת יְהוֹצָדָק</verse>
+<verse osisID="1Chr.5.41"><milestone type="line" n="27"/>וִיהוֹצָדָק הָלַךְ בְּהַגְלוֹת <milestone type="line" n="28"/>יְהוָה אֶת יְהוּדָה <seg type="x-duvidosa">וִירוּשָׁלִָם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

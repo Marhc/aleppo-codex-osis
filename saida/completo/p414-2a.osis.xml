@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p414-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.4">
+<verse osisID="1Chr.4.26"><milestone type="line" n="1"/>חַמּוּאֵ֥ל <seg type="x-duvidosa">בְּנ֛וֹ</seg> <seg type="x-duvidosa">זַכּ֥וּר</seg> בְּנ֖וֹ שִׁמְעִ֥י <milestone type="line" n="2"/>בְנֽוֹ</verse>
+<verse osisID="1Chr.4.27">וּלְשִׁמְעִ֞י בָּנִ֨ים שִׁשָּׁ֤ה <milestone type="line" n="3"/>עָשָׂר֙ וּבָנ֣וֹת <seg type="x-duvidosa">שֵׁ֔שׁ</seg> וּלְאֶחָ֕יו <milestone type="line" n="4"/>אֵ֖ין בָּנִ֣ים רַבִּ֑ים וְכֹל֙ מִשְׁפַּחְתָּ֔ם <milestone type="line" n="5"/>לֹ֥א הִרְבּ֖וּ עַד־בְּנֵ֥י יְהוּדָֽה</verse>
+<verse osisID="1Chr.4.28"><milestone type="line" n="6"/>וַיֵּֽשְׁב֛וּ בִּבְאֵֽר־שֶׁ֥בַע <milestone type="line" n="7"/>וּמוֹלָדָ֖ה וַחֲצַ֥ר שׁוּעָֽל</verse>
+<verse osisID="1Chr.4.29"><milestone type="line" n="8"/>וּבְבִלְהָ֥ה וּבְעֶ֖צֶם וּבְתוֹלָֽד</verse>
+<verse osisID="1Chr.4.30"><milestone type="line" n="9"/>וּבִבְתוּאֵ֥ל וּבְחָרְמָ֖ה וּבְצִֽיקְלָֽג</verse>
+<verse osisID="1Chr.4.31"><milestone type="line" n="10"/>וּבְבֵ֤ית מַרְכָּבוֹת֙ וּבַחֲצַ֣ר סוּסִ֔ים <milestone type="line" n="11"/>וּבְבֵ֥ית בִּרְאִ֖י <seg type="x-duvidosa">וּֽבְשַׁעֲרָ֑יִם</seg> <milestone type="line" n="12"/>אֵ֥לֶּה עָרֵיהֶ֖ם עַד־מְלֹ֥ךְ <milestone type="line" n="13"/>דָּוִֽיד</verse>
+<verse osisID="1Chr.4.32">וְחַצְרֵיהֶם֙ עֵיטָ֣ם <milestone type="line" n="14"/>וָעַ֔יִן רִמּ֥וֹן וְתֹ֖כֶן וְעָשָׁ֑ן <milestone type="line" n="15"/>עָרִ֖ים חָמֵֽשׁ</verse>
+<verse osisID="1Chr.4.33">וְכָל־חַצְרֵיהֶ֗ם <milestone type="line" n="16"/>אֲשֶׁ֧ר סְבִיב֛וֹת הֶעָרִ֥ים <milestone type="line" n="17"/>הָאֵ֖לֶּה עַד־בָּ֑עַל זֹ֚את <milestone type="line" n="18"/><seg type="x-duvidosa">מוֹשְׁבֹתָ֔ם</seg> וְהִתְיַחְשָׂ֖ם לָהֶֽם</verse>
+<verse osisID="1Chr.4.34"><milestone type="line" n="19"/>וּמְשׁוֹבָ֣ב וְיַמְלֵ֔ךְ וְיוֹשָׁ֖ה בֶּן־<milestone type="line" n="20"/>אֲמַצְיָֽה</verse>
+<verse osisID="1Chr.4.35">וְיוֹאֵ֑ל וְיֵהוּא֙ <milestone type="line" n="21"/>בֶּן־י֣וֹשִׁבְיָ֔ה בֶּן־שְׂרָיָ֖ה בֶּן־<milestone type="line" n="22"/>עֲשִׂיאֵֽל</verse>
+<verse osisID="1Chr.4.36">וְאֶלְיוֹעֵינַ֡י <milestone type="line" n="23"/><seg type="x-duvidosa">וְיַעֲקֹ֡בָה</seg> וִ֠ישׁוֹחָיָה וַעֲשָׂיָ֧ה <milestone type="line" n="24"/>וַעֲדִיאֵ֛ל וִישִׂימִאֵ֖ל וּבְנָיָֽה</verse>
+<verse osisID="1Chr.4.37"><milestone type="line" n="25"/>וְזִיזָ֨א בֶן־שִׁפְעִ֧י בֶן־אַלּ֛וֹן <milestone type="line" n="26"/>בֶּן־יְדָיָ֥ה בֶן־שִׁמְרִ֖י בֶּן־<milestone type="line" n="27"/><seg type="x-duvidosa">שְׁמַֽעְיָֽה</seg></verse>
+<verse osisID="1Chr.4.38">אֵ֚לֶּה הַבָּאִ֣ים <milestone type="line" n="28"/>בְּשֵׁמ֔וֹת נְשִׂיאִ֖ים בְּמִשְׁפְּחוֹתָ֑ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
