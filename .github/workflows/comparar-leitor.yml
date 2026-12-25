@@ -5,11 +5,14 @@ on:
   workflow_dispatch:
     inputs:
       execucao:
-        description: número da execução de treinar-leitor que produziu o modelo
+        description: número da execução de treinar-leitor ou treinar-codice que produziu o modelo
         required: true
       nome:
         description: nome curto do modelo, por exemplo near-aleppo-actions
         required: true
+      artefato:
+        description: nome do artefato com o modelo
+        default: alepo-leitor
       colunas:
         description: colunas de colunas.csv, separadas por espaço
         required: true
@@ -30,7 +33,7 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: alepo-leitor
+          name: ${{ inputs.artefato }}
           path: modelo
           run-id: ${{ inputs.execucao }}
           github-token: ${{ github.token }}
@@ -42,8 +45,9 @@ jobs:
           export MODELO=$(find "$PWD/modelo" -name '*.safetensors'); sha256sum "$MODELO"
           mkdir -p "leitor/comparacao/$NOME"
           for c in $COLUNAS; do python leitor/ler.py "$c" trabalho "leitor/comparacao/$NOME/$c.txt" > /dev/null; done
+          rm -f "leitor/comparacao/$NOME/"*.lugares.json
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add leitor/comparacao
-          git diff --cached --quiet || (git commit -m "Leitura para comparar modelos: $NOME" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "Leitura para comparar modelos: $NOME" && for v in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 9; done)

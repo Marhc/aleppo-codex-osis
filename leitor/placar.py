@@ -15,8 +15,9 @@ import treinar as R
 CAMADAS = ('letras', 'vogais', 'acentos')
 LEITURAS = {'leitor-v2': ('leituras', '{}', 'B.txt'), 'near-aleppo-actions': ('leitor', 'comparacao', 'near-aleppo-actions', '{}.txt'),
             'leitor-v2-capturas': ('leitor', 'comparacao', 'leitor-v2-capturas', '{}.txt'), 'near-aleppo-colab': ('leitor', 'comparacao', 'near-aleppo-colab', '{}.txt'),
-            'leitura A': ('leituras', '{}', 'A.txt')}
-PARES = (('leitor-v2', 'near-aleppo-actions'), ('leitor-v2-capturas', 'near-aleppo-colab'))
+            'leitura A': ('leituras', '{}', 'A.txt'), **{n: ('leitor', 'comparacao', n, '{}.txt') for n in sorted(os.listdir(os.path.join(AQUI, 'comparacao'))) if n.startswith('codice-')}}
+PARES = (('leitor-v2', 'near-aleppo-actions'), ('leitor-v2-capturas', 'near-aleppo-colab'),
+         *(('near-aleppo-actions', n) for n in LEITURAS if n.startswith('codice-')))
 
 
 def linhas(caminho):
