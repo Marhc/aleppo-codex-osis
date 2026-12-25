@@ -66,6 +66,18 @@ Limites próprios: a divisão de palavras, o maqqef e o paseq vêm do controle, 
 
 **Quando o leitor B e o controle concordam contra o leitor A**, o acordo vale pouco, porque o B aprendeu com o texto do controle. Esses pontos vão para revisão, com uma exceção: se a leitura A troca letras, sem mudar o número delas, e forma uma palavra que não existe em nenhum lugar do controle, o erro é provavelmente dela. Esse tipo de ponto também precisa provar que é seguro, como os outros. Letras a mais ou a menos (escrita plena ou defectiva) e diferenças só de sinais ficam sempre com a pessoa: é aí que Alepo tem hábitos próprios. A lista de palavras está em `textos/formas-leningrado.txt`.
 
+## O arranjo `sozinho`: sem revisor
+
+Lê o códice inteiro sem esperar por ninguém. O texto sai no nível `automatico`, abaixo de todos os que uma pessoa viu, e o arquivo diz isso.
+
+1. **Leitores.** A é um dos dois modelos treinados no códice, sempre o que não viu aquele livro; B é o `leitor-v2`. Para cada ponto, `leitor/pesar.py` mede quanto cada um aceita cada opção.
+2. **Certeza.** As notas dos dois leitores e o controle viram um número de 0 a 1. Os pesos não foram escolhidos à mão: `leitor/calibrar.py` os ajusta em Sofonias, que uma pessoa decidiu, e mede o acerto em colunas que não entraram no ajuste.
+3. **Examinadores.** Os pontos menos certos vão para IAs gerais, conforme os cortes em `arranjos/sozinho.json`. Elas não veem a opinião dos leitores nem sabem qual opção é a do controle; escolhem e dizem a própria certeza, de 0 a 100. A escolha entra na conta com o peso que mostrou em Sofonias. Um examinador ainda não medido ali não conta.
+4. **Texto.** Vale a opção de maior certeza. Abaixo de 0,9, a palavra sai marcada como incerta.
+5. **Revisão, quando houver.** `revisao/prioridades.csv` lista esses pontos: primeiro os de menor apoio dos examinadores, depois os de menor certeza dos leitores.
+
+**O que ele faz mal.** Nos lugares em que Alepo difere de Leningrado, acerta bem menos do que no resto: em Sofonias, os leitores sozinhos recuperaram 26 de 70 dessas leituras, contando os dois modelos. Quando erra, tende à forma do controle. A certeza foi calibrada num livro só. Livros poéticos ficam de fora, e da margem nada se lê.
+
 ## Triagem: cada arranjo prova a sua
 
 Rever todos os pontos é seguro e caro. A triagem permite rever só uma parte, mas **nenhum leitor é tido como confiável de antemão**.
