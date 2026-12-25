@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.8">
-<verse osisID="Josh.8.1"><milestone type="line" n="27"/>ויאמר יהוה אל <seg type="x-duvidosa">יהושע</seg> אל</verse>
+<verse osisID="Josh.8.1"><milestone type="line" n="27"/>ויאמר יהוה אל יהושע אל</verse>
 </chapter>
 </div>
 </osisText>

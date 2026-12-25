@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.10">
-<verse osisID="Josh.10.33"><milestone type="line" n="22"/>אָ֣ז עָלָ֗ה הֹרָם֙ מֶ֣לֶךְ גֶּ֔זֶר לַעְזֹ֖ר <milestone type="line" n="23"/>אֶת־לָכִ֑ישׁ וַיַּכֵּ֤הוּ <seg type="x-duvidosa">יְהוֹשֻׁעַ֙</seg> <milestone type="line" n="24"/>וְאֶת־עַמּ֔וֹ עַד־בִּלְתִּ֥י הִשְׁאִֽיר־<milestone type="line" n="25"/>ל֖וֹ שָׂרִֽיד</verse>
-<verse osisID="Josh.10.34">וַיַּעֲבֹ֣ר יְ֠הוֹשֻׁעַ <milestone type="line" n="26"/><seg type="x-duvidosa">וְכָל־</seg>יִשְׂרָאֵ֥ל עִמּ֛וֹ מִלָּכִ֖ישׁ <milestone type="line" n="27"/>עֶגְלֹ֑נָה וַיַּחֲנ֣וּ עָלֶ֔יהָ <seg type="x-duvidosa">וַיִּֽלָּחֲמ֖וּ</seg></verse>
+<verse osisID="Josh.10.33"><milestone type="line" n="22"/>אָ֣ז עָלָ֗ה הֹרָם֙ מֶ֣לֶךְ גֶּ֔זֶר לַעְזֹ֖ר <milestone type="line" n="23"/>אֶת־לָכִ֑ישׁ וַיַּכֵּ֤הוּ יְהוֹשֻׁעַ֙ <milestone type="line" n="24"/>וְאֶת־עַמּ֔וֹ עַד־בִּלְתִּ֥י הִשְׁאִֽיר־<milestone type="line" n="25"/>ל֖וֹ שָׂרִֽיד</verse>
+<verse osisID="Josh.10.34">וַיַּעֲבֹ֣ר יְ֠הוֹשֻׁעַ <milestone type="line" n="26"/><seg type="x-duvidosa">וְכָ֥ל־</seg>יִשְׂרָאֵ֥ל עִמּ֛וֹ מִלָּכִ֖ישׁ <milestone type="line" n="27"/>עֶגְלֹ֑נָה וַיַּחֲנ֣וּ עָלֶ֔יהָ <seg type="x-duvidosa">וַיִּֽלָּחֲמ֖וּ</seg></verse>
 </chapter>
 </div>
 </osisText>

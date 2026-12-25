@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.8">
-<verse osisID="Josh.8.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וינסו</seg> דרך המדבר</verse>
+<verse osisID="Josh.8.15"><milestone type="line" n="1"/>וינסו דרך המדבר</verse>
 <verse osisID="Josh.8.16">ויזעקו כל <milestone type="line" n="2"/>העם אשר <seg type="x-ketiv">בעיר</seg><note type="variant" subType="x-incerta"><catchWord>בעיר</catchWord><rdg type="x-qere-sem-nota"/></note> לרדף <milestone type="line" n="3"/>אחריהם <seg type="x-duvidosa">וירדפו</seg> אחרי יהושע <milestone type="line" n="4"/>וינתקו מן העיר</verse>
 <verse osisID="Josh.8.17">ולא נשאר <milestone type="line" n="5"/>איש בעי ובית אל אשר לא <milestone type="line" n="6"/>יצאו אחרי ישראל ויעזבו <milestone type="line" n="7"/>את העיר פתוחה וירדפו <milestone type="line" n="8"/>אחרי ישראל</verse>
 <verse osisID="Josh.8.18"><milestone type="line" n="9"/>ויאמר יהוה אל יהושע <milestone type="line" n="10"/>נטה בכידון אשר בידך <milestone type="line" n="11"/>אל העי כי בידך אתננה <milestone type="line" n="12"/>ויט יהושע בכידון אשר <milestone type="line" n="13"/>בידו אל העיר</verse>

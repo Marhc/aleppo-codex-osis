@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.10">
-<verse osisID="Josh.10.1"><milestone type="line" n="19"/>ויהי כשמע אדני צדק מלך <milestone type="line" n="20"/>ירושלם כי לכד יהושע את <milestone type="line" n="21"/><seg type="x-duvidosa">העי</seg> ויחרימה כאשר עשה <milestone type="line" n="22"/>ליריחו <seg type="x-duvidosa">ולמלכה</seg> כן עשה <milestone type="line" n="23"/>לעי ולמלכה וכי השלימו <milestone type="line" n="24"/>ישבי גבעון את ישראל <milestone type="line" n="25"/><seg type="x-duvidosa">ויהיו</seg> בקרבם</verse>
+<verse osisID="Josh.10.1"><milestone type="line" n="19"/>ויהי כשמע אדני צדק מלך <milestone type="line" n="20"/>ירושלם כי לכד יהושע את <milestone type="line" n="21"/><seg type="x-duvidosa">העי</seg> ויחרימה כאשר עשה <milestone type="line" n="22"/>ליריחו ולמלכה כן עשה <milestone type="line" n="23"/>לעי ולמלכה וכי השלימו <milestone type="line" n="24"/>ישבי גבעון את ישראל <milestone type="line" n="25"/><seg type="x-duvidosa">ויהיו</seg> בקרבם</verse>
 <verse osisID="Josh.10.2">וייראו מאד <milestone type="line" n="26"/>כי עיר גדולה גבעון כאחת <milestone type="line" n="27"/>ערי הממלכה וכי היא</verse>
 </chapter>
 </div>

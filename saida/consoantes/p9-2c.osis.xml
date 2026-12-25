@@ -8,7 +8,7 @@
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
 <verse osisID="Deut.32.48"><milestone type="line" n="7"/>ם היום הזה לאמר</verse>
-<verse osisID="Deut.32.49">עלה אל <seg type="x-duvidosa">הרהעבריםה</seg> <seg type="x-duvidosa">ז</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">ההרנבואשרבארץמואבאשרעלפניירחווראה</seg> את ארץ כנען אשר אני <seg type="x-duvidosa">נו<milestone type="line" n="9"/>ו</seg> <seg type="x-duvidosa">האס</seg> <seg type="x-duvidosa">ףאל</seg> <seg type="x-duvidosa">לאחזה</seg></verse>
+<verse osisID="Deut.32.49">עלה אל הר <seg type="x-duvidosa">ז</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">ראה</seg> את ארץ כנען אשר אני <seg type="x-duvidosa">נו<milestone type="line" n="9"/>ו</seg> <seg type="x-duvidosa">האס</seg> <seg type="x-duvidosa">ףאל</seg> עמיךכאשרמת</verse>
 </chapter>
 </div>
 </osisText>

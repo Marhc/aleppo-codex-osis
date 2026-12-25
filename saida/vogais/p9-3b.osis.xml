@@ -8,8 +8,8 @@
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
 <verse osisID="Deut.32.44"><milestone type="line" n="19"/>הוּא וְהוֹשֵׁעַ בִּן נוּן</verse>
-<verse osisID="Deut.32.45">וַיְכַל <seg type="x-duvidosa">מֹשֶׁה<milestone type="line" n="20"/>לְדַבֵּראֶתכָּלהַדְּבָרִיםהָאֵלֶּהאֶלכָּליִשְׂרָאֵל</seg></verse>
-<verse osisID="Deut.32.46"><seg type="x-duvidosa">וַיֹּאמֶראֲלֵהֶ</seg> ם שִׂימוּ לְבַבְכֶם <seg type="x-duvidosa">לְכָל</seg> <seg type="x-duvidosa">הַדְּבָרִים<milestone type="line" n="21"/>אֲשֶׁראָנֹכִימֵעִידבָּכֶםהַיּוֹםאֲשֶׁרתְּצַוֻּםאֶתבְּנֵיכֶםלִשְׁמֹרלַעֲ</seg> שׂוֹת אֶת כָּל דִּבְרֵי הַתּוֹרָה <milestone type="line" n="22"/><seg type="x-duvidosa">הַזֹּאתַּ</seg></verse>
+<verse osisID="Deut.32.45">וַיְכַל מֹשֶׁה</verse>
+<verse osisID="Deut.32.46"><milestone type="line" n="20"/>ם שִׂימוּ לְבַבְכֶם <seg type="x-duvidosa">לְכָל</seg> הַדְּבָרִים <milestone type="line" n="21"/>שׂוֹת אֶת כָּל דִּבְרֵי הַתּוֹרָה <milestone type="line" n="22"/><seg type="x-duvidosa">התַּאֲרִיכוּיָמִיםעַלהָאֲדָמָה</seg></verse>
 </chapter>
 </div>
 </osisText>

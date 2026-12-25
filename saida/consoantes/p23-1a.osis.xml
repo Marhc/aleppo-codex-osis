@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.10">
-<verse osisID="Josh.10.15"><milestone type="line" n="1"/><seg type="x-duvidosa">ח</seg> <seg type="x-duvidosa">נההגלגלה</seg></verse>
+<verse osisID="Josh.10.15"><milestone type="line" n="1"/><seg type="x-duvidosa">ה</seg> <seg type="x-duvidosa">ילגלה</seg></verse>
 <verse osisID="Josh.10.16">וינסו חמשת המלכים <milestone type="line" n="2"/>האלה ויחבאו במערה <milestone type="line" n="3"/>במקדה</verse>
 <verse osisID="Josh.10.17">ויגד <seg type="x-duvidosa">ליהושע</seg> <milestone type="line" n="4"/>לאמר נמצאו חמשת <milestone type="line" n="5"/>המלכים נחבאים במערה <milestone type="line" n="6"/>במקדה</verse>
 <verse osisID="Josh.10.18">ויאמר יהושע <milestone type="line" n="7"/>גלו אבנים גדלות אל פי <milestone type="line" n="8"/>המערה והפקידו עליה <milestone type="line" n="9"/>אנשים לשמרם</verse>
