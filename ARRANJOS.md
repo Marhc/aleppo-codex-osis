@@ -76,7 +76,7 @@ Lê o códice inteiro sem esperar por ninguém. O texto sai no nível `automatic
 4. **Texto.** Vale a opção de maior certeza. Abaixo de 0,9, a palavra sai marcada como incerta.
 5. **Revisão, quando houver.** `revisao/prioridades.csv` lista esses pontos: primeiro os de menor apoio dos examinadores, depois os de menor certeza dos leitores.
 
-**O que ele faz mal.** Nos lugares em que Alepo difere de Leningrado, acerta bem menos do que no resto: em Sofonias, os leitores sozinhos recuperaram 26 de 70 dessas leituras, contando os dois modelos. Quando erra, tende à forma do controle. A certeza foi calibrada num livro só. Livros poéticos ficam de fora, e da margem nada se lê.
+**O que ele faz mal.** Nos lugares em que Alepo difere de Leningrado, acerta bem menos do que no resto: em Sofonias, os leitores sozinhos recuperaram 26 de 70 dessas leituras, contando os dois modelos. Quando erra, tende à forma do controle. A certeza foi calibrada num livro só. Livros poéticos ficam de fora, e da margem nada se lê. Os cânticos dentro da prosa (Dt 32, Jz 5, 2 Sm 22), escritos em duas partes por linha, saem com trechos fora de lugar: esses pontos ficam com certeza 0.
 
 ## Triagem: cada arranjo prova a sua
 

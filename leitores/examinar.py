@@ -98,7 +98,7 @@ def pontos(col, nome=None):
     div = A.triar(col, A.divergencias(col, dados))
     if A.arranjo(col).get('certeza'):                       # aqui quem separa é a certeza dos leitores; no texto de calibração, um corte só
         corte = .95 if col['coluna'].startswith('cal') else A.arranjo(col)['examinadores'].get(nome, .95)
-        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'] < corte and len(opcoes(d)) > 1]
+        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and 0 < d['certeza_leitores'] < corte and len(opcoes(d)) > 1]
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
 
