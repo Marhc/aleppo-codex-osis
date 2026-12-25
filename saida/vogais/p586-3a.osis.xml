@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p586-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ruth">
+<chapter osisID="Ruth.1">
+<verse osisID="Ruth.1.17"><milestone type="line" n="1"/>אֶקָּבֵר כֹּה יַעֲשֶׂה יְהוָה לִי <milestone type="line" n="2"/><seg type="x-duvidosa">וְכֹה</seg> <seg type="x-duvidosa">יסִיף</seg> כִּי הַמָּוֶת יַפְרִיד <milestone type="line" n="3"/><seg type="x-duvidosa">בֵּינִי</seg> <seg type="x-duvidosa">וּבֵינֵךְ</seg></verse>
+<verse osisID="Ruth.1.18">וַתֵּרֶא כִּי מִתְאַמֶּצֶת <milestone type="line" n="4"/>הִיא לָלֶכֶת אִתָּהּ וַתֶּחְדַּל <milestone type="line" n="5"/>לְדַבֵּר אֵלֶיהָ</verse>
+<verse osisID="Ruth.1.19">וַתֵּלַכְנָה שְׁתֵּיהֶם <milestone type="line" n="6"/>עַד <seg type="x-duvidosa">בֹּאָנָה</seg> בֵּית לָחֶם וַיְהִי <milestone type="line" n="7"/><seg type="x-duvidosa">כְּבאָנָה</seg> בֵּית לֶחֶם וַתֵּהֹם כָּל <milestone type="line" n="8"/>הָעִיר עֲלֵיהֶן וַתֹּאמַרְנָה <milestone type="line" n="9"/>הֲזֹאת נָעֳמִי</verse>
+<verse osisID="Ruth.1.20">וַתֹּאמֶר אֲלֵיהֶן <milestone type="line" n="10"/>אַל תִּקְרֶאנָה לִי נָעֳמִי <milestone type="line" n="11"/>קְרֶאןָ לִי מָרָא <seg type="x-duvidosa">כִּי</seg> הֵמַר שַׁדַּי <milestone type="line" n="12"/>לִי מְאֹד</verse>
+<verse osisID="Ruth.1.21">אֲנִי מְלֵאָה הָלַכְתִּי <milestone type="line" n="13"/>וְרֵיקָם הֱשִׁיבַנִי יְהוָה לָמָּה <milestone type="line" n="14"/>תִקְרֶאנָה לִי נָעֳמִי וַיהוָה <milestone type="line" n="15"/>עָנָה בִי וְשַׁדַּי <seg type="x-duvidosa">הֵרַע</seg> לִי</verse>
+<verse osisID="Ruth.1.22">וַתָּשָׁב <milestone type="line" n="16"/>נָעֳמִי וְרוּת הַמּוֹאֲבִיָּה כַלָּתָהּ <milestone type="line" n="17"/>עִמָּהּ הַשָּׁבָה <seg type="x-duvidosa">מִשְּׂדֵי</seg> מוֹאָב <milestone type="line" n="18"/>וְהֵמָּה בָּאוּ בֵּית לֶחֶם בִּתְחִלַּת <milestone type="line" n="19"/>קְצִיר שְׂעֹרִים</verse>
+</chapter>
+<chapter osisID="Ruth.2">
+<verse osisID="Ruth.2.1">וּלְנָעֳמִי <milestone type="line" n="20"/><seg type="x-ketiv"><seg type="x-duvidosa">מידַע</seg></seg><note type="variant" subType="x-incerta"><catchWord>מידע</catchWord><rdg type="x-qere-sem-nota"/></note> לְאִישָׁהּ אִישׁ גִּבּוֹר <milestone type="line" n="21"/>חַיִל מִמִּשְׁפַּחַת אֱלִימֶלֶךְ <milestone type="line" n="22"/>וּשְׁמוֹ בֹּעַז</verse>
+<verse osisID="Ruth.2.2">וַתֹּאמֶר רוּת <milestone type="line" n="23"/>הַמּוֹאֲבִיָּה אֶל <seg type="x-duvidosa">נָעֳמִי</seg> <seg type="x-duvidosa">אֵלְכָה</seg> <milestone type="line" n="24"/>נָּא הַשָּׂדֶה <seg type="x-duvidosa">וַאֲלַקָּטָּה</seg> <seg type="x-duvidosa">בַשִׁבֳּלִים</seg> <milestone type="line" n="25"/>אַחַר אֲשֶׁר אֶמְצָא חֵן <seg type="x-duvidosa">בְּעֵינָיו</seg> <milestone type="line" n="26"/>וַתֹּאמֶר לָהּ לְכִי בִתִּי</verse>
+<verse osisID="Ruth.2.3">וַתֵּלֶךְ <milestone type="line" n="27"/>וַתָּבוֹא וַתְּלַקֵּט בַּשָּׂדֶה <milestone type="line" n="28"/>אַחֲרֵי הַקֹּצְרִים וַיִּקֶר מִקְרֶהָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

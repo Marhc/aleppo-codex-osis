@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+88db4f8ee9,conferir,,2,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+9512775c6e,variante?,acentos,3,[אֶ]עֱשֶׂה־,אֶ,אֶ,אֶֽ,,certeza
+34c5f14c18,conferir,,3,אֶ[עֱ]שֶׂה־,עֱ,עֱ,עֱ,,certeza
+bd59a308b9,variante?,acentos,4,יוֹ[דֵ]עַ֨,דֵ,דֵ,דֵ֨,,certeza
+777809032f,leitura,vogais,6,[אִ]ם,אִ,א,א,,certeza
+1ecb387eb0,leitura,consoantes,6,אָנֹ֑[כִ]י,כִ,בִ,כִ,,certeza
+7555089fb7,leitura,consoantes,7,קָר֥וֹב[],,רר,,,certeza
+32c766a485,variante?,vogais,9,יִגְאָ[לֹּ֥]ךְ,לֹּ֥,לֹּ֥,לֵ֥,,certeza
+72e7fe134d,conferir,,10,יַ[חְ]פֹּ֤ץ,חְ,חְ,חְ,,certeza
+f32faa3fb2,variante?,acentos,10,יַחְ[פֹּ֤]ץ,פֹּ֤,פֹּ֤,פֹּ֧,,certeza
+1f40ec095b,variante?,acentos,11,לְ[גָ]אֳלֵ֛ךְ,גָ,גָ,גָֽ,,certeza
+0b33103e0d,leitura,vogais,11,לְגָ[אֳ]לֵ֛ךְ,אֳ,א,אֳ,,certeza
+29553c47fd,leitura,acentos,12,הַ[בֹּ֥]קֶר,בֹּ֥,בֹּ֖,בֹּֽ,,certeza
+4a919e1339,variante?,consoantes,13,מַרְגְּל[וֹ]תָו֨,וֹ,וֹ,,,certeza
+8f59bbaee5,variante?,vogais,13,מַרְגְּלוֹתָ[ו֨],ו֨,ו֨,וֹ֙,,certeza
+d6cedd7dd0,leitura,consoantes,13,הַ[]בֹּ֔קֶר,,נ,,,certeza
+6266c108f2,leitura,acentos,13,הַ[בֹּ֔]קֶר,בֹּ֔,בֹּ֗,בֹּ֔,,certeza
+41272943e8,leitura,vogais,15,יִ[וָּ]דַ֔ע,וָּ,וָ,וָּ,,certeza
+c70d58f817,conferir,,17,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+a0ad086cfb,variante?,acentos,18,וְ[אֶ]חֳזִי־,אֶ,אֶ,אֶֽ,,certeza
+026dffd1eb,conferir,,18,וְאֶ[חֳ]זִי־,חֳ,חֳ,חֳ,,certeza
+fe59cfabbb,leitura,consoantes,18,וַתֹּ֣אחֶ[ז],ז,ן,ז,,certeza
+3feb5a2440,variante?,vogais,19,בָּ֑[ה],ה,ה,הּ,,certeza
+276e2ee95d,conferir,,21,[חֲ]מוֹתָ֔הּ,חֲ,חֲ,חֲ,,certeza
+91ce44fc90,conferir,,23,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+11451a1e30,variante?,acentos,23,[עָ]שָׂה־,עָ,עָ,עָֽ,,certeza
+abe8a3fb3e,leitura,acentos,26,תָּב֥וֹ[אִ]י,אִ,אִ֨,אִ,,certeza
+72b23fd405,conferir,,26,[חֲ]מוֹתֵ֖ךְ,חֲ,חֲ,חֲ,,certeza
+d577cd97e7,variante?,acentos,26,חֲמוֹ[תֵ֖]ךְ,תֵ֖,תֵ֖,תֵֽ,,certeza
+c12c6bf459,leitura,acentos,27,בִ[תִּ֗]י,תִּ֗,תִּ,תִּ֔,,certeza
+1622d64f70,conferir,,27,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+a5d73424ac,qere esperado,qere,6,אִם,sem nota,sem nota,não se lê,,revisar
+446d9ccaad,qere esperado,qere,13,מַרְגְּלוֹתָו֨,sem nota,sem nota,מרגלותיו,,revisar
+75e4dcf9ad,qere esperado,qere,14,בְּטֶ֛רֶום,sem nota,sem nota,בטרם,,revisar
+ed862a665d,qere esperado,qere,25,אָמַ֣ר [+],sem nota,sem nota,אלי,,revisar

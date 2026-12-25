@@ -1,0 +1,8 @@
+# Códice de Alepo: Num / Aleppo Codex: Num
+# Situação: automatico / Status: automatic
+# [?] depois da palavra: leitura incerta / uncertain reading
+# […]: folha perdida / lost leaf; ou trecho não achado / or passage not found
+# Nenhuma pessoa reviu este texto / No person has reviewed this text
+
+Num 15:31	[…] וא[?] עֲוֺנָ֥הבָֽהּ[?]
+Num 15:32	וַיִּהְי֥וּ[?] […]

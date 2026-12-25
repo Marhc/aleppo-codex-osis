@@ -848,7 +848,10 @@
 <verse osisID="2Chr.36.16"><milestone type="line" n="12"/><seg type="x-duvidosa">וַיִּהְיוּ</seg> מַלְעִבִים בְּמַלְאֲכֵי <milestone type="line" n="13"/>הָאֱלֹהִים וּבוֹזִים דְּבָרָיו <milestone type="line" n="14"/>וּמִתַּעְתְּעִים בִּנְבִאָיו עַד <milestone type="line" n="15"/>עֲלוֹת חֲמַת יְהוָה בְּעַמּוֹ עַד <milestone type="line" n="16"/>לְאֵין מַרְפֵּא</verse>
 <verse osisID="2Chr.36.17">וַיַּעַל עֲלֵיהֶם <milestone type="line" n="17"/>אֶת מֶלֶךְ <seg type="x-ketiv">כַּשְׂדִּיים</seg><note type="variant" subType="x-incerta"><catchWord>כשדיים</catchWord><rdg type="x-qere-sem-nota"/></note> וַיַּהֲרֹג <milestone type="line" n="18"/>בַּחוּרֵיהֶם בַּחֶרֶב בְּבֵית <milestone type="line" n="19"/>מִקְדָּשָׁם וְלֹא חָמַל עַל <milestone type="line" n="20"/>בָּחוּר וּבְתוּלָה זָקֵן וְיָשֵׁשׁ <milestone type="line" n="21"/>הַכֹּל נָתַן בְּיָדוֹ</verse>
 <verse osisID="2Chr.36.18">וְכֹל <milestone type="line" n="22"/>כְּלֵי בֵּית הָאֱלֹהִים הַגְּדֹלִים <milestone type="line" n="23"/>וְהַקְּטַנִּים וְאֹצְרוֹת בֵּית יְהוָה <milestone type="line" n="24"/>וְאֹצְרוֹת הַמֶּלֶךְ וְשָׂרָיו הַכֹּל <milestone type="line" n="25"/>הֵבִיא בָבֶל</verse>
-<verse osisID="2Chr.36.19">וַיִּשְׂרְפוּ אֶת <milestone type="line" n="26"/>בֵּית הָאֱלֹהִים וַיְנַתְּצוּ אֵת <milestone type="line" n="27"/>חוֹמַת יְרוּשָׁלִָם וְכָל אַרְמְנוֹתֶיהָ <milestone type="line" n="28"/>שָׂרְפוּ בָאֵשׁ וְכָל כְּלֵי <seg type="x-duvidosa">מַחֲמַדֶּיהָ</seg> <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+<verse osisID="2Chr.36.19">וַיִּשְׂרְפוּ אֶת <milestone type="line" n="26"/>בֵּית הָאֱלֹהִים וַיְנַתְּצוּ אֵת <milestone type="line" n="27"/>חוֹמַת יְרוּשָׁלִָם וְכָל אַרְמְנוֹתֶיהָ <milestone type="line" n="28"/>שָׂרְפוּ בָאֵשׁ וְכָל כְּלֵי <seg type="x-duvidosa">מַחֲמַדֶּיהָ</seg></verse>
+</chapter>
+<chapter osisID="2Chr.26">
+<verse osisID="2Chr.26.10"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="column" n="593.1"/><milestone type="line" n="1"/>לָה <seg type="x-duvidosa">וּבַמִּישׁוֹראִכָּרִים</seg> <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
 </chapter>
 </div>
 </osisText>

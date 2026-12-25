@@ -848,7 +848,10 @@
 <verse osisID="2Chr.36.16"><milestone type="line" n="12"/><seg type="x-duvidosa">ויהיו</seg> מלעבים במלאכי <milestone type="line" n="13"/>האלהים ובוזים דבריו <milestone type="line" n="14"/>ומתעתעים בנבאיו עד <milestone type="line" n="15"/>עלות חמת יהוה בעמו עד <milestone type="line" n="16"/>לאין מרפא</verse>
 <verse osisID="2Chr.36.17">ויעל עליהם <milestone type="line" n="17"/>את מלך <seg type="x-ketiv">כשדיים</seg><note type="variant" subType="x-incerta"><catchWord>כשדיים</catchWord><rdg type="x-qere-sem-nota"/></note> ויהרג <milestone type="line" n="18"/>בחוריהם בחרב בבית <milestone type="line" n="19"/>מקדשם ולא חמל על <milestone type="line" n="20"/>בחור ובתולה זקן וישש <milestone type="line" n="21"/>הכל נתן בידו</verse>
 <verse osisID="2Chr.36.18">וכל <milestone type="line" n="22"/>כלי בית האלהים הגדלים <milestone type="line" n="23"/>והקטנים ואצרות בית יהוה <milestone type="line" n="24"/>ואצרות המלך ושריו הכל <milestone type="line" n="25"/>הביא בבל</verse>
-<verse osisID="2Chr.36.19">וישרפו את <milestone type="line" n="26"/>בית האלהים וינתצו את <milestone type="line" n="27"/>חומת ירושלם וכל ארמנותיה <milestone type="line" n="28"/>שרפו באש וכל כלי <seg type="x-duvidosa">מחמדיה</seg> <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+<verse osisID="2Chr.36.19">וישרפו את <milestone type="line" n="26"/>בית האלהים וינתצו את <milestone type="line" n="27"/>חומת ירושלם וכל ארמנותיה <milestone type="line" n="28"/>שרפו באש וכל כלי <seg type="x-duvidosa">מחמדיה</seg></verse>
+</chapter>
+<chapter osisID="2Chr.26">
+<verse osisID="2Chr.26.10"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="column" n="593.1"/><milestone type="line" n="1"/>לה <seg type="x-duvidosa">ובמישוראכרים</seg> <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
 </chapter>
 </div>
 </osisText>

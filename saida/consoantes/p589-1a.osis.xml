@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p589-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ruth">
+<chapter osisID="Ruth.4">
+<verse osisID="Ruth.4.7"><milestone type="line" n="1"/>ועל התמורה לקים כל דבר <milestone type="line" n="2"/>שלף איש נעלו ונתן לרעהו <milestone type="line" n="3"/>וזאת התעודה בישראל</verse>
+<verse osisID="Ruth.4.8"><milestone type="line" n="4"/>ויאמר הגאל לבעז קנה <milestone type="line" n="5"/>לך וישלף נעלו</verse>
+<verse osisID="Ruth.4.9">ויאמר <milestone type="line" n="6"/>בעז לזקנים וכל העם <milestone type="line" n="7"/>עדים אתם היום כי קניתי <milestone type="line" n="8"/>את כל אשר לאלימלך <milestone type="line" n="9"/>ואת כל אשר לכליון <milestone type="line" n="10"/>ומחלון מיד נעמי</verse>
+<verse osisID="Ruth.4.10">וגם את <milestone type="line" n="11"/>רות המאביה אשת מחלון <milestone type="line" n="12"/>קניתי לי לאשה להקים <milestone type="line" n="13"/>שם המת על נחלתו <seg type="x-duvidosa">ולא</seg> <milestone type="line" n="14"/>יכרת שם המת מעם אחיו <milestone type="line" n="15"/>ומשער מקומו עדים <milestone type="line" n="16"/>אתם היום</verse>
+<verse osisID="Ruth.4.11">ויאמרו כל <milestone type="line" n="17"/>העם אשר בשער והזקנים <milestone type="line" n="18"/>עדים יתן יהוה את האשה <milestone type="line" n="19"/>הבאה אל ביתך כרחל <milestone type="line" n="20"/>וכלאה אשר בנו שתיהם <milestone type="line" n="21"/>את בית ישראל ועשה <milestone type="line" n="22"/>חיל באפרתה וקרא שם <milestone type="line" n="23"/>בבית לחם</verse>
+<verse osisID="Ruth.4.12">ויהי ביתך כבית <milestone type="line" n="24"/>פרץ אשר ילדה תמר ליהודה <milestone type="line" n="25"/>מן הזרע אשר יתן יהוה לך <milestone type="line" n="26"/>מן הנערה הזאת</verse>
+<verse osisID="Ruth.4.13">ויקח בעז <milestone type="line" n="27"/>את רות ותהי לו לאשה ויבא <milestone type="line" n="28"/>אליה ויתן יהוה לה הריון</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

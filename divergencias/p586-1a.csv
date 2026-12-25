@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+bca2442f75,leitura,acentos,1,וַיְ[הִ]י,הִ,הִ֗,הִ֗,,certeza
+aa5b4e1a72,variante?,consoantes,2,[כָּ]אָ֑רֶץ,כָּ,כָּ,בָּ,,certeza
+59bd03e2c3,leitura,acentos,3,מִ[בֵּ֧]ית,בֵּ֧,בֵּ֤,בֵּ֧,,certeza
+a8bfaf0c62,variante?,acentos,5,[אֱ]לִימֶ֡לֶךְ,אֱ,אֱ,אֱֽ,,certeza
+bc959823c1,variante?,vogais,6,נָ[עָ]מִ֜י,עָ,עָ,עֳ,,certeza
+10bac5f634,conferir,,7,מַ[חְ]ל֤וֹן,חְ,חְ,חְ,,certeza
+1dbdda3a7a,leitura,acentos,8,מִ[בֵּ֥]ית,בֵּ֥,בֵּ֖,בֵּ֥,,certeza
+92250e7653,leitura,acentos,9,שְׂ[דֵ֥]י־,דֵ֥,דֵ֖,דֵ,,certeza
+edce293db6,conferir,,9,וַיִּ֥[הְ]יוּ־,הְ,הְ,הְ,,certeza
+a2b1c8593d,conferir,,10,[אֱ]לִימֶ֖לֶךְ,אֱ,אֱ,אֱ,,certeza
+07ff767653,variante?,vogais,10,נָ[עָ]מִ֑י,עָ,עָ,עֳ,,certeza
+46a0a52239,leitura,vogais,11,בָנֶ֥י[הָ],הָ,ה,הָ,,certeza
+03cefed221,conferir,,12,מֹ֥[אֲ]בִיּ֜וֹת,אֲ,אֲ,אֲ,,certeza
+225f22b5b6,leitura,acentos,12,מֹ֥אֲבִ[יּ֜]וֹת,יּ֜,יּ,יּ֔,,certeza
+2a20379277,leitura,acentos,13,[הָ]אַחַת֨,הָ,הָ֥,הָֽ,,certeza
+1c2a0aad62,leitura,vogais acentos,15,וַיָּ[מֻ֥]תוּ,מֻ֥,מֻ֖,מ֥,,certeza
+efe532b06a,variante?,consoantes,15,וַיָּמֻ֥[]תוּ,,,וּ,,certeza
+7e361d2985,conferir,,16,מַ[חְ]ל֣וֹן,חְ,חְ,חְ,,certeza
+0d76ae35cb,leitura,acentos,16,וְכִלְ[י֑]וֹן,י֑,י,י֑,,certeza
+6eefff886d,leitura,consoantes,17,[יְ]לָדֶ֖יהָ,יְ,וְ,יְ,,certeza
+07e225e3e4,conferir,,23,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+004dc78dd1,variante?,acentos,23,[הָ֥]יְתָה־,הָ֥,הָ֥,הָ,,certeza
+cad6637f34,leitura,vogais,23,[שָׁ֔]מָּה,שָׁ֔,שָּׁ֔,שָׁ֔,,certeza
+d499148643,variante?,vogais,24,כַ[לּ]וֹתֶ֖יהָ,לּ,לּ,לֹּ,,certeza
+795b9a32a7,variante?,consoantes,24,כַלּ[וֹ]תֶ֖יהָ,וֹ,וֹ,,,certeza
+41c697eeab,leitura,acentos,26,וַ[תֹּ֤]אמֶר,תֹּ֤,תֹּ֗,תֹּ֤,,certeza
+aa14ea82b6,variante?,vogais,26,נָ[עָ]מִי֨,עָ,עָ,עֳ,,certeza
+bb9ddf635f,leitura,vogais,27,[שֹׁ֔]בְנָה,שֹׁ֔,שֹּׁ֔,שֹּׁ֔,,certeza
+f3f92aa54e,leitura,acentos,27,אִ[מָּ֑]הּעַ֤שֶׂה,מָּ֑,מָּ֖,מָּ֑,,certeza
+0fc4e37639,leitura,vogais,27,אִמָּ֑[הּ]עַ֤שֶׂה,הּ,ה,הּ,,certeza
+50f588fad5,leitura,consoantes,28,אִמָּ֑הּ[]עַ֤שֶׂה,,אַּוְ,יַ֣,,certeza
+cab6680f43,variante?,acentos,28,אִמָּ֑הּ[עַ֤]שֶׂה,עַ֤,עַ֤,עַ,,certeza
+7c7b750112,leitura,vogais,28,אִמָּ֑הּעַ֤[שֶׂ]ה,שֶׂ,שׂ,שׂ,,certeza
+53deb8e5ad,leitura,vogais,28,[יְ]הוָ֤ה,יְ,יִ,יְ,,certeza
+504ab23562,qere esperado,qere,27,אִמָּ֑הּעַ֤שֶׂה,sem nota,sem nota,יעש,,revisar
