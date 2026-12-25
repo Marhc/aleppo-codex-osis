@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p17-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.6">
+<verse osisID="Josh.6.15"><milestone type="line" n="1"/>רק ביום ההוא סבבו את <milestone type="line" n="2"/>העיר שבע פעמים</verse>
+<verse osisID="Josh.6.16"><seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="3"/>בפעם השביעית תקעו <milestone type="line" n="4"/>הכהנים בשופרות ויאמר <milestone type="line" n="5"/>יהושע אל העם הריעו <milestone type="line" n="6"/>כי נתן יהוה לכם את העיר</verse>
+<verse osisID="Josh.6.17"><milestone type="line" n="7"/>והיתה העיר חרם היא וכל <milestone type="line" n="8"/>אשר בה ליהוה רק רחב <milestone type="line" n="9"/>הזונה תחיה היא וכל אשר <milestone type="line" n="10"/>אתה בבית כי החבאתה <milestone type="line" n="11"/>את המלאכים אשר <milestone type="line" n="12"/>שלחנו</verse>
+<verse osisID="Josh.6.18">ורק אתם שמרו <milestone type="line" n="13"/>מן החרם פן תחרימו <milestone type="line" n="14"/>ולקחתם מן החרם ושמתם <milestone type="line" n="15"/>את מחנה ישראל לחרם <milestone type="line" n="16"/>ועכרתם אותו</verse>
+<verse osisID="Josh.6.19">וכל כסף <milestone type="line" n="17"/>וזהב וכלי נחשת וברזל קדש <milestone type="line" n="18"/>הוא ליהוה אוצר יהוה יבוא</verse>
+<verse osisID="Josh.6.20"><milestone type="line" n="19"/>וירע העם ויתקעו בשפרות <milestone type="line" n="20"/>ויהי כשמע העם את קול <milestone type="line" n="21"/>השופר ויריעו העם תרועה <milestone type="line" n="22"/>גדולה ותפל החומה <milestone type="line" n="23"/>תחתיה ויעל העם העירה <milestone type="line" n="24"/>איש נגדו <seg type="x-duvidosa">וילכדו</seg> את <milestone type="line" n="25"/>העיר</verse>
+<verse osisID="Josh.6.21">ויחרימו את כל <milestone type="line" n="26"/>אשר בעיר מאיש ועד <milestone type="line" n="27"/>אשה מנער ועד זקן ועד <milestone type="line" n="28"/>שור ושה וחמור לפי חרב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
