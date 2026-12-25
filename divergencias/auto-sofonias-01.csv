@@ -1,8 +1,8 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 ad8fe01d72,conferir,,1,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-af6038eba3,variante?,vogais,2,[בֶּ]ן־,בֶּ,בֶּ,בֶ,,revisar
+af6038eba3,variante?,vogais,2,[בֶּ]ן־,בֶּ,בֶּ,בֶ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 48f4370fb1,conferir,,3,[אֲ]מַרְיָ֖ה,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-edded00bbe,variante?,acentos,3,בִּי[מֵ֥]י,מֵ֥,מֵ֥,מֵ֛,,revisar
+edded00bbe,variante?,acentos,3,בִּי[מֵ֥]י,מֵ֥,מֵ֥,מֵ֛,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 14b3b679eb,leitura,consoantes,5,אָ[]סֹ֨ף,,ט,,"A e controle concordam, letras",revisar
 682bc76d16,conferir,,6,הָ[אֲ]דָמָ֖ה,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 9aced504a3,leitura,consoantes,8,[]הַשָּׁמַ֨יִם֨,,ך,,"A e controle concordam, letras",revisar
@@ -16,13 +16,13 @@ fad5ba843c,conferir,,19,הַמִּ֥שְׁתַּ[חֲ]וִים֨,חֲ,חֲ,חֲ,
 c4e8422b27,conferir,,21,מֵאַ[חֲ]רֵ֣י,חֲ,חֲ,חֲ,"conferência, sinais",revisar
 50dfb24054,conferir,,22,וַ[אֲ]שֶׁ֛ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 c9d5a0971a,leitura,acentos,22,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
-f003b9f5bb,leitura,vogais acentos,23,דְרָ[שָ]שֻׁ֥הוּ,שָ,שַׁ֥,שֻֽׁ,,revisar
-aee3cbbf98,leitura,consoantes,23,דְרָשָ[שֻׁ֥]הוּ,שֻׁ֥,,,,revisar
+f003b9f5bb,leitura,vogais acentos,23,דְרָ[שָ]שֻׁ֥הוּ,שָ,שַׁ֥,שֻֽׁ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+aee3cbbf98,leitura,consoantes,23,דְרָשָ[שֻׁ֥]הוּ,שֻׁ֥,,,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 4ca647b43b,leitura,consoantes,24,הַ֕[ס],ס,ם,ס,"A e controle concordam, letras",revisar
 f03b042dbc,conferir,,24,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 c74f6eb743,leitura,vogais,24,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,revisar
-865581a631,leitura,vogais,24,יְ[הַ]דִּ֑ה,הַ,ה,ה,,revisar
-3075e9abb2,leitura,consoantes,24,יְהַ[דִּ֑ה],דִּ֑ה,רֵ֑הד,וִ֑ה,,revisar
+865581a631,leitura,vogais,24,יְ[הַ]דִּ֑ה,הַ,ה,ה,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
+3075e9abb2,leitura,consoantes,24,יְהַ[דִּ֑ה],דִּ֑ה,רֵ֑הד,וִ֑ה,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 c805defe93,leitura,acentos,26,הִקְדִּ֥י[שׁ],שׁ,שׁ֨,שׁ,"A e controle concordam, sinais",revisar
 dc402a06ef,leitura,vogais,26,[קְ]רֻאָ֥יו,קְ,קְּ,קְ,"A e controle concordam, sinais",revisar
 4366d9de81,leitura,acentos,27,וְהָ[יָ֗]ה,יָ֗,יָ֔,יָ֗,"A e controle concordam, sinais",revisar
