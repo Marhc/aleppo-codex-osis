@@ -4,7 +4,7 @@
 # […]: folha perdida / lost leaf
 
 Mal 1:1	מַשָּׂ֥א דְבַר־יְהוָ֖ה אֶל־יִשְׂרָאֵ֑ל בְּיַ֖ד מַלְאָכִֽי
-Mal 1:2	אָהַ֤בְתִּי אֶתְכֶם֙ אָמַ֣ר יְהוָ֔ה וַאֲמַרְתֶּ֖ם בַּמָּ֣ה אֲהַבְתָּ֑נוּ הֲלוֹא־[?] אָ֨ח עֵשָׂ֤ו לְיַֽעֲקֹב֙ נְאֻם־יְהוָ֔ה וָאֹהַ֖ב אֶ֖ת־יַעֲקֹֽב
+Mal 1:2	אָהַ֤בְתִּי אֶתְכֶם֙ אָמַ֣ר יְהוָ֔ה וַאֲמַרְתֶּ֖ם בַּמָּ֣ה אֲהַבְתָּ֑נוּ הֲלוֹא־אָ֨ח עֵשָׂ֤ו לְיַֽעֲקֹב֙ נְאֻם־יְהוָ֔ה וָאֹהַ֖ב אֶ֖ת־יַעֲקֹֽב
 Mal 1:3	וְאֶת־עֵשָׂ֖ו שָׂנֵ֑אתִי וָאָשִׂ֤ים אֶת־הָרָיו֙ שְׁמָמָ֔ה וְאֶת־נַחֲלָת֖וֹ לְתַנּ֥וֹת מִדְבָּֽר
 Mal 1:4	כִּי־תֹאמַ֨ר אֱד֜וֹם רֻשַּׁ֗שְׁנוּ וְנָשׁוּב֙ וְנִבְנֶ֣ה חֳרָב֔וֹת כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת הֵ֥מָּה יִבְנ֖וּ וַאֲנִ֣י אֶהֱר֑וֹס וְקָרְא֤וּ לָהֶם֙ גְּב֣וּל רִשְׁעָ֔ה וְהָעָ֛ם אֲשֶׁר־זָעַ֥ם יְהוָ֖ה[?] עַד־עוֹלָֽם
 Mal 1:5	וְעֵינֵיכֶ֖ם תִּרְאֶ֑ינָה וְאַתֶּ֤ם תֹּֽאמְרוּ֙ יִגְדַּ֣ל יְהוָ֔ה מֵעַ֖ל לִגְב֥וּל יִשְׂרָאֵֽל
@@ -12,7 +12,7 @@ Mal 1:6	בֵּ֛ן יְכַבֵּ֥ד אָ֖ב וְעֶ֣בֶד אֲדֹנָ֑י
 Mal 1:7	מַגִּישִׁ֤ים עַֽל־מִזְבְּחִי֙ לֶ֣חֶם מְגֹאָ֔ל וַאֲמַרְתֶּ֖ם בַּמֶּ֣ה גֵאַלְנ֑וּךָ בֶּאֱמָרְכֶ֕ם שֻׁלְחַ֥ן יְהוָ֖ה נִבְזֶ֥ה הֽוּא
 Mal 1:8	וְכִי־תַגִּישׁ֨וּן עִוֵּ֤ר לִזְבֹּחַ֙ אֵ֣ין רָ֔ע וְכִּ֥י תַגִּ֛ישׁוּ פִּסֵּ֥חַ וְחֹלֶ֖ה אֵ֣ין רָ֑ע הַקְרִיבֵ֨הוּ נָ֜א לְפֶחָתֶ֗ךָ הֲיִרְצְךָ֙ א֚וֹ הֲיִשָּׂ֣א פָנֶ֔יךָ אָמַ֖ר יְהוָ֥ה צְבָאֽות[?]
 Mal 1:9	וְעַתָּ֛ה חַלּוּ־נָ֥א פְנֵי־אֵ֖ל וִֽיחָנֵּ֑נוּ מִיֶּדְכֶם֙ הָ֣יְתָה זֹּ֔את הֲיִשָּׂ֤א מִכֶּם֙ פָּנִ֔ים אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת
-Mal 1:10	מִי גַם־בָּכֶם֙ וְיִסְגֹּ֣ר דְּלָתַ֔יִם וְלֹא־תָאִ֥ירוּ מִזְבְּחִ֖י חִנָּ֑ם אֵֽין־לִ֨י חֵ֜פֶץ בָּבֶ֗ם[?] אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וּמִנְחָ֖ה לֹא־אֶרְצֶ֥ה מִיֶּדְכֶֽם
+Mal 1:10	מִי גַם־בָּכֶם֙ וְיִסְגֹּ֣ר דְּלָתַ֔יִם וְלֹא־תָאִ֥ירוּ מִזְבְּחִ֖י חִנָּ֑ם אֵֽין־לִ֨י חֵ֜פֶץ בָּכֶ֗ם[?] אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וּמִנְחָ֖ה לֹא־אֶרְצֶ֥ה מִיֶּדְכֶֽם
 Mal 1:11	כִּ֣י מִמִּזְרַח־שֶׁ֜מֶשׁ וְעַד־מְבוֹא֗וֹ גָּד֤וֹל שְׁמִי֙ בַּגּוֹיִ֔ם וּבְכָל־מָק֗וֹם מֻקְטָ֥ר מֻגָּ֛שׁ לִשְׁמִ֖י וּמִנְחָ֣ה טְהוֹרָ֑ה כִּֽי־גָד֤וֹל שְׁמִי֙ בַּגּוֹיִ֔ם אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת
 Mal 1:12	וְאַתֶּ֖ם מְחַלְּלִ֣ים אוֹת֑וֹ בֶּאֱמָרְכֶ֗ם שֻׁלְחַ֤ן אֲדֹנָי֙[?] מְגֹאָ֣ל ה֔וּא וְנִיב֖וֹ נִבְזֶ֥ה אָכְלֽוֹ
 Mal 1:13	וַאֲמַרְתֶּם֩ הִנֵּ֨ה מַתְּלָאָ֜ה וְהִפַּחְתֶּ֣ם אוֹת֗וֹ אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וַהֲבֵאתֶ֣ם גָּז֗וּל וְאֶת־הַפִּסֵּחַ֙[?] וְאֶת־הַ֣חוֹלֶ֔ה וַהֲבֵאתֶ֖ם אֶת־הַמִּנְחָ֑ה הַאֶרְצֶ֥ה אוֹתָ֛הּ מִיֶּדְכֶ֖ם אָמַ֥ר יְהוָֽה
@@ -35,7 +35,7 @@ Mal 2:15	וְלֹא־אֶחָ֣ד עָשָׂ֗ה וּשְׁאָ֥ר ר֨וּחַ
 Mal 2:16	כִּֽי־שָׂנֵ֣א שַׁלַּ֗ח אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל וְכִסָּ֤ה חָמָס֙ עַל־לְבוּשׁ֔וֹ אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת וְנִשְׁמַרְתֶּ֥ם בְּרוּחֲכֶ֖ם וְלֹ֥א תִבְגֹּֽדוּ
 Mal 2:17	הוֹגַעְתֶּ֤ם יְהוָה֙ בְּדִבְרֵיכֶ֔ם וַאֲמַרְתֶּ֖ם בַּמָּ֣ה הוֹגָ֑עְנוּ בֶּאֱמָרְכֶ֗ם כָּל־עֹ֨שֵׂה רָ֜ע ט֣וֹב׀ בְּעֵינֵ֣י יְהוָ֗ה וּבָהֶם֙ הוּא[?] חָפֵ֔ץ א֥וֹ אַיֵּ֖ה אֱלֹהֵ֥י הַמִּשְׁפָּֽט
 Mal 3:1	הִנְנִ֤י שֹׁלֵחַ֙ מַלְאָכִ֔י וּפִנָּה־דֶ֖רֶךְ לְפָנָ֑י וּפִתְאֹם֩ יָב֨וֹא אֶל־הֵיכָל֜וֹ הָאָד֣וֹן׀ אֲשֶׁר־אַתֶּ֣ם מְבַקְשִׁ֗ים וּמַלְאַ֨ךְ הַבְּרִ֜ית אֲשֶׁר־אַתֶּ֤ם חֲפֵצִים֙ הִנֵּה־בָ֔א אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת[?]
-Mal 3:2	וּמִ֤י מְכַלְכֵּל֙ אֶת־י֣וֹם בּוֹא֔וֹ וּמִ֥י הָעֹמֵ֖ד בְּהֵרָאוֹת֑וֹ כִי־[?] הוּא֙ כְּאֵ֣שׁ מְצָרֵ֔ף וּכְבֹרִ֖ית מְכַבְּסִֽים
+Mal 3:2	וּמִ֤י מְכַלְכֵּל֙ אֶת־י֣וֹם בּוֹא֔וֹ וּמִ֥י הָעֹמֵ֖ד בְּהֵרָאוֹת֑וֹ כִּי־[?] הוּא֙ כְּאֵ֣שׁ מְצָרֵ֔ף וּכְבֹרִ֖ית מְכַבְּסִֽים
 Mal 3:3	וְיָשַׁ֨ב מְצָרֵ֤ף וּמְטַהֵר֙ כֶּ֔סֶף וְטִהַ֤ר אֶת־בְּנֵֽי־לֵוִי֙ וְזִקַּ֣ק אֹתָ֔ם כַּזָּהָ֖ב וְכַכָּ֑סֶף וְהָיוּ֙ לַֽיהוָ֔ה מַגִּישֵׁ֥י מִנְחָ֖ה בִּצְדָקָֽה
 Mal 3:4	וְעָֽרְבָה֙ לַֽיהוָ֔ה מִנְחַ֥ת יְהוּדָ֖ה וִירוּשָׁלִָ֑ם כִּימֵ֣י עוֹלָ֔ם וּכְשָׁנִ֖ים קַדְמֹנִיֹּֽת
 Mal 3:5	וְקָרַבְתִּ֣י אֲלֵיכֶם֮ לַמִּשְׁפָּט֒ וְהָיִ֣יתִי׀ עֵ֣ד מְמַהֵ֗ר בַּֽמְכַשְּׁפִים֙ וּבַמְנָ֣אֲפִ֔ים וּבַנִּשְׁבָּעִ֖ים לַשָּׁ֑קֶר וּבְעֹשְׁקֵ֣י שְׂכַר־שָׂ֠כִיר אַלְמָנָ֨ה וְיָת֤וֹם וּמַטֵּי־גֵר֙ וְלֹ֣א יְרֵא֔וּנִי אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת
@@ -60,15 +60,14 @@ Mal 3:23	הִנֵּ֤ה אָנֹכִי֙ שֹׁלֵ֣חַ לָכֶ֔ם אֵ֖ת 
 Mal 3:24	וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵ֖רֶם
 
 # Notas / Notes
-# Mal 1:2 הֲלוֹא־: Pode haver um ḥireq sob o último alef; não se vê com clareza, e está omitido nesta transcrição. Leningrado: הֲלוֹא. / There may be a ḥireq under the final alef; it is not clearly visible and is omitted in this transcription. Leningrad: הֲלוֹא.
 # Mal 1:4 יְהוָ֖ה: As letras estão muito borradas; a terceira foi lida como vav. Leningrado: יְהוָ֖ה. / The letters are badly blurred; the third is read as vav. Leningrad: יְהוָ֖ה.
 # Mal 1:8 צְבָאֽות: O vav está gasto, e não é certo se traz um ponto; ponto omitido nesta transcrição. Leningrado: צְבָאֽוֹת. / The vav is worn and it is uncertain whether it has a dot; the dot is omitted in this transcription. Leningrad: צְבָאֽוֹת.
-# Mal 1:10 בָּבֶ֗ם: A segunda letra está gasta e pode ser um bet ou um kaf; transcrita como bet. Pelo sentido, esperava-se um kaf. Leningrado: בָּכֶ֗ם. / The second letter is worn and may be a bet or a kaf; transcribed as bet. The sense would call for a kaf. Leningrad: בָּכֶ֗ם.
-# Mal 1:12 אֲדֹנָי֙: A área está muito escura, e o ḥolam e o acento mal se veem. Leningrado: אֲדֹנָי֙. / The area is very dark, and the ḥolam and the accent are barely visible. Leningrad: אֲדֹנָי֙.
+# Mal 1:10 בָּכֶ֗ם: A segunda letra está gasta e pode ser um bet ou um kaf; transcrita como kaf, pelo sentido. Leningrado: בָּכֶ֗ם. / The second letter is worn and may be a bet or a kaf; transcribed as kaf, following the sense. Leningrad: בָּכֶ֗ם.
+# Mal 1:12 אֲדֹנָי֙: A área está muito escura, e o ḥolam mal se vê. Leningrado: אֲדֹנָי֙. / The area is very dark, and the ḥolam is barely visible. Leningrad: אֲדֹנָי֙.
 # Mal 1:13 הַפִּסֵּחַ֙: A área sobre o sâmekh está muito borrada. Pode haver ali um segundo acento, omitido nesta transcrição. Leningrado: הַפִּסֵּ֨חַ֙. / The area above the samekh is badly blurred. There may be a second accent there, omitted in this transcription. Leningrad: הַפִּסֵּ֨חַ֙.
 # Mal 2:5 וְהַ֨שָּׁל֔וֹם: A forma do acento sobre o he é incerta; transcrito como qadma. Leningrado: וְהַ֨שָּׁל֔וֹם. / The shape of the accent above the he is uncertain; transcribed as qadma. Leningrad: וְהַ֨שָּׁל֔וֹם.
 # Mal 2:7 כֹחֵן֙: A segunda letra tem a forma de um ḥet. Pelo sentido, esperava-se um he. Leningrado: כֹהֵן֙. / The second letter has the shape of a ḥet. The sense would call for a he. Leningrad: כֹהֵן֙.
 # Mal 2:17 הוּא: A área sob o he está muito apagada, e nenhum acento se vê com clareza. Leningrado: ה֣וּא. / The area under the he is badly faded, and no accent is clearly visible. Leningrad: ה֣וּא.
 # Mal 3:1 צְבָאֽוֹת: Uma mancha cobre o fim da palavra; a última letra foi lida como tav. Leningrado: צְבָאֽוֹת. / A stain covers the end of the word; the last letter is read as tav. Leningrad: צְבָאֽוֹת.
-# Mal 3:2 כִי־: Pode haver um daguesh no kaf, muito apagado; omitido nesta transcrição. Leningrado: כִּֽי. / There may be a badly faded dagesh in the kaf; it is omitted in this transcription. Leningrad: כִּֽי.
+# Mal 3:2 כִּי־: Pode haver um daguesh no kaf, muito apagado; incluído nesta transcrição. Leningrado: כִּֽי. / There may be a badly faded dagesh in the kaf; it is included in this transcription. Leningrad: כִּֽי.
 # Mal 3:4 קַדְמֹנִיֹּֽת: O ḥolam está sobre o yod, e a palavra não traz vav depois dele. Leningrado: קַדְמֹנִיּֽוֹת. / The ḥolam stands above the yod, and the word has no vav after it. Leningrad: קַדְמֹנִיּֽוֹת.
