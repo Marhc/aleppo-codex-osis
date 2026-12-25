@@ -20,7 +20,7 @@ The tool's commands, the review page and the detailed method ([METODO.md](METODO
 
 | Level | Meaning |
 |---|---|
-| `rascunho` (draft) | some item has no reviewer, the reviewers disagree, or the margin has not been read |
+| `rascunho` (draft) | some item has no reviewer, or the margin has not been read |
 | `triado` (triaged) | like `provisorio`, except that some items were accepted by a rule this arrangement has already proved |
 | `provisorio` (provisional) | at least one human reviewer decided every item |
 | `revisto` (reviewed) | two independent reviewers agree on every item, or a third person settled it |

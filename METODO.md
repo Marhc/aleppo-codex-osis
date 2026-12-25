@@ -23,12 +23,12 @@ O método é uma proposta deste projeto. Os critérios numéricos não são padr
 
 | Nível | Condição | Uso |
 |---|---|---|
-| `rascunho` | alguma divergência sem revisor, ou revisores em desacordo | trabalho interno |
+| `rascunho` | alguma divergência sem revisor, ou revisores em desacordo sem um primeiro revisor nem valor automático a que voltar | trabalho interno |
 | `triado` | um revisor humano em todas, menos nas que uma regra já provada aceitou ([triagem](ARRANJOS.md#triagem-cada-arranjo-prova-a-sua)) | leitura, com mais ressalva |
 | `provisorio` | um revisor humano em todas | leitura, com ressalva |
 | `revisto` | dois revisores independentes concordam, ou uma terceira pessoa desempatou | pesquisa, com a taxa de erro medida ao lado |
 
-O nível de uma coluna é o do seu pior ponto. Uma pessoa sozinha já produz texto utilizável, sem que ele pareça mais seguro do que é.
+O nível de uma coluna é o do seu pior ponto. Um segundo revisor pode elevar o nível, nunca baixá-lo: onde discorda, vale o primeiro, e o ponto fica em `revisao/discordancias.csv` até uma terceira pessoa desempatar. Uma pessoa sozinha já produz texto utilizável, sem que ele pareça mais seguro do que é.
 
 ## Etapas
 

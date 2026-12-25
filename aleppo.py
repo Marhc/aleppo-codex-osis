@@ -730,7 +730,8 @@ def evidencias():
             votos = dict(dec.get(d['id'], {}))
             if not cl or not votos:
                 continue
-            votos = [votos['desempate']] if 'desempate' in votos else list(votos.values())
+            um = 'desempate' if 'desempate' in votos else primeiro(votos)
+            votos = [votos[um]] if um else list(votos.values())
             r = lambda t: [] if t == '∅' else [(s['c'], forma(s['s']), s['duvida']) for s in ler_sinais(t)]
             e = out.setdefault((identidade(col), cl), [0, 0])
             e[0] += 1
@@ -865,18 +866,31 @@ def decisoes(nome):
     return out
 
 
+DISCORDA = 'o segundo revisor discorda; vale o primeiro até haver desempate.csv'
+
+
+def primeiro(votos):
+    """O revisor do projeto, se há um só: quem não veio pelas issues (gh-CONTA)."""
+    da_casa = [r for r in votos if not r.startswith('gh-') and r != 'desempate']
+    return da_casa[0] if len(da_casa) == 1 else None
+
+
 def votar(d, dec, ler, igual, velho, incerto):
-    """(nível, valor, pendência) de um item, conforme quantos revisores decidiram e se concordam."""
+    """(nível, valor, pendência) de um item, conforme quantos revisores decidiram e se concordam. Um segundo revisor pode elevar o nível,
+    nunca baixá-lo: se discorda, vale o primeiro, com o nível que já tinha, e o ponto vai para revisao/discordancias.csv."""
     votos = {r: ler(t, f'decisão de {r} em {d["id"]}') for r, t in dec.get(d['id'], {}).items()}
-    desempate = votos.pop('desempate', None)
-    v = list(votos.values())
+    desempate, um = votos.pop('desempate', None), primeiro(votos)
+    v = sorted(votos, key=lambda r: r != um)
+    v = [votos[r] for r in v]
     if desempate is not None and len(v) >= 2:
         return 4, desempate, None
     if len(v) >= 2 and all(igual(x, v[0]) for x in v):
         return 4, v[0], None
-    if len(v) >= 2:
+    if len(v) >= 2 and um:
+        return 3, v[0], DISCORDA
+    if len(v) >= 2 and d.get('triagem') != 'certeza':       # sem primeiro revisor nem valor automático, não há a que voltar
         return 0, incerto(velho), 'revisores discordam: falta desempate.csv'
-    if v:
+    if len(v) == 1:
         return 3, v[0], 'falta o segundo revisor'
     if d.get('triagem') == 'regra':
         return 2, ler(d['_valor'] or '∅', d['id']), None
@@ -928,10 +942,10 @@ def _resolver(col, ev=None):
     explica = {x['id']: (x['nota'], x['nota_en']) for x in ler_csv(P('notas.csv')) if x['coluna'] == col['coluna']}
     if set(explica) - {d['id'] for d in div}:
         raise SystemExit(f'notas.csv, {col["coluna"]}: nota sem ponto correspondente: {", ".join(sorted(set(explica) - {d["id"] for d in div}))}')
-    igual = lambda x, y: [(s['c'], s['s'], s['duvida']) for s in x] == [(s['c'], s['s'], s['duvida']) for s in y]
+    igual = lambda x, y: [(s['c'], forma(s['s'] - set(FINAIS))) for s in x] == [(s['c'], forma(s['s'] - set(FINAIS))) for s in y]      # a marca de incerto não é desacordo
     final, pos, nivel, pend = [], 0, 4 if div or divq else 0, []
     for d in divq:
-        n, q, falta = votar(d, dec, valor_qere, lambda x, y: x == y, (d['A'], False), lambda x: (x[0], True))
+        n, q, falta = votar(d, dec, valor_qere, lambda x, y: x.replace('?', '') == y.replace('?', ''), (d['A'], False), lambda x: (x[0], True))
         if not n and falta and arranjo(col).get('certeza'):       # a margem não foi lida: a nota sai como não conferida
             n, falta = 2 if visto else 1, None
         q, incerto = q if isinstance(q, tuple) else (q, '?' in q)
@@ -1184,9 +1198,10 @@ def montar(livro, ev=None):
     partes = [cols[n] for n in livro['colunas'].split()]
     if not all(map(pronta, partes)):
         return None
-    final, donos, niveis, regra, dec, cert, folha = [], [], [], 0, 0, 0, '?'
+    final, donos, niveis, regra, dec, cert, disc, folha = [], [], [], 0, 0, 0, 0, '?'
     for c in partes:
-        f, d, n, _, r = resolver(c, ev)
+        f, d, n, pend, r = resolver(c, ev)
+        disc += sum(p[1] == DISCORDA for p in pend)
         if livro.get('sozinho') and f:
             f[0]['buraco'] = bool(donos) and not emenda(livro, anterior, c, partes)
             anterior = c
@@ -1210,7 +1225,7 @@ def montar(livro, ev=None):
     nivel = min(niveis, key=list(SITUACAO).index)
     duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
     lac = sum(s['c'] == LACUNA for s in final)
-    return final, donos, nivel, {'versiculos': len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
+    return final, donos, nivel, {'versiculos': len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'discordam': disc, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
 
 
 def emenda(livro, a, b, partes):
@@ -1333,7 +1348,7 @@ def notas_livro(osisid):
 {livro['nome'] + (', em tudo o que resta dele, transcrito' if any(q['corte']) else ', inteiro, transcrito')} das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
-- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
+{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -1343,7 +1358,7 @@ def notas_livro(osisid):
 {'All that survives of ' + livro['nome_en'] if any(q['corte']) else livro['nome_en'] + ', complete'}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
-- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
+{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
 - Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
@@ -1638,6 +1653,21 @@ def finais(ev=None):
     t = prioridades(ev)
     if t:
         yield P('revisao', 'prioridades.csv'), t
+    linhas = []
+    for livro in livros():
+        for n in livro['colunas'].split():
+            col = next(c for c in colunas() if c['coluna'] == n)
+            fora, dec, dados = {p[0] for p in resolver(col, ev)[3] if p[1] == DISCORDA}, decisoes(n), preparar(col)
+            for d in divergencias(col, dados) + divergencias_qere(col, dados)[1] if fora else ():
+                if d['id'] in fora:
+                    um = primeiro(dec[d['id']])
+                    linhas.append([livro['livro'], n, d['linha'], d['id'], d['contexto'], dec[d['id']][um], ' | '.join(f'{r}: {t}' for r, t in dec[d['id']].items() if r != um)])
+    if linhas or os.path.exists(P('revisao', 'discordancias.csv')):
+        s = io.StringIO()
+        w = csv.writer(s, lineterminator='\n')
+        w.writerow(['livro', 'coluna', 'linha', 'id', 'contexto', 'primeiro', 'outros'])
+        w.writerows(linhas)
+        yield P('revisao', 'discordancias.csv'), s.getvalue()
 
 
 def prioridades(ev=None):

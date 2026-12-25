@@ -73,6 +73,15 @@ class Testes(Base):
         aleppo.gravar(aleppo.P('decisoes', N, 'desempate.csv'), f'id,decisao,nota\n{i},∅,\n')
         self.assertEqual(aleppo.resolver(self.col)[2], 'revisto')
 
+    def test_segundo_revisor_nao_rebaixa(self):
+        i = next(d['id'] for d in aleppo.divergencias(self.col) if d['tipo'] == 'variante?' and 'consoantes' in d['camadas'])
+        self.decide('ana')
+        so = aleppo.resolver(self.col)
+        self.decide('gh-bia', **{i: 'י'})
+        f, _, nivel, pend, _ = aleppo.resolver(self.col)
+        self.assertEqual((nivel, pend[-1:] and [p for p in pend if p[1] == aleppo.DISCORDA]), ('provisorio', [(i, aleppo.DISCORDA)]))
+        self.assertEqual([(s['c'], s['s']) for s in f], [(s['c'], s['s']) for s in so[0]])
+
     def test_decisao_orfa_e_recusada(self):
         aleppo.gravar(aleppo.P('decisoes', N, 'ana.csv'), 'id,decisao,nota\n0000000000,א,\n')
         with self.assertRaises(SystemExit):
