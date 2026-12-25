@@ -8,7 +8,7 @@
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.12">
 <verse osisID="1Kgs.12.20"><milestone type="line" n="1"/>אֹתוֹ אֶל הָעֵדָה וַיַּמְלִיכוּ <milestone type="line" n="2"/>אֹתוֹ עַל כָּל יִשְׂרָאֵל לֹא <milestone type="line" n="3"/>הָיָה אַחֲרֵי בֵית <seg type="x-duvidosa">דָוִד</seg> זוּלָתִי <milestone type="line" n="4"/><seg type="x-duvidosa">שֵׁבֶט</seg> יְהוּדָה לְבַדּוֹ</verse>
-<verse osisID="1Kgs.12.21"><seg type="x-ketiv">וַיָּבֹא</seg><note type="variant" subType="x-incerta"><catchWord>ויבא</catchWord><rdg type="x-qere-sem-nota"/></note> ו <milestone type="line" n="5"/>רְחַבְעָם יְרוּשָׁלִַם וַיַּקְהֵל <milestone type="line" n="6"/>אֶת כָּל בֵּית יְהוּדָה וְאֶת <milestone type="line" n="7"/>שֵׁבֶט בִּנְיָמִן מֵאָה וּשְׁמֹנִ ים <milestone type="line" n="8"/>אֶלֶף בָּחוּר עֹשֵׂה מִלְחָמָה <milestone type="line" n="9"/>לְהִלָּחֵם עִם בֵּית יִשְׂרָאֵל <milestone type="line" n="10"/>לְהָשִׁיב אֶת <seg type="x-duvidosa">הַמְּלוּכָה</seg> <milestone type="line" n="11"/>לִרְחַבְעָם בֶּן שְׁלֹמֹה</verse>
+<verse osisID="1Kgs.12.21"><seg type="x-ketiv">וַיָּבֹאו</seg><note type="variant" subType="x-incerta"><catchWord>ויבאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="5"/>רְחַבְעָם יְרוּשָׁלִַם וַיַּקְהֵל <milestone type="line" n="6"/>אֶת כָּל בֵּית יְהוּדָה וְאֶת <milestone type="line" n="7"/>שֵׁבֶט בִּנְיָמִן מֵאָה וּשְׁמֹנִים <milestone type="line" n="8"/>אֶלֶף בָּחוּר עֹשֵׂה מִלְחָמָה <milestone type="line" n="9"/>לְהִלָּחֵם עִם בֵּית יִשְׂרָאֵל <milestone type="line" n="10"/>לְהָשִׁיב אֶת <seg type="x-duvidosa">הַמְּלוּכָה</seg> <milestone type="line" n="11"/>לִרְחַבְעָם בֶּן שְׁלֹמֹה</verse>
 </chapter>
 </div>
 </osisText>

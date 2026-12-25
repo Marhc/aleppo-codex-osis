@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.12">
-<verse osisID="Judg.12.9"><milestone type="line" n="1"/>הֵבִ֥יא לְבָנָ֖ יו מִן־הַח֑וּץ וַיִּשְׁפֹּ֥ט <milestone type="line" n="2"/>אֶת־יִשְׂרָאֵ֖ל שֶׁ֥בַע שָׁנִֽים</verse>
+<verse osisID="Judg.12.9"><milestone type="line" n="1"/>הֵבִ֥יא לְבָנָ֖יו מִן־הַח֑וּץ וַיִּשְׁפֹּ֥ט <milestone type="line" n="2"/>אֶת־יִשְׂרָאֵ֖ל שֶׁ֥בַע שָׁנִֽים</verse>
 <verse osisID="Judg.12.10"><milestone type="line" n="3"/>וַיָּ֣מָת אִבְצָ֔ן וַיִּקָּבֵ֖ר בְּבֵ֥ית</verse>
 </chapter>
 </div>

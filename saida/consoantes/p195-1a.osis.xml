@@ -14,7 +14,7 @@
 <verse osisID="2Kgs.11.12">ויוצא את <milestone type="line" n="14"/>בן המלך ויתן עליו את <milestone type="line" n="15"/>הנזר ואת העדות וימלכו <milestone type="line" n="16"/>אתו וימשחהו <seg type="x-duvidosa">ויכו</seg> כף <milestone type="line" n="17"/>ויאמרו יחי המלך</verse>
 <verse osisID="2Kgs.11.13"><milestone type="line" n="18"/>ותשמע עתליה <milestone type="line" n="19"/>את קול הרצין העם ותבא <milestone type="line" n="20"/>אל העם בית יהוה</verse>
 <verse osisID="2Kgs.11.14">ותרא <milestone type="line" n="21"/>והנה המלך עמד על העמוד <milestone type="line" n="22"/>כמשפט והשרים והחצצרות <milestone type="line" n="23"/>אל המלך וכל עם הארץ <milestone type="line" n="24"/>שמח ותקע בחצצרות <milestone type="line" n="25"/>ותקרע עתליה את בגדיה <milestone type="line" n="26"/>ותקרא קשר קשר</verse>
-<verse osisID="2Kgs.11.15"><seg type="x-duvidosa">ויצו</seg> <milestone type="line" n="27"/>יהוידע הכהן את שרי <milestone type="line" n="28"/><seg type="x-ketiv">המ</seg><note type="variant" subType="x-incerta"><catchWord>המ</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">יאות</seg> פקדי החיל <seg type="x-duvidosa">ויאמד</seg></verse>
+<verse osisID="2Kgs.11.15"><seg type="x-duvidosa">ויצו</seg> <milestone type="line" n="27"/>יהוידע הכהן את שרי <milestone type="line" n="28"/><seg type="x-ketiv"><seg type="x-duvidosa">המיאות</seg></seg><note type="variant" subType="x-incerta"><catchWord>המיאות</catchWord><rdg type="x-qere-sem-nota"/></note> פקדי החיל <seg type="x-duvidosa">ויאמד</seg></verse>
 </chapter>
 </div>
 </osisText>

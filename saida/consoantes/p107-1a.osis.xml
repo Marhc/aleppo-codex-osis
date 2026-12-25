@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.28">
-<verse osisID="1Sam.28.20"><milestone type="line" n="1"/><seg type="x-duvidosa">וימ</seg> <seg type="x-duvidosa">הר</seg> <seg type="x-duvidosa">שאול</seg> <seg type="x-duvidosa">ויפל</seg> <seg type="x-duvidosa">מלא</seg> <seg type="x-duvidosa">קומתו</seg> <seg type="x-duvidosa">ארצה</seg> <seg type="x-duvidosa">וירא</seg> <seg type="x-duvidosa">מאד</seg> <seg type="x-duvidosa">מדברי</seg> <seg type="x-duvidosa">שמואל</seg> <seg type="x-duvidosa">גם</seg> <seg type="x-duvidosa">כח</seg> <seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">הישראליתןיה</seg></verse>
+<verse osisID="1Sam.28.20"><milestone type="line" n="1"/><seg type="x-duvidosa">וימהר</seg> <seg type="x-duvidosa">שאול</seg> <seg type="x-duvidosa">ויפל</seg> <seg type="x-duvidosa">מלא</seg> <seg type="x-duvidosa">קומתו</seg> <seg type="x-duvidosa">ארצה</seg> <seg type="x-duvidosa">וירא</seg> <seg type="x-duvidosa">מאד</seg> <seg type="x-duvidosa">מדברי</seg> <seg type="x-duvidosa">שמואל</seg> <seg type="x-duvidosa">גם</seg> <seg type="x-duvidosa">כח</seg> <seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">הישראליתןיה</seg></verse>
 </chapter>
 </div>
 </osisText>

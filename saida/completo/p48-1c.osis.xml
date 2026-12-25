@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.6">
-<verse osisID="Judg.6.4"><milestone type="line" n="9"/><seg type="x-duvidosa">רַחֲמָתַ֨־</seg><seg type="x-duvidosa">יְב֣וּלְ</seg> <seg type="x-duvidosa">רֹ֣אשׁגֶּ֔בֶר<milestone type="line" n="10"/>לְסִ֣יסְרָ֔א<milestone type="line" n="11"/>רִקְמָתַ֖־יִםלְצַוְּאךָ֖</seg> <seg type="x-duvidosa">עַזָּ֑ה</seg> <seg type="x-duvidosa">וְלֹֽא־</seg><seg type="x-duvidosa">ישָׁאִ֤יר<milestone type="line" n="12"/>וְ</seg> <seg type="x-duvidosa">מִֽחְיָהֲ</seg> <seg type="x-duvidosa">בָ֔י</seg> <seg type="x-duvidosa">שְׂרָאֵ֔ל</seg> <seg type="x-duvidosa">ושֶׂ֥הַ</seg> <seg type="x-duvidosa">וָשֶּׁ֖</seg> <seg type="x-duvidosa">וֹר</seg> <seg type="x-duvidosa">וַחֲמֶוֹר</seg></verse>
+<verse osisID="Judg.6.4"><milestone type="line" n="9"/><seg type="x-duvidosa">רַחֲמָתַ֨־</seg><seg type="x-duvidosa">יְב֣וּלְ</seg> <seg type="x-duvidosa">רֹ֣אשׁגֶּ֔בֶר<milestone type="line" n="10"/>לְסִ֣יסְרָ֔א<milestone type="line" n="11"/>רִקְמָתַ֖־יִםלְצַוְּאךָ֖</seg> <seg type="x-duvidosa">עַזָּ֑ה</seg> <seg type="x-duvidosa">וְלֹֽא־</seg><seg type="x-duvidosa">ישָׁאִ֤יר<milestone type="line" n="12"/>וְ</seg> <seg type="x-duvidosa">מִֽחְיָהֲ</seg> <seg type="x-duvidosa">בָ֔ישְׂרָאֵ֔ל</seg> <seg type="x-duvidosa">ושֶׂ֥הַ</seg> <seg type="x-duvidosa">וָשֶּׁ֖וֹר</seg> <seg type="x-duvidosa">וַחֲמֶוֹר</seg></verse>
 </chapter>
 </div>
 </osisText>

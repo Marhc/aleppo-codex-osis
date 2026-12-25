@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.6">
-<verse osisID="Judg.6.4"><milestone type="line" n="9"/><seg type="x-duvidosa">רחמת</seg> <seg type="x-duvidosa">יבול</seg> <seg type="x-duvidosa">ראשגבר<milestone type="line" n="10"/>לסיסרא<milestone type="line" n="11"/>רקמתיםלצואך</seg> <seg type="x-duvidosa">עזה</seg> <seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">ישאיר<milestone type="line" n="12"/>ו</seg> <seg type="x-duvidosa">מחיה</seg> <seg type="x-duvidosa">בי</seg> <seg type="x-duvidosa">שראל</seg> <seg type="x-duvidosa">ושה</seg> <seg type="x-duvidosa">וש</seg> <seg type="x-duvidosa">ור</seg> <seg type="x-duvidosa">וחמור</seg></verse>
+<verse osisID="Judg.6.4"><milestone type="line" n="9"/><seg type="x-duvidosa">רחמת</seg> <seg type="x-duvidosa">יבול</seg> <seg type="x-duvidosa">ראשגבר<milestone type="line" n="10"/>לסיסרא<milestone type="line" n="11"/>רקמתיםלצואך</seg> <seg type="x-duvidosa">עזה</seg> <seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">ישאיר<milestone type="line" n="12"/>ו</seg> <seg type="x-duvidosa">מחיה</seg> <seg type="x-duvidosa">בישראל</seg> <seg type="x-duvidosa">ושה</seg> <seg type="x-duvidosa">ושור</seg> <seg type="x-duvidosa">וחמור</seg></verse>
 </chapter>
 </div>
 </osisText>

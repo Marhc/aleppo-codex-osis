@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.14">
-<verse osisID="2Sam.14.31"><milestone type="line" n="21"/>ויקם יואב ויבא אל אבשלום <milestone type="line" n="22"/>הב יתה ויאמר אליו למה <milestone type="line" n="23"/>הציתו עבדך את החלקה <milestone type="line" n="24"/>אשר לי באש</verse>
+<verse osisID="2Sam.14.31"><milestone type="line" n="21"/>ויקם יואב ויבא אל אבשלום <milestone type="line" n="22"/>הביתה ויאמר אליו למה <milestone type="line" n="23"/>הציתו עבדך את החלקה <milestone type="line" n="24"/>אשר לי באש</verse>
 <verse osisID="2Sam.14.32">ויאמר אבשלום <milestone type="line" n="25"/>אל יואב הנה שלחתי אליך <milestone type="line" n="26"/>לאמר <seg type="x-duvidosa">בא</seg> הנה ואשלחה</verse>
 </chapter>
 </div>

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.14">
-<verse osisID="2Sam.14.31"><milestone type="line" n="21"/>וַיָּ֣קָם יוֹאָ֔ב וַיָּבֹ֥א אֶל־אַבְשָׁל֖וֹם <milestone type="line" n="22"/>הַבָּ֑ יְתָה וַיֹּ֣אמֶר אֵלָ֔יו לָ֣מָּה <milestone type="line" n="23"/>הִצִּ֧יתוּ עֲבָדֶ֛ךָ אֶת־הַחֶלְקָ֥ה <milestone type="line" n="24"/>אֲשֶׁר־לִ֖י בָּאֵֽשׁ</verse>
+<verse osisID="2Sam.14.31"><milestone type="line" n="21"/>וַיָּ֣קָם יוֹאָ֔ב וַיָּבֹ֥א אֶל־אַבְשָׁל֖וֹם <milestone type="line" n="22"/>הַבָּ֑יְתָה וַיֹּ֣אמֶר אֵלָ֔יו לָ֣מָּה <milestone type="line" n="23"/>הִצִּ֧יתוּ עֲבָדֶ֛ךָ אֶת־הַחֶלְקָ֥ה <milestone type="line" n="24"/>אֲשֶׁר־לִ֖י בָּאֵֽשׁ</verse>
 <verse osisID="2Sam.14.32">וַיֹּ֣אמֶר אַבְשָׁל֣וֹם <milestone type="line" n="25"/>אֶל־יוֹאָ֡ב הִנֵּ֣ה שָׁלַ֣חְתִּי אֵלֶ֣יךָ׀ <milestone type="line" n="26"/>לֵאמֹ֡ר <seg type="x-duvidosa">בֹ֣א</seg> הֵ֠נָּה וְאֶשְׁלְחָה֩</verse>
 </chapter>
 </div>

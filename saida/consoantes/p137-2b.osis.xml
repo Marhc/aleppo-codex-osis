@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.21">
-<verse osisID="2Sam.21.20"><milestone type="line" n="6"/><seg type="x-ketiv"><seg type="x-duvidosa">ש</seg></seg><note type="variant" subType="x-incerta"><catchWord>ש</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">מדי</seg> <seg type="x-duvidosa">ן</seg> <seg type="x-duvidosa">ואצבעת</seg> <seg type="x-duvidosa">ידיו</seg> <seg type="x-duvidosa">ואצבעת</seg> <seg type="x-duvidosa">ר</seg> <seg type="x-duvidosa">גליו</seg> <seg type="x-duvidosa">שש</seg> <seg type="x-duvidosa">ושש</seg> <seg type="x-duvidosa">עשרים</seg> <seg type="x-duvidosa">וארבע</seg> <seg type="x-duvidosa">מספר</seg> <seg type="x-duvidosa">וגם</seg> <seg type="x-duvidosa">ה</seg> <seg type="x-duvidosa">וא</seg> <seg type="x-duvidosa">ילד</seg> <seg type="x-duvidosa">להרפה</seg></verse>
+<verse osisID="2Sam.21.20"><milestone type="line" n="6"/><seg type="x-ketiv"><seg type="x-duvidosa">ש</seg></seg><note type="variant" subType="x-incerta"><catchWord>ש</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">מדין</seg> <seg type="x-duvidosa">ואצבעת</seg> <seg type="x-duvidosa">ידיו</seg> <seg type="x-duvidosa">ואצבעת</seg> <seg type="x-duvidosa">רגליו</seg> <seg type="x-duvidosa">שש</seg> <seg type="x-duvidosa">ושש</seg> <seg type="x-duvidosa">עשרים</seg> <seg type="x-duvidosa">וארבע</seg> <seg type="x-duvidosa">מספר</seg> <seg type="x-duvidosa">וגם</seg> <seg type="x-duvidosa">הוא</seg> <seg type="x-duvidosa">ילד</seg> <seg type="x-duvidosa">להרפה</seg></verse>
 </chapter>
 </div>
 </osisText>

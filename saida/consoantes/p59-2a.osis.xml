@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.12">
-<verse osisID="Judg.12.9"><milestone type="line" n="1"/>הביא לבנ יו מן החוץ וישפט <milestone type="line" n="2"/>את ישראל שבע שנים</verse>
+<verse osisID="Judg.12.9"><milestone type="line" n="1"/>הביא לבניו מן החוץ וישפט <milestone type="line" n="2"/>את ישראל שבע שנים</verse>
 <verse osisID="Judg.12.10"><milestone type="line" n="3"/>וימת אבצן ויקבר בבית</verse>
 </chapter>
 </div>
