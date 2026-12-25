@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p83-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.12">
+<verse osisID="1Sam.12.6"><milestone type="line" n="15"/>וַיֹּאמֶר שְׁמוּאֵל אֶל הָעָם <milestone type="line" n="16"/>יְהוָה אֲשֶׁר עָשָׂה אֶת מֹשֶׁה <milestone type="line" n="17"/>וְאֶת אַהֲרֹן וַאֲשֶׁר הֶעֱלָה <milestone type="line" n="18"/>אֶת אֲבֹתֵיכֶם מֵאֶרֶץ מִצְרָיִם</verse>
+<verse osisID="1Sam.12.7"><milestone type="line" n="19"/>וְעַתָּה הִתְיַצְּבוּ וְאִשָּׁפְטָה <milestone type="line" n="20"/>אִתְּכֶם לִפְנֵי יְהוָה אֵת כָּל <milestone type="line" n="21"/>צִדְקוֹת יְהוָה אֲשֶׁר עָשָׂה <milestone type="line" n="22"/>אִתְּכֶם וְאֶת אֲבוֹתֵיכֶם</verse>
+<verse osisID="1Sam.12.8"><milestone type="line" n="23"/><seg type="x-duvidosa">כַּאֲשֶׁר</seg> בָּא יַעֲקֹב מִצְרָיִם <milestone type="line" n="24"/>וַיִּזְעֲקוּ אֲבוֹתֵיכֶם אֶל יְהוָה <milestone type="line" n="25"/>וַיִּשְׁלַח יְהוָה אֶת מֹשֶׁה וְאֶת <milestone type="line" n="26"/>אַהֲרֹן וַיּוֹצִיאוּ אֶת אֲבֹתֵיכֶם <milestone type="line" n="27"/>מִמִּצְרַיִם <seg type="x-duvidosa">וַיֹּשִׁבוּם</seg> בַּמָּקוֹם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

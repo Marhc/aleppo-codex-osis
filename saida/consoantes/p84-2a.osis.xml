@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p84-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.12">
+<verse osisID="1Sam.12.22"><milestone type="line" n="1"/>הואיל יהוה לעשות אתכם <milestone type="line" n="2"/>לו לעם</verse>
+<verse osisID="1Sam.12.23">גם אנכי חלילה <milestone type="line" n="3"/>לי מחטא ליהוה מחדל <milestone type="line" n="4"/>להתפלל בעדכם והוריתי <milestone type="line" n="5"/>אתכם בדרך הטובה <milestone type="line" n="6"/>והישרה</verse>
+<verse osisID="1Sam.12.24">אך <seg type="x-duvidosa">יראו</seg> את <milestone type="line" n="7"/>יהוה ועבדתם אתו באמת <milestone type="line" n="8"/>בכל לבבכם כי ראו את <milestone type="line" n="9"/>אשר הגדל עמכם</verse>
+<verse osisID="1Sam.12.25">ואם <milestone type="line" n="10"/>הרע תרעו גם אתם גם <milestone type="line" n="11"/>מלככם תספו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

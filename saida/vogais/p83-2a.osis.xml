@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p83-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.12">
+<verse osisID="1Sam.12.2"><milestone type="line" n="1"/>אִתְּכֶם <seg type="x-duvidosa">וַאֲנִי</seg> הִתְהַלַּכְתִּי לִפְנֵיכֶם <milestone type="line" n="2"/>מִנְּעֻרַי עַד הַיּוֹם הַזֶּה</verse>
+<verse osisID="1Sam.12.3">הִנְנִי <milestone type="line" n="3"/>עֲנוּ בִי נֶגֶד יְהוָה וְנֶגֶד מְשִׁיחוֹ <milestone type="line" n="4"/>אֶת שׁוֹר מִי לָקַחְתִּי וַחֲמוֹר <milestone type="line" n="5"/>מִי לָקַחְתִּי וְאֶת מִי עָשַׁקְתִּי <milestone type="line" n="6"/>אֶת מִי רַצּוֹתִי וּמִיַּד מִי <milestone type="line" n="7"/>לָקַחְתִּי כֹפֶר וְאַעְלִים עֵינַי <milestone type="line" n="8"/>בּוֹ וְאָשִׁיב לָכֶם</verse>
+<verse osisID="1Sam.12.4">וַיֹּאמְרוּ לֹא <milestone type="line" n="9"/>עֲשַׁקְתָּנוּ וְלֹא רַצּוֹתָנוּ <seg type="x-duvidosa">וְלֹא</seg> <milestone type="line" n="10"/>לָקַחְתָּ מִיַּד אִישׁ מְאוּמָה</verse>
+<verse osisID="1Sam.12.5"><milestone type="line" n="11"/>וַיֹּאמֶר אֲלֵיהֶם עֵד יְהוָה <milestone type="line" n="12"/>בָּכֶם וְעֵד מְשִׁיחוֹ הַיּוֹם הַזֶּה <milestone type="line" n="13"/>כִּי לֹא מְצָאתֶם בְּיָדִי <milestone type="line" n="14"/>מְאוּמָה וַיֹּאמֶר עֵד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

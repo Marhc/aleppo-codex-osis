@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p86-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.14">
+<verse osisID="1Sam.14.9"><milestone type="line" n="1"/>ולא נעלה אליהם</verse>
+<verse osisID="1Sam.14.10">ואם כה <milestone type="line" n="2"/>יאמרו עלו עלינו ועלינו <milestone type="line" n="3"/>כי נתנם יהוה בידנו וזה לנו <milestone type="line" n="4"/>האות</verse>
+<verse osisID="1Sam.14.11">ויגלו שניהם אל <milestone type="line" n="5"/>מצב פלשתים ויאמרו <milestone type="line" n="6"/>פלשתים הנה עברים <seg type="x-duvidosa">יצאים</seg> <milestone type="line" n="7"/>מן החרים אשר התחבאו <milestone type="line" n="8"/>שם</verse>
+<verse osisID="1Sam.14.12">ויענו אנשי המצבה <milestone type="line" n="9"/>את יונתן ואת נשא כליו <milestone type="line" n="10"/>ויאמרו עלו אלינו ונודיעה <milestone type="line" n="11"/>אתכם דבר <milestone type="line" n="12"/>ויאמר יונתן אל נשא כליו <milestone type="line" n="13"/>עלה אחרי כי נתנם יהוה <milestone type="line" n="14"/>ביד ישראל</verse>
+<verse osisID="1Sam.14.13">ויעל יונתן על <milestone type="line" n="15"/>ידיו ועל רגליו ונשא כליו <milestone type="line" n="16"/>אחריו <seg type="x-duvidosa">ויפלו</seg> לפני יונתן <milestone type="line" n="17"/>ונשא כליו ממותת אחריו</verse>
+<verse osisID="1Sam.14.14"><milestone type="line" n="18"/>ותהי המכה הראשנה אשר <milestone type="line" n="19"/>הכה יונתן ונשא כליו <milestone type="line" n="20"/>כעשרים איש כבחצי <milestone type="line" n="21"/>מענה צמד שדה</verse>
+<verse osisID="1Sam.14.15">ותהי <milestone type="line" n="22"/>חרדה במחנה בשדה ובכל <milestone type="line" n="23"/>העם המצב והמשחית <milestone type="line" n="24"/>חרדו גם המה ותרגז הארץ <milestone type="line" n="25"/>ותהי לחרדת אלהים</verse>
+<verse osisID="1Sam.14.16"><milestone type="line" n="26"/>ויראו הצפים לשאול <milestone type="line" n="27"/>בגבעת בנימן והנה ההמון <milestone type="line" n="28"/>נמוג וילך והלם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
