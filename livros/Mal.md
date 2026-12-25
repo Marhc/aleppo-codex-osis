@@ -6,7 +6,7 @@
 Malaquias, inteiro, transcrito das fotografias do Códice de Alepo: 55 versículos, 876 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: 59. Aceitos pela certeza calculada: 252.
-- Palavras de leitura incerta: 10 (1:2, 1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:17, 3:1, 3:2). Estão marcadas no texto, com nota.
+- Palavras de leitura incerta: 9 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:17, 3:1, 3:2). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 0.
 - Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. As notas da margem não foram lidas.
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -16,7 +16,7 @@ Malaquias, inteiro, transcrito das fotografias do Códice de Alepo: 55 versícul
 Malachi, complete, transcribed from photographs of the Aleppo Codex: 55 verses, 876 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: 59. Accepted by the computed certainty: 252.
-- Words with an uncertain reading: 10 (1:2, 1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:17, 3:1, 3:2). They are marked in the text, with a note.
+- Words with an uncertain reading: 9 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:17, 3:1, 3:2). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 0.
 - Reading A by leitor-codice-1 and reading B by leitor-v2, two models trained on Aleppo; the least certain points first went through two general AIs. Word division, maqqef and paseq come from the Leningrad Codex, and the sof pasuq is not transcribed. The marginal notes were not read.
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
