@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.6">
-<verse osisID="Judg.6.8"><milestone type="line" n="15"/><seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">אישנביאאלבניישר</seg> <seg type="x-duvidosa">אל</seg> <seg type="x-duvidosa">וי</seg> <seg type="x-duvidosa">אמרלהםכה</seg> <milestone type="line" n="16"/>אמר יהוה אלהי ישראל <seg type="x-duvidosa">א</seg> <milestone type="line" n="17"/><seg type="x-duvidosa">בית</seg> <seg type="x-duvidosa">עבדיםואצלאתכםמ<milestone type="line" n="18"/>לכםאתארצםואמרהלכן<milestone type="line" n="19"/>שראתםיושביםבארצםו</seg></verse>
+<verse osisID="Judg.6.8"><milestone type="line" n="15"/><seg type="x-duvidosa">י</seg> <seg type="x-duvidosa">הוהעלאדותמדין</seg> <seg type="x-duvidosa">ויאמר</seg> <seg type="x-duvidosa">להם</seg> <seg type="x-duvidosa">כה</seg> <milestone type="line" n="16"/>אמר יהוה אלהי ישראל <seg type="x-duvidosa">א<milestone type="line" n="17"/>בית</seg> <seg type="x-duvidosa">עבדיםואצלאתכםמ<milestone type="line" n="18"/>לכםאתארצםואמרהלכן<milestone type="line" n="19"/>שראתםיושביםבארצםו</seg></verse>
 </chapter>
 </div>
 </osisText>

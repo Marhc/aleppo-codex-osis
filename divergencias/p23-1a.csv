@@ -1,5 +1,5 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-7665108d48,leitura,consoantes,1,[חַיִּ]לְגָּ֥לָה,חַיִּ,הַיִּ,חֲנֶ֖ההַגִּ,,certeza
+0f135c35c4,leitura,consoantes,1,[חַיִּ]לְגָּ֥לָה,חַיִּ,הַיִּ,הַגִּ,,certeza
 0e9c66eb30,leitura,consoantes,1,וַ[תָּנֻ֕ם]וּ,תָּנֻ֕ם,יָּ֕ם,יָּנֻ֕ס,,certeza
 910ed94499,conferir,,1,[חֲ]מֵ֖שֶׁת,חֲ,חֲ,חֲ,,certeza
 f96ae9309b,variante?,vogais,3,לִיה[וּ]שֻׁ֣עַ,וּ,וּ,וֹ,,certeza
@@ -46,7 +46,7 @@ db444f63be,leitura,consoantes,19,מַ[קֵּ]דָ֖ה,קֵּ,סֵּ֥,קֵּ,,ce
 d4e2a77b47,leitura,vogais,21,לְאִ֖י[שׁ],שׁ,שְׁ,שׁ,,certeza
 160ce2cf0b,conferir,,23,[חֲ]מֵ֛שֶׁת,חֲ,חֲ,חֲ,,certeza
 26aa620bd5,leitura,consoantes,24,מִ[ן־],ן־,ו,ן־,,certeza
-8c2eaca77f,conferir,,25,וַיַּ֣[עֲ]שׂ,עֲ,עֲ,עֲ,,certeza
+8c2eaca77f,conferir,,25,וַיַּ֣[עֲ]שׂרֵן,עֲ,עֲ,עֲ,,certeza
 8fd0053e30,leitura,consoantes,25,וַיַּ֣עֲ[שׂרֵ]ן,שׂרֵ,עׂוּכִ,שׂוּכֵ֔,,certeza
 99a6e88e0a,conferir,,26,[חֲ]מֵ֛שֶׁת,חֲ,חֲ,חֲ,,certeza
 1904f743a8,leitura,vogais,26,הַ[מְ]לָכִ֥ים,מְ,מְּ,מְּ,,certeza

@@ -3,20 +3,20 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p407-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mal">
 <chapter osisID="Mal.1">
 <verse osisID="Mal.1.12"><milestone type="line" n="1"/>הוא וניבו נבזה אכלו</verse>
-<verse osisID="Mal.1.13">ואמרתם <milestone type="line" n="2"/>הנה מתלאה והפחתם אותו <milestone type="line" n="3"/>אמר יהוה צבאות והבאתם <milestone type="line" n="4"/><seg type="x-duvidosa">גזול</seg> ואת הפסח ואת החולה <milestone type="line" n="5"/>והבאתם את המנחה <milestone type="line" n="6"/>הארצה אותה מידכם <milestone type="line" n="7"/>אמר יהוה</verse>
+<verse osisID="Mal.1.13">ואמרתם <milestone type="line" n="2"/>הנה מתלאה והפחתם אותו <milestone type="line" n="3"/>אמר יהוה צבאות והבאתם <milestone type="line" n="4"/>ג זול ואת הפסח ואת החולה <milestone type="line" n="5"/>והבאתם את המנחה <milestone type="line" n="6"/>הארצה אותה מידכם <milestone type="line" n="7"/>אמר יהוה</verse>
 <verse osisID="Mal.1.14"><milestone type="line" n="8"/>וארור נוכל ויש בעדרו <milestone type="line" n="9"/>זכר ונדר וזבח משחת <milestone type="line" n="10"/>לאדני כי מלך גדול אני <milestone type="line" n="11"/>אמר יהוה צבאות ושמי <milestone type="line" n="12"/>נורא בגוים</verse>
 </chapter>
 <chapter osisID="Mal.2">
 <verse osisID="Mal.2.1">ועתה אליכם <milestone type="line" n="13"/>המצוה הזאת הכהנים</verse>
 <verse osisID="Mal.2.2">אם <milestone type="line" n="14"/>לא תשמעו ואם לא תשימו <milestone type="line" n="15"/>על לב לתת כבוד לשמי <milestone type="line" n="16"/>אמר יהוה צבאות ושלחתי <milestone type="line" n="17"/>בכם את המארה וארותי <milestone type="line" n="18"/>את ברכותיכם וגם ארותיה <milestone type="line" n="19"/>כי אינכם שמים על לב</verse>
-<verse osisID="Mal.2.3"><milestone type="line" n="20"/>הנני גער לכם את הזרע <milestone type="line" n="21"/><seg type="x-duvidosa">וזריתי</seg> <seg type="x-duvidosa">פרש</seg> על פניכם פרש <milestone type="line" n="22"/>חגיכם ונשא אתכם אליו</verse>
-<verse osisID="Mal.2.4"><milestone type="line" n="23"/><seg type="x-duvidosa">וידעתם</seg> כי שלחתי אליכם <milestone type="line" n="24"/>את המצוה הזאת להיות <milestone type="line" n="25"/>בריתי את לוי אמר יהוה <milestone type="line" n="26"/>צבאות</verse>
-<verse osisID="Mal.2.5">בריתי היתה אתו <milestone type="line" n="27"/>החיים <seg type="x-duvidosa">והשלום</seg> ואתנם לו <milestone type="line" n="28"/>מורא וייראני ומפני שמי</verse>
+<verse osisID="Mal.2.3"><milestone type="line" n="20"/>הנני גער לכם את הזרע <milestone type="line" n="21"/>וזריתי פרש על פניכם פרש <milestone type="line" n="22"/>חגיכם ונשא אתכם אליו</verse>
+<verse osisID="Mal.2.4"><milestone type="line" n="23"/>וידעתם כי שלחתי אליכם <milestone type="line" n="24"/>את המצוה הזאת להיות <milestone type="line" n="25"/>בריתי את לוי אמר יהוה <milestone type="line" n="26"/>צבאות</verse>
+<verse osisID="Mal.2.5">בריתי היתה אתו <milestone type="line" n="27"/>החיים <seg type="x-duvidosa">והשלום</seg><note type="x-leitura" xml:lang="pt">A forma do acento sobre o he é incerta; transcrito como qadma. Leningrado: וְהַ֨שָּׁל֔וֹם.</note><note type="x-leitura" xml:lang="en">The shape of the accent above the he is uncertain; transcribed as qadma. Leningrad: וְהַ֨שָּׁל֔וֹם.</note> ואתנם לו <milestone type="line" n="28"/>מורא וייראני ומפני שמי</verse>
 </chapter>
 </div>
 </osisText>

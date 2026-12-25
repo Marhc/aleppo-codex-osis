@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.6">
-<verse osisID="Judg.6.5"><milestone type="line" n="3"/><seg type="x-duvidosa">אהליהםיבאוכדיארבהלרבולהםולגמליהםאיןמספרויבאובארץלשחתה</seg></verse>
-<verse osisID="Judg.6.6"><seg type="x-duvidosa">וידלי</seg> <seg type="x-ketiv"><seg type="x-duvidosa">שראל</seg></seg><note type="variant" subType="x-incerta"><catchWord>שראל</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">מא</seg> <seg type="x-duvidosa">דמפני</seg> <seg type="x-duvidosa">מד<milestone type="line" n="4"/>י</seg> <seg type="x-duvidosa">ןויזעקובניישראל</seg> <seg type="x-duvidosa">א</seg> <seg type="x-duvidosa">ליהאשנב<milestone type="line" n="5"/>דוה</seg></verse>
+<verse osisID="Judg.6.5"><milestone type="line" n="3"/><seg type="x-duvidosa">א</seg></verse>
+<verse osisID="Judg.6.6"><seg type="x-duvidosa">שראלמאד</seg> <seg type="x-duvidosa">מפנימד<milestone type="line" n="4"/>יסראבעדהאשנב<milestone type="line" n="5"/>ד</seg> <seg type="x-duvidosa">ועאחרופעמימרכבותיו</seg></verse>
 </chapter>
 </div>
 </osisText>

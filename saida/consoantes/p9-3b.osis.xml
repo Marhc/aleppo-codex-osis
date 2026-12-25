@@ -9,7 +9,7 @@
 <chapter osisID="Deut.32">
 <verse osisID="Deut.32.44"><milestone type="line" n="19"/>הוא והושע בן נון</verse>
 <verse osisID="Deut.32.45">ויכל משה</verse>
-<verse osisID="Deut.32.46"><milestone type="line" n="20"/>ם שימו לבבכם <seg type="x-duvidosa">לכל</seg> הדברים <milestone type="line" n="21"/>שות את כל דברי התורה <milestone type="line" n="22"/><seg type="x-duvidosa">התאריכוימיםעלהאדמה</seg></verse>
+<verse osisID="Deut.32.46"><milestone type="line" n="20"/>ם שימו לבבכם <seg type="x-duvidosa">לכל</seg> <seg type="x-duvidosa">הדברים<milestone type="line" n="21"/>שות</seg> <seg type="x-duvidosa">אתכלד</seg> <seg type="x-duvidosa">בריה</seg> <seg type="x-duvidosa">תורה<milestone type="line" n="22"/>התאריכוימיםעלהאדמה</seg></verse>
 </chapter>
 </div>
 </osisText>

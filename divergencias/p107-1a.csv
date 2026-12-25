@@ -1,14 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-faa401716b,variante?,consoantes,1,[]מַ,,,וַיְ,,certeza
-36c6601d79,variante?,consoantes,1,[]חֲ־,,,הֵ֣רשָׁא֗וּלוַיִּפֹּ֤למְלֹא־קֽוֹמָתוֹ֙אַ֔רְצָהוַיִּרָ֥אמְאֹ֖דמִדִּבְרֵ֣ישְׁמוּאֵ֑לגַּם־כֹּ֨,,certeza
-84dbcbd793,variante?,vogais acentos,1,[חֲ־],חֲ־,חֲ־,חַ֙,,certeza
+faa401716b,variante?,consoantes,1,[]מַחֲ־,,,וַיְ,,certeza
+36c6601d79,variante?,consoantes,1,מַ[]חֲ־,,,הֵ֣רשָׁא֗וּלוַיִּפֹּ֤למְלֹא־קֽוֹמָתוֹ֙אַ֔רְצָהוַיִּרָ֥אמְאֹ֖דמִדִּבְרֵ֣ישְׁמוּאֵ֑לגַּם־כֹּ֨,,certeza
+84dbcbd793,variante?,vogais acentos,1,מַ[חֲ־],חֲ־,חֲ־,חַ֙,,certeza
 f8233e67d1,variante?,consoantes,1,[נֵ֣־],נֵ֣־,נֵ֣־,לֹא־,,certeza
-5822beb917,variante?,vogais acentos,1,[ה]יִשְׂ,ה,ה,הָ֣,,certeza
-20142def6b,variante?,vogais,1,ה[יִ]שְׂ,יִ,יִ,יָ,,certeza
-f8966bcfd9,variante?,consoantes,1,היִ[שְׂרָ]אֵ֔,שְׂרָ,שְׂרָ,הב֔וֹכִּ֣ילֹ֤,,certeza
-b75985ef31,variante?,vogais acentos,1,רָ[אֵ֔],אֵ֔,אֵ֔,א,,certeza
-a984757022,variante?,consoantes,1,[]ל־יִתֵּ֥ןיְהוָ֖הבְּיַד,,,אָכַל֙לֶ֔חֶםכָּל־הַיּ֖וֹםוְכָל־הַ,,certeza
-843422908e,variante?,vogais acentos,1,[ל־]יִתֵּ֥ןיְהוָ֖הבְּיַד,ל־,ל־,לָּֽ,,certeza
-11a4db3987,variante?,vogais,1,ל־[יִ]תֵּ֥ןיְהוָ֖הבְּיַד,יִ,יִ,יְ,,certeza
-7ac485f6f4,leitura,consoantes,1,ל־יִ[תֵּ֥ןיְ]הוָ֖הבְּיַד,תֵּ֥ןיְ,תֵ֥ןיְ,לָ,,certeza
-2cadefcf13,variante?,consoantes,1,ל־יִתֵּ֥ןיְה[וָ֖הבְּיַד],וָ֖הבְּיַד,וָ֖הבְּיַד,,,certeza
+5822beb917,variante?,vogais acentos,1,[ה]יִשְׂרָאֵ֔ליִתֵּ֥ןיְהוָ֖הבְּיַד,ה,ה,הָ֣,,certeza
+20142def6b,variante?,vogais,1,ה[יִ]שְׂרָאֵ֔ליִתֵּ֥ןיְהוָ֖הבְּיַד,יִ,יִ,יָ,,certeza
+87a2fe5b5c,leitura,consoantes,1,היִ[שְׂרָאֵ֔ליִתֵּ֥ןיְ]הוָ֖הבְּיַד,שְׂרָאֵ֔ליִתֵּ֥ןיְ,שְׂרָאֵ֔ליִתֵ֥ןיְ,,,certeza
+2cadefcf13,variante?,consoantes,1,היִשְׂרָאֵ֔ליִתֵּ֥ןיְה[וָ֖הבְּיַד],וָ֖הבְּיַד,וָ֖הבְּיַד,,,certeza

@@ -8,7 +8,7 @@
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.12">
 <verse osisID="1Kgs.12.20"><milestone type="line" n="1"/>אתו אל העדה וימליכו <milestone type="line" n="2"/>אתו על כל ישראל לא <milestone type="line" n="3"/>היה אחרי בית <seg type="x-duvidosa">דוד</seg> זולתי <milestone type="line" n="4"/><seg type="x-duvidosa">שבט</seg> יהודה לבדו</verse>
-<verse osisID="1Kgs.12.21"><seg type="x-ketiv">ויבאו</seg><note type="variant" subType="x-incerta"><catchWord>ויבאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="5"/>רחבעם ירושלם ויקהל <milestone type="line" n="6"/>את כל בית יהודה ואת <milestone type="line" n="7"/>שבט בנימן מאה ושמנים <milestone type="line" n="8"/>אלף בחור עשה מלחמה <milestone type="line" n="9"/>להלחם עם בית ישראל <milestone type="line" n="10"/>להשיב את <seg type="x-duvidosa">המלוכה</seg> <milestone type="line" n="11"/>לרחבעם בן שלמה</verse>
+<verse osisID="1Kgs.12.21"><seg type="x-ketiv">ויבא</seg><note type="variant" subType="x-incerta"><catchWord>ויבא</catchWord><rdg type="x-qere-sem-nota"/></note> ו <milestone type="line" n="5"/>רחבעם ירושלם ויקהל <milestone type="line" n="6"/>את כל בית יהודה ואת <milestone type="line" n="7"/>שבט בנימן מאה ושמנ ים <milestone type="line" n="8"/>אלף בחור עשה מלחמה <milestone type="line" n="9"/>להלחם עם בית ישראל <milestone type="line" n="10"/>להשיב את <seg type="x-duvidosa">המלוכה</seg> <milestone type="line" n="11"/>לרחבעם בן שלמה</verse>
 </chapter>
 </div>
 </osisText>

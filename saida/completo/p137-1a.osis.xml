@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.21">
-<verse osisID="2Sam.21.21"><milestone type="line" n="1"/><seg type="x-duvidosa">אָ֣זהִכָּ֗הסִבְּכַי֨הַחֹ֣שָׁתִ֔יאֶתסַ֕ףא<milestone type="line" n="2"/>וַיַּךְאֶלְחָנָן֩בֶּןיַעְרֵ֨יאֹרְגִ֜יםבֵּ֣ית<milestone type="line" n="3"/>ע֥וֹדמִלְחָמָ֖הבְּגַ֑תוַיְהִ֣יאִ֣ישׁמָד֗<milestone type="line" n="4"/>וְגַםה֖וּאיֻלַּ֥דלְהָרָפָ֥ה</seg> וַיְחָרֵ֖ף <seg type="x-duvidosa">אֶ<milestone type="line" n="5"/>ת־יִשְׂרָאֵ֑לוַיַּכֵּ֨הוּ֙יְה֣וֹנָתָ֔ןבֶּן־שִׁמְעָ֖יאֲחִ֥ידָוִֽד</seg></verse>
-<verse osisID="2Sam.21.22"><seg type="x-duvidosa">אֶת־אַרְבַּ֥עַתאֵ֛לֶּהיֻלְּד֥וּ</seg> <seg type="x-ketiv">לְ־הָרָפָ֖ה</seg><note type="variant" subType="x-incerta"><catchWord>להרפה</catchWord><rdg type="x-qere-sem-nota"/></note> בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖ד <seg type="x-duvidosa">וּבְיַדעֲבָדָֽיו</seg></verse>
+<verse osisID="2Sam.21.21"><milestone type="line" n="1"/><seg type="x-duvidosa">אָ֣ז־הִכָּ֗הסִבְּכַ</seg> <seg type="x-duvidosa">י֨הַחֹ֣שָׁתִ֔יאֶתסַ֕ףא<milestone type="line" n="2"/>וַיַּךְאֶלְחָנָן֩</seg> בֶּן־<seg type="x-ketiv"><seg type="x-duvidosa">יַעְרֵ֨י</seg></seg><note type="variant" subType="x-incerta"><catchWord>יערי</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">אֹרְגִ֜י</seg> <seg type="x-duvidosa">םבֵּ֣ית<milestone type="line" n="3"/>ע֥וֹד</seg> <seg type="x-duvidosa">מִ־</seg></verse>
+<verse osisID="2Sam.21.22"><seg type="x-duvidosa">לְחָמָ֖הבְּגַ֑תוַיְהִ֣יאִ֣ישׁמָד֗<milestone type="line" n="4"/>וְגַםה֖וּא</seg> <seg type="x-duvidosa">יֻלַּ֥דלְהָרָפָ֥הוַיְחָרֵ֖ףאֶ</seg> <milestone type="line" n="5"/>לְהָרָפָ֖ה בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖ד <seg type="x-duvidosa">וּבְיַ</seg> <seg type="x-duvidosa">ד</seg> <seg type="x-duvidosa">עֲבָדָֽיו</seg></verse>
 </chapter>
 </div>
 </osisText>

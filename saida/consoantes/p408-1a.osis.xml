@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p408-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mal">
 <chapter osisID="Mal.3">
 <verse osisID="Mal.3.2"><milestone type="line" n="1"/>כאש מצרף וכברית מכבסים</verse>
 <verse osisID="Mal.3.3"><milestone type="line" n="2"/>וישב מצרף ומטהר כסף <milestone type="line" n="3"/>וטהר את בני לוי וזקק אתם <milestone type="line" n="4"/>כזהב וככסף והיו ליהוה <milestone type="line" n="5"/>מגישי מנחה בצדקה</verse>
-<verse osisID="Mal.3.4">וערבה <milestone type="line" n="6"/>ליהוה מנחת יהודה <milestone type="line" n="7"/>וירושלם כימי עולם <milestone type="line" n="8"/>וכשנים <seg type="x-duvidosa">קדמניות</seg></verse>
+<verse osisID="Mal.3.4">וערבה <milestone type="line" n="6"/>ליהוה מנחת יהודה <milestone type="line" n="7"/>וירושלם כימי עולם <milestone type="line" n="8"/>וכשנים קדמנית<note type="x-leitura" xml:lang="pt">O ḥolam está sobre o yod, e a palavra não traz vav depois dele. Leningrado: קַדְמֹנִיּֽוֹת.</note><note type="x-leitura" xml:lang="en">The ḥolam stands above the yod, and the word has no vav after it. Leningrad: קַדְמֹנִיּֽוֹת.</note></verse>
 <verse osisID="Mal.3.5">וקרבתי <milestone type="line" n="9"/>אליכם למשפט והייתי <milestone type="line" n="10"/>עד ממהר במכשפים <milestone type="line" n="11"/>ובמנאפים ובנשבעים <milestone type="line" n="12"/>לשקר ובעשקי שכר <milestone type="line" n="13"/>שכיר אלמנה ויתום ומטי <milestone type="line" n="14"/>גר ולא יראוני אמר יהוה <milestone type="line" n="15"/>צבאות</verse>
 <verse osisID="Mal.3.6">כי אני יהוה לא <milestone type="line" n="16"/>שניתי ואתם בני יעקב <milestone type="line" n="17"/>לא כליתם</verse>
 <verse osisID="Mal.3.7">למימי אבתיכם <milestone type="line" n="18"/>סרתם מחקי ולא שמרתם <milestone type="line" n="19"/>שובו אלי ואשובה אליכם <milestone type="line" n="20"/>אמר יהוה צבאות ואמרתם <milestone type="line" n="21"/>במה נשוב</verse>
-<verse osisID="Mal.3.8">היקבע אדם <milestone type="line" n="22"/>אלהים כי אתם קבעים <milestone type="line" n="23"/>אתי ואמרתם במה <seg type="x-duvidosa">קבענוך</seg> <milestone type="line" n="24"/>המעשר והתרומה</verse>
-<verse osisID="Mal.3.9">במארה <milestone type="line" n="25"/>אתם <seg type="x-duvidosa">נארים</seg> ואתי אתם קבעי<milestone type="line" n="26"/>ם הגוי כלו</verse>
+<verse osisID="Mal.3.8">היקבע אדם <milestone type="line" n="22"/>אלהים כי אתם קבעים <milestone type="line" n="23"/>אתי ואמרתם במה קבענוך <milestone type="line" n="24"/>המעשר והתרומה</verse>
+<verse osisID="Mal.3.9">במארה <milestone type="line" n="25"/>אתם נארים ואתי אתם קבעי <milestone type="line" n="26"/>ם הגוי כלו</verse>
 <verse osisID="Mal.3.10">הביאו את כל <milestone type="line" n="27"/>המעשר אל בית האוצר <milestone type="line" n="28"/>ויהי טרף בביתי ובחנוני</verse>
 </chapter>
 </div>

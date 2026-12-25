@@ -1,12 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-f2609bcef5,leitura,consoantes,1,[]אֵ֖,,ו,,,certeza
-8fb1456cef,leitura,vogais acentos,1,[אֵ֖],אֵ֖,א,אַ֣,,certeza
-08dc85112f,leitura,consoantes,1,[הַָּׁ־]יֵָּ֨,הַָּׁ־,כֻּ֖נעֲּ,רהַגְּבוּל֩וְנָסַ֨בלִפְאַת־יָ֜םנֶ֗גְבָּהמִן־הָהָר֙אֲשֶׁ֨רעַל־פְּנֵ֥יבֵית־חֹרוֹן֮נֶגְבָּה֒וְהָ,,certeza
-f06bcd33cc,leitura,vogais acentos,1,הַָּׁ־[יֵָּ֨],יֵָּ֨,יֶ,י֣,,certeza
-96187b2470,variante?,consoantes,1,[]ו,,,התֹֽצְאֹתָ֗י,,certeza
-b451679ccb,leitura,consoantes,1,[]י־ה,,ל֡וּ,אֶל־קִרְיַת־בַּ֨עַל֙הִ֚יאקִרְיַ֣תיְעָרִ֔יםעִ֖ירבְּנֵ֣י,,certeza
-942fe17448,leitura,vogais acentos,1,[י־]ה,י־,יִ־,יְ,,certeza
-061139ace3,leitura,consoantes,1,י־[ה],ה,,הוּדָ֑הזֹ֖אתפְּאַת־,,certeza
-c9fb3dae28,leitura,vogais acentos,1,[יּ־]ל,יּ־,י־,יָֽ,,certeza
-0b3f5aa1e1,leitura,consoantes,1,יּ־[ל],ל,רְבֹר֨וִּיי֨,ם,,certeza
-db47d79ab5,qere esperado,qere,1,הַָּׁ־יֵָּ֨,sem nota,sem nota,והיו,,revisar
+a92db4baf7,leitura,consoantes,1,[אֵ֖הַָּׁ]יֵָּ֨ו,אֵ֖הַָּׁ,ואכֻּ֖נעֲּ,וְהָ,,certeza
+f06bcd33cc,leitura,vogais acentos,1,אֵ֖הַָּׁ[יֵָּ֨]ו,יֵָּ֨,יֶ,י֣,,certeza
+96187b2470,variante?,consoantes,1,אֵ֖הַָּׁיֵָּ֨[]ו,,,התֹֽצְאֹתָ֗י,,certeza
+61a97035f8,leitura,consoantes,1,[יהיּל־],יהיּל־,ל֡וּיִירְבֹר֨וִּיי֨,אֶל־,,certeza
+38c87aaa35,qere esperado,qere,1,אֵ֖הַָּׁיֵָּ֨ו,sem nota,sem nota,והיו,,revisar

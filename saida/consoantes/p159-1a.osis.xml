@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.10">
-<verse osisID="1Kgs.10.15"><milestone type="line" n="1"/><seg type="x-duvidosa">התרים</seg> ומסחר <seg type="x-duvidosa">הרכלים</seg> וכל <milestone type="line" n="2"/>מלכי הערב <seg type="x-duvidosa">ופחות</seg> הארץ</verse>
-<verse osisID="1Kgs.10.16"><milestone type="line" n="3"/><seg type="x-duvidosa">ויעש</seg> המלך שלמה מאתים <milestone type="line" n="4"/><seg type="x-duvidosa">צנה</seg> זהב שחוט <seg type="x-duvidosa">שש</seg> מאות <milestone type="line" n="5"/>זהב יעלה על הצנה האחת</verse>
+<verse osisID="1Kgs.10.15"><milestone type="line" n="1"/><seg type="x-duvidosa">התרים</seg> ומסחר <seg type="x-duvidosa">הרכלים</seg> וכל <milestone type="line" n="2"/>מלכי הערב <seg type="x-duvidosa">ופחות</seg> האר ץ</verse>
+<verse osisID="1Kgs.10.16"><milestone type="line" n="3"/><seg type="x-duvidosa">ויעש</seg> המלך שלמה מאתים <milestone type="line" n="4"/><seg type="x-duvidosa">צ</seg> <seg type="x-duvidosa">נה</seg> זהב שחוט <seg type="x-duvidosa">שש</seg> מאות <milestone type="line" n="5"/>זהב יעלה על הצנה האחת</verse>
 <verse osisID="1Kgs.10.17"><milestone type="line" n="6"/>ושלש מאות מגנים זהב <milestone type="line" n="7"/>שחוט שלשת מנים זהב <milestone type="line" n="8"/>יעלה על המגן האחת ויתנם <milestone type="line" n="9"/>המלך בית יער הלבנון</verse>
 </chapter>
 </div>

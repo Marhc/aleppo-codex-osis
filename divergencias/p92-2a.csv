@@ -4,9 +4,9 @@ id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 e2e28699f5,leitura,acentos,3,והִ[צַּ֣]לְתִּי,צַּ֣,צַּ֖,צַּ֣,,certeza
 476f009160,leitura,acentos,3,וַ[יָּ֣]קָם,יָּ֣,יָּ,יָּ֣,,certeza
 3fe20144cc,conferir,,4,וְהֶ[חֱ]זַ֨קְתִּי֨,חֱ,חֱ,חֱ,,certeza
-d79dfe4809,variante?,vogais,5,וְהִכִּתִ֖י[וַ],וַ,וַ,ו,,certeza
-4a5ef819c4,variante?,consoantes,5,[]הֲמִיתִּ֥יו,,,וַ,,certeza
-073b6bd311,conferir,,5,[הֲ]מִיתִּ֥יו,הֲ,הֲ,הֲ,,certeza
+d79dfe4809,variante?,vogais,5,וְהִכִּתִ֖י[וַ]הֲמִיתִּ֥יו,וַ,וַ,ו,,certeza
+4a5ef819c4,variante?,consoantes,5,וְהִכִּתִ֖יוַ[]הֲמִיתִּ֥יו,,,וַ,,certeza
+073b6bd311,conferir,,5,וְהִכִּתִ֖יוַ[הֲ]מִיתִּ֥יו,הֲ,הֲ,הֲ,,certeza
 cace319f1b,conferir,,5,הָ[אֲ]רִ֛י,אֲ,אֲ,אֲ,,certeza
 75f6a7d78a,variante?,vogais,6,הַ[דֹּ֖]ב,דֹּ֖,דֹּ֖,דּ֖,,certeza
 3ed777a930,variante?,consoantes,6,הַדֹּ֖[]ב,,,וֹ,,certeza

@@ -1,7 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-cb9b4ada27,leitura,consoantes,1,[בָמַר],בָמַר,לָןבָאַד,אמֶר֩הִנֵּ֨האָמַ֜רְתִּיאֵלַ֣י׀יֵצֵ֣איָצ֗וֹאוְעָמַד֙,,certeza
-23fad5ab0c,variante?,acentos,1,[וְ׀]קָרָא֨,וְ׀,וְ׀,וְ,,certeza
-ca3cec6ef4,leitura,consoantes,1,וְ׀[קָ]רָא֨,קָ,שָ֨,קָ,,certeza
+03c0e74020,leitura,consoantes,1,[בָמַר],בָמַר,לָןבָאַד,עָמַד֙,,certeza
+ca3cec6ef4,leitura,consoantes,1,וְ[קָ]רָא֨,קָ,שָ֨,קָ,,certeza
 0f6d56f95e,conferir,,2,[אֱ]להָ֔יו,אֱ,אֱ,אֱ,,certeza
 5f4d6907a8,leitura,vogais,2,אֱ[ל]הָ֔יו,ל,לֹ,לֹ,,certeza
 52a7ba990b,conferir,,3,[הֲ]לֹא,הֲ,הֲ,הֲ,,certeza

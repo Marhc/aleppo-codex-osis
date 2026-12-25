@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.30"><milestone type="line" n="3"/><seg type="x-duvidosa">מַצְא֜וּ</seg> <seg type="x-duvidosa">יְחַלְּק֣וּ</seg> <seg type="x-duvidosa">שֵׁ֤שׁרִכְבּוֹ֨<milestone type="line" n="4"/>חַכְמ֥וֹת<milestone type="line" n="5"/>פהִ֕יאתָּשִׁ֥יבאֲמָרֶ֖יהָ</seg> <milestone type="line" n="6"/><seg type="x-duvidosa">רַ֤חַם<milestone type="line" n="7"/>רַחֲמָתַ֨יִם֙לְרֹ֣אשׁגֶּ֔בֶר</seg> שְׁלַ֤ל <seg type="x-duvidosa">צְבָעִים֙<milestone type="line" n="8"/>לְסִ֣יסְרָ֔אשְׁלַ֥ל</seg> <seg type="x-duvidosa">צֶ֥בָע<milestone type="line" n="9"/>יםרִקְמָ֑הצֶ֥בַערִקְמָתַ֖יִםלְצַוְּארֵ֥ישָׁלָֽל</seg></verse>
-<verse osisID="Judg.5.31"><seg type="x-duvidosa">כֵּ֠ןיֹאבְד֤</seg> וּ כָל־אוֹיְבֶ֨יךָ֙ <seg type="x-duvidosa">יְהוָ֔ה<milestone type="line" n="10"/>וְאֹ֣הֲבָ֔יוכְּצֵ֥אתהַשֶּׁ֖מֶשׁבִּגְבֻרָת֑וֹוַתִּשְׁקֹ֥ט</seg> הָאָ֖רֶץ אַרְבָּעִ֥ים שָׁנָֽה</verse>
+<verse osisID="Judg.5.30"><milestone type="line" n="3"/><seg type="x-duvidosa">מַדּ֗וּעַבֹּשֵׁ֤שׁרִכְבּוֹ֨<milestone type="line" n="4"/>חַכְמ֥וֹת<milestone type="line" n="5"/>פהִ֕יאתָּשִׁ֥יבאֲמָרֶ֖יהָ<milestone type="line" n="6"/>רַ֤חַם</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">שְׁלַ֤ל</seg> <seg type="x-duvidosa">צְ</seg></verse>
+<verse osisID="Judg.5.31"><seg type="x-duvidosa">בָעִים֨<milestone type="line" n="8"/>צֶ֥בַע<milestone type="line" n="9"/>וּ</seg> כָל־אוֹיְבֶ֨יךָ֙ <seg type="x-duvidosa">יְהוָ֔ה<milestone type="line" n="10"/>הָאָ֖רֶץאַרְבָּעִ֥יםשָׁנָ֥ה</seg></verse>
 </chapter>
 </div>
 </osisText>

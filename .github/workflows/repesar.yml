@@ -1,0 +1,41 @@
+# Mede de novo as colunas em que algum ponto não tem nota (o programa mudou, ou a coluna foi corrigida em colunas.csv).
+name: repesar
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: repesar
+jobs:
+  pesar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      PARTE: ${{ matrix.parte }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+      - run: |
+          python aleppo.py fila pesos | awk -v p="$PARTE" 'NR % 8 == p' > /tmp/fila
+          wc -l /tmp/fila
+          while read -r c; do python leitor/pesar.py "$c" || echo "::warning::$c"; done < /tmp/fila
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pesos; git diff --cached --quiet || git commit -qm "Notas refeitas (parte $PARTE)"
+          for v in $(seq 12); do git pull -q --rebase && git push -q && break; sleep $((RANDOM % 9 + 2)); done
+      - run: gh workflow run gerar.yml

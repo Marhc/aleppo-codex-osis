@@ -1,4 +1,10 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-a924b30bd0,leitura,consoantes,2,[חַצָ֥]הוְחָלְפָ֖הרַקָּת֥וֹ,חַצָ֥,זַצָ֥,חֲתָֽ,,certeza
-dff7385c44,variante?,vogais,2,חַצָ֥[ה]וְחָלְפָ֖הרַקָּת֥וֹ,ה,ה,הּ,,certeza
-41b8023b46,variante?,consoantes,2,חַצָ֥ה[וְחָלְפָ֖הרַקָּת֥וֹ],וְחָלְפָ֖הרַקָּת֥וֹ,וְחָלְפָ֖הרַקָּת֥וֹ,,,certeza
+a54b572770,leitura,consoantes,2,[חַצָ֥]ה,חַצָ֥,זַצָ֥,רְבֶּ,,certeza
+e1b631a698,variante?,acentos,2,חַצָ֥[ה],ה,ה,ה֙,,certeza
+6ccbb31223,variante?,consoantes,2,[]וְחָלְפָ֖הרַקָּת֥,,,לָרֹ֔ב,,certeza
+c96f0b3c72,variante?,consoantes,2,וְ[חָ]לְפָ֖הרַקָּת֥,חָ,חָ,,,certeza
+988b9f2433,variante?,vogais,2,וְחָ[לְ]פָ֖הרַקָּת֥,לְ,לְ,לָ,,certeza
+e430b97ae2,variante?,consoantes,2,וְחָלְ[פָ֖]הרַקָּת֥,פָ֖,פָ֖,,,certeza
+39c796fbf6,variante?,vogais acentos,2,וְחָלְפָ֖[ה]רַקָּת֥,ה,ה,הֶ֥,,certeza
+275ebd2c05,variante?,consoantes,2,וְחָלְפָ֖ה[רַקָּת֥],רַקָּת֥,רַקָּת֥,ם,,certeza
+c1cbf89431,variante?,vogais,2,[וֹ],וֹ,וֹ,וְ,,certeza

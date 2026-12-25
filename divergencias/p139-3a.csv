@@ -43,9 +43,9 @@ c6906bd3e3,leitura,vogais,27,הָעַנְּתֹתֶ֔[י],י,יְ,י,,certeza
 f8dd266d5b,variante?,acentos,27,מֻ[בֻ֖]נַּ֖י,בֻ֖,בֻ֖,בֻ,,certeza
 72cfc05632,leitura,acentos,27,מֻבֻ֖[נַּ֖]י,נַּ֖,נַּ,נַּ֖,,certeza
 8e8d7526c6,leitura,acentos,27,מֻבֻ֖נַּ֖[י],י,י֖,י,,certeza
-39e5cac459,leitura,vogais,28,הַחֻשָׁתִ֥[יַ],יַ,י,י,,certeza
-011d3ca982,variante?,consoantes,28,[]לְמוֹן֨,,,צַ,,certeza
-6b4baee231,leitura,vogais,28,לְ[מ]וֹן֨,מ,מֹ,מ,,certeza
+39e5cac459,leitura,vogais,28,הַחֻשָׁתִ֥[יַ]לְמוֹן֨,יַ,י,י,,certeza
+011d3ca982,variante?,consoantes,28,הַחֻשָׁתִ֥יַ[]לְמוֹן֨,,,צַ,,certeza
+6b4baee231,leitura,vogais,28,הַחֻשָׁתִ֥יַלְ[מ]וֹן֨,מ,מֹ,מ,,certeza
 ca9c3511f6,qere esperado,qere,6,חַ֛י,sem nota,sem nota,חיל,,revisar
 c375b35ccc,qere esperado,qere,9,הָאֲרִ֛יה,sem nota,sem nota,הארי,,revisar
 68da69e410,qere esperado,qere,11,אִ֣שׁר,sem nota,sem nota,איש,,revisar

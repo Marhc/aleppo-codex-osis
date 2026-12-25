@@ -1,17 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-2ab6d30908,variante?,consoantes,8,[זְּ],זְּ,זְּ,י,,certeza
-3b56873140,variante?,vogais,8,[ב]וּלֻ֔ןמֹשְׁכִ֖,ב,ב,בְּ,,certeza
-918f777327,leitura,consoantes,8,ב[וּלֻ֔ןמֹ]שְׁכִ֖,וּלֻ֔ןמֹ,וּלֶ֔ןמֹ,יִשָּׂ,,certeza
-8d2c8ee219,variante?,vogais,8,בוּלֻ֔ןמֹ[שְׁ]כִ֖,שְׁ,שְׁ,ש,,certeza
-aec6e7f3fe,variante?,vogais acentos,8,בוּלֻ֔ןמֹשְׁ[כִ֖],כִ֖,כִ֖,כָ,,certeza
-ddacd79e7b,variante?,consoantes,8,[י]ם־,י,י,ר֙עִ,,certeza
-9f2a2f417a,variante?,consoantes,8,[]בְּשֵׁ֥בֶט,,,דְּ,,certeza
-f8719c3163,variante?,vogais,8,[בְּ]שֵׁ֥בֶט,בְּ,בְּ,בֹ,,certeza
-6399d2952b,variante?,consoantes,8,בְּ[שֵׁ֥בֶט],שֵׁ֥בֶט,שֵׁ֥בֶט,רָ֔ה,,certeza
-66026b268e,leitura,vogais,9,[וַ]יְשָׂשכָר֨,וַ,וִ,וְ,,certeza
-4cedd22496,variante?,vogais,9,וַ[יְ]שָׂשכָר֨,יְ,יְ,יִ,,certeza
-0f2bdf63b8,variante?,vogais,9,וַיְ[שָׂ]שכָר֨,שָׂ,שָׂ,שָּׂ,,certeza
-5d84cb90bd,variante?,consoantes,10,[]ת,,,כֵּ֣ןבָּרָ֔קבָּעֵ֖מֶקשֻׁלַּ֣חבְּרַגְלָ֑יובִּפְלַגּ֣וֹ,,certeza
+0d0893143d,leitura,consoantes,8,[זְּבוּלֻ֔ןמֹשְׁכִ֖יםבְּשֵׁ֥בֶט],זְּבוּלֻ֔ןמֹשְׁכִ֖יםבְּשֵׁ֥בֶט,זְּבוּלֶ֔ןמֹשְׁכִ֖יםבְּשֵׁ֥בֶט,רָ֔ה,,certeza
+66026b268e,leitura,vogais,9,[וַ]יְשָׂשכָר֨ת,וַ,וִ,וְ,,certeza
+4cedd22496,variante?,vogais,9,וַ[יְ]שָׂשכָר֨ת,יְ,יְ,יִ,,certeza
+0f2bdf63b8,variante?,vogais,9,וַיְ[שָׂ]שכָר֨ת,שָׂ,שָׂ,שָּׂ,,certeza
+5d84cb90bd,variante?,consoantes,10,וַיְשָׂשכָר֨[]ת,,,כֵּ֣ןבָּרָ֔קבָּעֵ֖מֶקשֻׁלַּ֣חבְּרַגְלָ֑יובִּפְלַגּ֣וֹ,,certeza
 afd8920030,variante?,vogais acentos,11,[לִ]שְׁמֹ֖עַרְאוּבֵ֔ןגְּדוֹלִ֖יםחִקְרֵי,לִ,לִ,לֵֽ,,certeza
 65f1be0e54,leitura,consoantes,11,לִ[שְׁמֹ֖עַרְאוּ]בֵ֔ןגְּדוֹלִ֖יםחִקְרֵי,שְׁמֹ֖עַרְאוּ,שְׁמֹ֣עַוְאוּ,,,certeza
 df07e46433,variante?,vogais acentos,12,לִשְׁמֹ֖עַרְאוּ[בֵ֔]ןגְּדוֹלִ֖יםחִקְרֵי,בֵ֔,בֵ֔,ב,,certeza

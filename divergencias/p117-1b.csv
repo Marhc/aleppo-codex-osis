@@ -1,8 +1,8 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 1165998dae,leitura,consoantes,29,[שּ],שּ,,ךְ,,certeza
-63cbe6dcb8,variante?,vogais,29,[וּ]אֵ,וּ,וּ,וְ,,certeza
-a19a239c1e,leitura,consoantes,29,וּ[]אֵ,,יּ,,,certeza
-c130214e24,leitura,vogais acentos,29,וּ[אֵ],אֵ,אּ,אָֽ,,certeza
-539f7fe7bf,leitura,consoantes,29,[י־],י־,,מַרְתָּ֙אֶל־עַבְדִּ֣יאֶל־דָּ,,certeza
-1362016c88,variante?,vogais acentos,29,[ו־],ו־,ו־,וִ֔,,certeza
-d2c9b3f0ef,leitura,consoantes,29,[עׁ־],עׁ־,גגֵּןעַּ־וזּרוּ,דכֹּ֖האָמַ֣ריְהוָ֑ההַאַתָּ֛התִּבְנֶה־לִּ֥יבַ֖יִתלְשִׁבְתִּֽי,,certeza
+63cbe6dcb8,variante?,vogais,29,[וּ]אֵי־ו־עׁ־,וּ,וּ,וְ,,certeza
+a19a239c1e,leitura,consoantes,29,וּ[]אֵי־ו־עׁ־,,יּ,,,certeza
+c130214e24,leitura,vogais acentos,29,וּ[אֵ]י־ו־עׁ־,אֵ,אּ,אָֽ,,certeza
+539f7fe7bf,leitura,consoantes,29,וּאֵ[י־]ו־עׁ־,י־,,מַרְתָּ֙אֶל־עַבְדִּ֣יאֶל־דָּ,,certeza
+1362016c88,variante?,vogais acentos,29,וּאֵי־[ו־]עׁ־,ו־,ו־,וִ֔,,certeza
+d2c9b3f0ef,leitura,consoantes,29,וּאֵי־ו־[עׁ־],עׁ־,גגֵּןעַּ־וזּרוּ,דכֹּ֖האָמַ֣ריְהוָ֑ההַאַתָּ֛התִּבְנֶה־לִּ֥יבַ֖יִתלְשִׁבְתִּֽי,,certeza

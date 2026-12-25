@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.22">
-<verse osisID="Isa.22.5"><milestone type="line" n="1"/>מהומה ומבוסה ומבוכה <milestone type="line" n="2"/>לאדני <seg type="x-duvidosa">יהוה</seg> צבאות <seg type="x-duvidosa">בגי<milestone type="line" n="3"/>א</seg> חזיון מקרקר קר ושוע <milestone type="line" n="4"/>אל ההר</verse>
+<verse osisID="Isa.22.5"><milestone type="line" n="1"/>מהומה ומבוסה ומבוכה <milestone type="line" n="2"/>לאדני <seg type="x-duvidosa">יהוה</seg> צבאות בגי <milestone type="line" n="3"/><seg type="x-duvidosa">א</seg> חזיון מקרקר קר ושוע <milestone type="line" n="4"/>אל ההר</verse>
 <verse osisID="Isa.22.6">ועילם נשא <milestone type="line" n="5"/>אשפה ברכב אדם פרשים <milestone type="line" n="6"/>וקיר ערה מגן</verse>
 <verse osisID="Isa.22.7">ויהי מבחר <milestone type="line" n="7"/>עמקיך מלאו רכב <milestone type="line" n="8"/>והפרשים שת שתו <milestone type="line" n="9"/>השערה</verse>
 <verse osisID="Isa.22.8">ויגל את מסך <milestone type="line" n="10"/>יהודה ותבט ביום ההוא <milestone type="line" n="11"/>אל נשק בית היער</verse>

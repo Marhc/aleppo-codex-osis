@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.1">
-<verse osisID="2Sam.1.13"><milestone type="line" n="17"/>וַיֹּ֣אמֶר דָּוִ֗ד אֶל־הַנַּ֨עַר֙ הַמַּגִּ֣יד <milestone type="line" n="18"/>ל֔וֹ אֵ֥י מִזֶּ֖ה אָ֑תָּה וַיֹּ֕אמֶר בֶּן־<milestone type="line" n="19"/>אִ֛ישׁ גֵּ֥ר עֲמָלֵקִ֖י אָנֹֽכִי</verse>
+<verse osisID="2Sam.1.13"><milestone type="line" n="17"/>וַיֹּ֣אמֶר דָּוִ֗ד אֶל־הַנַּ֨עַר֙ הַמַּגִּ֣ יד <milestone type="line" n="18"/>ל֔וֹ אֵ֥י מִזֶּ֖ה אָ֑תָּה וַיֹּ֕אמֶר בֶּן־<milestone type="line" n="19"/>אִ֛ישׁ גֵּ֥ר עֲמָלֵקִ֖י אָנֹֽכִי</verse>
 <verse osisID="2Sam.1.14"><milestone type="line" n="20"/>וַיֹּ֥אמֶר אֵלָ֖יו דָּוִ֑ד אֵ֚יךְ לֹ֣א <milestone type="line" n="21"/><seg type="x-duvidosa">יָרֵ֔אתָ</seg> <seg type="x-duvidosa">לִשְׁלֹ֨חַ֙</seg> <seg type="x-duvidosa">יָֽדְךָ֔</seg> לְשַׁחֵ֖ת <milestone type="line" n="22"/>אֶת־מְשִׁ֥יחַ יְהוָֽה</verse>
 <verse osisID="2Sam.1.15">וַיִּקְרָ֣א <milestone type="line" n="23"/>דָוִ֗ד לְאַחַד֙ מֵֽהַנְּעָרִ֔ים <milestone type="line" n="24"/>וַיֹּ֖אמֶר גַּ֣שׁ פְּגַע־בּ֑וֹ וַיַּכֵּ֖הוּ <milestone type="line" n="25"/>וַיָּמֹֽת</verse>
 <verse osisID="2Sam.1.16">וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד <milestone type="line" n="26"/><seg type="x-ketiv">דָּמְיךָ֖</seg><note type="variant" subType="x-incerta"><catchWord>דמיך</catchWord><rdg type="x-qere-sem-nota"/></note> עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ <milestone type="line" n="27"/>עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי</verse>

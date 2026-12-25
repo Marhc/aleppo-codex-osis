@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.21">
-<verse osisID="2Sam.21.21"><milestone type="line" n="7"/><seg type="x-duvidosa">ויחרף</seg> א <seg type="x-duvidosa">תישראל</seg> <seg type="x-duvidosa">ויכהויהונתןבן</seg> <seg type="x-ketiv"><seg type="x-duvidosa">שמעמ</seg></seg><note type="variant" subType="x-incerta"><catchWord>שמעמ</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/><seg type="x-duvidosa">מוס</seg> <seg type="x-duvidosa">דוד</seg></verse>
+<verse osisID="2Sam.21.21"><milestone type="line" n="7"/><seg type="x-duvidosa">וי</seg> <seg type="x-duvidosa">חרף</seg> <seg type="x-duvidosa">את</seg> <seg type="x-duvidosa">ישרא</seg> <seg type="x-duvidosa">ל</seg> <seg type="x-duvidosa">וי</seg> <seg type="x-duvidosa">כהו</seg> <seg type="x-duvidosa">יהונתן</seg> <seg type="x-duvidosa">בן</seg> <seg type="x-ketiv"><seg type="x-duvidosa">שמעמ</seg></seg><note type="variant" subType="x-incerta"><catchWord>שמעמ</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/><seg type="x-duvidosa">מוס</seg> <seg type="x-duvidosa">דוד</seg></verse>
 </chapter>
 </div>
 </osisText>

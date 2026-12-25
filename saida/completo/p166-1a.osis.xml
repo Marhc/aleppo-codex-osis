@@ -13,7 +13,7 @@
 <verse osisID="1Kgs.14.23">וַיִּבְנ֨וּ <milestone type="line" n="16"/>גַם־הֵ֧מָּה לָהֶ֛ם בָּמ֥וֹת וּמַצֵּב֖וֹת <milestone type="line" n="17"/>וַאֲשֵׁרִ֑ים עַ֚ל כָּל־גִּבְעָ֣ה גְבֹהָ֔ה <milestone type="line" n="18"/>וְתַ֖חַת כָּל־עֵ֥ץ רַעֲנָֽן</verse>
 <verse osisID="1Kgs.14.24">וְגַם־<milestone type="line" n="19"/>קָדֵ֖שׁ הָיָ֣ה בָאָ֑רֶץ עָשׂ֗וּ כְּכֹל֙ <milestone type="line" n="20"/>הַתּוֹעֲבֹ֣ת הַגּוֹיִ֔ם אֲשֶׁר֙ <milestone type="line" n="21"/>הוֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֥י <milestone type="line" n="22"/>יִשְׂרָאֵֽל</verse>
 <verse osisID="1Kgs.14.25"><milestone type="line" n="23"/>וַיְהִ֛י בַּשָּׁנָ֥ה הַחֲמִישִׁ֖ית <milestone type="line" n="24"/>לַמֶּ֣לֶךְ רְחַבְעָ֑ם עָלָ֛ה <milestone type="line" n="25"/><seg type="x-ketiv">שִׁושַׁ֥ק</seg><note type="variant" subType="x-incerta"><catchWord>שושק</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">מֶלֶךְ־</seg>מִצְרַ֖יִם עַל־<milestone type="line" n="26"/>יְרוּשָׁלִָֽם</verse>
-<verse osisID="1Kgs.14.26">וַיִּקַּ֞ח אֶת־אֹצְר֣וֹת <milestone type="line" n="27"/>בֵּית־יְהוָ֗ה וְאֶת־אֽוֹצְרוֹת֙ בֵּ֣ית <milestone type="line" n="28"/>הַמֶּ֔לֶךְ וְאֶת־הַכֹּ֖ל לָקָ֑ח וַיִּקַּח֙</verse>
+<verse osisID="1Kgs.14.26">וַיִּקַּ֞ח אֶת־אֹצְר֣וֹת <milestone type="line" n="27"/>בֵּית־יְהוָ֗ה וְאֶת־אֽוֹצְרוֹת֙ בֵּ֣ ית <milestone type="line" n="28"/>הַמֶּ֔לֶךְ וְאֶת־הַכֹּ֖ל לָקָ֑ח וַיִּקַּח֙</verse>
 </chapter>
 </div>
 </osisText>

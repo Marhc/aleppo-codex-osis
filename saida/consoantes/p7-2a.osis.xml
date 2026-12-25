@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.31">
-<verse osisID="Deut.31.29"><milestone type="line" n="1"/><seg type="x-duvidosa">ואתה</seg> ארץ <milestone type="line" n="2"/>השחת תשחתון <milestone type="line" n="3"/>אתכם וקראת <milestone type="line" n="4"/>כי תעשו את הרע <milestone type="line" n="5"/>ידיכם</verse>
+<verse osisID="Deut.31.29"><milestone type="line" n="1"/><seg type="x-duvidosa">ואתהארץ<milestone type="line" n="2"/>השחתתשחתון<milestone type="line" n="3"/>אתכםוקראת<milestone type="line" n="4"/>כיתעשו</seg> את הרע <milestone type="line" n="5"/>ידיכם</verse>
 <verse osisID="Deut.31.30">וידבר <seg type="x-duvidosa">מש</seg> ה<milestone type="line" n="6"/>שירה הזאת עד תמם</verse>
 </chapter>
 </div>

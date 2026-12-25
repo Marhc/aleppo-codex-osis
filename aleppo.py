@@ -412,6 +412,11 @@ def colunas():
     return ler_csv(P('colunas.csv'))
 
 
+def cabe(ops, j):
+    """A letra j de b tem uma letra de a no mesmo lugar? Em trechos trocados de tamanho diferente, só a primeira tem."""
+    return any(j1 <= j < j2 and (i2 - i1 == j2 - j1 or j == j1 and i2 > i1) for _, i1, i2, j1, j2 in ops)
+
+
 def pares(ops):
     """Índice de a -> índice de b, onde a letra é a mesma."""
     return {i1 + n: j1 + n for op, i1, i2, j1, _ in ops if op == 'equal' for n in range(i2 - i1)}
@@ -423,11 +428,21 @@ def preparar(col):
     C = [s for _, t in versos for s in t]
     dono = [i for i, t in versos for _ in t]
     let = lambda x: ''.join(s['c'] for s in x)
+    if arranjo(col).get('certeza') and A:
+        # a coluna corta um versículo ao meio: do controle fica só o trecho que está nela, pelo encaixe das últimas (ou primeiras) letras
+        if col['parcial_fim'] == '1':
+            fica = len(C) - sobra(let(A)[-60:], let(C)[-420:])
+            C, dono = C[:fica], dono[:fica]
+        if col['parcial_inicio'] == '1':
+            corte = sobra(let(A)[:60][::-1], let(C)[:420][::-1])
+            C, dono = C[corte:], dono[corte:]
+    antes = corte
     ac = alinhar(let(A), let(C))
     # versículo cortado pela coluna sobra no controle; só se ignora se colunas.csv o declarar
     if col['parcial_inicio'] == '1' and ac and ac[0][0] in ('insert', 'replace'):
-        corte = ac[0][4] - (ac[0][2] - ac[0][1])
-        C, dono = C[corte:], dono[corte:]
+        mais = max(0, ac[0][4] - (ac[0][2] - ac[0][1]))
+        corte = antes + mais
+        C, dono = C[mais:], dono[mais:]
         ac = alinhar(let(A), let(C))
     if col['parcial_fim'] == '1' and ac and ac[-1][0] == 'insert':
         C, dono = C[:ac[-1][3]], dono[:ac[-1][3]]
@@ -436,6 +451,7 @@ def preparar(col):
     if continua(col['coluna'], 'A'):                       # divisão de palavras e sinais que A não lê vêm do controle; a saída avisa
         for s in C:                                        # em Alepo falta em muitos fins de versículo: copiá-lo do controle seria inventar
             s['s'].discard('\u05c3')
+        col_certeza = arranjo(col).get('certeza')
         certo = pares(ac)
         inverso = {j: i for i, j in certo.items()}
         for s in A:
@@ -443,6 +459,8 @@ def preparar(col):
         for j, s in enumerate(C):
             if s['novo'] or s['s'] & set(FINAIS):
                 i = inverso[j] if j in inverso else projetar(ac, j)
+                if col_certeza and s['novo'] and j not in inverso and not cabe(ac, j):
+                    continue                               # começo de palavra que A não leu: não se põe no meio de outra
                 if i < len(A):
                     A[i]['novo'] = A[i]['novo'] or s['novo']
                     A[i]['s'] = A[i]['s'] | s['s'] & set(FINAIS)
@@ -451,6 +469,18 @@ def preparar(col):
         for i, j in pares(ab).items():
             B[j]['s'] = B[j]['s'] - set(FINAIS) | A[i]['s'] & set(FINAIS)
     return A, B, C, dono, ab, ac, qeres
+
+
+def sobra(a, c):
+    """Quantas letras de c sobram depois do melhor lugar para o fim de a, com a inteiro dentro de c."""
+    ant = [0] * (len(c) + 1)
+    for i, x in enumerate(a, 1):
+        at = [i]
+        for j, y in enumerate(c, 1):
+            at.append(min(ant[j - 1] + (x != y), ant[j] + 1, at[-1] + 1))
+        ant = at
+    m = min(ant)
+    return len(c) - max(j for j, z in enumerate(ant) if z == m)
 
 
 def projetar(ops, j):
@@ -572,7 +602,7 @@ def divergencias(col, dados=None):
         lin = A[i1 - 1 if no_fim else min(i1, len(A) - 1)]['linha']
         chave = '|'.join([col['coluna'], lin, str(i1), g(a), g(b), g(c), tipo])
         out.append({'id': sha256(chave.encode())[:10], 'tipo': tipo, 'camadas': ' '.join(cam), 'linha': lin, 'contexto': ctx,
-                    'A': g(a), 'B': g(b), 'controle': g(c), '_i': (i1, i2), '_troca': troca.get((i1, i2), '')})
+                    'A': g(a), 'B': g(b), 'controle': g(c), '_novo': [s['novo'] for s in c], '_i': (i1, i2), '_troca': troca.get((i1, i2), '')})
     return out
 
 
@@ -848,7 +878,7 @@ def votar(d, dec, ler, igual, velho, incerto):
         return 2, ler(d['_valor'] or '∅', d['id']), None
     if d.get('triagem') == 'certeza':
         x = ler(d['_valor'] or '∅', d['id'])
-        return 1, incerto(x) if d['certeza'] < d['_marca'] else x, None
+        return 2 if d.get('_visto') else 1, incerto(x) if d['certeza'] < d['_marca'] else x, None
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
@@ -882,6 +912,10 @@ def _resolver(col, ev=None):
     dados = preparar(col)
     A, B, C, dono, ab, ac, _ = dados
     div, dec = triar(col, divergencias(col, dados), ev), decisoes(col['coluna'])
+    # no arranjo sem revisor: uma pessoa já decidiu todos os pontos abaixo da marca desta coluna (ou não havia nenhum)?
+    visto = os.path.isdir(P('decisoes', col['coluna'])) and all(d['id'] in dec for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'])
+    for d in div:
+        d['_visto'] = visto
     notas, divq, lida = divergencias_qere(col, dados)
     notas = {ch: (n, q, False) for ch, (n, q) in notas.items()}
     orfas = set(dec) - {d['id'] for d in div + divq}
@@ -895,7 +929,7 @@ def _resolver(col, ev=None):
     for d in divq:
         n, q, falta = votar(d, dec, valor_qere, lambda x, y: x == y, (d['A'], False), lambda x: (x[0], True))
         if not n and falta and arranjo(col).get('certeza'):       # a margem não foi lida: a nota sai como não conferida
-            n, falta = 1, None
+            n, falta = 2 if visto else 1, None
         q, incerto = q if isinstance(q, tuple) else (q, '?' in q)
         notas[d['_ch']] = (d['_n'], q, incerto)
         nivel = min(nivel, n)
@@ -919,7 +953,7 @@ def _resolver(col, ev=None):
             pend.append((d['id'], falta))
         nivel = min(nivel, n)
         for k, s in enumerate(novo):
-            base = velho[k] if k < len(velho) else {'novo': False, 'linha': d['linha']}
+            base = velho[k] if k < len(velho) else {'novo': k > 0 and s['novo'] or len(novo) == len(d.get('_novo', ())) and d['_novo'][k], 'linha': d['linha']}
             final.append(dict(s, linha=base['linha'], novo=base['novo'], qere=base.get('qere', [])))
         if d['id'] in explica and final:
             final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1))]
@@ -946,6 +980,8 @@ def _resolver(col, ev=None):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
+    if arranjo(col).get('certeza') and visto and not div + divq:
+        nivel = 2
     return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
 
 
@@ -1079,7 +1115,7 @@ def montar(livro, ev=None):
     partes = [cols[n] for n in livro['colunas'].split()]
     if not all(map(pronta, partes)):
         return None
-    final, donos, niveis, regra, dec, folha = [], [], [], 0, 0, '?'
+    final, donos, niveis, regra, dec, cert, folha = [], [], [], 0, 0, 0, '?'
     for c in partes:
         f, d, n, _, r = resolver(c, ev)
         if livro.get('sozinho') and f:
@@ -1095,6 +1131,7 @@ def montar(livro, ev=None):
         niveis.append(n)
         regra += r
         dec += len(decisoes(c['coluna']))
+        cert += sum(d.get('triagem') == 'certeza' and d['id'] not in decisoes(c['coluna']) for d in triar(c, divergencias(c), ev)) if arranjo(c).get('certeza') else 0
     vistos = [v for i, v in enumerate(donos) if not i or donos[i - 1] != v]
     inteiro = lambda k, c, v: '1' if c['parcial_' + k] or c[k] != v else ''
     todos = [v.get('osisID') for v in ET.fromstring(livro_controle(livro['livro'], arranjo(partes[0])['controle'])).iter(NS + 'verse')]
@@ -1103,7 +1140,7 @@ def montar(livro, ev=None):
     nivel = min(niveis, key=list(SITUACAO).index)
     duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
     lac = sum(s['c'] == LACUNA for s in final)
-    return final, donos, nivel, {'versiculos': len(todos) if not livro.get('sozinho') else len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
+    return final, donos, nivel, {'versiculos': len(todos) if not livro.get('sozinho') else len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
 
 
 def emenda(livro, a, b, partes):
@@ -1162,9 +1199,9 @@ def notas_livro(osisid):
     _, _, nivel, q = m
     if nivel == 'rascunho':
         raise SystemExit(f'{osisid} ainda é rascunho; não se publica')
-    en = SITUACAO[nivel]
+    en, pela_certeza = SITUACAO[nivel], q['certeza']
     diz = {'automatico': ('lido e decidido por programas; nenhuma pessoa reviu', 'read and decided by programs; no person has reviewed it'),
-           'triado': ('parte dos pontos foi aceita por uma regra já provada, sem revisor', 'some flagged points were accepted by a rule already proved, with no reviewer'),
+           'triado': ('uma pessoa decidiu os pontos menos certos; os demais foram aceitos pela certeza calculada', 'one person decided the least certain points; the others were accepted by the computed certainty') if pela_certeza else ('parte dos pontos foi aceita por uma regra já provada, sem revisor', 'some flagged points were accepted by a rule already proved, with no reviewer'),
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
@@ -1174,9 +1211,9 @@ def notas_livro(osisid):
 
 ## Português
 
-{livro['nome']}, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
+{livro['nome'] + (', em tudo o que resta dele, transcrito' if any(q['corte']) else ', inteiro, transcrito')} das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
-- Pontos decididos por pessoas: {q['decididos']}. Aceitos por regra: {q['regra']}.
+- Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
 - Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
@@ -1184,9 +1221,9 @@ def notas_livro(osisid):
 
 ## English
 
-All that survives of {livro['nome_en']}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
+{'All that survives of ' + livro['nome_en'] if any(q['corte']) else livro['nome_en'] + ', complete'}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
-- Points decided by people: {q['decididos']}. Accepted by rule: {q['regra']}.
+- Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
 - Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
 - Letters lost in the surviving leaves: {q['lacunas']}.
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
@@ -1504,6 +1541,13 @@ def main(a):
         print(POR_EXTENSO.get(n, n), SITUACAO[n])
     elif cmd == 'formas' and len(r) == 1:
         gravar_formas(*r)
+    elif cmd == 'fila' and r == ['pesos']:
+        for c in filter(pronta, colunas()):
+            if arranjo(c).get('certeza'):
+                with open(P('pesos', c['coluna'] + '.json'), encoding='utf-8') as f:
+                    notas = json.load(f)
+                if any(d['id'] not in notas and d['tipo'] != 'lacuna' and len({x['linha'] for x in preparar(c)[0][d['_i'][0]:d['_i'][1]]}) < 2 for d in divergencias(c)):
+                    print(c['coluna'])
     elif cmd == 'fila' and r[:1] == ['exame'] and len(r) == 2:
         for c in filter(pronta, colunas()):
             if r[1] in arranjo(c).get('examinadores', ()) and not os.path.exists(P('exames', c['coluna'], r[1] + '.json')):

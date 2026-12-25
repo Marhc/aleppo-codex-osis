@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.28">
-<verse osisID="1Sam.28.20"><milestone type="line" n="1"/><seg type="x-duvidosa">וַיְ</seg> <seg type="x-duvidosa">מַהֵ֣רשָׁא֗וּלוַיִּפֹּ֤למְלֹא־קֽוֹמָתוֹ֙אַ֔רְצָהוַיִּרָ֥אמְאֹ֖דמִדִּבְרֵ֣ישְׁמוּאֵ֑לגַּם־כֹּ֨</seg> <seg type="x-duvidosa">חֲ־</seg><seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">היִה</seg> <seg type="x-duvidosa">ב֔וֹכִּ֣ילֹ֤אֵ֔אָכַל֙לֶ֔חֶםכָּל־הַיּ֖וֹםוְכָל־הַ</seg> <seg type="x-duvidosa">ל־יְלָה</seg></verse>
+<verse osisID="1Sam.28.20"><milestone type="line" n="1"/><seg type="x-duvidosa">וַיְמַ</seg> <seg type="x-duvidosa">הֵ֣ר</seg> <seg type="x-duvidosa">שָׁא֗וּל</seg> <seg type="x-duvidosa">וַיִּפֹּ֤ל</seg> <seg type="x-duvidosa">מְלֹא־</seg><seg type="x-duvidosa">קֽוֹמָתוֹ֙</seg> <seg type="x-duvidosa">אַ֔רְצָה</seg> <seg type="x-duvidosa">וַיִּרָ֥א</seg> <seg type="x-duvidosa">מְאֹ֖ד</seg> <seg type="x-duvidosa">מִדִּבְרֵ֣י</seg> <seg type="x-duvidosa">שְׁמוּאֵ֑ל</seg> <seg type="x-duvidosa">גַּם־</seg><seg type="x-duvidosa">כֹּ֨חֲ־</seg><seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">היִשְׂרָאֵ֔ליִתֵּ֥ןיְה</seg></verse>
 </chapter>
 </div>
 </osisText>

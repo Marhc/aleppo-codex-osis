@@ -1,12 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-1eb11fa378,leitura,consoantes,29,[תּ־תּ]ה,תּ־תּ,עֹּת־יוּמּ,כִּֽי־אַתָּ,,certeza
-0a234baffe,variante?,acentos,29,תּ־תּ[ה],ה,ה,ה֩,,certeza
-b07eccb4d2,leitura,consoantes,29,[]הוּה,,יּ,יְ,,certeza
-6ce4f11362,leitura,vogais,29,[ה]וּה,ה,הּ,ה,,certeza
-cb6a485e75,variante?,vogais acentos,29,ה[וּ]ה,וּ,וּ,וָ֨,,certeza
-0b427e45ed,leitura,consoantes,29,[]כֹּ־,,וּחֹּ,צְבָא֜וֹתאֱלֹהֵ֣ייִשְׂרָאֵ֗לגָּלִ֜יתָהאֶת־אֹ֤זֶןעַבְדְּךָ֙לֵאמֹ֔רבַּ֖יִתאֶבְנֶה־לָּ֑ךְעַל־,,certeza
-fb7ee8a7f6,leitura,vogais acentos,29,[כֹּ־],כֹּ־,כְּ־,כֵּ֗,,certeza
-bf41a058da,leitura,consoantes,29,[ר־]וֹּ,ר־,ר֗־,ןמָצָ֤אעַבְדְּךָ֙אֶת־לִבּ֔,,certeza
-3973f05a6a,leitura,vogais,29,ר־[וֹּ],וֹּ,וֹ,וֹ,,certeza
-f651a18996,leitura,consoantes,29,[ע]י֨,ע,נ֥וּיעַ,לְהִתְפַּלֵּ֣לאֵלֶ֔,,certeza
-aa209ee985,variante?,acentos,29,ע[י֨],י֨,י֨,י,,certeza
+1eb11fa378,leitura,consoantes,29,[תּ־תּ]ההוּה,תּ־תּ,עֹּת־יוּמּ,כִּֽי־אַתָּ,,certeza
+0a234baffe,variante?,acentos,29,תּ־תּ[ה]הוּה,ה,ה,ה֩,,certeza
+b07eccb4d2,leitura,consoantes,29,תּ־תּה[]הוּה,,יּ,יְ,,certeza
+6ce4f11362,leitura,vogais,29,תּ־תּה[ה]וּה,ה,הּ,ה,,certeza
+cb6a485e75,variante?,vogais acentos,29,תּ־תּהה[וּ]ה,וּ,וּ,וָ֨,,certeza
+450b177d0d,leitura,consoantes,29,[כֹּר]וֹּע,כֹּר,וּחֹּכְּר֗,צְבָא֜,,certeza
+3973f05a6a,leitura,vogais,29,כֹּר[וֹּ]ע,וֹּ,וֹ,וֹ,,certeza
+b888ca468f,leitura,consoantes,29,כֹּרוֹּ[עי֨],עי֨,נ֥וּיעַי֨,תאֱ,,certeza

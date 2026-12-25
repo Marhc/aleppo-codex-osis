@@ -1,22 +1,24 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-d78a2b67e6,variante?,acentos,24,וַיְדַ[בֵּ֤]ר,בֵּ֤,בֵּ֤,בֵּ֛,,certeza
-9131e3ce1f,variante?,consoantes,24,[]יְ־,,,אֶת־כָּל־דִּבְרֵ֥,,certeza
-123717bf3f,variante?,vogais acentos,24,[יְ־],יְ־,יְ־,י,,certeza
+b3a63ddc0b,variante?,consoantes,24,[וַיְ־],וַיְ־,וַיְ־,כָּל־,,certeza
+7b5e09b792,variante?,vogais,24,[דַ]בֵּ֤ריְ,דַ,דַ,דִּ,,certeza
+a9b64bf427,variante?,vogais acentos,24,דַ[בֵּ֤]ריְ,בֵּ֤,בֵּ֤,בְ,,certeza
+851e60fffd,variante?,vogais acentos,24,דַבֵּ֤[ר]יְ,ר,ר,רֵ֥,,certeza
+a26280a35e,variante?,vogais,24,דַבֵּ֤ר[יְ],יְ,יְ,י,,certeza
 27dd8893d5,variante?,vogais,24,[ה],ה,ה,הַ,,certeza
-2b0148d108,variante?,consoantes,24,[]וָ־ה֨,,,שִּׁירָֽה־הַזֹּ֖אתבְּאָזְנֵ֣יהָעָ֑םה֖וּא,,certeza
-1dec226986,variante?,vogais acentos,24,[וָ־]ה֨,וָ־,וָ־,וְ,,certeza
-4fdfd67f0d,variante?,acentos,24,וָ־[ה֨],ה֨,ה֨,ה,,certeza
-07130e4f71,variante?,consoantes,24,[אֶ־]ל,אֶ־,אֶ־,וֹשֵׁ֥עַבִּן־נֽוּןוַיְכַ֣,,certeza
-17acd708d8,variante?,acentos,24,מֹ[שֶׁ֔]ה,שֶׁ֔,שֶׁ֔,שֶׁ֗,,certeza
-c35ad7c637,variante?,consoantes,24,[]בְּעֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָר֨,,,לְדַ,,certeza
-48c004b293,variante?,vogais acentos,24,[בְּ]עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָר֨,בְּ,בְּ,בֵּ֛,,certeza
-2fe1764349,leitura,consoantes,24,בְּ[עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ]ר֨,עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ,עֶ֛מוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייִרֵח֑וֹלֶ֗ןבָּהָ,,,certeza
-0ef351ba40,variante?,acentos,26,בְּעֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ[ר֨],ר֨,ר֨,ר,,certeza
-f563eb355a,variante?,vogais,26,[אֲ],אֲ,אֲ,אֶ,,certeza
-f4e9c32f07,variante?,consoantes,26,[]שֶׁ֤־ראַתָּה֨עֹלֶ֣השֻׁ֔מָּ,,,ת־כָּל־הַדְּבָרִ֥יםהָאֵ֖לֶּהאֶל־כָּל־יִ,,certeza
-6f66f36dca,variante?,vogais acentos,26,[שֶׁ֤־]ראַתָּה֨עֹלֶ֣השֻׁ֔מָּ,שֶׁ֤־,שֶׁ֤־,שְׂ,,certeza
-ad78eaf511,variante?,vogais,26,שֶׁ֤־[ר]אַתָּה֨עֹלֶ֣השֻׁ֔מָּ,ר,ר,רָ,,certeza
-9d2ef45c09,variante?,vogais acentos,26,שֶׁ֤־ר[אַ]תָּה֨עֹלֶ֣השֻׁ֔מָּ,אַ,אַ,אֵֽ,,certeza
-b7410516fd,variante?,consoantes,26,שֶׁ֤־ראַ[תָּה֨עֹ]לֶ֣השֻׁ֔מָּ,תָּה֨עֹ,תָּה֨עֹ,,,certeza
-b1a38ec162,variante?,vogais acentos,26,שֶׁ֤־ראַתָּה֨עֹ[לֶ֣]השֻׁ֔מָּ,לֶ֣,לֶ֣,ל,,certeza
-8090633ae0,leitura,consoantes,26,שֶׁ֤־ראַתָּה֨עֹלֶ֣[השֻׁ֔מָּ],השֻׁ֔מָּ,השַׁ֔פּ,,,certeza
+2b0148d108,variante?,consoantes,24,[]וָ־ה֨אֶ־ל,,,שִּׁירָֽה־הַזֹּ֖אתבְּאָזְנֵ֣יהָעָ֑םה֖וּא,,certeza
+1dec226986,variante?,vogais acentos,24,[וָ־]ה֨אֶ־ל,וָ־,וָ־,וְ,,certeza
+4fdfd67f0d,variante?,acentos,24,וָ־[ה֨]אֶ־ל,ה֨,ה֨,ה,,certeza
+07130e4f71,variante?,consoantes,24,וָ־ה֨[אֶ־]ל,אֶ־,אֶ־,וֹשֵׁ֥עַבִּן־נֽוּןוַיְכַ֣,,certeza
+17acd708d8,variante?,acentos,24,מֹ[שֶׁ֔]הבְּעֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָר֨,שֶׁ֔,שֶׁ֔,שֶׁ֗,,certeza
+c35ad7c637,variante?,consoantes,24,מֹשֶׁ֔ה[]בְּעֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָר֨,,,לְדַ,,certeza
+48c004b293,variante?,vogais acentos,24,מֹשֶׁ֔ה[בְּ]עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָר֨,בְּ,בְּ,בֵּ֛,,certeza
+2fe1764349,leitura,consoantes,24,מֹשֶׁ֔הבְּ[עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ]ר֨,עֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ,עֶ֛מוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייִרֵח֑וֹלֶ֗ןבָּהָ,,,certeza
+0ef351ba40,variante?,acentos,26,מֹשֶׁ֔הבְּעֶ֛זמוֹאָ֔באֲשֶׁ֖רעַלפְּנֵ֣ייְרֵח֑וֹבָּהָ[ר֨],ר֨,ר֨,ר,,certeza
+f563eb355a,variante?,vogais,26,[אֲ]שֶׁ֤־ראַתָּה֨עֹלֶ֣השֻׁ֔מָּ,אֲ,אֲ,אֶ,,certeza
+f4e9c32f07,variante?,consoantes,26,אֲ[]שֶׁ֤־ראַתָּה֨עֹלֶ֣השֻׁ֔מָּ,,,ת־כָּל־הַדְּבָרִ֥יםהָאֵ֖לֶּהאֶל־כָּל־יִ,,certeza
+6f66f36dca,variante?,vogais acentos,26,אֲ[שֶׁ֤־]ראַתָּה֨עֹלֶ֣השֻׁ֔מָּ,שֶׁ֤־,שֶׁ֤־,שְׂ,,certeza
+ad78eaf511,variante?,vogais,26,אֲשֶׁ֤־[ר]אַתָּה֨עֹלֶ֣השֻׁ֔מָּ,ר,ר,רָ,,certeza
+9d2ef45c09,variante?,vogais acentos,26,אֲשֶׁ֤־ר[אַ]תָּה֨עֹלֶ֣השֻׁ֔מָּ,אַ,אַ,אֵֽ,,certeza
+b7410516fd,variante?,consoantes,26,אֲשֶׁ֤־ראַ[תָּה֨עֹ]לֶ֣השֻׁ֔מָּ,תָּה֨עֹ,תָּה֨עֹ,,,certeza
+b1a38ec162,variante?,vogais acentos,26,אֲשֶׁ֤־ראַתָּה֨עֹ[לֶ֣]השֻׁ֔מָּ,לֶ֣,לֶ֣,ל,,certeza
+8090633ae0,leitura,consoantes,26,אֲשֶׁ֤־ראַתָּה֨עֹלֶ֣[השֻׁ֔מָּ],השֻׁ֔מָּ,השַׁ֔פּ,,,certeza

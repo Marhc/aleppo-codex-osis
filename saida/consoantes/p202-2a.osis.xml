@@ -14,7 +14,7 @@
 <verse osisID="2Kgs.20.17">הנה ימים באים <milestone type="line" n="17"/>ונשא כל אשר בביתך <milestone type="line" n="18"/>ואשר אצרו אבתיך עד <milestone type="line" n="19"/>היום הזה בבלה <seg type="x-duvidosa">לא</seg> יותר <milestone type="line" n="20"/>דבר אמר יהוה</verse>
 <verse osisID="2Kgs.20.18">ומבניך אשר <milestone type="line" n="21"/>יצאו ממך אשר תוליד <seg type="x-ketiv"><seg type="x-duvidosa">יקח</seg></seg><note type="variant" subType="x-incerta"><catchWord>יקח</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="22"/>והיו סריסים בהיכל מלך <milestone type="line" n="23"/>בבל</verse>
 <verse osisID="2Kgs.20.19">ויאמר חזקיהו אל <milestone type="line" n="24"/>ישעיהו טוב דבר יהוה אשר <milestone type="line" n="25"/>דברת ויאמר הלוא אם שלום <milestone type="line" n="26"/>ואמת יהיה בימי</verse>
-<verse osisID="2Kgs.20.20">ויתר דברי <milestone type="line" n="27"/>חזקיהו וכל גבורתו ואשר <milestone type="line" n="28"/>עשה את הברכה ואת <seg type="x-duvidosa">התעל</seg></verse>
+<verse osisID="2Kgs.20.20">ויתר דברי <milestone type="line" n="27"/>חזקיהו וכל גבורתו ואשר <milestone type="line" n="28"/>עשה את הברכה ואת ה <seg type="x-duvidosa">תעל</seg></verse>
 </chapter>
 </div>
 </osisText>

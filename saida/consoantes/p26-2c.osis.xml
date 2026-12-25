@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.12">
-<verse osisID="Josh.12.24"><milestone type="line" n="19"/><seg type="x-duvidosa">מלךתרצהאחדכלמלכיםשלשיםואחד</seg></verse>
+<verse osisID="Josh.12.24"><milestone type="line" n="19"/><seg type="x-duvidosa">מלך</seg> <seg type="x-duvidosa">תרצה</seg> <seg type="x-duvidosa">אחד</seg> <seg type="x-duvidosa">כל</seg> <seg type="x-duvidosa">מלכים</seg> <seg type="x-duvidosa">שלשים</seg> <seg type="x-duvidosa">ואחד</seg></verse>
 </chapter>
 <chapter osisID="Josh.13">
-<verse osisID="Josh.13.1"><seg type="x-duvidosa">ויהושעזקןבאבימיםויאמריהוהא</seg> <seg type="x-duvidosa">ליו</seg> אתה זקנתה באת <seg type="x-duvidosa">בימים<milestone type="line" n="20"/>אתהארץהנשארתכלגלילות<milestone type="line" n="21"/>שרעלפנימצריםועדגבול<milestone type="line" n="22"/>סרניפלשתיםהעזתיוהאשדורי<milestone type="line" n="23"/>מתימןכלארץהבנעניומעדה<milestone type="line" n="24"/>האמרי</seg> <seg type="x-duvidosa">והארץנשאר</seg> <seg type="x-duvidosa">ה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">הרבה</seg> <seg type="x-duvidosa">מאד</seg> <seg type="x-duvidosa">לרשתה</seg></verse>
+<verse osisID="Josh.13.1"><seg type="x-duvidosa">ויהושע</seg> <seg type="x-duvidosa">זקן</seg> <seg type="x-duvidosa">בא</seg> <seg type="x-duvidosa">בימים</seg> <seg type="x-duvidosa">ויאמר</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">אליו</seg> אתה זקנתה באת <seg type="x-duvidosa">בימים<milestone type="line" n="20"/>אתהארץהנשארתכלגלילות<milestone type="line" n="21"/>שרעלפנימצריםועדגבול<milestone type="line" n="22"/>סרניפלשתיםהעזתיוהאשדורי<milestone type="line" n="23"/>מתימןכלארץהבנעניומעדה<milestone type="line" n="24"/>האמריוהארץהגכליוכל<milestone type="line" n="25"/>הרחרמוןעדלבואחמתכל</seg></verse>
 </chapter>
 </div>
 </osisText>

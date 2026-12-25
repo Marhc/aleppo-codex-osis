@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.9">
-<verse osisID="Isa.9.7"><milestone type="line" n="1"/><seg type="x-duvidosa">יביעקבו</seg> נפל בישראל</verse>
+<verse osisID="Isa.9.7"><milestone type="line" n="1"/><seg type="x-duvidosa">ינפל</seg> בישראל</verse>
 <verse osisID="Isa.9.8"><seg type="x-duvidosa">וידעו</seg> העם <milestone type="line" n="2"/>כלו אפרים ויושב שמרון <milestone type="line" n="3"/>בגאוה ובגדל לבב לאמר</verse>
 <verse osisID="Isa.9.9"><milestone type="line" n="4"/>לבנים נפלו וגזית נבנה <milestone type="line" n="5"/>שקמים גדעו וארזים <milestone type="line" n="6"/>נחליף</verse>
 <verse osisID="Isa.9.10">וישגב יהוה את <milestone type="line" n="7"/>צרי רצין עליו ואת איביו <milestone type="line" n="8"/>יסכסך</verse>

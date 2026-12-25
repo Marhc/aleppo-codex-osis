@@ -1,8 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-978486fc06,leitura,consoantes,4,[סֻּפםהִּנָּ֜ה]וּ,סֻּפםהִּנָּ֜ה,סֹמֹּםדּנֹּסְּוּרק,וַיְהִ֗יאַחֲרֵי֙מ֣וֹתיְה,,certeza
-5b527cfa45,leitura,vogais,4,נָּ֜ה[וּ],וּ,ו,וֹ,,certeza
-0b7a58c148,variante?,consoantes,4,[]ם־,,,שֻׁ֔עַוַֽיִּשְׁאֲלוּ֙בְּנֵ֣ייִשְׂרָאֵ֔לבַּיהוָ֖הלֵאמֹ֑רמִ֣ייַעֲלֶה־לָּ֧נוּאֶל־הַֽכְּנַעֲנִ֛יבַּתְּחִלָּ֖הלְהִלָּ֥חֶ,,certeza
-4e6998a03a,variante?,acentos,4,[ם־],ם־,ם־,ם,,certeza
-a005432434,leitura,consoantes,4,[שסׁ֨פֶיּא]וּת,שסׁ֨פֶיּא,טִַ֨פֵּיטִּטּמּ,בּֽ,,certeza
-e28e9490b9,variante?,vogais,5,שסׁ֨פֶיּא[וּ]ת,וּ,וּ,וֹ,,certeza
-2b87ffeb85,leitura,consoantes,5,שסׁ֨פֶיּאוּ[ת],ת,תוּחֹּוּתּםוּטַ֥ה,,,certeza
+978486fc06,leitura,consoantes,4,[סֻּפםהִּנָּ֜ה]וּםשסׁ֨,סֻּפםהִּנָּ֜ה,סֹמֹּםדּנֹּסְּוּרק,וַיְהִ֗יאַחֲרֵי֙מ֣וֹתיְה,,certeza
+5b527cfa45,leitura,vogais,4,סֻּפםהִּנָּ֜ה[וּ]םשסׁ֨,וּ,ו,וֹ,,certeza
+a986a6e2bc,leitura,consoantes,4,סֻּפםהִּנָּ֜הוּ[םשסׁ֨פֶיּא]וּ,םשסׁ֨פֶיּא,םטִַ֨פֵּיטִּטּמּ,שֻׁ֔עַוַֽיִּשְׁאֲל,,certeza
+9915e6da3c,variante?,acentos,5,פֶיּא[וּ],וּ,וּ,וּ֙,,certeza
+717a9b1311,leitura,consoantes,5,[ת],ת,תוּחֹּוּתּםוּטַ֥ה,בְּ,,certeza

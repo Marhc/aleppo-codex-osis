@@ -1,4 +1,5 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-82e733964d,leitura,consoantes,9,[יְ]רַ,יְ,וְ,י,,certeza
-924528ea5e,variante?,vogais acentos,9,יְ[רַ],רַ,רַ,רָ֖,,certeza
-b5a8ee1329,leitura,consoantes,9,[דֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔ז],דֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔ז,חֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔ז,ההַזֹּ֑אתעַ֖דתֻּמָּֽם,,certeza
+82e733964d,leitura,consoantes,9,[יְ]רַדֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔ז,יְ,וְ,י,,certeza
+924528ea5e,variante?,vogais acentos,9,יְ[רַ]דֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔ז,רַ,רַ,רָ֖,,certeza
+ac052dbb9e,leitura,consoantes,9,יְרַ[דֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔]ז,דֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔,חֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔,ההַ,,certeza
+a700f428aa,variante?,vogais acentos,9,יְרַדֵ֑ףיִפְרֹ֤שׂכְּנָפָיו֨יִקָּחֵ֔[ז],ז,ז,זֹּ֑,,certeza

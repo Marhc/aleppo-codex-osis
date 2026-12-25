@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.22">
-<verse osisID="Isa.22.5"><milestone type="line" n="1"/>מְהוּמָה וּמְבוּסָה וּמְבוּכָה <milestone type="line" n="2"/>לַאדֹנָי <seg type="x-duvidosa">יְהוִה</seg> צְבָאוֹת <seg type="x-duvidosa">בְּגֵי<milestone type="line" n="3"/>א</seg> חִזָּיוֹן מְקַרְקַר קִר וְשׁוֹעַ <milestone type="line" n="4"/>אֶל הָהָר</verse>
+<verse osisID="Isa.22.5"><milestone type="line" n="1"/>מְהוּמָה וּמְבוּסָה וּמְבוּכָה <milestone type="line" n="2"/>לַאדֹנָי <seg type="x-duvidosa">יְהוִה</seg> צְבָאוֹת בְּגֵי <milestone type="line" n="3"/><seg type="x-duvidosa">א</seg> חִזָּיוֹן מְקַרְקַר קִר וְשׁוֹעַ <milestone type="line" n="4"/>אֶל הָהָר</verse>
 <verse osisID="Isa.22.6">וְעֵילָם נָשָׂא <milestone type="line" n="5"/>אַשְׁפָּה בְּרֶכֶב אָדָם פָּרָשִׁים <milestone type="line" n="6"/>וְקִיר עֵרָה מָגֵן</verse>
 <verse osisID="Isa.22.7">וַיְהִי מִבְחַר <milestone type="line" n="7"/>עֲמָקַיִךְ מָלְאוּ רָכֶב <milestone type="line" n="8"/>וְהַפָּרָשִׁים שֹׁת שָׁתוּ <milestone type="line" n="9"/>הַשָּׁעְרָה</verse>
 <verse osisID="Isa.22.8">וַיְגַל אֵת מָסַךְ <milestone type="line" n="10"/>יְהוּדָה וַתַּבֵּט בַּיּוֹם הַהוּא <milestone type="line" n="11"/>אֶל נֶשֶׁק בֵּית הַיָּעַר</verse>

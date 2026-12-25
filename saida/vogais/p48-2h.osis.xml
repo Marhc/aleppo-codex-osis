@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.6">
-<verse osisID="Judg.6.8"><milestone type="line" n="15"/><seg type="x-duvidosa">יְהוָה</seg> <seg type="x-duvidosa">אִישׁנָבִיאאֶלבְּנֵייִשְׂרָ</seg> <seg type="x-duvidosa">אֹל</seg> <seg type="x-duvidosa">וַיִּ</seg> <seg type="x-duvidosa">אמֶרלָהֶםכֹּה</seg> <milestone type="line" n="16"/>אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל <seg type="x-duvidosa">א</seg> <milestone type="line" n="17"/><seg type="x-duvidosa">בִית</seg> <seg type="x-duvidosa">עֲבָדִיםוָאַצִּלאֶתְכֶםמ<milestone type="line" n="18"/>לָכֶםאֶתאַרְצָםוָאֹמְרָהלָכֶן<milestone type="line" n="19"/>שֶׁראַתֶּםיוֹשְׁבִיםבְּאַרְצָםוְ</seg></verse>
+<verse osisID="Judg.6.8"><milestone type="line" n="15"/><seg type="x-duvidosa">יְ</seg> <seg type="x-duvidosa">הוָהעַלאֹדוֹתמִדְיָן</seg> <seg type="x-duvidosa">וַיִּאמֶר</seg> <seg type="x-duvidosa">לָהֶם</seg> <seg type="x-duvidosa">כֹּה</seg> <milestone type="line" n="16"/>אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל <seg type="x-duvidosa">א<milestone type="line" n="17"/>בִית</seg> <seg type="x-duvidosa">עֲבָדִיםוָאַצִּלאֶתְכֶםמ<milestone type="line" n="18"/>לָכֶםאֶתאַרְצָםוָאֹמְרָהלָכֶן<milestone type="line" n="19"/>שֶׁראַתֶּםיוֹשְׁבִיםבְּאַרְצָםוְ</seg></verse>
 </chapter>
 </div>
 </osisText>

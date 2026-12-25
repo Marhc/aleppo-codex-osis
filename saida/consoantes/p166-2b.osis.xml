@@ -9,8 +9,8 @@
 <chapter osisID="1Kgs.15">
 <verse osisID="1Kgs.15.1"><milestone type="line" n="18"/>ובשנת שמנה עשרה למלך <milestone type="line" n="19"/>ירבעם בן נבט מלך אבים <milestone type="line" n="20"/>על יהודה</verse>
 <verse osisID="1Kgs.15.2">שלש שנים <milestone type="line" n="21"/>מלך בירושלם ושם אמו <milestone type="line" n="22"/>מעכה בת אבישלום</verse>
-<verse osisID="1Kgs.15.3">וילך <milestone type="line" n="23"/>בכל חטאות אביו אשר <milestone type="line" n="24"/>עשה לפניו ולא היה לבבו <milestone type="line" n="25"/>שלם עם יהוה אלהיו <seg type="x-duvidosa">כלב</seg> <milestone type="line" n="26"/><seg type="x-duvidosa">בדוד</seg> אביו</verse>
-<verse osisID="1Kgs.15.4">כי למען דוד<milestone type="line" n="27"/>נ תן יהוה אלהיו לו ניר</verse>
+<verse osisID="1Kgs.15.3">וילך <milestone type="line" n="23"/>בכל חטאות אביו אשר <milestone type="line" n="24"/>עשה לפניו ולא היה לבבו <milestone type="line" n="25"/>שלם עם יהוה אלהיו <seg type="x-duvidosa">כלב<milestone type="line" n="26"/>ב</seg> <seg type="x-duvidosa">דוד</seg> אביו</verse>
+<verse osisID="1Kgs.15.4">כי למען דוד <milestone type="line" n="27"/>נתן יהוה אלהיו לו ניר</verse>
 </chapter>
 </div>
 </osisText>

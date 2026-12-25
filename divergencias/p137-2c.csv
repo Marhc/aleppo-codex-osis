@@ -1,10 +1,10 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 1422a818cb,leitura,consoantes,7,[וִ֖]י,וִ֖,,וַ,,certeza
 112c0589be,variante?,vogais,7,וִ֖[י],י,י,יְ,,certeza
-b942a2f6df,variante?,consoantes,7,[]אֶ,,,חָרֵ֖ף,,certeza
-7eb21469fd,variante?,consoantes,7,[קְ־]רָ֑א,קְ־,קְ־,ת־יִשְׂ,,certeza
-f625aea754,variante?,acentos,7,קְ־[רָ֑]א,רָ֑,רָ֑,רָ,,certeza
-439ea1e63c,variante?,vogais acentos,7,קְ־רָ֑[א],א,א,אֵ֑,,certeza
+b942a2f6df,variante?,consoantes,7,[]אֶקְ־רָ֑א,,,חָרֵ֖ף,,certeza
+7eb21469fd,variante?,consoantes,7,אֶ[קְ־]רָ֑א,קְ־,קְ־,ת־יִשְׂ,,certeza
+f625aea754,variante?,acentos,7,אֶקְ־[רָ֑]א,רָ֑,רָ֑,רָ,,certeza
+439ea1e63c,variante?,vogais acentos,7,אֶקְ־רָ֑[א],א,א,אֵ֑,,certeza
 5e7c07280e,variante?,consoantes,7,[]וַיִּ,,,ל,,certeza
 54c5058e78,variante?,vogais,7,וַ[יִּ],יִּ,יִּ,יַּ,,certeza
 2c407fe202,variante?,consoantes,7,[]שְׁ־מַ֤עמֵ֨,,,כֵּ֨הוּ֙יְה֣וֹנָתָ֔ןבֶּן־,,certeza

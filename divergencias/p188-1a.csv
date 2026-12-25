@@ -1,7 +1,7 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-c447373616,leitura,vogais acentos,1,[הֹ]א,הֹ,הַֹּ֜,הָ,,certeza
-3154ea83b7,variante?,vogais,1,הֹ[א],א,א,אִ,,certeza
-92382054a6,leitura,consoantes,1,[ב],ב,ת,שָּׁ֨ההַזֹּ֜את,,certeza
+3936b60a71,leitura,vogais acentos,1,[הֹ]אב,הֹ,הַֹּ֜,הַ,,certeza
+ffc7eb0d7a,variante?,consoantes,1,הֹ[]אב,,,זֹּ֜,,certeza
+b518dd6038,leitura,consoantes,1,הֹא[ב],ב,ת,ת,,certeza
 ad2a6e63ac,leitura,vogais,2,וְ[נ]כֲלֶ֣נּוּ,נ,נֹ,נֹ,,certeza
 d9edf72c30,leitura,consoantes,2,וְנ[]כֲלֶ֣נּוּ,,א,א,,certeza
 7cbdda759f,leitura,vogais,2,וְנ[כֲ]לֶ֣נּוּ,כֲ,כְ,כְ,,certeza

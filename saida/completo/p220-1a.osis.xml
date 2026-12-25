@@ -18,7 +18,7 @@
 <chapter osisID="Isa.16">
 <verse osisID="Isa.16.1">שִׁלְחוּ־כַ֥ר מֹשֵֽׁל־אֶ֖רֶץ <milestone type="line" n="21"/>מִסֶּ֣לַע מִדְבָּ֑רָה אֶל־הַ֖ר בַּת־<milestone type="line" n="22"/>צִיּֽוֹן</verse>
 <verse osisID="Isa.16.2">וְהָיָ֥ה כְעוֹף־נוֹדֵ֖ד קֵ֣ן <milestone type="line" n="23"/>מְשֻׁלָּ֑ח תִּֽהְיֶ֨ינָה֙ בְּנ֣וֹת מוֹאָ֔ב <milestone type="line" n="24"/>מַעְבָּרֹ֖ת לְאַרְנֽוֹן</verse>
-<verse osisID="Isa.16.3"><seg type="x-ketiv">הָבִ֤יאִו</seg><note type="variant" subType="x-incerta"><catchWord>הביאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="25"/>עֵצָה֙ עֲשׂ֣וּ פְלִילָ֔ה שִׁ֧יתִי <milestone type="line" n="26"/><seg type="x-duvidosa">כַלַ֥יִל</seg> צִלֵּ֖ךְ בְּת֣וֹךְ צָהֳרָ֑יִם <milestone type="line" n="27"/>סַתְּרִי֙ נִדָּחִ֔ים נֹדֵ֖ד אַל־<seg type="x-duvidosa">תְּגַלִּֽי</seg></verse>
+<verse osisID="Isa.16.3"><seg type="x-ketiv">הָבִ֤יאִו</seg><note type="variant" subType="x-incerta"><catchWord>הביאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="25"/>עֵצָה֙ עֲשׂ֣וּ פְלִילָ֔ה שִׁ֧יתִי <milestone type="line" n="26"/><seg type="x-duvidosa">כַלַ֥יִל</seg> צִלֵּ֖ךְ בְּת֣וֹךְ צָהֳרָ֑יִם <milestone type="line" n="27"/>סַתְּרִי֙ נִדָּחִ֔ים נֹדֵ֖ד אַל־תְּגַלִּֽ <seg type="x-duvidosa">י</seg></verse>
 <verse osisID="Isa.16.4"><seg type="x-duvidosa">י<milestone type="line" n="28"/>ג֤וּרוּ</seg> בָךְ֙ נִדָּחַ֔י מוֹאָ֛ב הֱוִי־</verse>
 </chapter>
 </div>

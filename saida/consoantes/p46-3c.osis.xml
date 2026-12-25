@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.4">
-<verse osisID="Judg.4.24"><milestone type="line" n="19"/><seg type="x-duvidosa">בין</seg> <seg type="x-duvidosa">מלךכנעןעדאשרהכר</seg> <seg type="x-duvidosa">יתואתיביןמלךכנען</seg></verse>
+<verse osisID="Judg.4.24"><milestone type="line" n="19"/><seg type="x-duvidosa">בי</seg> <seg type="x-duvidosa">ן</seg> <seg type="x-duvidosa">מ</seg></verse>
 </chapter>
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.1"><seg type="x-duvidosa">ות</seg> <seg type="x-duvidosa">שרדבורהוברקבןאבינעםביוםההואלא</seg> <seg type="x-duvidosa">מר</seg></verse>
-<verse osisID="Judg.5.2"><seg type="x-duvidosa">בן</seg> <milestone type="line" n="20"/><seg type="x-duvidosa">זותוהלכיו<milestone type="line" n="21"/>חדלופרזון</seg> <seg type="x-duvidosa">בישראל</seg> <milestone type="line" n="22"/><seg type="x-duvidosa">בישראליבחר<milestone type="line" n="23"/>מגןאםיראה<milestone type="line" n="24"/>אללבי<milestone type="line" n="25"/>המתנדב</seg> עם ברכו</verse>
+<verse osisID="Judg.5.1"><seg type="x-duvidosa">ישמר</seg></verse>
+<verse osisID="Judg.5.2"><seg type="x-duvidosa">בן<milestone type="line" n="20"/>זותוהלכיו<milestone type="line" n="21"/>חדלופרזון</seg> <seg type="x-duvidosa">בישראל</seg> <milestone type="line" n="22"/><seg type="x-duvidosa">בישראליבחר<milestone type="line" n="23"/>מגןאםיראה<milestone type="line" n="24"/>אללבי<milestone type="line" n="25"/>המתנדב</seg> עם ברכו</verse>
 </chapter>
 </div>
 </osisText>

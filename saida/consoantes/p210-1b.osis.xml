@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.2">
-<verse osisID="Isa.2.4"><milestone type="line" n="29"/><seg type="x-duvidosa">הוכ</seg> <seg type="x-duvidosa">יחלעמים</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">רביםוכתתוחרבותםלאתיםוחניתות</seg> <seg type="x-duvidosa">יהםלמזמרותלא</seg> י <seg type="x-duvidosa">שאגויאלגויחרבולאילמדועודמלחמה</seg></verse>
+<verse osisID="Isa.2.4"><milestone type="line" n="29"/><seg type="x-duvidosa">הוכיח</seg> <seg type="x-duvidosa">לעמים</seg> <milestone type="line" n="30"/>רבי <seg type="x-duvidosa">ם</seg> <seg type="x-duvidosa">וכתתו</seg> <seg type="x-duvidosa">חרבותם</seg> <seg type="x-duvidosa">לאתים</seg> <seg type="x-duvidosa">וחניתותיהי</seg> <seg type="x-duvidosa">ה</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.10"><milestone type="line" n="1"/>עַל מִדִּין וְהֹלְכֵי עַל <seg type="x-duvidosa">דֶּרֶךְ<milestone type="line" n="2"/>שִׂיחוּ</seg></verse>
-<verse osisID="Judg.5.11"><seg type="x-duvidosa">מִקּוֹלמְחַצְצִיםבֵּין</seg> <seg type="x-duvidosa">מַשְׁאַבִּים<milestone type="line" n="3"/>שָׁםיְתַנּוּצִדְקוֹתיְהוָהצִדְקֹת</seg> <seg type="x-duvidosa">פִּרְזֹנוֹ</seg> <seg type="x-duvidosa">בְּיִשְׂרָאֵל<milestone type="line" n="4"/>אָזיָרְדוּלַשְּׁעָרִיםעַם</seg> <seg type="x-duvidosa">יְהוָה<milestone type="line" n="5"/>עוּרִידַּבְּרִישִׁיר<milestone type="line" n="6"/>אֲבִינֹעַם<milestone type="line" n="7"/>יְרַדלִיבַּגִּבּוֹרִים<milestone type="line" n="8"/>בַּעֲמָלֵק<milestone type="line" n="9"/>מָכִיריָרְדוּמְחֹקֲקִים<milestone type="line" n="10"/>סֹפֵר<milestone type="line" n="11"/>כֵּןבָּרָקבָּעֵמֶקשֻׁלַּח</seg></verse>
+<verse osisID="Judg.5.10"><milestone type="line" n="1"/>עַל מִדִּין וְהֹלְכֵי עַל דֶּרֶךְ <milestone type="line" n="2"/><seg type="x-duvidosa">שִׂיחוּ</seg></verse>
+<verse osisID="Judg.5.11"><seg type="x-duvidosa">מִקּוֹל</seg> <seg type="x-duvidosa">מְחַצְצִים</seg> <seg type="x-duvidosa">בֵּין</seg> מַשְׁאַבִּים <milestone type="line" n="3"/><seg type="x-duvidosa">שָׁם</seg> <seg type="x-duvidosa">יְתַנּוּ</seg> <seg type="x-duvidosa">צִדְקוֹת</seg> <seg type="x-duvidosa">יְהוָה</seg> <seg type="x-duvidosa">צִדְקֹת</seg> <seg type="x-duvidosa">פִּרְזֹנוֹ</seg> בְּיִשְׂרָאֵל <milestone type="line" n="4"/><seg type="x-duvidosa">אָז</seg> <seg type="x-duvidosa">יָרְדוּ</seg> <seg type="x-duvidosa">לַשְּׁעָרִים</seg> <seg type="x-duvidosa">עַם</seg> <seg type="x-duvidosa">יְהוָה<milestone type="line" n="5"/>עוּרִידַּבְּרִישִׁיר<milestone type="line" n="6"/>אֲבִינֹעַם<milestone type="line" n="7"/>יְרַדלִיבַּגִּבּוֹרִים<milestone type="line" n="8"/>בַּעֲמָלֵק<milestone type="line" n="9"/>מָכִיריָרְדוּמְחֹקֲקִים<milestone type="line" n="10"/>סֹפֵר<milestone type="line" n="11"/>כֵּןבָּרָקבָּעֵמֶקשֻׁלַּח</seg></verse>
 </chapter>
 </div>
 </osisText>

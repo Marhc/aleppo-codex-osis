@@ -1,9 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-63f875ffb0,variante?,vogais acentos,7,[לַ֥],לַ֥,לַ֥,ל,,certeza
-02bc1229cb,variante?,consoantes,7,[]ל,,,יִשְׂרָאֵ֛,,certeza
+63f875ffb0,variante?,vogais acentos,7,[לַ֥]ל,לַ֥,לַ֥,ל,,certeza
+02bc1229cb,variante?,consoantes,7,לַ֥[]ל,,,יִשְׂרָאֵ֛,,certeza
 f829c1ade3,variante?,consoantes,7,[צְ],צְ,צְ,מְאֹ֖דמִפְּנֵ֣ימִדְיָ֑ןוַיִּזְעֲק֥וּ,,certeza
 1459f4aa2c,variante?,vogais,7,[בָ]עִ֖י־,בָ,בָ,בְ,,certeza
 48df7e04ed,variante?,consoantes,7,בָ[עִ֖]י־,עִ֖,עִ֖,נֵֽ,,certeza
-e9148dd4c9,variante?,consoantes,7,[ם]רִקְ,ם,ם,יִשְׂ,,certeza
-28666e72e7,variante?,vogais,7,ם[רִ]קְ,רִ,רִ,רָ,,certeza
+e9148dd4c9,variante?,consoantes,7,[ם]רִקְמָ֑־ה,ם,ם,יִשְׂ,,certeza
+28666e72e7,variante?,vogais,7,ם[רִ]קְמָ֑־ה,רִ,רִ,רָ,,certeza
 3a31e0f1ff,variante?,consoantes,7,םרִ[קְמָ֑־]ה,קְמָ֑־,קְמָ֑־,אֵ֖לאֶל־יְ,,certeza

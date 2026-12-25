@@ -1,23 +1,18 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-188d8e6da9,variante?,vogais acentos,6,[הַ],הַ,הַ,הֶ֗,,certeza
-1815d8da30,variante?,consoantes,6,[]חַלּ֨וֹ,,,םוַיַּשְׁ,,certeza
-83295dac79,variante?,vogais acentos,6,[חַ]לּ֨וֹ,חַ,חַ,חִ֨,,certeza
-aa76a6726f,variante?,consoantes,6,חַ[לּ֨]וֹ,לּ֨,לּ֨,ית,,certeza
-cb3fd52bbf,variante?,vogais acentos,6,חַלּ֨[וֹ],וֹ,וֹ,וּ֙,,certeza
+188d8e6da9,variante?,vogais acentos,6,[הַ]חַלּ֨וֹ,הַ,הַ,הֶ֗,,certeza
+1815d8da30,variante?,consoantes,6,הַ[]חַלּ֨וֹ,,,םוַיַּשְׁ,,certeza
+83295dac79,variante?,vogais acentos,6,הַ[חַ]לּ֨וֹ,חַ,חַ,חִ֨,,certeza
+aa76a6726f,variante?,consoantes,6,הַחַ[לּ֨]וֹ,לּ֨,לּ֨,ית,,certeza
+cb3fd52bbf,variante?,vogais acentos,6,הַחַלּ֨[וֹ],וֹ,וֹ,וּ֙,,certeza
 2530936636,variante?,consoantes,6,[ןנִשְׁקְפָ֧הוַ]תְּ־,ןנִשְׁקְפָ֧הוַ,ןנִשְׁקְפָ֧הוַ,אֶ,,certeza
 7e0097e941,variante?,vogais,6,ןנִשְׁקְפָ֧הוַ[תְּ־],תְּ־,תְּ־,ת־,,certeza
-4a05f5b4ee,variante?,vogais,6,[יַ]בֵּ֛,יַ,יַ,יְ,,certeza
-9eada5fbd6,variante?,vogais acentos,6,יַ[בֵּ֛],בֵּ֛,בֵּ֛,ב֣,,certeza
-860a4afd0c,variante?,consoantes,6,[ב]אֵ֥ם,ב,ב,וּלהָ,,certeza
-69b690a991,variante?,vogais acentos,6,ב[אֵ֥]ם,אֵ֥,אֵ֥,אָ֔,,certeza
-995fb7d54d,variante?,consoantes,6,באֵ֥[םלָ־],םלָ־,םלָ־,רֶץעַד־,,certeza
-d11cd30443,variante?,vogais acentos,7,[ב֔]וֹא,ב֔,ב֔,בּ,,certeza
-48e29d3daf,variante?,vogais,7,ב֔וֹ[א],א,א,אֲ,,certeza
-5c9074cad2,leitura,consoantes,7,[פַ֜־]שָׂר,פַ֜־,כַה,ךָ֖עַזָּ֑הוְלֹֽא־יַשְׁאִ֤ירוּמִֽחְיָה֙בְּיִ,,certeza
-b2b29286a9,variante?,vogais,8,פַ֜־[שָׂ]ר,שָׂ,שָׂ,שְׂ,,certeza
-9d582b7e9d,variante?,vogais,8,פַ֜־שָׂ[ר],ר,ר,רָ,,certeza
-5b234ae399,variante?,consoantes,8,[]וֹתֶ֖יהָ,,,אֵ֔ל,,certeza
-c83404b175,variante?,vogais,8,[וֹ]תֶ֖יהָ,וֹ,וֹ,וְ,,certeza
-7570ec448d,variante?,consoantes,8,וֹ[תֶ֖י]הָ,תֶ֖י,תֶ֖י,שֶׂ֥,,certeza
-0f28c8b1f7,variante?,vogais,8,וֹתֶ֖י[הָ],הָ,הָ,ה,,certeza
-c7c7566eed,variante?,consoantes,8,[תַּעֲנֶ֑ינָּה],תַּעֲנֶ֑ינָּה,תַּעֲנֶ֑ינָּה,וָשׁ֖וֹרוַחֲמֽוֹר,,certeza
+4a05f5b4ee,variante?,vogais,6,[יַ]בֵּ֛באֵ֥םלָ־,יַ,יַ,יְ,,certeza
+9eada5fbd6,variante?,vogais acentos,6,יַ[בֵּ֛]באֵ֥םלָ־,בֵּ֛,בֵּ֛,ב֣,,certeza
+860a4afd0c,variante?,consoantes,6,יַבֵּ֛[ב]אֵ֥םלָ־,ב,ב,וּלהָ,,certeza
+69b690a991,variante?,vogais acentos,6,יַבֵּ֛ב[אֵ֥]םלָ־,אֵ֥,אֵ֥,אָ֔,,certeza
+995fb7d54d,variante?,consoantes,6,יַבֵּ֛באֵ֥[םלָ־],םלָ־,םלָ־,רֶץעַד־,,certeza
+d11cd30443,variante?,vogais acentos,7,[ב֔]וֹאפַ֜שָׂרוֹתֶ֖יהָתַּעֲנֶ֑ינָּה,ב֔,ב֔,בּ,,certeza
+48e29d3daf,variante?,vogais,7,ב֔וֹ[א]פַ֜שָׂרוֹתֶ֖יהָתַּעֲנֶ֑ינָּה,א,א,אֲ,,certeza
+35d2ebf2ee,leitura,consoantes,7,ב֔וֹא[פַ֜שָׂרוֹתֶ֖י]הָתַּעֲנֶ֑ינָּה,פַ֜שָׂרוֹתֶ֖י,כַהשָׂרוֹתֶ֖י,ךָ֖עַזָּ֑,,certeza
+0f28c8b1f7,variante?,vogais,8,ב֔וֹאפַ֜שָׂרוֹתֶ֖י[הָ]תַּעֲנֶ֑ינָּה,הָ,הָ,ה,,certeza
+ab5cf1f9b1,variante?,consoantes,8,ב֔וֹאפַ֜שָׂרוֹתֶ֖יהָ[תַּעֲנֶ֑ינָּה],תַּעֲנֶ֑ינָּה,תַּעֲנֶ֑ינָּה,,,certeza

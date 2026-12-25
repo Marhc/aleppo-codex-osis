@@ -1,4 +1,5 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-554bbd6868,leitura,consoantes,28,וּ[אשֹּ־שׂ֣תּ־הּ]וּוּשֵבֵּ,אשֹּ־שׂ֣תּ־הּ,זּ֣,אאֶת־יִשְׂרָאֵ֑לוְהַ֨מִּלְחָמָ֔העָבְרָ֖האֶת־בֵּ֥יתאָֽ,,certeza
-cac4544a3c,leitura,vogais,28,הּ[וּ]וּשֵבֵּ,וּ,וּׁ,וֶ,,certeza
-1d7a01fc66,leitura,consoantes,28,הּוּ[וּשֵבֵּ],וּשֵבֵּ,,ן,,certeza
+394da10152,variante?,vogais,28,[וּ]אשֹּשׂ֣,וּ,וּ,וֹ,,certeza
+3dfc406b15,leitura,consoantes,28,וּ[אשֹּשׂ֣תּהּ]וּוּשֵ,אשֹּשׂ֣תּהּ,זּ֣,שַׁעיְה,,certeza
+853610eeff,leitura,vogais acentos,28,תּהּ[וּ]וּשֵ,וּ,וּׁ,וָ֛,,certeza
+9d212fed07,leitura,consoantes,28,תּהּוּ[וּשֵבֵּ],וּשֵבֵּ,,הבַּ,,certeza

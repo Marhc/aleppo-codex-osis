@@ -1,7 +1,7 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-2518c0a7de,leitura,consoantes,1,[לִ֖הְּהבַלַּ֥־],לִ֖הְּהבַלַּ֥־,וּוּאוּדּא,םהַה֔וּאיִשְׁעֶ֥ההָאָדָ֖םעַל־עֹשֵׂ֑הוּוְעֵ,,certeza
-e9c93f389a,leitura,vogais,1,[י]הֵּיִֵָֹוַּ,י,יִ,י,,certeza
-168fd71d55,leitura,consoantes,1,י[הֵּ]יִֵָֹוַּ,הֵּ,יםוּמַּחִ֖,נָ֕,,certeza
-636b8df771,leitura,vogais,1,יהֵּ[יִֵָֹ]וַּ,יִֵָֹ,יּ,י,,certeza
-52b5a473a6,leitura,vogais,1,יהֵּיִֵָֹ[וַּ],וַּ,וּ,ו,,certeza
-e24c551754,leitura,consoantes,1,[ל־],ל־,בוּוֹ,אֶל־,,certeza
+728399242d,leitura,consoantes,1,[לִ֖הְּהבַלַּ֥]יהֵּיִֵָֹוַּל־,לִ֖הְּהבַלַּ֥,וּוּאוּדּא,שֵׂ֑הוּוְעֵ,,certeza
+e9c93f389a,leitura,vogais,1,בַלַּ֥[י]הֵּיִֵָֹוַּל־,י,יִ,י,,certeza
+168fd71d55,leitura,consoantes,1,בַלַּ֥י[הֵּ]יִֵָֹוַּל־,הֵּ,יםוּמַּחִ֖,נָ֕,,certeza
+636b8df771,leitura,vogais,1,בַלַּ֥יהֵּ[יִֵָֹ]וַּל־,יִֵָֹ,יּ,י,,certeza
+52b5a473a6,leitura,vogais,1,בַלַּ֥יהֵּיִֵָֹ[וַּ]ל־,וַּ,וּ,ו,,certeza
+e24c551754,leitura,consoantes,1,בַלַּ֥יהֵּיִֵָֹוַּ[ל־],ל־,בוּוֹ,אֶל־,,certeza

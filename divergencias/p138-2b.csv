@@ -1,13 +1,14 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-46ad7d6c19,leitura,consoantes,4,[רלִמְשִׁ]י,רלִמְשִׁ,דלִמְשִׁ,רֵ֥,,certeza
-f783206b4a,variante?,consoantes,4,[]ח֛,,,דָוִ֖דהָאַֽ,,certeza
-fb155fb436,variante?,vogais acentos,4,[ח֛],ח֛,ח֛,חֲ,,certeza
-0ae52e58f5,leitura,consoantes,4,[וֹדּ]וִ֣ד,וֹדּ,וֹוּ,רֹנִ֑יםנְאֻ֧םדָּ,,certeza
+fdcb3ecf72,leitura,consoantes,4,[רלִמְשִׁ]יח֛וֹ,רלִמְשִׁ,דלִמְשִׁ,רֹנִ֑,,certeza
+ad93607153,leitura,consoantes,4,רלִמְשִׁי[ח֛וֹדּ]וִ֣ד,ח֛וֹדּ,ח֛וֹוּ,םנְאֻ֧םדָּ,,certeza
 e348ddfb7a,variante?,vogais,5,יִ[שִׁ֗]י,שִׁ֗,שִׁ֗,שַׁ֗,,certeza
 698222cffb,leitura,vogais,5,[הֶ֣]קַם,הֶ֣,הֹ֣,הֻ֣,,certeza
 6f02bc839e,leitura,acentos,5,הֶ֣[קַ]ם,קַ,קַ֣,קַ,,certeza
 7472e3c762,leitura,vogais,5,עָ֔[לְ],לְ,ל,ל,,certeza
-c927420f89,variante?,consoantes,6,[]ת֖־וֹ,,,מְשִׁ֨יחַ֙אֱלֹהֵ֣ייַֽעֲקֹ֔בוּנְעִ֖יםזְמִר֥וֹתיִשְׂרָאֵֽלר֥וּחַיְהוָ֖הדִּבֶּר־בִּ֑יוּמִלָּ,,certeza
-4d56f87b97,leitura,acentos,6,[ת֖־]וֹ,ת֖־,ת־,ת֖,,certeza
+26dd2b6abf,leitura,consoantes,6,[ת֖וֹעַללְ]שׁוֹנִ֥יאָמַר֨,ת֖וֹעַללְ,תוֹעַללְ,מְ,,certeza
+07c206aa25,variante?,vogais acentos,6,ת֖וֹעַללְ[שׁ]וֹנִ֥יאָמַר֨,שׁ,שׁ,שִׁ֨,,certeza
+34012844d0,variante?,consoantes,6,ת֖וֹעַללְשׁ[וֹנִ֥]יאָמַר֨,וֹנִ֥,וֹנִ֥,,,certeza
+03653ee6e1,variante?,consoantes,6,ת֖וֹעַללְשׁוֹנִ֥י[אָמַר֨],אָמַר֨,אָמַר֨,חַ֙,,certeza
 6b9c0c1c17,conferir,,6,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
-d70431ede7,leitura,consoantes,6,יִשְׂרָאֵ֔[],,ים,,,certeza
+1009788e9f,variante?,vogais acentos,6,[יִ]שְׂרָאֵ֔,יִ,יִ,יַֽ,,certeza
+f087332fc4,leitura,consoantes,6,יִ[שְׂרָאֵ֔],שְׂרָאֵ֔,שְׂרָאֵ֔ים,עֲקֹ֔ב,,certeza

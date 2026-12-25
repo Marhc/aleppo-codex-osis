@@ -14,7 +14,7 @@
 <verse osisID="2Kgs.20.17">הִנֵּה יָמִים בָּאִים <milestone type="line" n="17"/>וְנִשָּׂא כָּל אֲשֶׁר בְּבֵיתֶךָ <milestone type="line" n="18"/>וַאֲשֶׁר אָצְרוּ אֲבֹתֶיךָ עַד <milestone type="line" n="19"/>הַיּוֹם הַזֶּה בָּבֶלָה <seg type="x-duvidosa">לֹא</seg> יִוָּתֵר <milestone type="line" n="20"/>דָּבָר אָמַר יְהוָה</verse>
 <verse osisID="2Kgs.20.18">וּמִבָּנֶיךָ אֲשֶׁר <milestone type="line" n="21"/>יֵצְאוּ מִמְּךָ אֲשֶׁר תּוֹלִיד <seg type="x-ketiv"><seg type="x-duvidosa">יִקָּח</seg></seg><note type="variant" subType="x-incerta"><catchWord>יקח</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="22"/>וְהָיוּ סָרִיסִים בְּהֵיכַל מֶלֶךְ <milestone type="line" n="23"/>בָּבֶל</verse>
 <verse osisID="2Kgs.20.19">וַיֹּאמֶר חִזְקִיָּהוּ אֶל <milestone type="line" n="24"/>יְשַׁעְיָהוּ טוֹב דְּבַר יְהוָה אֲשֶׁר <milestone type="line" n="25"/>דִּבַּרְתָּ וַיֹּאמֶר הֲלוֹא אִם שָׁלוֹם <milestone type="line" n="26"/>וֶאֱמֶת יִהְיֶה בְיָמָי</verse>
-<verse osisID="2Kgs.20.20">וְיֶתֶר דִּבְרֵי <milestone type="line" n="27"/>חִזְקִיָּהוּ וְכָל גְּבוּרָתוֹ וַאֲשֶׁר <milestone type="line" n="28"/>עָשָׂה אֶת הַבְּרֵכָה וְאֶת <seg type="x-duvidosa">הַתְּעָל</seg></verse>
+<verse osisID="2Kgs.20.20">וְיֶתֶר דִּבְרֵי <milestone type="line" n="27"/>חִזְקִיָּהוּ וְכָל גְּבוּרָתוֹ וַאֲשֶׁר <milestone type="line" n="28"/>עָשָׂה אֶת הַבְּרֵכָה וְאֶת הַ <seg type="x-duvidosa">תְּעָל</seg></verse>
 </chapter>
 </div>
 </osisText>

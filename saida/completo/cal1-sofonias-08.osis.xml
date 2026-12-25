@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
-<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">י</seg> <seg type="x-duvidosa">ת</seg> <seg type="x-duvidosa">יִשְׂרָאֵ֜ללֹֽא־יַעֲשׂ֤וּעַוְלָה֙וְלֹא־יְדַבְּר֣וּכָזָ֔בוְלֹֽא־</seg>יִמָּצֵ֥א בְּפִיהֶ֖ם <milestone type="line" n="2"/>לְשׁ֣וֹן <seg type="x-duvidosa">תַּרְמִ֑ית</seg> <seg type="x-duvidosa">כִּי־</seg>הֵ֛מָּה יִרְע֥וּ <milestone type="line" n="3"/>וְרָבְצ֖וּ וְאֵ֥ין <seg type="x-duvidosa">מַחֲרִֽיד</seg></verse>
+<verse osisID="Zeph.3.13"><milestone type="line" n="1"/><seg type="x-duvidosa">יָב</seg> <seg type="x-duvidosa">יְלֹֽא־</seg>יִמָּצֵ֥א בְּפִיהֶ֖ם <milestone type="line" n="2"/>לְשׁ֣וֹן <seg type="x-duvidosa">תַּרְמִ֑ית</seg> <seg type="x-duvidosa">כִּי־</seg>הֵ֛מָּה יִרְע֥וּ <milestone type="line" n="3"/>וְרָבְצ֖וּ וְאֵ֥ין <seg type="x-duvidosa">מַחֲרִֽיד</seg></verse>
 </chapter>
 </div>
 </osisText>

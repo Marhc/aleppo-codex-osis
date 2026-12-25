@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.12">
-<verse osisID="Josh.12.24"><milestone type="line" n="19"/><seg type="x-duvidosa">מֶלֶךְתִּרְצָהאֶחָדכָּלמְלָכִיםשְׁלֹשִׁיםוְאֶחָד</seg></verse>
+<verse osisID="Josh.12.24"><milestone type="line" n="19"/><seg type="x-duvidosa">מֶלֶךְ</seg> <seg type="x-duvidosa">תִּרְצָה</seg> <seg type="x-duvidosa">אֶחָד</seg> <seg type="x-duvidosa">כָּל</seg> <seg type="x-duvidosa">מְלָכִים</seg> <seg type="x-duvidosa">שְׁלֹשִׁים</seg> <seg type="x-duvidosa">וְאֶחָד</seg></verse>
 </chapter>
 <chapter osisID="Josh.13">
-<verse osisID="Josh.13.1"><seg type="x-duvidosa">וִיהוֹשֻׁעַזָקֵןבָּאבַּיָּמִיםוַיֹּאמֶריְהוָהאֵ</seg> <seg type="x-duvidosa">לָיו</seg> אַתָּה זָקַנְתָּה בָּאתָ <seg type="x-duvidosa">בַיָּמִים<milestone type="line" n="20"/>אתהָאָרֶץהַנִּשְׁאָרֶתכָּלגְּלִילוֹת<milestone type="line" n="21"/>שֶׁרעַלפְּנֵימִצְרַיִםוְעַדגְּבוּל<milestone type="line" n="22"/>סַרְנֵיפְלִשְׁתִּיםהָעַזָּתִיוְהָאַשְׁדּוֹרִי<milestone type="line" n="23"/>מִתֵּימָןכָּלאֶרֶץהַבְּנַעֲנִיוּמְעָדָה<milestone type="line" n="24"/>הְאֱמֹרִי</seg> <seg type="x-duvidosa">וְהָאָרֶץנִשְׁאֲרָ</seg> <seg type="x-duvidosa">הַ</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">הַרְבֵּה</seg> <seg type="x-duvidosa">מאֹד</seg> <seg type="x-duvidosa">לְרִשְׁתהּ</seg></verse>
+<verse osisID="Josh.13.1"><seg type="x-duvidosa">וִיהוֹשֻׁעַ</seg> <seg type="x-duvidosa">זָקֵן</seg> <seg type="x-duvidosa">בָּא</seg> <seg type="x-duvidosa">בַּיָּמִים</seg> <seg type="x-duvidosa">וַיֹּאמֶר</seg> <seg type="x-duvidosa">יְהוָה</seg> <seg type="x-duvidosa">אֵלָיו</seg> אַתָּה זָקַנְתָּה בָּאתָ <seg type="x-duvidosa">בַיָּמִים<milestone type="line" n="20"/>אתהָאָרֶץהַנִּשְׁאָרֶתכָּלגְּלִילוֹת<milestone type="line" n="21"/>שֶׁרעַלפְּנֵימִצְרַיִםוְעַדגְּבוּל<milestone type="line" n="22"/>סַרְנֵיפְלִשְׁתִּיםהָעַזָּתִיוְהָאַשְׁדּוֹרִי<milestone type="line" n="23"/>מִתֵּימָןכָּלאֶרֶץהַבְּנַעֲנִיוּמְעָדָה<milestone type="line" n="24"/>הְאֱמֹרִיוְהָאָרֶץהַגִּכְלִיוְכָל<milestone type="line" n="25"/>הַרחֶרְמוֹןעַדלְבוֹאחֲמָתכָּל</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,9 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-fa67eebb32,variante?,vogais,1,[וּ],וּ,וּ,וְ,,certeza
-e9f1b35265,variante?,consoantes,1,[]כַ־,,,אִם־לֹ֤אתִשְׁמְעוּ֙בְּק֣וֹליְהוָ֔הוּמְרִיתֶ֖םאֶת־פִּ֣ייְהוָ֑הוְהָיְתָ֧היַד־יְהוָ֛הבָּ,,certeza
-ccb1186ad4,variante?,vogais acentos,1,[כַ־],כַ־,כַ־,כֶ֖,,certeza
-8d945814c9,variante?,consoantes,1,[]אֲבֹתֵיכֶ֥ם,,,םוּבַ,,certeza
-eab45d932d,conferir,,1,[אֲ]בֹתֵיכֶ֥ם,אֲ,אֲ,אֲ,,certeza
+9f0630e493,variante?,consoantes,1,וּ[כַ]אֲבֹתֵיכֶ֥ם,כַ,כַ,בַ,,certeza
+eab45d932d,conferir,,1,וּכַ[אֲ]בֹתֵיכֶ֥ם,אֲ,אֲ,אֲ,,certeza
 935589d920,leitura,vogais,1,הִתְיַ[צְּ]ב֣וּ,צְּ,צְ,צְּ,,certeza
 066846c3ca,conferir,,3,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
 1a14fca9a5,conferir,,4,[הֲ]ל֤וֹא,הֲ,הֲ,הֲ,,certeza

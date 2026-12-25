@@ -37,17 +37,17 @@ c02d29980b,variante?,vogais,22,[א],א,א,אֲ,,certeza
 8cc88b9e23,leitura,consoantes,22,[כָ֧]כֶל־,כָ֧,אמַע,נַ֖חְנוּכְּ,,certeza
 9f391aec7b,leitura,vogais acentos,22,כָ֧[כֶ]ל־,כֶ,כָ֞,כָ,,certeza
 4329dace17,leitura,consoantes,22,הַ[גּ]וֹיִ֑ם,גּ,נּ,גּ,,certeza
-4ab5c6478a,leitura,vogais,23,וּשְׁפָטָ֤נ[וּ],וּ,ו,וּ,,certeza
-92fd1c34a5,variante?,consoantes,23,[]כַבר,,,מַלְ,,certeza
-1fb5273c39,leitura,vogais acentos,23,[כַ]בר,כַ,כַ֤,כֵּ֨,,certeza
-29a786c8d5,leitura,consoantes,23,כַ[בררפֶ]א,בררפֶ,יְּאאאתֶ,נוּ֙וְיָצָ֣,,certeza
+4ab5c6478a,leitura,vogais,23,וּשְׁפָטָ֤נ[וּ]כַבררפֶא,וּ,ו,וּ,,certeza
+92fd1c34a5,variante?,consoantes,23,וּשְׁפָטָ֤נוּ[]כַבררפֶא,,,מַלְ,,certeza
+1fb5273c39,leitura,vogais acentos,23,וּשְׁפָטָ֤נוּ[כַ]בררפֶא,כַ,כַ֤,כֵּ֨,,certeza
+29a786c8d5,leitura,consoantes,23,וּשְׁפָטָ֤נוּכַ[בררפֶ]א,בררפֶ,יְּאאאתֶ,נוּ֙וְיָצָ֣,,certeza
 6ba7cbe79e,variante?,vogais,23,[לַ]פְנִ֔ינוּ,לַ,לַ,לְ,,certeza
 b437156709,leitura,vogais,23,לַ[פְ]נִ֔ינוּ,פְ,פְּ,פָ,,certeza
 84bb7176ea,leitura,vogais,23,לַפְ[נִ֔]ינוּ,נִ֔,נֵ֔,נֵ֔,,certeza
-bfeb4ce71b,variante?,vogais,24,[מַ]לֶגְרֹתֵ֥,מַ,מַ,מִ,,certeza
-0a8a711faf,leitura,vogais,24,מַ[לֶ]גְרֹתֵ֥,לֶ,לְ,לְ,,certeza
-8f1bbd4183,leitura,consoantes,24,מַלֶ[גְרֹ]תֵ֥,גְרֹ,פָיּח,חֲמֹ,,certeza
-e467fd7862,leitura,consoantes,24,[]יומָּשְׁמַ֛ע,,נוְּ,נוּוַ,,certeza
-d1afe270cd,leitura,vogais,24,[י]ומָּשְׁמַ֛ע,י,יּ,יִּ,,certeza
-8ef11c3184,leitura,consoantes,24,י[ומָּ]שְׁמַ֛ע,ומָּ,,,,certeza
-3881f1039f,leitura,consoantes,24,יומָּשְׁ[מַ֛]ע,מַ֛,בַ֧,מַ֣,,certeza
+bfeb4ce71b,variante?,vogais,24,[מַ]לֶגְרֹתֵ֥יומָּשְׁמַ֛ע,מַ,מַ,מִ,,certeza
+0a8a711faf,leitura,vogais,24,מַ[לֶ]גְרֹתֵ֥יומָּשְׁמַ֛ע,לֶ,לְ,לְ,,certeza
+8f1bbd4183,leitura,consoantes,24,מַלֶ[גְרֹ]תֵ֥יומָּשְׁמַ֛ע,גְרֹ,פָיּח,חֲמֹ,,certeza
+e467fd7862,leitura,consoantes,24,מַלֶגְרֹתֵ֥[]יומָּשְׁמַ֛ע,,נוְּ,נוּוַ,,certeza
+d1afe270cd,leitura,vogais,24,מַלֶגְרֹתֵ֥[י]ומָּשְׁמַ֛ע,י,יּ,יִּ,,certeza
+8ef11c3184,leitura,consoantes,24,מַלֶגְרֹתֵ֥י[ומָּ]שְׁמַ֛ע,ומָּ,,,,certeza
+3881f1039f,leitura,consoantes,24,מַלֶגְרֹתֵ֥יומָּשְׁ[מַ֛]ע,מַ֛,בַ֧,מַ֣,,certeza

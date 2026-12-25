@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.5">
-<verse osisID="Judg.5.10"><milestone type="line" n="1"/>על מדין והלכי על <seg type="x-duvidosa">דרך<milestone type="line" n="2"/>שיחו</seg></verse>
-<verse osisID="Judg.5.11"><seg type="x-duvidosa">מקולמחצציםבין</seg> <seg type="x-duvidosa">משאבים<milestone type="line" n="3"/>שםיתנוצדקותיהוהצדקת</seg> <seg type="x-duvidosa">פרזנו</seg> <seg type="x-duvidosa">בישראל<milestone type="line" n="4"/>אזירדולשעריםעם</seg> <seg type="x-duvidosa">יהוה<milestone type="line" n="5"/>עורידברישיר<milestone type="line" n="6"/>אבינעם<milestone type="line" n="7"/>ירדליבגבורים<milestone type="line" n="8"/>בעמלק<milestone type="line" n="9"/>מכירירדומחקקים<milestone type="line" n="10"/>ספר<milestone type="line" n="11"/>כןברקבעמקשלח</seg></verse>
+<verse osisID="Judg.5.10"><milestone type="line" n="1"/>על מדין והלכי על דרך <milestone type="line" n="2"/><seg type="x-duvidosa">שיחו</seg></verse>
+<verse osisID="Judg.5.11"><seg type="x-duvidosa">מקול</seg> <seg type="x-duvidosa">מחצצים</seg> <seg type="x-duvidosa">בין</seg> משאבים <milestone type="line" n="3"/><seg type="x-duvidosa">שם</seg> <seg type="x-duvidosa">יתנו</seg> <seg type="x-duvidosa">צדקות</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">צדקת</seg> <seg type="x-duvidosa">פרזנו</seg> בישראל <milestone type="line" n="4"/><seg type="x-duvidosa">אז</seg> <seg type="x-duvidosa">ירדו</seg> <seg type="x-duvidosa">לשערים</seg> <seg type="x-duvidosa">עם</seg> <seg type="x-duvidosa">יהוה<milestone type="line" n="5"/>עורידברישיר<milestone type="line" n="6"/>אבינעם<milestone type="line" n="7"/>ירדליבגבורים<milestone type="line" n="8"/>בעמלק<milestone type="line" n="9"/>מכירירדומחקקים<milestone type="line" n="10"/>ספר<milestone type="line" n="11"/>כןברקבעמקשלח</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,5 +1,5 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-fe986a4a89,leitura,consoantes,1,[ש֥],ש֥,בט֥,שְׁלַ֨חהַמֶּ֜לֶךְוַיִּקְרָ֣אלְשִׁמְעִ֗יוַיֹּ֨אמֶראֵלָ֜יוהֲל֧וֹאהִשְׁבַּעְתִּ֣יךָבַֽיהוָ֗הוָאָעִ֤דבְּךָ֙לֵאמֹ֔רבְּי֣וֹםצֵאתְךָ֗וְהָֽלַכְתָּ֙אָ֣נֶהוָאָ֔נָהיָדֹ֥עַתֵּדַ֖עכִּ֣ימ֣וֹתתָּמ֑וּתוַתֹּ֧אמֶראֵלַ֛יט֥,,certeza
+75ec68b953,leitura,consoantes,1,[ש֥]וֹב,ש֥,בט֥,ט֥,,certeza
 efb34db8fe,conferir,,1,שָׁמָ֥[עְ]תִּי,עְ,עְ,עְ,,certeza
 a0b268d57e,leitura,vogais,2,שָׁמַ֔רְ[תָ],תָ,תָּ,תָּ,,certeza
 db4c08ac9c,leitura,consoantes,2,שְׁ[כֻ]עַ֣ת,כֻ,בֻ,בֻ,,certeza

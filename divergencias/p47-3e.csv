@@ -1,12 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-128b738e37,variante?,vogais,17,[מְּ],מְּ,מְּ,מָּ,,certeza
-658972761a,variante?,consoantes,17,[סִ],סִ,סִ,היָשַׁ֗בְתָּבֵּ֚יןהַֽמִּשְׁפְּתַ֔יִם,,certeza
-543384ce4c,variante?,vogais,17,[לּ],לּ,לּ,לִ,,certeza
-dab62c98d7,variante?,consoantes,17,[]וֹתָ֔,,,שְׁמֹ֖עַשְׁרִק֣,,certeza
-f8fd1862e1,variante?,vogais acentos,17,וֹ[תָ֔],תָ֔,תָ֔,ת,,certeza
-684b4c61ec,variante?,consoantes,17,[]םנִ,,,עֲדָרִ֑י,,certeza
-65976eb431,variante?,consoantes,17,ם[נִ],נִ,נִ,,,certeza
-6aa9667fc3,variante?,vogais,17,[לְ],לְ,לְ,לִ,,certeza
-7f9a0081d6,variante?,consoantes,17,[]חֲמ֖וּעִ־,,,פְלַגּ֣וֹתרְאוּבֵ֔ןגְּדוֹלִ֖ים,,certeza
-6a31840bd7,variante?,vogais,17,[חֲ]מ֖וּעִ־,חֲ,חֲ,חִ,,certeza
-db01899ec0,variante?,consoantes,17,חֲ[מ֖וּעִ־ם],מ֖וּעִ־ם,מ֖וּעִ־ם,קְרֵי־לֵֽב,,certeza
+29b4498ba3,variante?,vogais,17,[מְּ]סִ,מְּ,מְּ,מִּ,,certeza
+5874ddd9f3,variante?,consoantes,17,מְּ[סִ],סִ,סִ,שְׁפְּתַ֔יִם,,certeza
+543384ce4c,variante?,vogais,17,[לּ]וֹתָ֔םנִלְחֲמ֖וּעִ,לּ,לּ,לִ,,certeza
+a6f5d6766e,variante?,consoantes,17,לּ[וֹתָ֔םנִלְחֲ]מ֖וּעִ,וֹתָ֔םנִלְחֲ,וֹתָ֔םנִלְחֲ,שְׁ,,certeza
+806b14e115,variante?,vogais,17,לּוֹתָ֔םנִלְחֲ[מ֖]וּעִ,מ֖,מ֖,מֹ֖,,certeza
+f0a2859039,variante?,consoantes,17,לּוֹתָ֔םנִלְחֲמ֖[וּ]עִ,וּ,וּ,,,certeza
+6942613974,variante?,vogais,17,לּוֹתָ֔םנִלְחֲמ֖וּ[עִ],עִ,עִ,עַ,,certeza
+43f721e113,variante?,consoantes,17,[ם],ם,ם,שְׁ,,certeza

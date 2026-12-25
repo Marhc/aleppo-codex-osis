@@ -1,9 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-2ce5113308,leitura,consoantes,1,[ה֨]לַיָּ,ה֨,ו֨,הֳ,,certeza
-b6518f17e9,variante?,vogais,1,ה֨[לַ]יָּ,לַ,לַ,לֵ,,certeza
-bb2c501c38,variante?,vogais,1,ה֨לַ[יָּ],יָּ,יָּ,י,,certeza
-99e75ad2c7,variante?,consoantes,1,[]תֵ֣־דתִּשְׁלַ֔חְנָה,,,הֶ֗םיבָ֤אוּכְדֵֽי־אַרְבֶּה֙לָרֹ֔בוְלָהֶ֥םוְלִגְמַלֵּיהֶ֖םאֵ֣יןמִסְפָּ֑רוַיָּבֹ֥אוּבָאָ֖רֶץלְשַׁחֲ,,certeza
-9674b6f23b,variante?,vogais acentos,1,[תֵ֣־]דתִּשְׁלַ֔חְנָה,תֵ֣־,תֵ֣־,תָֽ,,certeza
-d2ef250218,variante?,consoantes,1,תֵ֣־[דתִּשְׁלַ֔חְנָ]ה,דתִּשְׁלַ֔חְנָ,דתִּשְׁלַ֔חְנָ,,,certeza
-b56119f169,variante?,vogais,1,תֵ֣־דתִּשְׁלַ֔חְנָ[ה],ה,ה,הּ,,certeza
-705788f860,qere esperado,qere,1,תֵ֣־דתִּשְׁלַ֔חְנָה,sem nota,sem nota,ובאו,,revisar
+2ce5113308,leitura,consoantes,1,[ה֨]לַיָּתֵ֣־דתִּשְׁלַ֔חְנָה,ה֨,ו֨,הֳ,,certeza
+b6518f17e9,variante?,vogais,1,ה֨[לַ]יָּתֵ֣־דתִּשְׁלַ֔חְנָה,לַ,לַ,לֵ,,certeza
+bb2c501c38,variante?,vogais,1,ה֨לַ[יָּ]תֵ֣־דתִּשְׁלַ֔חְנָה,יָּ,יָּ,י,,certeza
+99e75ad2c7,variante?,consoantes,1,ה֨לַיָּ[]תֵ֣־דתִּשְׁלַ֔חְנָה,,,הֶ֗םיבָ֤אוּכְדֵֽי־אַרְבֶּה֙לָרֹ֔בוְלָהֶ֥םוְלִגְמַלֵּיהֶ֖םאֵ֣יןמִסְפָּ֑רוַיָּבֹ֥אוּבָאָ֖רֶץלְשַׁחֲ,,certeza
+9674b6f23b,variante?,vogais acentos,1,ה֨לַיָּ[תֵ֣־]דתִּשְׁלַ֔חְנָה,תֵ֣־,תֵ֣־,תָֽ,,certeza
+d2ef250218,variante?,consoantes,1,ה֨לַיָּתֵ֣־[דתִּשְׁלַ֔חְנָ]ה,דתִּשְׁלַ֔חְנָ,דתִּשְׁלַ֔חְנָ,,,certeza
+b56119f169,variante?,vogais,1,ה֨לַיָּתֵ֣־דתִּשְׁלַ֔חְנָ[ה],ה,ה,הּ,,certeza
+d0e7b8c797,qere esperado,qere,1,ה֨לַיָּתֵ֣־דתִּשְׁלַ֔חְנָה,sem nota,sem nota,ובאו,,revisar

@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.22">
-<verse osisID="2Sam.22.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וַיִּשְׁלְח</seg> <seg type="x-duvidosa">מָ֛הבְּג֖וֹבעִםפְּלִשְׁתִּ֑ים<milestone type="line" n="2"/>מְנ֖וֹראֹרְגִ֥ים</seg> וַ <seg type="x-ketiv"><seg type="x-duvidosa">יְפִיצֵ֑םבָּרָ֖קוַיָּהִמם</seg></seg><note type="variant" subType="x-incerta"><catchWord>יפיצםברקויהמם</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
-<verse osisID="2Sam.22.16"><seg type="x-duvidosa">וַ</seg> <seg type="x-duvidosa">י<milestone type="line" n="3"/>רָאוָ</seg> <seg type="x-duvidosa">אֲפִ֣קֵי</seg> <seg type="x-duvidosa">יםיִגָּל֖</seg> <seg type="x-duvidosa">וְ</seg> <seg type="x-duvidosa">מִסְ</seg> <seg type="x-duvidosa">ד֣וֹתתֵּבֵ֑לבְּגַעֲרַ֣תיְהוָ֔המִנִּשְׁמַ֖ת</seg> <seg type="x-duvidosa">ר<milestone type="line" n="4"/>וּחַ</seg> <seg type="x-duvidosa">אַפּֽוִ֥</seg></verse>
+<verse osisID="2Sam.22.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וַיִּשְׁלְח</seg> <seg type="x-duvidosa">מָ֛הבְּג֖וֹבעִםפְּלִשְׁתִּ֑ים<milestone type="line" n="2"/>מְנ֖וֹראֹרְגִ֥ים</seg> <seg type="x-ketiv"><seg type="x-duvidosa">וַיְפִיצֵ֑ם</seg></seg><note type="variant" subType="x-incerta"><catchWord>ויפיצם</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">בָּרָ֖ק</seg> <seg type="x-duvidosa">וַיָּהִ</seg> <seg type="x-duvidosa">מם</seg></verse>
+<verse osisID="2Sam.22.16"><seg type="x-duvidosa">וַי</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">רָאוָ</seg> <seg type="x-duvidosa">אֲפִ֣קֵי</seg> <seg type="x-duvidosa">ים</seg> <seg type="x-duvidosa">יִגָּל֖וְ</seg> <seg type="x-duvidosa">מִסְפָּ֔ר<milestone type="line" n="4"/>וִ֥ידָוִ֥דאֶת</seg> <seg type="x-duvidosa">אַרְבַּ֥עַת</seg> <seg type="x-duvidosa">אֵ֛לֶּהיֻלְּד֥וּ</seg></verse>
 </chapter>
 </div>
 </osisText>

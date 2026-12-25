@@ -1,10 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-1f0bb0784b,variante?,consoantes,8,[וָדֹ֑־]רשְׁאַ֤ל,וָדֹ֑־,וָדֹ֑־,מֹשֶׁ֗הבְּאָזְנֵי֙כָּל־קְהַ֣ליִשְׂ,,certeza
-e22d10527d,variante?,vogais,8,דֹ֑־[ר]שְׁאַ֤ל,ר,ר,רָ,,certeza
-529127b754,variante?,consoantes,8,דֹ֑־ר[שְׁ]אַ֤ל,שְׁ,שְׁ,,,certeza
-5c9ea3721b,variante?,vogais acentos,8,דֹ֑־רשְׁ[אַ֤]ל,אַ֤,אַ֤,אֵ֔,,certeza
-96226e7a2f,variante?,vogais,8,[אָ],אָ,אָ,אֶ,,certeza
-5e9ac8bf26,variante?,consoantes,8,[]בִ֨־יךָ֨,,,ת־דִּ,,certeza
-4104e971d0,variante?,vogais acentos,8,[בִ֨־]יךָ֨,בִ֨־,בִ֨־,בְ,,certeza
-067bd12bdf,variante?,consoantes,8,בִ֨־[]יךָ֨,,,רֵ֥,,certeza
-f2ca74c8f9,leitura,consoantes,8,בִ֨־י[ךָ֨הְ],ךָ֨הְ,ךְָ֨,הַ,,certeza
+5b744170aa,variante?,vogais,8,[ר]וָדֹ֑רשְׁאַ֤ל,ר,ר,רָ,,certeza
+39412dd8c7,variante?,consoantes,8,ר[וָדֹ֑רשְׁ]אַ֤ל,וָדֹ֑רשְׁ,וָדֹ֑רשְׁ,,,certeza
+5c9ea3721b,variante?,vogais acentos,8,רוָדֹ֑רשְׁ[אַ֤]ל,אַ֤,אַ֤,אֵ֔,,certeza
+96226e7a2f,variante?,vogais,8,[אָ]בִ֨־יךָ֨,אָ,אָ,אֶ,,certeza
+5e9ac8bf26,variante?,consoantes,8,אָ[]בִ֨־יךָ֨,,,ת־דִּ,,certeza
+4104e971d0,variante?,vogais acentos,8,אָ[בִ֨־]יךָ֨,בִ֨־,בִ֨־,בְ,,certeza
+067bd12bdf,variante?,consoantes,8,אָבִ֨־[]יךָ֨,,,רֵ֥,,certeza
+f2ca74c8f9,leitura,consoantes,8,אָבִ֨־י[ךָ֨הְ],ךָ֨הְ,ךְָ֨,הַ,,certeza

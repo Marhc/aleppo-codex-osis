@@ -32,11 +32,11 @@ afa7442938,conferir,,15,מַ[עֲ]כָ֖ה,עֲ,עֲ,עֲ,,certeza
 8db74081ba,leitura,consoantes,20,[בַּ]חֵ֑ל,בַּ,כַּ,בַּ,,certeza
 adf5e3e330,conferir,,20,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
 2dde31c640,conferir,,22,[חֲ]כָמָ֖ה,חֲ,חֲ,חֲ,,certeza
-3a823e789c,leitura,consoantes,24,[ם]אֲדַבְּרָ֖ה,ם,ה,הוַ,,certeza
-6fb468a93c,conferir,,25,ם[אֲ]דַבְּרָ֖ה,אֲ,אֲ,אֲ,,certeza
-414346fafb,variante?,consoantes,26,[]תֹּ֧אמֶר,,,וַ,,certeza
-fdbc62dc1e,variante?,consoantes,27,[]יֹּ֣אמֶר,,,וַ,,certeza
-1d459831ce,leitura,acentos,27,[יֹּ֣]אמֶר,יֹּ֣,יֹּ,יֹּ֣,,certeza
+3a823e789c,leitura,consoantes,24,הֵ֔נָּ[ם]אֲדַבְּרָ֖ה,ם,ה,הוַ,,certeza
+6fb468a93c,conferir,,25,הֵ֔נָּם[אֲ]דַבְּרָ֖ה,אֲ,אֲ,אֲ,,certeza
+414346fafb,variante?,consoantes,26,אֵלֶ֔יהָ[]תֹּ֧אמֶר,,,וַ,,certeza
+fdbc62dc1e,variante?,consoantes,27,יוֹאָ֖ב[]יֹּ֣אמֶר,,,וַ,,certeza
+1d459831ce,leitura,acentos,27,יוֹאָ֖ב[יֹּ֣]אמֶר,יֹּ֣,יֹּ,יֹּ֣,,certeza
 2177e56889,variante?,consoantes,28,[וּ]בְרֵ֣י,וּ,וּ,דִּ,,certeza
 bc5bae8c61,conferir,,28,[אֲ]מָתֶ֔ךָ,אֲ,אֲ,אֲ,,certeza
 13350231e3,qere esperado,qere,16,וַיִּקָּ֣לֶ֔הוּ,sem nota,sem nota,ויקהלו,,revisar

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.12">
-<verse osisID="1Sam.12.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וְאִםלֹאתִשְׁמְעוּבְּקוֹליְהוָהוּמְרִיתֶםאֶתפִּייְהוָהוְהָיְתָהיַדיְהוָהבָּ</seg> <seg type="x-duvidosa">כַםוּבַ</seg> אֲבֹתֵיכֶם</verse>
+<verse osisID="1Sam.12.15"><milestone type="line" n="1"/><seg type="x-duvidosa">וּכַאֲבֹתֵיכֶם</seg></verse>
 <verse osisID="1Sam.12.16">גַּם עַתָּה הִתְיַצְּבוּ <milestone type="line" n="2"/>וּרְאוּ אֶת הַדָּבָר הַגָּדוֹל הַזֶּה <milestone type="line" n="3"/>אֲשֶׁר יְהוָה עֹשֶׂה לְעֵינֵיכֶם</verse>
 <verse osisID="1Sam.12.17"><milestone type="line" n="4"/>הֲלוֹא קְצִיר חִטִּים הַיּוֹם <milestone type="line" n="5"/>אֶקְרָא אֶל יְהוָה וְיִתֵּן קֹלוֹת <milestone type="line" n="6"/>וּמָטָר וּדְעוּ וּרְאוּ כִּי רָעַתְכֶם <milestone type="line" n="7"/>רַבָּה אֲשֶׁר עֲשִׂיתֶם בְּעֵינֵי <milestone type="line" n="8"/>יְהוָה לִשְׁאוֹל לָכֶם מֶלֶךְ</verse>
 <verse osisID="1Sam.12.18"><milestone type="line" n="9"/>וַיִּקְרָא שְׁמוּאֵל אֶל <milestone type="line" n="10"/>יְהוָה וַיִּתֵּן יְהוָה קֹלֹת וּמָטָר <milestone type="line" n="11"/>בַּיּוֹם הַהוּא וַיִּירָא כָל הָעָם <milestone type="line" n="12"/>מְאֹד אֶת יְהוָה וְאֶת שְׁמוּאֵל</verse>
