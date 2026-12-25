@@ -16,6 +16,6 @@ A última conferência teve cinco pontos:
 | 1:14 לאדני | com ḥolam | mantido |
 | 2:7 יהוה | sem traço sob o primeiro he | com o traço (meteg) |
 
-Depois, na revisão das notas, o revisor mudou 1:10 בבם para בכם, porque com bet não se forma palavra, e incluiu em 3:2 כי o daguesh muito apagado, como conjectura. As duas palavras seguem marcadas como incertas.
+Depois, na revisão das notas, o revisor mudou 1:10 בבם para בכם, porque com bet não se forma palavra, e incluiu em 3:2 כי o daguesh muito apagado. As duas palavras seguem marcadas como incertas.
 
 A medida não é cega: quatro das 18 diferenças saíram porque a comparação as apontou, e outras duas na revisão das notas, pelo sentido. Das cinco apontadas, uma ficou contra o near-Aleppo.
