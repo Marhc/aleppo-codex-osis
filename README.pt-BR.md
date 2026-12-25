@@ -12,7 +12,7 @@ O projeto quer oferecer duas coisas: um **método aberto** para chegar a um text
 
 Não precisa instalar nada nem saber programar. Precisa ler hebraico com vogais e acentos.
 
-**O mais útil agora é uma segunda revisão** dos livros que uma pessoa já reviu. Baixe `revisao/livros/LIVRO.html`, abra no navegador e responda. A página abre as fotos do Wikimedia Commons, marca a letra em questão e, no fim, dá um texto para colar numa issue. Dá para parar e continuar.
+**O mais útil agora é uma segunda revisão** dos livros que uma pessoa já reviu. Abra [as páginas de segunda revisão](https://marhc.github.io/aleppo-codex-osis/) e responda. A página abre as fotos do Wikimedia Commons, marca a letra em questão e, no fim, dá um texto para colar na issue do livro. Dá para parar e continuar. É preciso ter conta no GitHub: a revisão fica no nome da conta que publica o comentário.
 
 Para rever uma coluna avulsa:
 

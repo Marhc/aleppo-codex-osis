@@ -1,0 +1,77 @@
+# Recebe a segunda revisão nas issues "Segunda revisão". Quem revisou cola o resultado da página num comentário: a conta do GitHub que
+# comentou é o revisor, e nenhum nome escrito no texto conta. O robô confere e responde. Nada entra no projeto até o dono comentar
+# "/aceitar LOGIN". O comentário vem de qualquer pessoa: seu texto só passa por arquivo, nunca por um comando.
+name: segunda-revisao
+on:
+  issue_comment:
+    types: [created]
+permissions: {}
+concurrency:
+  group: segunda-revisao-${{ github.event.issue.number }}
+jobs:
+  receber:
+    if: >-
+      !github.event.issue.pull_request && startsWith(github.event.issue.title, 'Segunda revisão') &&
+      contains(github.event.comment.body, 'ALEPPO-REVIEW ') && github.event.comment.user.type == 'User'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          jq -r .comment.body "$GITHUB_EVENT_PATH" > /tmp/texto
+          login=$(jq -r .comment.user.login "$GITHUB_EVENT_PATH")
+          if python aleppo.py importar /tmp/texto "$login" --conferir > /tmp/r 2>&1; then
+            { echo "@$login"; echo; cat /tmp/r; echo; echo "Recebido; falta o responsável pelo projeto aceitar. / Received; the project owner still has to accept it."; } > /tmp/c
+          else
+            { echo "@$login, não consegui ler este resultado. / I could not read this result."; echo; tail -1 /tmp/r; } > /tmp/c
+          fi
+          gh issue comment "$ISSUE" --body-file /tmp/c
+  aceitar:
+    if: >-
+      !github.event.issue.pull_request && startsWith(github.event.issue.title, 'Segunda revisão') &&
+      startsWith(github.event.comment.body, '/aceitar ') && github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          login=$(jq -r .comment.body "$GITHUB_EVENT_PATH" | head -1 | sed 's#^/aceitar *@\{0,1\}##' | tr -cd 'A-Za-z0-9-')
+          # o último resultado que essa conta publicou nesta issue
+          gh api --paginate "repos/$GH_REPO/issues/$ISSUE/comments" | jq -s --arg l "$login" \
+            'add | map(select((.user.login | ascii_downcase) == ($l | ascii_downcase) and (.body | contains("ALEPPO-REVIEW ")))) | last' > /tmp/x
+          [ "$(cat /tmp/x)" != null ] || { gh issue comment "$ISSUE" --body "Não achei resultado dessa conta nesta issue. / No result from that account on this issue."; exit 1; }
+          jq -r .body /tmp/x > /tmp/texto
+          python aleppo.py importar /tmp/texto "$(jq -r .user.login /tmp/x)" > /tmp/r
+          [ -e revisores.csv ] || echo "revisor,conta,id_da_conta,comentario,data" > revisores.csv
+          jq -r '["gh-" + (.user.login | ascii_downcase), .user.login, .user.id, .html_url, .updated_at] | @csv' /tmp/x >> revisores.csv
+          python aleppo.py verificar --entradas
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decisoes revisores.csv; git commit -qm "Segunda revisão de $(jq -r .user.login /tmp/x) (issue $ISSUE)"
+          for v in 1 2 3 4 5 6 7 8 9; do git pull -q --rebase && git push -q && break; sleep 7; done
+          { cat /tmp/r; echo; echo "Aceito. Obrigado! / Accepted. Thank you!"; } > /tmp/c
+          gh issue comment "$ISSUE" --body-file /tmp/c
+          gh workflow run gerar.yml

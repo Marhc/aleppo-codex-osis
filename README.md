@@ -31,7 +31,7 @@ Lost text stays marked as lost. The process from readings to OSIS can be repeate
 
 You need to read Hebrew with vowels and accents. You don't need to install anything or know how to program.
 
-**What helps most now is a second review** of the books one person has already reviewed. Download `revisao/livros/BOOK.html`, open it in your browser and answer. The page (Portuguese or English) opens the photographs from Wikimedia Commons, marks the letter in question and, at the end, gives you a text to paste into an issue. You can stop and continue later.
+**What helps most now is a second review** of the books one person has already reviewed. Open [the second-review pages](https://marhc.github.io/aleppo-codex-osis/) and answer. The page (Portuguese or English) opens the photographs from Wikimedia Commons, marks the letter in question and, at the end, gives you a text to paste into the issue for that book. You can stop and continue later. You need a GitHub account: the review is credited to the account that posts the comment.
 
 To review a single column:
 

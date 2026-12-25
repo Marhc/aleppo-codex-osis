@@ -16,7 +16,8 @@ Uso: python3 aleppo.py <comando> [argumentos]
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
-  importar ARQUIVO    grava em decisoes/ o resultado de uma página de revisao/livros/
+  importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
+                      GitHub que publicou o comentário, e não algo que o texto diga; com a opção, só confere
   livro LIVRO         refaz só os textos de um livro
   notas LIVRO         notas da publicação de um livro, em português e inglês
   situacao LIVRO      nível do livro, nas duas línguas
@@ -25,7 +26,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
 """
-import csv, datetime, difflib, hashlib, html, io, json, os, re, sys, time, unicodedata, urllib.request
+import csv, datetime, difflib, hashlib, html, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
@@ -1456,6 +1457,9 @@ def duvidosos(col, dados, div, dec, v):
     return fica | {d['id'] for d in div if _no_verso(col, dados, d) & baixos}
 
 
+ISSUES = 'https://github.com/Marhc/aleppo-codex-osis/issues?q='
+
+
 def pagina_livro(livro, ev=None):
     """Página de segunda revisão de um livro inteiro. Não diz o que o primeiro revisor decidiu, nem quais pontos ele decidiu."""
     F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
@@ -1502,41 +1506,57 @@ def pagina_livro(livro, ev=None):
             ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
                           'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})
-    dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens}
+    dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens}
     with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
         t = f.read()
     return t.replace('__TITULO__', html.escape(f'{livro["nome"]} / {livro["nome_en"]}')).replace('__DADOS__', json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 
 
-def importar(caminho):
-    """Lê o resultado de uma página de segunda revisão e grava decisoes/COLUNA/REVISOR.csv. 'Não dá para ver' não é decisão: só se avisa."""
+def importar(caminho, login, conferir=False):
+    """Lê o resultado de uma página de segunda revisão e grava decisoes/COLUNA/gh-LOGIN.csv. 'Não dá para ver' não é decisão: só se avisa.
+    O texto vem de qualquer pessoa: nada dele é usado sem conferir, e o revisor é a conta que o publicou, nunca um nome escrito nele."""
+    login = login.lower()
+    if not re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,38})', login):
+        raise SystemExit('conta do GitHub inválida')
+    if login == ISSUES.split('/')[3].lower():
+        raise SystemExit('o dono do projeto é o primeiro revisor; a segunda revisão tem de ser de outra pessoa')
     with open(caminho, encoding='utf-8') as f:
-        m = re.search(r'ALEPPO-REVIEW (\S+) (\S+) ([a-z0-9-]+) (\{.*\})', f.read(), re.S)
+        m = re.search(r'ALEPPO-REVIEW ([A-Za-z0-9]+) ([0-9a-f]{12}) (\{.*\})', f.read(200000), re.S)
     livro = m and next((x for x in livros() if x['livro'] == m[1]), None)
-    if not livro or m[3] in ('desempate', 'revisor-1'):
-        raise SystemExit('não é o resultado de uma página de revisão, ou o livro ou o nome não servem')
+    if not livro:
+        raise SystemExit('não achei o resultado de uma página de revisão')
+    try:
+        resp = json.loads(m[3])
+        assert all(isinstance(v, list) and 1 <= len(v) <= 2 and all(isinstance(t, str) and len(t) <= 500 for t in v) for v in resp.values())
+    except (ValueError, AssertionError):
+        raise SystemExit('o texto está incompleto ou foi alterado; copie-o inteiro da página')
     d = json.loads(re.search(r'const D=(\{.*?\}),\$=', pagina_livro(livro), re.S)[1].replace('<\\/', '</'))
-    if d['cod'] != m[2]:
-        print('aviso: a página mudou desde esta revisão; só entram os pontos que ainda existem')
-    ha, por, cegos, fora = {i['k']: i for i in d['itens']}, {}, [], []
-    for k, v in json.loads(m[4]).items():
+    ha, por, cegos, fora, ruins = {i['k']: i for i in d['itens']}, {}, [], 0, []
+    for k, v in resp.items():
+        t = v[0].strip()
         if k not in ha:
-            fora.append(k)
-        elif v[0] == '?':
+            fora += 1
+        elif t in ('?', ''):
             cegos.append(ha[k]['v'])
         else:
-            t = v[0].strip()
-            valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)      # recusa o que não é leitura
+            try:                                            # recusa o que não é leitura
+                valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)
+            except (SystemExit, Exception):
+                ruins.append(ha[k]['v'])
+                continue
             c, i = k.split(':')
             por.setdefault(c, []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
-    for c, ls in por.items():
+    n = sum(map(len, por.values()))
+    for c, ls in por.items() if not conferir else ():
         s = io.StringIO()
         w = csv.writer(s, lineterminator='\n')
         w.writerow(['id', 'decisao', 'nota'])
         w.writerows(ls)
         os.makedirs(P('decisoes', c), exist_ok=True)
-        gravar(P('decisoes', c, m[3] + '.csv'), s.getvalue())
-    print(f'{m[1]}, {m[3]}: {sum(map(len, por.values()))} decisões; não deu para ver: {", ".join(cegos) or "nenhum"}; pontos que não existem mais: {len(fora)}')
+        gravar(P('decisoes', c, f'gh-{login}.csv'), s.getvalue())
+    lista = lambda x: ', '.join(x) or '0'
+    print(f'{livro["nome"]}: {n} de {len(ha)} pontos decididos. Não deu para ver: {lista(cegos)}. Resposta que não é leitura em hebraico: {lista(ruins)}. Pontos que a página já não tem: {fora}.')
+    print(f'{livro["nome_en"]}: {n} of {len(ha)} points decided. Could not tell: {lista(cegos)}. Answers that are not a Hebrew reading: {lista(ruins)}. Points no longer on the page: {fora}.')
 
 
 def saidas(col, ev=None):
@@ -1817,8 +1837,8 @@ def main(a):
     elif cmd == 'prontos' and not r:
         for x in prontos():
             print(json.dumps(x, ensure_ascii=False), flush=True)
-    elif cmd == 'importar' and len(r) == 1:
-        importar(*r)
+    elif cmd == 'importar' and (len(r) == 2 or len(r) == 3 and r[2] == '--conferir'):
+        importar(r[0], r[1], len(r) == 3)
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)
