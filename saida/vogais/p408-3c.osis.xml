@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p408-3c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Mal">
+<chapter osisID="Mal.3">
+<verse osisID="Mal.3.22"><milestone type="line" n="19"/>זִכְרוּ תּוֹרַת מֹשֶׁה עַבְדִּי <milestone type="line" n="20"/>אֲשֶׁר צִוִּיתִי אוֹתוֹ בְחֹרֵב <milestone type="line" n="21"/>עַל כָּל יִשְׂרָאֵל חֻקִּים <milestone type="line" n="22"/>וּמִשְׁפָּטִים</verse>
+<verse osisID="Mal.3.23">הִנֵּה אָנֹכִי <milestone type="line" n="23"/>שֹׁלֵחַ לָכֶם אֵת אֵלִיָּה <milestone type="line" n="24"/>הַנָּבִיא לִפְנֵי בּוֹא יוֹם יְהוָה <milestone type="line" n="25"/>הַגָּדוֹל וְהַנּוֹרָא</verse>
+<verse osisID="Mal.3.24">וְהֵשִׁיב <milestone type="line" n="26"/>לֵב אָבוֹת עַל בָּנִים וְלֵב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
