@@ -451,14 +451,14 @@ pagina,colunas,avisos
 451,p451-1a p451-2a p451-2b p451-3a,
 459,p459-1a p459-2a p459-3a,
 457,p457-3a p457-3b p457-3c,p457-1a: p457-1a: não achei a linha 16 perto de y=2376; confira a região em colunas.csv; p457-2a: p457-2a: não achei a linha 14 perto de y=2134; confira a região em colunas.csv
-455,p455-1a p455-1b p455-2a p455-2b p455-3a p455-3b,
+455,p455-1a p455-1b p455-2a p455-3a,"p455-2b: retirada (2 linha(s)), acerto de 29% com 2Chr.11.18-2Chr.11.18; p455-3b: retirada (3 linha(s)), acerto de 62% com 2Chr.12.2-2Chr.12.2"
 454,p454-1a p454-1b p454-2a p454-2b p454-3a,
 460,p460-1a p460-1b p460-2a p460-3a,
 456,p456-1a p456-2a p456-3a,
 458,p458-1a p458-3a,p458-2a: p458-2a: não achei a linha 6 perto de y=1044; confira a região em colunas.csv
 461,p461-1a p461-2a p461-3a,
 463,p463-1a p463-2a p463-3a,
-462,p462-2a p462-3a p462-3b,p462-1a: p462-1a: não achei a linha 15 perto de y=2175; confira a região em colunas.csv
+462,p462-2a p462-3b,"p462-1a: p462-1a: não achei a linha 15 perto de y=2175; confira a região em colunas.csv; p462-3a: retirada (1 linha(s)), acerto de 67% com 2Chr.19.3-2Chr.19.3"
 464,p464-1a p464-2a p464-2b p464-3a,
 467,p467-1a p467-2a p467-2b p467-3a,
 468,p468-1a p468-2a p468-2b p468-3a p468-3b,
@@ -472,14 +472,14 @@ pagina,colunas,avisos
 472,p472-1a p472-1b p472-2a p472-3a,
 473,p473-1a p473-1b p473-2a p473-3a,
 478,p478-1a p478-2a p478-2b p478-3a,
-476,p476-1a p476-2a p476-2b p476-3a p476-3b p476-3c,
-480,p480-1a p480-2a p480-3a p480-3b p480-3c,
+476,p476-1a p476-2a p476-3a p476-3b p476-3c,"p476-2b: retirada (2 linha(s)), acerto de 22% com 2Chr.30.25-2Chr.30.25"
+480,p480-1a p480-2a p480-3b p480-3c,"p480-3a: retirada (1 linha(s)), acerto de 50% com 2Chr.33.22-2Chr.33.22"
 479,p479-1a p479-1b p479-2a,p479-3a: p479-3a: não achei a linha 8 perto de y=1346; confira a região em colunas.csv
-477,p477-1a p477-2a p477-2b p477-3a,
-483,p483-1a p483-1c p483-2a,p483-1b: as linhas da região não são as que foram lidas; p483-3a: as linhas da região não são as que foram lidas
+477,p477-1a p477-2a p477-3a,"p477-2b: retirada (1 linha(s)), acerto de 43% com 2Chr.31.15-2Chr.31.15"
+483,p483-2a,"p483-1b: as linhas da região não são as que foram lidas; p483-3a: as linhas da região não são as que foram lidas; p483-1a: retirada (15 linha(s)), acerto de 50% com 2Chr.35.7-2Chr.35.10; p483-1c: retirada (1 linha(s)), acerto de 50% com 2Chr.35.13-2Chr.35.13"
 486,,"p486-1a: Ps é livro poético, fora do alcance dos leitores; p486-1b: Ps é livro poético, fora do alcance dos leitores; p486-1c: Ps é livro poético, fora do alcance dos leitores; p486-2a: Ps é livro poético, fora do alcance dos leitores; p486-2b: Ps é livro poético, fora do alcance dos leitores; p486-3a: Ps é livro poético, fora do alcance dos leitores; p486-3b: Ps é livro poético, fora do alcance dos leitores"
 481,p481-1a p481-1b p481-2a p481-3a,
-482,p482-1a p482-2a p482-3a p482-3b p482-3c,
+482,p482-1a p482-2a p482-3a p482-3b,"p482-3c: retirada (1 linha(s)), acerto de 25% com 2Chr.35.7-2Chr.35.7"
 485,,"p485-1a: dois livros na mesma parte; p485-1b: Ps é livro poético, fora do alcance dos leitores; p485-1c: Ps é livro poético, fora do alcance dos leitores; p485-1d: Ps é livro poético, fora do alcance dos leitores; p485-2a: Ps é livro poético, fora do alcance dos leitores; p485-2b: Ps é livro poético, fora do alcance dos leitores; p485-2c: Ps é livro poético, fora do alcance dos leitores; p485-3a: Ps é livro poético, fora do alcance dos leitores; p485-3b: Ps é livro poético, fora do alcance dos leitores; p485-3c: Ps é livro poético, fora do alcance dos leitores"
 487,,"p487-1a: Ps é livro poético, fora do alcance dos leitores; p487-1b: Ps é livro poético, fora do alcance dos leitores; p487-2a: Ps é livro poético, fora do alcance dos leitores; p487-2b: Ps é livro poético, fora do alcance dos leitores; p487-3a: Ps é livro poético, fora do alcance dos leitores; p487-3b: Ps é livro poético, fora do alcance dos leitores"
 484,p484-1a p484-1b p484-2a p484-2b p484-3a,

@@ -1431,6 +1431,31 @@ def foto(url):
     return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + m[1] if m else url
 
 
+def _no_verso(col, dados, d):
+    """{(versículo, letra dentro dele)} do ponto, contadas no controle: serve para achar o mesmo ponto noutra leitura da mesma coluna."""
+    S, dono, ops = dados[0], dados[3], inverter(dados[5])
+    i1, i2 = d['_i']
+    ks = {min(projetar(ops, min(i, len(S) - 1)), len(dono) - 1) for i in range(i1, max(i2, i1 + 1))}
+    # o versículo cortado pela coluna já saiu do controle dos dois lados: a conta começa no mesmo lugar
+    return {(dono[k], k - dono.index(dono[k])) for k in ks}
+
+
+def duvidosos(col, dados, div, dec, v):
+    """Ids que vão a segunda revisão, pelo mesmo critério em todos os livros: certeza abaixo da marca, ou os dois leitores contra o
+    controle que o programa preferiu; e tudo o que saiu com nota ou marca de incerto. Se a coluna é de antes do cálculo de certeza
+    (Sofonias), a certeza vem da leitura de calibração da mesma coluna; sem ela, contam os pontos em que a leitura A difere do controle."""
+    pede = lambda d: d['certeza'] < d['_marca'] or v(d['A']) == v(d['B']) != v(d['controle']) and v(d['_valor']) == v(d['controle'])
+    if arranjo(col).get('certeza'):
+        return {d['id'] for d in div if d['id'] in dec or d.get('triagem') == 'certeza' and pede(d)}
+    fica = {x['id'] for x in ler_csv(P('notas.csv')) if x['coluna'] == col['coluna']} | {i for i, r in dec.items() if any(t[-1] in '~?' for t in r.values())}
+    irma = next((c for c in colunas() if c['coluna'] == 'cal1-' + col['coluna']), None)
+    if not irma:
+        return fica | {d['id'] for d in div if v(d['A']) != v(d['controle'])}
+    di = preparar(irma)
+    baixos = set().union(*(_no_verso(irma, di, d) for d in triar(irma, divergencias(irma, di), {}) if d.get('triagem') == 'certeza' and pede(d)))
+    return fica | {d['id'] for d in div if _no_verso(col, dados, d) & baixos}
+
+
 def pagina_livro(livro, ev=None):
     """Página de segunda revisão de um livro inteiro. Não diz o que o primeiro revisor decidiu, nem quais pontos ele decidiu."""
     F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
@@ -1442,9 +1467,10 @@ def pagina_livro(livro, ev=None):
         S, dono, ac = dados[0], dados[3], dados[5]
         dec, onde, url = decisoes(n), _lugares(col, S), foto(col['imagem_url'])
         verso = lambda i: dono[min(projetar(inverter(ac), min(i, len(S) - 1)), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
-        for d in triar(col, divergencias(col, dados), ev):
-            if d['tipo'] == 'lacuna' or not (d['id'] in dec or d.get('triagem') == 'certeza' and (
-                    d['certeza'] < d['_marca'] or v(d['A']) == v(d['B']) != v(d['controle']) and v(d['_valor']) == v(d['controle']))):
+        div = triar(col, divergencias(col, dados), ev)
+        quais = duvidosos(col, dados, div, dec, v)
+        for d in div:
+            if d['tipo'] == 'lacuna' or d['id'] not in quais:
                 continue
             i1, i2 = d['_i']
             fim = ''.join(sorted(ler_sinais(d['A'])[-1]['s'] & F)) if d['A'] else ''
