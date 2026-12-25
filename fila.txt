@@ -1,2 +1,3 @@
 # Páginas que os leitores devem ler, uma faixa por linha (número da página no PDF do Commons; ver leitor/registrar.py).
 # Acrescentar uma faixa basta para pôr os leitores a trabalhar. O que já foi lido está em paginas.csv.
+403-409   # Zacarias 9:17 até o fim de Malaquias (entre Sofonias 3:20 e Zacarias 9:17 faltam folhas ao códice)

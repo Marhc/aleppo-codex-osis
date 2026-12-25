@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ['fila.txt']
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */2 * * *'
 permissions:
   contents: write
   actions: write
@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 8
       matrix:
         pagina: ${{ fromJSON(needs.fila.outputs.paginas) }}
     env:
