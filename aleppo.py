@@ -16,6 +16,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
+  importar ARQUIVO    grava em decisoes/ o resultado de uma página de revisao/livros/
   livro LIVRO         refaz só os textos de um livro
   notas LIVRO         notas da publicação de um livro, em português e inglês
   situacao LIVRO      nível do livro, nas duas línguas
@@ -1252,6 +1253,8 @@ def saidas_livro(livro, ev=None):
     if rodape:
         L += ['', '# Notas / Notes', *rodape]
     yield P('saida', 'livros', f'{livro["livro"]}.txt'), '\n'.join(L) + '\n'
+    if not livro.get('sozinho'):
+        yield P('revisao', 'livros', f'{livro["livro"]}.html'), pagina_livro(livro, ev)
 
 
 def grupo_texto(S):
@@ -1372,6 +1375,142 @@ def pagina(col, div, divq):
     with open(P('revisao.modelo.html'), encoding='utf-8') as f:
         t = f.read()
     return t.replace('__TITULO__', html.escape(col['coluna'])).replace('__DADOS__', json.dumps(dados, ensure_ascii=False).replace('</', '<\\/'))
+
+
+def _lugares(col, S):
+    """Onde está cada letra da leitura A na foto: {índice: (linha, posição na linha)} e as linhas achadas por programa, ou None."""
+    n = col['coluna']
+    for nome in (n, 'auto-' + n):
+        p = P('leituras', nome, 'A-lugares.json')
+        if os.path.exists(p):
+            break
+    else:
+        return None
+    with open(p, encoding='utf-8') as f:
+        lug = json.load(f)
+    T = S if nome == n else leitura(nome, 'A')              # as posições são das letras desta leitura
+    onde, ult = {}, {}
+    for i, s in enumerate(T):
+        ult[s['linha']] = k = ult.get(s['linha'], -1) + 1
+        onde[i] = s['linha'], k
+    if T is S:
+        return lug, onde
+    m = {}
+    for op, i1, i2, j1, j2 in alinhar_linhas(S, T):
+        for z in range(i2 - i1):
+            m[i1 + z] = onde.get(min(j1 + z, max(j2 - 1, j1)))
+    return lug, {i: x for i, x in m.items() if x}
+
+
+def caixa(col, S, onde, linha, i1, i2):
+    """(retângulo, altura da linha, começo e fim da linha) em pixels da foto registrada."""
+    x, y, l, a, p, u = (int(col[k]) for k in ('x', 'y', 'l', 'a', 'linha_ini', 'linha_fim'))
+    q = onde and onde[0].get(linha)
+    if not q:                                               # sem as posições das letras: a linha inteira, por conta
+        h = a / (u - p + 1)
+        t = y + (int(linha) - p) * h
+        return [x, round(t - .1 * h), x + l, round(t + 1.1 * h)], round(h * .45), [x, x + l]
+    xs, h = q['x'], q['base'] - q['topo']
+    ks = [onde[1][i][1] for i in range(i1, i2) if i in onde[1] and onde[1][i][0] == linha]
+    if ks:
+        f, g = min(ks), min(max(ks), len(xs) - 1)
+        f = min(f, g)
+        dir_, esq = (xs[f - 1] + xs[f]) / 2 if f else xs[f] + 42, (xs[g + 1] + xs[g]) / 2 if g + 1 < len(xs) else xs[g] - 45
+    else:                                                   # a leitura A não tem a letra: o lugar entre as vizinhas
+        antes = [onde[1][i][1] for i in range(max(0, i1 - 40), i1) if i in onde[1] and onde[1][i][0] == linha]
+        f = min(antes[-1] + 1, len(xs)) if antes else 0
+        z = xs[0] + 40 if not f else xs[-1] - 60 if f >= len(xs) else (xs[f - 1] + xs[f]) / 2
+        esq, dir_ = z - 32, z + 32
+    t = q['topo'] + q['g'] * ((esq + dir_) / 2 - q['x0'])
+    return [round(esq - 8), round(t - .95 * h), round(dir_ + 8), round(t + 2 * h)], round(h), [q['x0'], q['x1']]
+
+
+def foto(url):
+    """Endereço da própria imagem no Commons. O projeto não guarda cópia dela."""
+    m = re.search(r'/wiki/File:(.+)$', url)
+    return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + m[1] if m else url
+
+
+def pagina_livro(livro, ev=None):
+    """Página de segunda revisão de um livro inteiro. Não diz o que o primeiro revisor decidiu, nem quais pontos ele decidiu."""
+    F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
+    v = lambda t: [(s['c'], forma(s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t)]
+    limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
+    for n in livro['colunas'].split():
+        col = cols[n]
+        dados = preparar(col)
+        S, dono, ac = dados[0], dados[3], dados[5]
+        dec, onde, url = decisoes(n), _lugares(col, S), foto(col['imagem_url'])
+        verso = lambda i: dono[min(projetar(inverter(ac), min(i, len(S) - 1)), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
+        for d in triar(col, divergencias(col, dados), ev):
+            if d['tipo'] == 'lacuna' or not (d['id'] in dec or d.get('triagem') == 'certeza' and (
+                    d['certeza'] < d['_marca'] or v(d['A']) == v(d['B']) != v(d['controle']) and v(d['_valor']) == v(d['controle']))):
+                continue
+            i1, i2 = d['_i']
+            fim = ''.join(sorted(ler_sinais(d['A'])[-1]['s'] & F)) if d['A'] else ''
+            ops = {}
+            for t in (d['A'], d['B'], d['controle']):
+                m = limpa(t)
+                if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
+                    g = ler_sinais(m)
+                    g[-1]['s'] |= set(fim)
+                    ops.setdefault(str(v(t)), (m, ''.join(map(grupo, g))))
+                else:
+                    ops.setdefault(str(v(t)), (m or '∅', m or '∅'))
+            a, b = re.fullmatch(r'(.*?)\[.*\](.*)', d['contexto'], re.S).groups()
+            nov = d.get('_novo')
+            if a and nov and nov[0]:     # começa palavra: separa da anterior
+                a += ' '
+            if b and i2 < len(S) and S[i2]['novo']:
+                b = ' ' + b
+            r_, h, l = caixa(col, S, onde, d['linha'], i1, i2)
+            if i1 == i2 and nov and sum(nov) and len(nov) > 1 and (i1 == len(S) or S[i1]['linha'] != d['linha']):
+                passo = int(col['a']) / (int(col['linha_fim']) - int(col['linha_ini']) + 1)      # palavra solta: está no começo da linha de baixo
+                r_ = [l[1] - 420, round(r_[1] + passo), l[1] + 40, round(r_[3] + passo)]
+            itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i1), 'a': a, 'b': b, 'o': sorted(ops.values(), key=lambda o: sha256((d['id'] + o[0]).encode())),
+                          'f': url, 'w': int(col['largura']), 'r': r_, 'h': h, 'l': l})
+        for d in divergencias_qere(col, dados)[1]:
+            i = d['_ch'][0]
+            r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
+            m0, m1 = int(col['margem_x']), int(col['margem_x']) + int(col['margem_l'])
+            ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
+            itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
+                          'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})
+    dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens}
+    with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
+        t = f.read()
+    return t.replace('__TITULO__', html.escape(f'{livro["nome"]} / {livro["nome_en"]}')).replace('__DADOS__', json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+
+
+def importar(caminho):
+    """Lê o resultado de uma página de segunda revisão e grava decisoes/COLUNA/REVISOR.csv. 'Não dá para ver' não é decisão: só se avisa."""
+    with open(caminho, encoding='utf-8') as f:
+        m = re.search(r'ALEPPO-REVIEW (\S+) (\S+) ([a-z0-9-]+) (\{.*\})', f.read(), re.S)
+    livro = m and next((x for x in livros() if x['livro'] == m[1]), None)
+    if not livro or m[3] in ('desempate', 'revisor-1'):
+        raise SystemExit('não é o resultado de uma página de revisão, ou o livro ou o nome não servem')
+    d = json.loads(re.search(r'const D=(\{.*?\}),\$=', pagina_livro(livro), re.S)[1].replace('<\\/', '</'))
+    if d['cod'] != m[2]:
+        print('aviso: a página mudou desde esta revisão; só entram os pontos que ainda existem')
+    ha, por, cegos, fora = {i['k']: i for i in d['itens']}, {}, [], []
+    for k, v in json.loads(m[4]).items():
+        if k not in ha:
+            fora.append(k)
+        elif v[0] == '?':
+            cegos.append(ha[k]['v'])
+        else:
+            t = v[0].strip()
+            valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)      # recusa o que não é leitura
+            c, i = k.split(':')
+            por.setdefault(c, []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
+    for c, ls in por.items():
+        s = io.StringIO()
+        w = csv.writer(s, lineterminator='\n')
+        w.writerow(['id', 'decisao', 'nota'])
+        w.writerows(ls)
+        os.makedirs(P('decisoes', c), exist_ok=True)
+        gravar(P('decisoes', c, m[3] + '.csv'), s.getvalue())
+    print(f'{m[1]}, {m[3]}: {sum(map(len, por.values()))} decisões; não deu para ver: {", ".join(cegos) or "nenhum"}; pontos que não existem mais: {len(fora)}')
 
 
 def saidas(col, ev=None):
@@ -1652,6 +1791,8 @@ def main(a):
     elif cmd == 'prontos' and not r:
         for x in prontos():
             print(json.dumps(x, ensure_ascii=False), flush=True)
+    elif cmd == 'importar' and len(r) == 1:
+        importar(*r)
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)

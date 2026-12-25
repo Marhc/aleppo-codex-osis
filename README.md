@@ -31,6 +31,10 @@ Lost text stays marked as lost. The process from readings to OSIS can be repeate
 
 You need to read Hebrew with vowels and accents. You don't need to install anything or know how to program.
 
+**What helps most now is a second review** of the books one person has already reviewed. Download `revisao/livros/BOOK.html`, open it in your browser and answer. The page (Portuguese or English) opens the photographs from Wikimedia Commons, marks the letter in question and, at the end, gives you a text to paste into an issue. You can stop and continue later.
+
+To review a single column:
+
 1. Download the repository (**Code**, then **Download ZIP**) and open `revisao/COLUMN.html` in your browser.
 2. Download the original image from the address on that page, then open it there. It never leaves your device.
 3. Type a reviewer name (lowercase letters, numbers, hyphens) and press **Começar** (Start).

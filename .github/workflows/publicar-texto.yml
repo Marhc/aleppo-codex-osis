@@ -9,6 +9,8 @@ on:
       edicao: {description: 'número da edição, por exemplo 1', required: true, default: '1'}
 permissions:
   contents: write
+  issues: write
+  actions: write
 jobs:
   publicar:
     runs-on: ubuntu-24.04
@@ -30,3 +32,11 @@ jobs:
           mkdir /tmp/p; cp saida/livros/"$LIVRO".* /tmp/p/; (cd /tmp/p; sha256sum * > SHA256SUMS; cat SHA256SUMS)
           gh release create "texto-$LIVRO-$en-v$EDICAO" /tmp/p/* --target "$GITHUB_SHA" --latest \
             --title "$nome: $pt / $en (v$EDICAO)" --notes-file /tmp/notas.md
+          # quando uma pessoa reviu, a issue "Pronto para revisão" do livro se fecha e a página de segunda revisão se atualiza
+          if [ "$en" != automatic ]; then
+            t="Pronto para revisão / Ready for review: $nome"
+            for n in $(gh issue list --state open --limit 200 --json number,title | jq -r --arg t "$t" '.[] | select(.title == $t) | .number'); do
+              gh issue close "$n" --comment "Revisto e publicado / Reviewed and published: https://github.com/$GITHUB_REPOSITORY/releases/tag/texto-$LIVRO-$en-v$EDICAO"
+            done
+            gh workflow run paginas.yml || true
+          fi

@@ -1,0 +1,30 @@
+# Põe no GitHub Pages só as páginas de segunda revisão (revisao/livros/), para abri-las sem baixar nada. As fotos não vão junto: cada
+# página as abre do Wikimedia Commons. Requer Settings > Pages > Source: GitHub Actions.
+name: paginas
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: paginas
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.p.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir /tmp/p; cp revisao/livros/*.html /tmp/p/
+          { echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Códice de Alepo / Aleppo Codex</title>'
+            echo '<body style="font:18px/1.6 system-ui;max-width:640px;margin:auto;padding:16px"><h1>Segunda revisão / Second review</h1><ul>'
+            for f in /tmp/p/*.html; do echo "<li><a href=\"$(basename "$f")\">$(grep -o '<title>[^<]*' "$f" | cut -c8-)</a></li>"; done
+            echo "</ul><p><a href=\"https://github.com/$GITHUB_REPOSITORY\">Projeto / Project</a></p>"; } > /tmp/index.html
+          mv /tmp/index.html /tmp/p/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/p
+      - id: p
+        uses: actions/deploy-pages@v4

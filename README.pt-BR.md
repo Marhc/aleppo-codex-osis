@@ -12,6 +12,10 @@ O projeto quer oferecer duas coisas: um **método aberto** para chegar a um text
 
 Não precisa instalar nada nem saber programar. Precisa ler hebraico com vogais e acentos.
 
+**O mais útil agora é uma segunda revisão** dos livros que uma pessoa já reviu. Baixe `revisao/livros/LIVRO.html`, abra no navegador e responda. A página abre as fotos do Wikimedia Commons, marca a letra em questão e, no fim, dá um texto para colar numa issue. Dá para parar e continuar.
+
+Para rever uma coluna avulsa:
+
 1. Baixe o repositório (botão **Code**, depois **Download ZIP**) e abra `revisao/COLUNA.html` no navegador.
 2. Baixe a imagem pelo endereço que a página mostra e abra-a ali. Ela não sai do seu aparelho.
 3. Para cada item, escolha o que está escrito na imagem.
