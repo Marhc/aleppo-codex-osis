@@ -331,7 +331,7 @@ pagina,colunas,avisos
 322,p322-1a p322-1b p322-2a p322-3a p322-3b,
 326,p326-1a p326-1b p326-2a p326-2b p326-3a p326-3b,
 325,p325-1a p325-2a p325-3a p325-3b,
-324,p324-1a p324-1b p324-2a p324-2b p324-2c p324-3a,
+324,p324-1a p324-1b p324-2a p324-2c p324-3a,"p324-2b: retirada (1 linha(s)), acerto de 42% com Ezek.1.1-Ezek.1.1"
 328,p328-1a p328-2a p328-2b p328-3a,
 327,p327-1a p327-1b p327-1c p327-2a p327-2b p327-3a,
 329,p329-1a p329-2a p329-2b p329-3a p329-3b p329-3c,
@@ -353,24 +353,24 @@ pagina,colunas,avisos
 349,p349-1a p349-2a p349-3a,
 348,p348-1a p348-2a p348-3a p348-3b,
 345,p345-1a p345-2a p345-2b p345-3a p345-3b p345-3c,
-346,p346-1a p346-1b p346-2a p346-2b p346-2c p346-3a p346-3b,
+346,p346-1a p346-1b p346-2b p346-2c p346-3a p346-3b,"p346-2a: retirada (1 linha(s)), acerto de 17% com Ezek.21.28-Ezek.21.28"
 347,p347-1a p347-1b p347-2a p347-3a p347-3b,
 351,p351-1a p351-1b p351-2a p351-2b p351-3a,
 352,p352-1a p352-2a p352-3a,
-350,p350-1a p350-1b p350-1c p350-2a p350-3a p350-3b p350-3c,
+350,p350-1a p350-1b p350-1c p350-2a p350-3a p350-3b,"p350-3c: retirada (1 linha(s)), acerto de 33% com Ezek.25.4-Ezek.25.4"
 353,p353-1a p353-2a p353-2b p353-3a p353-3b,
 356,p356-1a p356-1b p356-2a p356-2b p356-3a,
 355,p355-1a p355-2a p355-2b p355-3a p355-3b,
-354,p354-1a p354-1b p354-2a p354-2b p354-2c p354-2d p354-3a,
+354,p354-1a p354-1b p354-2a p354-2b p354-2c p354-3a,"p354-2d: retirada (1 linha(s)), acerto de 20% com Ezek.29.2-Ezek.29.2"
 358,p358-1a p358-2a p358-3a,
 357,p357-1a p357-1b p357-2a p357-2b p357-3a p357-3b,
 362,p362-1a p362-1b p362-2a p362-3a,
 361,p361-1a p361-1b p361-2a p361-3a p361-3b,
 360,p360-1a p360-1b p360-2a p360-3a,
-363,p363-1a p363-1b p363-2a p363-2b p363-3a,
+363,p363-1a p363-1b p363-2b p363-3a,"p363-2a: retirada (1 linha(s)), acerto de 23% com Ezek.36.23-Ezek.36.23"
 364,p364-1a p364-1b p364-2a p364-3a,
 359,p359-1a p359-1b p359-1c p359-2a p359-2b p359-3a p359-3b p359-3c,
-365,p365-1a p365-1b p365-2a p365-3a,
+365,p365-1a p365-2a p365-3a,"p365-1b: retirada (2 linha(s)), acerto de 18% com Ezek.38.1-Ezek.38.1"
 367,p367-1a p367-2a p367-2b p367-3a,
 369,p369-1a p369-2a p369-3a,
 368,p368-1a p368-2a p368-3a,
