@@ -1,0 +1,31 @@
+**Situação: provisório** (um revisor humano decidiu todos os pontos apontados; falta um segundo revisor).
+**Status: provisional** (one human reviewer decided every flagged point; a second reviewer is still needed).
+
+## Português
+
+Sofonias, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: 53 versículos, 760 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
+
+- Pontos decididos por pessoas: 368. Aceitos por regra: 0.
+- Palavras de leitura incerta: 13 (1:7, 1:15, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17). Estão marcadas no texto.
+- Letras perdidas nas folhas que restam: 0.
+- O códice perdeu a folha seguinte: 3:20 termina em עמי, e faltam as últimas sete palavras do livro. Leitura A de uma IA geral, que conhecia o texto; leitura B de um modelo treinado em Alepo.
+- Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
+
+## English
+
+All that survives of Zephaniah, transcribed from photographs of the Aleppo Codex: 53 verses, 760 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
+
+- Points decided by people: 368. Accepted by rule: 0.
+- Words with an uncertain reading: 13 (1:7, 1:15, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17). They are marked in the text.
+- Letters lost in the surviving leaves: 0.
+- The next leaf of the codex is lost: 3:20 breaks off at עמי, and the last seven words of the book are missing. Reading A by a general AI, which already knew the text; reading B by a model trained on Aleppo.
+- Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
+
+## Arquivos / Files
+
+- `Zeph.completo.osis.xml`: texto completo / full text
+- `Zeph.vogais.osis.xml`: sem acentos / without accents
+- `Zeph.consoantes.osis.xml`: só consoantes / consonants only
+- `Zeph.txt`: um versículo por linha / one verse per line
+
+Licença / License: CC0 1.0.

@@ -1,5 +1,6 @@
 # Publica em Releases o texto de um livro de livros.csv, nas três camadas, com a situação dele no título e nas notas. Refaz tudo a
-# partir das leituras e decisões antes de publicar; rascunho não se publica.
+# partir das leituras e decisões antes de publicar; rascunho não se publica. As notas ficam em livros/LIVRO.md e precisam estar em
+# dia: python3 aleppo.py notas LIVRO > livros/LIVRO.md
 name: publicar-texto
 on:
   workflow_dispatch:
@@ -22,7 +23,7 @@ jobs:
           python-version: '3.12'
       - run: python aleppo.py verificar
       - run: |
-          python aleppo.py notas "$LIVRO" > /tmp/notas.md
+          cp "livros/$LIVRO.md" /tmp/notas.md; python aleppo.py notas "$LIVRO" | diff - /tmp/notas.md
           read -r pt en <<< "$(python aleppo.py situacao "$LIVRO")"
           nome=$(python -c "import csv,os; x=next(x for x in csv.DictReader(open('livros.csv',encoding='utf-8')) if x['livro']==os.environ['LIVRO']); print(x['nome']+' / '+x['nome_en'])")
           mkdir /tmp/p; cp saida/livros/"$LIVRO".* /tmp/p/; (cd /tmp/p; sha256sum * > SHA256SUMS; cat SHA256SUMS)

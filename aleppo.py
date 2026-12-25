@@ -908,6 +908,7 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
 
 # ---------- livros ----------
 SITUACAO = {'rascunho': 'draft', 'triado': 'triaged', 'provisorio': 'provisional', 'revisto': 'reviewed'}
+POR_EXTENSO = {'provisorio': 'provisório'}               # o código do nível não leva acento
 
 
 def livros():
@@ -985,7 +986,7 @@ def notas_livro(osisid):
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
-    print(f"""**Situação: {nivel}** ({diz[0]}).
+    print(f"""**Situação: {POR_EXTENSO.get(nivel, nivel)}** ({diz[0]}).
 **Status: {en}** ({diz[1]}).
 
 ## Português
@@ -1284,7 +1285,7 @@ def main(a):
         notas_livro(*r)
     elif cmd == 'situacao' and len(r) == 1:
         n = montar(next(x for x in livros() if x['livro'] == r[0]))[2]
-        print(n, SITUACAO[n])
+        print(POR_EXTENSO.get(n, n), SITUACAO[n])
     elif cmd == 'formas' and len(r) == 1:
         gravar_formas(*r)
     elif cmd == 'fila' and r == ['exame']:
