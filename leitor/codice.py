@@ -66,6 +66,26 @@ def sha1():
     return h.hexdigest()
 
 
+def conferido():
+    """SHA-1 do PDF, calculado uma vez só por arquivo."""
+    marca, e = PDF + '.sha1', os.stat(PDF)
+    selo = f'{e.st_size} {e.st_mtime_ns} '
+    if not os.path.exists(marca) or not A.sem_mudar(marca).startswith(selo):
+        A.gravar(marca, selo + sha1())
+    return A.sem_mudar(marca).split()[2]
+
+
+def pagina_do_pdf(sha, n, largura, destino):
+    """Grava em destino a página n, tirada do PDF guardado; se ele não está aqui, baixa-o."""
+    import pypdfium2
+    if not os.path.exists(PDF):
+        obter()
+    if conferido() != sha:
+        raise SystemExit('o PDF do códice não é o registrado em colunas.csv')
+    foto(pypdfium2.PdfDocument(PDF), n, largura).save(destino, quality=95)
+    return destino
+
+
 def foto(pdf, n, largura):
     p = pdf[n - 1]
     return p.render(scale=largura / p.get_width()).to_pil().convert('RGB')

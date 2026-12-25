@@ -9,7 +9,7 @@ e descobre, comparando com o controle, que versículos estão ali.
 Onde há linhas em branco, ou onde começa outro livro, a coluna é dividida. Linhas que não batem com o texto da região (Massorá)
 ficam de fora. Só serve para páginas de três colunas. Requer numpy, opencv e kraken.
 """
-import collections, csv, hashlib, json, os, sys, urllib.request
+import collections, csv, json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -130,11 +130,13 @@ def partes(ls, onde, versos):
 
 def main(paginas):
     import cv2
-    import executar, ler, pagina as P, testar as T, treinar as R
+    import codice, ler, pagina as P, testar as T, treinar as R
     with open(os.path.join(AQUI, MODELO), encoding='utf-8') as f:
         m = json.load(f)
     pasta = os.path.join(RAIZ, 'trabalho')
     os.makedirs(pasta, exist_ok=True)
+    if not os.path.exists(codice.PDF):
+        codice.obter()
     texto, versos = biblia()
     indice = collections.defaultdict(list)
     for i in range(len(texto) - K + 1):
@@ -145,12 +147,8 @@ def main(paginas):
     prontos = {x['livro'] for x in A.livros()}
     for n in paginas:
         url, novas, avisos = FOTO.format(n), [], []
-        with A.abrir(urllib.request.Request(executar.endereco(url), headers={'User-Agent': executar.AGENTE}), 300) as r:
-            bruto = r.read()
-        h = hashlib.sha1(bruto).hexdigest()
-        foto = os.path.join(pasta, f'foto-{h[:20]}.jpg')     # onde executar.baixar_foto a procura
-        with open(foto, 'wb') as f:
-            f.write(bruto)
+        h = f'pdf:{codice.conferido()}:{n}'                 # a página sai do PDF; o endereço serve para uma pessoa vê-la
+        foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
         im = cv2.imread(foto)
         alt, larg = im.shape[:2]
         try:
@@ -170,7 +168,7 @@ def main(paginas):
                 x, l = q0['x0'] + int(larg * .03), q0['x1'] - q0['x0'] - int(larg * .046)
                 desvio, folga = q0['g'] * (x + l / 2 - q0['x0']), (passo - q0['base'] + q0['topo']) / 2
                 col = dict.fromkeys(campos, '')
-                col.update(coluna=f'p{n}-{c}{"abcdefgh"[i]}', imagem_url=url, imagem_hash='sha1:' + h, largura=larg, altura=alt, x=x, l=l,
+                col.update(coluna=f'p{n}-{c}{"abcdefgh"[i]}', imagem_url=url, imagem_hash=h, largura=larg, altura=alt, x=x, l=l,
                            y=max(0, round(q0['topo'] - folga + desvio)), a=round(q1['base'] - q0['topo'] + 2 * folga), margem_x=max(0, x - 160),
                            margem_l=min(1250, larg - max(0, x - 160)), linha_ini=k, linha_fim=k + len(tr) - 1, inicio=ini, fim=fim,
                            parcial_inicio=pi, parcial_fim=pf, arranjo=ARRANJO, nota='Região e versículos achados por programa.')

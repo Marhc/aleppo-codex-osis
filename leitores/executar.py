@@ -23,7 +23,14 @@ def endereco(url):
 
 
 def baixar_foto(col, pasta):
-    alg, esperado = col['imagem_hash'].split(':')
+    alg, esperado = col['imagem_hash'].split(':', 1)
+    if alg == 'pdf':                                        # página tirada do PDF do códice: pdf:SHA1-DO-PDF:PÁGINA
+        import sys
+        sys.path.insert(0, A.P('leitor'))
+        import codice
+        sha, n = esperado.split(':')
+        destino = os.path.join(pasta, f'foto-pdf-{n}.jpg')
+        return destino if os.path.exists(destino) else codice.pagina_do_pdf(sha, int(n), int(col['largura']), destino)
     destino = os.path.join(pasta, 'foto-' + esperado[:20] + '.jpg')       # as colunas de uma página usam a mesma
     if not os.path.exists(destino):
         req = urllib.request.Request(endereco(col['imagem_url']), headers={'User-Agent': AGENTE})

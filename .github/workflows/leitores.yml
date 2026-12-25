@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 12
       matrix:
         pagina: ${{ fromJSON(needs.fila.outputs.paginas) }}
     env:
@@ -53,6 +53,10 @@ jobs:
         with:
           path: .cache
           key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
+      - uses: actions/cache/restore@v4                      # as páginas saem do PDF guardado: a Wikimedia limita quem baixa uma a uma
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
       - run: python leitor/registrar.py "$PAGINA"
       - run: |
           for c in $(grep -o "^p$PAGINA-[^,]*" colunas.csv); do
