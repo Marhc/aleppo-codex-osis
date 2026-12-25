@@ -134,7 +134,7 @@ pagina,colunas,avisos
 126,p126-1a p126-2a p126-2b p126-2c p126-3a p126-2d,
 128,p128-1a p128-2a p128-3a,
 132,p132-1a p132-2a p132-3a,
-129,p129-1a p129-1b p129-2a p129-2b p129-2c p129-2d p129-2e p129-3a,
+129,p129-1a p129-1b p129-2a p129-2b p129-2c p129-2d p129-2e p129-3a p129-1c p129-1d p129-2f p129-2g p129-2h p129-2i,
 130,p130-1a p130-1b p130-2a p130-3a,
 131,p131-1a p131-2a p131-3a,
 133,p133-1a p133-2a p133-3a,
@@ -294,7 +294,7 @@ pagina,colunas,avisos
 289,p289-1a p289-1b p289-2a p289-2b p289-3a p289-3b,
 286,p286-1b p286-2a p286-2b p286-3a p286-3b,"p286-1a: retirada (1 linha(s)), acerto de 33% com Jer.22.19-Jer.22.19"
 284,p284-1a p284-2a p284-2b p284-3a,
-288,p288-1a p288-2a p288-2b p288-2c p288-3a p288-3b,
+288,p288-1a p288-2a p288-2b p288-2c p288-3a p288-3b p288-2d,
 291,p291-1a p291-1b p291-2a p291-3a,"p291-2b: retirada (1 linha(s)), acerto de 15% com Jer.26.14-Jer.26.14"
 290,p290-1a p290-2a p290-3a,
 292,p292-1a p292-2a p292-3a,
@@ -326,7 +326,7 @@ pagina,colunas,avisos
 318,p318-1a p318-2a p318-3a p318-3b p318-3c,
 319,p319-1a p319-2a p319-2b p319-3a,
 323,p323-1a p323-2a p323-3a,
-320,p320-1a p320-2a p320-2b p320-3a p320-3b,
+320,p320-1a p320-2a p320-2b p320-3a p320-3b p320-2c,
 321,p321-1a p321-2a p321-3a,
 322,p322-1a p322-1b p322-2a p322-3a p322-3b,
 326,p326-1a p326-1b p326-2a p326-2b p326-3a p326-3b p326-3c,
@@ -358,7 +358,7 @@ pagina,colunas,avisos
 351,p351-1a p351-1b p351-2a p351-2b p351-3a,
 352,p352-1a p352-2a p352-3a,
 350,p350-1a p350-1b p350-1c p350-2a p350-3a p350-3b p350-1d,"p350-3c: retirada (1 linha(s)), acerto de 33% com Ezek.25.4-Ezek.25.4"
-353,p353-1a p353-2a p353-2b p353-3a p353-3b,
+353,p353-1a p353-2a p353-2b p353-3a p353-3b p353-2c p353-3c,
 356,p356-1a p356-1b p356-2a p356-2b p356-3a,
 355,p355-1a p355-2a p355-2b p355-3a p355-3b,
 354,p354-1a p354-1b p354-2a p354-2b p354-2c p354-3a p354-2d,"p354-2d: retirada (1 linha(s)), acerto de 20% com Ezek.29.2-Ezek.29.2"
