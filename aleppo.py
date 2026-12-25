@@ -20,7 +20,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
 """
-import csv, datetime, difflib, hashlib, html, io, json, os, re, sys, unicodedata, urllib.request
+import csv, datetime, difflib, hashlib, html, io, json, os, re, sys, time, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
