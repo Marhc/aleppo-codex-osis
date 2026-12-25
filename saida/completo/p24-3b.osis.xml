@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p24-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.11">
+<verse osisID="Josh.11.6"><milestone type="line" n="3"/>וַיֹּ֨אמֶר יְהוָ֣ה אֶל־יְהוֹשֻׁעַ֮ אַל־<milestone type="line" n="4"/>תִּירָ֣א מִפְּנֵיהֶם֒ כִּֽי־מָחָ֞ר <milestone type="line" n="5"/>כָּעֵ֣ת הַזֹּ֗את אָנֹכִ֞י נֹתֵ֧ן אֶת־<milestone type="line" n="6"/>כֻּלָּ֛ם חֲלָלִ֖ים לִפְנֵ֣י יִשְׂרָאֵ֑ל <milestone type="line" n="7"/>אֶת־סוּסֵיהֶ֣ם תְּעַקֵּ֔ר וְאֶת־<milestone type="line" n="8"/>מַרְכְּבֹתֵיהֶ֖ם <seg type="x-duvidosa">תִּשְׂרֹ֥ף</seg> בָּאֵֽשׁ</verse>
+<verse osisID="Josh.11.7"><milestone type="line" n="9"/>וַיָּבֹ֣א יְהוֹשֻׁ֡עַ וְכָל־עַם֩ <milestone type="line" n="10"/>הַמִּלְחָמָ֨ה עִמּ֧וֹ עֲלֵיהֶ֛ם <milestone type="line" n="11"/>עַל־מֵ֥י מֵר֖וֹם פִּתְאֹ֑ם וַֽיִּפְּל֖וּ <milestone type="line" n="12"/>בָּהֶֽם</verse>
+<verse osisID="Josh.11.8">וַיִּתְּנֵ֨ם יְהוָ֥ה בְּיַֽד־<milestone type="line" n="13"/>יִשְׂרָאֵל֮ וַיַּכּוּם֒ וַֽיִּרְדְּפ֞וּם <milestone type="line" n="14"/>עַד־צִיד֣וֹן רַבָּ֗ה וְעַד֙ <milestone type="line" n="15"/>מִשְׂרְפ֣וֹת מַ֔יִם וְעַד־בִּקְעַ֥ת <milestone type="line" n="16"/>מִצְפֶּ֖ה מִזְרָ֑חָה וַיַּכֻּ֕ם עַד־<milestone type="line" n="17"/>בִּלְתִּ֥י הִשְׁאִיר־לָהֶ֖ם שָׂרִֽיד</verse>
+<verse osisID="Josh.11.9"><milestone type="line" n="18"/>וַיַּ֤עַשׂ לָהֶם֙ יְהוֹשֻׁ֔עַ כַּאֲשֶׁ֥ר <milestone type="line" n="19"/>אָמַר־ל֖וֹ יְהוָ֑ה אֶת־סוּסֵיהֶ֣ם <milestone type="line" n="20"/>עִקֵּ֔ר וְאֶת־מַרְכְּבֹתֵיהֶ֖ם <milestone type="line" n="21"/>שָׂרַ֥ף בָּאֵֽשׁ</verse>
+<verse osisID="Josh.11.10">וַיָּ֨שָׁב <milestone type="line" n="22"/>יְהוֹשֻׁ֜עַ בָּעֵ֤ת הַהִיא֙ וַיִּלְכֹּ֣ד <milestone type="line" n="23"/>אֶת־חָצ֔וֹר וְאֶת־מַלְכָּ֖הּ הִכָּ֣ה <milestone type="line" n="24"/><seg type="x-duvidosa">בֶחָ֑רֶב</seg> כִּֽי־חָצ֣וֹר לְפָנִ֔ים הִ֕יא <milestone type="line" n="25"/>רֹ֖אשׁ כָּל־הַמַּמְלָכ֥וֹת הָאֵֽלֶּה</verse>
+<verse osisID="Josh.11.11"><milestone type="line" n="26"/>וַ֠יַּכּוּ אֶת־כָּל־הַנֶּ֨פֶשׁ אֲשֶׁר־<milestone type="line" n="27"/>בָּ֤הּ לְפִי־חֶ֨רֶב֙ הַחֲרֵ֔ם לֹ֥א נוֹתַ֖ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

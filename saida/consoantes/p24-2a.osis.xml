@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p24-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.10">
+<verse osisID="Josh.10.40"><milestone type="line" n="1"/>כל הנשמה החרים כאשר <milestone type="line" n="2"/>צוה יהוה אלהי ישראל</verse>
+<verse osisID="Josh.10.41"><milestone type="line" n="3"/>ויכם <seg type="x-duvidosa">יהושע</seg> מקדש ברנע <milestone type="line" n="4"/>ועד עזה ואת כל ארץ <milestone type="line" n="5"/>גשן ועד גבעון</verse>
+<verse osisID="Josh.10.42">ואת כל <milestone type="line" n="6"/>המלכים האלה ואת <milestone type="line" n="7"/>ארצם לכד יהושע פעם <milestone type="line" n="8"/>אחת כי יהוה אלהי ישראל <milestone type="line" n="9"/>נלחם לישראל</verse>
+<verse osisID="Josh.10.43">וישב <milestone type="line" n="10"/><seg type="x-duvidosa">יהושע</seg> וכל ישראל עמו <milestone type="line" n="11"/>אל המחנה הגלגלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

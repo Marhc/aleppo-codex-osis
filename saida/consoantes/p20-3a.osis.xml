@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p20-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.8">
+<verse osisID="Josh.8.29"><milestone type="line" n="1"/>עד היום הזה</verse>
+<verse osisID="Josh.8.30"><milestone type="line" n="2"/>אז יבנה <seg type="x-duvidosa">יהושע</seg> מזבח ליהוה <milestone type="line" n="3"/>אלהי ישראל בהר עיבל</verse>
+<verse osisID="Josh.8.31"><milestone type="line" n="4"/>כאשר צוה משה עבד <milestone type="line" n="5"/>יהוה את בני ישראל ככתוב <milestone type="line" n="6"/>בספר תורת משה מזבח <milestone type="line" n="7"/>אבנים שלמות אשר לא <milestone type="line" n="8"/>הניף עליהן ברזל ויעלו עליו <milestone type="line" n="9"/>עלות ליהוה ויזבחו שלמים</verse>
+<verse osisID="Josh.8.32"><milestone type="line" n="10"/>ויכתב שם על האבנים את <milestone type="line" n="11"/>משנה תורת משה אשר כתב <milestone type="line" n="12"/>לפני בני ישראל</verse>
+<verse osisID="Josh.8.33">וכל ישראל <milestone type="line" n="13"/>וזקניו ושטרים ושפטיו <milestone type="line" n="14"/>עמדים מזה ומזה לארון <milestone type="line" n="15"/>נגד הכהנים הלוים נשאי <milestone type="line" n="16"/>ארון ברית יהוה כגר כאזרח <milestone type="line" n="17"/>חציו אל מול הר גרזים <milestone type="line" n="18"/>והחציו אל מול הר עיבל <milestone type="line" n="19"/>כאשר צוה משה עבד <milestone type="line" n="20"/>יהוה לברך את העם <milestone type="line" n="21"/>ישראל <seg type="x-duvidosa">בראשנה</seg></verse>
+<verse osisID="Josh.8.34">ואחרי <milestone type="line" n="22"/>כן קרא את כל דברי התורה <milestone type="line" n="23"/>הברכה והקללה ככל <milestone type="line" n="24"/>הכתוב בספר התורה</verse>
+<verse osisID="Josh.8.35">לא <milestone type="line" n="25"/>היה דבר מכל אשר צוה <milestone type="line" n="26"/>משה אשר <seg type="x-duvidosa">לא</seg> קרא <milestone type="line" n="27"/>יהושע נגד כל קהל ישראל <milestone type="line" n="28"/>והנשים והטף והגר <seg type="x-duvidosa">ההלך</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

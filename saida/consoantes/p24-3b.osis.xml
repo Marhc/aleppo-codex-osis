@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p24-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.11">
+<verse osisID="Josh.11.6"><milestone type="line" n="3"/>ויאמר יהוה אל יהושע אל <milestone type="line" n="4"/>תירא מפניהם כי מחר <milestone type="line" n="5"/>כעת הזאת אנכי נתן את <milestone type="line" n="6"/>כלם חללים לפני ישראל <milestone type="line" n="7"/>את סוסיהם תעקר ואת <milestone type="line" n="8"/>מרכבתיהם <seg type="x-duvidosa">תשרף</seg> באש</verse>
+<verse osisID="Josh.11.7"><milestone type="line" n="9"/>ויבא יהושע וכל עם <milestone type="line" n="10"/>המלחמה עמו עליהם <milestone type="line" n="11"/>על מי מרום פתאם ויפלו <milestone type="line" n="12"/>בהם</verse>
+<verse osisID="Josh.11.8">ויתנם יהוה ביד <milestone type="line" n="13"/>ישראל ויכום וירדפום <milestone type="line" n="14"/>עד צידון רבה ועד <milestone type="line" n="15"/>משרפות מים ועד בקעת <milestone type="line" n="16"/>מצפה מזרחה ויכם עד <milestone type="line" n="17"/>בלתי השאיר להם שריד</verse>
+<verse osisID="Josh.11.9"><milestone type="line" n="18"/>ויעש להם יהושע כאשר <milestone type="line" n="19"/>אמר לו יהוה את סוסיהם <milestone type="line" n="20"/>עקר ואת מרכבתיהם <milestone type="line" n="21"/>שרף באש</verse>
+<verse osisID="Josh.11.10">וישב <milestone type="line" n="22"/>יהושע בעת ההיא וילכד <milestone type="line" n="23"/>את חצור ואת מלכה הכה <milestone type="line" n="24"/><seg type="x-duvidosa">בחרב</seg> כי חצור לפנים היא <milestone type="line" n="25"/>ראש כל הממלכות האלה</verse>
+<verse osisID="Josh.11.11"><milestone type="line" n="26"/>ויכו את כל הנפש אשר <milestone type="line" n="27"/>בה לפי חרב החרם לא נותר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

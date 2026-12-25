@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p24-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.10">
+<verse osisID="Josh.10.40"><milestone type="line" n="1"/>כָּל הַנְּשָׁמָה הֶחֱרִים כַּאֲשֶׁר <milestone type="line" n="2"/>צִוָּה יְהוָה אֱלֹהֵי יִשְׂרָאֵל</verse>
+<verse osisID="Josh.10.41"><milestone type="line" n="3"/>וַיַּכֵּם <seg type="x-duvidosa">יְהוֹשֻׁעַ</seg> מִקָּדֵשׁ בַּרְנֵעַ <milestone type="line" n="4"/>וְעַד עַזָּה וְאֵת כָּל אֶרֶץ <milestone type="line" n="5"/>גֹּשֶׁן וְעַד גִּבְעוֹן</verse>
+<verse osisID="Josh.10.42">וְאֵת כָּל <milestone type="line" n="6"/>הַמְּלָכִים הָאֵלֶּה וְאֶת <milestone type="line" n="7"/>אַרְצָם לָכַד יְהוֹשֻׁעַ פַּעַם <milestone type="line" n="8"/>אֶחָת כִּי יְהוָה אֱלֹהֵי יִשְׂרָאֵל <milestone type="line" n="9"/>נִלְחָם לְיִשְׂרָאֵל</verse>
+<verse osisID="Josh.10.43">וַיָּשָׁב <milestone type="line" n="10"/><seg type="x-duvidosa">יְהוֹשֻׁעַ</seg> וְכָל יִשְׂרָאֵל עִמּוֹ <milestone type="line" n="11"/>אֶל הַמַּחֲנֶה הַגִּלְגָּלָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

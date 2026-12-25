@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p23-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.10">
+<verse osisID="Josh.10.15"><milestone type="line" n="1"/><seg type="x-duvidosa">ח</seg> <seg type="x-duvidosa">נההגלגלה</seg></verse>
+<verse osisID="Josh.10.16">וינסו חמשת המלכים <milestone type="line" n="2"/>האלה ויחבאו במערה <milestone type="line" n="3"/>במקדה</verse>
+<verse osisID="Josh.10.17">ויגד <seg type="x-duvidosa">ליהושע</seg> <milestone type="line" n="4"/>לאמר נמצאו חמשת <milestone type="line" n="5"/>המלכים נחבאים במערה <milestone type="line" n="6"/>במקדה</verse>
+<verse osisID="Josh.10.18">ויאמר יהושע <milestone type="line" n="7"/>גלו אבנים גדלות אל פי <milestone type="line" n="8"/>המערה והפקידו עליה <milestone type="line" n="9"/>אנשים לשמרם</verse>
+<verse osisID="Josh.10.19">ואתם אל <milestone type="line" n="10"/>תעמדו רדפו אחרי איביכם <milestone type="line" n="11"/>וזנבתם אותם אל תתנום <milestone type="line" n="12"/>לבוא אל עריהם כי נתנם <milestone type="line" n="13"/>יהוה אלהיכם בידכם</verse>
+<verse osisID="Josh.10.20">ויהי <milestone type="line" n="14"/>ככלות יהושע ובני ישראל <milestone type="line" n="15"/>להכותם מכה גדולה מאד <milestone type="line" n="16"/>עד <seg type="x-duvidosa">תמם</seg> והשרידים שרדו <milestone type="line" n="17"/>מהם ויבאו אל ערי המבצר</verse>
+<verse osisID="Josh.10.21"><milestone type="line" n="18"/>וישבו כל העם אל המחנה <milestone type="line" n="19"/>אל יהושע מקדה בשלום <milestone type="line" n="20"/>לא חרץ לבני ישראל <milestone type="line" n="21"/>לאיש את לשנו</verse>
+<verse osisID="Josh.10.22">ויאמר <milestone type="line" n="22"/>יהושע פתחו את פי המערה <milestone type="line" n="23"/>והוציאו אלי את חמשת <milestone type="line" n="24"/>המלכים האלה מן המערה</verse>
+<verse osisID="Josh.10.23"><milestone type="line" n="25"/><seg type="x-duvidosa">ויעש</seg> <seg type="x-duvidosa">וכן</seg> ויציאו אליו את <milestone type="line" n="26"/>חמשת <seg type="x-duvidosa">המלכים</seg> האלה <milestone type="line" n="27"/>מן המערה את מלך ירושלם <milestone type="line" n="28"/>את מלך חברון את מלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

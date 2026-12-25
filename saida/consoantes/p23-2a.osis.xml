@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p23-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.10">
+<verse osisID="Josh.10.23"><milestone type="line" n="1"/>ירמות את מלך לכיש את <milestone type="line" n="2"/>מלך עגלון</verse>
+<verse osisID="Josh.10.24">ויהי כהוציאם <milestone type="line" n="3"/>את המלכים האלה אל <milestone type="line" n="4"/>יהושע ויקרא יהושע <milestone type="line" n="5"/>אל כל איש ישראל <milestone type="line" n="6"/>ויאמר אל קציני אנשי <milestone type="line" n="7"/>המלחמה ההלכוא אתו <milestone type="line" n="8"/>קרבו שימו את רגליכם <milestone type="line" n="9"/>על צוארי המלכים האלה <milestone type="line" n="10"/>ויקרבו וישימו את רגליהם <milestone type="line" n="11"/>על צואריהם</verse>
+<verse osisID="Josh.10.25">ויאמר <milestone type="line" n="12"/>אליהם יהושע אל תיראו <milestone type="line" n="13"/>ואל תחתו חזקו ואמצו <milestone type="line" n="14"/>כי ככה יעשה יהוה לכל <milestone type="line" n="15"/>איביכם אשר אתם נלחמים <milestone type="line" n="16"/>אותם</verse>
+<verse osisID="Josh.10.26">ויכם יהושע <seg type="x-duvidosa">אחרי</seg> <milestone type="line" n="17"/>כןו ימיתם ויתלם על <milestone type="line" n="18"/>חמשה עצים <seg type="x-duvidosa">ויהיו</seg> <seg type="x-duvidosa">תלוים</seg> <milestone type="line" n="19"/>על העצים עד הערב</verse>
+<verse osisID="Josh.10.27">ויהי <milestone type="line" n="20"/>לעת בוא השמש צוה <milestone type="line" n="21"/><seg type="x-duvidosa">יהושע</seg> וירידום מעל <milestone type="line" n="22"/>העצים וישלכם אל <milestone type="line" n="23"/>המערה אשר נחבאו שם <milestone type="line" n="24"/>וישמו אבנים גדלות על <milestone type="line" n="25"/>פי המערה עד עצם היום <milestone type="line" n="26"/>הזה</verse>
+<verse osisID="Josh.10.28">ואת מקדה <milestone type="line" n="27"/>לכד יהושע ביום ההוא <milestone type="line" n="28"/>ויכה לפי חרב ואת מלכה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
