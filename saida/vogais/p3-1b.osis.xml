@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p3-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.29">
+<verse osisID="Deut.29.1"><milestone type="line" n="16"/>וַיִּקְרָא מֹשֶׁה אֶל כָּל יִשְׂרָאֵל <milestone type="line" n="17"/>וַיֹּאמֶר אֲלֵהֶם אַתֶּם רְאִיתֶם <milestone type="line" n="18"/>אֵת כָּל <seg type="x-duvidosa">אֲשֶׁר</seg> עָשָׂה יְהוָה <milestone type="line" n="19"/>לְעֵינֵיכֶם בְּאֶרֶץ מִצְרַיִם <milestone type="line" n="20"/>לְפַרְעֹה וּלְכָל עֲבָדָיו וּלְכָל <milestone type="line" n="21"/>אַרְצוֹ</verse>
+<verse osisID="Deut.29.2">הַמַּסּוֹת הַגְּדֹלֹת <milestone type="line" n="22"/>אֲשֶׁר רָאוּ עֵינֶיךָ הָאֹתֹת <milestone type="line" n="23"/>וְהַמֹּפְתִים הַגְּדֹלִים הָהֵם</verse>
+<verse osisID="Deut.29.3"><milestone type="line" n="24"/>וְלֹא נָתַן יְהוָה לָכֶם לֵב <milestone type="line" n="25"/>לָדַעַת וְעֵינַיִם לִרְאוֹת <seg type="x-duvidosa">וְאָזְנַיִם</seg> <milestone type="line" n="26"/>לִשְׁמֹעַ עַד הַיּוֹם הַזֶּה</verse>
+<verse osisID="Deut.29.4">וָאוֹלֵךְ <milestone type="line" n="27"/>אֶתְכֶם אַרְבָּעִים שָׁנָה בַּמִּדְבָּר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

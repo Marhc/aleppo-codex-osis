@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p3-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.29">
+<verse osisID="Deut.29.1"><milestone type="line" n="16"/>ויקרא משה אל כל ישראל <milestone type="line" n="17"/>ויאמר אלהם אתם ראיתם <milestone type="line" n="18"/>את כל <seg type="x-duvidosa">אשר</seg> עשה יהוה <milestone type="line" n="19"/>לעיניכם בארץ מצרים <milestone type="line" n="20"/>לפרעה ולכל עבדיו ולכל <milestone type="line" n="21"/>ארצו</verse>
+<verse osisID="Deut.29.2">המסות הגדלת <milestone type="line" n="22"/>אשר ראו עיניך האתת <milestone type="line" n="23"/>והמפתים הגדלים ההם</verse>
+<verse osisID="Deut.29.3"><milestone type="line" n="24"/>ולא נתן יהוה לכם לב <milestone type="line" n="25"/>לדעת ועינים לראות <seg type="x-duvidosa">ואזנים</seg> <milestone type="line" n="26"/>לשמע עד היום הזה</verse>
+<verse osisID="Deut.29.4">ואולך <milestone type="line" n="27"/>אתכם ארבעים שנה במדבר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

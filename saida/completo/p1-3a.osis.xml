@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p1-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.28">
+<verse osisID="Deut.28.35"><milestone type="line" n="1"/>אֲשֶׁ֥ר לֹא־תוּכַ֖ל לְהֵרָפֵ֑א <milestone type="line" n="2"/>מִכַּ֥ף רַגְלְךָ֖ וְעַ֥ד קָדְקֳדֶֽךָ</verse>
+<verse osisID="Deut.28.36"><milestone type="line" n="3"/>יוֹלֵ֨ךְ יְהוָ֜ה אֹתְךָ֗ וְאֶֽת־<milestone type="line" n="4"/>מַלְכְּךָ֙ אֲשֶׁ֣ר תָּקִ֣ים עָלֶ֔יךָ <milestone type="line" n="5"/>אֶל־<seg type="x-duvidosa">גּ֕וֹי</seg> אֲשֶׁ֥ר לֹא־יָדַ֖עְתָּ <milestone type="line" n="6"/>אַתָּ֣ה וַאֲבֹתֶ֑יךָ <seg type="x-duvidosa">וְעָבַ֥דְתָּ</seg> שָּׁ֛ם <milestone type="line" n="7"/>אֱלֹהִ֥ים אֲחֵרִ֖ים עֵ֥ץ וָאָֽבֶן</verse>
+<verse osisID="Deut.28.37"><milestone type="line" n="8"/>וְהָיִ֣יתָ לְשַׁמָּ֔ה לְמָשָׁ֖ל <milestone type="line" n="9"/>וְלִשְׁנִינָ֑ה בְּכֹל֙ הָֽעַמִּ֔ים <milestone type="line" n="10"/>אֲשֶׁר־יְנַהֶגְךָ֥ יְהוָ֖ה שָֽׁמָּה</verse>
+<verse osisID="Deut.28.38"><milestone type="line" n="11"/>זֶ֥רַע רַ֖ב תּוֹצִ֣יא הַשָּׂדֶ֑ה <milestone type="line" n="12"/>וּמְעַ֣ט תֶּאֱסֹ֔ף כִּ֥י יַחְסְלֶ֖נּוּ <milestone type="line" n="13"/>הָאַרְבֶּֽה</verse>
+<verse osisID="Deut.28.39">כְּרָמִ֥ים תִּטַּ֖ע <milestone type="line" n="14"/>וְעָבָ֑דְתָּ וְיַ֤יִן לֹֽא־תִשְׁתֶּה֙ וְלֹ֣א <milestone type="line" n="15"/>תֶאֱגֹ֔ר כִּ֥י <seg type="x-duvidosa">תֹאכְלֶ֖נּוּ</seg> הַתֹּלָֽעַת</verse>
+<verse osisID="Deut.28.40"><milestone type="line" n="16"/>זֵיתִ֛ים יִהְי֥וּ לְךָ֖ בְּכָל־גְּבוּלֶ֑ךָ <milestone type="line" n="17"/>וְשֶׁ֨מֶן֙ לֹ֣א תָס֔וּךְ כִּ֥י יִשַּׁ֖ל <milestone type="line" n="18"/>זֵיתֶֽךָ</verse>
+<verse osisID="Deut.28.41">בָּנִ֥ים וּבָנ֖וֹת תּוֹלִ֑יד <milestone type="line" n="19"/>וְלֹא־יִהְי֣וּ לָ֔ךְ כִּ֥י יֵלְכ֖וּ בַּשֶּֽׁבִי</verse>
+<verse osisID="Deut.28.42"><milestone type="line" n="20"/>כָּל־עֵצְךָ֖ וּפְרִ֣י אַדְמָתֶ֑ךָ <milestone type="line" n="21"/><seg type="x-duvidosa">יְיָרֵ֖שׁ</seg> הַצְּלָצַֽל</verse>
+<verse osisID="Deut.28.43">הַגֵּר֙ אֲשֶׁ֣ר <milestone type="line" n="22"/>בְּקִרְבְּךָ֔ יַעֲלֶ֥ה עָלֶ֖יךָ מַ֣עְלָה <milestone type="line" n="23"/>מָּ֑עְלָה וְאַתָּ֥ה תֵרֵ֖ד מַ֥טָּה <milestone type="line" n="24"/>מָּֽטָּה</verse>
+<verse osisID="Deut.28.44">ה֣וּא יַלְוְךָ֔ וְאַתָּ֖ה <milestone type="line" n="25"/>לֹ֣א תַלְוֶ֑נּוּ ה֚וּא יִהְיֶ֣ה לְרֹ֔אשׁ <milestone type="line" n="26"/>וְאַתָּ֖ה תִּהְיֶ֥ה לְזָנָֽב</verse>
+<verse osisID="Deut.28.45">וּבָ֨אוּ <milestone type="line" n="27"/>עָלֶ֜יךָ כָּל־הַקְּלָל֣וֹת הָאֵ֗לֶּה <milestone type="line" n="28"/>וּרְדָפ֨וּךָ֙ וְהִשִּׂיג֔וּךָ עַ֖ד <seg type="x-duvidosa">הִשַּׁמְדָ֑ךְ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

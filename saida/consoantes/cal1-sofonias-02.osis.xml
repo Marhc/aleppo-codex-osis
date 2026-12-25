@@ -7,14 +7,14 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.1">
-<verse osisID="Zeph.1.8"><milestone type="line" n="1"/>ופקדתי על השרים ועל <milestone type="line" n="2"/><seg type="x-duvidosa">בני</seg> המלך ועל כל הלבשים <milestone type="line" n="3"/>מלבוש נכרי</verse>
-<verse osisID="Zeph.1.9">ופקדתי על <milestone type="line" n="4"/><seg type="x-duvidosa">כל</seg> הדולג על המפתן ביום <milestone type="line" n="5"/>ההוא <seg type="x-duvidosa">הממלאים</seg> בית <milestone type="line" n="6"/>אדניהם חמס ומרמה</verse>
+<verse osisID="Zeph.1.8"><milestone type="line" n="1"/>ופקדתי על השרים ועל <milestone type="line" n="2"/>בני המלך ועל כל הלבשים <milestone type="line" n="3"/>מלבוש נכרי</verse>
+<verse osisID="Zeph.1.9">ופקדתי על <milestone type="line" n="4"/>כל הדולג על המפתן ביום <milestone type="line" n="5"/>ההוא <seg type="x-duvidosa">הממלאים</seg> בית <milestone type="line" n="6"/>אדניהם חמס ומרמה</verse>
 <verse osisID="Zeph.1.10"><milestone type="line" n="7"/>והיה ביום ההוא נאם יהוה <milestone type="line" n="8"/>קול צעקה משער הדגים <milestone type="line" n="9"/>ויללה מן המשנה ושבר <milestone type="line" n="10"/>גדול <seg type="x-duvidosa">מהגבעות</seg></verse>
 <verse osisID="Zeph.1.11">הילילו <milestone type="line" n="11"/>ישבי המכתש כי נדמה <milestone type="line" n="12"/>כל עם כנען נכרתו כל <milestone type="line" n="13"/>נטילי כסף</verse>
 <verse osisID="Zeph.1.12"><milestone type="line" n="14"/>והיה בעת ההיא <milestone type="line" n="15"/>אחפש את ירושלם בנרות <milestone type="line" n="16"/>ופקדתי על האנשים <milestone type="line" n="17"/>הקפאים על שמריהם <milestone type="line" n="18"/>האמרים בלבבם לא ייטיב <milestone type="line" n="19"/>יהוה ולא ירע</verse>
 <verse osisID="Zeph.1.13">והיה חילם <milestone type="line" n="20"/>למשסה ובתיהם לשממה <milestone type="line" n="21"/>ובנו בתים ולא ישבו ונטעו <milestone type="line" n="22"/>כרמים ולא ישתו את יינם</verse>
 <verse osisID="Zeph.1.14"><milestone type="line" n="23"/>קרוב יום יהוה הגדול קרוב <milestone type="line" n="24"/>ומהר מאד קול יום יהוה <milestone type="line" n="25"/>מר צרח שם גבור</verse>
-<verse osisID="Zeph.1.15">יום <milestone type="line" n="26"/>עברה היום ההוא יום <milestone type="line" n="27"/>צרה <seg type="x-duvidosa">ומצוקה</seg> יום שאה <milestone type="line" n="28"/>ומשואה יום חשך <seg type="x-duvidosa">ואפל</seg> <seg type="x-duvidosa">היוםענןוערפל</seg></verse>
+<verse osisID="Zeph.1.15">יום <milestone type="line" n="26"/>עברה היום ההוא יום <milestone type="line" n="27"/>צרה <seg type="x-duvidosa">ומצוקה</seg> יום שאה <milestone type="line" n="28"/>ומשואה יום חשך ואפל <seg type="x-duvidosa">היוםענןוערפל</seg></verse>
 </chapter>
 </div>
 </osisText>

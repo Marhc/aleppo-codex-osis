@@ -51,7 +51,7 @@ label{display:block;margin:10px 0 4px}
 </div>
 <p id="aviso" role="status"></p>
 <script>
-const D={"coluna": "cal1-sofonias-09", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page402-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:ecd4a6214d53ccb2bd178c95ab210525b30df336", "regiao": [161, 897, 944, 709], "margem": [20, 1250], "linhas": [4, 9], "largura": 3840, "itens": [{"id": "ad7ed79440", "linha": "5", "contexto": "[ ]", "opcoes": ["בַּ֖", "ב", "בַּ"]}, {"id": "b2ce29988a", "linha": "6", "contexto": "[ ]יְרוּשָׁלִָ֥ם", "opcoes": ["ת", "∅"]}, {"id": "65cf45e12e", "linha": "7", "contexto": "אֹ֥זְ[ ]ךְ", "opcoes": ["בֵ", "בֵ֑"]}, {"id": "f53c498723", "linha": "8", "contexto": "בְּלַ֗רְ[ ]ךְ", "opcoes": ["בֵ", "בֵּ֔"]}, {"id": "6720a4b0a2", "linha": "9", "contexto": "[ ]וֹד", "opcoes": ["ע֥", "עֽ", "ע"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
+const D={"coluna": "cal1-sofonias-09", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page402-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "sha1:ecd4a6214d53ccb2bd178c95ab210525b30df336", "regiao": [161, 897, 944, 709], "margem": [20, 1250], "linhas": [4, 9], "largura": 3840, "itens": [{"id": "6fcca9d1b6", "linha": "4", "contexto": "[ ]י֨", "opcoes": ["וָעִּ", "רָנִּ", "רָעִּ"]}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
 $('url').href=D.url;
 const aviso=t=>$('aviso').textContent=t,ch=()=>'aleppo:'+D.coluna+':'+nome;
 const guarda=()=>{try{localStorage.setItem(ch(),JSON.stringify(dec))}catch(e){}};
