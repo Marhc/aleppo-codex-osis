@@ -3,8 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       execucao:
-        description: número da execução de treinar-leitor que produziu o modelo
+        description: número da execução de treinar-leitor ou treinar-codice que produziu o modelo
         required: true
+      artefato:
+        description: nome do artefato com o modelo
+        default: alepo-leitor
       versao:
         description: etiqueta da versão, por exemplo leitor-v1
         required: true
@@ -22,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: alepo-leitor
+          name: ${{ inputs.artefato }}
           path: modelo
           run-id: ${{ inputs.execucao }}
           github-token: ${{ github.token }}
