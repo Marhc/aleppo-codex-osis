@@ -1,0 +1,10 @@
+{
+ "examinador": "gpt-6.1-terra",
+ "modelo": "gpt-6.1-terra",
+ "data": "2026-12-25",
+ "instrucao": "5706759d4c8afac83887c64a74a842b83239822181303412ca9dc3f74b8ae1e1",
+ "parametros": {
+  "reasoning_effort": "low"
+ },
+ "sha256": "714c4a88c8e93165a48f4f56e4e26d52017ef2ee66a38ba30e13b2260f3e1ce0"
+}
