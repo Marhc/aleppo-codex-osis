@@ -36,3 +36,19 @@ O estado da foto pesa muito mais que o modelo: o `leitor-v2` errou 66 sinais nas
 - ela conhecia o texto de Sofonias, e pelo menos um erro (3:11 `עלילתיך`, escrito pleno) parece vir da memória;
 - o revisor só viu os pontos com divergência ou dúvida. Onde as leituras e o controle concordam num erro, ninguém olhou;
 - nos pontos incertos, o texto decidido conserva a forma da leitura A, que ali não conta como erro.
+
+## Treino com o códice inteiro, primeira etapa (24/12/2026)
+
+`leitor/codice.py` divide o códice em duas metades de livros. Sofonias não entra em nenhuma. Mesmas fotos e mesmo gabarito do quadro acima; o critério também é o mesmo, contra o leitor A em uso (near-Aleppo do Actions).
+
+| Erros | leitor A em uso | `codice-1` (Samuel, Reis, Crônicas) | `codice-2` (demais livros em prosa) |
+|---|---|---|---|
+| Letras (2.746) | 135 | 74 | 100 |
+| Vogais (2.240) | 175 | 97 | 133 |
+| Acentos (660) | 91 | 71 | 79 |
+| **Total** | **401** | **242** | **312** |
+| Diferença a favor, intervalo de 95% | | 159 (99 a 222) | 89 (23 a 157) |
+
+Os dois intervalos excluem o zero. O ganho está quase todo na página gasta (81 linhas): 353 erros antes, 199 e 270 agora. Nas 97 linhas nítidas, 48 antes, 43 e 42 agora.
+
+São modelos parciais: 5 e 4 passadas pelos dados, com o treino ainda em curso.
