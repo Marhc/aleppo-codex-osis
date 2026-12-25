@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p5-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.30">
+<verse osisID="Deut.30.19"><milestone type="line" n="1"/>הַבְּרָכָ֖ה וְהַקְּלָלָ֑ה וּבָֽחַרְתָּ֙ <milestone type="line" n="2"/><seg type="x-duvidosa">בַּחַיִּ֔ים</seg> לְמַ֥עַן <seg type="x-duvidosa">תִּחְיֶ֖ה</seg> אַתָּ֥ה <milestone type="line" n="3"/>וְזַרְעֶֽךָ</verse>
+<verse osisID="Deut.30.20">לְאַֽהֲבָה֙ אֶת־יְהוָ֣ה <milestone type="line" n="4"/>אֱלֹהֶ֔יךָ לִשְׁמֹ֥עַ בְּקֹל֖וֹ <milestone type="line" n="5"/>וּלְדָבְקָה־ב֑וֹ כִּ֣י ה֤וּא חַיֶּ֨יךָ֙ <milestone type="line" n="6"/>וְאֹ֣רֶךְ יָמֶ֔יךָ לָשֶׁ֣בֶת עַל־<milestone type="line" n="7"/>הָאֲדָמָ֗ה אֲשֶׁר֩ נִשְׁבַּ֨ע יְהוָ֧ה <milestone type="line" n="8"/>לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק <milestone type="line" n="9"/><seg type="x-duvidosa">וּֽלְיַעֲקֹ֖ב</seg> לָתֵ֥ת לָהֶֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

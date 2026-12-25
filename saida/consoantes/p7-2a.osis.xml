@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p7-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.31">
+<verse osisID="Deut.31.29"><milestone type="line" n="1"/><seg type="x-duvidosa">ותי</seg> <seg type="x-duvidosa">כי</seg> <milestone type="line" n="2"/>השחת <seg type="x-duvidosa">תשחתון<milestone type="line" n="3"/>וסרתםמןהדרךאשרצויתי</seg> אתכם <seg type="x-duvidosa">וקראת<milestone type="line" n="4"/>אתכםהרעהבאחריתהימים</seg> כי תעשו את <seg type="x-duvidosa">הרע<milestone type="line" n="5"/>בעינייהוהלהכעיסובמעשה</seg> ידיכם</verse>
+<verse osisID="Deut.31.30">וידבר <seg type="x-duvidosa">משהבאזניכלקהלישראלאתדברי</seg> <seg type="x-duvidosa">ה<milestone type="line" n="6"/>שירה</seg> הזאת עד תמם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

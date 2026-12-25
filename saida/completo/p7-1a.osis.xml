@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p7-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.31">
+<verse osisID="Deut.31.30"><milestone type="line" n="1"/><seg type="x-duvidosa">םאֶתהַשָּׁמַ֖יִםוְ<milestone type="line" n="2"/>אַחֲרֵ֤ימוֹתִי֨כִּ֥י<milestone type="line" n="3"/>הַדֶּ֔רֶךְאֲשֶׁ֥רצִוִּ֖יתִי<milestone type="line" n="4"/>בְּאַחֲרִ֣יתהַיָּמִ֔יםכִּ֥י<milestone type="line" n="5"/>לְהַכְעִיס֖וֹבְּמַעֲשֵׂ֥היְ<milestone type="line" n="6"/>קְהַ֣ליִשְׂרָאֵ֔לאֶתדִּבְרֵ֥יהַשִּׁ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

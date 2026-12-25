@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p5-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.30">
+<verse osisID="Deut.30.19"><milestone type="line" n="1"/>הברכה והקללה ובחרת <milestone type="line" n="2"/><seg type="x-duvidosa">בחיים</seg> למען <seg type="x-duvidosa">תחיה</seg> אתה <milestone type="line" n="3"/>וזרעך</verse>
+<verse osisID="Deut.30.20">לאהבה את יהוה <milestone type="line" n="4"/>אלהיך לשמע בקלו <milestone type="line" n="5"/>ולדבקה בו כי הוא חייך <milestone type="line" n="6"/>וארך ימיך לשבת על <milestone type="line" n="7"/>האדמה אשר נשבע יהוה <milestone type="line" n="8"/>לאבתיך לאברהם ליצחק <milestone type="line" n="9"/><seg type="x-duvidosa">וליעקב</seg> לתת להם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

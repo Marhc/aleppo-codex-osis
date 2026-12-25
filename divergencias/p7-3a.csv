@@ -1,0 +1,16 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e5589763b3,leitura,consoantes,1,[כִּ֣],כִּ֣,ואכִּ֣,,,certeza
+a74213ba4d,variante?,vogais,1,[י],י,י,יִ,,certeza
+45455139af,variante?,consoantes,1,[]יָדַ֗עְתִּ,,,מְצָאֵ֨הוּ֙בְּאֶ֣רֶץמִדְבָּ֔רוּבְתֹ֖הוּ,,certeza
+abef3e1e65,variante?,vogais,1,[יָ]דַ֗עְתִּ,יָ,יָ,יְ,,certeza
+a9590a7c2e,variante?,consoantes,1,יָ[דַ֗עְתִּ],דַ֗עְתִּ,דַ֗עְתִּ,לֵ֣ל,,certeza
+03b89ec88c,variante?,vogais,1,[י]וְסַרְתֶּ֣םמִן,י,י,יְ,,certeza
+e6dcd9ef25,variante?,consoantes,2,י[וְסַרְתֶּ֣ם]מִן,וְסַרְתֶּ֣ם,וְסַרְתֶּ֣ם,שִׁ,,certeza
+b322834a2b,variante?,vogais acentos,2,יוְסַרְתֶּ֣ם[מִ]ן,מִ,מִ,מֹ֑,,certeza
+a15d77c46f,variante?,consoantes,3,[]אֶתְכֶ֤םהָרָעָה֨בְּ,,,יְסֹֽבְבֶ֨נְהוּ֙יְב֣וֹנְנֵ֔הוּיִצְּרֶ֖נְהוּכְּ,,certeza
+c2fc0c0146,variante?,vogais,3,[אֶ]תְכֶ֤םהָרָעָה֨בְּ,אֶ,אֶ,אִ,,certeza
+2498c90e3e,variante?,consoantes,3,אֶ[תְכֶ֤םהָרָעָה֨בְּ],תְכֶ֤םהָרָעָה֨בְּ,תְכֶ֤םהָרָעָה֨בְּ,ישׁ֥וֹן,,certeza
+acf9333fd2,variante?,vogais acentos,4,עֵי[נֵ֣]ייְהוָ֔היהבְּאָזְנֵי֨כָּל,נֵ֣,נֵ֣,נֽ,,certeza
+c4f1b853e7,variante?,consoantes,4,עֵינֵ֣[ייְה]וָ֔היהבְּאָזְנֵי֨כָּל,ייְה,ייְה,,,certeza
+175c6a7db0,variante?,vogais acentos,4,עֵינֵ֣ייְה[וָ֔]היהבְּאָזְנֵי֨כָּל,וָ֔,וָ֔,וֹ,,certeza
+b7a3ecbbec,leitura,consoantes,4,עֵינֵ֣ייְהוָ֔[היהבְּאָזְנֵי֨כָּל],היהבְּאָזְנֵי֨כָּל,ההֹבְּאָזְנֵי֨כָּל,,,certeza

@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7f62a7dd79,variante?,vogais,1,[וְ]אֶתהָ,וְ,וְ,וֹ,,certeza
+056ffb2199,variante?,consoantes,1,וְ[אֶ]תהָ,אֶ,אֶ,,,certeza
+fa576b17d0,variante?,vogais,1,וְאֶ[ת]הָ,ת,ת,תִ,,certeza
+b67507a900,variante?,consoantes,1,וְאֶת[הָאָ֥רֶ־ץ],הָאָ֥רֶ־ץ,הָאָ֥רֶ־ץ,י֙כִּֽי־,,certeza
+2aac5e550b,variante?,consoantes,3,[]אֶ־תְכֶ֑ם,,,וְסַרְתֶּ֣םמִן־הַדֶּ֔רֶךְאֲשֶׁ֥רצִוִּ֖יתִי,,certeza
+a66529f868,variante?,acentos,3,[אֶ־]תְכֶ֑ם,אֶ־,אֶ־,אֶ,,certeza
+63bcae87af,variante?,consoantes,4,[]כִּ֥י־,,,אֶתְכֶ֤םהָֽרָעָה֙בְּאַחֲרִ֣יתהַיָּמִ֔ים,,certeza
+8e80017b87,conferir,,4,תַ[עֲ]שׂ֤וּ,עֲ,עֲ,עֲ,,certeza
+1f9cacd578,variante?,consoantes,5,[]יְדֵיכֶ֥ם,,,בְּעֵינֵ֣ייְהוָ֔הלְהַכְעִיס֖וֹבְּמַעֲשֵׂ֥ה,,certeza
+613fa568de,leitura,acentos,5,מֹ[שֶׁ֔],שֶׁ֔,שֶׁ,שֶׁ֗,,certeza
+64124f46ad,variante?,consoantes,5,[]ה־שִּׁירָ֖ה,,,הבְּאָזְנֵי֙כָּל־קְהַ֣ליִשְׂרָאֵ֔לאֶת־דִּבְרֵ֥י,,certeza
+2cf5d51db7,variante?,vogais acentos,5,[ה־]שִּׁירָ֖ה,ה־,ה־,הַ,,certeza
+50d01eff01,leitura,vogais,6,תֻּ[מָּ֥]ם,מָּ֥,מָ֥,מָּֽ,,certeza
