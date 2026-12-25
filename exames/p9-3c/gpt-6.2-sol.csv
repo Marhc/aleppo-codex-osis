@@ -1,0 +1,18 @@
+id,escolha,certeza,nota
+f52eac3be8,עֲ,99,"Vejo um ayin com um traço horizontal embaixo e dois pontos sobrepostos à direita do traço, formando hataf patah."
+c4dcfc1ce4,רִ֨,98,"Vejo um resh com um ponto embaixo e um único traço inclinado em cima, não dois pontos sobrepostos."
+3d6351ad5d,הַזֶּ֜ההַרנְב֗וֹ,98,"Vejo a sequência הַזֶּ֜ה הַר נְב֗וֹ. Distinguem-se o ponto interno e o segol do zayin, o traço acima dele e os pontos altos sobre o bet e o vav."
+7e1c33359d,∅,98,Vejo o fim de uma palavra seguido diretamente pelo bet pontuado da palavra seguinte. Não há letras intercaladas nesse lugar.
+d9caa2f099,בְּ,99,Vejo um bet com um ponto interno e dois pontos sobrepostos embaixo. Não há traço horizontal de qamats sob o bet.
+6c83743644,∅,98,"Vejo o bet seguido diretamente pelo alef, sem letras intercaladas no lugar apontado."
+8eaa05e36d,∅,98,"Vejo o alef e o resh contíguos, sem um shin entre eles. Os pontos abaixo pertencem às letras já visíveis."
+00db258fab,רֶ,99,"Vejo um resh com três pontos em triângulo embaixo, formando segol."
+50ec045e01,?,99,"Vejo um tsadi final com haste descendente, seguido de espaço em branco até a margem. Nenhuma das opções descreve apenas o que se vê ali."
+3c42913629,בְ,99,Vejo um bet com dois pontos sobrepostos embaixo e sem ponto de tinta no interior.
+5264649c39,נֵ֥,99,"Vejo um nun com dois pontos lado a lado embaixo e um traço quase vertical à esquerda deles, na mesma linha de escrita."
+69551bde53,∅,98,"Vejo o yod com um ponto embaixo no início do grupo seguinte, sem a sequência longa de letras intercalada nesse lugar."
+273322429f,יִ־,99,Vejo um yod com um único ponto de tinta bem definido embaixo.
+88f56632fa,שְׂ,99,"Vejo um shin com um ponto no alto à esquerda e dois pontos, um sobre o outro, embaixo."
+f011d9d348,רָּ,89,Vejo um resh com qamats embaixo e um resto arredondado de tinta no interior da letra. Não vejo um traço de merkha sob o resh.
+226aad107e,∅,98,A ponta cai junto ao alef já visível na linha. Não há letras adicionais nesse lugar.
+8299d344b3,ללַאֲחֻזָּ֥הוּמֶ֗,97,"Vejo a sequência de dois lameds, alef, het, zayin, he, vav e mem. Distinguem-se o patah sob o segundo lamed, os dois pontos à direita do traço sob o alef, os três pontos oblíquos sob o het, o ponto interno do zayin com qamats e traço de merkha embaixo, o ponto no vav e o segol com revia no mem."
