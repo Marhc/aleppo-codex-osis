@@ -32,7 +32,7 @@ NS = '{http://www.bibletechnologies.net/2003/OSIS/namespace}'
 LACUNA = '□'
 sha256 = lambda b: hashlib.sha256(b).hexdigest()
 CAMPOS = ['id', 'tipo', 'camadas', 'linha', 'contexto', 'A', 'B', 'controle', 'classe', 'triagem']
-NIVEL = ['rascunho', 'triado', 'provisorio', 'revisto']
+NIVEL = ['rascunho', 'automatico', 'triado', 'provisorio', 'revisto']
 
 VOGAIS = {chr(x) for x in range(0x5B0, 0x5BC)} | set('\u05bc\u05c1\u05c2\u05c7')
 ACENTOS = {chr(x) for x in range(0x591, 0x5AF)} | set('\u05bd\u05be\u05c0\u05c3\u05c4\u05c5')   # inclui os pontos extraordinários
@@ -699,12 +699,66 @@ def evidencias():
     return out
 
 
+def tracos(d, x, escolha=None, segura=None):
+    """O que se sabe de cada opção de um ponto, em números: notas dos leitores A e B, se é a do controle (e, nesse caso, se a
+    diferença é só um traço vertical que o controle tem a mais, ou se é de letras) e se o examinador a escolheu, com que segurança."""
+    v = lambda t: [(s['c'], forma(s['s'] - set(FINAIS))) for s in ler_sinais('' if t == '∅' else t)]
+    nota = lambda k: [max(o[k] - max(y[k] for y in x), -30) / 10 for o in x]
+    fs, c = [v(o[0]) for o in x], v(d['controle'])
+    traco = forma({'\u05bd'})
+    menos = lambda t: [(l, forma(set(z) - set(traco))) for l, z in t]
+    a_mais = any(f != c and menos(f) == menos(c) and sum(len(z) for _, z in f) < sum(len(z) for _, z in c) for f in fs)
+    letras_ = any([l for l, _ in f] != [l for l, _ in c] for f in fs)
+    e = v(escolha) if escolha and escolha != '?' else None
+    return [[na, nb, f == c, f == c and a_mais, f == c and letras_, f == e, (f == e) * ((segura if segura is not None else 50) / 100 - .5)]
+            for f, na, nb in zip(fs, nota(1), nota(2))]
+
+
+def chances(T, pesos):
+    from math import exp
+    n = [sum(p * t for p, t in zip(pesos, l)) for l in T]
+    e = [exp(x - max(n)) for x in n]
+    return [x / sum(e) for x in e]
+
+
+def certezas(col, div):
+    """{id: (valor, certeza, segurança do examinador, certeza só dos leitores)} no arranjo que decide sem revisor; None nos outros.
+
+    As notas vêm de leitor/pesar.py; os pesos, de leitor/calibrar.py, que os ajusta num texto já decidido por uma pessoa."""
+    c, p = arranjo(col).get('certeza'), P('pesos', col['coluna'] + '.json')
+    if not c or not os.path.exists(p):
+        return None
+    with open(p, encoding='utf-8') as f, open(P(*c['pesos'].split('/')), encoding='utf-8') as g:
+        notas, w = json.load(f), json.load(g)
+    arq = P('exames', col['coluna'], arranjo(col).get('examinador', '') + '.csv')
+    exame(col)                                               # confere o selo
+    ex, out = {x['id']: x for x in ler_csv(arq)}, {}
+    for d in div:
+        if d['camadas'] == 'qere' or d['tipo'] == 'lacuna':
+            continue
+        x, e = notas.get(d['id']), ex.get(d['id'])
+        if not x:                                            # não se pôde medir: fica a leitura A, sem certeza
+            out[d['id']] = d['A'] or '∅', 0.0, '', 0.0
+            continue
+        so = chances(tracos(d, x), w['leitores'])
+        q = so
+        if e and e['escolha'] != '?':
+            q = chances(tracos(d, x, e['escolha'], float(e['certeza'] or 50) if 'certeza' in e else None), w['com_exame'])
+        k = max(range(len(x)), key=q.__getitem__)
+        out[d['id']] = x[k][0], round(q[k], 3), (e.get('certeza', '') if e['escolha'] != '?' else '0') if e else '', round(so[k], 3)
+    return out
+
+
 def triar(col, div, ev=None):
     """Preenche 'classe', 'triagem' e o valor aceito em cada divergência."""
     t = arranjo(col).get('triagem')
     ev = evidencias() if ev is None and t else ev or {}
-    ident, ex = identidade(col), exame(col)
+    ident, ex, cz = identidade(col), exame(col), certezas(col, div)
     for d in div:
+        if cz is not None and d['camadas'] != 'qere' and d['tipo'] != 'lacuna':
+            valor, p, pe, pl = cz[d['id']]
+            d.update(classe='', _valor=valor, triagem='certeza', certeza=p, certeza_exame=pe, certeza_leitores=pl, _marca=arranjo(col)['certeza']['marca'])
+            continue
         cl, valor = classificar(d, col, ex)
         n, falhas = ev.get((ident, cl), (0, 0))
         solta = bool(t and cl and n and limite(falhas, n) <= t['limite'])
@@ -756,15 +810,18 @@ def votar(d, dec, ler, igual, velho, incerto):
     desempate = votos.pop('desempate', None)
     v = list(votos.values())
     if desempate is not None and len(v) >= 2:
-        return 3, desempate, None
+        return 4, desempate, None
     if len(v) >= 2 and all(igual(x, v[0]) for x in v):
-        return 3, v[0], None
+        return 4, v[0], None
     if len(v) >= 2:
         return 0, incerto(velho), 'revisores discordam: falta desempate.csv'
     if v:
-        return 2, v[0], 'falta o segundo revisor'
+        return 3, v[0], 'falta o segundo revisor'
     if d.get('triagem') == 'regra':
-        return 1, ler(d['_valor'] or '∅', d['id']), None
+        return 2, ler(d['_valor'] or '∅', d['id']), None
+    if d.get('triagem') == 'certeza':
+        x = ler(d['_valor'] or '∅', d['id'])
+        return 1, incerto(x) if d['certeza'] < d['_marca'] else x, None
     return 0, velho if d['tipo'] == 'conferir' else incerto(velho), 'sem revisão'   # fica a leitura A, marcada
 
 
@@ -782,9 +839,11 @@ def resolver(col, ev=None):
     if set(explica) - {d['id'] for d in div}:
         raise SystemExit(f'notas.csv, {col["coluna"]}: nota sem ponto correspondente: {", ".join(sorted(set(explica) - {d["id"] for d in div}))}')
     igual = lambda x, y: [(s['c'], s['s'], s['duvida']) for s in x] == [(s['c'], s['s'], s['duvida']) for s in y]
-    final, pos, nivel, pend = [], 0, 3 if div or divq else 0, []
+    final, pos, nivel, pend = [], 0, 4 if div or divq else 0, []
     for d in divq:
         n, q, falta = votar(d, dec, valor_qere, lambda x, y: x == y, (d['A'], False), lambda x: (x[0], True))
+        if not n and falta and arranjo(col).get('certeza'):       # a margem não foi lida: a nota sai como não conferida
+            n, falta = 1, None
         q, incerto = q if isinstance(q, tuple) else (q, '?' in q)
         notas[d['_ch']] = (d['_n'], q, incerto)
         nivel = min(nivel, n)
@@ -933,8 +992,8 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
 
 
 # ---------- livros ----------
-SITUACAO = {'rascunho': 'draft', 'triado': 'triaged', 'provisorio': 'provisional', 'revisto': 'reviewed'}
-POR_EXTENSO = {'provisorio': 'provisório'}               # o código do nível não leva acento
+SITUACAO = {'rascunho': 'draft', 'automatico': 'automatic', 'triado': 'triaged', 'provisorio': 'provisional', 'revisto': 'reviewed'}
+POR_EXTENSO = {'automatico': 'automático', 'provisorio': 'provisório'}               # o código do nível não leva acento
 
 
 def livros():
@@ -1012,7 +1071,8 @@ def notas_livro(osisid):
     if nivel == 'rascunho':
         raise SystemExit(f'{osisid} ainda é rascunho; não se publica')
     en = SITUACAO[nivel]
-    diz = {'triado': ('parte dos pontos foi aceita por uma regra já provada, sem revisor', 'some flagged points were accepted by a rule already proved, with no reviewer'),
+    diz = {'automatico': ('lido e decidido por programas; nenhuma pessoa reviu', 'read and decided by programs; no person has reviewed it'),
+           'triado': ('parte dos pontos foi aceita por uma regra já provada, sem revisor', 'some flagged points were accepted by a rule already proved, with no reviewer'),
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
@@ -1082,7 +1142,8 @@ def saidas(col, ev=None):
 
 
 def pronta(col):
-    return all(os.path.exists(P('leituras', col['coluna'], x)) for x in ('A.txt', 'B.txt', 'A.json', 'B.json'))
+    return (all(os.path.exists(P('leituras', col['coluna'], x)) for x in ('A.txt', 'B.txt', 'A.json', 'B.json'))
+            and (not arranjo(col).get('certeza') or os.path.exists(P('pesos', col['coluna'] + '.json'))))
 
 
 # ---------- comandos ----------

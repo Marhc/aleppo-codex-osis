@@ -4,6 +4,7 @@ e descobre, comparando com o controle, que versículos estão ali.
 
     registrar.py PÁGINA [PÁGINA ...]        número da página no PDF do Commons (ver FOTO)
     registrar.py --pendentes                páginas de fila.txt que ainda não estão em paginas.csv
+    registrar.py --leitor COLUNA            que leitor A usar: o que não treinou com o livro da coluna
 
 Onde há linhas em branco, ou onde começa outro livro, a coluna é dividida. Linhas que não batem com o texto da região (Massorá)
 ficam de fora. Só serve para páginas de três colunas. Requer numpy, opencv e kraken.
@@ -16,7 +17,8 @@ sys.path[:0] = [RAIZ, AQUI, os.path.join(RAIZ, 'leitores')]
 import aleppo as A
 
 FOTO = 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page{}-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg'
-MODELO, ARRANJO, K = 'modelo-near-aleppo.json', 'automatico', 7
+MODELO, ARRANJO, K = 'modelo-codice-1.json', 'sozinho', 7
+POETICOS = {'Ps', 'Job', 'Prov'}                             # outro arranjo de página e outros acentos: os leitores não os aprenderam
 # a ordem importa: uma coluna pode ter o fim de um livro e o começo do seguinte
 ORDEM = ('Gen Exod Lev Num Deut Josh Judg 1Sam 2Sam 1Kgs 2Kgs Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal '
          '1Chr 2Chr Ps Job Prov Ruth Song Eccl Lam Esth Dan Ezra Neh').split()
@@ -33,6 +35,12 @@ def pendentes():
                 a, _, b = x.partition('-')
                 out += [str(n) for n in range(int(a), int(b or a) + 1) if str(n) not in feitas and str(n) not in out]
     return out
+
+
+def leitor_de(coluna):
+    import codice
+    livro = next(c for c in A.colunas() if c['coluna'] == coluna)['inicio'].split('.')[0]
+    return 'kraken-codice-2' if livro in codice.METADES['1'] else 'kraken-codice-1'
 
 
 def biblia():
@@ -134,16 +142,22 @@ def main(paginas):
     leitor = R.leitor(T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256']))
     with open(os.path.join(RAIZ, 'colunas.csv'), encoding='utf-8') as f:
         campos = next(csv.reader(f))
+    prontos = {x['livro'] for x in A.livros()}
     for n in paginas:
         url, novas, avisos = FOTO.format(n), [], []
-        foto = os.path.join(pasta, f'pagina-{n}.jpg')
-        with A.abrir(urllib.request.Request(executar.endereco(url), headers={'User-Agent': executar.AGENTE}), 300) as r, open(foto, 'wb') as f:
-            f.write(r.read())
-        with open(foto, 'rb') as f:
-            h = hashlib.sha1(f.read()).hexdigest()
+        with A.abrir(urllib.request.Request(executar.endereco(url), headers={'User-Agent': executar.AGENTE}), 300) as r:
+            bruto = r.read()
+        h = hashlib.sha1(bruto).hexdigest()
+        foto = os.path.join(pasta, f'foto-{h[:20]}.jpg')     # onde executar.baixar_foto a procura
+        with open(foto, 'wb') as f:
+            f.write(bruto)
         im = cv2.imread(foto)
         alt, larg = im.shape[:2]
-        achadas = P.segmentar(im, True)
+        try:
+            achadas = P.segmentar(im, True)
+        except Exception as e:                              # capa, folha sem texto, página que não tem três colunas
+            achadas = []
+            avisos.append(f'sem três colunas de texto ({type(e).__name__})')
         for c in (1, 2, 3):
             ls = [q for q in achadas if q['coluna'] == c]
             lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, ls, R.CIMA, R.BAIXO)] if ls else []
@@ -161,6 +175,10 @@ def main(paginas):
                            margem_l=min(1250, larg - max(0, x - 160)), linha_ini=k, linha_fim=k + len(tr) - 1, inicio=ini, fim=fim,
                            parcial_inicio=pi, parcial_fim=pf, arranjo=ARRANJO, nota='Região e versículos achados por programa.')
                 k += len(tr)
+                livro = ini.split('.')[0]
+                if livro in POETICOS or livro in prontos:
+                    avisos.append(f'{col["coluna"]}: {livro} ' + ('é livro poético, fora do alcance dos leitores' if livro in POETICOS else 'já foi transcrito e revisto'))
+                    continue
                 try:
                     if ini.split('.')[0] != fim.split('.')[0]:
                         raise SystemExit('dois livros na mesma parte')
@@ -185,4 +203,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else main(sys.argv[1:])
+    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else main(sys.argv[1:])

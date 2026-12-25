@@ -1,0 +1,11 @@
+{
+ "descricao": "Sem revisor: dois leitores treinados, um examinador de IA e uma certeza calculada para cada ponto. A divisão de palavras, o maqqef e o paseq vêm do controle, porque os leitores não os leem. Da margem nada se lê. Uma pessoa pode rever depois, a começar pelos pontos menos certos.",
+ "controle": "leningrado",
+ "margem": "qere do controle",
+ "examinador": "gemini-3.8-flash",
+ "certeza": {
+  "pesos": "arranjos/sozinho-pesos.json",
+  "marca": 0.9,
+  "examinar_abaixo": 0.95
+ }
+}

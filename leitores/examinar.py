@@ -82,13 +82,13 @@ def recortar(im, S, lugares, i1, i2):
 
 
 def ler_respostas(t, ns):
-    """[(opção ou 0, descrição)] dos pontos respondidos, None nos que faltam ou fogem do formato. ns: quantas opções há em cada um."""
+    """[(opção ou 0, descrição, segurança de 0 a 100 ou None)] dos pontos respondidos, None nos que faltam ou fogem do formato. ns: quantas opções há em cada um."""
     t = re.sub(r'^\s*<(think|thought|thinking)>.*</\1>', '', t, flags=re.S)
     out = [None] * len(ns)
-    for m in re.finditer(r'^\W*PONTO\W*(\d+)\W*?[:.\-–][\s*]*(.*?)[\s*]*RESPOSTA\W*(\d+)\W*$', t, flags=re.M | re.S):
+    for m in re.finditer(r'^\W*PONTO\W*(\d+)\W*?[:.\-–][\s*]*(.*?)[\s*]*RESPOSTA\W*(\d+)(?:\W+CERTEZA\W*(\d+))?\W*$', t, flags=re.M | re.S):
         k, n = int(m[1]) - 1, int(m[3])
         if 0 <= k < len(ns) and n <= ns[k]:
-            out[k] = (n, ' '.join(m[2].split())[:400])
+            out[k] = (n, ' '.join(m[2].split())[:400], min(100, int(m[4])) if m[4] else None)
     return out
 
 
@@ -96,6 +96,9 @@ def pontos(col):
     """Só o que as leituras não resolvem: no resto, vale a regra das leituras, e o exame não seria usado."""
     dados = A.preparar(col)
     div = A.triar(col, A.divergencias(col, dados))
+    corte = A.arranjo(col).get('certeza')
+    if corte:                                               # aqui quem separa é a certeza dos leitores
+        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'] < corte['examinar_abaixo'] and len(opcoes(d)) > 1]
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
 
@@ -145,11 +148,11 @@ def main(nome_col, nome=None):
                     A.gravar(x[4], json.dumps(prontos[x[0]['id']], ensure_ascii=False))
         out = []
         for d, ops, *_ in itens:
-            n, nota, modelo = prontos.get(d['id'], (0, 'o examinador não seguiu o formato em 3 tentativas', ficha['modelo']))
-            out.append((modelo, {'id': d['id'], 'escolha': ops[n - 1][1] if n else '?', 'nota': nota}))
+            n, nota, segura, modelo = prontos.get(d['id'], (0, 'o examinador não seguiu o formato em 3 tentativas', None, ficha['modelo']))
+            out.append((modelo, {'id': d['id'], 'escolha': ops[n - 1][1] if n else '?', 'certeza': '' if segura is None else segura, 'nota': nota}))
             print(d['linha'], d['contexto'], [o for o, _ in ops], '->', out[-1][1]['escolha'], flush=True)
         return out
-    por = ficha.get('pontos_por_pedido', 1)
+    por = int(os.environ.get('PONTOS') or ficha.get('pontos_por_pedido', 1))
     with ThreadPoolExecutor(ficha.get('ao_mesmo_tempo', 4)) as ex:
         tarefas = [ex.submit(bloco, div[k:k + por]) for k in range(0, len(div), por)]
         try:
@@ -160,7 +163,7 @@ def main(nome_col, nome=None):
             raise
     modelos, linhas = {m for m, _ in respostas}, [x for _, x in respostas]
     s = io.StringIO()
-    w = csv.DictWriter(s, ['id', 'escolha', 'nota'], lineterminator='\n')
+    w = csv.DictWriter(s, ['id', 'escolha', 'certeza', 'nota'], lineterminator='\n')
     w.writeheader(); w.writerows(linhas)
     A.gravar(alvo + '.csv', s.getvalue())
     A.gravar(alvo + '.json', json.dumps({'examinador': nome, 'modelo': ' '.join(sorted(modelos)) or ficha['modelo'], 'data': datetime.date.today().isoformat(),

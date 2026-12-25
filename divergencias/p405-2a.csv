@@ -1,6 +1,0 @@
-id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-28d883f410,leitura,acentos,2,[וַ֥]אֲנִי֨,וַ֥,וַ,וַֽ,"A e controle concordam, sinais",revisar
-1312d126e4,conferir,,2,וַ֥[אֲ]נִי֨,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-7dbbdf9e81,conferir,,2,אֶ[עֱ]נֶ֣ה,עֱ,עֱ,עֱ,"conferência, sinais",revisar
-0abfbc1df7,conferir,,4,[אֱ]לֹהָ֥י,אֱ,אֱ,אֱ,"conferência, sinais",revisar
-81f1f427a6,leitura,consoantes,4,אֱלֹהָ֥[י],י,ו,י,"A e controle concordam, letras",revisar

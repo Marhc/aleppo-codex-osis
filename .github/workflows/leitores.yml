@@ -25,8 +25,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .cache
-          key: controle-${{ hashFiles('textos/*.json', 'arranjos/automatico.json') }}
-      - run: python3 aleppo.py controle "$(python3 -c 'import json; print(json.load(open("arranjos/automatico.json"))["controle"])')"
+          key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
+      - run: python3 aleppo.py controle "$(python3 -c 'import json; print(json.load(open("arranjos/sozinho.json"))["controle"])')"
   ler:
     needs: fila
     if: needs.fila.outputs.paginas != '[]'
@@ -52,27 +52,29 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: .cache
-          key: controle-${{ hashFiles('textos/*.json', 'arranjos/automatico.json') }}
+          key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
       - run: python leitor/registrar.py "$PAGINA"
       - run: |
           for c in $(grep -o "^p$PAGINA-[^,]*" colunas.csv); do
-            python aleppo.py ler "$c" A kraken-near-aleppo > /dev/null
+            python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null
             python aleppo.py ler "$c" B kraken-alepo > /dev/null
+            python leitor/pesar.py "$c"
           done
           python aleppo.py verificar --entradas
       - name: entregar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/e/leituras
+          mkdir -p /tmp/e/leituras /tmp/e/pesos
           grep "^p$PAGINA-" colunas.csv > /tmp/e/colunas || true
           grep "^$PAGINA," paginas.csv > /tmp/e/pagina
           cp -r leituras/p"$PAGINA"-* /tmp/e/leituras/ 2>/dev/null || true
+          cp pesos/p"$PAGINA"-* /tmp/e/pesos/ 2>/dev/null || true
           for vez in $(seq 1 15); do
             git fetch -q origin main && git reset -q --hard origin/main
             [ -e paginas.csv ] || echo "pagina,colunas,avisos" > paginas.csv
-            cat /tmp/e/colunas >> colunas.csv; cat /tmp/e/pagina >> paginas.csv; cp -r /tmp/e/leituras/. leituras/
-            git add colunas.csv paginas.csv leituras && git commit -qm "Leituras da página $PAGINA"
+            cat /tmp/e/colunas >> colunas.csv; cat /tmp/e/pagina >> paginas.csv; cp -r /tmp/e/leituras/. leituras/; mkdir -p pesos; cp -r /tmp/e/pesos/. pesos/
+            git add colunas.csv paginas.csv leituras pesos && git commit -qm "Leituras da página $PAGINA"
             git push -q && break
             [ "$vez" = 15 ] && exit 1
             sleep $((RANDOM % 15 + 2))

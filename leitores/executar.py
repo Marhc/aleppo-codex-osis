@@ -23,13 +23,13 @@ def endereco(url):
 
 
 def baixar_foto(col, pasta):
-    destino = os.path.join(pasta, col['coluna'] + '.jpg')
+    alg, esperado = col['imagem_hash'].split(':')
+    destino = os.path.join(pasta, 'foto-' + esperado[:20] + '.jpg')       # as colunas de uma página usam a mesma
     if not os.path.exists(destino):
         req = urllib.request.Request(endereco(col['imagem_url']), headers={'User-Agent': AGENTE})
         with A.abrir(req, 120) as r, open(destino + '.tmp', 'wb') as f:
             f.write(r.read())
         os.replace(destino + '.tmp', destino)
-    alg, esperado = col['imagem_hash'].split(':')
     with open(destino, 'rb') as f:
         if hashlib.new(alg, f.read()).hexdigest() != esperado:
             raise SystemExit(f'{destino}: a imagem não é a registrada em colunas.csv')

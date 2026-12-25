@@ -23,5 +23,8 @@ Para cada ponto, descreva em uma ou duas frases o que vê no lugar apontado e d�
 
 PONTO 1: descrição
 RESPOSTA: N
+CERTEZA: C
 
 N é o número da opção. Use 0 se não der para decidir ou se nenhuma opção servir. É melhor responder 0 do que adivinhar, mas, se os restos de tinta apoiam claramente uma opção mais do que as outras, escolha-a.
+
+C é a sua certeza nessa resposta, de 0 a 100. Use 95 ou mais só se a tinta mostra a forma inteira; perto de 50 se duas opções são quase tão boas; abaixo disso se é palpite.

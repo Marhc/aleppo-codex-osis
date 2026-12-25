@@ -20,7 +20,9 @@ class Exame(unittest.TestCase):
 
     def test_resposta(self):
         t = 'PONTO 1: Vejo um traço.\nRESPOSTA: 2\n\n**PONTO 2:** Nada: só mancha.\n**RESPOSTA: 0**\n\nPONTO 3: x\nRESPOSTA: 9\n'
-        self.assertEqual(E.ler_respostas(t, [2, 3, 2, 2]), [(2, 'Vejo um traço.'), (0, 'Nada: só mancha.'), None, None])
+        self.assertEqual(E.ler_respostas(t, [2, 3, 2, 2]), [(2, 'Vejo um traço.', None), (0, 'Nada: só mancha.', None), None, None])
+        t = 'PONTO 1: Um traço.\nRESPOSTA: 2\nCERTEZA: 80\n\nPONTO 2: Nada.\n**RESPOSTA: 1**\n**CERTEZA: 100**\n'
+        self.assertEqual(E.ler_respostas(t, [2, 2]), [(2, 'Um traço.', 80), (1, 'Nada.', 100)])
         self.assertEqual(E.ler_respostas('acho que é a 2', [2]), [None])
 
     def test_so_conta_quando_confirma_o_controle(self):
