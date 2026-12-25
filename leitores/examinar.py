@@ -92,13 +92,13 @@ def ler_respostas(t, ns):
     return out
 
 
-def pontos(col):
+def pontos(col, nome=None):
     """Só o que as leituras não resolvem: no resto, vale a regra das leituras, e o exame não seria usado."""
     dados = A.preparar(col)
     div = A.triar(col, A.divergencias(col, dados))
-    corte = A.arranjo(col).get('certeza')
-    if corte:                                               # aqui quem separa é a certeza dos leitores
-        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'] < corte['examinar_abaixo'] and len(opcoes(d)) > 1]
+    if A.arranjo(col).get('certeza'):                       # aqui quem separa é a certeza dos leitores; no texto de calibração, um corte só
+        corte = .95 if col['coluna'].startswith('cal') else A.arranjo(col)['examinadores'].get(nome, .95)
+        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and d['certeza_leitores'] < corte and len(opcoes(d)) > 1]
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
 
@@ -121,7 +121,7 @@ def main(nome_col, nome=None):
     base, pasta = bruto.decode().split('\n---\n', 1)[1].strip(), A.P('trabalho')
     os.makedirs(pasta, exist_ok=True)
     im = Image.open(X.baixar_foto(col, pasta)).convert('RGB')
-    S, div = pontos(col)
+    S, div = pontos(col, nome)
     def bloco(ds):
         """Vários pontos num pedido só, porque os serviços limitam o número de pedidos. Os sem resposta são perguntados outra vez."""
         itens, prontos = [], {}

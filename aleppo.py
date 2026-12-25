@@ -699,9 +699,10 @@ def evidencias():
     return out
 
 
-def tracos(d, x, escolha=None, segura=None):
+def tracos(d, x, exames=()):
     """O que se sabe de cada opção de um ponto, em números: notas dos leitores A e B, se é a do controle (e, nesse caso, se a
-    diferença é só um traço vertical que o controle tem a mais, ou se é de letras) e se o examinador a escolheu, com que segurança."""
+    diferença é só um traço vertical que o controle tem a mais, ou se é de letras) e, para cada (escolha, segurança) em exames, se o
+    examinador a escolheu e com que segurança."""
     v = lambda t: [(s['c'], forma(s['s'] - set(FINAIS))) for s in ler_sinais('' if t == '∅' else t)]
     nota = lambda k: [max(o[k] - max(y[k] for y in x), -30) / 10 for o in x]
     fs, c = [v(o[0]) for o in x], v(d['controle'])
@@ -709,8 +710,8 @@ def tracos(d, x, escolha=None, segura=None):
     menos = lambda t: [(l, forma(set(z) - set(traco))) for l, z in t]
     a_mais = any(f != c and menos(f) == menos(c) and sum(len(z) for _, z in f) < sum(len(z) for _, z in c) for f in fs)
     letras_ = any([l for l, _ in f] != [l for l, _ in c] for f in fs)
-    e = v(escolha) if escolha and escolha != '?' else None
-    return [[na, nb, f == c, f == c and a_mais, f == c and letras_, f == e, (f == e) * ((segura if segura is not None else 50) / 100 - .5)]
+    es = [(v(e), q / 100 - .5) for e, q in exames]
+    return [[na, nb, f == c, f == c and a_mais, f == c and letras_, *(z for e, q in es for z in (f == e, (f == e) * q))]
             for f, na, nb in zip(fs, nota(1), nota(2))]
 
 
@@ -721,8 +722,21 @@ def chances(T, pesos):
     return [x / sum(e) for x in e]
 
 
+def exames(col):
+    """{examinador: {id: (escolha, segurança)}} dos examinadores do arranjo, na ordem dele."""
+    out = {}
+    for nome in arranjo(col).get('examinadores', ()):
+        p = P('exames', col['coluna'], nome + '.csv')
+        if os.path.exists(p):
+            with open(p, 'rb') as f, open(p[:-3] + 'json', encoding='utf-8') as g:
+                if sha256(f.read()) != json.load(g)['sha256']:
+                    raise SystemExit(f'{p}: o exame mudou depois de gravado')
+            out[nome] = {x['id']: (x['escolha'], float(x.get('certeza') or 50)) for x in ler_csv(p)}
+    return out
+
+
 def certezas(col, div):
-    """{id: (valor, certeza, segurança do examinador, certeza só dos leitores)} no arranjo que decide sem revisor; None nos outros.
+    """{id: (valor, certeza, apoio dos examinadores a esse valor, certeza só dos leitores)} no arranjo que decide sem revisor; None nos outros.
 
     As notas vêm de leitor/pesar.py; os pesos, de leitor/calibrar.py, que os ajusta num texto já decidido por uma pessoa."""
     c, p = arranjo(col).get('certeza'), P('pesos', col['coluna'] + '.json')
@@ -730,22 +744,30 @@ def certezas(col, div):
         return None
     with open(p, encoding='utf-8') as f, open(P(*c['pesos'].split('/')), encoding='utf-8') as g:
         notas, w = json.load(f), json.load(g)
-    arq = P('exames', col['coluna'], arranjo(col).get('examinador', '') + '.csv')
-    exame(col)                                               # confere o selo
-    ex, out = {x['id']: x for x in ler_csv(arq)}, {}
+    ex = exames(col)
+    v = lambda t: [(s['c'], forma(s['s'] - set(FINAIS))) for s in ler_sinais('' if t == '∅' else t)]
+    out = {}
     for d in div:
         if d['camadas'] == 'qere' or d['tipo'] == 'lacuna':
             continue
-        x, e = notas.get(d['id']), ex.get(d['id'])
+        x = notas.get(d['id'])
         if not x:                                            # não se pôde medir: fica a leitura A, sem certeza
             out[d['id']] = d['A'] or '∅', 0.0, '', 0.0
             continue
-        so = chances(tracos(d, x), w['leitores'])
-        q = so
-        if e and e['escolha'] != '?':
-            q = chances(tracos(d, x, e['escolha'], float(e['certeza'] or 50) if 'certeza' in e else None), w['com_exame'])
+        so = q = chances(tracos(d, x), w[''])
+        viram = {n: e[d['id']] for n, e in ex.items() if d['id'] in e and e[d['id']][0] != '?'}
+        grupo_ = [n for n in viram if n in w]                # só conta o examinador já medido no texto de calibração
+        if grupo_:
+            k = ' '.join(grupo_)
+            if k not in w:                                   # combinação ainda não medida: vale o examinador de maior peso
+                grupo_ = [max(grupo_, key=lambda n: w[n][5])]
+                k = grupo_[0]
+            q = chances(tracos(d, x, [viram[n] for n in grupo_]), w[k])
         k = max(range(len(x)), key=q.__getitem__)
-        out[d['id']] = x[k][0], round(q[k], 3), (e.get('certeza', '') if e['escolha'] != '?' else '0') if e else '', round(so[k], 3)
+        apoio = [c if v(e) == v(x[k][0]) else 100 - c for e, c in viram.values()]
+        if not apoio and any(d['id'] in e for e in ex.values()):
+            apoio = [0]                                      # viu e não soube dizer
+        out[d['id']] = x[k][0], round(q[k], 3), round(sum(apoio) / len(apoio)) if apoio else '', round(so[k], 3)
     return out
 
 
@@ -1470,10 +1492,9 @@ def main(a):
         print(POR_EXTENSO.get(n, n), SITUACAO[n])
     elif cmd == 'formas' and len(r) == 1:
         gravar_formas(*r)
-    elif cmd == 'fila' and r == ['exame']:
+    elif cmd == 'fila' and r[:1] == ['exame'] and len(r) == 2:
         for c in filter(pronta, colunas()):
-            nome = arranjo(c).get('examinador')
-            if nome and not os.path.exists(P('exames', c['coluna'], nome + '.json')):
+            if r[1] in arranjo(c).get('examinadores', ()) and not os.path.exists(P('exames', c['coluna'], r[1] + '.json')):
                 print(c['coluna'])
     elif cmd == 'controle' and len(r) <= 1:
         total, texto = 0, r[0] if r else None

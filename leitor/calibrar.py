@@ -14,7 +14,7 @@ import aleppo as A
 
 
 def pontos(arranjo):
-    """[(grupo, traços das opções sem exame, com exame ou None, quais opções estão certas, é leitura própria de Alepo?)]"""
+    """[(coluna, notas de cada opção, ponto, {examinador: (escolha, segurança)}, quais opções estão certas, é leitura própria de Alepo?)]"""
     cols, out, F = {c['coluna']: c for c in A.colunas()}, [], set(A.FINAIS)
     f = lambda s: (s['c'], A.forma(s['s'] - F))
     ops = lambda o: [f(s) for s in A.ler_sinais('' if o == '∅' else o)]
@@ -30,9 +30,9 @@ def pontos(arranjo):
                 casa.update({i1 + z: j1 + z for z in range(i2 - i1)})
         with open(A.P('pesos', nome + '.json'), encoding='utf-8') as g:
             notas = json.load(g)
-        ex = {x['id']: x for x in A.ler_csv(A.P('exames', nome, A.arranjo(col)['examinador'] + '.csv'))}
+        ex = A.exames(col)
         for d in A.divergencias(col, dados):
-            x, e = notas.get(d['id']), ex.get(d['id'])
+            x = notas.get(d['id'])
             if not x:
                 continue
             i1, i2 = d['_i']
@@ -41,8 +41,8 @@ def pontos(arranjo):
             certo = [f(s) for s in G[casa[a] + 1 if a is not None else 0:casa[b] if b is not None else len(G)]]
             antes, depois = [f(s) for s in S[a + 1 if a is not None else 0:i1]], [f(s) for s in S[i2:b if b is not None else len(S)]]
             sim = [antes + ops(o[0]) + depois == certo for o in x]
-            com = A.tracos(d, x, e['escolha'], float(e['certeza'] or 50)) if e and e['escolha'] != '?' else None
-            out.append((m[1], A.tracos(d, x), com, sim, antes + ops(d['controle']) + depois != certo))
+            viram = {n: e[d['id']] for n, e in ex.items() if d['id'] in e and e[d['id']][0] != '?'}
+            out.append((m[1], x, d, viram, sim, antes + ops(d['controle']) + depois != certo))
     return out
 
 
@@ -62,24 +62,23 @@ def ajustar(casos):
 
 
 def main(arranjo, gravar=False):
-    P, w = pontos(arranjo), {}
-    for nome, k in (('leitores', 1), ('com_exame', 2)):
-        X = [(p[0], p[k], p[3], p[4]) for p in P if p[k]]
-        if len(X) < 50:
-            print(nome, 'casos demais de menos:', len(X)); continue
-        w[nome] = ajustar([(t, s) for _, t, s, _ in X])
+    from itertools import combinations
+    P, w, nomes = pontos(arranjo), {}, list(A.arranjo({'arranjo': arranjo})['examinadores'])
+    for g in [c for n in range(len(nomes) + 1) for c in combinations(nomes, n)]:
+        X = [(c, A.tracos(d, x, [v[n] for n in g]), sim, propria) for c, x, d, v, sim, propria in P if all(n in v for n in g)]
+        if len(X) < 100:
+            print(' '.join(g), ': só', len(X), 'casos, não se ajusta'); continue
+        w[' '.join(g)] = ajustar([(t, s) for _, t, s, _ in X])
         R = []
-        for g in sorted({x[0] for x in X}):
-            v = ajustar([(t, s) for h, t, s, _ in X if h != g])
+        for col in sorted({x[0] for x in X}):
+            v = ajustar([(t, s) for h, t, s, _ in X if h != col])
             for h, t, s, propria in X:
-                if h == g:
+                if h == col:
                     c = A.chances(t, v)
                     j = max(range(len(c)), key=c.__getitem__)
                     R.append((c[j], s[j], propria))
-        print(nome, 'pesos', w[nome], '| certos', sum(c for _, c, _ in R), 'de', len(R), '| próprias de Alepo', sum(c for _, c, q in R if q), 'de', sum(q for *_, q in R))
-        for t in (.98, .95, .9, .8, .6, 0):
-            z = [c for p, c, _ in R if p >= t]
-            print(f'   certeza a partir de {t}: {sum(z)} certos de {len(z)}')
+        print(' '.join(g) or 'só os leitores', w[' '.join(g)], '| certos', sum(c for _, c, _ in R), 'de', len(R), '| próprias de Alepo', sum(c for _, c, q in R if q), 'de', sum(q for *_, q in R),
+              '| certeza >= .9:', sum(c for p, c, _ in R if p >= .9), 'de', sum(p >= .9 for p, *_ in R))
     if gravar:
         A.gravar(A.P(*A.arranjo({'arranjo': arranjo})['certeza']['pesos'].split('/')), json.dumps(w, indent=1) + '\n')
 
