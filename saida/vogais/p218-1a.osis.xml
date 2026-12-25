@@ -8,7 +8,7 @@
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.12">
 <verse osisID="Isa.12.3"><milestone type="line" n="1"/>בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָה</verse>
-<verse osisID="Isa.12.4"><milestone type="line" n="2"/>וַאֲמַרְתֶּם בַּיּוֹם הַהוּא הוֹדוּ <milestone type="line" n="3"/>לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ <milestone type="line" n="4"/><seg type="x-duvidosa">בֻעַמִּים</seg> <seg type="x-duvidosa">עֲלִילֹתָיו</seg> הַזְכִּירוּ כִּי <milestone type="line" n="5"/>נִשְׂגָּב שְׁמוֹ</verse>
+<verse osisID="Isa.12.4"><milestone type="line" n="2"/>וַאֲמַרְתֶּם בַּיּוֹם הַהוּא הוֹדוּ <milestone type="line" n="3"/>לַיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ <milestone type="line" n="4"/><seg type="x-duvidosa">בָעַמִּים</seg> <seg type="x-duvidosa">עֲלִילֹתָיו</seg> הַזְכִּירוּ כִּי <milestone type="line" n="5"/>נִשְׂגָּב שְׁמוֹ</verse>
 <verse osisID="Isa.12.5">זַמְּרוּ יְהוָה כִּי <milestone type="line" n="6"/><seg type="x-duvidosa">גֵאוּת</seg> עָשָׂה <seg type="x-ketiv"><seg type="x-duvidosa">מידַעַת</seg></seg><note type="variant" subType="x-incerta"><catchWord>מידעת</catchWord><rdg type="x-qere-sem-nota"/></note> זֹאת <milestone type="line" n="7"/>בְּכָל הָאָרֶץ</verse>
 <verse osisID="Isa.12.6">צַהֲלִי וָרֹנִּי <milestone type="line" n="8"/>יוֹשֶׁבֶת צִיּוֹן כִּי גָדוֹל בְּקִרְבֵּךְ <milestone type="line" n="9"/>קְדוֹשׁ יִשְׂרָאֵל</verse>
 </chapter>

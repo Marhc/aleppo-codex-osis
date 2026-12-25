@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+207996167d,leitura,acentos,1,וּבִכְ[לֵ]י־,לֵ,לֵ֥,לֵ,,certeza
+d52cda72fe,leitura,vogais,4,[עֹ֥]ם,עֹ֥,עַ֥,עַ֥,,certeza
+bcbdf6b328,leitura,vogais acentos,4,וָהָ֑לְאָ[ה],ה,הּ֤,ה,,certeza
+efb0586464,leitura,consoantes,4,[בּ֤]וֹי,בּ֤,,גּ֚,,certeza
+be066d468e,leitura,vogais,5,[קַ]וְ־,קַ,ק,קַ,,certeza
+3b03028065,leitura,vogais,5,קַ[וְ־],וְ־,וֹ־,ו־,,certeza
+f8b5e3c631,conferir,,5,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+e1f7c0c5f8,leitura,vogais,6,נְהָ[רִ֖]ים,רִ֖,רִּ֖,רִ֖,,certeza
+aeabe0b077,leitura,consoantes,8,נֵ֤[ס],ס,ם,ס,,certeza
+7454e20049,leitura,acentos,10,כִּ[י֩],י֩,י,י֩,,certeza
+55d4616b22,variante?,vogais,11,אֶשְׁ[קָ]וטָ֖ה,קָ,קָ,קֳ,,certeza
+86f9496245,leitura,vogais,11,אֶשְׁקָ[ו]טָ֖ה,ו,וֹ,ו,,certeza
+8311195c85,variante?,consoantes,11,וְאַ[כִּ֣]יטָה,כִּ֣,כִּ֣,בִּ֣,,certeza
+d8c6e11704,leitura,vogais,11,בִמְ[כ]וֹנִ֑י,כ,כֹ,כ,,certeza
+d24ac12fbd,conferir,,12,[עֲ]לֵי־,עֲ,עֲ,עֲ,,certeza
+07ca20b0e0,leitura,acentos,15,[יִ֥]הְיֶ֣ה,יִ֥,יִ,יִֽ,,certeza
+9b15c5db48,conferir,,15,יִ֥[הְ]יֶ֣ה,הְ,הְ,הְ,,certeza
+38a351e87c,leitura,consoantes,17,הֵתַ֥[ן],ן,ז,ז,,certeza
+30202f4364,conferir,,17,יַ[חְ]דָּו֨,חְ,חְ,חְ,,certeza
+ca0712f67d,leitura,acentos,18,[וּ֥]לְבֶהֱמַ֖ת,וּ֥,וּ,וּֽ,,certeza
+d0c7c5e8a7,conferir,,18,וּ֥לְבֶ[הֱ]מַ֖ת,הֱ,הֱ,הֱ,,certeza
+be44c1e3ae,leitura,vogais,19,וְ[קָ֤]ץ,קָ֤,קַ֤,קָ֤,,certeza
+cff7711c13,leitura,vogais,20,[בֶּ]הֱמַ֥ת,בֶּ,בְּ,בֶּ,,certeza
+20afb00383,conferir,,20,בֶּ[הֱ]מַ֥ת,הֱ,הֱ,הֱ,,certeza
+5510b4ceb6,conferir,,21,תֶּ[חֱ]רָ֥ף,חֱ,חֱ,חֱ,,certeza
+2a084c9409,variante?,acentos,22,[י]וּבַל־,י,י,יֽ,,certeza
+b78a416590,leitura,acentos,22,[לַ]יהוָ֣ה,לַ,לַ֥,לַ,,certeza
+90ebd3ed62,leitura,acentos,22,צְבָ[א֗]וֹת,א֗,א֔,א֗,,certeza
+509a99ef7e,leitura,vogais,23,וּ[מֵ]עַ֥ם,מֵ,מִ,מֵ,,certeza
+dad3aa025a,leitura,vogais,24,[קַ]ו־,קַ,ק,קַ,,certeza
+02159ad2e8,leitura,vogais,24,קַ[ו־],ו־,וֹ־,ו־,,certeza
+19a32c882c,conferir,,25,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+8da6603fcf,leitura,acentos,28,רֹ[כֵ֨]ב,כֵ֨,כֵ֞,כֵ֨,,certeza
+452301c747,qere esperado,qere,11,אֶשְׁקָוטָ֖ה,sem nota,sem nota,אשקטה,,revisar

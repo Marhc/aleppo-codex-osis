@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p226-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.26">
+<verse osisID="Isa.26.20"><milestone type="line" n="24"/>לך עמי בא בחדריך <seg type="x-duvidosa">וסגר</seg> <milestone type="line" n="25"/><seg type="x-ketiv">דלתיך</seg><note type="variant" subType="x-incerta"><catchWord>דלתיך</catchWord><rdg type="x-qere-sem-nota"/></note> בעדך חבי כמעט <milestone type="line" n="26"/>רגע עד <seg type="x-ketiv">יעבור</seg><note type="variant" subType="x-incerta"><catchWord>יעבור</catchWord><rdg type="x-qere-sem-nota"/></note> זעם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

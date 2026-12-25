@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p221-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.17">
+<verse osisID="Isa.17.7"><milestone type="line" n="2"/>עַל־עֹשֵׂ֑הוּ וְעֵינָ֕יו אֶל־קְד֥וֹשׁ <milestone type="line" n="3"/>יִשְׂרָאֵ֖ל תִּרְאֶֽינָה</verse>
+<verse osisID="Isa.17.8">וְלֹ֣א יִשְׁעֶ֔ה <milestone type="line" n="4"/>אֶל־הַֽמִּזְבְּח֖וֹת מַעֲשֵׂ֣ה יָדָ֑יו <milestone type="line" n="5"/>וַאֲשֶׁ֨ר עָשׂ֤וּ אֶצְבְּעֹתָיו֙ לֹ֣א <milestone type="line" n="6"/>יִרְאֶ֔ה וְהָאֲשֵׁרִ֖ים וְהָחַמָּנִֽים</verse>
+<verse osisID="Isa.17.9"><milestone type="line" n="7"/>בַּיּ֨וֹם הַה֜וּא יִהְי֣וּ׀ עָרֵ֣י <milestone type="line" n="8"/><seg type="x-duvidosa">מָעזּ֗וֹ</seg> כַּעֲזוּבַ֤ת הַחֹ֨רֶשׁ֙ וְהָ֣אָמִ֔יר <milestone type="line" n="9"/>אֲשֶׁ֣ר <seg type="x-duvidosa">עָזְב֔וּ</seg> מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל <milestone type="line" n="10"/>וְהָיְתָ֖ה שְׁמָמָֽה</verse>
+<verse osisID="Isa.17.10">כִּ֤י שָׁכַ֨חַתְּ֙ <milestone type="line" n="11"/>אֱלֹהֵ֣י יִשְׁעֵ֔ךְ וְצ֥וּר מָעֻזֵּ֖ךְ לֹ֣א <milestone type="line" n="12"/>זָכָ֑רְתְּ עַל־כֵּ֗ן תִּטְּעִי֙ נִטְעֵ֣י <milestone type="line" n="13"/>נַעֲמָנִ֔ים וּזְמֹ֥רַת זָ֖ר תִּזְרָעֶֽנּוּ</verse>
+<verse osisID="Isa.17.11"><milestone type="line" n="14"/>בְּי֤וֹם נִטְעֵךְ֙ תְּשַׂגְשֵׂ֔גִי וּבַבֹּ֖קֶר <milestone type="line" n="15"/>זַרְעֵ֣ךְ תַּפְרִ֑יחִי נֵ֥ד קָצִ֛יר <milestone type="line" n="16"/>בְּי֥וֹם נַחֲלָ֖ה וּכְאֵ֥ב אָנֽוּשׁ</verse>
+<verse osisID="Isa.17.12"><milestone type="line" n="17"/>ה֗וֹי הֲמוֹן֙ עַמִּ֣ים רַבִּ֔ים <milestone type="line" n="18"/>כַּהֲמ֥וֹת יַמִּ֖ים יֶהֱמָי֑וּן וּשְׁא֣וֹן <milestone type="line" n="19"/>לְאֻמִּ֔ים כִּשְׁא֛וֹן מַ֥יִם כַּבִּירִ֖ים <milestone type="line" n="20"/>יִשָּׁאֽוּן</verse>
+<verse osisID="Isa.17.13">לְאֻמִּ֗ים כִּשְׁא֞וֹן מַ֤יִם <milestone type="line" n="21"/>רַבִּים֙ יִשָּׁא֔וּן וְגָ֥עַר בּ֖וֹ וְנָ֣ס <milestone type="line" n="22"/>מִמֶּרְחָ֑ק וְרֻדַּ֗ף כְּמֹ֤ץ הָרִים֙ <milestone type="line" n="23"/>לִפְנֵי־ר֔וּחַ וּכְגַלְגַּ֖ל לִפְנֵ֥י סוּפָֽה</verse>
+<verse osisID="Isa.17.14"><milestone type="line" n="24"/>לְעֵ֥ת עֶ֨רֶב֙ וְהִנֵּ֣ה בַלָּהָ֔ה <milestone type="line" n="25"/>בְּטֶ֥רֶם בֹּ֖קֶר אֵינֶ֑נּוּ זֶ֚ה חֵ֣לֶק <milestone type="line" n="26"/>שׁוֹסֵ֔ינוּ וְגוֹרָ֖ל <seg type="x-duvidosa">לְבֹזְזֵֽינוּ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

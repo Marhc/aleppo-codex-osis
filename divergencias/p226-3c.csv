@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8fc5d1ca70,conferir,,24,בַ[חֲ]דָרֶ֔יךָ,חֲ,חֲ,חֲ,,certeza
+b66fbfcfca,leitura,acentos,24,[וּ֥]סֲגֹ֥ר,וּ֥,וּ,וּֽ,,certeza
+ba81cfbb8b,variante?,vogais,24,וּ֥[סֲ]גֹ֥ר,סֲ,סֲ,סְ,,certeza
+7599207b67,leitura,vogais,25,דְּלָ[תְ]יךָ֖,תְ,תִ,תְ,,certeza
+6cf05e27ed,conferir,,25,בַּ[עֲ]דֶ֑ךָ,עֲ,עֲ,עֲ,,certeza
+2f8ca8ecb4,leitura,vogais,25,בַּעֲ[דֶ֑]ךָ,דֶ֑,דָ֑,דֶ֑,,certeza
+33d712bc9f,conferir,,25,[חֲ]בִ֥י,חֲ,חֲ,חֲ,,certeza
+3ada17528c,conferir,,26,יַ[עֲ]בָור־,עֲ,עֲ,עֲ,,certeza
+8301c1b025,leitura,acentos,26,יַעֲ[בָ]ור־,בָ,בָ֑,בָ,,certeza
+acbc198cc1,variante?,consoantes,26,[וָ֥]עַםכִּ֥י,וָ֥,וָ֥,זָֽ,,certeza
+88919c5012,variante?,consoantes,26,וָ֥עַם[כִּ֥י],כִּ֥י,כִּ֥י,,,certeza
+5279d7cb27,qere esperado,qere,25,דְּלָתְיךָ֖,sem nota,sem nota,דלתך,,revisar
+3bba19dbb0,qere esperado,qere,26,יַעֲבָור־,sem nota,sem nota,יעבר,,revisar

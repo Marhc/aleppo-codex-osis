@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9c4168d48d,conferir,,15,[אֱ]לֹהֵ֥ינוּ,אֱ,אֱ,אֱ,,certeza
+dc795c0ab0,variante?,acentos,16,וְ[י]וֹשִׁיעֵ֑נוּ,י,י,יֽ,,certeza
+6eb23682cc,leitura,acentos,18,[כִּ]י־,כִּ,כִּ֥,כִּֽ,,certeza
+121ba2a329,variante?,acentos,19,וְ[נָ]ד֤וֹשׁ,נָ,נָ,נָ֤,,certeza
+d12ff5fc99,variante?,acentos,19,וְנָ[ד֤]וֹשׁ,ד֤,ד֤,ד,,certeza
+4f4ac43364,conferir,,20,תַּ[חְ]תָּ֔יו,חְ,חְ,חְ,,certeza
+be1c6d25a1,variante?,consoantes,21,בְּמ֥[וֹ],וֹ,וֹ,י,,certeza
+57a02823c2,conferir,,22,כַּ[אֲ]שֶׁ֛ר,אֲ,אֲ,אֲ,,certeza
+e1faf1394e,leitura,consoantes,22,[יְ]פָרֵ֥שׂ,יְ,וְ,יְ,,certeza
+e59973dab8,leitura,acentos,24,[גַּ]אֲוָת֔וֹ,גַּ,גַּ֥,גַּֽ,,certeza
+cf25231f75,conferir,,24,גַּ[אֲ]וָת֔וֹ,אֲ,אֲ,אֲ,,certeza
+c261a6cb1c,leitura,consoantes,25,וּמִבְ[צַ֞]ר,צַ֞,עַ֞,צַ֞,,certeza
+b65dfb1ccd,leitura,vogais,25,חוֹ[מ]תֶ֗יךָ,מ,מֹ,מֹ,,certeza
+f67beb7545,qere esperado,qere,21,בְּמ֥וֹ,sem nota,sem nota,במו,,revisar

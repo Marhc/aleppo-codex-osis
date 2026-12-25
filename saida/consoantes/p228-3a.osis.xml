@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p228-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.28">
+<verse osisID="Isa.28.27"><milestone type="line" n="1"/>בשבט</verse>
+<verse osisID="Isa.28.28">לחם יודק כי לא <milestone type="line" n="2"/>לנצח אדוש ידושנו והמם <milestone type="line" n="3"/>גלגל עגלתו ופרשיו לא <milestone type="line" n="4"/>ידקנו</verse>
+<verse osisID="Isa.28.29">גם זאת מעם יהוה <milestone type="line" n="5"/>צבאות יצאה <seg type="x-duvidosa">הפליא</seg> עצה <milestone type="line" n="6"/>הגדיל תושיה</verse>
+</chapter>
+<chapter osisID="Isa.29">
+<verse osisID="Isa.29.1"><milestone type="line" n="7"/>הוי אריאל אריאל קרית <milestone type="line" n="8"/>חנה דוד ספו שנה על שנה <milestone type="line" n="9"/>חגים ינקפו</verse>
+<verse osisID="Isa.29.2">והציקותי <milestone type="line" n="10"/>לאריאל והיתה תאניה <milestone type="line" n="11"/>ואניה והיתה לי כאריאל</verse>
+<verse osisID="Isa.29.3"><milestone type="line" n="12"/>וחניתי כדור עליך וצרתי <milestone type="line" n="13"/>עליך מצב והקימתי עליך <milestone type="line" n="14"/>מצרת</verse>
+<verse osisID="Isa.29.4">ושפלת מארץ <milestone type="line" n="15"/>תדברי ומעפר תשח אמרתך <milestone type="line" n="16"/>והיה כאוב מארץ קולך <milestone type="line" n="17"/>ומעפר אמרתך תצפצף</verse>
+<verse osisID="Isa.29.5"><milestone type="line" n="18"/>והיה כאבק דק המון זריך <milestone type="line" n="19"/>וכמץ עבר המון עריצים <milestone type="line" n="20"/>והיה לפתע <seg type="x-duvidosa">פתאם</seg></verse>
+<verse osisID="Isa.29.6"><seg type="x-duvidosa">מעם</seg> <milestone type="line" n="21"/>יהוה צבאות תפקד ברעם <milestone type="line" n="22"/>וברעש וקול גדול סופה <milestone type="line" n="23"/>וסערה ולהב אש אוכלה</verse>
+<verse osisID="Isa.29.7"><milestone type="line" n="24"/>והיה כחלום חזון לילה <milestone type="line" n="25"/>המון כל הגוים הצבאים <milestone type="line" n="26"/>על אריאל וכל צביה <milestone type="line" n="27"/>ומצדתה והמציקים לה</verse>
+<verse osisID="Isa.29.8"><milestone type="line" n="28"/>והיה כאשר יחלם הרעב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

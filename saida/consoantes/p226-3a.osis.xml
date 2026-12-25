@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p226-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.26">
+<verse osisID="Isa.26.11"><milestone type="line" n="1"/>אש צריך תאכלם</verse>
+<verse osisID="Isa.26.12"><milestone type="line" n="2"/>יהוה תשפת שלום <milestone type="line" n="3"/>לנו כי גם כל מעשינו פעלת <milestone type="line" n="4"/>לנו</verse>
+<verse osisID="Isa.26.13">יהוה אלהינו <milestone type="line" n="5"/>בעלונו אדנים זולתך לבד <milestone type="line" n="6"/>בך נזכיר שמך</verse>
+<verse osisID="Isa.26.14">מתים בל <milestone type="line" n="7"/><seg type="x-duvidosa">יחיו</seg> רפאים בל יקמו לכן <milestone type="line" n="8"/>פקדת ותשמידם ותאבד <milestone type="line" n="9"/>כל זכר למו</verse>
+<verse osisID="Isa.26.15">יספת לגוי <milestone type="line" n="10"/>יהוה יספת לגוי נכבדת <milestone type="line" n="11"/>רחקת כל קצוי ארץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

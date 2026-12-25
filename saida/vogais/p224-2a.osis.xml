@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p224-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.22">
+<verse osisID="Isa.22.24"><milestone type="line" n="1"/>כְּבוֹד בֵּית אָבִיו הַצֶּאֱצָאִים <milestone type="line" n="2"/><seg type="x-duvidosa">וְהַצְּפִעוֹת</seg> כֹּל כְּלֵי הַקָּטָן <milestone type="line" n="3"/>מִכְּלֵי הָאַגָּנוֹת וְעַד כָּל כְּלֵי <milestone type="line" n="4"/>הַנְּבָלִים</verse>
+<verse osisID="Isa.22.25">בַּיּוֹם הַהוּא נְאֻם <milestone type="line" n="5"/>יְהוָה צְבָאוֹת תָּמוּשׁ הַיָּתֵד <milestone type="line" n="6"/>הַתְּקוּעָה בְּמָקוֹם נֶאֱמָן <milestone type="line" n="7"/>וְנִגְדְּעָה וְנָפְלָה וְנִכְרַת <milestone type="line" n="8"/>הַמַּשָּׂא אֲשֶׁר עָלֶיהָ כִּי יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

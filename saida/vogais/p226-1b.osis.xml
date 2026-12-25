@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p226-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.25">
+<verse osisID="Isa.25.9"><milestone type="line" n="14"/>וְאָמַר בַּיּוֹם הַהוּא הִנֵּה <milestone type="line" n="15"/>אֱלֹהֵינוּ זֶה קִוִּינוּ לוֹ <milestone type="line" n="16"/>וְיוֹשִׁיעֵנוּ זֶה יְהוָה קִוִּינוּ <milestone type="line" n="17"/>לוֹ נָגִילָה וְנִשְׂמְחָה <milestone type="line" n="18"/>בִּישׁוּעָתוֹ</verse>
+<verse osisID="Isa.25.10">כִּי תָנוּחַ יַד <milestone type="line" n="19"/>יְהוָה בָּהָר הַזֶּה <seg type="x-duvidosa">וְנָדוֹשׁ</seg> <milestone type="line" n="20"/>מוֹאָב תַּחְתָּיו כְּהִדּוּשׁ <milestone type="line" n="21"/>מַתְבֵּן <seg type="x-ketiv">בְּמי</seg><note type="variant" subType="x-incerta"><catchWord>במי</catchWord><rdg type="x-qere-sem-nota"/></note> מַדְמֵנָה</verse>
+<verse osisID="Isa.25.11">וּפֵרַשׂ <milestone type="line" n="22"/>יָדָיו בְּקִרְבּוֹ כַּאֲשֶׁר יְפָרֵשׂ <milestone type="line" n="23"/>הַשֹּׂחֶה לִשְׂחוֹת וְהִשְׁפִּיל <milestone type="line" n="24"/>גַּאֲוָתוֹ עִם אָרְבּוֹת יָדָיו</verse>
+<verse osisID="Isa.25.12"><milestone type="line" n="25"/>וּמִבְצַר מִשְׂגַּב חוֹמֹתֶיךָ <milestone type="line" n="26"/>הֵשַׁח הִשְׁפִּיל הִגִּיעַ לָאָרֶץ <milestone type="line" n="27"/>עַד עָפָר</verse>
+</chapter>
+<chapter osisID="Isa.26">
+<verse osisID="Isa.26.1">בַּיּוֹם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

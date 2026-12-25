@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p227-2d (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.28">
+<verse osisID="Isa.28.1"><milestone type="line" n="23"/>הוֹי עֲטֶרֶת גֵּאוּת <seg type="x-duvidosa">שִׁכֹּרֵי</seg> <milestone type="line" n="24"/>אֶפְרַיִם וְצִיץ נֹבֵל צְבִי <milestone type="line" n="25"/>תִפְאַרְתּוֹ אֲשֶׁר עַל רֹאשׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

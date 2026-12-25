@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p221-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.17">
+<verse osisID="Isa.17.7"><milestone type="line" n="2"/>על עשהו ועיניו אל קדוש <milestone type="line" n="3"/>ישראל תראינה</verse>
+<verse osisID="Isa.17.8">ולא ישעה <milestone type="line" n="4"/>אל המזבחות מעשה ידיו <milestone type="line" n="5"/>ואשר עשו אצבעתיו לא <milestone type="line" n="6"/>יראה והאשרים והחמנים</verse>
+<verse osisID="Isa.17.9"><milestone type="line" n="7"/>ביום ההוא יהיו ערי <milestone type="line" n="8"/><seg type="x-duvidosa">מעזו</seg> כעזובת החרש והאמיר <milestone type="line" n="9"/>אשר <seg type="x-duvidosa">עזבו</seg> מפני בני ישראל <milestone type="line" n="10"/>והיתה שממה</verse>
+<verse osisID="Isa.17.10">כי שכחת <milestone type="line" n="11"/>אלהי ישעך וצור מעזך לא <milestone type="line" n="12"/>זכרת על כן תטעי נטעי <milestone type="line" n="13"/>נעמנים וזמרת זר תזרענו</verse>
+<verse osisID="Isa.17.11"><milestone type="line" n="14"/>ביום נטעך תשגשגי ובבקר <milestone type="line" n="15"/>זרעך תפריחי נד קציר <milestone type="line" n="16"/>ביום נחלה וכאב אנוש</verse>
+<verse osisID="Isa.17.12"><milestone type="line" n="17"/>הוי המון עמים רבים <milestone type="line" n="18"/>כהמות ימים יהמיון ושאון <milestone type="line" n="19"/>לאמים כשאון מים כבירים <milestone type="line" n="20"/>ישאון</verse>
+<verse osisID="Isa.17.13">לאמים כשאון מים <milestone type="line" n="21"/>רבים ישאון וגער בו ונס <milestone type="line" n="22"/>ממרחק ורדף כמץ הרים <milestone type="line" n="23"/>לפני רוח וכגלגל לפני סופה</verse>
+<verse osisID="Isa.17.14"><milestone type="line" n="24"/>לעת ערב והנה בלהה <milestone type="line" n="25"/>בטרם בקר איננו זה חלק <milestone type="line" n="26"/>שוסינו וגורל <seg type="x-duvidosa">לבזזינו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

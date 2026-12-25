@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p226-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.26">
+<verse osisID="Isa.26.11"><milestone type="line" n="1"/>אֵ֖שׁ צָרֶ֥יךָ תֹאכְלֵֽם</verse>
+<verse osisID="Isa.26.12"><milestone type="line" n="2"/>יְהוָ֕ה תִּשְׁפֹּ֥ת שָׁל֖וֹם <milestone type="line" n="3"/>לָ֑נוּ כִּ֛י גַּ֥ם כָּֽל־מַעֲשֵׂ֖ינוּ פָּעַ֥לְתָּ <milestone type="line" n="4"/>לָּֽנוּ</verse>
+<verse osisID="Isa.26.13">יְהוָ֣ה אֱלֹהֵ֔ינוּ <milestone type="line" n="5"/>בְּעָל֥וּנוּ אֲדֹנִ֖ים זוּלָתֶ֑ךָ לְבַד־<milestone type="line" n="6"/>בְּךָ֖ נַזְכִּ֥יר שְׁמֶֽךָ</verse>
+<verse osisID="Isa.26.14">מֵתִים֙ בַּל־<milestone type="line" n="7"/><seg type="x-duvidosa">יִחְי֔וּ</seg> רְפָאִ֖ים בַּל־יָקֻ֑מוּ לָכֵ֤ן <milestone type="line" n="8"/>פָּקַ֨דְתָּ֙ וַתַּשְׁמִידֵ֔ם וַתְּאַבֵּ֥ד <milestone type="line" n="9"/>כָּל־זֵ֖כֶר לָֽמוֹ</verse>
+<verse osisID="Isa.26.15">יָסַ֤פְתָּ לַגּוֹי֙ <milestone type="line" n="10"/>יְהוָ֔ה יָסַ֥פְתָּ לַגּ֖וֹי נִכְבָּ֑דְתָּ <milestone type="line" n="11"/>רִחַ֖קְתָּ כָּל־קַצְוֵי־אָֽרֶץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
