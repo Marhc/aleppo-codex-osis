@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p331-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.8">
+<verse osisID="Ezek.8.4"><milestone type="line" n="1"/>יִשְׂרָאֵל כַּמַּרְאֶה אֲשֶׁר <milestone type="line" n="2"/>רָאִיתִי בַּבִּקְעָה</verse>
+<verse osisID="Ezek.8.5">וַיֹּאמֶר <milestone type="line" n="3"/>אֵלַי בֶּן אָדָם שָׂא נָא עֵינֶיךָ <milestone type="line" n="4"/>דֶּרֶךְ צָפוֹנָה וָאֶשָּׂא עֵינַי דֶּרֶךְ צָפוֹנָה <milestone type="line" n="5"/>וְהִנֵּה מִצָּפוֹן לְשַׁעַר הַמִּזְבֵּחַ סֵמֶל <milestone type="line" n="6"/>הַקִּנְאָה הַזֶּה בַּבִּאָה</verse>
+<verse osisID="Ezek.8.6">וַיֹּאמֶר <milestone type="line" n="7"/>אֵלַי בֶּן אָדָם הֲרֹאֶה אַתָּה <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">מָהֵם</seg></seg><note type="variant" subType="x-incerta"><catchWord>מהם</catchWord><rdg type="x-qere-sem-nota"/></note> עֹשִׂים תּוֹעֵבוֹת <milestone type="line" n="9"/>גְּדֹלוֹת אֲשֶׁר בֵּית יִשְׂרָאֵל <milestone type="line" n="10"/>עֹשִׂים פֹּה לְרָחֳקָה מֵעַל <milestone type="line" n="11"/>מִקְדָּשִׁי וְעוֹד תָּשׁוּב תִּרְאֶה <milestone type="line" n="12"/>תּוֹעֵבוֹת גְּדֹלוֹת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

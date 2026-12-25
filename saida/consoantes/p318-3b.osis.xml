@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p318-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.50">
+<verse osisID="Jer.50.18"><milestone type="line" n="12"/>לכן כה אמר יהוה צבאות <milestone type="line" n="13"/>אלהי ישראל הנני פקד <milestone type="line" n="14"/>אל מלך בבל ואל ארצו <milestone type="line" n="15"/>כאשר פקדתי אל מלך <milestone type="line" n="16"/>אשור</verse>
+<verse osisID="Jer.50.19">ושבבתי את ישראל <milestone type="line" n="17"/>אל נוהו ורעה הכרמל <milestone type="line" n="18"/>והבשן ובהר אפרים <milestone type="line" n="19"/>והגלעד תשבע נפשו</verse>
+<verse osisID="Jer.50.20"><milestone type="line" n="20"/>בימים ההם ובעת ההיא <milestone type="line" n="21"/>נאם יהוה יבקש את עון <milestone type="line" n="22"/>ישראל ואיננו ואת חטאת <milestone type="line" n="23"/>יהודה ולא תמצאינה כי <milestone type="line" n="24"/>אסלח לאשר אשאיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

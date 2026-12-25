@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p336-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.13">
+<verse osisID="Ezek.13.17"><milestone type="line" n="2"/>ואתה בן אדם שים פניך <milestone type="line" n="3"/>אל בנות עמך המתנבאות <milestone type="line" n="4"/>מלבהן והנבא עליהן</verse>
+<verse osisID="Ezek.13.18"><milestone type="line" n="5"/>ואמרת כה אמר <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="6"/>יהוה הוי <seg type="x-duvidosa">למתפרות</seg> כסתות <milestone type="line" n="7"/>על כל אצילי ידי ועשות <milestone type="line" n="8"/>המספחות על ראש כל <milestone type="line" n="9"/>קומה לצודד נפשות <milestone type="line" n="10"/>הנפשות תצודדנה לעמי <milestone type="line" n="11"/>ונפשות לכנה תחיינה</verse>
+<verse osisID="Ezek.13.19"><milestone type="line" n="12"/><seg type="x-duvidosa">ותחללנה</seg> אתי אל עמי <milestone type="line" n="13"/>בשעלי שערים ובפתותי <milestone type="line" n="14"/>לחם להמית נפשות אשר <milestone type="line" n="15"/>לא תמותנה ולחיות נפשות <milestone type="line" n="16"/>אשר לא תחיינה בכזבכם <milestone type="line" n="17"/>לעמי שמעי כזב</verse>
+<verse osisID="Ezek.13.20"><milestone type="line" n="18"/>לכן כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="19"/>הנני אל כסתותיכנה אשר <milestone type="line" n="20"/>אתנה מצדדות שם את <milestone type="line" n="21"/>הנפשות לפרחות וקרעתי <milestone type="line" n="22"/>אתם מעל זרועתיכם <milestone type="line" n="23"/>ושלחתי את הנפשות <milestone type="line" n="24"/>אשר אתם <seg type="x-duvidosa">מצדדות</seg> את <milestone type="line" n="25"/>נפשים לפרחת</verse>
+<verse osisID="Ezek.13.21"><seg type="x-duvidosa">וקרעתי</seg> <milestone type="line" n="26"/>את מספחתיכם <seg type="x-duvidosa">והצלתי</seg> <milestone type="line" n="27"/>את עמי מידכן <seg type="x-duvidosa">ולא</seg> יהיו עוד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

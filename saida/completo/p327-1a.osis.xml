@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p327-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.3">
+<verse osisID="Ezek.3.21"><milestone type="line" n="1"/>הִזְהַרְתּ֣וֹ צַדִּ֗יק לְבִלְתִּ֥י חֲטֹ֛א <milestone type="line" n="2"/>צַדִּ֖יק וְה֣וּא לֹא־חָטָ֑א חָי֤וֹ <milestone type="line" n="3"/><seg type="x-duvidosa">יִֽחְיֶה֙</seg> כִּ֣י נִזְהָ֔ר וְאַתָּ֖ה אֶֽת־<milestone type="line" n="4"/>נַפְשְׁךָ֥ הִצַּֽלְתָּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

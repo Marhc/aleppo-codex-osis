@@ -1,0 +1,40 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c1eac51642,conferir,,1,[אֲ]בוֹתֵיהֶ֖ם,אֲ,אֲ,אֲ,,certeza
+566bf2cbff,variante?,acentos,1,אֲ[ב]וֹתֵיהֶ֖ם,ב,ב,בֽ,,certeza
+618ec44075,leitura,vogais,2,[נִ֤]דוּ,נִ֤,נֵ֤,נֻ֚,,certeza
+a487f07242,leitura,vogais,3,[יְ]צֵ֑אוּ,יְ,יִ,י,,certeza
+da3b877ea5,leitura,acentos,4,[וִ֥]הְי֔וּ,וִ֥,וִ,וִ,,certeza
+4695575702,conferir,,4,וִ֥[הְ]י֔וּ,הְ,הְ,הְ,,certeza
+d4ffc807e5,variante?,acentos,4,וִ֥הְ[י֔]וּ,י֔,י֔,י֕,,certeza
+60a1c9f772,leitura,acentos,4,וִ֥הְי֔[וּ],וּ,וּ֘,וּ,,certeza
+908b123e91,leitura,acentos,5,מֵעִי[ר֩],ר֩,ר֕,ר֩,,certeza
+285c252ad4,conferir,,5,וּמַ[עֲ]לֶ֨ה,עֲ,עֲ,עֲ,,certeza
+c7bd1569a8,leitura,acentos,8,תִּלָּ[כֵ֑]ד,כֵ֑,כֵ,כֵ֑,,certeza
+172c8a54e8,variante?,vogais,11,שֹׁ[לֲ]לֶ֥יהָ,לֲ,לֲ,לְ,,certeza
+ee77262320,variante?,consoantes,12,תִשְׂמְח[וּ֨],וּ֨,וּ֨,י,,certeza
+6581487093,variante?,acentos,12,[תַ]עַלְזוּ,תַ,תַ,תַֽ,,certeza
+caaee684fe,variante?,vogais,12,תַ[עַ]לְזוּ,עַ,עַ,עֲ,,certeza
+958a8b4931,variante?,acentos,12,תַעַלְ[ז]וּ,ז,ז,ז֔,,certeza
+6fc55af080,variante?,consoantes,12,תַעַלְז[וּ],וּ,וּ,י,,certeza
+739090f218,conferir,,13,נַ[חֲ]לָתִ֑י,חֲ,חֲ,חֲ,,certeza
+ec980b14fb,leitura,consoantes,13,[כִּ֤]י,כִּ֤,בִּ֤,כִּ֤,,certeza
+23a76d3ca3,leitura,consoantes,13,תָפ֨וּשׁ[י֨],י֨,וּ֨,י,,certeza
+abc8dba26c,conferir,,14,וְתִצְ[הֲ]ל֖וּ,הֲ,הֲ,הֲ,,certeza
+33ea102876,variante?,consoantes,14,וְתִצְהֲל֖[וּ],וּ,וּ,י,,certeza
+d0c97cc04e,variante?,vogais,15,כָּ[אַ]בִּרִ֥ים,אַ,אַ,אֲ,,certeza
+8c66b3b40c,variante?,acentos,16,[י]וֹלַדְתְּכֶ֑ם,י,י,יֽ,,certeza
+a46bd13c31,conferir,,17,אַ[חֲ]רִ֣ית,חֲ,חֲ,חֲ,,certeza
+a62713f0e0,conferir,,18,וַ[עֲ]רָבָ֥ה,עֲ,עֲ,עֲ,,certeza
+fe09a5aeca,leitura,acentos,18,מִ[קֶּ֤]צֶף,קֶּ֤,קֶּ֗,קֶּ֤,,certeza
+ba3dabf590,conferir,,24,תַּ[חְ]מְל֖וּ,חְ,חְ,חְ,,certeza
+f5d4298ffa,variante?,acentos,25,[לַ]יהוָ֖ה,לַ,לַ,לַֽ,,certeza
+17c69662f3,leitura,acentos,27,[נָ֥]פְלוּ֨,נָ֥,נָ,נָֽ,,certeza
+f61189fa79,leitura,vogais,27,אָשְׁ[ו]יֹתֶ֔יהָ,ו,וֹ,וֹ,,certeza
+9c6809e139,variante?,vogais,27,אָשְׁו[יֹ]תֶ֔יהָ,יֹ,יֹ,י,,certeza
+77fc4f84db,variante?,acentos,28,[ח]וֹמוֹתֶ֑יהָ,ח,ח,חֽ,,certeza
+ddc10e7ccc,qere esperado,qere,3,יְצֵ֑אוּ,sem nota,sem nota,צאו,,revisar
+dcb5fd79af,qere esperado,qere,12,תִשְׂמְחוּ֨,sem nota,sem nota,תשמחו,,revisar
+f4cf802d90,qere esperado,qere,12,תַעַלְזוּ,sem nota,sem nota,תעלזו,,revisar
+3fdc02f5a7,qere esperado,qere,13,תָפ֨וּשׁי֨,sem nota,sem nota,תפושו,,revisar
+7b84ec62e8,qere esperado,qere,14,וְתִצְהֲל֖וּ,sem nota,sem nota,ותצהלו,,revisar
+9fcd82cce9,qere esperado,qere,27,אָשְׁויֹתֶ֔יהָ,sem nota,sem nota,אשיותיה,,revisar

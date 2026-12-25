@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p323-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.52">
+<verse osisID="Jer.52.6"><milestone type="line" n="1"/>ויחזק הרעב בעיר ולא היה <milestone type="line" n="2"/>לחם לעם הארץ</verse>
+<verse osisID="Jer.52.7">ותבקע <milestone type="line" n="3"/>העיר וכל אנשי המלחמה <milestone type="line" n="4"/>יברחו ויצאו מהעיר לילה <milestone type="line" n="5"/>דרך שער בין החמתים <milestone type="line" n="6"/>אשר על גן המלך וכשדים <milestone type="line" n="7"/>על העיר סביב וילכו דרך <milestone type="line" n="8"/>הערבה</verse>
+<verse osisID="Jer.52.8">וירדפו חיל כשדים <milestone type="line" n="9"/>אחרי המלך וישיגו את <milestone type="line" n="10"/>צדקיהו <seg type="x-duvidosa">בערבת</seg> ירחו <seg type="x-duvidosa">וכל</seg> <milestone type="line" n="11"/>חילו נפצו מעליו</verse>
+<verse osisID="Jer.52.9">ויתפשו <milestone type="line" n="12"/>את המלך ויעלו אתו אל <milestone type="line" n="13"/>מלך בבל רבלתה בארץ <milestone type="line" n="14"/>חמת וידבר אתו משפטים</verse>
+<verse osisID="Jer.52.10"><milestone type="line" n="15"/>וישחט מלך בבל את בני <milestone type="line" n="16"/>צדקיהו לעיניו וגם את <milestone type="line" n="17"/>כל שרי יהודה שחט <milestone type="line" n="18"/>ברבלתה</verse>
+<verse osisID="Jer.52.11">ואת עיני צדקיהו <milestone type="line" n="19"/>עור ויאסרהו בנחשתים <milestone type="line" n="20"/>ויבאהו מלך בבל בבלה <milestone type="line" n="21"/>ויתנהו <seg type="x-ketiv">בבית</seg><note type="variant" subType="x-incerta"><catchWord>בבית</catchWord><rdg type="x-qere-sem-nota"/></note> הפקדת עד <milestone type="line" n="22"/>יום מותו</verse>
+<verse osisID="Jer.52.12">ובחדש החמישי <milestone type="line" n="23"/>בעשור לחדש היא שנת <milestone type="line" n="24"/>תשע עשרה שנה למלך <milestone type="line" n="25"/>נבוכדראצר <seg type="x-duvidosa">מלך</seg> בבל בא <milestone type="line" n="26"/>נבוזראדן רב טבחים <milestone type="line" n="27"/>עמד לפני <seg type="x-duvidosa">מלך</seg> בבל <milestone type="line" n="28"/>בירושלם</verse>
+<verse osisID="Jer.52.13">וישרף את בית</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

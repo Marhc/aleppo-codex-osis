@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p324-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.52">
+<verse osisID="Jer.52.31"><milestone type="line" n="1"/>נָשָׂא אֱוִיל מְרֹדַךְ מֶלֶךְ בָּבֶל <milestone type="line" n="2"/>בִּשְׁנַת מַלְכֻתוֹ אֶת רֹאשׁ <milestone type="line" n="3"/>יְהוֹיָכִין מֶלֶךְ יְהוּדָה וַיֹּצֵא <milestone type="line" n="4"/><seg type="x-duvidosa">אֹוֹתוֹ</seg> מִבֵּית <seg type="x-ketiv"><seg type="x-duvidosa">הַכְּליא</seg></seg><note type="variant" subType="x-incerta"><catchWord>הכליא</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.52.32">וַיְדַבֵּר <milestone type="line" n="5"/>אִתּוֹ טֹבוֹת וַיִּתֵּן אֶת כִּסְאוֹ <milestone type="line" n="6"/>מִמַּעַל לְכִסֵּא <seg type="x-ketiv">מְּלָכִים</seg><note type="variant" subType="x-incerta"><catchWord>מלכים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="7"/>אֲשֶׁר אִתּוֹ בְּבָבֶל</verse>
+<verse osisID="Jer.52.33">וְשִׁנָּה <milestone type="line" n="8"/>אֵת בִּגְדֵי כִלְאוֹ וְאָכַל לֶחֶם <milestone type="line" n="9"/>לְפָנָיו תָּמִיד כָּל יְמֵי חַיָּו</verse>
+<verse osisID="Jer.52.34"><milestone type="line" n="10"/>וַאֲרֻחָתוֹ אֲרֻחַת תָּמִיד נִתְּנָה <milestone type="line" n="11"/>לּוֹ מֵאֵת מֶלֶךְ בָּבֶל דְּבַר יוֹם <milestone type="line" n="12"/>בְּיוֹמוֹ עַד יוֹם מוֹתוֹ כֹּל יְמֵי חַיָּיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

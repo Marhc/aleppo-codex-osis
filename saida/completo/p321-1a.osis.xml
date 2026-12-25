@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p321-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.51">
+<verse osisID="Jer.51.25"><milestone type="line" n="1"/>אֵלֶ֜יךָ הַ֤ר הַמַּשְׁחִית֙ נְאֻם־יְהוָ֔ה <milestone type="line" n="2"/>הַמַּשְׁחִ֖ית אֶת־כָּל־הָאָ֑רֶץ <milestone type="line" n="3"/>וְנָטִ֨יתִי אֶת־יָדִ֜י עָלֶ֗יךָ וְגִלְגַּלְתִּ֨יךָ֙ <milestone type="line" n="4"/>מִן־הַסְּלָעִ֔ים וּנְתַתִּ֖יךָ לְהַ֥ר <milestone type="line" n="5"/>שְׂרֵפָֽה</verse>
+<verse osisID="Jer.51.26">וְלֹֽא־יִקְח֤וּ מִמְּךָ֙ אֶ֣בֶן <milestone type="line" n="6"/>לְפִנָּ֔ה וְאֶ֖בֶן לְמוֹסָד֑וֹת כִּֽי־<milestone type="line" n="7"/>שִׁמְמ֥וֹת עוֹלָ֛ם תִּהְיֶ֖ה נְאֻם־<milestone type="line" n="8"/>יְהוָֽה</verse>
+<verse osisID="Jer.51.27">שְׂאוּ־נֵ֣ס בָּאָ֗רֶץ תִּקְע֨וּ <milestone type="line" n="9"/>שׁוֹפָ֤ר בַּגּוֹיִם֙ קַדְּשׁ֤וּ עָלֶ֨יהָ֙ <milestone type="line" n="10"/>גּוֹיִ֔ם הַשְׁמִ֧יעוּ עָלֶ֛יהָ מַמְלְכ֥וֹת <milestone type="line" n="11"/>אֲרָרַ֖ט מִנִּ֣י וְאַשְׁכְּנָ֑ז פִּקְד֤וּ <milestone type="line" n="12"/>עָלֶ֨יהָ֙ טִפְסָ֔ר הַעֲלוּ־ס֖וּס <milestone type="line" n="13"/>כְּיֶ֥לֶק סָמָֽר</verse>
+<verse osisID="Jer.51.28">קַדְּשׁ֨וּ עָלֶ֤יהָ <milestone type="line" n="14"/>גוֹיִם֙ אֶת־מַלְכֵ֣י מָדַ֔י אֶת־<milestone type="line" n="15"/>פַּחוֹתֶ֖יהָ וְאֶת־כָּל־סְגָנֶ֑יהָ <milestone type="line" n="16"/>וְאֵ֖ת כָּל־אֶ֥רֶץ מֶמְשַׁלְתּֽוֹ</verse>
+<verse osisID="Jer.51.29"><milestone type="line" n="17"/>וַתִּרְעַ֥שׁ הָאָ֖רֶץ וַתָּחֹ֑ל כִּ֣י <milestone type="line" n="18"/>קָ֤מָה עַל־בָּבֶל֙ מַחְשְׁב֣וֹת <milestone type="line" n="19"/>יְהוָ֔ה לָשׂ֞וּם אֶת־אֶ֧רֶץ <milestone type="line" n="20"/>בָּבֶ֛ל לְשַׁמָּ֖ה מֵאֵ֥ין יוֹשֵֽׁב</verse>
+<verse osisID="Jer.51.30"><milestone type="line" n="21"/>חָדְלוּ֩ גִבּוֹרֵ֨י בָבֶ֜ל לְהִלָּחֵ֗ם <milestone type="line" n="22"/>יָֽשְׁבוּ֙ בַּמְּצָד֔וֹת נָשְׁתָ֥ה <milestone type="line" n="23"/>גְבוּרָתָ֖ם הָי֣וּ לְנָשִׁ֑ים הִצִּ֥יתוּ <milestone type="line" n="24"/><seg type="x-duvidosa">מִשְׁכְּנֹתֶ֖יהָ</seg> נִשְׁבְּר֥וּ בְרִיחֶֽיהָ</verse>
+<verse osisID="Jer.51.31"><milestone type="line" n="25"/>רָ֤ץ לִקְרַאת־רָץ֙ יָר֔וּץ <milestone type="line" n="26"/>וּמַגִּ֖יד לִקְרַ֣את מַגִּ֑יד לְהַגִּיד֙ <milestone type="line" n="27"/>לְמֶ֣לֶךְ בָּבֶ֔ל כִּֽי־נִלְכְּדָ֥ה עִיר֖וֹ <milestone type="line" n="28"/>מִקָּצֶֽה</verse>
+<verse osisID="Jer.51.32">וְהַמַּעְבָּר֣וֹת נִתְפָּ֔שׂוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

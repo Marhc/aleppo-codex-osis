@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p335-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.12">
+<verse osisID="Ezek.12.17"><milestone type="line" n="17"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.12.18"><milestone type="line" n="18"/>בֶּן אָדָם לַחְמְךָ בְּרַעַשׁ תֹּאכֵל <milestone type="line" n="19"/>וּמֵימֶיךָ בְּרָגְזָה וּבִדְאָגָה <milestone type="line" n="20"/>תִּשְׁתֶּה</verse>
+<verse osisID="Ezek.12.19">וְאָמַרְתָּ אֶל עַם <milestone type="line" n="21"/>הָאָרֶץ כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה <milestone type="line" n="22"/>לְיוֹשְׁבֵי <seg type="x-duvidosa">יְרוּשָׁלִַם</seg> אֶל <milestone type="line" n="23"/>אַדְמַת יִשְׂרָאֵל לַחְמָם <milestone type="line" n="24"/>בִּדְאָגָה יֹאכֵלוּ וּמֵימֵיהֶם <milestone type="line" n="25"/>בְּשִׁמָּמוֹן יִשְׁתּוּ לְמַעַן תֵּשַׁם <milestone type="line" n="26"/>אַרְצָהּ מִמְּלֹאָהּ מֵחֲמַס <seg type="x-duvidosa">כָּל</seg> <milestone type="line" n="27"/>הַיֹּשְׁבִים בָּהּ</verse>
+<verse osisID="Ezek.12.20">וְהֶעָרִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

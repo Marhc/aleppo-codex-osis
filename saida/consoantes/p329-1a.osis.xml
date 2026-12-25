@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p329-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.5">
+<verse osisID="Ezek.5.16"><milestone type="line" n="1"/>ורעב אסף עליכם ושברתי <milestone type="line" n="2"/>לכם מטה לחם</verse>
+<verse osisID="Ezek.5.17">ושלחתי <milestone type="line" n="3"/>עליכם רעב וחיה רעה <milestone type="line" n="4"/><seg type="x-duvidosa">ושכלך</seg> ודבר ודם יעבר <milestone type="line" n="5"/>בך וחרב אביא עליך אני <milestone type="line" n="6"/>יהוה דברתי</verse>
+</chapter>
+<chapter osisID="Ezek.6">
+<verse osisID="Ezek.6.1"><milestone type="line" n="7"/>ויהי דבר יהוה אלי לאמר</verse>
+<verse osisID="Ezek.6.2"><milestone type="line" n="8"/>בן אדם שים פניך אל הרי <milestone type="line" n="9"/>ישראל והנבא אליהם</verse>
+<verse osisID="Ezek.6.3"><milestone type="line" n="10"/>ואמרת הרי ישראל שמעו <milestone type="line" n="11"/>דבר <seg type="x-duvidosa">אדני</seg> יהוה כה אמר <milestone type="line" n="12"/><seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> להרים ולגבעות <milestone type="line" n="13"/>לאפיקים <seg type="x-ketiv"><seg type="x-duvidosa">ולגאיאות</seg></seg><note type="variant" subType="x-incerta"><catchWord>ולגאיאות</catchWord><rdg type="x-qere-sem-nota"/></note> הנני <milestone type="line" n="14"/>אני מביא עליכם חרב <milestone type="line" n="15"/>ואבדתי במותיכם</verse>
+<verse osisID="Ezek.6.4">ונשמו <milestone type="line" n="16"/>מזבחותיכם ונשברו חמניכם <milestone type="line" n="17"/>והפלתי חלליכם לפני <milestone type="line" n="18"/>גלוליכם</verse>
+<verse osisID="Ezek.6.5">ונתתי את פגרי <milestone type="line" n="19"/>בני ישראל לפני גלוליהם <milestone type="line" n="20"/>וזריתי את עצמותיכם <milestone type="line" n="21"/>סביבות מזבחותיכם</verse>
+<verse osisID="Ezek.6.6">בכל <milestone type="line" n="22"/>מושבותיכם הערים תחרבנה <milestone type="line" n="23"/>והבמות תישמנה למען <milestone type="line" n="24"/>יחרבו ויאשמו מזבחותיכם <milestone type="line" n="25"/>ונשברו ונשבתו גלוליכם <milestone type="line" n="26"/>ונגדעו חמניכם ונמחו <milestone type="line" n="27"/>מעשיכם</verse>
+<verse osisID="Ezek.6.7">ונפל חלל <seg type="x-duvidosa">בתוככם</seg> <milestone type="line" n="28"/>וידעתם כי אני יהוה</verse>
+<verse osisID="Ezek.6.8">והותרתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p332-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.9">
+<verse osisID="Ezek.9.4"><milestone type="line" n="1"/>על כל התועבות הנעשות <milestone type="line" n="2"/>בתוכה</verse>
+<verse osisID="Ezek.9.5">ולאלה אמר באזני <milestone type="line" n="3"/>עברו בעיר אחריו והכו <milestone type="line" n="4"/><seg type="x-ketiv"><seg type="x-duvidosa">על</seg></seg><note type="variant" subType="x-incerta"><catchWord>על</catchWord><rdg type="x-qere-sem-nota"/></note> תחס <seg type="x-ketiv">עיניכם</seg><note type="variant" subType="x-incerta"><catchWord>עיניכם</catchWord><rdg type="x-qere-sem-nota"/></note> ואל תחמלו</verse>
+<verse osisID="Ezek.9.6"><milestone type="line" n="5"/>זקן בחור ובתולה וטף <milestone type="line" n="6"/>ונשים תהרגו למשחית <milestone type="line" n="7"/>ועל כל איש אשר עליו <milestone type="line" n="8"/>התו אל תגשו וממקדשי <milestone type="line" n="9"/>תחלו ויחלו באנשים <milestone type="line" n="10"/>הזקנים אשר לפני הבית</verse>
+<verse osisID="Ezek.9.7"><milestone type="line" n="11"/>ויאמר אליהם טמאו את <milestone type="line" n="12"/>הבית ומלאו את החצרות <milestone type="line" n="13"/>חללים צאו ויצאו והכו <milestone type="line" n="14"/>בעיר</verse>
+<verse osisID="Ezek.9.8">ויהי כהכותם ונאשאר <milestone type="line" n="15"/>אני ואפלה על פני ואזעק <milestone type="line" n="16"/>ואמר אהה <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="17"/><seg type="x-duvidosa">המשחית</seg> אתה את כל <milestone type="line" n="18"/>שארית ישראל בשפכך <milestone type="line" n="19"/>את חמתך על ירושלם</verse>
+<verse osisID="Ezek.9.9"><milestone type="line" n="20"/>ויאמר אלי עון בית ישראל <milestone type="line" n="21"/>ויהודה גדול במאד מאד <milestone type="line" n="22"/>ותמלא הארץ דמים <milestone type="line" n="23"/>והעיר מלאה מטה כי <milestone type="line" n="24"/>אמרו עזב יהוה את <milestone type="line" n="25"/>הארץ ואין יהוה ראה</verse>
+<verse osisID="Ezek.9.10"><milestone type="line" n="26"/>וגם אני לא תחוס עיני <milestone type="line" n="27"/>ולא אחמל דרכם בראשם <milestone type="line" n="28"/>נתתי</verse>
+<verse osisID="Ezek.9.11">והנה האיש <seg type="x-duvidosa">לבש</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

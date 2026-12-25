@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p325-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.2">
+<verse osisID="Ezek.2.6"><milestone type="line" n="17"/>ואתה בן <seg type="x-duvidosa">אדם</seg> אל תירא <milestone type="line" n="18"/>מהם ומדבריהם אל תירא <milestone type="line" n="19"/>כי סרבים וסלונים אותך <milestone type="line" n="20"/>ואל עקרבים אתה יושב <milestone type="line" n="21"/>מדבריהם אל תירא <milestone type="line" n="22"/>ומפניהם אל תחת כי בית <milestone type="line" n="23"/>מרי המה</verse>
+<verse osisID="Ezek.2.7"><seg type="x-duvidosa">ודברת</seg> את דברי <milestone type="line" n="24"/>אליהם אם ישמעו ואם <milestone type="line" n="25"/>יחדלו כי מרי המה</verse>
+<verse osisID="Ezek.2.8"><milestone type="line" n="26"/>ואתה בן אדם שמע את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

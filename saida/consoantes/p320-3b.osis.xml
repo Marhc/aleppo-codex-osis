@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p320-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.51">
+<verse osisID="Jer.51.20"><milestone type="line" n="15"/>מפץ אתה לי כלי מלחמה <milestone type="line" n="16"/>ונפצתי בך גוים והשחתי <milestone type="line" n="17"/>בך ממלכות</verse>
+<verse osisID="Jer.51.21">ונפצתי בך סוס <milestone type="line" n="18"/>ורכבו ונפצתי בך רכב ורכבו</verse>
+<verse osisID="Jer.51.22"><milestone type="line" n="19"/>ונפצתי בך איש ואשה <milestone type="line" n="20"/>ונפצתי בך זקן ונער ונפצתי <milestone type="line" n="21"/>בך בחור ובתולה</verse>
+<verse osisID="Jer.51.23">ונפצתי בך <milestone type="line" n="22"/>רעה ועדרו ונפצתי בך אכר <milestone type="line" n="23"/>וצמדו ונפצתי בך פחות <milestone type="line" n="24"/>וסגנים</verse>
+<verse osisID="Jer.51.24">ושלמתי לבבל ולכל <milestone type="line" n="25"/>יושבי כשדים את כל רעתם <milestone type="line" n="26"/>אשר עשו בציון לעיניכם <milestone type="line" n="27"/>נאם יהוה</verse>
+<verse osisID="Jer.51.25">הנני</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

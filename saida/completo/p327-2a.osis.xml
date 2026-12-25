@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p327-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.4">
+<verse osisID="Ezek.4.1"><milestone type="line" n="1"/>עָלֶ֛יהָ עִ֖יר אֶת־יְרוּשָׁלִָֽם</verse>
+<verse osisID="Ezek.4.2"><milestone type="line" n="2"/>וְנָתַתָּ֨ה עָלֶ֜יהָ מָצ֗וֹר וּבָנִ֤יתָ <milestone type="line" n="3"/>עָלֶ֨יהָ֙ דָּיֵ֔ק וְשָׁפַכְתָּ֥ עָלֶ֖יהָ <milestone type="line" n="4"/><seg type="x-duvidosa">סֹלְלָ֑ה</seg> וְנָתַתָּ֨ה עָלֶ֧יהָ מַחֲנ֛וֹת <milestone type="line" n="5"/>וְשִׂים־עָלֶ֥יהָ כָּרִ֖ים סָבִֽיב</verse>
+<verse osisID="Ezek.4.3"><milestone type="line" n="6"/>וְאַתָּ֤ה קַח־לְךָ֙ מַחֲבַ֣ת בַּרְזֶ֔ל <milestone type="line" n="7"/>וְנָתַתָּ֤ה אוֹתָהּ֙ קִ֣יר בַּרְזֶ֔ל <milestone type="line" n="8"/>בֵּינְךָ֖ וּבֵ֣ין הָעִ֑יר וַהֲכִינֹתָה֩ <milestone type="line" n="9"/>אֶת־פָּנֶ֨יךָ אֵלֶ֜יהָ וְהָיְתָ֤ה <milestone type="line" n="10"/>בַמָּצוֹר֙ וְצַרְתָּ֣ עָלֶ֔יהָ א֥וֹת <milestone type="line" n="11"/>הִ֖יא לְבֵ֥ית יִשְׂרָאֵֽל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

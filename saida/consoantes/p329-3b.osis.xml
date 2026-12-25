@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p329-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.7">
+<verse osisID="Ezek.7.1"><milestone type="line" n="7"/>ויהי דבר יהוה אלי לאמר</verse>
+<verse osisID="Ezek.7.2"><milestone type="line" n="8"/>ואתה בן אדם <seg type="x-duvidosa">כה</seg> אמר <milestone type="line" n="9"/><seg type="x-duvidosa">אדני</seg> יהוה לאדמת ישראל <milestone type="line" n="10"/>קץ בא הקץ על <seg type="x-ketiv">ארבעת</seg><note type="variant" subType="x-incerta"><catchWord>ארבעת</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/>כנפות הארץ</verse>
+<verse osisID="Ezek.7.3">עתה הקץ <milestone type="line" n="12"/>עליך ושלחתי אפי בך <milestone type="line" n="13"/>ושפטתיך כדרכיך ונתתי <milestone type="line" n="14"/>עליך את כל <seg type="x-duvidosa">תועבתיך</seg></verse>
+<verse osisID="Ezek.7.4"><milestone type="line" n="15"/>ולא תחוס עיני עליך ולא <milestone type="line" n="16"/>אחמול כי דרכיך עליך <milestone type="line" n="17"/>אתן ותועבותיך בתוכך <milestone type="line" n="18"/>תהיין וידעתם כי אני יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

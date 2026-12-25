@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p323-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.52">
+<verse osisID="Jer.52.19"><milestone type="line" n="1"/>אשר זהב זהב ואשר כסף <milestone type="line" n="2"/>כסף לקח רב טבחים</verse>
+<verse osisID="Jer.52.20"><milestone type="line" n="3"/>העמודים <seg type="x-duvidosa">שנים</seg> הים אחד <milestone type="line" n="4"/>והבקר שנים עשר נחשת <milestone type="line" n="5"/>אשר תחת המכנות אשר <milestone type="line" n="6"/>עשה המלך שלמה לבית <milestone type="line" n="7"/>יהוה לא היה משקל <milestone type="line" n="8"/>לנחשתם כל הכלים האלה</verse>
+<verse osisID="Jer.52.21"><milestone type="line" n="9"/>והעמודים שמנה עשרה <milestone type="line" n="10"/>אמה <seg type="x-ketiv"><seg type="x-duvidosa">קומה</seg></seg><note type="variant" subType="x-incerta"><catchWord>קומה</catchWord><rdg type="x-qere-sem-nota"/></note> העמד האחד <milestone type="line" n="11"/>וחוט שתים עשרה אמה <milestone type="line" n="12"/>יסבנו ועביו ארבע <milestone type="line" n="13"/><seg type="x-duvidosa">אצבעות</seg> נבוב</verse>
+<verse osisID="Jer.52.22">וכתרת <milestone type="line" n="14"/>עליו <seg type="x-duvidosa">נחשת</seg> וקומת הכתרת <milestone type="line" n="15"/>האחת חמש אמות ושבכה <milestone type="line" n="16"/>ורמונים על הכותרת סביב <milestone type="line" n="17"/>הכל נחשת וכאלה לעמוד <milestone type="line" n="18"/>השני ורמונים</verse>
+<verse osisID="Jer.52.23">ויהיו <milestone type="line" n="19"/>הרמנים תשעים וששה <milestone type="line" n="20"/>רוחה כל הרמונים מאה <milestone type="line" n="21"/>על השבכה סביב</verse>
+<verse osisID="Jer.52.24"><milestone type="line" n="22"/>ויקח רב טבחים את <milestone type="line" n="23"/>שריה כהן הראש ואת <milestone type="line" n="24"/>צפניה כהן המשנה ואת <milestone type="line" n="25"/>שלשת שמרי הסף</verse>
+<verse osisID="Jer.52.25">ומן <milestone type="line" n="26"/>העיר לקח סריס אחד <milestone type="line" n="27"/><seg type="x-duvidosa">אשר</seg> היה <seg type="x-duvidosa">פקיד</seg> על אנשי <milestone type="line" n="28"/>המלחמה ושבעה אנשים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

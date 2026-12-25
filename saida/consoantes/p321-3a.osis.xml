@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p321-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.51">
+<verse osisID="Jer.51.41"><milestone type="line" n="1"/>נלכדה ששך ותתפש <milestone type="line" n="2"/>תהלת כל הארץ איך <milestone type="line" n="3"/>היתה לשמה בבל בגוים</verse>
+<verse osisID="Jer.51.42"><milestone type="line" n="4"/>עלה על בבל הים בהמון <milestone type="line" n="5"/>גליו נכסתה</verse>
+<verse osisID="Jer.51.43">היו עריה <milestone type="line" n="6"/>לשמה ארץ ציה וערבה <milestone type="line" n="7"/>ארץ לא ישב בהן כל <milestone type="line" n="8"/>איש ולא יעבר בהן בן <milestone type="line" n="9"/>אדם</verse>
+<verse osisID="Jer.51.44">ופקדתי על בל <milestone type="line" n="10"/>בבבל והצאתי את בלעו <milestone type="line" n="11"/>מפיו ולא ינהרו אליו <milestone type="line" n="12"/>עוד גוים גם חומת בבל <milestone type="line" n="13"/>נפלה</verse>
+<verse osisID="Jer.51.45">צאו מתוכה עמי <milestone type="line" n="14"/>ומלטו איש את נפשו <milestone type="line" n="15"/>מחרון אף יהוה</verse>
+<verse osisID="Jer.51.46">ופן ירך <milestone type="line" n="16"/>לבבכם ותיראו בשמועה <milestone type="line" n="17"/>הנשמעת בארץ ובא <milestone type="line" n="18"/>בשנה <seg type="x-duvidosa">השמועה</seg> ואחריו <milestone type="line" n="19"/>בשנה השמועה וחמס <milestone type="line" n="20"/>בארץ ומשל על משל</verse>
+<verse osisID="Jer.51.47"><milestone type="line" n="21"/>לכן הנה ימים באים <milestone type="line" n="22"/><seg type="x-duvidosa">ופקדתי</seg> על פסילי בבל <milestone type="line" n="23"/>וכל ארצה תבוש וכל <milestone type="line" n="24"/>חלליה יפלו בתוכה</verse>
+<verse osisID="Jer.51.48">ורננו <milestone type="line" n="25"/>על בבל שמים וארץ <milestone type="line" n="26"/>וכל אשר בהם כי מצפון <milestone type="line" n="27"/>יבוא לה השודדים נאם <milestone type="line" n="28"/>יהוה</verse>
+<verse osisID="Jer.51.49">גם בבל לנפל חללי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

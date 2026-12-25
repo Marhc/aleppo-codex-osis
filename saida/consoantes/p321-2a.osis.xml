@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p321-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.51">
+<verse osisID="Jer.51.32"><milestone type="line" n="1"/>ואת האגמים שרפו באש <milestone type="line" n="2"/>ואנשי המלחמה נבהלו</verse>
+<verse osisID="Jer.51.33"><milestone type="line" n="3"/>כי <seg type="x-duvidosa">כה</seg> אמר יהוה <milestone type="line" n="4"/>צבאות אלהי ישראל <milestone type="line" n="5"/>בת בבל כגרן עת הדריכה <milestone type="line" n="6"/>עוד מעט ובאה עת <milestone type="line" n="7"/>הקציר לה</verse>
+<verse osisID="Jer.51.34"><seg type="x-ketiv">אכלנו</seg><note type="variant" subType="x-incerta"><catchWord>אכלנו</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">הממנו</seg><note type="variant" subType="x-incerta"><catchWord>הממנו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/>נבוכדראצר מלך בבל <milestone type="line" n="9"/><seg type="x-ketiv"><seg type="x-duvidosa">הציגנו</seg></seg><note type="variant" subType="x-incerta"><catchWord>הציגנו</catchWord><rdg type="x-qere-sem-nota"/></note> כלי ריק <seg type="x-ketiv"><seg type="x-duvidosa">בלענו</seg></seg><note type="variant" subType="x-incerta"><catchWord>בלענו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="10"/>כתנין מלא כרשו מעדני <milestone type="line" n="11"/><seg type="x-ketiv">הדיחנו</seg><note type="variant" subType="x-incerta"><catchWord>הדיחנו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.51.35">חמסי ושארי על <milestone type="line" n="12"/>בבל תאמר ישבת ציון <milestone type="line" n="13"/>ודמי אל ישבי כשדים <milestone type="line" n="14"/>תאמר ירושלם</verse>
+<verse osisID="Jer.51.36"><milestone type="line" n="15"/>לכן כה אמר יהוה <milestone type="line" n="16"/>הנני רב את <seg type="x-duvidosa">ריבך</seg> ונקמתי <milestone type="line" n="17"/>את נקמתך <seg type="x-duvidosa">והחרבתי</seg> <milestone type="line" n="18"/>את ימה <seg type="x-duvidosa">והבשתי</seg> את <milestone type="line" n="19"/>מקורה</verse>
+<verse osisID="Jer.51.37">והיתה בבל <milestone type="line" n="20"/>לגלים מעון תנים שמה <milestone type="line" n="21"/>ושרקה מאין יושב</verse>
+<verse osisID="Jer.51.38">יחדו <milestone type="line" n="22"/>ככפרים ישאגו נערו כגורי <milestone type="line" n="23"/>אריות</verse>
+<verse osisID="Jer.51.39">בחמם אשית את <milestone type="line" n="24"/>משתיהם והשכרתים <milestone type="line" n="25"/>למען יעלזו וישנו שנת <milestone type="line" n="26"/>עולם ולא יקיצו נאם יהוה</verse>
+<verse osisID="Jer.51.40"><milestone type="line" n="27"/>אורידם ככרים לטבוח <milestone type="line" n="28"/>כאילים עם עתודים</verse>
+<verse osisID="Jer.51.41">איך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

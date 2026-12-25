@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p333-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.10">
+<verse osisID="Ezek.10.14"><milestone type="line" n="1"/>פָנִ֖ים לְאֶחָ֑ד פְּנֵ֨י הָאֶחָ֜ד פְּנֵ֣י <milestone type="line" n="2"/>הַכְּר֗וּב וּפְנֵ֤י הַשֵּׁנִי֙ פְּנֵ֣י אָדָ֔ם <milestone type="line" n="3"/>וְהַשְּׁלִישִׁי֙ פְּנֵ֣י אַרְיֵ֔ה <milestone type="line" n="4"/>וְהָרְבִיעִ֖י <seg type="x-duvidosa">פְּנֵי־</seg>נָֽשֶׁר</verse>
+<verse osisID="Ezek.10.15">וַיֵּרֹ֖מּוּ <milestone type="line" n="5"/>הַכְּרוּבִ֑ים הִ֣יא הַחַיָּ֔ה אֲשֶׁ֥ר <milestone type="line" n="6"/>רָאִ֖יתִי בִּֽנְהַר־כְּבָֽר</verse>
+<verse osisID="Ezek.10.16">וּבְלֶ֨כֶת֙ <milestone type="line" n="7"/>הַכְּרוּבִ֔ים יֵלְכ֥וּ הָאוֹפַנִּ֖ים <milestone type="line" n="8"/>אֶצְלָ֑ם וּבִשְׂאֵ֨ת הַכְּרוּבִ֜ים <milestone type="line" n="9"/>אֶת־כַּנְפֵיהֶ֗ם לָרוּם֙ מֵעַ֣ל <milestone type="line" n="10"/>הָאָ֔רֶץ <seg type="x-duvidosa">לֹא־</seg>יִסַּ֧בּוּ הָאוֹפַנִּ֛ים <milestone type="line" n="11"/>גַּם־הֵ֖ם מֵאֶצְלָֽם</verse>
+<verse osisID="Ezek.10.17">בְּעָמְדָ֣ם <milestone type="line" n="12"/>יַעֲמֹ֔דוּ וּבְרוֹמָ֖ם יֵר֣וֹמּוּ אוֹתָ֑ם <milestone type="line" n="13"/>כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּהֶֽם</verse>
+<verse osisID="Ezek.10.18">וַיֵּצֵא֙ <milestone type="line" n="14"/>כְּב֣וֹד יְהוָ֔ה מֵעַ֖ל מִפְתַּ֣ן <milestone type="line" n="15"/>הַבָּ֑יִת וַֽיַּעֲמֹ֖ד עַל־הַכְּרוּבִֽים</verse>
+<verse osisID="Ezek.10.19"><milestone type="line" n="16"/>וַיִּשְׂא֣וּ הַכְּרוּבִ֣ים אֶת־<milestone type="line" n="17"/><seg type="x-duvidosa">כַּנְפֵיהֶם</seg> וַיֵּר֨וֹמּוּ מִן־הָאָ֤רֶץ <milestone type="line" n="18"/>לְעֵינַי֙ בְּצֵאתָ֔ם וְהָאוֹפַנִּ֖ים <milestone type="line" n="19"/>לְעֻמָּתָ֑ם וַֽיַּעֲמֹ֗ד פֶּ֣תַח שַׁ֤עַר <milestone type="line" n="20"/>בֵּית־יְהוָה֙ הַקַּדְמוֹנִ֔י וּכְב֧וֹד <milestone type="line" n="21"/>אֱלֹהֵֽי־יִשְׂרָאֵ֛ל עֲלֵיהֶ֖ם <milestone type="line" n="22"/>מִלְמָֽעְלָה</verse>
+<verse osisID="Ezek.10.20">הִ֣יא הַחַיָּ֗ה <milestone type="line" n="23"/>אֲשֶׁ֥ר רָאִ֛יתִי תַּ֥חַת אֱלֹהֵֽי־<milestone type="line" n="24"/>יִשְׂרָאֵ֖ל בִּֽנְהַר־כְּבָ֑ר וָאֵדַ֕ע <milestone type="line" n="25"/>כִּ֥י כְרוּבִ֖ים הֵֽמָּה</verse>
+<verse osisID="Ezek.10.21">אַרְבָּעָ֨ה <milestone type="line" n="26"/>אַרְבָּעָ֤ה פָנִים֙ לְאֶחָ֔ד וְאַרְבַּ֥ע <milestone type="line" n="27"/>כְּנָפַ֖יִם לְאֶחָ֑ד וּדְמוּת֙ יְדֵ֣י <milestone type="line" n="28"/>אָדָ֔ם תַּ֖חַת כַּנְפֵיהֶֽם</verse>
+<verse osisID="Ezek.10.22">וּדְמ֣וּת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

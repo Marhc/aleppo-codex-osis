@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p326-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.3">
+<verse osisID="Ezek.3.6"><milestone type="line" n="1"/>אליהם שלחתיך המה <milestone type="line" n="2"/>ישמעו אליך</verse>
+<verse osisID="Ezek.3.7">ובית ישראל <milestone type="line" n="3"/>לא יאבו לשמע אליך כי <milestone type="line" n="4"/>אינם אבים לשמע אלי <milestone type="line" n="5"/>כי כל בית ישראל חזקי <milestone type="line" n="6"/>מצח וקשי לב המה</verse>
+<verse osisID="Ezek.3.8">הנה <milestone type="line" n="7"/>נתתי את פניך חזקים <milestone type="line" n="8"/>לעמת פניהם ואת מצחך <milestone type="line" n="9"/>חזק לעמת מצחם</verse>
+<verse osisID="Ezek.3.9">כשמיר <milestone type="line" n="10"/>חזק מצר נתתי מצחך לא <milestone type="line" n="11"/>תירא אותם ולא תחת <milestone type="line" n="12"/>מפניהם כי בית מרי המה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

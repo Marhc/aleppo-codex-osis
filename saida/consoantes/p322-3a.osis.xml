@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p322-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.51">
+<verse osisID="Jer.51.63"><milestone type="line" n="1"/>ככלתך לקרא את הספר <milestone type="line" n="2"/>הזה תקשר עליו אבן <milestone type="line" n="3"/>והשלכתו אל תוך פרת</verse>
+<verse osisID="Jer.51.64"><milestone type="line" n="4"/>ואמרת ככה תשקע בבל <milestone type="line" n="5"/>ולא תקום מפני <seg type="x-duvidosa">הרעה</seg> <milestone type="line" n="6"/>אשר אנכי מביא עליה <milestone type="line" n="7"/>ויעפו עד הנה דברי ירמיהו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+729f13a49a,conferir,,2,[עֲ]בוֹתִ֑ים,עֲ,עֲ,עֲ,,certeza
+adc3304de7,leitura,vogais,2,מִ֥[צִּ]דְּךָ֨,צִּ,צִ,צִּ,,certeza
+e4beb90e0a,leitura,acentos,5,חִ[טִּ֡]ין,טִּ֡,טִּ֨,טִּ֡,,certeza
+14d8ad77e6,leitura,vogais,5,[וִ֠]שְׂעֹרִים,וִ֠,וַּ֠,וּ֠,,certeza
+6b7b0fedc4,conferir,,6,וַ[עֲ]דָשִׁ֜ים,עֲ,עֲ,עֲ,,certeza
+1a981732cb,leitura,vogais,6,וְ[כֻ]סְּמִ֗ים,כֻ,כִ,כֻ,,certeza
+88e6751de7,leitura,vogais,6,וְכֻ[סְּ]מִ֗ים,סְּ,סָּ,סְּ,,certeza
+7d5d149112,conferir,,9,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+1a280a3a4f,leitura,acentos,10,מֵ[א֧]וֹת,א֧,א֤,א֧,,certeza
+3cfcd25c9a,leitura,vogais,11,תֹּא[כֲ]לֶ֥נּוּ,כֲ,כְ,כֲ,,certeza
+56620b52de,leitura,consoantes,11,תֹּאכֲלֶ֥נּוּ[],,ע,,,certeza
+3703343a6c,conferir,,12,וּמַ[אֲ]כָ֥לְךָ֨,אֲ,אֲ,אֲ,,certeza
+403e179bfc,leitura,acentos,12,וּמַאֲ[כָ֥]לְךָ֨,כָ֥,כָ֣,כָֽ,,certeza
+94a0a4bfa7,conferir,,12,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+c3a2a3bb54,leitura,vogais,12,תֹּא[כֲ]לֶ֔נּוּ,כֲ,כְ,כֲ,,certeza
+9eb64ab891,variante?,acentos,13,בְּמִשְׁ[ק֔]וֹל,ק֔,ק֔,ק֕,,certeza
+a0275ddbc2,leitura,vogais,14,תֹּא[כֲ]לֶ֥נּוּ,כֲ,כְ,כֲ,,certeza
+c14d339347,variante?,acentos,18,[תֹּ]אכֲלֶ֑נָּה,תֹּ,תֹּ,תֹּֽ,,certeza
+603c91859a,leitura,vogais,18,תֹּא[כֲ]לֶ֑נָּה,כֲ,כְ,כֲ,,certeza
+89a48cee35,leitura,acentos,18,תֹּאכֲ[לֶ֑]נָּה,לֶ֑,לֶ֖,לֶ֑,,certeza
+7c28d3308f,leitura,vogais acentos,18,בְּ[גֻ֥]לֲלֵי֨,גֻ֥,גֵ֖,גֶֽ,,certeza
+b6e2819698,leitura,vogais,18,בְּגֻ֥[לֲ]לֵי֨,לֲ,לְ,לְ,,certeza
+fbc78bcb86,variante?,acentos,19,[הָ]אָדָ֔ם,הָ,הָ,הָֽ,,certeza
+ea5e4c2d03,variante?,acentos,22,בְ[נֵ]י־,נֵ,נֵ,נֵֽ,,certeza
+d3b408c840,conferir,,23,לַ[חְ]מָ֖ם,חְ,חְ,חְ,,certeza
+377c89eb89,leitura,vogais acentos,23,בַּגּוֹ[יֵ֔]ם,יֵ֔,יִ֕,יִ֕,,certeza
+926214a514,conferir,,23,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+cc526ddb15,leitura,vogais,24,[אַ]דִּיחֵ֖ם,אַ,אֲ,אַ,,certeza
+222cac3000,conferir,,24,[אֲ]הָהּ֨,אֲ,אֲ,אֲ,,certeza
+ca84dd4223,leitura,vogais,24,אֲהָ[הּ֨],הּ֨,הִ֨,הּ֙,,certeza
+696b064f8d,conferir,,25,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+9d014e4234,leitura,vogais,25,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,certeza
+cc405a63ac,leitura,vogais,25,יְ[הֹ]וִ֔ה,הֹ,ה,ה,,certeza
+8b5b937a1a,leitura,vogais,25,יְהֹ[וִ֔]ה,וִ֔,וֹ֔,וִ֔,,certeza
+0068e6c7aa,variante?,acentos,26,וּטְרֵ[פָ֧]ה,פָ֧,פָ֧,פָ֤,,certeza
+bf9a8b79c1,variante?,acentos,27,[לֹ]א־,לֹ,לֹ,לֹֽ,,certeza

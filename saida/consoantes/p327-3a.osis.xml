@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p327-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.4">
+<verse osisID="Ezek.4.7"><milestone type="line" n="1"/>עליה</verse>
+<verse osisID="Ezek.4.8">והנה נתתי עליך <milestone type="line" n="2"/>עבותים ולא תהפך מצדך <milestone type="line" n="3"/>אל צדך עד כלותך ימי <milestone type="line" n="4"/>מצורך</verse>
+<verse osisID="Ezek.4.9">ואתה קח לך <milestone type="line" n="5"/>חטין ושערים ופול <milestone type="line" n="6"/>ועדשים ודחן וכסמים <milestone type="line" n="7"/>ונתתה אותם בכלי אחד <milestone type="line" n="8"/>ועשית אותם לך ללחם <milestone type="line" n="9"/>מספר הימים אשר אתה <milestone type="line" n="10"/>שוכב על צדך שלש מאות <milestone type="line" n="11"/>ותשעים יום תאכלנו</verse>
+<verse osisID="Ezek.4.10"><milestone type="line" n="12"/>ומאכלך אשר תאכלנו <milestone type="line" n="13"/>במשקול עשרים שקל <milestone type="line" n="14"/>ליום מעת עד עת תאכלנו</verse>
+<verse osisID="Ezek.4.11"><milestone type="line" n="15"/>ומים במשורה תשתה <milestone type="line" n="16"/>ששית ההין מעת עד עת <milestone type="line" n="17"/>תשתה</verse>
+<verse osisID="Ezek.4.12">ועגת שערים <milestone type="line" n="18"/>תאכלנה והיא <seg type="x-duvidosa">בגללי</seg> <milestone type="line" n="19"/>צאת האדם תעגנה <milestone type="line" n="20"/>לעיניהם</verse>
+<verse osisID="Ezek.4.13"><milestone type="line" n="21"/>ויאמר יהוה ככה <milestone type="line" n="22"/>יאכלו בני ישראל את <milestone type="line" n="23"/>לחמם טמא <seg type="x-duvidosa">בגוים</seg> אשר <milestone type="line" n="24"/>אדיחם שם</verse>
+<verse osisID="Ezek.4.14">ואמר אהה <milestone type="line" n="25"/><seg type="x-duvidosa">אדני</seg> יהוה הנה נפשי לא <milestone type="line" n="26"/>מטמאה ונבלה וטרפה <milestone type="line" n="27"/>לא אכלתי מנעורי ועד <milestone type="line" n="28"/>עתה ולא בא בפי בשר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d2c1b1ab86,conferir,,1,הָ[אֲ]גַמִּ֖ים,אֲ,אֲ,אֲ,,certeza
+e7f32ba631,variante?,vogais,3,[כֹּ֨]ה,כֹּ֨,כֹּ֨,כֹ֨,,certeza
+77d4fcdee5,conferir,,4,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+5338ce53c2,conferir,,7,[אֲ]כָלַ֣נִי,אֲ,אֲ,אֲ,,certeza
+048afe71ca,leitura,consoantes,7,אֲכָלַ֣נִ[י],י,ו,ו,,certeza
+22da939b95,conferir,,7,[הֲ]מָמַ֗נִי,הֲ,הֲ,הֲ,,certeza
+44d1f3d997,leitura,consoantes,7,הֲמָמַ֗נִ[י],י,ו,ו,,certeza
+f449765d62,variante?,consoantes,9,הִצִּיגַ֨נִ[י֨],י֨,י֨,ו,,certeza
+83a86352b1,variante?,consoantes,9,בְּלָעַ֨נִ[י֨],י֨,י֨,ו,,certeza
+e190fcdcab,variante?,acentos,10,[מֵ]עֲדָנָ֑י,מֵ,מֵ,מֵֽ,,certeza
+0d8df1dca9,conferir,,10,מֵ[עֲ]דָנָ֑י,עֲ,עֲ,עֲ,,certeza
+f74e3c0273,conferir,,11,[הֱ]דִיחָ֥נִו,הֱ,הֱ,הֱ,,certeza
+b34cf193a6,conferir,,11,[חֲ]מָסִ֤י,חֲ,חֲ,חֲ,,certeza
+999f1279b7,variante?,vogais,16,רִי[בִ֔]ךְ,בִ֔,בִ֔,בֵ֔,,certeza
+46a6423e26,variante?,acentos,17,וְ[הַ֥]חֲרַבְתִּי֨,הַ֥,הַ֥,הַ,,certeza
+8678e65ae2,conferir,,17,וְהַ֥[חֲ]רַבְתִּי֨,חֲ,חֲ,חֲ,,certeza
+2636230454,variante?,acentos,18,וְ[הֹ֥]בַשְׁתִּ֖י,הֹ֥,הֹ֥,הֹ,,certeza
+d8da213339,leitura,vogais acentos,18,וְהֹ֥[בַ]שְׁתִּ֖י,בַ,בִ֔,בַ,,certeza
+fd9ffe896d,leitura,acentos,20,מְ[ע]וֹן־,ע,ע֥,ע,,certeza
+08e94ccb13,conferir,,21,יַ[חְ]דָּ֖ו,חְ,חְ,חְ,,certeza
+924ac021ae,conferir,,22,נָ[עֲ]ר֖וּ,עֲ,עֲ,עֲ,,certeza
+e4e90c62e6,conferir,,23,[אֲ]רָי֥וֹת,אֲ,אֲ,אֲ,,certeza
+b93de533f8,conferir,,25,יַ[עֲ]לֹ֔זוּ,עֲ,עֲ,עֲ,,certeza
+608273ea76,leitura,vogais,25,יַעֲ[לֹ֔]זוּ,לֹ֔,ל֔,לֹ֔,,certeza
+b27e39460c,variante?,acentos,27,[א]וֹרִידֵ֖ם,א,א,אֽ,,certeza
+ed8518cf8e,leitura,vogais,27,אוֹרִי[דֵ֖]ם,דֵ֖,דֵּ֖,דֵ֖,,certeza
+9a9fa826e0,qere esperado,qere,7,אֲכָלַ֣נִי,sem nota,sem nota,אכלני,,revisar
+000bd778e6,qere esperado,qere,7,הֲמָמַ֗נִי,sem nota,sem nota,הממני,,revisar
+13351a23c2,qere esperado,qere,9,הִצִּיגַ֨נִי֨,sem nota,sem nota,הציגני,,revisar
+b2f2b9f3a0,qere esperado,qere,9,בְּלָעַ֨נִי֨,sem nota,sem nota,בלעני,,revisar
+af30c32b95,qere esperado,qere,11,הֱדִיחָ֥נִו,sem nota,sem nota,הדיחני,,revisar

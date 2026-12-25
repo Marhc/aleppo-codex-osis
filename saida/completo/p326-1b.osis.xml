@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p326-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.3">
+<verse osisID="Ezek.3.4"><milestone type="line" n="20"/>וַיֹּ֖אמֶר אֵלָ֑י בֶּן־אָדָ֗ם לֶךְ־בֹּא֙ <milestone type="line" n="21"/>אֶל־בֵּ֣ית יִשְׂרָאֵ֔ל וְדִבַּרְתָּ֥ <milestone type="line" n="22"/>בִדְבָרַ֖י אֲלֵיהֶֽם</verse>
+<verse osisID="Ezek.3.5">כִּ֡י לֹא֩ אֶל־<milestone type="line" n="23"/>עַ֨ם <seg type="x-duvidosa">עִמְקֵ֥י</seg> שָׂפָ֛ה וְכִבְדֵ֥י לָשׁ֖וֹן <milestone type="line" n="24"/>אַתָּ֣ה שָׁל֑וּחַ אֶל־בֵּ֖ית יִשְׂרָאֵֽל</verse>
+<verse osisID="Ezek.3.6"><milestone type="line" n="25"/>לֹ֣א׀ אֶל־עַמִּ֣ים <seg type="x-duvidosa">רַבִ֗ים</seg> עִמְקֵ֤י <milestone type="line" n="26"/>שָׂפָה֙ וְכִבְדֵ֣י לָשׁ֔וֹן אֲשֶׁ֥ר <milestone type="line" n="27"/>לֹא־תִשְׁמַ֖ע דִּבְרֵיהֶ֑ם אִם־לֹ֤א</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

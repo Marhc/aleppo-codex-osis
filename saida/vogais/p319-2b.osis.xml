@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p319-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.50">
+<verse osisID="Jer.50.31"><milestone type="line" n="6"/>הִנְנִי אֵלֶיךָ זָדוֹן נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> <milestone type="line" n="7"/>יְהוִה צְבָאוֹת כִּי בָּא יוֹמְךָ <milestone type="line" n="8"/>עֵת פְּקַדְתִּיךָ</verse>
+<verse osisID="Jer.50.32">וְכָשַׁל זָדוֹן <milestone type="line" n="9"/>וְנָפַל וְאֵין לוֹ מֵקִים וְהִצַּתִּי <milestone type="line" n="10"/>אֵשׁ בְּעָרָיו וְאָכְלָה כָּל <milestone type="line" n="11"/>סְבִיבֹתָיו</verse>
+<verse osisID="Jer.50.33">כֹּה <milestone type="line" n="12"/>אָמַר יְהוָה צְבָאוֹת עֲשׁוּקִים <milestone type="line" n="13"/>בְּנֵי יִשְׂרָאֵל וּבְנֵי יְהוּדָה <milestone type="line" n="14"/>יַחְדָּו וְכָל שֹׁבֵיהֶם הֶחֱזִיקוּ <milestone type="line" n="15"/>בָם מֵאֲנוּ שַׁלְּחָם</verse>
+<verse osisID="Jer.50.34">גֹּאֲלָם <milestone type="line" n="16"/>חָזָק יְהוָה צְבָאוֹת שְׁמוֹ <milestone type="line" n="17"/>רִיב יָרִיב אֶת רִיבָם לְמַעַן <milestone type="line" n="18"/>הִרְגִּיעַ אֶת הָאָרֶץ וְהִרְגִּיז <milestone type="line" n="19"/>לְיֹשְׁבֵי בָבֶל</verse>
+<verse osisID="Jer.50.35">חֶרֶב עַל <milestone type="line" n="20"/>כַּשְׂדִּים נְאֻם יְהוָה וְאֶל <milestone type="line" n="21"/>יֹשְׁבֵי בָבֶל וְאֶל שָׂרֶיהָ וְאֶל <milestone type="line" n="22"/>חֲכָמֶיהָ</verse>
+<verse osisID="Jer.50.36">חֶרֶב אֶל הַבַּדִּים <milestone type="line" n="23"/>וְנֹאָלוּ חֶרֶב אֶל גִּבּוֹרֶיהָ <milestone type="line" n="24"/>וָחָתּוּ</verse>
+<verse osisID="Jer.50.37">חֶרֶב אֶל סוּסָיו וְאֶל <milestone type="line" n="25"/>רִכְבּוֹ וְאֶל כָּל הָעֶרֶב אֲשֶׁר <milestone type="line" n="26"/>בְּתוֹכָהּ וְהָיוּ לְנָשִׁים חֶרֶב <milestone type="line" n="27"/>אֶל אוֹצְרֹתֶיהָ וּבֻזָּזוּ</verse>
+<verse osisID="Jer.50.38">חֹרֶב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

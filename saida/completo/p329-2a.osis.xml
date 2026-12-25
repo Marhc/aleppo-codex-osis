@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p329-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.6">
+<verse osisID="Ezek.6.8"><milestone type="line" n="1"/>בִּהְי֥וֹת לָכֶ֛ם פְּלִ֥יטֵי חֶ֖רֶב <milestone type="line" n="2"/>בַּגּוֹיִ֑ם בְּהִזָּרוֹתֵיכֶ֖ם בָּאֲרָצֽוֹת</verse>
+<verse osisID="Ezek.6.9"><milestone type="line" n="3"/>וְזָכְר֨וּ פְלִיטֵיכֶ֜ם אוֹתִ֗י בַּגּוֹיִם֮ <milestone type="line" n="4"/>אֲשֶׁ֣ר נִשְׁבּוּ־שָׁם֒ אֲשֶׁ֨ר <milestone type="line" n="5"/>נִשְׁבַּ֜רְתִּי אֶת־לִבָּ֣ם הַזּוֹנֶ֗ה <milestone type="line" n="6"/>אֲשֶׁר־סָר֙ מֵֽעָלַ֔י וְאֵת֙ עֵֽינֵיהֶ֔ם <milestone type="line" n="7"/>הַזֹּנ֕וֹת אַחֲרֵ֖י גִּלּוּלֵיהֶ֑ם <milestone type="line" n="8"/>וְנָקֹ֨טּוּ֙ בִּפְנֵיהֶ֔ם אֶל־הָֽרָעוֹת֙ <milestone type="line" n="9"/>אֲשֶׁ֣ר עָשׂ֔וּ לְכֹ֖ל תּוֹעֲבֹתֵיהֶֽם</verse>
+<verse osisID="Ezek.6.10"><milestone type="line" n="10"/>וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה לֹ֤א <milestone type="line" n="11"/>אֶל־חִנָּם֙ דִּבַּ֔רְתִּי לַעֲשׂ֥וֹת <milestone type="line" n="12"/>לָהֶ֖ם הָרָעָ֥ה הַזֹּֽאת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

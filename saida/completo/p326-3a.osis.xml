@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p326-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.3">
+<verse osisID="Ezek.3.14"><milestone type="line" n="1"/>מַר֙ בַּחֲמַ֣ת רוּחִ֔י וְיַד־יְהוָ֥ה <milestone type="line" n="2"/>עָלַ֖י <seg type="x-duvidosa">חָזָֽקָה</seg></verse>
+<verse osisID="Ezek.3.15">וָאָב֨וֹא אֶל־<milestone type="line" n="3"/>הַגּוֹלָ֜ה תֵּ֣ל אָ֠בִיב הַיֹּשְׁבִ֤ים <milestone type="line" n="4"/>אֶֽל־נְהַר־כְּבָר֙ <seg type="x-ketiv">וָאֵשֵׁ֔ר</seg><note type="variant" subType="x-incerta"><catchWord>ואשר</catchWord><rdg type="x-qere-sem-nota"/></note> הֵ֖מָּה <milestone type="line" n="5"/>יוֹשְׁבִ֣ים שָׁ֑ם וָאֵשֵׁ֥ב שָׁ֛ם <milestone type="line" n="6"/>שִׁבְעַ֥ת יָמִ֖ים מַשְׁמִ֥ים <milestone type="line" n="7"/>בְּתוֹכָֽם</verse>
+<verse osisID="Ezek.3.16">וַיְהִ֕י מִקְצֵ֖ה שִׁבְעַ֣ת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

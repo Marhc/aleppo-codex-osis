@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p330-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.7">
+<verse osisID="Ezek.7.25"><milestone type="line" n="1"/>ואין</verse>
+<verse osisID="Ezek.7.26"><seg type="x-duvidosa">הוה</seg> על הוה תבוא <milestone type="line" n="2"/>ושמעה אל שמועה תהיה <milestone type="line" n="3"/>ובקשו חזון מנביא ותורה <milestone type="line" n="4"/>תאבד מכהן ועצה מזקנים</verse>
+<verse osisID="Ezek.7.27"><milestone type="line" n="5"/>המלך יתאבל ונשיא <milestone type="line" n="6"/>ילבש שממה וידי עם <milestone type="line" n="7"/>הארץ תבהלנה מדרכם <milestone type="line" n="8"/>אעשה <seg type="x-duvidosa">אותם</seg> ובמשפטיהם <milestone type="line" n="9"/>אשפטם וידעו כי אני יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

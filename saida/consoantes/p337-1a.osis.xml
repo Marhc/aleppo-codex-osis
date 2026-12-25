@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p337-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.14">
+<verse osisID="Ezek.14.6"><milestone type="line" n="1"/>ישראל כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="2"/>שובו והשיבו מעל גלוליכם <milestone type="line" n="3"/>ומעל כל תועבתיכם השיבו <milestone type="line" n="4"/>פניכם</verse>
+<verse osisID="Ezek.14.7">כי איש איש מבית <milestone type="line" n="5"/>ישראל ומהגר אשר יגור <milestone type="line" n="6"/>בישראל וינזר מאחרי ויעל <milestone type="line" n="7"/>גלוליו אל לבו ומכשול <milestone type="line" n="8"/>עונו ישים נכח פניו ובא <milestone type="line" n="9"/>אל הנביא לדרש לו בי <milestone type="line" n="10"/>אני יהוה נענה לו בי</verse>
+<verse osisID="Ezek.14.8">ונתתי <milestone type="line" n="11"/>פני באיש ההוא <seg type="x-duvidosa">והשמתיהו</seg> <milestone type="line" n="12"/>לאות ולמשלים והכרתיו <milestone type="line" n="13"/>מתוך עמי וידעתם כי אני <milestone type="line" n="14"/>יהוה</verse>
+<verse osisID="Ezek.14.9">והנביא <seg type="x-duvidosa">כי</seg> <milestone type="line" n="15"/>יפתה ודבר דבר אני יהוה <milestone type="line" n="16"/>פתיתי את הנביא ההוא <milestone type="line" n="17"/>ונטיתי את ידי עליו <milestone type="line" n="18"/>והשמדתיו מתוך עמי <milestone type="line" n="19"/>ישראל</verse>
+<verse osisID="Ezek.14.10">ונשאו עונם כעון <milestone type="line" n="20"/>הדרש כעון הנביא יהיה</verse>
+<verse osisID="Ezek.14.11"><milestone type="line" n="21"/>למען <seg type="x-duvidosa">לא</seg> יתעו עוד בית <milestone type="line" n="22"/>ישראל <seg type="x-duvidosa">מאחרי</seg> <seg type="x-duvidosa">ולא</seg> יטמאו <milestone type="line" n="23"/>עוד בכל פשעיהם והיו לי <milestone type="line" n="24"/>לעם <seg type="x-duvidosa">ואני</seg> אהיה להם <milestone type="line" n="25"/>לאלהים נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

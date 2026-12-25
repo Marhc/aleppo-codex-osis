@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p332-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.10">
+<verse osisID="Ezek.10.1"><milestone type="line" n="5"/><seg type="x-duvidosa">ואראה</seg> והנה אל הרקיע <milestone type="line" n="6"/>אשר על ראש הכרבים <milestone type="line" n="7"/>כאבן ספיר כמראה <milestone type="line" n="8"/>דמות כסא נראה עליהם</verse>
+<verse osisID="Ezek.10.2"><milestone type="line" n="9"/>ויאמר אל האיש לבש <milestone type="line" n="10"/>הבדים ויאמר בא אל <milestone type="line" n="11"/>בינות לגלגל אל תחת <milestone type="line" n="12"/>לכרוב ומלא חפניך <milestone type="line" n="13"/>גחלי אש מבינות לכרבים <milestone type="line" n="14"/>וזרק על העיר ויבא <milestone type="line" n="15"/>לעיני</verse>
+<verse osisID="Ezek.10.3"><seg type="x-duvidosa">והכרבים</seg> עמדים <milestone type="line" n="16"/>מימין לבית בבאו <milestone type="line" n="17"/>האיש והענן מלא את <milestone type="line" n="18"/>החצר הפנימית</verse>
+<verse osisID="Ezek.10.4">וירם <milestone type="line" n="19"/>כבוד יהוה מעל הכרוב <milestone type="line" n="20"/>על מפתן הבית וימלא <milestone type="line" n="21"/>הבית את הענן והחצר <milestone type="line" n="22"/>מלאה את <seg type="x-duvidosa">נגה</seg> כבוד <milestone type="line" n="23"/>יהוה</verse>
+<verse osisID="Ezek.10.5">וקול כנפי הכרובים <milestone type="line" n="24"/>נשמע עד החצר <milestone type="line" n="25"/><seg type="x-duvidosa">החיצנה</seg> כקול אל שדי <milestone type="line" n="26"/>בדברו</verse>
+<verse osisID="Ezek.10.6">ויהי בצותו את <milestone type="line" n="27"/>האיש לבש הבדים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

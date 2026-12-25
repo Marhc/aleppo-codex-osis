@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f92c178662,conferir,,1,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+888ca17e20,variante?,vogais,4,וָאֶ[שָׂ֤]א,שָׂ֤,שָׂ֤,שָּׂ֤,,certeza
+5b68e417b4,leitura,vogais,4,עֵינַ[י֨],י֨,יֶ֨,י֙,,certeza
+9ffdc24863,variante?,vogais,5,וְהִ[נֵ֤]ה,נֵ֤,נֵ֤,נֵּ֤,,certeza
+8777245849,leitura,consoantes,5,לְשַׁ֣עַ[ד],ד,ר,ר,,certeza
+9b41afcf7c,leitura,acentos,5,הַמִּזְ[בֵּ֔]חַ,בֵּ֔,בֵּ֨,בֵּ֔,,certeza
+d2c37e450e,leitura,vogais,6,בַּ[בִּ]אָ֥ה,בִּ,בְּ,בִּ,,certeza
+8b91a190f1,conferir,,7,[הֲ]רֹאֶ֥ה,הֲ,הֲ,הֲ,,certeza
+862c4e9c29,variante?,vogais acentos,8,מָ֣[הֵ֣]ם,הֵ֣,הֵ֣,ה,,certeza
+81bc2bc759,leitura,acentos,8,[תּ]וֹעֵב֨וֹת,תּ,תּ֥,תּ,,certeza
+9b766347ff,conferir,,9,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+4621949d5c,conferir,,10,לְרָ֥[חֳ]קָה֨,חֳ,חֳ,חֳ,,certeza
+2099097df5,qere esperado,qere,8,מָ֣הֵ֣ם,sem nota,sem nota,מה הם,,revisar

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p330-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.7">
+<verse osisID="Ezek.7.23"><milestone type="line" n="21"/>עֲשֵׂה הָרַתּוֹק כִּי הָאָרֶץ <milestone type="line" n="22"/>מָלְאָה מִשְׁפַּט דָּמִים <milestone type="line" n="23"/>וְהָעִיר מָלְאָה חָמָס</verse>
+<verse osisID="Ezek.7.24"><milestone type="line" n="24"/>וְהֵבֵאתִי רָעֵי גוֹיִם וְיָרְשׁוּ <milestone type="line" n="25"/>אֶת בָּתֵּיהֶם וְהִשְׁבַּתִּי גְּאוֹן <milestone type="line" n="26"/>עַזִּים וְנִחֲלוּ <seg type="x-duvidosa">מְקַדְשֵׁיהֶם</seg></verse>
+<verse osisID="Ezek.7.25"><milestone type="line" n="27"/>קְפָדָה בָא וּבִקְשׁוּ שָׁלוֹם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

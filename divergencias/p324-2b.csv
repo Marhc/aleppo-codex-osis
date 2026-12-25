@@ -1,0 +1,12 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+fcb8112586,leitura,consoantes,14,[אִל֨ף],אִל֨ף,אלף,,,certeza
+968be062e5,leitura,vogais,14,[וְ]שֵׁ׀לֹ֨שׂמְא־וּתׂ,וְ,וִֹ,וַ,,certeza
+7bd9a1d5b7,leitura,consoantes,14,וְ[שֵׁ׀לֹ֨]שׂמְא־וּתׂ,שֵׁ׀לֹ֨,י,יְהִ֣י׀בִּשְׁלֹ,,certeza
+281b68b544,leitura,vogais acentos,14,וְשֵׁ׀לֹ֨[שׂ]מְא־וּתׂ,שׂ,שַׁ,שִׁ֣,,certeza
+e585d6c3c0,variante?,consoantes,14,וְשֵׁ׀לֹ֨שׂ[]מְא־וּתׂ,,,יםשָׁנָ֗הבָּֽרְבִיעִי֙בַּחֲ,,certeza
+799135b6de,leitura,vogais,14,וְשֵׁ׀לֹ֨שׂ[מְ]א־וּתׂ,מְ,מְּ,מִ,,certeza
+b57b6a2a23,variante?,consoantes,14,וְשֵׁ׀לֹ֨שׂמְ[]א־וּתׂ,,,שָּׁ֣הלַחֹ֔דֶשׁוַאֲנִ֥יבְתֽוֹךְ־הַגּוֹלָ֖העַל־נְהַר־כְּבָ֑רנִפְתְּחוּ֙הַשָּׁמַ֔יִםוָאֶרְאֶ֖המַרְ,,certeza
+d200cc089e,variante?,acentos,14,וְשֵׁ׀לֹ֨שׂמְ[א־]וּתׂ,א־,א־,א֥,,certeza
+4435766a8e,variante?,vogais,14,וְשֵׁ׀לֹ֨שׂמְא־[וּ]תׂ,וּ,וּ,וֹ,,certeza
+787a7dae91,leitura,vogais,14,וְשֵׁ׀לֹ֨שׂמְא־וּ[תׂ],תׂ,ת,ת,,certeza
+9ea389a23d,leitura,consoantes,14,[ם],ם,וּשֹׁשׁם,אֱ,,certeza

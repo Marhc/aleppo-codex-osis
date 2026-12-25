@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p325-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.1">
+<verse osisID="Ezek.1.13"><milestone type="line" n="1"/>בין החיות ונגה לאש ומן האש <milestone type="line" n="2"/>יוצא ברק</verse>
+<verse osisID="Ezek.1.14">והחיות רצוא <milestone type="line" n="3"/>ושוב כמראה הבזק</verse>
+<verse osisID="Ezek.1.15">וארא <milestone type="line" n="4"/>החיות והנה אופן אחד <milestone type="line" n="5"/>בארץ אצל החיות לארבעת <milestone type="line" n="6"/>פניו</verse>
+<verse osisID="Ezek.1.16">מראה האופנים <milestone type="line" n="7"/><seg type="x-duvidosa">ומעשיהם</seg> כעין תרשיש <milestone type="line" n="8"/>ודמות אחד לארבעתן <milestone type="line" n="9"/>ומראיהם ומעשיהם כאשר <milestone type="line" n="10"/>יהיה האופן בתוך האופן</verse>
+<verse osisID="Ezek.1.17"><milestone type="line" n="11"/>על ארבעת רבעיהן בלכתם <milestone type="line" n="12"/>ילכו לא יסבו בלכתן</verse>
+<verse osisID="Ezek.1.18">וגביהן <milestone type="line" n="13"/>וגבה להם ויראה להם <milestone type="line" n="14"/>וגבתם מלאת עינים סביב <milestone type="line" n="15"/>לארבעתן</verse>
+<verse osisID="Ezek.1.19">ובלכת החיות <milestone type="line" n="16"/>ילכו <seg type="x-duvidosa">האופנים</seg> אצלם ובהנשא <milestone type="line" n="17"/>החיות מעל הארץ ינשאו <milestone type="line" n="18"/>האופנים</verse>
+<verse osisID="Ezek.1.20">על אשר יהיה <milestone type="line" n="19"/>שם הרוח ללכת ילכו שמה <milestone type="line" n="20"/>הרוח ללכת והאופנים <milestone type="line" n="21"/><seg type="x-duvidosa">ינשאו</seg> לעמתם כי רוח <milestone type="line" n="22"/>החיה באופנים</verse>
+<verse osisID="Ezek.1.21">בלכתם <milestone type="line" n="23"/>ילכו ובעמדם יעמדו <milestone type="line" n="24"/><seg type="x-duvidosa">ובהנשאם</seg> מעל הארץ <milestone type="line" n="25"/>ינשאו האופנים לעמתם <milestone type="line" n="26"/>כי <seg type="x-duvidosa">רוח</seg> החיה באופנים</verse>
+<verse osisID="Ezek.1.22"><milestone type="line" n="27"/>ודמות על ראשי החיה <milestone type="line" n="28"/>רקיע כעין <seg type="x-duvidosa">הקרח</seg> הנורא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

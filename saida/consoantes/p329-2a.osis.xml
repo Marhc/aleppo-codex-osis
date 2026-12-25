@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p329-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.6">
+<verse osisID="Ezek.6.8"><milestone type="line" n="1"/>בהיות לכם פליטי חרב <milestone type="line" n="2"/>בגוים בהזרותיכם בארצות</verse>
+<verse osisID="Ezek.6.9"><milestone type="line" n="3"/>וזכרו פליטיכם אותי בגוים <milestone type="line" n="4"/>אשר נשבו שם אשר <milestone type="line" n="5"/>נשברתי את לבם הזונה <milestone type="line" n="6"/>אשר סר מעלי ואת עיניהם <milestone type="line" n="7"/>הזנות אחרי גלוליהם <milestone type="line" n="8"/>ונקטו בפניהם אל הרעות <milestone type="line" n="9"/>אשר עשו לכל תועבתיהם</verse>
+<verse osisID="Ezek.6.10"><milestone type="line" n="10"/>וידעו כי אני יהוה לא <milestone type="line" n="11"/>אל חנם דברתי לעשות <milestone type="line" n="12"/>להם הרעה הזאת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

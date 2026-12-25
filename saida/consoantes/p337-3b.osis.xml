@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p337-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.14">
+<verse osisID="Ezek.14.21"><milestone type="line" n="3"/>כי כה אמר <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> אף <milestone type="line" n="4"/>כי ארבעת שפטי הרעים <milestone type="line" n="5"/>חרב ורעב וחיה רעה ודבר <milestone type="line" n="6"/>שלחתי אל ירושלם <milestone type="line" n="7"/>להכרית ממנה אדם ובהמה</verse>
+<verse osisID="Ezek.14.22"><milestone type="line" n="8"/>והנה נותרה בה פלטה <milestone type="line" n="9"/>המוצאים בנים ובנות הנם <milestone type="line" n="10"/>יוצאים אליכם וראיתם <milestone type="line" n="11"/>את דרכם ואת עלילותם <milestone type="line" n="12"/>ונחמתם על הרעה אשר <milestone type="line" n="13"/>הבאתי על ירושלם את <milestone type="line" n="14"/>כל אשר הבאתי עליה</verse>
+<verse osisID="Ezek.14.23"><milestone type="line" n="15"/>ונחמו אתכם כי תראו את <milestone type="line" n="16"/>דרכם ואת עלילותם <milestone type="line" n="17"/>וידעתם כי לא חנם עשיתי <milestone type="line" n="18"/>את כל אשר עשיתי בה <milestone type="line" n="19"/>נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

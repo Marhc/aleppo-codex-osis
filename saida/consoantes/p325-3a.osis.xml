@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p325-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.2">
+<verse osisID="Ezek.2.1"><milestone type="line" n="1"/>ויאמר אלי בן אדם עמד <milestone type="line" n="2"/>על רגליך ואדבר אתך</verse>
+<verse osisID="Ezek.2.2"><seg type="x-duvidosa">ותבא</seg> <milestone type="line" n="3"/>בי רוח כאשר דבר אלי <milestone type="line" n="4"/>ותעמדני על רגלי ואשמע <milestone type="line" n="5"/>את מדבר אלי</verse>
+<verse osisID="Ezek.2.3"><milestone type="line" n="6"/>ויאמר אלי בן אדם שולח <milestone type="line" n="7"/>אני אותך אל בני ישראל <milestone type="line" n="8"/>אל גוים המורדים אשר מרדו <milestone type="line" n="9"/>בי המה <seg type="x-duvidosa">ואבותם</seg> פשעו בי <milestone type="line" n="10"/>עד עצם היום הזה</verse>
+<verse osisID="Ezek.2.4">והבנים <milestone type="line" n="11"/>קשי פנים וחזקי לב אני <milestone type="line" n="12"/>שולח אותך אליהם ואמרת <milestone type="line" n="13"/>אליהם כה אמר <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="14"/>יהוה</verse>
+<verse osisID="Ezek.2.5">והמה אם ישמעו ואם <milestone type="line" n="15"/>יחדלו כי בית מרי המה <milestone type="line" n="16"/>וידעו כי נביא היה בתוכם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

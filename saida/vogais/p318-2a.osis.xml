@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p318-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.50">
+<verse osisID="Jer.50.7"><milestone type="line" n="1"/>וּמִקְוֵה אֲבוֹתֵיהֶם יְהוָה</verse>
+<verse osisID="Jer.50.8"><milestone type="line" n="2"/><seg type="x-duvidosa">נֻדוּ</seg> מִתּוֹךְ בָּבֶל <milestone type="line" n="3"/>וּמֵאֶרֶץ כַּשְׂדִּים <seg type="x-ketiv"><seg type="x-duvidosa">יצֵאוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יצאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/><seg type="x-duvidosa">וִהְיוּ</seg> כְּעַתּוּדִים לִפְנֵי צֹאן</verse>
+<verse osisID="Jer.50.9"><milestone type="line" n="5"/>כִּי הִנֵּה אָנֹכִי מֵעִיר וּמַעֲלֶה <milestone type="line" n="6"/>עַל בָּבֶל קְהַל גּוֹיִם גְּדֹלִים <milestone type="line" n="7"/>מֵאֶרֶץ צָפוֹן וְעָרְכוּ לָהּ <milestone type="line" n="8"/>מִשָּׁם תִּלָּכֵד חִצָּיו כְּגִבּוֹר <milestone type="line" n="9"/>מַשְׁכִּיל לֹא יָשׁוּב רֵיקָם</verse>
+<verse osisID="Jer.50.10"><milestone type="line" n="10"/>וְהָיְתָה כַשְׂדִּים לְשָׁלָל <milestone type="line" n="11"/>כָּל <seg type="x-duvidosa">שֹׁלְלֶיהָ</seg> יִשְׂבָּעוּ נְאֻם <milestone type="line" n="12"/>יְהוָה</verse>
+<verse osisID="Jer.50.11">כִּי <seg type="x-ketiv"><seg type="x-duvidosa">תִשְׂמְחי</seg></seg><note type="variant" subType="x-incerta"><catchWord>תשמחי</catchWord><rdg type="x-qere-sem-nota"/></note> כִּי <seg type="x-ketiv"><seg type="x-duvidosa">תַעֲלְזי</seg></seg><note type="variant" subType="x-incerta"><catchWord>תעלזי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="13"/>שֹׁסֵי נַחֲלָתִי כִּי <seg type="x-ketiv"><seg type="x-duvidosa">תָפוּשׁי</seg></seg><note type="variant" subType="x-incerta"><catchWord>תפושי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="14"/>כְּעֶגְלָה דָשָׁה <seg type="x-ketiv"><seg type="x-duvidosa">וְתִצְהֲלי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ותצהלי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="15"/><seg type="x-duvidosa">כָּאֲבִּרִים</seg></verse>
+<verse osisID="Jer.50.12">בּוֹשָׁה אִמְּכֶם <milestone type="line" n="16"/>מְאֹד חָפְרָה יוֹלַדְתְּכֶם <milestone type="line" n="17"/>הִנֵּה אַחֲרִית גּוֹיִם מִדְבָּר <milestone type="line" n="18"/>צִיָּה וַעֲרָבָה</verse>
+<verse osisID="Jer.50.13">מִקֶּצֶף יְהוָה <milestone type="line" n="19"/>לֹא תֵשֵׁב וְהָיְתָה שְׁמָמָה <milestone type="line" n="20"/>כֻּלָּהּ כֹּל עֹבֵר עַל בָּבֶל <milestone type="line" n="21"/>יִשֹּׁם וְיִשְׁרֹק עַל כָּל <milestone type="line" n="22"/>מַכּוֹתֶיהָ</verse>
+<verse osisID="Jer.50.14">עִרְכוּ עַל בָּבֶל <milestone type="line" n="23"/>סָבִיב כָּל דֹּרְכֵי קֶשֶׁת <milestone type="line" n="24"/>יְדוּ אֵלֶיהָ אַל תַּחְמְלוּ <milestone type="line" n="25"/>אֶל חֵץ כִּי לַיהוָה חָטָאָה</verse>
+<verse osisID="Jer.50.15"><milestone type="line" n="26"/>הָרִיעוּ עָלֶיהָ סָבִיב נָתְנָה <milestone type="line" n="27"/>יָדָהּ נָפְלוּ <seg type="x-ketiv"><seg type="x-duvidosa">אָשְׁוֹיתֶיהָ</seg></seg><note type="variant" subType="x-incerta"><catchWord>אשויתיה</catchWord><rdg type="x-qere-sem-nota"/></note> נֶהֶרְסוּ <milestone type="line" n="28"/>חוֹמוֹתֶיהָ כִּי נִקְמַת יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p329-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.7">
+<verse osisID="Ezek.7.5"><milestone type="line" n="19"/>כה אמר <seg type="x-duvidosa">אדני</seg> יהוה רעה <milestone type="line" n="20"/>אחת רעה הנה באה</verse>
+<verse osisID="Ezek.7.6">קץ <milestone type="line" n="21"/>בא בא הקץ הקיץ אליך <milestone type="line" n="22"/>הנה באה</verse>
+<verse osisID="Ezek.7.7">באה הצפירה <milestone type="line" n="23"/>אליך יושב הארץ בא <milestone type="line" n="24"/>העת קרוב היום מהומה <milestone type="line" n="25"/>ולא הד הרים</verse>
+<verse osisID="Ezek.7.8">עתה מקרוב <milestone type="line" n="26"/>אשפוך חמתי עליך וכליתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

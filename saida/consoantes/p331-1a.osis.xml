@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p331-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.8">
+<verse osisID="Ezek.8.4"><milestone type="line" n="1"/>ישראל כמראה אשר <milestone type="line" n="2"/>ראיתי בבקעה</verse>
+<verse osisID="Ezek.8.5">ויאמר <milestone type="line" n="3"/>אלי בן אדם שא נא עיניך <milestone type="line" n="4"/>דרך צפונה ואשא עיני דרך צפונה <milestone type="line" n="5"/>והנה מצפון לשער המזבח סמל <milestone type="line" n="6"/>הקנאה הזה בבאה</verse>
+<verse osisID="Ezek.8.6">ויאמר <milestone type="line" n="7"/>אלי בן אדם הראה אתה <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">מהם</seg></seg><note type="variant" subType="x-incerta"><catchWord>מהם</catchWord><rdg type="x-qere-sem-nota"/></note> עשים תועבות <milestone type="line" n="9"/>גדלות אשר בית ישראל <milestone type="line" n="10"/>עשים פה לרחקה מעל <milestone type="line" n="11"/>מקדשי ועוד תשוב תראה <milestone type="line" n="12"/>תועבות גדלות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

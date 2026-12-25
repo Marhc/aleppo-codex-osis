@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p327-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.4">
+<verse osisID="Ezek.4.1"><milestone type="line" n="1"/>עליה עיר את ירושלם</verse>
+<verse osisID="Ezek.4.2"><milestone type="line" n="2"/>ונתתה עליה מצור ובנית <milestone type="line" n="3"/>עליה דיק ושפכת עליה <milestone type="line" n="4"/><seg type="x-duvidosa">סללה</seg> ונתתה עליה מחנות <milestone type="line" n="5"/>ושים עליה כרים סביב</verse>
+<verse osisID="Ezek.4.3"><milestone type="line" n="6"/>ואתה קח לך מחבת ברזל <milestone type="line" n="7"/>ונתתה אותה קיר ברזל <milestone type="line" n="8"/>בינך ובין העיר והכינתה <milestone type="line" n="9"/>את פניך אליה והיתה <milestone type="line" n="10"/>במצור וצרת עליה אות <milestone type="line" n="11"/>היא לבית ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

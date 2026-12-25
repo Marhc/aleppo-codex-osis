@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p333-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.11">
+<verse osisID="Ezek.11.14"><milestone type="line" n="25"/>וַיְהִי דְבַר יְהוָה אֵלַי <seg type="x-duvidosa">לֵאמֹר</seg></verse>
+<verse osisID="Ezek.11.15"><milestone type="line" n="26"/>בֶּן אָדָם אַחֶיךָ אַחֶיךָ <seg type="x-duvidosa">אַנְקִי</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">נְאֻלָּתֶךָ</seg> וְכָל בֵּית יִשְׂרָאֵל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

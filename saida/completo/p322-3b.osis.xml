@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p322-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.52">
+<verse osisID="Jer.52.1"><milestone type="line" n="8"/>בֶּן־עֶשְׂרִ֨ים וְאַחַ֤ת שָׁנָה֙ <milestone type="line" n="9"/>צִדְקִיָּ֣הוּ בְמָלְכ֔וֹ וְאַחַ֤ת <milestone type="line" n="10"/>עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם <milestone type="line" n="11"/>וְשֵׁ֣ם אִמּ֔וֹ <seg type="x-ketiv"><seg type="x-duvidosa">חֲמיטַ֥ל</seg></seg><note type="variant" subType="x-incerta"><catchWord>חמיטל</catchWord><rdg type="x-qere-sem-nota"/></note> בַּֽת־<milestone type="line" n="12"/>יִרְמְיָ֖הוּ מִלִּבְנָֽה</verse>
+<verse osisID="Jer.52.2">וַיַּ֥עַשׂ הָרַ֖ע <milestone type="line" n="13"/>בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־<milestone type="line" n="14"/>עָשָׂ֖ה <seg type="x-duvidosa">יְהוֹיָקִֽים</seg></verse>
+<verse osisID="Jer.52.3">כִּ֣י׀ עַל־<seg type="x-duvidosa">אַ֣ף</seg> <milestone type="line" n="15"/>יְהוָ֗ה הָֽיְתָה֙ בִּירוּשָׁלִַ֣ם <milestone type="line" n="16"/>וִֽיהוּדָ֔ה עַד־הִשְׁלִיכ֥וֹ אוֹתָ֖ם <milestone type="line" n="17"/>מֵעַ֣ל פָּנָ֑יו וַיִּמְרֹ֥ד צִדְקִיָּ֖הוּ <milestone type="line" n="18"/>בְּמֶ֥לֶךְ בָּבֶֽל</verse>
+<verse osisID="Jer.52.4">וַיְהִי֩ בַשָּׁנָ֨ה <milestone type="line" n="19"/>הַתְּשִׁעִ֜ית לְמָלְכ֗וֹ בַּחֹ֣דֶשׁ <milestone type="line" n="20"/>הָעֲשִׂירִי֮ בֶּעָשׂ֣וֹר לַחֹדֶשׁ֒ <milestone type="line" n="21"/>בָּ֠א נְבוּכַדְרֶאצַּ֨ר <seg type="x-duvidosa">מֶלֶךְ־</seg>בָּבֶ֜ל <milestone type="line" n="22"/>ה֤וּא וְכָל־חֵילוֹ֙ עַל־יְר֣וּשָׁלִַ֔ם <milestone type="line" n="23"/>וַֽיַּחֲנ֖וּ עָלֶ֑יהָ וַיִּבְנ֥וּ עָלֶ֛יהָ <milestone type="line" n="24"/>דָּיֵ֖ק סָבִֽיב</verse>
+<verse osisID="Jer.52.5">וַתָּבֹ֥א הָעִ֖יר <milestone type="line" n="25"/>בַּמָּצ֑וֹר עַ֚ד עַשְׁתֵּ֣י עֶשְׂרֵ֣ה <milestone type="line" n="26"/>שָׁנָ֔ה לַמֶּ֖לֶךְ צִדְקִיָּֽהוּ</verse>
+<verse osisID="Jer.52.6">בַּחֹ֤דֶשׁ <milestone type="line" n="27"/>הָרְבִיעִי֙ בְּתִשְׁעָ֣ה לַחֹ֔דֶשׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p324-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.1">
+<verse osisID="Ezek.1.1"><milestone type="line" n="14"/><seg type="x-duvidosa">ויהי</seg> <seg type="x-duvidosa">בשלשים</seg> <seg type="x-duvidosa">שנה</seg> <seg type="x-duvidosa">ברביעי</seg> <seg type="x-duvidosa">בחמשה</seg> <seg type="x-duvidosa">לחדש</seg> <seg type="x-duvidosa">ואני</seg> <seg type="x-duvidosa">בתוך</seg> <seg type="x-duvidosa">הגולה</seg> <seg type="x-duvidosa">על</seg> <seg type="x-duvidosa">נהר</seg> <seg type="x-duvidosa">כבר</seg> <seg type="x-duvidosa">נפתחו</seg> <seg type="x-duvidosa">השמים</seg> <seg type="x-duvidosa">ואראה</seg> <seg type="x-duvidosa">מראות</seg> <seg type="x-duvidosa">א</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

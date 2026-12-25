@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p336-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.13">
+<verse osisID="Ezek.13.9"><milestone type="line" n="1"/>לא <seg type="x-duvidosa">יהיו</seg> ובכתב בית ישראל <milestone type="line" n="2"/>לא יכתבו ואל אדמת ישראל <milestone type="line" n="3"/>לא יבאו וידעתם כי אני <milestone type="line" n="4"/>אדני יהוה</verse>
+<verse osisID="Ezek.13.10">יען וביען <milestone type="line" n="5"/>הטעו את עמי לאמר <milestone type="line" n="6"/>שלום ואין שלום והוא <milestone type="line" n="7"/>בנה חיץ והנם טחים אתו <milestone type="line" n="8"/>תפל</verse>
+<verse osisID="Ezek.13.11">אמר אל טחי תפל <milestone type="line" n="9"/>ויפל היה גשם שוטף <milestone type="line" n="10"/>ואתנה אבני אלגביש תפלנה <milestone type="line" n="11"/>ורוח סערות תבקע</verse>
+<verse osisID="Ezek.13.12">והנה <milestone type="line" n="12"/>נפל הקיר הלוא יאמר <milestone type="line" n="13"/>אליכם איה הטיח אשר <milestone type="line" n="14"/>טחתם</verse>
+<verse osisID="Ezek.13.13">לכן כה <milestone type="line" n="15"/>אמר <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">ובקעתי</seg> <milestone type="line" n="16"/>רוח סערות בחמתי וגשם <milestone type="line" n="17"/>שטף באפי יהיה ואבני <milestone type="line" n="18"/>אלגביש בחמה לכלה</verse>
+<verse osisID="Ezek.13.14"><milestone type="line" n="19"/>והרסתי את הקיר אשר <milestone type="line" n="20"/>טחתם תפל והגעתיהו אל <milestone type="line" n="21"/>הארץ <seg type="x-duvidosa">ונגלה</seg> יסדו <seg type="x-duvidosa">ונפלה</seg> <milestone type="line" n="22"/>וכליתם בתוכה וידעתם כי <milestone type="line" n="23"/>אני יהוה</verse>
+<verse osisID="Ezek.13.15">וכליתי את חמתי <milestone type="line" n="24"/>בקיר ובטחים אתו תפל <milestone type="line" n="25"/>ואמר לכם אין הקיר ואין <milestone type="line" n="26"/>הטחים אתו</verse>
+<verse osisID="Ezek.13.16">נביאי ישראל <milestone type="line" n="27"/><seg type="x-duvidosa">הנבאים</seg> אל ירושלם <milestone type="line" n="28"/>והחזים לה חזון שלם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
