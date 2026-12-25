@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p115-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.5">
+<verse osisID="2Sam.5.1"><milestone type="line" n="6"/>ויבאו כל שבטי ישראל <milestone type="line" n="7"/>אל דוד חברונה ויאמרו <milestone type="line" n="8"/>לאמר הננו עצמך <seg type="x-duvidosa">ובשרך</seg> <milestone type="line" n="9"/>אנחנו</verse>
+<verse osisID="2Sam.5.2">גם אתמול גם שלשום <milestone type="line" n="10"/><seg type="x-duvidosa">בהיות</seg> שאול מלך עלינו <milestone type="line" n="11"/>אתה <seg type="x-ketiv"><seg type="x-duvidosa">הייתה</seg></seg><note type="variant" subType="x-incerta"><catchWord>הייתה</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">מוציא</seg><note type="variant" subType="x-incerta"><catchWord>מוציא</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">והמבי</seg><note type="variant" subType="x-incerta"><catchWord>והמבי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="12"/>את ישראל ויאמר יהוה <milestone type="line" n="13"/>לך אתה תרעה את עמי את <milestone type="line" n="14"/>ישראל ואתה תהיה לנגיד <milestone type="line" n="15"/>על ישראל</verse>
+<verse osisID="2Sam.5.3">ויבאו כל זקני <milestone type="line" n="16"/>ישראל אל המלך חברונה <milestone type="line" n="17"/>ויכרת להם המלך דוד <milestone type="line" n="18"/>ברית בחברון לפני יהוה <milestone type="line" n="19"/>וימשחו את דוד למלך <milestone type="line" n="20"/>על ישראל</verse>
+<verse osisID="2Sam.5.4">בן שלשים <milestone type="line" n="21"/>שנה דוד <seg type="x-duvidosa">במלכו</seg> ארבעים <milestone type="line" n="22"/>שנה מלך</verse>
+<verse osisID="2Sam.5.5">בחברון מלך <milestone type="line" n="23"/>על יהודה שבע שנים <milestone type="line" n="24"/>וששה חדשים ובירושלם <milestone type="line" n="25"/>מלך שלשים ושלש שנה <milestone type="line" n="26"/>על כל ישראל ויהודה</verse>
+<verse osisID="2Sam.5.6">וילך <milestone type="line" n="27"/>המלך <seg type="x-duvidosa">ואנשיו</seg> ירושלם אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

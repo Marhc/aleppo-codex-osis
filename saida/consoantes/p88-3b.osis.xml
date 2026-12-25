@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p88-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.15">
+<verse osisID="1Sam.15.16"><milestone type="line" n="8"/>ויאמר שמואל אל שאול <milestone type="line" n="9"/>הרף ואגידה לך את אשר <milestone type="line" n="10"/>דבר יהוה אלי הלילה <milestone type="line" n="11"/><seg type="x-ketiv">ויאמרו</seg><note type="variant" subType="x-incerta"><catchWord>ויאמרו</catchWord><rdg type="x-qere-sem-nota"/></note> לו דבר</verse>
+<verse osisID="1Sam.15.17"><milestone type="line" n="12"/>ויאמר שמואל <seg type="x-duvidosa">הלוא</seg> <milestone type="line" n="13"/>אם קטן אתה בעיניך <milestone type="line" n="14"/>ראש שבטי <seg type="x-duvidosa">ישראל</seg> אתה <milestone type="line" n="15"/>וימשחך יהוה למלך על <milestone type="line" n="16"/>ישראל</verse>
+<verse osisID="1Sam.15.18">וישלחך יהוה <milestone type="line" n="17"/>בדרך ויאמר לך והחרמתה <milestone type="line" n="18"/>את החטאים את עמלק <milestone type="line" n="19"/>ונלחמת בו עד כלותם <milestone type="line" n="20"/><seg type="x-duvidosa">אתם</seg></verse>
+<verse osisID="1Sam.15.19">ולמה <seg type="x-duvidosa">לא</seg> שמעת <milestone type="line" n="21"/>בקול יהוה ותעט אל <milestone type="line" n="22"/>השלל ותעש הרע בעיני <milestone type="line" n="23"/>יהוה</verse>
+<verse osisID="1Sam.15.20">ויאמר <milestone type="line" n="24"/>שאול אל <seg type="x-duvidosa">שמואל</seg> אשר <milestone type="line" n="25"/>שמעתי בקול יהוה ואלך <milestone type="line" n="26"/>בדרך אשר שלחני יהוה <milestone type="line" n="27"/>ואביא את אגג מלך <seg type="x-duvidosa">עמלק</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

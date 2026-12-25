@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+76f9df7fa5,conferir,,2,אַ[חֲ]רָ֖יו,חֲ,חֲ,חֲ,,certeza
+72deebbdf0,leitura,acentos,4,בְ[נֵ]י־,נֵ,נֵ֥,נֵֽ,,certeza
+e3f9fe1852,leitura,acentos,4,[בָּ֑]אוּ,בָּ֑,בָּ֥,בָּ֑,,certeza
+6e48dc75a8,leitura,vogais,4,כִּ[דְ]בַ֥ר,דְ,דְּ,דְ,,certeza
+d7873abace,leitura,consoantes,6,וַיִּ[כְכּ֑]וּ,כְכּ֑,בְנּ֑,בְכּ֑,,certeza
+f4b0e7e7fa,leitura,acentos,7,וְכָ[ל־],ל־,ל֨־,ל־,,certeza
+c6db521f44,leitura,acentos,7,[עֲ]בָדָ֔יו,עֲ,עֲ֠,עֲ,,certeza
+44202e5168,leitura,vogais,8,[גָ]ד֥וֹל,גָ,גָּ,גָּ,,certeza
+00fd3c73fc,leitura,consoantes,8,מְאֹ֥[ר],ר,ד,ד,,certeza
+a5b16d92f0,variante?,vogais,8,בָּרַ֔[חַ],חַ,חַ,ח,,certeza
+9b1b48afb3,variante?,vogais,9,[תַ]לְמַ֥י,תַ,תַ,תַּ,,certeza
+beae1e055b,variante?,acentos,9,עַמִּי[ח֖]וּר,ח֖,ח֖,ח,,certeza
+54cef5a8f3,leitura,vogais,12,דָּ[וִָ֣]ד,וִָ֣,וִ֣,וִ֣,,certeza
+4d7d884573,leitura,acentos,13,לָ[צֵ֖]את,צֵ֖,צֵ,צֵ֖,,certeza
+8df1ea222f,leitura,acentos,13,לָצֵ֖[א]ת,א,א֖,א,,certeza
+e9100aaa28,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+0d01ebdf2c,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+0b21caac5d,leitura,vogais,15,וַ[יֵּ֖]דַע,יֵּ֖,יִּ֖,יֵּ֖,,certeza
+72ad30ebbe,variante?,acentos,15,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+bd0191dcfd,leitura,acentos,17,תְּ[ק֔]וֹעָה,ק֔,ק֔֗,ק֔,,certeza
+107e4c3160,leitura,vogais,17,תְּק֔וֹ[עָ]ה,עָ,עַ,עָ,,certeza
+407f0f7f37,conferir,,18,[חֲ]כָמָ֑ה,חֲ,חֲ,חֲ,,certeza
+76448b3be9,variante?,acentos,20,תָּ[ס]וּכִי֨,ס,ס,ס֨,,certeza
+67cc28dd0e,leitura,vogais,20,תָּס[וּ]כִי֨,וּ,וֹ,וּ,,certeza
+24bf082305,leitura,consoantes,20,[וְ]הָיִ֕ית,וְ,יְ,וְ,,certeza
+f0cdccce09,leitura,acentos,20,[זֶ֤]ה,זֶ֤,זֶ,זֶ֚,,certeza
+b0cf25eece,variante?,vogais,23,כַּ[דָ]בָ֣ר,דָ,דָ,דָּ,,certeza
+bd549e9dd3,leitura,acentos,24,[וַ]תֹּאמֶר,וַ,וַ֠,וַ֠,,certeza
+6bc665a070,leitura,acentos,25,וַתִּ[פֹּ֧]ל,פֹּ֧,פֹּ֤,פֹּ֧,,certeza
+efdab91ae8,leitura,consoantes,26,אַ֖רְצָ[ה],ה,ת,ה,,certeza
+e0242d114e,variante?,vogais,28,לָ֥[ה],ה,ה,הּ,,certeza
+a11a8dc43a,leitura,vogais acentos,28,[לָ]ךְ,לָ,לָ֑,לָּ֑,,certeza
+4daff81444,qere esperado,qere,1,עֵינָ֔ו,sem nota,sem nota,עיניו,,revisar
+b47f366f79,qere esperado,qere,9,עַמִּיח֖וּר,sem nota,sem nota,עמיהוד,,revisar

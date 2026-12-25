@@ -1,0 +1,10 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9ef7064b0f,leitura,vogais,2,קָדְ[קֳ]ד֔וֹ,קֳ,קָ,קֳ,,certeza
+f83d3f0fed,leitura,acentos,3,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+de8a77ba8f,leitura,acentos,4,רֹאשׁ[וֹ֒],וֹ֒,וֹ,וֹ֒,,certeza
+3cf10216b5,leitura,acentos,4,[וְ֥]הָיָה,וְ֥,וְ֠,וְֽ֠,,certeza
+1427bb509d,leitura,vogais,4,לַ[יָּ]מִים֨,יָּ,יַּ,יָּ,,certeza
+49f1508ddc,conferir,,5,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+0217b11e50,variante?,acentos,5,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+dcfc5a355b,variante?,acentos,8,וַ[יִּ]וָּלְד֤וּ,יִּ,יִּ,יִּֽ,,certeza
+11f6bc4347,leitura,consoantes,10,[הִ֣]יא,הִ֣,חִ֣,הִ֣,,certeza

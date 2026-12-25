@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+576e741fa6,leitura,acentos,1,[לֶ֖]תֶם,לֶ֖,לֶ,לֶ֖,,certeza
+db78f3e3ba,leitura,consoantes,1,לֶ֖[תֶ]ם,תֶ,הֶ,חֶ,,certeza
+872727a864,leitura,acentos,1,וַ[יֹּ]אמְר֤וּ,יֹּ,יֹּ֥,יֹּ,,certeza
+3ad6200930,conferir,,1,[עֲ]בָדָיו֨,עֲ,עֲ,עֲ,,certeza
+d0dbb3bc68,leitura,vogais,2,[אֱ]לָ֔ה,אֱ,אֵ,אֵ,,certeza
+7369764e41,leitura,consoantes,2,אֱ[לָ֔ה],לָ֔ה,נָ֔ה,לָ֔יו,,certeza
+7532a3306b,variante?,acentos,2,[מָ]ה־,מָ,מָ,מָֽ,,certeza
+b921e32a85,leitura,consoantes,2,[]הַדָּבָ֥ר,,ן,,,certeza
+c10973157e,conferir,,2,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+0de4fde7e9,leitura,vogais acentos,3,[עָ]שִׂ֑יתָה,עָ,עִָ֑,עָ,,certeza
+7b25a4d85f,leitura,consoantes,3,עָ[שִׂ֑י]תָה,שִׂ֑י,ו,שִׂ֑י,,certeza
+0f3c67ca26,conferir,,3,בַּ[עֲ]ב֞וּר,עֲ,עֲ,עֲ,,certeza
+6b1102098b,leitura,vogais,3,חַ[יַ֨],יַ֨,י֨,י֙,,certeza
+b1ae57c326,leitura,acentos,4,וַ[תֵּ֔]בְךְ,תֵּ֔,תֵּ֗,תֵּ֔,,certeza
+5a4fd287ef,variante?,vogais,4,וַתֵּ֔בְ[ךְ],ךְ,ךְ,ךְּ,,certeza
+00fc28f882,leitura,acentos,4,וְ[כַ֥]אֲשֶׁר֨,כַ֥,כַ,כַֽ,,certeza
+7730fdc9f6,conferir,,4,וְכַ֥[אֲ]שֶׁר֨,אֲ,אֲ,אֲ,,certeza
+468cb9001f,leitura,consoantes,6,[חַ]י,חַ,,חַ֔,,certeza
+bf2f39ae9d,leitura,vogais,6,חַ[י],י,יֹ,י,,certeza
+5042771152,variante?,acentos,6,[וָ]אֶבְכֶּ֑ה,וָ,וָ,וָֽ,,certeza
+bce8907e4e,leitura,consoantes,7,יוֹ[רֵ֔]עַ,רֵ֔,דֵ֔,דֵ֔,,certeza
+098b3468ad,variante?,vogais,7,[יְ]חַנַּ֥נִי,יְ,יְ,י,,certeza
+d472166806,conferir,,8,[אֲ]נִ֣י,אֲ,אֲ,אֲ,,certeza
+249be1c42e,leitura,consoantes,8,[ינָ֔]ם,ינָ֔,יְנָ֔,צָ֔,,certeza
+853873d5c6,conferir,,9,לַ[הֲ]שִׁיב֖וֹ,הֲ,הֲ,הֲ,,certeza
+4bea1fd689,conferir,,9,[אֲ]נִי֨,אֲ,אֲ,אֲ,,certeza
+26a6ae6dfb,leitura,acentos,10,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+2583a7550a,leitura,acentos,11,[אֵ֤]ת,אֵ֤,אֵ֔,אֵ֚,,certeza
+6191894453,leitura,vogais,13,עִמָּ֑[הּ],הּ,ה,הּ,,certeza
+2e26275d29,variante?,vogais,13,וַ[יִ]קְרָ֤א,יִ,יִ,י,,certeza
+15a37b682c,conferir,,14,[אֲ]הֵב֥וֹ,אֲ,אֲ,אֲ,,certeza
+661320c041,leitura,consoantes,16,אֶ[ת־],ת־,וכַ,ת־,,certeza
+33f4c84871,conferir,,16,בַּ[עֲ]ב֖וּר,עֲ,עֲ,עֲ,,certeza
+bd3656f7e0,qere esperado,qere,7,יְחַנַּ֥נִי,sem nota,sem nota,וחנני,,revisar
+f1b6ec9f07,qere esperado,qere,13,וַיִקְרָ֤א,sem nota,sem nota,ותקרא,,revisar

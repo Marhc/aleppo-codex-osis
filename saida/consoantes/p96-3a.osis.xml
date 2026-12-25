@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p96-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.17"><milestone type="line" n="1"/>דוד באהבתו אתו כי אהבת <milestone type="line" n="2"/>נפשו אהבו</verse>
+<verse osisID="1Sam.20.18"><milestone type="line" n="3"/><seg type="x-duvidosa">ויאמר</seg> לו יהונתן מחר <milestone type="line" n="4"/>חדש ונפקדת כי יפקד <milestone type="line" n="5"/>מושבך</verse>
+<verse osisID="1Sam.20.19">ושלשת תרד <milestone type="line" n="6"/>מאד ובאת אל המקום <milestone type="line" n="7"/>אשר נסתרת שם ביום <milestone type="line" n="8"/>המעשה וישבת אצל <milestone type="line" n="9"/>האבן האזל</verse>
+<verse osisID="1Sam.20.20">ואני שלשת <milestone type="line" n="10"/>החצים צדה אורה <seg type="x-duvidosa">לשלח</seg> <milestone type="line" n="11"/>לי למטרה</verse>
+<verse osisID="1Sam.20.21">והנה אשלח <milestone type="line" n="12"/>את הנער לך מצא את <milestone type="line" n="13"/>החצים אם אמר אמר <milestone type="line" n="14"/>לנער הנה החצים ממך <milestone type="line" n="15"/>והנה קחנו ובאה <seg type="x-duvidosa">כי</seg> שלום <milestone type="line" n="16"/>לך ואין דבר חי יהוה</verse>
+<verse osisID="1Sam.20.22">ואם <milestone type="line" n="17"/>כה אמר לעלם הנה החצים <milestone type="line" n="18"/>ממך והלאה לך כי שלחך <milestone type="line" n="19"/>יהוה</verse>
+<verse osisID="1Sam.20.23">והדבר אשר דברנו <milestone type="line" n="20"/>אני ואתה הנה יהוה ביני <milestone type="line" n="21"/>ובינך עד עולם</verse>
+<verse osisID="1Sam.20.24"><milestone type="line" n="22"/>ויסתר דוד בשדה <milestone type="line" n="23"/>ויהי החדש וישב המלך <milestone type="line" n="24"/><seg type="x-ketiv"><seg type="x-duvidosa">על</seg></seg><note type="variant" subType="x-incerta"><catchWord>על</catchWord><rdg type="x-qere-sem-nota"/></note> הלחם לאכול</verse>
+<verse osisID="1Sam.20.25">וישב <milestone type="line" n="25"/>המלך על מושבו כפעם <milestone type="line" n="26"/>בפעם אל מושב הקיר <milestone type="line" n="27"/><seg type="x-duvidosa">ויקם</seg> יהונתן וישב אבנר <milestone type="line" n="28"/>מצד שאול ויפקד מקום</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

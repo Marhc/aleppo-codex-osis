@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p111-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.2">
+<verse osisID="2Sam.2.6"><milestone type="line" n="1"/>אנכי אעשה אתכם הטובה <milestone type="line" n="2"/>הזאת אשר עשיתם הדבר <milestone type="line" n="3"/>הזה</verse>
+<verse osisID="2Sam.2.7">ועתה תחזקנה ידיכם <milestone type="line" n="4"/>והיו לבני חיל כי מת אדניכם <milestone type="line" n="5"/>שאול וגם אתי משחו בית <milestone type="line" n="6"/>יהודה למלך עליהם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e17daa9bbf,variante?,acentos,21,[אַ]חֲרֵי־,אַ,אַ,אַֽ,,certeza
+c74b164c00,conferir,,21,אַ[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+44ea909de3,conferir,,23,תַּ[חְ]תָּ֥יו,חְ,חְ,חְ,,certeza
+b8e61b8356,leitura,acentos,23,[אֶ]עֱשֶׂה־,אֶ,אֶ֥,אֶ,,certeza
+7376499d4b,conferir,,23,אֶ[עֱ]שֶׂה־,עֱ,עֱ,עֱ,,certeza
+003c84ac79,leitura,acentos,24,נָ[חָ֗]שׁ,חָ֗,חָ֔,חָ֗,,certeza
+1ce1349a31,conferir,,25,כַּ[אֲ]שֶׁר֩,אֲ,אֲ,אֲ,,certeza
+406a97f9b0,leitura,acentos,26,[דָּ֧]וֶד,דָּ֧,דָּ,דָּ,,certeza
+b2d2736543,leitura,vogais acentos,26,דָּ֧[וֶ]ד,וֶ,וִ,וִ֧,,certeza
+c49ab27c9f,conferir,,26,לְנַ[חֲ]מ֛וֹ,חֲ,חֲ,חֲ,,certeza
+cf3876d490,conferir,,27,[עֲ]בָדָ֖יו,עֲ,עֲ,עֲ,,certeza
+9a929d187b,leitura,vogais,27,[אַ]בִ֑יו,אַ,אֲ,אָ,,certeza

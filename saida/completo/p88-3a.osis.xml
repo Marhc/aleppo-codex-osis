@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p88-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.15">
+<verse osisID="1Sam.15.14"><milestone type="line" n="1"/>קֽוֹל־הַצֹּ֥אן הַזֶּ֖ה בְּאָזְנָ֑י וְק֣וֹל <milestone type="line" n="2"/>הַבָּקָ֔ר אֲשֶׁ֥ר אָנֹכִ֖י שֹׁמֵֽעַ</verse>
+<verse osisID="1Sam.15.15"><milestone type="line" n="3"/>וַיֹּ֨אמֶר שָׁא֜וּל מֵעֲמָלֵקִ֣י <milestone type="line" n="4"/>הֱבִיא֗וּם אֲשֶׁ֨ר חָמַ֤ל הָעָם֙ <milestone type="line" n="5"/>עַל־מֵיטַ֤ב הַצֹּאן֙ וְהַבָּקָ֔ר <milestone type="line" n="6"/>לְמַ֥עַן זְבֹ֖חַ לַיהוָ֣ה אֱלֹהֶ֑יךָ <milestone type="line" n="7"/>וְאֶת־הַיּוֹתֵ֖ר הֶחֱרַֽמְנוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

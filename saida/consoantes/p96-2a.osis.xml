@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p96-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.9"><milestone type="line" n="1"/>הרעה מעם אבי לבוא <milestone type="line" n="2"/>עליך ולא אתה אגיד לך</verse>
+<verse osisID="1Sam.20.10"><milestone type="line" n="3"/>ויאמר דוד אל <milestone type="line" n="4"/>יהונתן מי יגיד לי או מה יענך <milestone type="line" n="5"/>אביך קשה</verse>
+<verse osisID="1Sam.20.11">ויאמר <milestone type="line" n="6"/><seg type="x-duvidosa">יהונתן</seg> אל דוד לכה ונצא <milestone type="line" n="7"/>השדה ויצאו שניהם השדה</verse>
+<verse osisID="1Sam.20.12"><milestone type="line" n="8"/>ויאמר יהונתן אל <milestone type="line" n="9"/>דוד יהוה אלהי ישראל <milestone type="line" n="10"/>כי אחקר את אבי כעת <milestone type="line" n="11"/>מחר השלשית והנה טוב <milestone type="line" n="12"/>אל דוד <seg type="x-duvidosa">ולא</seg> אז אשלח <milestone type="line" n="13"/>אליך וגליתי את אזנך</verse>
+<verse osisID="1Sam.20.13"><seg type="x-duvidosa">כה</seg> <milestone type="line" n="14"/>יעשה יהוה <seg type="x-duvidosa">ליהונתן</seg> וכה <milestone type="line" n="15"/>יסיף כי ייטב אל אבי את <milestone type="line" n="16"/><seg type="x-duvidosa">הרעה</seg> עליך <seg type="x-duvidosa">וגליתי</seg> את <milestone type="line" n="17"/>אזנך ושלחתיך והלכת <milestone type="line" n="18"/>לשלום ויהי יהוה עמך <milestone type="line" n="19"/>כאשר היה עם אבי</verse>
+<verse osisID="1Sam.20.14">ולא <milestone type="line" n="20"/>אם עודני חי <seg type="x-duvidosa">ולא</seg> תעשה <milestone type="line" n="21"/>עמדי חסד יהוה ולא <milestone type="line" n="22"/>אמות</verse>
+<verse osisID="1Sam.20.15">ולא תכרת <seg type="x-duvidosa">את</seg> <milestone type="line" n="23"/>חסדך מעם ביתי עד עולם <milestone type="line" n="24"/>ולא בהכרת יהוה את איבי <milestone type="line" n="25"/>דוד איש מעל פני האדמה</verse>
+<verse osisID="1Sam.20.16"><milestone type="line" n="26"/>ויכרת יהונתן עם בית דוד <milestone type="line" n="27"/>ובקש יהוה מיד איבי דוד</verse>
+<verse osisID="1Sam.20.17"><milestone type="line" n="28"/>ויוסף <seg type="x-duvidosa">יהונתן</seg> להשביע את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

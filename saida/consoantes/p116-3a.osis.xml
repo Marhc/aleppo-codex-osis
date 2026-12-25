@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p116-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.6">
+<verse osisID="2Sam.6.13"><milestone type="line" n="1"/>כי צעדו נשאי ארון יהוה <milestone type="line" n="2"/>ששה צעדים ויזבח שור <milestone type="line" n="3"/>ומריא</verse>
+<verse osisID="2Sam.6.14">ודוד מכרכר בכל <milestone type="line" n="4"/>עז לפני יהוה ודוד חגור <milestone type="line" n="5"/>אפוד בד</verse>
+<verse osisID="2Sam.6.15">ודוד וכל בית <milestone type="line" n="6"/>ישראל מעלים את ארון <milestone type="line" n="7"/>יהוה בתרועה ובקול שופר</verse>
+<verse osisID="2Sam.6.16"><milestone type="line" n="8"/>והיה ארון יהוה בא עיר <milestone type="line" n="9"/>דוד ומיכל בת שאול <milestone type="line" n="10"/>נשקפה בעד החלון ותרא <milestone type="line" n="11"/>את המלך דוד מפזז <milestone type="line" n="12"/>ומכרכר לפני יהוה ותבז <milestone type="line" n="13"/>לו בלבה</verse>
+<verse osisID="2Sam.6.17">ויבאו את ארון <milestone type="line" n="14"/>יהוה ויצגו אתו במקומו <milestone type="line" n="15"/>בתוך האהל אשר נטה <milestone type="line" n="16"/>לו דוד ויעל דוד עלות <milestone type="line" n="17"/>לפני יהוה ושלמים</verse>
+<verse osisID="2Sam.6.18">ויכל <milestone type="line" n="18"/>דוד מהעלות העולה <milestone type="line" n="19"/>והשלמים ויברך את העם <milestone type="line" n="20"/>בשם יהוה צבאות</verse>
+<verse osisID="2Sam.6.19">ויחלק <milestone type="line" n="21"/>לכל העם לכל המון ישראל <milestone type="line" n="22"/>למאיש ועד אשה לאיש <milestone type="line" n="23"/>חלת לחם אחת ואשפר <milestone type="line" n="24"/>אחד ואשישה אחת וילך <milestone type="line" n="25"/>כל העם איש לביתו</verse>
+<verse osisID="2Sam.6.20">וישב <milestone type="line" n="26"/>דוד לברך את ביתו <milestone type="line" n="27"/>ותצא מיכל בת שאול <milestone type="line" n="28"/>לקראת דוד ותאמר מה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

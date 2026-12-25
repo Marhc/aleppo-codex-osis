@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p88-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.15">
+<verse osisID="1Sam.15.10"><milestone type="line" n="14"/>ויהי דבר יהוה אל שמואל <milestone type="line" n="15"/>לאמר</verse>
+<verse osisID="1Sam.15.11">נחמתי כי המלכתי <milestone type="line" n="16"/>את שאול למלך כי שב <milestone type="line" n="17"/><seg type="x-duvidosa">מאחרי</seg> ואת דברי לא <milestone type="line" n="18"/>הקים ויחר לשמואל <milestone type="line" n="19"/>ויזעק אל יהוה כל <seg type="x-duvidosa">הלילה</seg></verse>
+<verse osisID="1Sam.15.12"><milestone type="line" n="20"/>וישכם שמואל לקראת <milestone type="line" n="21"/>שאול בבקר ויגד לשמואל <milestone type="line" n="22"/>לאמר בא שאול הכרמלה <milestone type="line" n="23"/>והנה מציב לו יד ויסב <milestone type="line" n="24"/>ויעבר וירד הגלגל</verse>
+<verse osisID="1Sam.15.13">ויבא <milestone type="line" n="25"/>שמואל אל שאול ויאמר <milestone type="line" n="26"/>לו שאול ברוך אתה <milestone type="line" n="27"/>ליהוה הקימתי את דבר <milestone type="line" n="28"/>יהוה</verse>
+<verse osisID="1Sam.15.14">ויאמר <seg type="x-duvidosa">שמואלו</seg> מה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

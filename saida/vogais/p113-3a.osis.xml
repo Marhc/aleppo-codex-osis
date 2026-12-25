@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p113-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.3">
+<verse osisID="2Sam.3.24"><milestone type="line" n="1"/>מֶה עָשִׂיתָה הִנֵּה בָא אַבְנֵר <milestone type="line" n="2"/>אֵלֶיךָ לָמָּה <seg type="x-duvidosa">זֶּה</seg> שִׁלַּחְתּוֹ וַיֵּלֶךְ <milestone type="line" n="3"/>הָלוֹךְ</verse>
+<verse osisID="2Sam.3.25">יָדַעְתָּ אֶת אַבְנֵר בֶּן <milestone type="line" n="4"/>נֵר כִּי לְפַתֹּתְךָ בָּא וְלָדַעַת <milestone type="line" n="5"/>אֶת מוֹצָאֲךָ וְאֶת <seg type="x-ketiv"><seg type="x-duvidosa">מבָואֶךָ</seg></seg><note type="variant" subType="x-incerta"><catchWord>מבואך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="6"/>וְלָדַעַת אֵת כָּל אֲשֶׁר אַתָּה <milestone type="line" n="7"/>עֹשֶׂה</verse>
+<verse osisID="2Sam.3.26">וַיֵּצֵא יוֹאָב מֵעִם <milestone type="line" n="8"/>דָּוִד וַיִּשְׁלַח מַלְאָכִים אַחֲרֵי <milestone type="line" n="9"/>אַבְנֵר וַיָּשִׁבוּ אֹתוֹ מִבּוֹר <milestone type="line" n="10"/>הַסִּרָה וְדָוִד לֹא יָדָע</verse>
+<verse osisID="2Sam.3.27">וַיָּשָׁב <milestone type="line" n="11"/>אַבְנֵר חֶבְרוֹן וַיַּטֵּהוּ יוֹאָב <milestone type="line" n="12"/>אֶל תּוֹךְ הַשַּׁעַר לְדַבֵּר אִתּוֹ <milestone type="line" n="13"/>בַּשֶּׁלִי וַיַּכֵּהוּ שָׁם הַחֹמֶשׁ <milestone type="line" n="14"/><seg type="x-duvidosa">וַיָּמָת</seg> בְּדַם עֲשָׂה אֵל אָחִיו</verse>
+<verse osisID="2Sam.3.28"><milestone type="line" n="15"/>וַיִּשְׁמַע דָּוִד מֵאַחֲרֵי כֵן <milestone type="line" n="16"/>וַיֹּאמֶר נָקִי אָנֹכִי וּמַמְלַכְתִּי <milestone type="line" n="17"/>מֵעִם יְהוָה עַד עוֹלָם מִדְּמֵי <milestone type="line" n="18"/>אַבְנֵר בֶּן נֵר</verse>
+<verse osisID="2Sam.3.29"><seg type="x-duvidosa">יָחֻלוּ</seg> עַל רֹאשׁ <milestone type="line" n="19"/>יוֹאָב וְאֶל כָּל בֵּית אָבִיו וְאַל <milestone type="line" n="20"/>יִכָּרֵת מִבֵּית יוֹאָב זָב וּמְצֹרָע <milestone type="line" n="21"/>וּמַחֲזִיק בַּפֶּלֶךְ וְנֹפֵל בַּחֶרֶב <milestone type="line" n="22"/>וַחֲסַר לָחֶם</verse>
+<verse osisID="2Sam.3.30">וְיוֹאָב וַאֲבִישַׁי <milestone type="line" n="23"/>אָחִיו הָרְגוּ לְאַבְנֵר עַל אֲשֶׁר <milestone type="line" n="24"/>הֵמִית אֶת עֲשָׂהאֵל אֲחִיהֶם <milestone type="line" n="25"/>בְּגִבְעוֹן בַּמִּלְחָמָה</verse>
+<verse osisID="2Sam.3.31"><milestone type="line" n="26"/>וַיֹּאמֶר דָּוִד אֶל יוֹאָב <milestone type="line" n="27"/>וְאֶל כָּל הָעָם אֲשֶׁר אִתּוֹ <milestone type="line" n="28"/>קִרְעוּ בִגְדֵיכֶם וְחִגְרוּ שַׂקִּים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

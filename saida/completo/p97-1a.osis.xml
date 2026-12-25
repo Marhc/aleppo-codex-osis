@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p97-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.25"><milestone type="line" n="1"/>דָּוִֽד</verse>
+<verse osisID="1Sam.20.26"><seg type="x-duvidosa">וְלֹא־</seg>דִבֶּ֥ר שָׁא֛וּל מְא֖וּמָה <milestone type="line" n="2"/>בַּיּ֣וֹם הַה֑וּא כִּ֤י אָמַר֙ מִקְרֶ֣ה <milestone type="line" n="3"/>ה֔וּא בִּלְתִּ֥י טָה֛וֹר ה֖וּא <seg type="x-duvidosa">כִּי־</seg><milestone type="line" n="4"/>לֹ֥א טָהֽוֹר</verse>
+<verse osisID="1Sam.20.27">וַיְהִ֗י <milestone type="line" n="5"/><seg type="x-duvidosa">מִֽמָּחֳרַ֤ת</seg> הַחֹ֨דֶשׁ֙ הַשֵּׁנִ֔י <milestone type="line" n="6"/>וַיִּפָּקֵ֖ד מְק֣וֹם דָּוִ֑ד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

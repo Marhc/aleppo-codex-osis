@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p124-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.13">
+<verse osisID="2Sam.13.31"><milestone type="line" n="14"/>ויקם המלך ויקרע את בגדיו <milestone type="line" n="15"/>וישכב ארצה וכל עבדיו <milestone type="line" n="16"/>נצבים קרעי בגדים</verse>
+<verse osisID="2Sam.13.32"><milestone type="line" n="17"/>ויען יונדב בן שמעה <milestone type="line" n="18"/>אחי דוד ויאמר אל יאמר <milestone type="line" n="19"/>אדני את <seg type="x-duvidosa">כל</seg> הנערים בני <milestone type="line" n="20"/>המלך המיתו כי אמנון לבדו <milestone type="line" n="21"/>מת כי על פי אבשלום היתה <milestone type="line" n="22"/>שומה מיום ענתו את תמר <milestone type="line" n="23"/>אחתו</verse>
+<verse osisID="2Sam.13.33">ועתה אל ישם אדני <milestone type="line" n="24"/>המלך אל לבו דבר לאמר <milestone type="line" n="25"/>כל בני המלך מתו כי <seg type="x-duvidosa">אם</seg> <milestone type="line" n="26"/>אמנון לבדו מת</verse>
+<verse osisID="2Sam.13.34"><milestone type="line" n="27"/>ויברח אבשלום וישא הנער</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

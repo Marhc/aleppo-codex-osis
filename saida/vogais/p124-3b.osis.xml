@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p124-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.13">
+<verse osisID="2Sam.13.31"><milestone type="line" n="14"/>וַיָּקָם הַמֶּלֶךְ וַיִּקְרַע אֶת בְּגָדָיו <milestone type="line" n="15"/>וַיִּשְׁכַּב אָרְצָה וְכָל עֲבָדָיו <milestone type="line" n="16"/>נִצָּבִים קְרֻעֵי בְגָדִים</verse>
+<verse osisID="2Sam.13.32"><milestone type="line" n="17"/>וַיַּעַן יוֹנָדָב בֶּן שִׁמְעָה <milestone type="line" n="18"/>אֲחִי דָוִד וַיֹּאמֶר אַל יֹאמַר <milestone type="line" n="19"/>אֲדֹנִי אֵת <seg type="x-duvidosa">כָּל</seg> הַנְּעָרִים בְּנֵי <milestone type="line" n="20"/>הַמֶּלֶךְ הֵמִיתוּ כִּי אַמְנוֹן לְבַדּוֹ <milestone type="line" n="21"/>מֵת כִּי עַל פִּי אַבְשָׁלוֹם הָיְתָה <milestone type="line" n="22"/>שׂוּמָה מִיּוֹם עַנֹּתוֹ אֵת תָּמָר <milestone type="line" n="23"/>אֲחֹתוֹ</verse>
+<verse osisID="2Sam.13.33">וְעַתָּה אַל יָשֵׂם אֲדֹנִי <milestone type="line" n="24"/>הַמֶּלֶךְ אֶל לִבּוֹ דָּבָר לֵאמֹר <milestone type="line" n="25"/>כָּל בְּנֵי הַמֶּלֶךְ מֵתוּ כִּי <seg type="x-duvidosa">אִם</seg> <milestone type="line" n="26"/>אַמְנוֹן לְבַדּוֹ מֵת</verse>
+<verse osisID="2Sam.13.34"><milestone type="line" n="27"/>וַיִּבְרַח אַבְשָׁלוֹם וַיִּשָּׂא הַנַּעַר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

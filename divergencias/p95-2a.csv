@@ -1,0 +1,38 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c4c9478156,leitura,acentos,2,הַתְּרָ[פִ֗]ים,פִ֗,פִ֔,פִ֗,,certeza
+81fd9c05c9,leitura,consoantes,3,כְּבִ֣י[ר],ר,ו,ר,,certeza
+6b77f0f9d2,variante?,acentos,3,[הָ]עִיִּ֔י,הָ,הָ,הָֽ,,certeza
+4e13d73242,leitura,consoantes,3,הָעִ[]יִּ֔י,,וִּ,זִּ֔,,certeza
+5d0df7447b,leitura,vogais acentos,3,הָעִ[יִּ֔]י,יִּ֔,י,י,,certeza
+64faa03375,leitura,consoantes,3,הָעִיִּ֔[י],י,ם,ם,,certeza
+03b7562660,variante?,acentos,4,מְ[רַ]אֲשֹׁתָ֑יו,רַ,רַ,רַֽ,,certeza
+e73f2d6552,conferir,,4,מְרַ[אֲ]שֹׁתָ֑יו,אֲ,אֲ,אֲ,,certeza
+cce5daca4f,leitura,consoantes,4,וַתְּכַ֖[ס],ס,ת,ס,,certeza
+9595fab71d,leitura,consoantes,4,בַּבָּ֥[נֶ]ד,נֶ,גֶ,גֶ,,certeza
+efa477e71e,leitura,consoantes,5,מַלְאָ[כִ֖]ים,כִ֖,בִ֖,כִ֖,,certeza
+44d4101321,conferir,,9,הַ[עֲ]ל֨וּ,עֲ,עֲ,עֲ,,certeza
+30f1c214fe,leitura,acentos,9,אֹ[ת֧]וֹ,ת֧,ת֤,ת֧,,certeza
+e9c43be426,conferir,,10,לַ[הֲ]מִת֥וֹ,הֲ,הֲ,הֲ,,certeza
+a6c579ab3d,variante?,consoantes,11,הַמַּלְאָ[בִ֔]ים,בִ֔,בִ֔,כִ֔,,certeza
+38f7d3696c,leitura,vogais acentos,12,הָעִ[זְּ]יִ֖ם,זְּ,זִּ֖,זִּ֖,,certeza
+066a1ada72,leitura,vogais acentos,12,הָעִזְּ[יִ֖]ם,יִ֖,י,י,,certeza
+9e1c8ed124,conferir,,13,מְרַ[אֲ]שֹׁתָ֥יו,אֲ,אֲ,אֲ,,certeza
+2aed68f1b5,leitura,acentos,14,שָׁ[א֜]וּל,א֜,א֨,א֜,,certeza
+9d7e70ad54,leitura,consoantes,14,מִי[בַ֗]ל,בַ֗,כַ֗,כַ֗,,certeza
+55771b9c95,variante?,vogais,18,שַׁלְּ[חֵ֖]נִי,חֵ֖,חֵ֖,חִ֖,,certeza
+4abed6ec76,conferir,,18,[אֲ]מִיתֵ֥ךְ,אֲ,אֲ,אֲ,,certeza
+5433af7d30,leitura,vogais,19,וַיִּמָּ[לֵ֗]ט,לֵ֗,לַ֗,לֵ֗,,certeza
+6fc9977035,leitura,acentos,20,[הָ]רָמָ֔תָה,הָ,הָ֥,הָ,,certeza
+c89cf556ea,leitura,acentos,20,וַ[יַּ]גֶּד־,יַּ,יַּ֨,יַּ֨,,certeza
+f0e8254219,variante?,consoantes,21,[בָּ]ל־,בָּ,בָּ,כָּ,,certeza
+c8fcd549dd,conferir,,21,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+061bc7b56a,variante?,acentos,23,בְּ[נָ]יֹ֥ת,נָ,נָ,נָֽ,,certeza
+714e2e34ec,variante?,consoantes,23,בְּנָ[]יֹ֥ת,,,וֹ,,certeza
+6272151b64,variante?,vogais acentos,23,בְּנָ[יֹ֥]ת,יֹ֥,יֹ֥,י,,certeza
+bec43d3f0d,leitura,vogais,24,בְּנָ[ו]יֹ֖ת,ו,וְ,וֹ,,certeza
+12d8f0f201,variante?,vogais acentos,24,בְּנָו[יֹ֖]ת,יֹ֖,יֹ֖,י,,certeza
+7dc34f0e65,leitura,acentos,26,וַ[יַּ֗]רְא,יַּ֗,יַּ֔,יַּ֗,,certeza
+203170c388,conferir,,26,לַ[הֲ]קַ֤ת,הֲ,הֲ,הֲ,,certeza
+ce3701f189,conferir,,28,[עֲ]לֵיהֶ֑ם,עֲ,עֲ,עֲ,,certeza
+70e72113c4,qere esperado,qere,23,בְּנָיֹ֥ת,sem nota,sem nota,בניות,,revisar
+306f55d945,qere esperado,qere,24,בְּנָויֹ֖ת,sem nota,sem nota,בניות,,revisar

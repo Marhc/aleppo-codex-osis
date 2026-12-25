@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p97-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.39"><milestone type="line" n="1"/>יָדְע֖וּ אֶת־הַדָּבָֽר</verse>
+<verse osisID="1Sam.20.40">וַיִּתֵּ֤ן <milestone type="line" n="2"/>יְהֽוֹנָתָן֙ אֶת־כֵּלָ֔יו אֶל־הַנַּ֖עַר <milestone type="line" n="3"/>אֲשֶׁר־ל֑וֹ וַיֹּ֣אמֶר ל֔וֹ לֵ֖ךְ <milestone type="line" n="4"/>הָבֵ֥יא הָעִֽיר</verse>
+<verse osisID="1Sam.20.41">הַנַּעַר֮ בָּא֒ <milestone type="line" n="5"/>וְדָוִ֗ד קָ֚ם מֵאֵ֣צֶל הַנֶּ֔גֶב <milestone type="line" n="6"/>וַיִּפֹּ֨ל לְאַפָּ֥יו אַ֛רְצָה <milestone type="line" n="7"/>וַיִּשְׁתַּ֖חוּ שָׁלֹ֣שׁ פְּעָמִ֑ים <milestone type="line" n="8"/>וַֽיִּשְּׁק֣וּ׀ אִ֣ישׁ אֶת־רֵעֵ֗הוּ <milestone type="line" n="9"/>וַיִּבְכּוּ֙ אִ֣ישׁ אֶת־רֵעֵ֔הוּ עַד־<milestone type="line" n="10"/>דָּוִ֖ד הִגְדִּֽיל</verse>
+<verse osisID="1Sam.20.42">וַיֹּ֧אמֶר יְהוֹנָתָ֛ן <milestone type="line" n="11"/>לְדָוִ֖ד לֵ֣ךְ לְשָׁל֑וֹם אֲשֶׁר֩ <milestone type="line" n="12"/>נִשְׁבַּ֨עְנוּ שְׁנֵ֜ינוּ אֲנַ֗חְנוּ בְּשֵׁ֤ם <milestone type="line" n="13"/>יְהוָה֙ לֵאמֹ֔ר יְהוָ֞ה יִהְיֶ֣ה׀ <milestone type="line" n="14"/>בֵּינִ֣י וּבֵינֶ֗ךָ וּבֵ֥ין זַרְעִ֛י וּבֵ֥ין <milestone type="line" n="15"/>זַרְעֲךָ֖ עַד־עוֹלָֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

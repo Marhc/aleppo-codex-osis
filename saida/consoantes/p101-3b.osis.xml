@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p101-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.24">
+<verse osisID="1Sam.24.17"><milestone type="line" n="15"/>ויהי ככלות דוד לדבר את <milestone type="line" n="16"/>הדברים האלה אל שאול <milestone type="line" n="17"/>ויאמר שאול הקלך זה <milestone type="line" n="18"/>בני דוד וישא שאול קלו <milestone type="line" n="19"/>ויבך</verse>
+<verse osisID="1Sam.24.18">ויאמר אל דוד צדיק <milestone type="line" n="20"/>אתה ממני כי אתה גמלתני <milestone type="line" n="21"/>הטובה ואני גמלתיך <milestone type="line" n="22"/>הרעה</verse>
+<verse osisID="1Sam.24.19"><seg type="x-ketiv"><seg type="x-duvidosa">ואת</seg></seg><note type="variant" subType="x-incerta"><catchWord>ואת</catchWord><rdg type="x-qere-sem-nota"/></note> הגדת היום את <milestone type="line" n="23"/>אשר עשיתה אתי טובה <milestone type="line" n="24"/>את אשר סגרני יהוה בידך <milestone type="line" n="25"/>ולא הרגתני</verse>
+<verse osisID="1Sam.24.20">וכי ימצא איש <milestone type="line" n="26"/>את איבו ושלחו בדרך <milestone type="line" n="27"/>טובה ויהוה ישלמך טובה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p115-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.5">
+<verse osisID="2Sam.5.11"><milestone type="line" n="17"/>וַ֠יִּשְׁלַח חִירָ֨ם <seg type="x-duvidosa">מֶלֶךְ־</seg>צֹ֥ר <milestone type="line" n="18"/>מַלְאָכִים֮ אֶל־דָּוִד֒ וַעֲצֵ֣י <milestone type="line" n="19"/>אֲרָזִ֔ים וְחָרָשֵׁ֣י עֵ֔ץ וְחָרָשֵׁ֖י <milestone type="line" n="20"/>אֶ֣בֶן קִ֑יר וַיִּבְנוּ־בַ֖יִת לְדָוִֽד</verse>
+<verse osisID="2Sam.5.12"><milestone type="line" n="21"/>וַיֵּ֣דַע דָּוִ֔ד כִּֽי־הֱכִינ֧וֹ יְהוָ֛ה <milestone type="line" n="22"/>לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְכִי֙ <milestone type="line" n="23"/>נִשֵּׂ֣א מַמְלַכְתּ֔וֹ בַּעֲב֖וּר עַמּ֥וֹ <milestone type="line" n="24"/>יִשְׂרָאֵֽל</verse>
+<verse osisID="2Sam.5.13">וַיִּקַּח֩ דָּוִ֨ד <milestone type="line" n="25"/>ע֜וֹד פִּֽלַגְשִׁ֤ים וְנָשִׁים֙ מִיר֣וּשָׁלִַ֔ם <milestone type="line" n="26"/>אַחֲרֵ֖י בֹּא֣וֹ מֵחֶבְר֑וֹן <seg type="x-duvidosa">וַיִּוָּ֥לְדּוּ</seg> <milestone type="line" n="27"/>ע֛וֹד לְדָוִ֖ד בָּנִ֥ים וּבָנֽוֹת</verse>
+<verse osisID="2Sam.5.14">וְאֵ֗לֶּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

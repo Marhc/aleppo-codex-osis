@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p116-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.6">
+<verse osisID="2Sam.6.5"><milestone type="line" n="1"/>ובכנרות ובנבלים <seg type="x-duvidosa">ובתפים</seg> <milestone type="line" n="2"/>ובמנענעים <seg type="x-duvidosa">ובצלצלים</seg></verse>
+<verse osisID="2Sam.6.6"><milestone type="line" n="3"/>ויבאו עד גרן נכון וישלח <milestone type="line" n="4"/><seg type="x-duvidosa">עזא</seg> אל ארון האלהים <milestone type="line" n="5"/>ויאחז בו כי <seg type="x-duvidosa">שמטו</seg> הבקר</verse>
+<verse osisID="2Sam.6.7"><milestone type="line" n="6"/><seg type="x-duvidosa">ויחר</seg> אף יהוה בעזה ויכהו <milestone type="line" n="7"/>שם האלהים על השל <milestone type="line" n="8"/>וימת שם עם ארון האלהים</verse>
+<verse osisID="2Sam.6.8"><milestone type="line" n="9"/>ויחר לדוד על אשר פרץ <milestone type="line" n="10"/>יהוה פרץ בעזה ויקרא <milestone type="line" n="11"/>למקום ההוא פרץ עזה <milestone type="line" n="12"/>עד היום הזה</verse>
+<verse osisID="2Sam.6.9">וירא דוד <milestone type="line" n="13"/>את יהוה ביום ההוא <milestone type="line" n="14"/>ויאמר איך יבוא אלי ארון <milestone type="line" n="15"/>יהוה</verse>
+<verse osisID="2Sam.6.10"><seg type="x-duvidosa">ולא</seg> אבה דוד להסיר <milestone type="line" n="16"/>אליו את ארון יהוה על <milestone type="line" n="17"/>עיר דוד ויטהו דוד בית <milestone type="line" n="18"/>עבד <seg type="x-duvidosa">אדום</seg> הגתי</verse>
+<verse osisID="2Sam.6.11">וישב <milestone type="line" n="19"/>ארון יהוה בית עבד אדם <milestone type="line" n="20"/>הגתי שלשה חדשים ויברך <milestone type="line" n="21"/>יהוה את עבד אדם ואת <milestone type="line" n="22"/>כל ביתו</verse>
+<verse osisID="2Sam.6.12">ויגד למלך דוד <milestone type="line" n="23"/>לאמר ברך יהוה את בית <milestone type="line" n="24"/>עבד אדם ואת כל אשר <milestone type="line" n="25"/>לו בעבור ארון האלהים <milestone type="line" n="26"/>וילך דוד ויעל את ארון <milestone type="line" n="27"/>האלהים מבית עבד אדם <milestone type="line" n="28"/>עיר דוד בשמחה</verse>
+<verse osisID="2Sam.6.13">ויהי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

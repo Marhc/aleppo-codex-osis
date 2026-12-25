@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p100-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.23">
+<verse osisID="1Sam.23.19"><milestone type="line" n="2"/>אשר מימין הישימון</verse>
+<verse osisID="1Sam.23.20">ועתה <milestone type="line" n="3"/>לכל אות נפשך המלך <milestone type="line" n="4"/>לרדת רד ולנו הסגירו ביד <milestone type="line" n="5"/>המלך</verse>
+<verse osisID="1Sam.23.21">ויאמר שאול <milestone type="line" n="6"/>ברוכים אתם <seg type="x-duvidosa">ליהוה</seg> כי <milestone type="line" n="7"/>חמלתם עלי</verse>
+<verse osisID="1Sam.23.22">לכו נא הכינו <milestone type="line" n="8"/>עוד ודעו וראו את מקומו <milestone type="line" n="9"/>אשר <seg type="x-duvidosa">תהיה</seg> רגלו מי ראהו <milestone type="line" n="10"/>שם כי אמר אלי ערום <milestone type="line" n="11"/>יערם הוא</verse>
+<verse osisID="1Sam.23.23">וראו ודעו מכל <milestone type="line" n="12"/><seg type="x-duvidosa">המחבאים</seg> אשר יתחבא <milestone type="line" n="13"/>שם ושבתם אלי אל נכון <milestone type="line" n="14"/>והלכתי אתכם והיה אם <milestone type="line" n="15"/>ישנו בארץ וחפשתי אתו <milestone type="line" n="16"/>בכל אלפי יהודה</verse>
+<verse osisID="1Sam.23.24">ויקומו <milestone type="line" n="17"/>וילכו זיפה לפני שאול <milestone type="line" n="18"/>ודוד ואנשיו במדבר מעון <milestone type="line" n="19"/>בערבה אל ימין הישימון</verse>
+<verse osisID="1Sam.23.25"><milestone type="line" n="20"/>וילך שאול ואנשיו לבקש <milestone type="line" n="21"/>ויגדו לדוד וירד הסלע <milestone type="line" n="22"/>וישב במדבר מעון וישמע <milestone type="line" n="23"/>שאול וירדף אחרי דוד <milestone type="line" n="24"/>מדבר מעון</verse>
+<verse osisID="1Sam.23.26">וילך שאול <milestone type="line" n="25"/>מצד ההר מזה ודוד ואנשיו <milestone type="line" n="26"/><seg type="x-duvidosa">מצד</seg> ההר מזה ויהי דוד <milestone type="line" n="27"/>נחפז ללכת מפני שאול <milestone type="line" n="28"/>ושאול ואנשיו עטרים <milestone type="line" n="29"/>אל דוד ואל אנשיו לתפשם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

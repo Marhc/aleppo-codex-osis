@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p98-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.21">
+<verse osisID="1Sam.21.10"><milestone type="line" n="1"/>הַכֹּהֵ֗ן חֶרֶב֩ גָּלְיָ֨ת הַפְּלִשְׁתִּ֜י <milestone type="line" n="2"/>אֲשֶׁר־הִכִּ֣יתָ׀ בְּעֵ֣מֶק הָאֵלָ֗ה <milestone type="line" n="3"/>הִנֵּה־הִ֞יא לוּטָ֣ה בַשִּׂמְלָה֮ <milestone type="line" n="4"/>אַחֲרֵ֣י הָאֵפוֹד֒ אִם־אֹתָ֤הּ <milestone type="line" n="5"/><seg type="x-duvidosa">תִּֽקַּח־</seg>לְךָ֙ קָ֔ח כִּ֣י אֵ֥ין אַחֶ֛רֶת <milestone type="line" n="6"/>זוּלָתָ֖הּ בָּזֶ֑ה וַיֹּ֧אמֶר <milestone type="line" n="7"/>דָּוִ֛ד אֵ֥ין כָּמ֖וֹהָ תְּנֶ֥נָּה לִּֽי</verse>
+<verse osisID="1Sam.21.11"><milestone type="line" n="8"/>וַיָּ֣קָם דָּוִ֔ד וַיִּבְרַ֥ח בַּיּוֹם־הַה֖וּא <milestone type="line" n="9"/>מִפְּנֵ֣י שָׁא֑וּל וַיָּבֹ֕א אֶל־<milestone type="line" n="10"/>אָכִ֖ישׁ מֶ֥לֶךְ גַּֽת</verse>
+<verse osisID="1Sam.21.12">וַיֹּ֨אמְר֜וּ <milestone type="line" n="11"/>עַבְדֵ֤י אָכִישׁ֙ אֵלָ֔יו הֲלוֹא־<milestone type="line" n="12"/>זֶ֥ה דָוִ֖ד מֶ֣לֶךְ הָאָ֑רֶץ הֲל֣וֹא <milestone type="line" n="13"/>לָזֶ֗ה יַעֲנ֤וּ בַמְּחֹלוֹת֙ לֵאמֹ֔ר <milestone type="line" n="14"/>הִכָּ֤ה שָׁאוּל֙ <seg type="x-ketiv">בַּאֲלָפָ֔ו</seg><note type="variant" subType="x-incerta"><catchWord>באלפו</catchWord><rdg type="x-qere-sem-nota"/></note> וְדָוִ֖ד <milestone type="line" n="15"/><seg type="x-ketiv">בְּרִבְבֹתָֽו</seg><note type="variant" subType="x-incerta"><catchWord>ברבבתו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="1Sam.21.13">וַיָּ֧שֶׂם דָּוִ֛ד אֶת־<milestone type="line" n="16"/>הַדְּבָרִ֥ים הָאֵ֖לֶּה בִּלְבָב֑וֹ <milestone type="line" n="17"/>וַיִּרָ֣א מְאֹ֔ד מִפְּנֵ֖י אָכִ֥ישׁ <seg type="x-duvidosa">מֶלֶךְ־</seg><milestone type="line" n="18"/>גַּֽת</verse>
+<verse osisID="1Sam.21.14">וַיְשַׁנּ֤וֹ אֶת־טַעְמוֹ֙ בְּעֵ֣ינֵיהֶ֔ם <milestone type="line" n="19"/>וַיִּתְהֹלֵ֖ל בְּיָדָ֑ם <seg type="x-ketiv">וַיְתָו֙</seg><note type="variant" subType="x-incerta"><catchWord>ויתו</catchWord><rdg type="x-qere-sem-nota"/></note> עַל־<milestone type="line" n="20"/>דַּלְת֣וֹת הַשַּׁ֔עַר וַיּ֥וֹרֶד רִיר֖וֹ <milestone type="line" n="21"/>אֶל־זְקָנֽוֹ</verse>
+<verse osisID="1Sam.21.15">וַיֹּ֥אמֶר <milestone type="line" n="22"/>אָכִ֖ישׁ אֶל־עֲבָדָ֑יו הִנֵּ֤ה תִרְאוּ֙ <milestone type="line" n="23"/>אִ֣ישׁ מִשְׁתַּגֵּ֔עַ לָ֛מָּה תָּבִ֥יאוּ <milestone type="line" n="24"/>אֹת֖וֹ אֵלָֽי</verse>
+<verse osisID="1Sam.21.16">חֲסַ֤ר מְשֻׁגָּעִים֙ <milestone type="line" n="25"/>אָ֔נִי <seg type="x-duvidosa">כִּי־</seg>הֲבֵאתֶ֣ם אֶת־זֶ֔ה <milestone type="line" n="26"/>לְהִשְׁתַּגֵּ֖עַ עָלָ֑י הֲזֶ֖ה יָב֥וֹא <milestone type="line" n="27"/>אֶל־בֵּיתִֽי</verse>
+</chapter>
+<chapter osisID="1Sam.22">
+<verse osisID="1Sam.22.1"><milestone type="line" n="28"/>וַיֵּ֤לֶךְ דָּוִד֙ מִשָּׁ֔ם וַיִּמָּלֵ֖ט אֶל־</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

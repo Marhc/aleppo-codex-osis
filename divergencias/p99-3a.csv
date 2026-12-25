@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+90f5ab3eab,conferir,,1,כֹּ[הֲ]נֵ֥י,הֲ,הֲ,הֲ,,certeza
+ce999d8f4c,conferir,,3,יָדַ֜[עְ]תִּי,עְ,עְ,עְ,,certeza
+53be82f382,variante?,acentos,3,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+78f28a11d3,variante?,vogais acentos,4,דּוֹ[יֵ֣]ג,יֵ֣,יֵ֣,י,,certeza
+f385df35c5,conferir,,4,הָ[אֲ]דֹמִ֔י,אֲ,אֲ,אֲ,,certeza
+333c8a12b5,conferir,,7,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+f7af189844,leitura,consoantes,8,יְ[כַ]קֵּ֣שׁ,כַ,בַ,בַ,,certeza
+0e6da501f5,leitura,acentos,12,בִּקְ[עִ]ילָ֔ה,עִ,עִ֔,עִ,,certeza
+05d416b655,variante?,vogais,13,הַ[גָּ]רָנ֥וֹת,גָּ,גָּ,גֳּ,,certeza
+c1348c2b34,leitura,consoantes,13,הַגָּ[רָ]נ֥וֹת,רָ,דָ,רָ,,certeza
+aea7b549fd,leitura,acentos,14,הַאֵ[לֵ֖]ךְ,לֵ֖,לֵ֥,לֵ֣,,certeza
+815b424dd0,leitura,vogais acentos,17,דָּ[וֻ֗]ד,וֻ֗,וֹ֔,וִ֗,,certeza
+50b4afc88e,leitura,acentos,17,[לֵ֤]ךְ,לֵ֤,לֵ֑,לֵ֚,,certeza
+1c7813ebf9,conferir,,18,וְהוֹשַׁ[עְ]תָּ֖,עְ,עְ,עְ,,certeza
+180b6c858f,conferir,,20,[אֲ]נַ֥חְנוּ,אֲ,אֲ,אֲ,,certeza
+2b4e077fbf,leitura,acentos,20,אֲ[נַ֥]חְנוּ,נַ֥,נַ֖,נַ֥,,certeza
+a3a26e31ae,conferir,,20,אֲנַ֥[חְ]נוּ,חְ,חְ,חְ,,certeza
+1b66a72708,leitura,acentos,20,[בִּ]יהוּדָ֖ה,בִּ,בִּ֥,בִּֽ,,certeza
+aacff7849b,variante?,acentos,22,[מַ]עַרְכ֖וֹת,מַ,מַ,מַֽ,,certeza
+ce99e97a60,leitura,consoantes,23,דָּוִ[ר֨],ר֨,ד֨,ד֙,,certeza
+395bd0eecc,variante?,vogais,23,לִשְׁ[א֣]וֹל,א֣,א֣,אֹ֣,,certeza
+38bc162528,variante?,consoantes,23,לִשְׁא֣[וֹ]ל,וֹ,וֹ,,,certeza
+015dd36ffb,variante?,acentos,24,[בַּ]יהוָ֔ה,בַּ,בַּ,בַּֽ,,certeza
+2a5c45279f,conferir,,24,וַ֥יַּ[עֲ]נֵ֖הוּ,עֲ,עֲ,עֲ,,certeza
+bea2c9540c,variante?,acentos,25,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+9543fc8b03,conferir,,25,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+c4d6ef2233,leitura,consoantes,27,דָּ[יִ]ד֩,יִ,וִ,וִ,,certeza
+8f68a41b16,leitura,vogais acentos,27,דָּיִ[ד֩],ד֩,דַ֡,ד֩,,certeza
+5b6f6baeb8,leitura,consoantes,27,[יַ]אֲנָשָׁ֨ו,יַ,וַ,וַ,,certeza
+8954405966,conferir,,27,יַ[אֲ]נָשָׁ֨ו,אֲ,אֲ,אֲ,,certeza
+3b818e20d1,qere esperado,qere,4,דּוֹיֵ֣ג,sem nota,sem nota,דואג,,revisar
+2d0932245b,qere esperado,qere,27,יַאֲנָשָׁ֨ו,sem nota,sem nota,ואנשיו,,revisar

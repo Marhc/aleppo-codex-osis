@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p91-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.17">
+<verse osisID="1Sam.17.13"><milestone type="line" n="1"/><seg type="x-duvidosa">הלכו</seg> במלחמה אליאב <milestone type="line" n="2"/>הבכור ומשנהו אבינדב <milestone type="line" n="3"/>והשלשי שמה</verse>
+<verse osisID="1Sam.17.14">ודוד הוא <milestone type="line" n="4"/>הקטן ושלשה הגדלים <milestone type="line" n="5"/>הלכו אחרי שאול</verse>
+<verse osisID="1Sam.17.15"><milestone type="line" n="6"/>ודוד הלך ושב מעל <milestone type="line" n="7"/>שאול לרעות את צאן <milestone type="line" n="8"/>אביו בית לחם</verse>
+<verse osisID="1Sam.17.16">ויגש <milestone type="line" n="9"/>הפלשתי השכם והערב <milestone type="line" n="10"/>ויתיצב ארבעים יום</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

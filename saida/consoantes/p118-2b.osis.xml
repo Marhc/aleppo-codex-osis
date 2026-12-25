@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p118-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.8">
+<verse osisID="2Sam.8.1"><milestone type="line" n="15"/>ויהי אחרי כן ויך דוד את <milestone type="line" n="16"/>פלשתים ויכניעם ויקח <milestone type="line" n="17"/>דוד את מתג האמה מיד <milestone type="line" n="18"/>פלשתים</verse>
+<verse osisID="2Sam.8.2">ויך את מואב <milestone type="line" n="19"/>וימדדם בחבל השכב <milestone type="line" n="20"/>אותם ארצה וימדד שני <milestone type="line" n="21"/>חבלים להמית ומלא החבל <milestone type="line" n="22"/>להחיות ותהי מואב לדוד <milestone type="line" n="23"/>לעבדים נשאי מנחה</verse>
+<verse osisID="2Sam.8.3"><milestone type="line" n="24"/>ויך דוד את הדדעזר בן <milestone type="line" n="25"/>רחב מלך צובה בלכתו <milestone type="line" n="26"/>להשיב ידו בנהר<note type="variant" subType="x-incerta"><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="2Sam.8.4">וילכד <milestone type="line" n="27"/>דוד ממנו אלף ושבע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

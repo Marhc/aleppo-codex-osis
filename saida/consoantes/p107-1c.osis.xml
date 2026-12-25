@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p107-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.28">
+<verse osisID="1Sam.28.21"><milestone type="line" n="7"/>אליו הנה <seg type="x-duvidosa">שמעה</seg> <seg type="x-duvidosa">שפחתך</seg> <milestone type="line" n="8"/>בקולך ואשים נפשי בכפי <milestone type="line" n="9"/>ואשמע את דבריך אשר <milestone type="line" n="10"/>דברת אלי</verse>
+<verse osisID="1Sam.28.22">ועתה שמע נא <milestone type="line" n="11"/>גם אתה בקול שפחתך <milestone type="line" n="12"/><seg type="x-duvidosa">ואשמה</seg> <seg type="x-duvidosa">לפניך</seg> פת לחם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

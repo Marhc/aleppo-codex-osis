@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p94-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.18">
+<verse osisID="1Sam.18.21"><milestone type="line" n="1"/><seg type="x-duvidosa">ננהלוותהילולמוקשותהיבוידפלשתיםויאמרשאולאלדודבשתיםת</seg> תחתן בי היום</verse>
+<verse osisID="1Sam.18.22">ויצו שאול <milestone type="line" n="2"/>את עבדו דברו אל דוד <milestone type="line" n="3"/>בלט לאמר הנה חפץ בך <milestone type="line" n="4"/>המלך וכל עבדיו אהבוך <milestone type="line" n="5"/>ועתה התחתן במלך</verse>
+<verse osisID="1Sam.18.23">וידברו <milestone type="line" n="6"/>עבדי שאול באזני דוד <milestone type="line" n="7"/>את הדברים האלה ויאמר <milestone type="line" n="8"/>דוד <seg type="x-duvidosa">הנקלה</seg> בעיניכם <milestone type="line" n="9"/>התחתן במלך ואנכי איש <milestone type="line" n="10"/>רש ונקלה</verse>
+<verse osisID="1Sam.18.24">ויגדו עבדי <milestone type="line" n="11"/>שאול לו לאמר כדברים <milestone type="line" n="12"/>האלה דבר דוד</verse>
+<verse osisID="1Sam.18.25">ויאמר <milestone type="line" n="13"/>שאול <seg type="x-duvidosa">כה</seg> תאמרו <seg type="x-duvidosa">לדוד</seg> אין <milestone type="line" n="14"/>חפץ למלך במהר כי במאה <milestone type="line" n="15"/>ערלות פלשתים להנקם <milestone type="line" n="16"/>באיבי המלך ושאול חשב <milestone type="line" n="17"/>להפיל את <seg type="x-duvidosa">דוד</seg> ביד פלשתים</verse>
+<verse osisID="1Sam.18.26"><milestone type="line" n="18"/>ויגדו עבדיו לדוד את <milestone type="line" n="19"/>הדברים האלה וישר הדבר <milestone type="line" n="20"/><seg type="x-duvidosa">בעיני</seg> דוד להתחתן במלך <milestone type="line" n="21"/>ולא מלאו הימים</verse>
+<verse osisID="1Sam.18.27">ויקם דוד <milestone type="line" n="22"/>וילך הוא ואנשיו ויך <milestone type="line" n="23"/><seg type="x-duvidosa">בפלשתים</seg> מאתים איש <milestone type="line" n="24"/>ויבא דוד את ערלתיהם <milestone type="line" n="25"/>וימלאום למלך להתחתן <milestone type="line" n="26"/>במלך ויתן לו שאול את <milestone type="line" n="27"/>מיכל בתו לאשה</verse>
+<verse osisID="1Sam.18.28"><milestone type="line" n="28"/>וירא שאול וידע כי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

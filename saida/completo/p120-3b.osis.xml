@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p120-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.11">
+<verse osisID="2Sam.11.1"><milestone type="line" n="14"/>וַיְהִי֩ לִתְשׁוּבַ֨ת הַשָּׁנָ֜ה <milestone type="line" n="15"/>לְעֵ֣ת׀ צֵ֣את <seg type="x-duvidosa">הַמְּלָאכִ֗ים</seg> <milestone type="line" n="16"/>וַיִּשְׁלַ֣ח דָּוִ֡ד אֶת־יוֹאָב֩ וְאֶת־<milestone type="line" n="17"/>עֲבָדָ֨יו עִמּ֜וֹ וְאֶת־כָּל־<milestone type="line" n="18"/>יִשְׂרָאֵ֗ל וַיַּשְׁחִ֨תוּ֙ אֶת־בְּנֵ֣י <milestone type="line" n="19"/>עַמּ֔וֹן וַיָּצֻ֖רוּ עַל־רַבָּ֑ה וְדָוִ֖ד <milestone type="line" n="20"/>יוֹשֵׁ֥ב בִּירוּשָׁלִָֽם</verse>
+<verse osisID="2Sam.11.2">וַיְהִ֣י׀ <milestone type="line" n="21"/>לְעֵ֣ת הָעֶ֗רֶב וַיָּ֨קָם דָּוִ֜ד <milestone type="line" n="22"/>מֵעַ֤ל מִשְׁכָּבוֹ֙ וַיִּתְהַלֵּךְ֙ עַל־<milestone type="line" n="23"/><seg type="x-duvidosa">גַּ֣ג</seg> בֵּית־הַמֶּ֔לֶךְ וַיַּ֥רְא אִשָּׁ֛ה <milestone type="line" n="24"/>רֹחֶ֖צֶת מֵעַ֣ל הַגָּ֑ג וְהָ֣אִשָּׁ֔ה <milestone type="line" n="25"/>טוֹבַ֥ת מַרְאֶ֖ה מְאֹֽד</verse>
+<verse osisID="2Sam.11.3">וַיִּשְׁלַ֣ח <milestone type="line" n="26"/>דָּוִ֔ד וַיִּדְרֹ֖שׁ לָאִשָּׁ֑ה <milestone type="line" n="27"/>וַיֹּ֗אמֶר הֲלוֹא־זֹאת֙ בַּת־</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

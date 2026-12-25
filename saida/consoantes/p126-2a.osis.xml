@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p126-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.14">
+<verse osisID="2Sam.14.25"><milestone type="line" n="1"/>איש יפה בכל ישראל להלל <milestone type="line" n="2"/>מאד מכף רגלו ועד קדקדו <milestone type="line" n="3"/>לא היה בו מום</verse>
+<verse osisID="2Sam.14.26">ובגלחו את <milestone type="line" n="4"/>ראשו <seg type="x-duvidosa">והיה</seg> מקץ ימים לימים <milestone type="line" n="5"/>אשר יגלח <seg type="x-duvidosa">כי</seg> כבד עליו <milestone type="line" n="6"/>וגלחו ושקל את שער ראשו <milestone type="line" n="7"/>מאתים שקלים באבן המלך</verse>
+<verse osisID="2Sam.14.27"><milestone type="line" n="8"/>ויולדו לאבשלום שלושה <milestone type="line" n="9"/>בנים ובת אחת ושמה תמר <milestone type="line" n="10"/>היא היתה אשה יפת מראה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p121-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.11">
+<verse osisID="2Sam.11.17"><milestone type="line" n="1"/>אוריה החתי</verse>
+<verse osisID="2Sam.11.18">וישלח יואב <milestone type="line" n="2"/>ויגד לדוד את כל דברי <milestone type="line" n="3"/>המלחמה</verse>
+<verse osisID="2Sam.11.19"><seg type="x-duvidosa">ויצו</seg> את המלאך <milestone type="line" n="4"/>לאמר ככלותך את כל דברי <milestone type="line" n="5"/>המלחמה לדבר אל המלך</verse>
+<verse osisID="2Sam.11.20"><milestone type="line" n="6"/>והיה אם תעלה חמת המלך <milestone type="line" n="7"/>ואמר לך מדוע נגשתם אל <milestone type="line" n="8"/>העיר להלחם הלוא ידעתם <milestone type="line" n="9"/>את אשר ירו מעל החומה</verse>
+<verse osisID="2Sam.11.21"><milestone type="line" n="10"/>מי הכה את אבימלך בן <milestone type="line" n="11"/>ירבשת הלוא אשה השליכה <milestone type="line" n="12"/>עליו פלח רכב מעל החומה <milestone type="line" n="13"/>וימת בתבץ למה נגשתם אל <milestone type="line" n="14"/>החומה ואמרת <seg type="x-duvidosa">גם</seg> עבדך <milestone type="line" n="15"/>אוריה החתי מת</verse>
+<verse osisID="2Sam.11.22">וילך <milestone type="line" n="16"/>המלאך ויבא ויגד לדוד את <milestone type="line" n="17"/>כל אשר שלחו יואב</verse>
+<verse osisID="2Sam.11.23">ויאמר <milestone type="line" n="18"/>המלאך אל דוד כי גברו <milestone type="line" n="19"/>עלינו האנשים ויצאו אלינו <milestone type="line" n="20"/>השדה ונהיה עליהם עד <milestone type="line" n="21"/>פתח השער</verse>
+<verse osisID="2Sam.11.24"><seg type="x-ketiv">ויראו</seg><note type="variant" subType="x-incerta"><catchWord>ויראו</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">המוראים</seg><note type="variant" subType="x-incerta"><catchWord>המוראים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="22"/>אל עבדך מעל החומה <milestone type="line" n="23"/>וימותו מעבדי המלך וגם <milestone type="line" n="24"/>עבדך אוריה החתי מת</verse>
+<verse osisID="2Sam.11.25"><milestone type="line" n="25"/>ויאמר דוד אל <milestone type="line" n="26"/>המלאך כה תאמר אל יואב <milestone type="line" n="27"/>אל ירע <seg type="x-duvidosa">בעיניך</seg> את הדבר הזה <milestone type="line" n="28"/>כי כזה וכזה תאכל החרב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

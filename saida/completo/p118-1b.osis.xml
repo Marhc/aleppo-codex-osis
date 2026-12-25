@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p118-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.7">
+<verse osisID="2Sam.7.27"><milestone type="line" n="29"/><seg type="x-duvidosa">כִּֽי־אַתָּה֩יְ</seg> <seg type="x-duvidosa">הוּהצְבָא֜וֹתאֱלֹהֵ֣ייִשְׂרָאֵ֗לגָּלִ֜יתָהאֶת־אֹ֤זֶןעַבְדְּךָ֙לֵאמֹ֔רבַּ֖יִתאֶבְנֶה־לָּ֑ךְעַל־</seg><seg type="x-duvidosa">כֵּ֗־</seg><seg type="x-duvidosa">ןמָצָ֤אעַבְדְּךָ֙אֶת־לִבּ֔וֹ</seg> <seg type="x-duvidosa">לְהִתְפַּלֵּ֣לאֵלֶ֔י</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

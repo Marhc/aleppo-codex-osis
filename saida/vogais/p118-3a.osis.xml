@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p118-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.8">
+<verse osisID="2Sam.8.4"><milestone type="line" n="1"/>מֵאוֹת פָּרָשִׁים וְעֶשְׂרִים <milestone type="line" n="2"/>אֶלֶף אִישׁ רַגְלִי וַיְעַקֵּר דָּוִד <milestone type="line" n="3"/>אֶת כָּל הָרֶכֶב וַיּוֹתֵר מִמֶּנּוּ <milestone type="line" n="4"/>מֵאָה רָכֶב</verse>
+<verse osisID="2Sam.8.5">וַתָּבֹא אֲרַם <milestone type="line" n="5"/>דַּמֶּשֶׂק לַעְזֹר לַהֲדַדְעֶזֶר <milestone type="line" n="6"/>מֶלֶךְ צוֹבָה <seg type="x-duvidosa">וַיַּךְ</seg> דָּוִד בַּאֲרָם <milestone type="line" n="7"/>עֶשְׂרִים וּשְׁנַיִם אֶלֶף אִישׁ</verse>
+<verse osisID="2Sam.8.6"><milestone type="line" n="8"/>וַיָּשֶׂם דָּוִד נְצִבִים בַּאֲרַם <milestone type="line" n="9"/>דַּמֶּשֶׂק וַתְּהִי אֲרָם לְדָוִד <milestone type="line" n="10"/>לַעֲבָדִים נוֹשְׂאֵי מִנְחָה <milestone type="line" n="11"/>וַיֹּשַׁע יְהוָה אֶת דָּוִד בְּכֹל <milestone type="line" n="12"/>אֲשֶׁר הָלָךְ</verse>
+<verse osisID="2Sam.8.7">וַיִּקַּח דָּוִד אֵת <milestone type="line" n="13"/>שִׁלְטֵי הַזָּהָב אֲשֶׁר הָיוּ <milestone type="line" n="14"/>אֶל עַבְדֵי הֲדַדְעָזֶר וַיְבִיאֵם <milestone type="line" n="15"/>יְרוּשָׁלִָם</verse>
+<verse osisID="2Sam.8.8">וּמִבֶּטַח וּמִבֵּרֹתַי <milestone type="line" n="16"/>עָרֵי הֲדַדְעָזֶר לָקַח הַמֶּלֶךְ <milestone type="line" n="17"/><seg type="x-duvidosa">דָּוד</seg> נְחֹשֶׁת הַרְבֵּה מְאֹד</verse>
+<verse osisID="2Sam.8.9"><milestone type="line" n="18"/>וַיִּשְׁמַע תֹּעִי מֶלֶךְ <milestone type="line" n="19"/>חֲמָת כִּי הִכָּה דָוִד אֵת <milestone type="line" n="20"/>כָּל חֵיל הֲדַדְעָזֶר</verse>
+<verse osisID="2Sam.8.10">וַיִּשְׁלַח <milestone type="line" n="21"/>תֹּעִי אֶת יוֹרָם <seg type="x-duvidosa">בְּנוֹ</seg> אֶל <milestone type="line" n="22"/>הַמֶּלֶךְ דָּוִד לִשְׁאָל לוֹ <milestone type="line" n="23"/>לְשָׁלוֹם וּלְבָרֲכוֹ <seg type="x-duvidosa">עַל</seg> אֲשֶׁר <milestone type="line" n="24"/>נִלְחַם בַּהֲדַדְעֶזֶר וַיַּכֵּהוּ <milestone type="line" n="25"/>כִּי אִישׁ מִלְחֲמוֹת תֹּעִי <milestone type="line" n="26"/>הָיָה הֲדַדְעָזֶר וּבְיָדוֹ הָיוּ <milestone type="line" n="27"/>כְּלֵי כֶסֶף וּכְלֵי זָהָב וּכְלֵי <milestone type="line" n="28"/>נְחֹשֶׁת</verse>
+<verse osisID="2Sam.8.11">גַּם אֹתָם הִקְדִּישׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

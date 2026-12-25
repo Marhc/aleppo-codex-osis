@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+99115cbf43,conferir,,15,אַ֥[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+03d6bdb27a,leitura,consoantes,18,וַ[יַּ֣]ךְ,יַּ֣,נַּ֣,יַּ֣,,certeza
+fdd71d7dd8,conferir,,21,[חֲ]בָלִים֨,חֲ,חֲ,חֲ,,certeza
+e348829d8f,leitura,consoantes,21,הַחֶ֖[בֶ]ל,בֶ,נֶ,בֶ,,certeza
+1973db3585,conferir,,22,לְהַ[חֲ]י֑וֹת,חֲ,חֲ,חֲ,,certeza
+abb42af287,leitura,consoantes,22,לְהַחֲ[י֑]וֹת,י֑,נ֑,י֑,,certeza
+c49220acf3,conferir,,23,לַ[עֲ]בָדִ֖ים,עֲ,עֲ,עֲ,,certeza
+63c5edcda5,conferir,,24,[הֲ]דַדְעֶ֥זֶר,הֲ,הֲ,הֲ,,certeza
+e87ffdfc90,leitura,vogais,25,[מֶ֣]לֶךְ,מֶ֣,מָ֣,מֶ֣,,certeza
+e061f773ac,leitura,acentos,25,בְּלֶכְ[תּ֕]וֹ,תּ֕,תּ֔֕,תּ֕,,certeza
+af495300e4,leitura,consoantes,27,דָּ[יִ֜]ד,יִ֜,וִ֞,וִ֜,,certeza
+b93a8cc6ad,leitura,vogais,27,מִמֶּ֗[נ]וּ,נ,נּ,נּ,,certeza
+e4c39389d8,qere esperado,qere,26,בִּ֥נְהַר־ [+],sem nota,sem nota,פרת,,revisar

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p94-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.18">
+<verse osisID="1Sam.18.12"><milestone type="line" n="1"/>עִמּ֔וֹ וּמֵעִ֥ם שָׁא֖וּל סָֽר</verse>
+<verse osisID="1Sam.18.13">וַיְסִרֵ֤הוּ <milestone type="line" n="2"/>שָׁאוּל֙ מֵֽעִמּ֔וֹ וַיְשִׂמֵ֥הוּ ל֖וֹ <seg type="x-duvidosa">שַׂר־</seg><milestone type="line" n="3"/>אָ֑לֶף וַיֵּצֵ֥א וַיָּבֹ֖א לִפְנֵ֥י הָעָֽם</verse>
+<verse osisID="1Sam.18.14"><milestone type="line" n="4"/>וַיְהִ֥י דָוִ֛ד לְכָל־<seg type="x-duvidosa">דָּרָכָ֖ו</seg> <milestone type="line" n="5"/>מַשְׂכִּ֑יל וַיהוָ֖ה עִמּֽוֹ</verse>
+<verse osisID="1Sam.18.15">וַיַּ֣רְא <milestone type="line" n="6"/>שָׁא֔וּל אֲשֶׁר־ה֖וּא מַשְׂכִּ֣יל <milestone type="line" n="7"/>מְאֹ֑ד וַיָּ֖גָר מִפָּנָֽיו</verse>
+<verse osisID="1Sam.18.16">וְכָל־יִשְׂרָאֵל֙ <milestone type="line" n="8"/><seg type="x-duvidosa">וִיהוּדָ֔ה</seg> אֹהֵ֖ב אֶת־דָּוִ֑ד <seg type="x-duvidosa">כִּי־</seg><milestone type="line" n="9"/>ה֛וּא יוֹצֵ֥א וָבָ֖א לִפְנֵיהֶֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

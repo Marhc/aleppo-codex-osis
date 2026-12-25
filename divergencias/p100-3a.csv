@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+03bc617b1a,leitura,consoantes,1,[שֵּבַ],שֵּבַ,נּה,שָׁא֔וּלהַגִּבְעָ֖תָהלֵאמֹ֑,,certeza
+2a95b823af,leitura,vogais,1,[רִ]י,רִ,ר,ר,,certeza
+bb497f2737,leitura,consoantes,1,רִ[יהּ],יהּ,וּ,הֲל֣וֹאדָ֠וִדמִסְתַּתֵּ֨ר,,certeza
+0f6b9d13d3,leitura,vogais acentos,1,[עּ]וּ,עּ,עַּ֒,עִ,,certeza
+e073c084b9,variante?,consoantes,1,עּ[]וּ,,,מָּ֤נ,,certeza
+2d72429224,variante?,consoantes,1,[]ו,,,בַמְּצָד,,certeza
+c3c8f18b4b,leitura,vogais,1,[ו],ו,וּ,וֹ,,certeza
+128901c581,leitura,consoantes,1,[עַּ]רשׁ,עַּ,,ת֙בַּחֹ֔,,certeza
+6c5a1ff388,variante?,vogais,1,עַּ[ר]שׁ,ר,ר,רְ,,certeza
+4878fea535,leitura,consoantes,1,עַּר[שׁסֶּ]ר,שׁסֶּ,מּ,שָׁהבְּגִבְעַת֙הַֽחֲכִילָ֔האֲשֶׁ֖,,certeza
+6bcd112817,variante?,consoantes,1,[]וּראּוֹוּוּע,,,מִימִ֥יןהַיְשִׁימֽ,,certeza
+3674b9af5c,variante?,vogais,1,[וּ]ראּוֹוּוּע,וּ,וּ,וֹ,,certeza
+98e17c903d,leitura,consoantes,1,וּ[ראּוֹוּוּע],ראּוֹוּוּע,רּחוּ,ן,,certeza

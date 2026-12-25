@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8fdedcd4bb,conferir,,1,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+ebbec2f5bf,variante?,acentos,1,[לֹ]א־,לֹ,לֹ,לֹֽ,,certeza
+49ee5659ba,leitura,vogais acentos,2,[דִָּ֖]ר,דִָּ֖,דָּ,דָּ,,certeza
+3239f8f7bc,leitura,consoantes,2,דִָּ֖[ר],ר,וִ֖ד,וִ֖ד,,certeza
+5dc5030bd3,leitura,vogais,2,אַ[תָּ֣]ה,תָּ֣,תָ֣,תָּ֣,,certeza
+56d3ba30a1,leitura,acentos,3,[כֹּ]ה־,כֹּ,כֹּ֥,כֹּ,,certeza
+67949397b6,conferir,,4,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+3360b22ad8,conferir,,5,מְשַׁ[חְ]תִּ֤יךָ֥,חְ,חְ,חְ,,certeza
+a2dbb6c26e,conferir,,7,[אֲ]דֹנֶ֗יךָ,אֲ,אֲ,אֲ,,certeza
+3f060ccbac,conferir,,8,[אֲ]דֹנֶ֨יךָ֨,אֲ,אֲ,אֲ,,certeza
+023aedc424,leitura,acentos,9,[וִ]יהוּדָ֑ה,וִ,וִ֥,וִֽ,,certeza
+b7035f0963,leitura,vogais,10,[לְ]ךָ֖,לְ,לְּ,לְּ,,certeza
+4f5c7c7151,conferir,,12,לַ[עֲ]שׂ֣וֹת,עֲ,עֲ,עֲ,,certeza
+1898d5b9cb,leitura,vogais,12,בְּעֵינַ[ו],ו,וֹ,ו,,certeza
+aac2dd1d69,variante?,acentos,13,[הַ]חִתִּי֨,הַ,הַ,הַֽ,,certeza
+34b3bf4fb9,conferir,,14,לָקַ֥[חְ]תָּ,חְ,חְ,חְ,,certeza
+2011b8f052,leitura,vogais,15,עַ[מּ֥]וֹן,מּ֥,מ֥,מּֽ,,certeza
+fc33b2116e,leitura,acentos,16,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+918d189ac1,leitura,consoantes,18,אוּ[רִ]יָּ֣ה,רִ,דִ,רִ,,certeza
+2f7aeb815a,leitura,consoantes,18,הַ[רֻ]תִּ֔י,רֻ,חִ,חִ,,certeza
+cc5ac9ba8a,conferir,,19,לִ[הְ]י֥וֹת,הְ,הְ,הְ,,certeza
+1e0d6a693d,leitura,vogais,21,עָ[לֶ֤]יךָ,לֶ֤,לִ֤,לֶ֤,,certeza
+7a0d4b643c,leitura,consoantes,21,[דָ]עָה֨,דָ,רָ,רָ,,certeza
+10bdcb5395,conferir,,22,וְלָקַ[חְ]תִּ֤י,חְ,חְ,חְ,,certeza
+242d588eb2,variante?,vogais,23,[לְּ]רֵעֶ֑יךָ,לְּ,לְּ,לְ,,certeza
+16eb5bd087,variante?,vogais,24,לְ[עִ]ינֵ֖י,עִ,עִ,עֵ,,certeza
+ccaa48127b,conferir,,25,וַ[אֲ]נִ֗י,אֲ,אֲ,אֲ,,certeza
+b196d3c0a7,variante?,acentos,26,[אֶ֥]עֱשֶׂה֨,אֶ֥,אֶ֥,אֶ,,certeza
+72f356d01f,leitura,vogais,26,אֶ֥[עֱ]שֶׂה֨,עֱ,עֶ,עֱ,,certeza
+6a47b80f42,leitura,consoantes,27,יִשְׂ[דָ]אֵ֖ל,דָ,רָ,רָ,,certeza
+2fffd15ef1,leitura,vogais,28,דָּ[וֶ]ד֨,וֶ,וִ,וִ,,certeza
+d210369518,qere esperado,qere,12,בְּעֵינַו,sem nota,sem nota,בעיני,,revisar

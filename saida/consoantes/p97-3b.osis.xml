@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p97-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.21">
+<verse osisID="1Sam.21.1"><milestone type="line" n="16"/>ויקם וילך ויהונתן בא <milestone type="line" n="17"/>העיר</verse>
+<verse osisID="1Sam.21.2">ויבא דוד <seg type="x-duvidosa">נבה</seg> אל <milestone type="line" n="18"/>אחימלך הכהן ויחרד <milestone type="line" n="19"/>אחימלך לקראת דוד <milestone type="line" n="20"/>ויאמר לו מדוע אתה <milestone type="line" n="21"/>לבדך ואיש אין אתך</verse>
+<verse osisID="1Sam.21.3"><milestone type="line" n="22"/>ויאמר דוד לאחימלך <milestone type="line" n="23"/>הכהן המלך צוני דבר <milestone type="line" n="24"/>ויאמר אלי איש אל ידע <milestone type="line" n="25"/>מאומה את הדבר אשר <milestone type="line" n="26"/>אנכי שלחך ואשר <seg type="x-duvidosa">צויתך</seg> <milestone type="line" n="27"/>ואת הנערים יודעתי אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

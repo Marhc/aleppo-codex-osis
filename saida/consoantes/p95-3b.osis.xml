@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p95-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.1"><milestone type="line" n="20"/>ויברח דוד <seg type="x-ketiv"><seg type="x-duvidosa">מנוות</seg></seg><note type="variant" subType="x-incerta"><catchWord>מנוות</catchWord><rdg type="x-qere-sem-nota"/></note> ברמה <milestone type="line" n="21"/>ויבא ויאמר לפני יהונתן מה <milestone type="line" n="22"/>עשיתי מה עוני ומה חטאתי <milestone type="line" n="23"/>לפני אביך כי מבקש את <milestone type="line" n="24"/>נפשי</verse>
+<verse osisID="1Sam.20.2">ויאמר לו חלילה לא <milestone type="line" n="25"/>תמות הנה <seg type="x-ketiv"><seg type="x-duvidosa">לו</seg></seg> <seg type="x-ketiv">עשה</seg><note type="variant" subType="x-incerta"><catchWord>לו עשה</catchWord><rdg type="x-qere-sem-nota"/></note> אבי דבר <milestone type="line" n="26"/>גדול או דבר קטן ולא יגלה <milestone type="line" n="27"/>את אזני <seg type="x-duvidosa">ומדוע</seg> <seg type="x-duvidosa">יסתיר</seg> אבי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

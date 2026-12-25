@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p115-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.4">
+<verse osisID="2Sam.4.12"><milestone type="line" n="1"/>הַנְּעָרִ֜ים וַיַּהַרְג֗וּם וַֽיְקַצְּצ֤וּ אֶת־<milestone type="line" n="2"/>יְדֵיהֶם֙ וְאֶת־רַגְלֵיהֶ֔ם וַיִּתְל֥וּ <milestone type="line" n="3"/>עַל־הַבְּרֵכָ֖ה בְּחֶבְר֑וֹן וְאֵ֨ת <milestone type="line" n="4"/>רֹ֤אשׁ אִֽישׁ־בֹּ֨שֶׁת֙ לָקָ֔חוּ <milestone type="line" n="5"/>וַיִּקְבְּר֥וּ <seg type="x-duvidosa">בְקֶבֶר־</seg>אַבְנֵ֖ר בְּחֶבְרֽוֹן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

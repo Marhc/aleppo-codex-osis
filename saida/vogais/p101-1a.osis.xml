@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p101-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.23">
+<verse osisID="1Sam.23.27"><milestone type="line" n="1"/>וּמַלְאָךְ בָּא אֶל שָׁאוּל לֵאמֹר <milestone type="line" n="2"/>מַהֲרָה וְלֵכָה כִּי פָשְׁטוּ פְלִשְׁתִּים <milestone type="line" n="3"/>עַל הָאָרֶץ</verse>
+<verse osisID="1Sam.23.28">וַיָּשָׁב שָׁאוּל <milestone type="line" n="4"/>מִרְדֹף אַחֲרֵי דָוִד וַיֵּלֶךְ <milestone type="line" n="5"/>לִקְרַאת פְּלִשְׁתִּים עַל כֵּן <milestone type="line" n="6"/>קָרְאוּ לַמָּקוֹם הַהוּא סֶלַע <milestone type="line" n="7"/>הַמַּחְלְקוֹת</verse>
+</chapter>
+<chapter osisID="1Sam.24">
+<verse osisID="1Sam.24.1">וַיַּעַל דָּוִד מִשָּׁם <milestone type="line" n="8"/>וַיֵּשֶׁב בִּמְצָדוֹת עֵין גֶּדִי</verse>
+<verse osisID="1Sam.24.2"><milestone type="line" n="9"/>וַיְהִי כַּאֲשֶׁר שָׁב <milestone type="line" n="10"/>שָׁאוּל מֵאַחֲרֵי פְּלִשְׁתִּים <milestone type="line" n="11"/>וַיַּגִּדוּ לוֹ לֵאמֹר הִנֵּה דָוִד <milestone type="line" n="12"/>בְּמִדְבַּר עֵין גֶּדִי</verse>
+<verse osisID="1Sam.24.3"><milestone type="line" n="13"/>וַיִּקַּח שָׁאוּל שְׁלֹשֶׁת <milestone type="line" n="14"/>אֲלָפִים אִישׁ בָּחוּר מִכָּל <milestone type="line" n="15"/>יִשְׂרָאֵל וַיֵּלֶךְ לְבַקֵּשׁ אֶת <milestone type="line" n="16"/>דָּוִד <seg type="x-duvidosa">וַאֲנָשָׁיו</seg> עַל פְּנֵי צוּרֵי <milestone type="line" n="17"/>הַיְּעֵלִים</verse>
+<verse osisID="1Sam.24.4">וַיָּבֹא אֶל גִּדְרוֹת <milestone type="line" n="18"/>הַצֹּאן עַל הַדֶּרֶךְ וְשָׁם מְעָרָה <milestone type="line" n="19"/>וַיָּבֹא שָׁאוּל לְהָסֵךְ אֶת רַגְלָיו <milestone type="line" n="20"/>וְדָוִד וַאֲנָשָׁיו בְּיַרְכְּתֵי הַמְּעָרָה <milestone type="line" n="21"/>יֹשְׁבִים</verse>
+<verse osisID="1Sam.24.5">וַיֹּאמְרוּ אַנְשֵׁי דָוִד <milestone type="line" n="22"/>אֵלָיו הִנֵּה הַיּוֹם <seg type="x-duvidosa">אֲשֶׁר</seg> אָמַר <milestone type="line" n="23"/>יְהוָה אֵלֶיךָ הִנֵּה אָנֹכִי נֹתֵן <milestone type="line" n="24"/>אֶת <seg type="x-ketiv"><seg type="x-duvidosa">אֹיִבְיךָ</seg></seg><note type="variant" subType="x-incerta"><catchWord>איביך</catchWord><rdg type="x-qere-sem-nota"/></note> בְּיָדֶךָ וְעָשִׂיתָ <milestone type="line" n="25"/>לּוֹ כַּאֲשֶׁר יִטַב בְּעֵינֶיךָ וַיָּקָם <milestone type="line" n="26"/>דָּוִד וַיִּכְרֹת אֶת כְּנַף הַמְּעִיל <milestone type="line" n="27"/>אֲשֶׁר לְשָׁאוּל בַּלָּט</verse>
+<verse osisID="1Sam.24.6"><seg type="x-duvidosa">וַיְהִי</seg> <milestone type="line" n="28"/>אַחֲרֵי כֵן וַיַּךְ לֵב <seg type="x-duvidosa">דָּוִד</seg> אֹתוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

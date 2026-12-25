@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p104-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.26">
+<verse osisID="1Sam.26.11"><milestone type="line" n="1"/>חלילה לי <seg type="x-duvidosa">מיהוה</seg> משלח <milestone type="line" n="2"/>ידי במשיח יהוה ועתה קח <milestone type="line" n="3"/>נא את החנית אשר <seg type="x-ketiv"><seg type="x-duvidosa">מראשתו</seg></seg><note type="variant" subType="x-incerta"><catchWord>מראשתו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/>ואת צפחת המים <seg type="x-duvidosa">ונלכה</seg> לנו</verse>
+<verse osisID="1Sam.26.12"><milestone type="line" n="5"/>ויקח דוד את החנית ואת <milestone type="line" n="6"/>צפחת המים מראשתי <milestone type="line" n="7"/>שאול וילכו להם <seg type="x-duvidosa">ואין</seg> ראה <milestone type="line" n="8"/>ואין יודע ואין מקיץ כי <milestone type="line" n="9"/>כלם ישנים כי תרדמת יהוה <milestone type="line" n="10"/>נפלה עליהם</verse>
+<verse osisID="1Sam.26.13">ויעבר דוד <milestone type="line" n="11"/>העבר ויעמד על ראש <milestone type="line" n="12"/>ההר מרחק רב המקום <milestone type="line" n="13"/>ביניהם</verse>
+<verse osisID="1Sam.26.14">ויקרא דוד אל <milestone type="line" n="14"/>העם ואל אבנר בן נר <milestone type="line" n="15"/>לאמר הלוא תענה אבנר <milestone type="line" n="16"/>ויען <seg type="x-duvidosa">אבנר</seg> ויאמר מי אתה <milestone type="line" n="17"/>קראת אל המלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

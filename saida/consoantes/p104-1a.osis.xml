@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p104-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.25">
+<verse osisID="1Sam.25.40"><milestone type="line" n="1"/>אליך לקחתך לו לאשה</verse>
+<verse osisID="1Sam.25.41"><milestone type="line" n="2"/>ותקם ותשתחו אפים ארצה <milestone type="line" n="3"/>ותאמר הנה אמתך לשפחה <milestone type="line" n="4"/>לרחץ רגלי עבדי אדני</verse>
+<verse osisID="1Sam.25.42"><milestone type="line" n="5"/>ותמהר ותקם אביגיל ותרכב <milestone type="line" n="6"/>על החמור וחמש נערתיה <milestone type="line" n="7"/>ההלכות לרגלה ותלך <milestone type="line" n="8"/>אחרי מלאכי דוד ותהי לו <milestone type="line" n="9"/>לאשה</verse>
+<verse osisID="1Sam.25.43">ואת אחינעם לקח <milestone type="line" n="10"/>דוד מיזרעאל <seg type="x-duvidosa">ותהיין</seg> גם <milestone type="line" n="11"/>שתיהן לו לנשים</verse>
+<verse osisID="1Sam.25.44"><milestone type="line" n="12"/>ושאול נתן את מיכל <milestone type="line" n="13"/>בתו אשת דוד לפלטי בן <milestone type="line" n="14"/>ליש אשר מגלים</verse>
+</chapter>
+<chapter osisID="1Sam.26">
+<verse osisID="1Sam.26.1">ויבאו <milestone type="line" n="15"/>הזפים אל שאול הגבעתה <milestone type="line" n="16"/>לאמר הלוא דוד מסתתר <milestone type="line" n="17"/>בגבעת החכילה על פני <milestone type="line" n="18"/>הישימן</verse>
+<verse osisID="1Sam.26.2">ויקם שאול וירד <milestone type="line" n="19"/>אל מדבר זיף ואתו שלשת <milestone type="line" n="20"/>אלפים איש בחורי ישראל <milestone type="line" n="21"/>לבקש את דוד במדבר <milestone type="line" n="22"/>זי ף</verse>
+<verse osisID="1Sam.26.3">ויחן שאול בגבעת <milestone type="line" n="23"/>החכילה אשר על פני <milestone type="line" n="24"/>הישימן על הדרך ודוד <milestone type="line" n="25"/>ישב במדבר וירא כי בא <milestone type="line" n="26"/>שאול אחריו המדברה</verse>
+<verse osisID="1Sam.26.4"><milestone type="line" n="27"/>וישלח דוד מרגלים וידע <milestone type="line" n="28"/>כי בא שאול אל נכון</verse>
+<verse osisID="1Sam.26.5">ויקם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

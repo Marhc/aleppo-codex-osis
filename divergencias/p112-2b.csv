@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+414deed443,leitura,acentos,2,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+46e0af87fb,conferir,,2,אַ[חֲ]רֵ֣י,חֲ,חֲ,חֲ,,certeza
+fd78e8ea7f,leitura,acentos,3,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+d3f1be5f78,leitura,consoantes,3,לְהִלָּחֵ֥[],,י,ם,,certeza
+39a6b59aaa,variante?,acentos,4,[וַ]אֲנָשָׁ֗יו,וַ,וַ,וַֽ,,certeza
+7d6a905bf0,conferir,,4,וַ[אֲ]נָשָׁ֗יו,אֲ,אֲ,אֲ,,certeza
+3ed059f4b1,variante?,acentos,4,[בָּ]עֲרָבָ֔ה,בָּ,בָּ,בָּֽ,,certeza
+4fb8cc6f01,conferir,,4,בָּ[עֲ]רָבָ֔ה,עֲ,עֲ,עֲ,,certeza
+fb054772ff,leitura,vogais acentos,5,הַ[הֹ]וּ֑א,הֹ,ה,ה֑,,certeza
+4ba8ec1efa,variante?,acentos,5,הַהֹ[וּ֑]א,וּ֑,וּ֑,וּ,,certeza
+e47924dfde,leitura,vogais,6,הַ[יַּ]רְדֵּ֗ן,יַּ,יּ,יַּ,,certeza
+34fcf495c5,conferir,,7,מַ[חֲ]נָ֥יִם,חֲ,חֲ,חֲ,,certeza
+c2b3dc24bd,conferir,,8,מֵאַ[חֲ]רֵ֣י,חֲ,חֲ,חֲ,,certeza
+f0b516ffc1,leitura,acentos,9,וַיִּ[פָּ֨]קְד֜וּ,פָּ֨,פָּ,פָּ֨,,certeza
+bf68c6b184,variante?,acentos,9,מֵעַבְ[דֵ֖]י,דֵ֖,דֵ֖,דֵ֥,,certeza
+c43596b0d9,variante?,acentos,10,תִּשְׁ[עָ]ה־,עָ,עָ,עָֽ,,certeza
+a16996c057,conferir,,11,וַ[עֲ]שָׂה־,עֲ,עֲ,עֲ,,certeza
+5827717308,conferir,,14,[עֲ]שָׂהֹאֵ֔ל,עֲ,עֲ,עֲ,,certeza
+47a18d94c5,leitura,vogais,14,עֲשָׂ[הֹ]אֵ֔ל,הֹ,ה,ה,,certeza
+53ce4cd137,leitura,acentos,14,עֲשָׂהֹ[אֵ֔]ל,אֵ֔,אֵ֜,אֵ֔,,certeza
+5268dd3934,conferir,,15,[אֲ]שֶׁ֖ר,אֲ,אֲ,אֲ,,certeza
+df2f6cebd3,variante?,acentos,17,[וַ]אֲנָשָׁ֔יו,וַ,וַ,וַֽ,,certeza
+ae916e8c1a,conferir,,17,וַ[אֲ]נָשָׁ֔יו,אֲ,אֲ,אֲ,,certeza
+c7c9e2c239,conferir,,19,[אֲ]רֻכָּ֔ה,אֲ,אֲ,אֲ,,certeza
+20ec7a77f6,leitura,acentos,23,אַמְ[נ֗]וֹן,נ֗,נ֔,נ֔,,certeza
+620fec502c,conferir,,24,לַ[אֲ]חִינֹ֖עַם,אֲ,אֲ,אֲ,,certeza
+5b5b64a7f5,variante?,acentos,25,לַ[אֲ]בִיגַ֕ל,אֲ,אֲ,אֲֽ,,certeza
+a21af59008,leitura,acentos,26,[אֵ֥]שֶׁת,אֵ֥,אֵ֖,אֵ֖,,certeza
+c33028bcf4,leitura,acentos,27,[בֶּ֥]ן־,בֶּ֥,בֶּ,בֶּֽ,,certeza
+ccf8a561c5,conferir,,28,מַ[עֲ]כָ֔ה,עֲ,עֲ,עֲ,,certeza
+015c2467ee,leitura,vogais,29,[אֲ]דֹנִיָּ֣ה,אֲ,אִ,אֲ,,certeza
+d591bd0c68,qere esperado,qere,22,וַיִּלְד֧וּ,sem nota,sem nota,ויולדו,,revisar
+a663199a10,qere esperado,qere,25,לַאֲבִיגַ֕ל,sem nota,sem nota,לאביגיל,,revisar

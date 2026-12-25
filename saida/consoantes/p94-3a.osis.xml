@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p94-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.18">
+<verse osisID="1Sam.18.28"><milestone type="line" n="1"/>יהוה עם דוד ומיכל בת <milestone type="line" n="2"/>שאול אהבתהו</verse>
+<verse osisID="1Sam.18.29">ויאסף <milestone type="line" n="3"/>שאול לרא מפני דוד עוד <milestone type="line" n="4"/>ויהי שאול איב את דוד <milestone type="line" n="5"/>כל הימים</verse>
+<verse osisID="1Sam.18.30"><milestone type="line" n="6"/>ויצאו שרי פלשתים ויהי <milestone type="line" n="7"/>מדי צאתם שכל דוד מכל <milestone type="line" n="8"/>עבדי שאול וייקר שמו <milestone type="line" n="9"/>מאד</verse>
+</chapter>
+<chapter osisID="1Sam.19">
+<verse osisID="1Sam.19.1">וידבר שאול <milestone type="line" n="10"/>אל יונתן בנו ואל כל עבדיו <milestone type="line" n="11"/>להמית את דוד ויהונתן <milestone type="line" n="12"/>בן שאול חפץ בדוד מאד</verse>
+<verse osisID="1Sam.19.2"><milestone type="line" n="13"/>ויגד <seg type="x-duvidosa">יהונתן</seg> <seg type="x-duvidosa">לדוד</seg> לאמר <milestone type="line" n="14"/>מבקש שאול אבי <milestone type="line" n="15"/>להמיתך ועתה <seg type="x-duvidosa">השמר</seg> <milestone type="line" n="16"/>נא בבקר וישבת <seg type="x-duvidosa">בסתר</seg> <milestone type="line" n="17"/>ונחבאת</verse>
+<verse osisID="1Sam.19.3">ואני אצא ועמדתי <milestone type="line" n="18"/>ליד אבי בשדה אשר אתה <milestone type="line" n="19"/>שם ואני אדבר בך אל אבי <milestone type="line" n="20"/>וראיתי מה והגדתי לך</verse>
+<verse osisID="1Sam.19.4"><milestone type="line" n="21"/>וידבר יהונתן בדוד <milestone type="line" n="22"/>טוב אל שאול אביו ויאמר <milestone type="line" n="23"/>אליו אל יחטא המלך <seg type="x-duvidosa">בעבדו</seg> <milestone type="line" n="24"/>בדוד כי לוא חטא לך וכי <milestone type="line" n="25"/>מעשיו טוב לך מאד</verse>
+<verse osisID="1Sam.19.5"><seg type="x-duvidosa">וישם</seg> <milestone type="line" n="26"/>את נפשו בכפו ויך את <milestone type="line" n="27"/>הפלשתי ויעש יהוה <milestone type="line" n="28"/>תשועה גדולה לכל ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

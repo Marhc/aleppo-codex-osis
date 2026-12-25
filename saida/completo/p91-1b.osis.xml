@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p91-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.17">
+<verse osisID="1Sam.17.12"><milestone type="line" n="20"/>וְדָוִד֩ בֶּן־אִ֨ישׁ אֶפְרָתִ֜י הַזֶּ֗ה <milestone type="line" n="21"/>מִבֵּ֥ית לֶ֨חֶם֙ יְהוּדָ֔ה וּשְׁמ֣וֹ <milestone type="line" n="22"/>יִשַׁ֔י וְל֖וֹ שְׁמֹנָ֣ה בָנִ֑ים וְהָאִישׁ֙ <milestone type="line" n="23"/>בִּימֵ֣י שָׁא֔וּל זָקֵ֖ן בָּ֥א <milestone type="line" n="24"/>בַאֲנָשִֽׁים</verse>
+<verse osisID="1Sam.17.13">וַיֵּ֨לְכ֜וּ שְׁלֹ֤שֶׁת <milestone type="line" n="25"/>בְּנֵֽי־יִשַׁי֙ הַגְּדֹלִ֔ים הָלְכ֥וּ <milestone type="line" n="26"/><seg type="x-duvidosa">אַחֲרֵי־</seg>שָׁא֖וּל לַמִּלְחָמָ֑ה <milestone type="line" n="27"/>וְשֵׁ֣ם׀ שְׁלֹ֣שֶׁת בָּנָ֗יו אֲשֶׁ֤ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p94-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.18">
+<verse osisID="1Sam.18.17"><milestone type="line" n="10"/>וַיֹּ֨אמֶר שָׁא֜וּל אֶל־דָּוִ֗ד הִנֵּה֩ <milestone type="line" n="11"/>בִתִּ֨י הַגְּדוֹלָ֤ה מֵרַב֙ אֹתָהּ֙ אֶתֶּן־<milestone type="line" n="12"/>לְךָ֣ לְאִשָּׁ֔ה אַ֚ךְ הֱיֵה־<seg type="x-duvidosa">לִ֣י</seg> לְבֶן־<milestone type="line" n="13"/>חַ֔יִל וְהִלָּחֵ֖ם מִלְחֲמ֣וֹת יְהוָ֑ה <milestone type="line" n="14"/>וְשָׁא֣וּל אָמַ֗ר אַל־תְּהִ֤י יָדִי֙ <milestone type="line" n="15"/>בּ֔וֹ וּתְהִי־ב֖וֹ יַד־פְּלִשְׁתִּֽים</verse>
+<verse osisID="1Sam.18.18"><milestone type="line" n="16"/>וַיֹּ֨אמֶר דָּוִ֜ד אֶל־שָׁא֗וּל <milestone type="line" n="17"/>מִ֤י אָֽנֹכִי֙ וּמִ֣י חַיַּ֔י מִשְׁפַּ֥חַת <milestone type="line" n="18"/>אָבִ֖י בְּיִשְׂרָאֵ֑ל <seg type="x-duvidosa">כִּי־</seg>אֶהְיֶ֥ה חָתָ֖ן <milestone type="line" n="19"/>לַמֶּֽלֶךְ</verse>
+<verse osisID="1Sam.18.19">וַיְהִ֗י <seg type="x-duvidosa">בְּעֵ֥ת</seg> תֵּ֛ת אֶת־<milestone type="line" n="20"/>מֵרַ֥ב בַּת־שָׁא֖וּל לְדָוִ֑ד וְהִ֧יא <milestone type="line" n="21"/>נִתְּנָ֛ה לְעַדְרִיאֵ֥ל הַמְּחֹלָתִ֖י <milestone type="line" n="22"/>לְאִשָּֽׁה</verse>
+<verse osisID="1Sam.18.20">וַתֶּאֱהַ֛ב מִיכַ֥ל בַּת־<milestone type="line" n="23"/>שָׁא֖וּל אֶת־דָּוִ֑ד וַיַּגִּ֣דוּ לְשָׁא֔וּל <milestone type="line" n="24"/>וַיִּשַׁ֥ר הַדָּבָ֖ר בְּעֵינָֽיו</verse>
+<verse osisID="1Sam.18.21">וַיֹּ֨אמֶר <milestone type="line" n="25"/>שָׁא֜וּל <seg type="x-duvidosa">אֶתְּנֶ֤נָּה</seg> לּוֹ֙ וּתְהִי־ל֣וֹ <milestone type="line" n="26"/>לְמוֹקֵ֔שׁ וּתְהִי־ב֖וֹ יַד־פְּלִשְׁתִּ֑ים <milestone type="line" n="27"/>וַיֹּ֤אמֶר שָׁאוּל֙ אֶל־דָּוִ֔ד <seg type="x-duvidosa">בִּשְׁתַּ֛יִ</seg> <seg type="x-duvidosa">םתִּתְחַתֵּ֥ןבִּ֖יהַיּֽוֹ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

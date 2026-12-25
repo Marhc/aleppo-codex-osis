@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p100-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.23">
+<verse osisID="1Sam.23.19"><milestone type="line" n="1"/><seg type="x-duvidosa">שָׁ</seg> <seg type="x-duvidosa">אוּלהַגִּבְעָתָהלֵאמֹ</seg> <seg type="x-duvidosa">רהֲ</seg> <seg type="x-duvidosa">לוֹאדָוִדמִסְתַּתֵּר</seg> <seg type="x-duvidosa">עִמָּנוּבַמְּצָד</seg> <seg type="x-duvidosa">וֹ</seg> <seg type="x-duvidosa">תבַּחֹרְשָׁ</seg> <seg type="x-duvidosa">הבְּגִבְעַתהַחֲכִילָהאֲשֶׁרמִימִיןהַיְשִׁימ</seg> <seg type="x-duvidosa">וֹן</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

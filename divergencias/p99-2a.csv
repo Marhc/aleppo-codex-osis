@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+98000d1e0b,leitura,acentos,1,הַ[יּ֧]וֹם,יּ֧,יּ֛,יּ֧,,certeza
+cfc4d14aec,leitura,vogais acentos,1,הַחִ[לֹּ֛]תִי,לֹּ֛,לֶּ,לֹּ֛,,certeza
+bd0236664d,leitura,consoantes,3,[כְּ]עַבְדּ֤וֹ,כְּ,בְּ,בְּ,,certeza
+1ae1019f2e,conferir,,7,[אֲ]חִימֶ֑לֶךְ,אֲ,אֲ,אֲ,,certeza
+8b4b1900e3,conferir,,10,כֹּ[הֲ]נֵ֣י,הֲ,הֲ,הֲ,,certeza
+a190b8cde8,leitura,acentos,10,יְה[וָ֗]ה,וָ֗,וָ֔,וָ֗,,certeza
+a0a1a9e11c,variante?,consoantes,11,דָּוִ֔[ר],ר,ר,ד,,certeza
+15df3dbdf2,leitura,acentos,11,[יָ֥]דְעוּ֨,יָ֥,יָ,יָֽ,,certeza
+c0b44904f2,leitura,consoantes,12,[כֹ]רֵ֣חַ,כֹ,בֹ,בֹ,,certeza
+cd0719984a,variante?,consoantes,13,אָזְנִ֑[י],י,י,ו,,certeza
+a3a3087c7a,leitura,vogais,14,לִשְׁלֹ֣[חַ],חַ,ח,חַ,,certeza
+7996924d76,conferir,,15,בְּכֹ[הֲ]נֵ֥י,הֲ,הֲ,הֲ,,certeza
+e93c7d0d4a,leitura,vogais acentos,16,לְדוֹ[י֔]ג,י֔,יֵ֔,י,,certeza
+2c205846f6,conferir,,17,בַּכֹּ[הֲ]נִ֑ים,הֲ,הֲ,הֲ,,certeza
+82358e687e,variante?,vogais acentos,18,דּוֹ[יֵ֣]ג,יֵ֣,יֵ֣,י,,certeza
+3ef6422f96,conferir,,18,הָ[אֲ]דֹמִ֗י,אֲ,אֲ,אֲ,,certeza
+586501a9b7,leitura,consoantes,19,[כַּ]כֹּ֣הֲנִ֔ים,כַּ,בַּ,בַּ,,certeza
+d123e9aeff,conferir,,19,כַּכֹּ֣[הֲ]נִ֔ים,הֲ,הֲ,הֲ,,certeza
+0b4595e010,leitura,consoantes,20,הַ[ה֗]וּא,ה֗,ח֗,ה֗,,certeza
+55d398cd4e,variante?,acentos,20,[וַ֥]חֲמִשָּׁה֨,וַ֥,וַ֥,וַ,,certeza
+aba8d533e5,conferir,,20,וַ֥[חֲ]מִשָּׁה֨,חֲ,חֲ,חֲ,,certeza
+d1408fba6a,leitura,vogais,21,אֵ[פ֥]וֹד,פ֥,פּ֥,פ֥,,certeza
+072210819a,conferir,,22,הַכֹּ֥[הֲ]נִים֨,הֲ,הֲ,הֲ,,certeza
+f0e0aa06a9,leitura,acentos,23,[מֵ֥]עוֹלֵ֖ל,מֵ֥,מֵ,מֵ,,certeza
+2040757b01,conferir,,24,וַ[חֲ]מ֛וֹר,חֲ,חֲ,חֲ,,certeza
+616fcec167,leitura,acentos,26,[לַ]אֲחִימֶ֨לֶךְ֨,לַ,לַ֥,לַ,,certeza
+f16d9cdc86,conferir,,26,לַ[אֲ]חִימֶ֨לֶךְ֨,אֲ,אֲ,אֲ,,certeza
+af01bfef36,conferir,,26,[אֲ]חִט֔וּב,אֲ,אֲ,אֲ,,certeza
+5815e199e3,conferir,,27,אַ[חֲ]רֵ֥י,חֲ,חֲ,חֲ,,certeza
+ec551e7b1a,qere esperado,qere,2,לִשְׁאָול־,sem nota,sem nota,לשאל,,revisar
+53b31944e2,qere esperado,qere,13,אָזְנִ֑י,sem nota,sem nota,אזני,,revisar
+05fb6f9e65,qere esperado,qere,16,לְדוֹי֔ג,sem nota,sem nota,לדואג,,revisar
+d25e053495,qere esperado,qere,18,דּוֹיֵ֣ג,sem nota,sem nota,דואג,,revisar

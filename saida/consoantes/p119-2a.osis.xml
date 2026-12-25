@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p119-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.9">
+<verse osisID="2Sam.9.2"><milestone type="line" n="1"/>אל דוד ויאמר המלך אליו <milestone type="line" n="2"/>האתה ציבא ויאמר עבדך</verse>
+<verse osisID="2Sam.9.3"><milestone type="line" n="3"/>ויאמר המלך האפס עוד <milestone type="line" n="4"/>איש לבית שאול ואעשה <milestone type="line" n="5"/>עמו חסד אלהים ויאמר <milestone type="line" n="6"/>ציבא אל המלך עוד בן <milestone type="line" n="7"/>ליהונתן נכה רגלים</verse>
+<verse osisID="2Sam.9.4">ויאמר <milestone type="line" n="8"/>לו המלך איפה הוא ויאמר <milestone type="line" n="9"/>ציבא אל המלך הנה הוא <milestone type="line" n="10"/>בית מכיר בן עמיאל בלו <milestone type="line" n="11"/>דבר</verse>
+<verse osisID="2Sam.9.5">וישלח המלך דוד <milestone type="line" n="12"/>ויקחהו מבית מכיר בן <milestone type="line" n="13"/>עמיאל מלו דבר</verse>
+<verse osisID="2Sam.9.6">ויבא <milestone type="line" n="14"/>מפיבשת בן יהונתן בן <milestone type="line" n="15"/>שאול אל דוד ויפל על <milestone type="line" n="16"/>פניו וישתחו ויאמר דוד <milestone type="line" n="17"/>מפיבשת ויאמר הנה <milestone type="line" n="18"/>עבדך</verse>
+<verse osisID="2Sam.9.7">ויאמר לו דוד אל <milestone type="line" n="19"/>תירא כי עשה אעשה <seg type="x-duvidosa">עמך</seg> <milestone type="line" n="20"/>חסד בעבור יהונתן אביך <milestone type="line" n="21"/>והשבתי לך את כל שדה <milestone type="line" n="22"/>שאול אביך ואתה תאכל <milestone type="line" n="23"/>לחם על שלחני תמיד</verse>
+<verse osisID="2Sam.9.8"><milestone type="line" n="24"/>וישתחו ויאמר מה עבדך <milestone type="line" n="25"/>כי פנית אל הכלב המת <milestone type="line" n="26"/>אשר כמוני</verse>
+<verse osisID="2Sam.9.9">ויקרא המלך <milestone type="line" n="27"/>אל ציבא נער שאול <milestone type="line" n="28"/>ויאמר אליו כל אשר היה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -9,7 +9,7 @@ Sofonias, em tudo o que resta dele, transcrito das fotografias do Códice de Ale
 - Palavras de leitura incerta: 12 (1:6, 1:7, 1:12, 2:5, 2:14, 3:3, 3:5, 3:13, 3:17, 3:19). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 0.
 - O códice perdeu a folha seguinte: 3:20 termina em עמי, e faltam as últimas sete palavras do livro. Leitura A de uma IA geral, que conhecia o texto; leitura B de um modelo treinado em Alepo.
-- O que mudou desde a edição anterior: o revisor voltou aos pontos incertos com a letra marcada na foto. Deixaram de ser incertos: 1:15 ערפל, 3:5 בבקר, 3:9 אהפך, 3:11 אז e 3:15 איבך. Em 2:14 ורבצו, o sheva, que não se vê com certeza, saiu do texto. As demais notas dizem melhor o que se vê, e todas trazem a palavra de Leningrado.
+- O que mudou desde a edição anterior: o revisor voltou aos pontos incertos com a letra marcada na foto. Deixaram de ser incertos: 1:15 ערפל, 3:5 בבקר, 3:9 אהפך, 3:11 אז e 3:15 איבך. Em 2:14 ורבצו, o sheva, muito incerto, foi omitido. As demais notas dizem melhor o que se vê, e todas trazem a palavra de Leningrado.
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -20,7 +20,7 @@ All that survives of Zephaniah, transcribed from photographs of the Aleppo Codex
 - Words with an uncertain reading: 12 (1:6, 1:7, 1:12, 2:5, 2:14, 3:3, 3:5, 3:13, 3:17, 3:19). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 0.
 - The next leaf of the codex is lost: 3:20 breaks off at עמי, and the last seven words of the book are missing. Reading A by a general AI, which already knew the text; reading B by a model trained on Aleppo.
-- Changes since the previous edition: the reviewer went back to the uncertain points with the letter marked on the photograph. No longer uncertain: 1:15 ערפל, 3:5 בבקר, 3:9 אהפך, 3:11 אז and 3:15 איבך. In 2:14 ורבצו the sheva, not seen with certainty, was removed from the text. The other notes describe better what is seen, and all of them give the Leningrad word.
+- Changes since the previous edition: the reviewer went back to the uncertain points with the letter marked on the photograph. No longer uncertain: 1:15 ערפל, 3:5 בבקר, 3:9 אהפך, 3:11 אז and 3:15 איבך. In 2:14 ורבצו the sheva, very uncertain, was omitted. The other notes describe better what is seen, and all of them give the Leningrad word.
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p117-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.6">
+<verse osisID="2Sam.6.20"><milestone type="line" n="1"/>נכבד היום מלך ישראל <milestone type="line" n="2"/>אשר נגלה היום <seg type="x-duvidosa">לעיני</seg> <milestone type="line" n="3"/>אמהות עבדיו כהגלות <milestone type="line" n="4"/>נגלות אחד הרקים</verse>
+<verse osisID="2Sam.6.21"><milestone type="line" n="5"/>ויאמר דוד אל מיכל <milestone type="line" n="6"/>לפני יהוה אשר <seg type="x-duvidosa">בחר</seg> בי <milestone type="line" n="7"/>מאביך ומכל ביתו לצות <milestone type="line" n="8"/>אתי נגיד על עם יהוה <milestone type="line" n="9"/>על ישראל ושחקתי <milestone type="line" n="10"/>לפני יהוה</verse>
+<verse osisID="2Sam.6.22">ונקלתי עוד <milestone type="line" n="11"/>מזאת והייתי שפל בעיני <milestone type="line" n="12"/>ועם האמהות אשר אמרת <milestone type="line" n="13"/>עמם אכבדה</verse>
+<verse osisID="2Sam.6.23">ולמיכל בת <milestone type="line" n="14"/>שאול לא היה לה <seg type="x-duvidosa">ילד</seg> <milestone type="line" n="15"/>עד יום מותה</verse>
+</chapter>
+<chapter osisID="2Sam.7">
+<verse osisID="2Sam.7.1"><milestone type="line" n="16"/>ויהי <seg type="x-duvidosa">כי</seg> ישב המלך בביתו <milestone type="line" n="17"/>ויהוה <seg type="x-duvidosa">הניח</seg> לו מסביב <milestone type="line" n="18"/>מכל איביו</verse>
+<verse osisID="2Sam.7.2">ויאמר המלך <milestone type="line" n="19"/>אל נתן הנביא ראה נא <milestone type="line" n="20"/>אנכי יושב בבית ארזים <milestone type="line" n="21"/><seg type="x-duvidosa">וארון</seg> האלהים ישב בתוך <milestone type="line" n="22"/>היריעה</verse>
+<verse osisID="2Sam.7.3">ויאמר נתן אל <milestone type="line" n="23"/>המלך כל אשר בלבבך <milestone type="line" n="24"/>לך עשה כי יהוה עמך</verse>
+<verse osisID="2Sam.7.4"><milestone type="line" n="25"/>ויהי בלילה ההוא <milestone type="line" n="26"/><seg type="x-duvidosa">ויהי</seg> דבר יהוה אל <milestone type="line" n="27"/>נתן לאמר</verse>
+<verse osisID="2Sam.7.5">לך ואמרת אל <milestone type="line" n="28"/>עבדי אל דוד כה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p91-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.17">
+<verse osisID="1Sam.17.21"><milestone type="line" n="1"/>ופלשתים מערכה לקראת <milestone type="line" n="2"/>מערכה</verse>
+<verse osisID="1Sam.17.22">ויטש דוד את <milestone type="line" n="3"/>הכלים מעליו על יד שומר <milestone type="line" n="4"/>הכלים וירץ המערכה ויבא <milestone type="line" n="5"/>וישאל לאחיו לשלום</verse>
+<verse osisID="1Sam.17.23"><milestone type="line" n="6"/>והוא מדבר עמם והנה <milestone type="line" n="7"/>איש הבנים עולה גלית <milestone type="line" n="8"/>הפלשתי שמו מגת <milestone type="line" n="9"/><seg type="x-ketiv"><seg type="x-duvidosa">ממערות</seg></seg><note type="variant" subType="x-incerta"><catchWord>ממערות</catchWord><rdg type="x-qere-sem-nota"/></note> פלשתים וידבר <milestone type="line" n="10"/>כדברים האלה וישמע <milestone type="line" n="11"/>דוד</verse>
+<verse osisID="1Sam.17.24">וכל איש ישראל <milestone type="line" n="12"/>בראותם את האיש וינסו <milestone type="line" n="13"/>מפניו וייראו מאד</verse>
+<verse osisID="1Sam.17.25">ויאמר <milestone type="line" n="14"/>איש ישראל הראיתם <milestone type="line" n="15"/>האיש העלה הזה כי <milestone type="line" n="16"/>לחרף את ישראל עלה <milestone type="line" n="17"/><seg type="x-duvidosa">והיה</seg> האיש אשר יכנו <milestone type="line" n="18"/>יעשרנו המלך עשר גדול <milestone type="line" n="19"/>ואת בתו יתן לו ואת בית <milestone type="line" n="20"/>אביו יעשה חפשי <milestone type="line" n="21"/>בישראל</verse>
+<verse osisID="1Sam.17.26"><milestone type="line" n="22"/>ויאמר דוד אל האנשים <milestone type="line" n="23"/>העמדים עמו לאמר מה <milestone type="line" n="24"/>יעשה לאיש אשר יכה את <milestone type="line" n="25"/>הפלשתי הלז והסיר חרפה <milestone type="line" n="26"/>מעל ישראל כי מי הפלשתי <milestone type="line" n="27"/>הערל הזה כי חרף מערכות <milestone type="line" n="28"/>אלהים חיים</verse>
+<verse osisID="1Sam.17.27">ויאמר לו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

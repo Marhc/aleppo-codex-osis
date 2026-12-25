@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p98-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.21">
+<verse osisID="1Sam.21.6"><milestone type="line" n="8"/>וַיַּעַן דָּוִד אֶת הַכֹּהֵן וַיֹּאמֶר <milestone type="line" n="9"/>לוֹ כִּי אִם אִשָּׁה עֲצֻרָה לָנוּ <milestone type="line" n="10"/>כִּתְמוֹל שִׁלְשֹׁם בְּצֵאתִי <milestone type="line" n="11"/>וַיִּהְיוּ כְלֵי הַנְּעָרִים קֹדֶשׁ <milestone type="line" n="12"/>וְהוּא דֶּרֶךְ חֹל וְאַף כִּי הַיּוֹם <milestone type="line" n="13"/>יִקְדַּשׁ בַּכֶּלִי</verse>
+<verse osisID="1Sam.21.7">וַיִּתֶּן לוֹ הַכֹּהֵן <milestone type="line" n="14"/>קֹדֶשׁ כִּי לֹא הָיָה שָׁם <milestone type="line" n="15"/>לֶחֶם כִּי אִם לֶחֶם הַפָּנִים <milestone type="line" n="16"/>הַמּוּסָרִים מִלִּפְנֵי יְהוָה <milestone type="line" n="17"/>לָשׂוּם לֶחֶם חֹם בְּיוֹם <seg type="x-duvidosa">הִלָּקְחוֹ</seg></verse>
+<verse osisID="1Sam.21.8"><milestone type="line" n="18"/>וְשָׁם אִישׁ מֵעַבְדֵי שָׁאוּל <milestone type="line" n="19"/>בַּיּוֹם הַהוּא נֶעְצָר לִפְנֵי <milestone type="line" n="20"/>יְהוָה וּשְׁמוֹ דֹּאֵג הָאֲדֹמִי <milestone type="line" n="21"/>אַבִּיר הָרֹעִים אֲשֶׁר <milestone type="line" n="22"/>לְשָׁאוּל</verse>
+<verse osisID="1Sam.21.9">וַיֹּאמֶר דָּוִד <milestone type="line" n="23"/>לַאֲחִימֶלֶךְ וְאִין יֶשׁ פֹּה <milestone type="line" n="24"/>תַחַת יָדְךָ חֲנִית אוֹ חָרֶב <milestone type="line" n="25"/>כִּי גַם חַרְבִּי וְגַם כֵּלַי <seg type="x-duvidosa">לֹא</seg> <milestone type="line" n="26"/>לָקַחְתִּי בְיָדִי כִּי הָיָה דְבַר <milestone type="line" n="27"/>הַמֶּלֶךְ נָחוּץ</verse>
+<verse osisID="1Sam.21.10">וַיֹּאמֶר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

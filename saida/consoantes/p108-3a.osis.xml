@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p108-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.30">
+<verse osisID="1Sam.30.16"><milestone type="line" n="1"/>הארץ אכלים ושתים <milestone type="line" n="2"/>וחגגים בכל השלל הגדול <milestone type="line" n="3"/>אשר לקחו מארץ פלשתים <milestone type="line" n="4"/>ומארץ יהודה</verse>
+<verse osisID="1Sam.30.17">ויכם דוד <milestone type="line" n="5"/>מהנשף ועד הערב <seg type="x-duvidosa">למחרתם</seg> <milestone type="line" n="6"/><seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">נמלט</seg> מהם איש כי <milestone type="line" n="7"/>אם ארבע מאות איש <milestone type="line" n="8"/>נער אשר רכבו על הגמלים <milestone type="line" n="9"/>וינסו</verse>
+<verse osisID="1Sam.30.18">ויצל דוד את כל <milestone type="line" n="10"/>אשר לקחו עמלק ואת <milestone type="line" n="11"/>שתי נשיו הציל <seg type="x-duvidosa">דוד</seg></verse>
+<verse osisID="1Sam.30.19"><milestone type="line" n="12"/>ולא נעדר להם מן הקטן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

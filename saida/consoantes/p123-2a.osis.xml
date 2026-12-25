@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p123-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.12">
+<verse osisID="2Sam.12.30"><milestone type="line" n="1"/>מלכם מעל ראשו ומשקלה <milestone type="line" n="2"/>ככר זהב ואבן יקרה ותהי <milestone type="line" n="3"/>על ראש דוד ושלל העיר <milestone type="line" n="4"/>הוציא הרבה מאד</verse>
+<verse osisID="2Sam.12.31">ואת העם <milestone type="line" n="5"/>אשר בה הוציא וישם במגרה <milestone type="line" n="6"/>ובחרצי הברזל ובמגזרת <milestone type="line" n="7"/>הברזל והעביר אותם <seg type="x-ketiv"><seg type="x-duvidosa">במלכן</seg></seg><note type="variant" subType="x-incerta"><catchWord>במלכן</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/>וכן יעשה לכל ערי בני <milestone type="line" n="9"/>עמון וישב דוד וכל העם <milestone type="line" n="10"/>ירושלם</verse>
+</chapter>
+<chapter osisID="2Sam.13">
+<verse osisID="2Sam.13.1"><milestone type="line" n="11"/>ויהי אחרי כן ולאבשלום בן <milestone type="line" n="12"/>דוד אחות יפה ושמה תמר <milestone type="line" n="13"/>ויאהבה אמנון בן דוד</verse>
+<verse osisID="2Sam.13.2">ויצר <milestone type="line" n="14"/>לאמנון להתחלות בעבור <milestone type="line" n="15"/>תמר אחתו כי בתולה היא <milestone type="line" n="16"/>ויפלא בעיני אמנון לעשות <milestone type="line" n="17"/>לה מאומה</verse>
+<verse osisID="2Sam.13.3">ולאמנון רע <milestone type="line" n="18"/>ושמו <seg type="x-duvidosa">יונדב</seg> בן שמעה אחי <milestone type="line" n="19"/>דוד ויונדב איש חכם מאד</verse>
+<verse osisID="2Sam.13.4"><milestone type="line" n="20"/>ויאמר לו מדוע אתה ככה <milestone type="line" n="21"/>דל בן המלך בבקר בבקר <milestone type="line" n="22"/>הלוא תגיד לי ויאמר לו <milestone type="line" n="23"/>אמנון את תמר אחות <milestone type="line" n="24"/>אבשלם אחי אני אהב</verse>
+<verse osisID="2Sam.13.5"><milestone type="line" n="25"/>ויאמר לו יהונדב שכב על <milestone type="line" n="26"/>משכבך והתחל ובא אביך <milestone type="line" n="27"/>לראותך ואמרת <seg type="x-duvidosa">אליו</seg> תבא <milestone type="line" n="28"/>נא תמר אחותי ותברני לחם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

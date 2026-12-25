@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p109-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.31">
+<verse osisID="1Sam.31.5"><milestone type="line" n="1"/>וַיָּ֥מָת עִמּֽוֹ</verse>
+<verse osisID="1Sam.31.6">וַיָּ֣מָת שָׁא֡וּל <milestone type="line" n="2"/>וּשְׁלֹ֣שֶׁת בָּנָיו֩ וְנֹשֵׂ֨א כֵלָ֜יו <milestone type="line" n="3"/>גַּ֧ם כָּל־אֲנָשָׁ֛יו בַּיּ֥וֹם הַה֖וּא <milestone type="line" n="4"/>יַחְדָּֽו</verse>
+<verse osisID="1Sam.31.7">וַיִּרְא֣וּ אַנְשֵֽׁי־יִ֠שְׂרָאֵל <milestone type="line" n="5"/>אֲשֶׁר־בְּעֵ֨בֶר הָעֵ֜מֶק וַאֲשֶׁ֣ר׀ <milestone type="line" n="6"/>בְּעֵ֣בֶר הַיַּרְדֵּ֗ן כִּי־נָ֨סוּ֙ אַנְשֵׁ֣י <milestone type="line" n="7"/>יִשְׂרָאֵ֔ל וְכִי־מֵ֖תוּ שָׁא֣וּל <milestone type="line" n="8"/>וּבָנָ֑יו וַיַּעַזְב֤וּ אֶת־הֶעָרִים֙ <milestone type="line" n="9"/>וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּשְׁב֖וּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

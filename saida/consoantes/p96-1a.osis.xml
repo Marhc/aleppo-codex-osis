@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p96-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.20">
+<verse osisID="1Sam.20.2"><milestone type="line" n="1"/>ממני את הדבר הזה אין <milestone type="line" n="2"/>זאת</verse>
+<verse osisID="1Sam.20.3">וישבע עוד דוד ויאמר <milestone type="line" n="3"/>ידע ידע אביך כי מצאתי <milestone type="line" n="4"/>חן בעיניך ויאמר אל ידע <milestone type="line" n="5"/>זאת יהונתן פן יעצב ואולם <milestone type="line" n="6"/>חי יהוה וחי נפשך כי כפשע <milestone type="line" n="7"/>ביני ובין המות</verse>
+<verse osisID="1Sam.20.4">ויאמר יהונתן <milestone type="line" n="8"/>אל דוד מה תאמר נפשך <milestone type="line" n="9"/>ואעשה לך</verse>
+<verse osisID="1Sam.20.5"><milestone type="line" n="10"/>ויאמר דוד אל יהונתן הנה <milestone type="line" n="11"/>חדש מחר ואנכי ישב אשב <milestone type="line" n="12"/>עם המלך לאכול ושלחתני <milestone type="line" n="13"/>ונסתרתי בשדה עד הערב <milestone type="line" n="14"/>השלשית</verse>
+<verse osisID="1Sam.20.6">אם פקד יפקדני <milestone type="line" n="15"/>אביך ואמרת נשאל <milestone type="line" n="16"/>נשאל ממני דוד לרוץ <milestone type="line" n="17"/>בית לחם עירו כי זבח הימים <milestone type="line" n="18"/>שם לכל המשפחה</verse>
+<verse osisID="1Sam.20.7">אם <milestone type="line" n="19"/>כה יאמר טוב שלום לעבדך <milestone type="line" n="20"/>ואם חרה <seg type="x-duvidosa">יחרה</seg> לו דע <seg type="x-duvidosa">כי</seg> <milestone type="line" n="21"/>כלתה הרעה מעמו</verse>
+<verse osisID="1Sam.20.8">ועשית <milestone type="line" n="22"/>חסד על עבדך כי בברית <milestone type="line" n="23"/>יהוה הבאת את עבדך עמך <milestone type="line" n="24"/>ואם יש בי עון המיתני <milestone type="line" n="25"/>אתה ועד אביך למה זה <milestone type="line" n="26"/>תביאני</verse>
+<verse osisID="1Sam.20.9"><milestone type="line" n="27"/>ויאמר יהונתן חלילה לך <milestone type="line" n="28"/>כי אם ידע אדע כי כלתה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

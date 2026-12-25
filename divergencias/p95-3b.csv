@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a9f25f0cb0,variante?,acentos,20,מִנָּ[ו֖]וֹת,ו֖,ו֖,ו,,certeza
+cf1a961c85,conferir,,22,[עֲ]וֹנִ֤י,עֲ,עֲ,עֲ,,certeza
+ecccd65ca5,leitura,vogais,23,מְבַ[קֵּ֖]שׁ,קֵּ֖,קֻּ֖,קֵּ֖,,certeza
+9b670d6b2e,leitura,acentos,24,חָלִילָ[ה֘],ה֘,ה,ה֮,,certeza
+8709b80105,variante?,vogais,25,[ל֥]וֹ־,ל֥,ל֥,לֹֽ,,certeza
+7de58e8b8f,variante?,vogais,25,ל֥[וֹ־],וֹ־,וֹ־,ו־,,certeza
+45a5ce36bd,conferir,,25,[עֲ]שֶׂ֨ה,עֲ,עֲ,עֲ,,certeza
+c8952fe86e,leitura,acentos,25,דָּ[בָ֣]ר,בָ֣,בָ֥,בָ֣,,certeza
+a9ee5db031,leitura,acentos,26,יִגְ[לֶ֖]ה,לֶ֖,לֶ֥,לֶ֖,,certeza
+22bc932a5c,leitura,acentos,27,וּמַדּוּ[עַ],עַ,עַ֒,עַ֩,,certeza
+f5bcd2b0c3,leitura,acentos,27,יַסְ[תִּ]יא,תִּ,תִּ֨,תִּ֨,,certeza
+bf4a12a61a,leitura,consoantes,27,יַסְתִּי[א],א,ר,ר,,certeza
+ef96668ff8,qere esperado,qere,20,מִנָּו֖וֹת,sem nota,sem nota,מניות,,revisar
+09a675026a,qere esperado,qere,25,ל֥וֹ־עֲשֶׂ֨ה,sem nota,sem nota,לא יעשה,,revisar

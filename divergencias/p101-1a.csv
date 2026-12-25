@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+4de5f6296d,conferir,,2,מַ[הֲ]רָ֣ה,הֲ,הֲ,הֲ,,certeza
+7d7cfa5ae1,conferir,,4,אַ[חֲ]רֵ֣י,חֲ,חֲ,חֲ,,certeza
+c242e6ccc2,conferir,,7,הַ֥מַּ[חְ]לְק֥וֹת,חְ,חְ,חְ,,certeza
+7ec9071b4f,leitura,acentos,8,[עֵ֥]ין־,עֵ֥,עֵ֖,עֵֽ,,certeza
+4607825346,leitura,vogais,9,וַ[יְ]הִ֗י,יְ,יִ,יְ,,certeza
+5aefee1b70,conferir,,9,כַּ֥[אֲ]שֶׁר֨,אֲ,אֲ,אֲ,,certeza
+f1032c9003,conferir,,10,מֵאַ[חֲ]רֵ֖י,חֲ,חֲ,חֲ,,certeza
+bd6bc7b468,leitura,acentos,13,שָׁ[א֗]וּל,א֗,א֔,א֗,,certeza
+9be3787116,leitura,acentos,13,שְׁ[לֹ֧]שֶׁת,לֹ֧,לֹ֤,לֹ֧,,certeza
+05cbf52b55,conferir,,14,[אֲ]לָפִ֛ים,אֲ,אֲ,אֲ,,certeza
+5582c03f72,leitura,acentos,15,יִשְׂרָ[אֵ֑]ל,אֵ֑,אֵ֖,אֵ֑,,certeza
+3d5a1aaae6,variante?,acentos,16,[וַ]אֲנָשָׁ֔יו,וַ,וַ,וַֽ,,certeza
+5eb84d7432,conferir,,16,וַ[אֲ]נָשָׁ֔יו,אֲ,אֲ,אֲ,,certeza
+478aa719db,leitura,acentos,16,פְּ[נֵ֖]י,נֵ֖,נֵ֥,נֵ֖,,certeza
+5053be16fe,leitura,acentos,17,וַ֠יָּ[בֹ]א,בֹ,בֹ֥,בֹ,,certeza
+853aadd502,leitura,acentos,18,הַדֶּ֨רֶ[ךְ֨],ךְ֨,ךְ,ךְ֙,,certeza
+809f2d3ae2,leitura,consoantes,19,וַיָּ[כֹ֥]א,כֹ֥,בֹ֥,בֹ֥,,certeza
+19d8bddd13,conferir,,20,וַ[אֲ]נָשָׁ֔יו,אֲ,אֲ,אֲ,,certeza
+205ee74cdf,leitura,acentos,22,[אֲ֥]שֶׁר־,אֲ֥,אֲ,אֲֽ,,certeza
+549891a3ed,leitura,consoantes,23,אָנֹ[כִ֜]י,כִ֜,פִ֜,כִ֜,,certeza
+07dc3a6bca,leitura,vogais,24,אֹ֥[יֹ]בִיךָ֨,יֹ,יִ,יִ,,certeza
+6f9158cdbf,variante?,vogais,24,אֹ֥יֹ[בִ]יךָ֨,בִ,בִ,בְ,,certeza
+d1b0c3e3d0,leitura,consoantes,25,[בַּ]אֲשֶׁ֖ר,בַּ,כַּ,כַּ,,certeza
+064d542958,conferir,,25,בַּ[אֲ]שֶׁ֖ר,אֲ,אֲ,אֲ,,certeza
+a9da23c0e5,leitura,consoantes,26,[פְּ]נָ֥ף־,פְּ,פְ,כְּ,,certeza
+13d1a70584,leitura,vogais acentos,26,פְּ[נָ֥]ף־,נָ֥,נַ֖,נַֽ,,certeza
+a2b9121529,conferir,,27,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+d098e9bd36,leitura,acentos,27,[וַ֥]יְהִי֨,וַ֥,וַ,וַֽ,,certeza
+16722558b2,leitura,vogais,27,וַ֥יְ[הִ]י֨,הִ,ה,הִ,,certeza
+b22449b869,leitura,consoantes,27,וַ֥יְהִ[י֨],י֨,וּ֨,י֙,,certeza
+bd72f603ec,conferir,,28,אַ֥[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+da0a3994ff,leitura,consoantes,28,[כֵ֔]ן,כֵ֔,בֵ֔,כֵ֔,,certeza
+2ad346e03a,leitura,consoantes,28,[דָ]וִ֖ד,דָ,חָ,דָּ,,certeza
+f6e958135b,qere esperado,qere,24,אֹ֥יֹבִיךָ֨,sem nota,sem nota,איבך,,revisar

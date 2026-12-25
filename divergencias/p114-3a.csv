@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d05ae69f54,leitura,acentos,1,וְרֵ[כָ֛]ב,כָ֛,כָ֥,כָ֛,,certeza
+8e1a86e062,conferir,,2,וּבַ[עֲ]נָ֥ה,עֲ,עֲ,עֲ,,certeza
+7906136a9b,leitura,consoantes,3,שֹׁ[כֵ֤]ב,כֵ֤,בֵ֤,כֵ֤,,certeza
+8c51d7ca6f,leitura,consoantes,3,מִ[סָּ]תוֹ֨,סָּ,טָּ,טָּ,,certeza
+52937f0b08,conferir,,4,בַּ[חֲ]דַ֣ר,חֲ,חֲ,חֲ,,certeza
+ead4350114,leitura,vogais,6,וַ[יֵּ֥]לְכ֛וּ,יֵּ֥,יִּ֥,יֵּֽ,,certeza
+ae675a1311,leitura,acentos,6,וַיֵּ֥לְ[כ֛]וּ,כ֛,כ,כ֛,,certeza
+04bedc2991,conferir,,7,הָ[עֲ]רָבָ֖ה,עֲ,עֲ,עֲ,,certeza
+01626606ea,leitura,vogais acentos,7,וַ֠[יָּ]בִאוּ,יָּ,יָ֠,יָּ,,certeza
+cfa1d05155,leitura,acentos,10,הִ[נֵּ]ה־,נֵּ,נֵּ֖,נֵּֽ,,certeza
+7cb486fc36,leitura,consoantes,10,[כֹּ֗]שֶׁת,כֹּ֗,בֹּ֗,בֹּ֗,,certeza
+4849d50763,conferir,,11,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+895cab8b5d,leitura,vogais,11,בִּ[קֵּ֖]שׁ,קֵּ֖,קֹּ֖,קֵּ֖,,certeza
+e9ac873ea8,leitura,vogais,12,נַ[פְ]שֶׁ֑ךָ,פְ,פְּ,פְ,,certeza
+7622b0a8ac,variante?,acentos,12,[לַ]אדֹנִ֨י,לַ,לַ,לַֽ,,certeza
+6d582bd4f3,conferir,,15,בַּ[עֲ]נָ֣ה,עֲ,עֲ,עֲ,,certeza
+e2d31a0053,leitura,consoantes,16,בְּ[נֵ֛]י,נֵ֛,גֵ,נֵ֛,,certeza
+0604435dde,leitura,vogais acentos,16,בְּנֵ֛[י],י,יֵ֛,י,,certeza
+4f7b895a80,variante?,acentos,16,הַבְּ[אֵ]רֹתִ֖י,אֵ,אֵ,אֵֽ,,certeza
+2a62a11768,conferir,,17,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+8243acf885,leitura,acentos,19,הַמַּגִּי[ד֩],ד֩,ד֘,ד֩,,certeza
+c1fb3f221f,leitura,acentos,19,[לִ֡]י,לִ֡,לִ,לִ֨,,certeza
+4f2de05ff8,leitura,acentos,20,שָׁ[א֗]וּל,א֗,א,א֗,,certeza
+ee6a01561d,leitura,consoantes,20,[בִ]מְבַשֵּׂר֨,בִ,כִ,כִ,,certeza
+e924a3085b,leitura,consoantes,20,בִמְ[בַ]שֵּׂר֨,בַ,כַ,בַ,,certeza
+274330e7e4,leitura,consoantes,21,בְּעֵינָ֔י[ו],ו,ן,ו,,certeza
+f3d67ab173,leitura,vogais,21,וָ[א]חֲזָ֣ה,א,אֹ,אֹ,,certeza
+b9dd6b7e58,conferir,,21,וָא[חֲ]זָ֣ה,חֲ,חֲ,חֲ,,certeza
+efcb9c8507,leitura,acentos,21,[וָ]אֶהְרְגֵה֖וּ,וָ,וָ֥,וָ,,certeza
+96691e3464,conferir,,21,וָאֶ[הְ]רְגֵה֖וּ,הְ,הְ,הְ,,certeza
+0aa259cb30,leitura,vogais acentos,21,וָאֶהְרְ[גֵ]ה֖וּ,גֵ,גָ,גֵ֖,,certeza
+4d29336030,variante?,acentos,21,וָאֶהְרְגֵ[ה֖]וּ,ה֖,ה֖,ה,,certeza
+616786369a,conferir,,22,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+148545e96f,conferir,,23,[אֲ]נָשִׁ֣ים,אֲ,אֲ,אֲ,,certeza
+fd7658207b,conferir,,26,[הֲ]ל֨וֹא,הֲ,הֲ,הֲ,,certeza
+f29cc9b8b8,conferir,,26,[אֲ]בַקֵּ֤שׁ,אֲ,אֲ,אֲ,,certeza

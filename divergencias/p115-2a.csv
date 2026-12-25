@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+69eda88d69,leitura,vogais,1,הַ[יְ]בֻסִ֖י,יְ,יְּ,יְ,,certeza
+62409eee04,leitura,acentos,2,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+e323a7bb40,leitura,vogais,2,הֵ֔[נָּ]ה,נָּ,נָ,נָּ,,certeza
+ec8d7b0f8d,conferir,,3,[הֱ]סִ֥ירְךָ֗,הֱ,הֱ,הֱ,,certeza
+911c2ee752,leitura,consoantes,3,הַעִ[יְ]רִ֤ים,יְ,י,וְ,,certeza
+0e2f057114,variante?,acentos,4,[לֹ]א־,לֹ,לֹ,לֹֽ,,certeza
+eebb583840,leitura,vogais,10,שְׂנֻאֵ֖[ו],ו,וֹ,ו,,certeza
+425855f903,leitura,vogais,12,בַּ[מְּ]צֻדָ֔ה,מְּ,מְ,מְּ,,certeza
+c93ad4e94a,leitura,vogais,14,הַמִּ[לּ֖]וֹא,לּ֖,ל֖,לּ֖,,certeza
+aac22687da,conferir,,16,[אֱ]לֹהֵ֥י,אֱ,אֱ,אֱ,,certeza
+7b22aafa44,leitura,vogais,16,עִ[מֹּ֥]ן,מֹּ֥,מּ֥,מּֽ,,certeza
+70e90a4fae,leitura,consoantes,16,עִמֹּ֥[ן],ן,וֹ,וֹ,,certeza
+db1d899da7,qere esperado,qere,10,שְׂנֻאֵ֖ו,sem nota,sem nota,שנאי,,revisar

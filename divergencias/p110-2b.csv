@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f08ecd1c5e,variante?,consoantes,17,הַמַּגִּ֣[]ד,,,י,,certeza
+ba5e641903,conferir,,19,[עֲ]מָלֵקִ֖י,עֲ,עֲ,עֲ,,certeza
+4fd3b2dcc1,leitura,consoantes,19,אָנֹ֥כִי[עא],עא,עֹא,,,certeza
+d214903b34,leitura,vogais,21,יָ[רֶ֔]אתָ,רֶ֔,רֵ֔,רֵ֔,,certeza
+85db39b805,leitura,vogais acentos,21,לִשְׁ[לַ]ח֨,לַ,לֹ֨,לֹ֨,,certeza
+81cd3d4a19,variante?,vogais,21,לִשְׁלַ[ח֨],ח֨,ח֨,חַ֙,,certeza
+a6de9bcae0,leitura,acentos,21,[יָ֥]דְךָ֔,יָ֥,יָ,יָֽ,,certeza
+0d8c9863e8,leitura,consoantes,23,מֵ֥הַנְּ[עָ]רִ֔ים,עָ,צָ,עָ,,certeza
+f109767351,leitura,consoantes,23,מֵ֥הַנְּעָרִ֔ים[],,וּחַ,,,certeza
+69088c9b42,leitura,vogais,25,דָּ[ו֔]ד,ו֔,וִ֔,וִ֔,,certeza
+4dbb6c14b9,leitura,acentos,26,[פִ֗]יךָ,פִ֗,פִ,פִ֗,,certeza
+9944e45867,leitura,vogais,27,[אָ]נֹכִ֥י,אָ,אַ,אָ,,certeza
+191bf2f265,qere esperado,qere,26,דָּמְיךָ֖,sem nota,sem nota,דמך,,revisar

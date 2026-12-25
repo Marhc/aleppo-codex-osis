@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p112-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.2">
+<verse osisID="2Sam.2.22"><milestone type="line" n="1"/>ויסף עוד אבנר לאמר אל <milestone type="line" n="2"/>עשהאל סור לך <seg type="x-duvidosa">מאחרי</seg> <milestone type="line" n="3"/>למה אככה ארצה ואיך <milestone type="line" n="4"/>אשא פני אל יואב אחיך</verse>
+<verse osisID="2Sam.2.23"><milestone type="line" n="5"/>וימאן לסור ויכהו אבנר <milestone type="line" n="6"/>באחרי החנית אל החמש <milestone type="line" n="7"/>ותצא <seg type="x-duvidosa">החנית</seg> <seg type="x-duvidosa">מאחריו</seg> ויפל <milestone type="line" n="8"/>שם וימת <seg type="x-ketiv">תחתו</seg><note type="variant" subType="x-incerta"><catchWord>תחתו</catchWord><rdg type="x-qere-sem-nota"/></note> ויהי כל <milestone type="line" n="9"/>הבא אל המקום אשר נפל <milestone type="line" n="10"/>שם עשהאל וימת <seg type="x-duvidosa">ויעמדו</seg></verse>
+<verse osisID="2Sam.2.24"><milestone type="line" n="11"/>וירדפו יואב ואבישי אחרי <milestone type="line" n="12"/>אבנר והשמש באה והמה <milestone type="line" n="13"/>באו עד גבעת אמה אשר <milestone type="line" n="14"/>על פני גיח דרך מדבר <milestone type="line" n="15"/>גבעון</verse>
+<verse osisID="2Sam.2.25">ויתקבצו בני בנימן <milestone type="line" n="16"/>אחרי אבנר ויהיו לאגדה <milestone type="line" n="17"/>אחת ויעמדו על ראש <milestone type="line" n="18"/>גבעה אחת</verse>
+<verse osisID="2Sam.2.26">ויקרא אבנר <milestone type="line" n="19"/>אל יואב ויאמר הלנצח <milestone type="line" n="20"/>תאכל חרב הלוא ידעתה <milestone type="line" n="21"/>כי מרה <seg type="x-duvidosa">תהיה</seg> <seg type="x-duvidosa">באחרונה</seg> <milestone type="line" n="22"/>ועד מתי <seg type="x-duvidosa">לא</seg> תאמר לעם <milestone type="line" n="23"/>לשוב מאחרי אחיהם</verse>
+<verse osisID="2Sam.2.27"><milestone type="line" n="24"/>ויאמר יואב חי האלהים <milestone type="line" n="25"/>כי לולא דברת כי אז <milestone type="line" n="26"/><seg type="x-duvidosa">מהבקר</seg> נעלה העם איש <milestone type="line" n="27"/>מאחרי אחיו</verse>
+<verse osisID="2Sam.2.28">ויתקע <milestone type="line" n="28"/>יואב בשופר ויעמדו כל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

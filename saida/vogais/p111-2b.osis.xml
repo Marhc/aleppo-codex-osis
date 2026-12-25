@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p111-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.2">
+<verse osisID="2Sam.2.8"><milestone type="line" n="7"/>וְאַבְנֵר בֶּן נֵר שַׂר צָבָא אֲשֶׁר <milestone type="line" n="8"/>לְשָׁאוּל לָקַח אֶת אִישׁ בֹּשֶׁת <milestone type="line" n="9"/>בֶּן שָׁאוּל וַיַּעֲבִרֵהוּ מַחֲנָיִם</verse>
+<verse osisID="2Sam.2.9"><milestone type="line" n="10"/>וַיַּמְלִכֵהוּ אֶל הַגִּלְעָד וְאֶל <milestone type="line" n="11"/>הָאֲשׁוּרִי וְאֶל יִזְרְעֶאל וְעַל <milestone type="line" n="12"/>אֶפְרַיִם וְעַל בִּנְיָמִן וְעַל <milestone type="line" n="13"/>יִשְׂרָאֵל כֻּלֹּה</verse>
+<verse osisID="2Sam.2.10"><milestone type="line" n="14"/>בֶּן אַרְבָּעִים שָׁנָה אִישׁ בֹּשֶׁת <milestone type="line" n="15"/>בֶּן שָׁאוּל בְּמָלְכוֹ עַל יִשְׂרָאֵל <milestone type="line" n="16"/>וּשְׁתַּיִם שָׁנִים מָלָךְ אַךְ בֵּית <milestone type="line" n="17"/>יְהוּדָה הָיוּ אַחֲרֵי דָוִד</verse>
+<verse osisID="2Sam.2.11">וַיְהִי <milestone type="line" n="18"/>מִסְפַּר הַיָּמִים אֲשֶׁר הָיָה דָוִד <milestone type="line" n="19"/>מֶלֶךְ בְּחֶבְרוֹן עַל בֵּית יְהוּדָה <milestone type="line" n="20"/>שֶׁבַע שָׁנִים וְשִׁשָּׁה חֳדָשִׁים</verse>
+<verse osisID="2Sam.2.12"><milestone type="line" n="21"/>וַיֵּצֵא אַבְנֵר בֶּן נֵר <milestone type="line" n="22"/>וְעַבְדֵי אִישׁ בֹּשֶׁת בֶּן שָׁאוּל <milestone type="line" n="23"/>מִמַּחֲנַיִם גִּבְעוֹנָה</verse>
+<verse osisID="2Sam.2.13">וְיוֹאָב בֶּן <milestone type="line" n="24"/>צְרוּיָה וְעַבְדֵי דָוִד יָצְאוּ <milestone type="line" n="25"/>וַיִּפְגְּשׁוּם עַל בְּרֵכַת גִּבְעוֹן <milestone type="line" n="26"/>יַחְדָּו וַיֵּשְׁבוּ אֵלֶּה עַל <seg type="x-duvidosa">הַבְּרֵכָה</seg> <milestone type="line" n="27"/>מִזֶּה וְאֵלֶּה עַל הַבְּרֵכָה מִזֶּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

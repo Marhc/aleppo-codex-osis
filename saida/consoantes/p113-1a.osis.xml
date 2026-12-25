@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p113-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.3">
+<verse osisID="2Sam.3.11"><milestone type="line" n="1"/><seg type="x-duvidosa">ולא</seg> יכל עוד להשיב את <milestone type="line" n="2"/>אבנר דבר מיראתו אתו</verse>
+<verse osisID="2Sam.3.12"><milestone type="line" n="3"/>וישלח אבנר מלאכים <milestone type="line" n="4"/>אל דוד <seg type="x-ketiv">תחתו</seg><note type="variant" subType="x-incerta"><catchWord>תחתו</catchWord><rdg type="x-qere-sem-nota"/></note> לאמר למי ארץ <milestone type="line" n="5"/>לאמר כרתה בריתך אתי <milestone type="line" n="6"/>והנה ידי עמך להסב אליך <milestone type="line" n="7"/>את כל ישראל</verse>
+<verse osisID="2Sam.3.13">ויאמר טוב <milestone type="line" n="8"/>אני אכרת אתך ברית אך <milestone type="line" n="9"/>דבר אחד אנכי שאל מאתך <milestone type="line" n="10"/>לאמר לא תראה את פני <milestone type="line" n="11"/>כי אם לפני הביאך את <milestone type="line" n="12"/>מיכל בת שאול בבאך <milestone type="line" n="13"/>לראות את פני</verse>
+<verse osisID="2Sam.3.14"><milestone type="line" n="14"/>וישלח דוד מלאכים <milestone type="line" n="15"/>אל איש בשת בן שאול <milestone type="line" n="16"/>לאמר תנה את אשתי את <milestone type="line" n="17"/>מיכל אשר ארשתי לי <milestone type="line" n="18"/>במאה ערלות פלשתים</verse>
+<verse osisID="2Sam.3.15"><milestone type="line" n="19"/>וישלח איש בשת ויקחה <milestone type="line" n="20"/><seg type="x-duvidosa">מעם</seg> איש מעם פלטיאל <milestone type="line" n="21"/>בן <seg type="x-ketiv"><seg type="x-duvidosa">לוש</seg></seg><note type="variant" subType="x-incerta"><catchWord>לוש</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="2Sam.3.16">וילך אתה אישה <milestone type="line" n="22"/>הלוך ובכה <seg type="x-duvidosa">אחריה</seg> עד <milestone type="line" n="23"/><seg type="x-duvidosa">בחרים</seg> ויאמר אליו אבנר <milestone type="line" n="24"/>לך שוב וישב</verse>
+<verse osisID="2Sam.3.17">ודבר אבנר <milestone type="line" n="25"/>היה עם זקני ישראל <milestone type="line" n="26"/>לאמר גם תמול גם שלשם <milestone type="line" n="27"/>הייתם מבקשים את דוד <milestone type="line" n="28"/>למלך עליכם</verse>
+<verse osisID="2Sam.3.18">ועתה עשו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

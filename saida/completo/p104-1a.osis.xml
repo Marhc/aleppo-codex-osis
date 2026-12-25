@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p104-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.25">
+<verse osisID="1Sam.25.40"><milestone type="line" n="1"/>אֵלַ֔יִךְ לְקַחְתֵּ֥ךְ ל֖וֹ לְאִשָּֽׁה</verse>
+<verse osisID="1Sam.25.41"><milestone type="line" n="2"/>וַתָּ֕קָם וַתִּשְׁתַּ֥חוּ אַפַּ֖יִם אָ֑רְצָה <milestone type="line" n="3"/>וַתֹּ֗אמֶר הִנֵּ֤ה אֲמָֽתְךָ֙ לְשִׁפְחָ֔ה <milestone type="line" n="4"/>לִרְחֹ֕ץ רַגְלֵ֖י עַבְדֵ֥י אֲדֹנִֽי</verse>
+<verse osisID="1Sam.25.42"><milestone type="line" n="5"/>וַתְּמַהֵ֞ר וַתָּ֣קָם אֲבִיגַ֗יִל וַתִּרְכַּב֙ <milestone type="line" n="6"/>עַֽל־הַחֲמ֔וֹר וְחָמֵשׁ֙ נַעֲרֹתֶ֔יהָ <milestone type="line" n="7"/>הַהֹלְכ֖וֹת לְרַגְלָ֑הּ וַתֵּ֗לֶךְ <milestone type="line" n="8"/>אַֽחֲרֵי֙ מַלְאֲכֵ֣י דָוִ֔ד וַתְּהִי־ל֖וֹ <milestone type="line" n="9"/>לְאִשָּֽׁה</verse>
+<verse osisID="1Sam.25.43">וְאֶת־אֲחִינֹ֛עַם לָקַ֥ח <milestone type="line" n="10"/>דָּוִ֖ד מִֽיִּזְרְעֶ֑אל <seg type="x-duvidosa">וַתִּהְיֶ֛יןָ</seg> גַּֽם־<milestone type="line" n="11"/>שְׁתֵּיהֶ֥ן ל֖וֹ לְנָשִֽׁים</verse>
+<verse osisID="1Sam.25.44"><milestone type="line" n="12"/>וְשָׁא֗וּל נָתַ֛ן אֶת־מִיכַ֥ל <milestone type="line" n="13"/>בִּתּ֖וֹ אֵ֣שֶׁת דָּוִ֑ד לְפַלְטִ֥י בֶן־<milestone type="line" n="14"/>לַ֖יִשׁ אֲשֶׁ֥ר מִגַּלִּֽים</verse>
+</chapter>
+<chapter osisID="1Sam.26">
+<verse osisID="1Sam.26.1">וַיָּבֹ֤אוּ <milestone type="line" n="15"/>הַזִּפִים֙ אֶל־שָׁא֔וּל הַגִּבְעָ֖תָה <milestone type="line" n="16"/>לֵאמֹ֑ר הֲל֨וֹא דָוִ֤ד מִסְתַּתֵּר֙ <milestone type="line" n="17"/>בְּגִבְעַ֣ת הַחֲכִילָ֔ה עַ֖ל פְּנֵ֥י <milestone type="line" n="18"/>הַיְשִׁימֹֽן</verse>
+<verse osisID="1Sam.26.2">וַיָּ֣קָם שָׁא֗וּל וַיֵּ֨רֶד֙ <milestone type="line" n="19"/>אֶל־מִדְבַּר־זִ֔יף וְאִתּ֛וֹ שְׁלֹשֶׁת־<milestone type="line" n="20"/>אֲלָפִ֥ים אִ֖ישׁ בְּחוּרֵ֣י יִשְׂרָאֵ֑ל <milestone type="line" n="21"/>לְבַקֵּ֥שׁ אֶת־דָּוִ֖ד בְּמִדְבַּר־<milestone type="line" n="22"/>זִֽי ף</verse>
+<verse osisID="1Sam.26.3">וַיִּ֨חַן שָׁא֜וּל בְּגִבְעַ֣ת <milestone type="line" n="23"/>הַחֲכִילָ֗ה אֲשֶׁ֛ר עַל־פְּנֵ֥י <milestone type="line" n="24"/>הַיְשִׁימֹ֖ן עַל־הַדָּ֑רֶךְ וְדָוִד֙ <milestone type="line" n="25"/>יֹשֵׁ֣ב בַּמִּדְבָּ֔ר וַיַּ֕רְא כִּ֣י בָ֥א <milestone type="line" n="26"/>שָׁא֛וּל אַחֲרָ֖יו הַמִּדְבָּֽרָה</verse>
+<verse osisID="1Sam.26.4"><milestone type="line" n="27"/>וַיִּשְׁלַ֥ח דָּוִ֖ד מְרַגְּלִ֑ים וַיֵּ֕דַע <milestone type="line" n="28"/>כִּי־בָ֥א שָׁא֖וּל אֶל־נָכֽוֹן</verse>
+<verse osisID="1Sam.26.5">וַיָּ֣קָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

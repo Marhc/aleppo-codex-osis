@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p116-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.5">
+<verse osisID="2Sam.5.23"><milestone type="line" n="1"/>וּבָ֥אתָ לָהֶ֖ם מִמּ֥וּל בְּכָאִֽים</verse>
+<verse osisID="2Sam.5.24"><milestone type="line" n="2"/>וִ֠יהִי <seg type="x-ketiv"><seg type="x-duvidosa">בְּ֥שָׁמְעֲךָ֞</seg></seg><note type="variant" subType="x-incerta"><catchWord>בשמעך</catchWord><rdg type="x-qere-sem-nota"/></note> אֶת־ק֧וֹל צְעָדָ֛ה <milestone type="line" n="3"/>בְּרָאשֵׁ֥י הַבְּכָאִ֖ים אָ֣ז תֶּחֱרָ֑ץ <milestone type="line" n="4"/>כִּ֣י אָ֗ז יָצָ֤א יְהוָה֙ לְפָנֶ֔יךָ <milestone type="line" n="5"/>לְהַכּ֖וֹת בְּמַחֲנֵ֥ה פְלִשְׁתִּֽים</verse>
+<verse osisID="2Sam.5.25"><milestone type="line" n="6"/>וַיַּ֤עַשׂ דָּוִד֙ כֵּ֔ן כַּאֲשֶׁ֥ר צִוָּ֖הוּ <milestone type="line" n="7"/>יְהוָ֑ה וַיַּךְ֙ אֶת־פְּלִשְׁתִּ֔ים <milestone type="line" n="8"/>מִגֶּ֖בַע עַד־בֹּאֲךָ֥ גָֽזֶר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

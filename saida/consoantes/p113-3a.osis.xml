@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p113-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.3">
+<verse osisID="2Sam.3.24"><milestone type="line" n="1"/>מה עשיתה הנה בא אבנר <milestone type="line" n="2"/>אליך למה <seg type="x-duvidosa">זה</seg> שלחתו וילך <milestone type="line" n="3"/>הלוך</verse>
+<verse osisID="2Sam.3.25">ידעת את אבנר בן <milestone type="line" n="4"/>נר כי לפתתך בא ולדעת <milestone type="line" n="5"/>את מוצאך ואת <seg type="x-ketiv"><seg type="x-duvidosa">מבואך</seg></seg><note type="variant" subType="x-incerta"><catchWord>מבואך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="6"/>ולדעת את כל אשר אתה <milestone type="line" n="7"/>עשה</verse>
+<verse osisID="2Sam.3.26">ויצא יואב מעם <milestone type="line" n="8"/>דוד וישלח מלאכים אחרי <milestone type="line" n="9"/>אבנר וישבו אתו מבור <milestone type="line" n="10"/>הסרה ודוד לא ידע</verse>
+<verse osisID="2Sam.3.27">וישב <milestone type="line" n="11"/>אבנר חברון ויטהו יואב <milestone type="line" n="12"/>אל תוך השער לדבר אתו <milestone type="line" n="13"/>בשלי ויכהו שם החמש <milestone type="line" n="14"/><seg type="x-duvidosa">וימת</seg> בדם עשה אל אחיו</verse>
+<verse osisID="2Sam.3.28"><milestone type="line" n="15"/>וישמע דוד מאחרי כן <milestone type="line" n="16"/>ויאמר נקי אנכי וממלכתי <milestone type="line" n="17"/>מעם יהוה עד עולם מדמי <milestone type="line" n="18"/>אבנר בן נר</verse>
+<verse osisID="2Sam.3.29"><seg type="x-duvidosa">יחלו</seg> על ראש <milestone type="line" n="19"/>יואב ואל כל בית אביו ואל <milestone type="line" n="20"/>יכרת מבית יואב זב ומצרע <milestone type="line" n="21"/>ומחזיק בפלך ונפל בחרב <milestone type="line" n="22"/>וחסר לחם</verse>
+<verse osisID="2Sam.3.30">ויואב ואבישי <milestone type="line" n="23"/>אחיו הרגו לאבנר על אשר <milestone type="line" n="24"/>המית את עשהאל אחיהם <milestone type="line" n="25"/>בגבעון במלחמה</verse>
+<verse osisID="2Sam.3.31"><milestone type="line" n="26"/>ויאמר דוד אל יואב <milestone type="line" n="27"/>ואל כל העם אשר אתו <milestone type="line" n="28"/>קרעו בגדיכם וחגרו שקים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

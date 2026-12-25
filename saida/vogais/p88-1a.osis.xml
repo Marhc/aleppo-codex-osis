@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p88-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.14">
+<verse osisID="1Sam.14.52"><milestone type="line" n="1"/>כָּל אִישׁ גִּבּוֹר וְכָל בֶּן חַיִל <milestone type="line" n="2"/>וַיַּאַסְפֵהוּ אֵלָיו</verse>
+</chapter>
+<chapter osisID="1Sam.15">
+<verse osisID="1Sam.15.1"><milestone type="line" n="3"/>וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל <milestone type="line" n="4"/>אֹתִי שָׁלַח יְהוָה לִמְשָׁחֳךָ <milestone type="line" n="5"/>לְמֶלֶךְ עַל עַמּוֹ עַל יִשְׂרָאֵל <milestone type="line" n="6"/>וְעַתָּה שְׁמַע לְקוֹל דִּבְרֵי <milestone type="line" n="7"/>יְהוָה</verse>
+<verse osisID="1Sam.15.2">כֹּה אָמַר <milestone type="line" n="8"/>יְהוָה צְבָאוֹת פָּקַדְתִּי אֵת <milestone type="line" n="9"/>אֲשֶׁר עָשָׂה עֲמָלֵק לְיִשְׂרָאֵל <milestone type="line" n="10"/>אֲשֶׁר שָׂם לוֹ בַּדֶּרֶךְ בַּעֲלֹתוֹ <milestone type="line" n="11"/>מִמִּצְרָיִם</verse>
+<verse osisID="1Sam.15.3">עַתָּה לֵךְ וְהִכִּיתָה <milestone type="line" n="12"/>אֶת עֲמָלֵק <seg type="x-duvidosa">וְהַחֲרַמְתֶּם</seg> <milestone type="line" n="13"/>אֶת כָּל אֲשֶׁר לוֹ וְלֹא תַחְמֹל <milestone type="line" n="14"/>עָלָיו וְהֵמַתָּה מֵאִישׁ עַד <milestone type="line" n="15"/>אִשָּׁה מֵעֹלֵל וְעַד יוֹנֵק <milestone type="line" n="16"/>מִשּׁוֹר וְעַד שֶׂה מִגָּמָל <milestone type="line" n="17"/>וְעַד חֲמוֹר</verse>
+<verse osisID="1Sam.15.4">וַיְשַׁמַּע <milestone type="line" n="18"/>שָׁאוּל אֶת הָעָם <seg type="x-duvidosa">וַיִּפְקְדֵם</seg> <milestone type="line" n="19"/>בַּטְּלָאִים מָאתַיִם אֶלֶף <milestone type="line" n="20"/>רַגְלִי וַעֲשֶׂרֶת אֲלָפִים אֶת <milestone type="line" n="21"/>אִישׁ יְהוּדָה</verse>
+<verse osisID="1Sam.15.5">וַיָּבֹא שָׁאוּל <milestone type="line" n="22"/>עַד עִיר עֲמָלֵק וַיָּרֶב בַּנָּחַל</verse>
+<verse osisID="1Sam.15.6"><milestone type="line" n="23"/>וַיֹּאמֶר שָׁאוּל אֶל הַקֵּינִי <milestone type="line" n="24"/>לְכוּ סֻּרוּ רְדוּ מִתּוֹךְ עֲמָלֵקִי <milestone type="line" n="25"/>פֶּן אֹסִפְךָ עִמּוֹ וְאַתָּה <milestone type="line" n="26"/><seg type="x-duvidosa">עָשִׂיתָה</seg> חֶסֶד עִם כָּל בְּנֵי <milestone type="line" n="27"/>יִשְׂרָאֵל בַּעֲלוֹתָם מִמִּצְרָיִם <milestone type="line" n="28"/>וַיָּסַר קֵינִי מִתּוֹךְ עֲמָלֵק</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

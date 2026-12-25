@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p119-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.9">
+<verse osisID="2Sam.9.9"><milestone type="line" n="1"/>לְשָׁאוּל וּלְכָל בֵּיתוֹ נָתַתִּי <milestone type="line" n="2"/>לְבֶן אֲדֹנֶיךָ</verse>
+<verse osisID="2Sam.9.10">וְעָבַדְתָּ לּוֹ אֶת <milestone type="line" n="3"/>הָאֲדָמָה אַתָּה וּבָנֶיךָ <seg type="x-duvidosa">וַעֲבָדֶיךָ</seg> <milestone type="line" n="4"/>וְהֵבֵאתָ וְהָיָה לְבֶן אֲדֹנֶיךָ <milestone type="line" n="5"/><seg type="x-duvidosa">לֶּחֶם</seg> וַאֲכָלוֹ וּמְפִיבֹשֶׁת בֶּן <milestone type="line" n="6"/>אֲדֹנֶיךָ יֹאכַל תָּמִיד לֶחֶם <milestone type="line" n="7"/>עַל שֻׁלְחָנִי וּלְצִיבָא <milestone type="line" n="8"/>חֲמִשָּׁה עָשָׂר בָּנִים וְעֶשְׂרִים <milestone type="line" n="9"/>עֲבָדִים</verse>
+<verse osisID="2Sam.9.11">וַיֹּאמֶר צִיבָא אֶל <milestone type="line" n="10"/>הַמֶּלֶךְ כְּכֹל אֲשֶׁר יְצַוֶּה <milestone type="line" n="11"/>אֲדֹנִי הַמֶּלֶךְ אֶת עַבְדּוֹ כֵּן <milestone type="line" n="12"/>יַעֲשֶׂה עַבְדֶּךָ וּמְפִיבֹשֶׁת <milestone type="line" n="13"/>אֹכֵל עַל שֻׁלְחָנִי כְּאַחַד <milestone type="line" n="14"/>מִבְּנֵי הַמֶּלֶךְ</verse>
+<verse osisID="2Sam.9.12">וְלִמְפִיבֹשֶׁת <milestone type="line" n="15"/>בֵּן קָטָן וּשְׁמוֹ מִיכָא וְכֹל <milestone type="line" n="16"/>מוֹשַׁב בֵּית צִיבָא עֲבָדִים <milestone type="line" n="17"/>לִמְפִיבֹשֶׁת</verse>
+<verse osisID="2Sam.9.13">וּמְפִיבֹשֶׁת <milestone type="line" n="18"/>יֹשֵׁב בִּירוּשָׁלִַם כִּי עַל <milestone type="line" n="19"/>שֻׁלְחַן הַמֶּלֶךְ תָּמִיד הוּא <milestone type="line" n="20"/>אֹכֵל וְהוּא פִסֵּחַ שְׁתֵּי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

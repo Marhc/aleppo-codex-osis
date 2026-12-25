@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p112-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.3">
+<verse osisID="2Sam.3.6"><milestone type="line" n="5"/>וַיְהִי בִּהְיוֹת הַמִּלְחָמָה בֵּין <milestone type="line" n="6"/>בֵּית שָׁאוּל וּבֵין בֵּית דָּוִד <milestone type="line" n="7"/>וְאַבְנֵר הָיָה מִתְחַזֵּק בְּבֵית <milestone type="line" n="8"/>שָׁאוּל</verse>
+<verse osisID="2Sam.3.7">וּלְשָׁאוּל פִּלֶגֶשׁ <milestone type="line" n="9"/>וּשְׁמָהּ רִצְפָּה בַת אַיָּה <milestone type="line" n="10"/>וַיֹּאמֶר אֶל אַבְנֵר מַדּוּעַ <milestone type="line" n="11"/>בָּאתָה אֶל פִּילֶגֶשׁ אָבִי</verse>
+<verse osisID="2Sam.3.8"><milestone type="line" n="12"/>וַיִּחַר לְאַבְנֵר מְאֹד עַל <milestone type="line" n="13"/>דִּבְרֵי אִישׁ בֹּשֶׁת וַיֹּאמֶר <milestone type="line" n="14"/>הֲרֹאשׁ כֶּלֶב <seg type="x-duvidosa">אָנֹכִי</seg> אֲשֶׁר <milestone type="line" n="15"/>לִיהוּדָה הַיּוֹם אֶעֱשֶׂה חֶסֶד <milestone type="line" n="16"/>עִם בֵּית שָׁאוּל אָבִיךָ <milestone type="line" n="17"/>אֶל אֶחָיו וְאֶל מֵרֵעֵהוּ <milestone type="line" n="18"/>וְלֹא הִמְצִיתִךָ בְּיַד דָּוִד <milestone type="line" n="19"/>וַתִּפְקֹד עָלַי עֲוֺן הָאִשָּׁה <milestone type="line" n="20"/>הַיּוֹם</verse>
+<verse osisID="2Sam.3.9">כֹּה יַעֲשֶׂה <milestone type="line" n="21"/>אֱלֹהִים לְאַבְנֵר וְכֹה יֹסִיף <milestone type="line" n="22"/>לוֹ כִּי כַּאֲשֶׁר נִשְׁבַּע יְהוָה <milestone type="line" n="23"/>לְדָוִד כִּי כֵן אֶעֱשֶׂה לּוֹ</verse>
+<verse osisID="2Sam.3.10"><milestone type="line" n="24"/>לְהַעֲבִיר הַמַּמְלָכָה מִבֵּית <milestone type="line" n="25"/>שָׁאוּל וּלְהָקִים אֶת כִּסֵּא <milestone type="line" n="26"/>דָוִד עַל יִשְׂרָאֵל וְעַל <milestone type="line" n="27"/>יְהוּדָה מִדָּן וְעַד בְּאֵר שָׁבַע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

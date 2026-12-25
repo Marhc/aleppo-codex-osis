@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p122-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.12">
+<verse osisID="2Sam.12.6"><milestone type="line" n="1"/>הזה ועל אשר <seg type="x-duvidosa">לא</seg> חמל</verse>
+<verse osisID="2Sam.12.7"><milestone type="line" n="2"/>ויאמר נתן אל <seg type="x-duvidosa">דוד</seg> אתה <milestone type="line" n="3"/>האיש כה אמר <milestone type="line" n="4"/>יהוה אלהי ישראל אנכי <milestone type="line" n="5"/>משחתיך למלך על ישראל <milestone type="line" n="6"/>ואנכי הצלתיך מיד שאול</verse>
+<verse osisID="2Sam.12.8"><milestone type="line" n="7"/>ואתנה לך את בית אדניך <milestone type="line" n="8"/>ואת נשי אדניך בחיקך ואתנה <milestone type="line" n="9"/>לך את בית ישראל <seg type="x-duvidosa">ויהודה</seg> <milestone type="line" n="10"/>ואם מעט ואספה לך כהנה <milestone type="line" n="11"/>וכהנה</verse>
+<verse osisID="2Sam.12.9">מדוע בזית את דבר <milestone type="line" n="12"/>יהוה לעשות הרע <seg type="x-ketiv">בעינו</seg><note type="variant" subType="x-incerta"><catchWord>בעינו</catchWord><rdg type="x-qere-sem-nota"/></note> את <milestone type="line" n="13"/>אוריה החתי הכית בחרב <milestone type="line" n="14"/>ואת אשתו לקחת לך לאשה <milestone type="line" n="15"/>ואתו הרגת בחרב בני עמון</verse>
+<verse osisID="2Sam.12.10"><milestone type="line" n="16"/>ועתה לא תסור חרב מביתך <milestone type="line" n="17"/>עד עולם עקב כי בזתני <milestone type="line" n="18"/>ותקח את אשת אוריה החתי <milestone type="line" n="19"/>להיות לך לאשה</verse>
+<verse osisID="2Sam.12.11"><milestone type="line" n="20"/>כה אמר יהוה הנני <milestone type="line" n="21"/>מקים עליך רעה מביתך <milestone type="line" n="22"/>ולקחתי את נשיך לעיניך <milestone type="line" n="23"/>ונתתי <seg type="x-duvidosa">לרעיך</seg> ושכב עם <milestone type="line" n="24"/>נשיך <seg type="x-duvidosa">לעיני</seg> השמש הזאת</verse>
+<verse osisID="2Sam.12.12"><milestone type="line" n="25"/>כי אתה עשית בסתר ואני <milestone type="line" n="26"/><seg type="x-duvidosa">אעשה</seg> את הדבר הזה נגד <milestone type="line" n="27"/>כל ישראל ונגד השמש</verse>
+<verse osisID="2Sam.12.13"><milestone type="line" n="28"/>ויאמר דוד אל נתן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

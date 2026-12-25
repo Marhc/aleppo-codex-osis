@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p94-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.18">
+<verse osisID="1Sam.18.12"><milestone type="line" n="1"/>עמו ומעם שאול סר</verse>
+<verse osisID="1Sam.18.13">ויסרהו <milestone type="line" n="2"/>שאול מעמו וישמהו לו <seg type="x-duvidosa">שר</seg> <milestone type="line" n="3"/>אלף ויצא ויבא לפני העם</verse>
+<verse osisID="1Sam.18.14"><milestone type="line" n="4"/>ויהי דוד לכל <seg type="x-duvidosa">דרכו</seg> <milestone type="line" n="5"/>משכיל ויהוה עמו</verse>
+<verse osisID="1Sam.18.15">וירא <milestone type="line" n="6"/>שאול אשר הוא משכיל <milestone type="line" n="7"/>מאד ויגר מפניו</verse>
+<verse osisID="1Sam.18.16">וכל ישראל <milestone type="line" n="8"/><seg type="x-duvidosa">ויהודה</seg> אהב את דוד <seg type="x-duvidosa">כי</seg> <milestone type="line" n="9"/>הוא יוצא ובא לפניהם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
