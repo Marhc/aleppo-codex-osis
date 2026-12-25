@@ -10,7 +10,7 @@ pagina,colunas,avisos
 8,p8-2b,"p8-1a: retirada (28 linha(s)), acerto de 33% com Deut.32.14-Deut.32.20; p8-2a: retirada (1 linha(s)), acerto de 40% com Deut.32.24-Deut.32.24; p8-3a: retirada (28 linha(s)), acerto de 37% com Deut.32.21-Deut.32.27"
 3,p3-1a p3-1b p3-2a p3-3a,
 2,p2-1a p2-2a p2-3a,
-7,p7-1a p7-2a,"p7-1b: retirada (21 linha(s)), acerto de 29% com Deut.31.30-Deut.32.5; p7-2b: retirada (1 linha(s)), acerto de 25% com Deut.31.30-Deut.31.30; p7-2c: retirada (1 linha(s)), acerto de 25% com Deut.31.30-Deut.31.30; p7-2d: retirada (1 linha(s)), acerto de 12% com Deut.31.30-Deut.31.30; p7-3a: retirada (5 linha(s)), acerto de 10% com Deut.32.10-Deut.32.10; p7-3b: retirada (21 linha(s)), acerto de 34% com Deut.32.10-Deut.32.14"
+7,p7-1a p7-2a p7-1b p7-2b,"p7-1b: retirada (21 linha(s)), acerto de 29% com Deut.31.30-Deut.32.5; p7-2b: retirada (1 linha(s)), acerto de 25% com Deut.31.30-Deut.31.30; p7-2c: retirada (1 linha(s)), acerto de 25% com Deut.31.30-Deut.31.30; p7-2d: retirada (1 linha(s)), acerto de 12% com Deut.31.30-Deut.31.30; p7-3a: retirada (5 linha(s)), acerto de 10% com Deut.32.10-Deut.32.10; p7-3b: retirada (21 linha(s)), acerto de 34% com Deut.32.10-Deut.32.14"
 5,p5-1a p5-2a p5-2b p5-3a,
 6,p6-1a p6-1b p6-2a p6-3a p6-3b p6-3c p6-3d p6-3e,
 4,p4-1a p4-2a p4-3a,
@@ -202,7 +202,7 @@ pagina,colunas,avisos
 196,p196-1a p196-2a p196-2b p196-3a p196-3b,
 192,p192-1a p192-2a p192-3a,
 194,p194-1a p194-1b p194-2a p194-3a p194-3b,
-198,p198-1a p198-1b p198-2a p198-3a,
+198,p198-1a p198-1b p198-2a p198-3a p198-1c,
 197,p197-1a p197-1b p197-2a p197-2b p197-3a p197-3b p197-1c,
 199,p199-1b p199-1c p199-2a p199-3a p199-1d,"p199-1a: retirada (1 linha(s)), acerto de 67% com 2Kgs.18.13-2Kgs.18.13"
 201,p201-1a p201-2a p201-3a p201-3b,
@@ -218,7 +218,7 @@ pagina,colunas,avisos
 213,p213-1a p213-2a p213-3a p213-3b,
 212,p212-1a p212-1b p212-2a p212-2b p212-3a p212-3b p212-1c,"p212-1c: retirada (1 linha(s)), acerto de 40% com Isa.5.11-Isa.5.11"
 218,p218-1a p218-2a p218-3a,
-216,p216-1a p216-2a p216-3a p216-3b,
+216,p216-1a p216-2a p216-3a p216-3b p216-3c,
 211,p211-1a p211-1b p211-2a p211-3a p211-3b,
 209,p209-1a p209-1c p209-2a p209-2b p209-3a p209-3b,"p209-1b: retirada (1 linha(s)), acerto de 12% com Isa.1.1-Isa.1.1"
 214,p214-1a p214-2a p214-3a,
@@ -266,7 +266,7 @@ pagina,colunas,avisos
 262,p262-1a p262-2a p262-3a,
 257,p257-1a p257-2a p257-3a p257-3b,
 259,p259-1a p259-2a p259-3a,
-263,p263-1a p263-2a p263-3a,
+263,p263-1a p263-2a p263-3a p263-1b,
 264,p264-1a p264-2a p264-2b p264-3a p264-3b,
 261,p261-1a p261-1b p261-2a p261-3a,
 260,p260-1a p260-1c p260-2a p260-3a,"p260-1b: retirada (1 linha(s)), acerto de 18% com Jer.1.1-Jer.1.1"
@@ -346,7 +346,7 @@ pagina,colunas,avisos
 338,p338-1a p338-1b p338-2a p338-3a,
 339,p339-1a p339-2a p339-2b p339-3a,
 341,p341-1a p341-2a p341-3a,
-342,p342-1a p342-2a p342-3a p342-3b,
+342,p342-1a p342-2a p342-3a p342-3b p342-3c,
 344,p344-1a p344-2a p344-3a,
 340,p340-1a p340-2a p340-2b p340-3a p340-3b,
 343,p343-1a p343-1b p343-2a p343-3a,
