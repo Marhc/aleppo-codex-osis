@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.21">
-<verse osisID="Josh.21.16"><milestone type="line" n="2"/>את בית שמש ואת <milestone type="line" n="3"/>מגרשה ערים תשע <milestone type="line" n="4"/>מאת <seg type="x-duvidosa">שני</seg> <seg type="x-duvidosa">השבטים</seg> האלה</verse>
+<verse osisID="Josh.21.16"><milestone type="line" n="2"/>את בית שמש ואת <milestone type="line" n="3"/>מגרשה ערים תשע <milestone type="line" n="4"/>מאת שני <seg type="x-duvidosa">השבטים</seg> האלה</verse>
 <verse osisID="Josh.21.17"><milestone type="line" n="5"/>וממטה בנימן את <milestone type="line" n="6"/>גבעון ואת מגרשה את <milestone type="line" n="7"/><seg type="x-duvidosa">גבע</seg> ואת מגרשה</verse>
 <verse osisID="Josh.21.18">את <milestone type="line" n="8"/>ענתות ואת מגרשה ואת <milestone type="line" n="9"/>עלמון ואת מגרשה ערים <milestone type="line" n="10"/>ארבע</verse>
 <verse osisID="Josh.21.19">כל ערי <seg type="x-duvidosa">בני</seg> אהרן <milestone type="line" n="11"/>הכהנים שלש עשרה <milestone type="line" n="12"/>ערים ומגרשיהן</verse>

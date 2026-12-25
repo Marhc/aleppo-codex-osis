@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.13">
-<verse osisID="Josh.13.14"><milestone type="line" n="1"/>לא נתן נחלה אשי יהוה אלהי <milestone type="line" n="2"/>ישראל הוא נחלתו <seg type="x-duvidosa">כאשרדברלו</seg></verse>
+<verse osisID="Josh.13.14"><milestone type="line" n="1"/>לא נתן נחלה אשי יהוה אלהי <milestone type="line" n="2"/>ישראל הוא נחלתו כאשר</verse>
 </chapter>
 </div>
 </osisText>
