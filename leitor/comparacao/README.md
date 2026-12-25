@@ -64,3 +64,18 @@ São modelos parciais: 5 e 4 passadas pelos dados, com o treino ainda em curso.
 | Diferença a favor, intervalo de 95% | | 255 (184 a 331) | 220 (152 a 293) |
 
 Pontos difíceis em Sofonias, com o `leitor-v2` como leitor B: 200 com o leitor em uso, 99 com `codice-1` e 114 com `codice-2`.
+
+### Terceira etapa (25/12/2026)
+
+O texto de referência ganhou o ḥolam de 1:7, o que soma um erro de vogal ao leitor em uso e a alguns dos outros.
+
+| Erros | `codice-1`, etapa 2 | `codice-1`, etapa 3 | `codice-2`, etapa 2 | `codice-2`, etapa 3 |
+|---|---|---|---|---|
+| Letras (2.746) | 43 | 33 | 54 | 70 |
+| Vogais (2.241) | 60 | 62 | 72 | 82 |
+| Acentos (660) | 44 | 43 | 54 | 53 |
+| **Total** | **147** | **138** | **180** | **205** |
+| Pontos difíceis | 99 | 95 | 114 | 122 |
+| Precisão na validação | 0,990 | 0,991 | 0,994 | 0,994 |
+
+O treino parou de render: a validação não sai do lugar, e um dos modelos piorou em Sofonias.
