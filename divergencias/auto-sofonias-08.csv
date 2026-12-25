@@ -5,14 +5,14 @@ e92cc6711c,leitura,vogais,1,[עָ]וְלֹה,עָ,עְָ,עַ,,revisar
 0bb5a4f805,leitura,vogais,1,עָוְ[לֹ]ה,לֹ,ל,לָ,,revisar
 bae1adc2ca,leitura,consoantes,1,עָוְלֹ[ה],ה,,ה֙וְלֹא־יְדַבְּר֣וּכָזָ֔בוְלֹֽא־,,revisar
 0fbde8b6ba,variante?,acentos,1,[יִ־]מָּצֵ֣א,יִ־,יִ־,יִ,,revisar
-a12dda24f7,leitura,acentos,1,יִ־מָּ[צֵ֣]א,צֵ֣,צֵ֥,צֵ֥,,revisar
+a12dda24f7,leitura,acentos,1,יִ־מָּ[צֵ֣]א,צֵ֣,צֵ֥,צֵ֥,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 55a703230e,leitura,consoantes,1,בְּפִי[הֶ֖]ם,הֶ֖,דֶ֖,הֶ֖,"A e controle concordam, letras",revisar
-d562c38a19,leitura,consoantes,2,לְ[אׁ֣]וֹן,אׁ֣,שׁ֣,שׁ֣,,revisar
+d562c38a19,leitura,consoantes,2,לְ[אׁ֣]וֹן,אׁ֣,שׁ֣,שׁ֣,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 3694a833f7,leitura,consoantes,2,תַּרְמִ֑י[תפִּ]י־דֵ֔פִּנָּ,תפִּ,דנפִּ,תכִּֽ,,revisar
 abe4218eef,leitura,consoantes,2,פִּי־[דֵ֔פִּנָּ],דֵ֔פִּנָּ,,,,revisar
 4482942bd6,leitura,vogais acentos,2,[ה],ה,הֵ֔,הֵ֛,,revisar
-3f6a59f530,leitura,consoantes,2,[ב]עָ֧ז,ב,מָּהיִ,מָּהיִרְ,,revisar
-3feba53fab,leitura,vogais acentos,2,ב[עָ֧]ז,עָ֧,עֹֻ֣֤,ע֥,,revisar
-f1a9a55a99,leitura,consoantes,2,בעָ֧[זיְכָ]בְצ֖וּ,זיְכָ,ןוְרָ,וּוְרָ,,revisar
-70a4e7d9be,leitura,consoantes,3,וְאֵ֥[הנַּזַ]רִ֥יר,הנַּזַ,יזמַּזָ,יןמַחֲ,,revisar
+3f6a59f530,leitura,consoantes,2,[ב]עָ֧ז,ב,מָּהיִ,מָּהיִרְ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+3feba53fab,leitura,vogais acentos,2,ב[עָ֧]ז,עָ֧,עֹֻ֣֤,ע֥,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+f1a9a55a99,leitura,consoantes,2,בעָ֧[זיְכָ]בְצ֖וּ,זיְכָ,ןוְרָ,וּוְרָ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+70a4e7d9be,leitura,consoantes,3,וְאֵ֥[הנַּזַ]רִ֥יר,הנַּזַ,יזמַּזָ,יןמַחֲ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 fcd64d78bc,leitura,consoantes,3,זַרִ֥י[ר],ר,,ד,,revisar
