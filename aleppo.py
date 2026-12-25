@@ -124,10 +124,23 @@ def trava(texto=None):
     return ficha('textos', texto or arranjo()['controle'])
 
 
+def abrir(pedido, limite):
+    """urlopen que insiste quando o servidor está ocupado, respeitando a espera que ele pedir."""
+    for vez in range(6):
+        try:
+            return urllib.request.urlopen(pedido, timeout=limite)
+        except OSError as e:                                # HTTPError também é OSError
+            codigo = getattr(e, 'code', None)
+            if vez == 5 or codigo and codigo not in (408, 429, 500, 502, 503, 504):
+                raise
+            pede = (getattr(e, 'headers', None) or {}).get('Retry-After') or ''
+            time.sleep(min(max(int(pede) if pede.isdigit() else 0, 5 * 2 ** vez), 300))
+
+
 def buscar(t, livro):
     lugar = t['url'].format(commit=t.get('commit', ''), livro=t.get('arquivos', {}).get(livro, [livro])[0])
     if '://' in lugar:
-        with urllib.request.urlopen(lugar, timeout=60) as r:
+        with abrir(lugar, 60) as r:
             return r.read()
     with open(P(lugar), 'rb') as f:
         return f.read()

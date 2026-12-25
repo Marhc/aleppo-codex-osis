@@ -52,3 +52,15 @@ O estado da foto pesa muito mais que o modelo: o `leitor-v2` errou 66 sinais nas
 Os dois intervalos excluem o zero. O ganho está quase todo na página gasta (81 linhas): 353 erros antes, 199 e 270 agora. Nas 97 linhas nítidas, 48 antes, 43 e 42 agora.
 
 São modelos parciais: 5 e 4 passadas pelos dados, com o treino ainda em curso.
+
+### Segunda etapa (25/12/2026)
+
+| Erros | em uso | `codice-1` | `codice-2` |
+|---|---|---|---|
+| Letras (2.746) | 135 | 43 | 54 |
+| Vogais (2.240) | 175 | 59 | 73 |
+| Acentos (660) | 91 | 44 | 54 |
+| **Total** | **401** | **146** | **181** |
+| Diferença a favor, intervalo de 95% | | 255 (184 a 331) | 220 (152 a 293) |
+
+Pontos difíceis em Sofonias, com o `leitor-v2` como leitor B: 200 com o leitor em uso, 99 com `codice-1` e 114 com `codice-2`.

@@ -26,7 +26,7 @@ def baixar_foto(col, pasta):
     destino = os.path.join(pasta, col['coluna'] + '.jpg')
     if not os.path.exists(destino):
         req = urllib.request.Request(endereco(col['imagem_url']), headers={'User-Agent': AGENTE})
-        with urllib.request.urlopen(req, timeout=120) as r, open(destino + '.tmp', 'wb') as f:
+        with A.abrir(req, 120) as r, open(destino + '.tmp', 'wb') as f:
             f.write(r.read())
         os.replace(destino + '.tmp', destino)
     alg, esperado = col['imagem_hash'].split(':')

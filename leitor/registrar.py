@@ -137,7 +137,7 @@ def main(paginas):
     for n in paginas:
         url, novas, avisos = FOTO.format(n), [], []
         foto = os.path.join(pasta, f'pagina-{n}.jpg')
-        with urllib.request.urlopen(urllib.request.Request(executar.endereco(url), headers={'User-Agent': executar.AGENTE}), timeout=300) as r, open(foto, 'wb') as f:
+        with A.abrir(urllib.request.Request(executar.endereco(url), headers={'User-Agent': executar.AGENTE}), 300) as r, open(foto, 'wb') as f:
             f.write(r.read())
         with open(foto, 'rb') as f:
             h = hashlib.sha1(f.read()).hexdigest()
