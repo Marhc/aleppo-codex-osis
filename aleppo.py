@@ -15,6 +15,8 @@ Uso: python3 aleppo.py <comando> [argumentos]
                       ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
+  notas LIVRO         notas da publicação de um livro de livros.csv, em português e inglês
+  situacao LIVRO      nível do livro, nas duas línguas
   formas TEXTO        refaz a lista de palavras de um texto de controle, usada na triagem
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
@@ -827,6 +829,17 @@ def nota_osis(ketiv, q):
 
 def osis(col, camada, res=None):
     final, donos, nivel, _, regra = res or resolver(col)
+    return em_osis(final, donos, camada, f'Códice de Alepo: {col["coluna"]} ({camada})',
+                   f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
+
+
+FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'
+
+
+def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
+    """OSIS de letras já decididas. Se elas dizem de que página e coluna são ('pagina'), cada mudança vira um marco.
+
+    corte: se o códice perdeu a folha antes do começo, ou depois do fim, no meio de um versículo."""
     ver = {'consoantes': set(), 'vogais': VOGAIS, 'completo': VOGAIS | ACENTOS}[camada]
     livro, cap = donos[0].split('.')[0], None
     obra = 'AleppoImg'
@@ -834,11 +847,11 @@ def osis(col, camada, res=None):
          '<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">',
          f'<osisText osisIDWork="{obra}" osisRefWork="Bible" xml:lang="he">',
          f'<header><work osisWork="{obra}">',
-         f'<title>Códice de Alepo: {escape(col["coluna"])} ({camada})</title>',
-         f'<description>Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + f'{escape(col["nota"])}</description>',
+         f'<title>{escape(titulo)}</title>',
+         f'<description>{escape(descricao)}</description>',
          f'<identifier type="OSIS">Bible.{obra}</identifier><refSystem>Bible</refSystem></work></header>',
          f'<div type="book" osisID="{livro}">']
-    aberto, linha, texto, i = None, None, '', 0
+    aberto, linha, onde, texto, i = None, None, None, '', 0
     espera = []                                   # notas de qere à espera da última palavra do ketiv: [faltam, ketiv, nota]
     def fecha():
         if aberto:
@@ -849,7 +862,7 @@ def osis(col, camada, res=None):
             k += 1
         if donos[i] != aberto:
             fecha()
-            texto, aberto = '', donos[i]
+            texto, aberto = FOLHA_PERDIDA + ' ' if corte[0] and not i else '', donos[i]
             if aberto.split('.')[1] != cap:
                 if cap:
                     L.append('</chapter>')
@@ -857,9 +870,10 @@ def osis(col, camada, res=None):
                 L.append(f'<chapter osisID="{livro}.{cap}">')
         p, dentro = '', ''
         for s in final[i:k]:
-            if s['linha'] != linha:
-                linha = s['linha']
-                marco = f'<milestone type="line" n="{escape(linha)}"/>'
+            if (s.get('pagina'), s['linha']) != (onde, linha):
+                marco = f'<milestone type="column" n="{escape(s["pagina"])}"/>' if s.get('pagina') != onde else ''
+                onde, linha = s.get('pagina'), s['linha']
+                marco += f'<milestone type="line" n="{escape(linha)}"/>'
                 if dentro:
                     dentro += marco
                 else:
@@ -883,11 +897,125 @@ def osis(col, camada, res=None):
             texto += ' '
         texto += p + dentro
         i = k
+    if corte[1]:
+        texto += ' ' + FOLHA_PERDIDA
     fecha()
     L += ['</chapter>', '</div>', '</osisText>', '</osis>', '']
     xml = '\n'.join(L)
     ET.fromstring(xml.encode())
     return xml
+
+
+# ---------- livros ----------
+SITUACAO = {'rascunho': 'draft', 'triado': 'triaged', 'provisorio': 'provisional', 'revisto': 'reviewed'}
+
+
+def livros():
+    p = P('livros.csv')
+    return ler_csv(p) if os.path.exists(p) else []
+
+
+def montar(livro, ev=None):
+    """(letras, versículos, nível, números) de um livro inteiro de livros.csv, ou None se ainda falta leitura. O nível é o da pior coluna."""
+    cols = {c['coluna']: c for c in colunas()}
+    partes = [cols[n] for n in livro['colunas'].split()]
+    if not all(map(pronta, partes)):
+        return None
+    final, donos, niveis, regra, dec, folha = [], [], [], 0, 0, '?'
+    for c in partes:
+        f, d, n, _, r = resolver(c, ev)
+        pg = re.search(r'/page(\d+)-', c['imagem_url'])
+        k = 3 - int((int(c['x']) + int(c['l']) / 2) / int(c['largura']) * 3)
+        folha = pg[1] if pg else folha                      # recorte avulso: está na mesma página da parte anterior
+        for s in f:
+            s['pagina'] = f'{folha}.{k}'
+        final += f
+        donos += d
+        niveis.append(n)
+        regra += r
+        dec += len(decisoes(c['coluna']))
+    vistos = [v for i, v in enumerate(donos) if not i or donos[i - 1] != v]
+    todos = [v.get('osisID') for v in ET.fromstring(livro_controle(livro['livro'], arranjo(partes[0])['controle'])).iter(NS + 'verse')]
+    if vistos != todos:
+        raise SystemExit(f'livros.csv, {livro["livro"]}: faltam ou sobram versículos: {sorted(set(vistos) ^ set(todos)) or "fora de ordem"}')
+    nivel = min(niveis, key=list(SITUACAO).index)
+    duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
+    lac = sum(s['c'] == LACUNA for s in final)
+    return final, donos, nivel, {'versiculos': len(todos), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'duvidas': duv, 'lacunas': lac, 'corte': (partes[0]['parcial_inicio'], partes[-1]['parcial_fim'])}
+
+
+def saidas_livro(livro, ev=None):
+    m = montar(livro, ev)
+    if not m:
+        return
+    final, donos, nivel, q = m
+    for cam in ('consoantes', 'vogais', 'completo'):
+        desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
+                + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
+        yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'])
+    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf', '']
+    porv = {}
+    for a, b in palavras(final):
+        t = grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
+        v = porv.setdefault(donos[a], '')
+        porv[donos[a]] = v + ('' if not v or v.endswith('\u05be') else ' ') + t
+    if q['corte'][0]:
+        porv[donos[0]] = '[…] ' + porv[donos[0]]
+    if q['corte'][1]:
+        porv[donos[-1]] += ' […]'
+    L += [f'{v.replace(".", " ", 1).replace(".", ":")}\t{t}' for v, t in porv.items()]
+    yield P('saida', 'livros', f'{livro["livro"]}.txt'), '\n'.join(L) + '\n'
+
+
+def grupo_texto(S):
+    return re.sub(LACUNA + '+', lambda m: f'[{"." * len(m[0])}]', ''.join(LACUNA if s['c'] == LACUNA else grupo(s) for s in S))
+
+
+def notas_livro(osisid):
+    """Texto da publicação de um livro, nas duas línguas."""
+    livro = next((x for x in livros() if x['livro'] == osisid), None)
+    m = livro and montar(livro)
+    if not m:
+        raise SystemExit(f'{osisid}: não está em livros.csv, ou falta leitura')
+    _, _, nivel, q = m
+    if nivel == 'rascunho':
+        raise SystemExit(f'{osisid} ainda é rascunho; não se publica')
+    en = SITUACAO[nivel]
+    diz = {'triado': ('parte dos pontos foi aceita por uma regra já provada, sem revisor', 'some flagged points were accepted by a rule already proved, with no reviewer'),
+           'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
+           'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
+    onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
+    print(f"""**Situação: {nivel}** ({diz[0]}).
+**Status: {en}** ({diz[1]}).
+
+## Português
+
+{livro['nome']}, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
+
+- Pontos decididos por pessoas: {q['decididos']}. Aceitos por regra: {q['regra']}.
+- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto.
+- Letras perdidas nas folhas que restam: {q['lacunas']}.
+- {livro['nota']}
+- Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
+
+## English
+
+All that survives of {livro['nome_en']}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
+
+- Points decided by people: {q['decididos']}. Accepted by rule: {q['regra']}.
+- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text.
+- Letters lost in the surviving leaves: {q['lacunas']}.
+- {livro['nota_en']}
+- Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
+
+## Arquivos / Files
+
+- `{osisid}.completo.osis.xml`: texto completo / full text
+- `{osisid}.vogais.osis.xml`: sem acentos / without accents
+- `{osisid}.consoantes.osis.xml`: só consoantes / consonants only
+- `{osisid}.txt`: um versículo por linha / one verse per line
+
+Licença / License: CC0 1.0.""")
 
 
 # ---------- página de revisão ----------
@@ -972,6 +1100,11 @@ def verificar(so_entradas=False):
                 with open(caminho, encoding='utf-8', newline='') as f:
                     if f.read() != novo:
                         erros.append(f'{rel} difere do que os dados geram; rode "gerar"')
+    for livro in livros() if not erros else ():
+        for caminho, novo in saidas_livro(livro, ev):
+            rel = os.path.relpath(caminho, RAIZ)
+            if not so_entradas and (not os.path.exists(caminho) or open(caminho, encoding='utf-8', newline='').read() != novo):
+                erros.append(f'{rel} falta ou difere do que os dados geram; rode "gerar"')
     if erros:
         raise SystemExit('FALHOU\n  ' + '\n  '.join(erros))
     print('OK: entradas íntegras' + ('' if so_entradas else '; saídas reproduzidas byte a byte'))
@@ -988,6 +1121,9 @@ def gerar(quais):
             gravar(caminho, texto)
         r = resolver(col, ev)
         print(f'{col["coluna"]}: {r[2]}, {len(r[3])} pendência(s)')
+    for livro in livros():
+        for caminho, texto in saidas_livro(livro, ev):
+            gravar(caminho, texto)
 
 
 def estado():
@@ -1144,6 +1280,11 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import examinar
         examinar.main(*r)
+    elif cmd == 'notas' and len(r) == 1:
+        notas_livro(*r)
+    elif cmd == 'situacao' and len(r) == 1:
+        n = montar(next(x for x in livros() if x['livro'] == r[0]))[2]
+        print(n, SITUACAO[n])
     elif cmd == 'formas' and len(r) == 1:
         gravar_formas(*r)
     elif cmd == 'fila' and r == ['exame']:

@@ -4,7 +4,7 @@
 
 An open, auditable way to transcribe the Aleppo Codex from photographs, in OSIS XML. It produces three layers: consonants, vowels, and the full text with accents. Qere notes written in the margin are recorded in all three.
 
-**Status:** the tool works, and three short passages (39 lines) are at the `provisorio` (provisional) level: Jer 1:3–7, Zeph 2:5–9 and 1 Kgs 11:23–26. Each has two readings, one by a general AI and one by a [model trained on Aleppo](piloto/leitor-2.md), and one human reviewer decided every flagged point ([details](piloto/revisao-3.md), in Portuguese). Nothing is at the `revisto` level yet: that needs a second human reviewer. Two older examples from Deut 33 only show the workflow; one of their readings is synthetic.
+**Status:** the first book, Zephaniah (1:1 to 3:20, where the codex breaks off), is at the `provisorio` (provisional) level: two readings, and one human reviewer decided every flagged point. Finished texts are published in [Releases](https://github.com/Marhc/aleppo-codex-osis/releases), each with its status in the title. Two short passages, Jer 1:3–7 and 1 Kgs 11:23–26, are also provisional. Nothing is at the `revisto` (reviewed) level yet: that needs a second human reviewer. Two older examples from Deut 33 only show the workflow; one of their readings is synthetic.
 
 The tool's commands, the review page and the detailed method ([METODO.md](METODO.md)) are in Portuguese. This page translates what you need to take part.
 

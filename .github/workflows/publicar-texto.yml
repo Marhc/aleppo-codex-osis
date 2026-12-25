@@ -1,0 +1,30 @@
+# Publica em Releases o texto de um livro de livros.csv, nas três camadas, com a situação dele no título e nas notas. Refaz tudo a
+# partir das leituras e decisões antes de publicar; rascunho não se publica.
+name: publicar-texto
+on:
+  workflow_dispatch:
+    inputs:
+      livro: {description: 'código do livro em livros.csv, por exemplo Zeph', required: true}
+      edicao: {description: 'número da edição, por exemplo 1', required: true, default: '1'}
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LIVRO: ${{ inputs.livro }}
+      EDICAO: ${{ inputs.edicao }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python aleppo.py verificar
+      - run: |
+          python aleppo.py notas "$LIVRO" > /tmp/notas.md
+          read -r pt en <<< "$(python aleppo.py situacao "$LIVRO")"
+          nome=$(python -c "import csv,os; x=next(x for x in csv.DictReader(open('livros.csv',encoding='utf-8')) if x['livro']==os.environ['LIVRO']); print(x['nome']+' / '+x['nome_en'])")
+          mkdir /tmp/p; cp saida/livros/"$LIVRO".* /tmp/p/; (cd /tmp/p; sha256sum * > SHA256SUMS; cat SHA256SUMS)
+          gh release create "texto-$LIVRO-$en-v$EDICAO" /tmp/p/* --target "$GITHUB_SHA" --latest \
+            --title "$nome: $pt / $en (v$EDICAO)" --notes-file /tmp/notas.md
