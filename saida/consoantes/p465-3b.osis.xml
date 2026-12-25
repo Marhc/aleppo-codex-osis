@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p465-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.22">
+<verse osisID="2Chr.22.2"><milestone type="line" n="22"/>בן ארבעים ושתים שנה <milestone type="line" n="23"/>אחזיהו במלכו ושנה <milestone type="line" n="24"/>אחת מלך בירושלם ושם <milestone type="line" n="25"/>אמו עתליהו בת עמרי</verse>
+<verse osisID="2Chr.22.3"><milestone type="line" n="26"/>גם הוא הלך בדרכי בית <milestone type="line" n="27"/>אחאב כי אמו היתה יועצתו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

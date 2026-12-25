@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p465-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.21">
+<verse osisID="2Chr.21.17"><milestone type="line" n="1"/>הרכוש הנמצא לבית המלך <milestone type="line" n="2"/>וגם בניו ונשיו ולא נשאר לו בן <milestone type="line" n="3"/>כי אם יהואחז קטן בניו</verse>
+<verse osisID="2Chr.21.18"><milestone type="line" n="4"/>ואחרי כל זאת נגפו יהוה <milestone type="line" n="5"/>במעיו לחלי לאין מרפא</verse>
+<verse osisID="2Chr.21.19"><milestone type="line" n="6"/>ויהי לימים מימים וכעת <milestone type="line" n="7"/>צאת הקץ לימים שנים <milestone type="line" n="8"/>יצאו מעיו עם חליו וימת <milestone type="line" n="9"/>בתחלאים רעים ולא עשו <milestone type="line" n="10"/>לו עמו שרפה כשרפת <milestone type="line" n="11"/>אבתיו</verse>
+<verse osisID="2Chr.21.20">בן שלשים ושתים <milestone type="line" n="12"/>היה במלכו ושמונה שנים <milestone type="line" n="13"/>מלך בירושלם וילך בלא <milestone type="line" n="14"/>חמדה ויקברהו בעיר <milestone type="line" n="15"/>דויד ולא בקברות המלכים</verse>
+</chapter>
+<chapter osisID="2Chr.22">
+<verse osisID="2Chr.22.1"><milestone type="line" n="16"/>וימליכו יושבי ירושלם <milestone type="line" n="17"/>את אחזיהו בנו הקטן <milestone type="line" n="18"/>תחתיו כי כל <seg type="x-duvidosa">הראשנים</seg> <milestone type="line" n="19"/>הרג הגדוד הבא בערבים <milestone type="line" n="20"/>למחנה וימלך אחזיהו <milestone type="line" n="21"/>בן יהורם מלך יהודה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

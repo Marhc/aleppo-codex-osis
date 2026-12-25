@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p480-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.33">
+<verse osisID="2Chr.33.8"><milestone type="line" n="1"/>רק אם ישמרו לעשות את <milestone type="line" n="2"/>כל אשר צויתים לכל <milestone type="line" n="3"/>התורה והחקים והמשפטים <milestone type="line" n="4"/>ביד משה</verse>
+<verse osisID="2Chr.33.9">ויתע מנשה את <milestone type="line" n="5"/>יהודה וישבי ירושלם <milestone type="line" n="6"/>לעשות רע <seg type="x-duvidosa">מן</seg> <seg type="x-duvidosa">הגוים</seg> אשר <milestone type="line" n="7"/>השמיד יהוה מפני בני <milestone type="line" n="8"/>ישראל</verse>
+<verse osisID="2Chr.33.10"><milestone type="line" n="9"/>וידבר יהוה אל מנשה ואל <milestone type="line" n="10"/>עמו ולא הקשיבו</verse>
+<verse osisID="2Chr.33.11">ויבא <milestone type="line" n="11"/>יהוה עליהם את שרי <milestone type="line" n="12"/>הצבא אשר למלך אשור <milestone type="line" n="13"/>וילכדו את מנשה בחחים <milestone type="line" n="14"/><seg type="x-duvidosa">ויאסרהו</seg> <seg type="x-duvidosa">בנחשתים</seg> <milestone type="line" n="15"/>ויוליכהו בבלה</verse>
+<verse osisID="2Chr.33.12">וכהצר <milestone type="line" n="16"/>לו חלה את פני יהוה אלהיו <milestone type="line" n="17"/>ויכנע מאד מלפני אלהי <milestone type="line" n="18"/>אבתיו</verse>
+<verse osisID="2Chr.33.13">ויתפלל אליו ויעתר <milestone type="line" n="19"/>לו וישמע תחנתו וישיבהו <milestone type="line" n="20"/>ירושלם למלכותו וידע <milestone type="line" n="21"/>מנשה כי יהוה הוא <milestone type="line" n="22"/>האלהים</verse>
+<verse osisID="2Chr.33.14">ואחרי כן בנה <milestone type="line" n="23"/>חומה חיצונה לעיר דויד <milestone type="line" n="24"/>מערבה לגיחון בנחל <milestone type="line" n="25"/>ולבוא בשער הדגים וסבב <milestone type="line" n="26"/>לעפל ויגביהה מאד <seg type="x-duvidosa">וישם</seg> <milestone type="line" n="27"/>שרי חיל בכל הערים <milestone type="line" n="28"/>הבצרות ביהודה</verse>
+<verse osisID="2Chr.33.15">ויסר את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

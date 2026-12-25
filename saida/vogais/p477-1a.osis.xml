@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p477-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.31">
+<verse osisID="2Chr.31.2"><milestone type="line" n="1"/>יְהוָה</verse>
+<verse osisID="2Chr.31.3">וּמְנָת הַמֶּלֶךְ <milestone type="line" n="2"/>מִן רְכוּשׁוֹ לָעֹלוֹת לְעֹלוֹת <milestone type="line" n="3"/>הַבֹּקֶר וְהָעֶרֶב וְהָעֹלוֹת <milestone type="line" n="4"/>לַשַּׁבָּתוֹת וְלֶחֳדָשִׁים וְלַמֹּעֲדִים <milestone type="line" n="5"/>כַּכָּתוּב בְּתוֹרַת יְהוָה</verse>
+<verse osisID="2Chr.31.4">וַיֹּאמֶר <milestone type="line" n="6"/>לָעָם לְיוֹשְׁבֵי יְרוּשָׁלִַם לָתֵת <milestone type="line" n="7"/>מְנָת הַכֹּהֲנִים וְהַלְוִיִּם לְמַעַן <milestone type="line" n="8"/>יֶחֶזְקוּ בְּתוֹרַת יְהוָה</verse>
+<verse osisID="2Chr.31.5">וְכִפְרֹץ <milestone type="line" n="9"/>הַדָּבָר הִרְבּוּ בְנֵי יִשְׂרָאֵל <milestone type="line" n="10"/>רֵאשִׁית דָּגָן תִּירוֹשׁ וְיִצְהָר <milestone type="line" n="11"/>וּדְבַשׁ וְכֹל תְּבוּאַת שָׂדֶה <milestone type="line" n="12"/>וּמַעְשַׂר הַכֹּל לָרֹב הֵבִיאוּ</verse>
+<verse osisID="2Chr.31.6"><milestone type="line" n="13"/>וּבְנֵי יִשְׂרָאֵל וִיהוּדָה <milestone type="line" n="14"/>הַיּוֹשְׁבִים בְּעָרֵי יְהוּדָה <milestone type="line" n="15"/>גַּם הֵם מַעְשַׂר בָּקָר וָצֹאן <milestone type="line" n="16"/>וּמַעְשַׂר קָדָשִׁים הַמְקֻדָּשִׁים <milestone type="line" n="17"/>לַיהוָה אֱלֹהֵיהֶם הֵבִיאוּ <milestone type="line" n="18"/>וַיִּתְּנוּ עֲרֵמוֹת עֲרֵמוֹת</verse>
+<verse osisID="2Chr.31.7"><milestone type="line" n="19"/>בַּחֹדֶשׁ הַשְּׁלִשִׁי <milestone type="line" n="20"/>הֵחֵלּוּ הָעֲרֵמוֹת לְיִסּוֹד <milestone type="line" n="21"/>וּבַחֹדֶשׁ הַשְּׁבִיעִי כִּלּוּ</verse>
+<verse osisID="2Chr.31.8"><milestone type="line" n="22"/>וַיָּבֹאוּ יְחִזְקִיָּהוּ <milestone type="line" n="23"/>וְהַשָּׂרִים וַיִּרְאוּ אֶת הָעֲרֵמוֹת <milestone type="line" n="24"/><seg type="x-duvidosa">וַיְבָרֲכוּ</seg> אֶת יְהוָה וְאֵת עַמּוֹ <milestone type="line" n="25"/>יִשְׂרָאֵל</verse>
+<verse osisID="2Chr.31.9"><milestone type="line" n="26"/>וַיִּדְרֹשׁ יְחִזְקִיָּהוּ עַל הַכֹּהֲנִים <milestone type="line" n="27"/>וְהַלְוִיִּם עַל הָעֲרֵמוֹת</verse>
+<verse osisID="2Chr.31.10"><milestone type="line" n="28"/>וַיֹּאמֶר אֵלָיו עֲזַרְיָהוּ הַכֹּהֵן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p467-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.23">
+<verse osisID="2Chr.23.14"><milestone type="line" n="1"/>יהוידע הכהן את שרי <milestone type="line" n="2"/>המאות פקודי החיל ויאמר <milestone type="line" n="3"/>אלהם <seg type="x-duvidosa">הוציאוה</seg> אל מבית <milestone type="line" n="4"/>השדרות והבא אחריה <milestone type="line" n="5"/>יומת בחרב כי אמר הכהן <milestone type="line" n="6"/>לא תמיתוה בית יהוה</verse>
+<verse osisID="2Chr.23.15"><milestone type="line" n="7"/>וישימו לה ידים ותבוא <milestone type="line" n="8"/>אל מבוא שער הסוסים <milestone type="line" n="9"/>בית המלך וימיתוה שם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

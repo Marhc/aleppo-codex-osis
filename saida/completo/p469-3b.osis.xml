@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p469-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.25">
+<verse osisID="2Chr.25.14"><milestone type="line" n="16"/>וַיְהִ֗י אַחֲרֵ֨י ב֤וֹא אֲמַצְיָ֨הוּ֙ <milestone type="line" n="17"/>מֵהַכּ֣וֹת אֶת־אֲדוֹמִ֔ים וַיָּבֵ֗א <milestone type="line" n="18"/>אֶת־אֱלֹהֵי֙ בְּנֵ֣י שֵׂעִ֔יר <milestone type="line" n="19"/>וַיַּעֲמִידֵ֥ם ל֖וֹ לֵאלֹהִ֑ים <milestone type="line" n="20"/>וְלִפְנֵיהֶ֥ם <seg type="x-duvidosa">יִֽשְׁתַּחֲוֶ֖ה</seg> וְלָהֶ֥ם <milestone type="line" n="21"/>יְקַטֵּֽר</verse>
+<verse osisID="2Chr.25.15">וַיִּֽחַר־אַ֥ף יְהוָ֖ה <milestone type="line" n="22"/>בַּאֲמַצְיָ֑הוּ וַיִּשְׁלַ֤ח אֵלָיו֙ <milestone type="line" n="23"/>נָבִ֔יא וַיֹּ֣אמֶר ל֗וֹ לָ֤מָּה <milestone type="line" n="24"/>דָרַ֨שְׁתָּ֙ אֶת־אֱלֹהֵ֣י הָעָ֔ם <milestone type="line" n="25"/>אֲשֶׁ֛ר לֹא־הִצִּ֥ילוּ אֶת־עַמָּ֖ם <milestone type="line" n="26"/>מִיָּדֶֽךָ</verse>
+<verse osisID="2Chr.25.16">וַיְהִ֣י׀ בְּדַבְּר֣וֹ אֵלָ֗יו <milestone type="line" n="27"/>וַיֹּ֤אמֶר לוֹ֙ הַלְיוֹעֵ֤ץ לַמֶּ֨לֶךְ֙</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

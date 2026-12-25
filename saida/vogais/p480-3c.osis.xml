@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p480-3c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.1"><milestone type="line" n="13"/>בֶּן שְׁמוֹנֶה שָׁנִים יֹאשִׁיָּהוּ <milestone type="line" n="14"/>בְמָלְכוֹ וּשְׁלֹשִׁים וְאַחַת <milestone type="line" n="15"/>שָׁנָה מָלַךְ בִּירוּשָׁלִָם</verse>
+<verse osisID="2Chr.34.2"><milestone type="line" n="16"/>וַיַּעַשׂ הַיָּשָׁר בְּעֵינֵי יְהוָה <milestone type="line" n="17"/>וַיֵּלֶךְ בְּדַרְכֵי דָּוִיד אָבִיו <milestone type="line" n="18"/>וְלֹא סָר יָמִין וּשְׂמֹאול</verse>
+<verse osisID="2Chr.34.3"><milestone type="line" n="19"/>וּבִשְׁמוֹנֶה שָׁנִים לְמָלְכוֹ <milestone type="line" n="20"/>וְהוּא עוֹדֶנּוּ נַעַר הֵחֵל <milestone type="line" n="21"/>לִדְרוֹשׁ לֵאלֹהֵי דָּוִיד אָבִיו <milestone type="line" n="22"/>וּבִשְׁתֵּים <seg type="x-duvidosa">עֶשְׁרֵה</seg> שָׁנָה הֵחֵל <milestone type="line" n="23"/><seg type="x-duvidosa">לְטַהֵר</seg> אֶת יְהוּדָה וִירוּשָׁלִַם <milestone type="line" n="24"/>מִן הַבָּמוֹת וְהָאֲשֵׁרִים <milestone type="line" n="25"/>וְהַפְּסִלִים וְהַמַּסֵּכוֹת</verse>
+<verse osisID="2Chr.34.4">וַיְנַתְּצוּ <milestone type="line" n="26"/>לְפָנָיו אֵת מִזְבְּחוֹת הַבְּעָלִים <milestone type="line" n="27"/>וְהַחַמָּנִים אֲשֶׁר לְמַעְלָה <milestone type="line" n="28"/>מֵעֲלֵיהֶם גִּדֵּעַ וְהָאֲשֵׁרִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

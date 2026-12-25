@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p473-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.28">
+<verse osisID="2Chr.28.15"><milestone type="line" n="1"/>וכל מערמיהם הלבישו מן <milestone type="line" n="2"/>השלל <seg type="x-duvidosa">וילבשום</seg> וינעלום <milestone type="line" n="3"/>ויאכלום וישקום ויסכום <milestone type="line" n="4"/>וינהלום <seg type="x-duvidosa">בחמרים</seg> לכל <milestone type="line" n="5"/>כושל ויביאום ירחו עיר <milestone type="line" n="6"/>התמרים אצל אחיהם <milestone type="line" n="7"/>וישובו שמרון</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

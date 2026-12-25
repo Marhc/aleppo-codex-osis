@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p477-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.31">
+<verse osisID="2Chr.31.10"><milestone type="line" n="1"/>הָרֹאשׁ לְבֵית צָדוֹק וַיֹּאמֶר <milestone type="line" n="2"/>מֵהָחֵל הַתְּרוּמָה לָבִיא <milestone type="line" n="3"/>בֵית יְהוָה אָכוֹל וְשָׂבוֹעַ <milestone type="line" n="4"/>וְהוֹתֵר עַד לָרוֹב כִּי יְהוָה <milestone type="line" n="5"/>בֵּרַךְ אֶת עַמּוֹ וְהַנּוֹתָר אֶת <milestone type="line" n="6"/>הֶהָמוֹן הַזֶּה</verse>
+<verse osisID="2Chr.31.11"><milestone type="line" n="7"/>וַיֹּאמֶר יְחִזְקִיָּהוּ לְהָכִין <milestone type="line" n="8"/>לְשָׁכוֹת בְּבֵית יְהוָה וַיָּכִינוּ</verse>
+<verse osisID="2Chr.31.12"><milestone type="line" n="9"/>וַיָּבִיאוּ אֶת הַתְּרוּמָה <milestone type="line" n="10"/>וְהַמַּעֲשֵׂר וְהַקֳּדָשִׁים <milestone type="line" n="11"/>בֶּאֱמוּנָה וַעֲלֵיהֶם נָגִיד <milestone type="line" n="12"/><seg type="x-ketiv">כָּונַנְיָהוּ</seg><note type="variant" subType="x-incerta"><catchWord>כונניהו</catchWord><rdg type="x-qere-sem-nota"/></note> הַלֵּוִי וְשִׁמְעִי <milestone type="line" n="13"/>אָחִיהוּ מִשְׁנֶה</verse>
+<verse osisID="2Chr.31.13">וִיחִיאֵל <milestone type="line" n="14"/>וַעֲזַזְיָהוּ וְנַחַת וַעֲשָׂהאֵל <milestone type="line" n="15"/><seg type="x-duvidosa">וִירִימוֹת</seg> <seg type="x-duvidosa">וְיוֹזָבָד</seg> וֶאֱלִיאֵל <milestone type="line" n="16"/>וְיִסְמַכְיָהוּ וּמַחַת וּבְנָיָהוּ <milestone type="line" n="17"/>פְּקִידִים מִיַּד <seg type="x-ketiv">כָּונַנְיָהוּ</seg><note type="variant" subType="x-incerta"><catchWord>כונניהו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/>וְשִׁמְעִי אָחִיו בְּמִפְקַד <milestone type="line" n="19"/>יְחִזְקִיָּהוּ הַמֶּלֶךְ וַעֲזַרְיָהוּ <milestone type="line" n="20"/>נְגִיד בֵּית הָאֱלֹהִים</verse>
+<verse osisID="2Chr.31.14">וְקוֹרֵא <milestone type="line" n="21"/>בֶן יִמְנָה הַלֵּוִי הַשּׁוֹעֵר <milestone type="line" n="22"/>לַמִּזְרָחָה עַל נִדְבוֹת הָאֱלֹהִים <milestone type="line" n="23"/>לָתֵת תְּרוּמַת יְהוָה וְקָדְשֵׁי <milestone type="line" n="24"/>הַקֳּדָשִׁים</verse>
+<verse osisID="2Chr.31.15">וְעַל יָדוֹ עֵדֶן <milestone type="line" n="25"/>וּמִנְיָמִן וְיֵשׁוּעַ <seg type="x-duvidosa">וּשְׁמַעְיָהוּ</seg> <milestone type="line" n="26"/>אֲמַרְיָהוּ וּשְׁכַנְיָהוּ בְּעָרֵי <milestone type="line" n="27"/>הַכֹּהֲנִים בֶּאֱמוּנָה לָתֵת <milestone type="line" n="28"/><seg type="x-duvidosa">לַאֲחֵיהֶם</seg> בְּמַחְלְקוֹת כַּגָּדוֹל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

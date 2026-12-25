@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p477-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.31">
+<verse osisID="2Chr.31.2"><milestone type="line" n="1"/>יהוה</verse>
+<verse osisID="2Chr.31.3">ומנת המלך <milestone type="line" n="2"/>מן רכושו לעלות לעלות <milestone type="line" n="3"/>הבקר והערב והעלות <milestone type="line" n="4"/>לשבתות ולחדשים ולמעדים <milestone type="line" n="5"/>ככתוב בתורת יהוה</verse>
+<verse osisID="2Chr.31.4">ויאמר <milestone type="line" n="6"/>לעם ליושבי ירושלם לתת <milestone type="line" n="7"/>מנת הכהנים והלוים למען <milestone type="line" n="8"/>יחזקו בתורת יהוה</verse>
+<verse osisID="2Chr.31.5">וכפרץ <milestone type="line" n="9"/>הדבר הרבו בני ישראל <milestone type="line" n="10"/>ראשית דגן תירוש ויצהר <milestone type="line" n="11"/>ודבש וכל תבואת שדה <milestone type="line" n="12"/>ומעשר הכל לרב הביאו</verse>
+<verse osisID="2Chr.31.6"><milestone type="line" n="13"/>ובני ישראל ויהודה <milestone type="line" n="14"/>היושבים בערי יהודה <milestone type="line" n="15"/>גם הם מעשר בקר וצאן <milestone type="line" n="16"/>ומעשר קדשים המקדשים <milestone type="line" n="17"/>ליהוה אלהיהם הביאו <milestone type="line" n="18"/>ויתנו ערמות ערמות</verse>
+<verse osisID="2Chr.31.7"><milestone type="line" n="19"/>בחדש השלשי <milestone type="line" n="20"/>החלו הערמות ליסוד <milestone type="line" n="21"/>ובחדש השביעי כלו</verse>
+<verse osisID="2Chr.31.8"><milestone type="line" n="22"/>ויבאו יחזקיהו <milestone type="line" n="23"/>והשרים ויראו את הערמות <milestone type="line" n="24"/><seg type="x-duvidosa">ויברכו</seg> את יהוה ואת עמו <milestone type="line" n="25"/>ישראל</verse>
+<verse osisID="2Chr.31.9"><milestone type="line" n="26"/>וידרש יחזקיהו על הכהנים <milestone type="line" n="27"/>והלוים על הערמות</verse>
+<verse osisID="2Chr.31.10"><milestone type="line" n="28"/>ויאמר אליו עזריהו הכהן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

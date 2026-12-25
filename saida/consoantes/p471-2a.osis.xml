@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p471-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.26">
+<verse osisID="2Chr.26.15"><milestone type="line" n="1"/>מחשבת חושב להיות <milestone type="line" n="2"/>על המגדלים ועל הפנות <milestone type="line" n="3"/>לירוא בחצים ובאבנים <milestone type="line" n="4"/>גדלות ויצא שמו עד <milestone type="line" n="5"/>למרחוק כי הפליא <seg type="x-duvidosa">להעזר</seg> <milestone type="line" n="6"/>עד <seg type="x-duvidosa">כי</seg> חזק</verse>
+<verse osisID="2Chr.26.16">וכחזקתו גבה <milestone type="line" n="7"/>לבו עד להשחית וימעל <milestone type="line" n="8"/>ביהוה אלהיו ויבא אל <milestone type="line" n="9"/>היכל יהוה להקטיר על <milestone type="line" n="10"/>מזבח הקטרת</verse>
+<verse osisID="2Chr.26.17">ויבא אחריו <milestone type="line" n="11"/>עזריהו הכהן ועמו כהנים <milestone type="line" n="12"/>ליהוה שמונים בני חיל</verse>
+<verse osisID="2Chr.26.18"><milestone type="line" n="13"/>ויעמדו על עזיהו המלך <milestone type="line" n="14"/>ויאמרו לו <seg type="x-duvidosa">לא</seg> לך עזיהו <milestone type="line" n="15"/>להקטיר ליהוה כי לכהנים <milestone type="line" n="16"/>בני אהרן המקדשים <milestone type="line" n="17"/>להקטיר צא מן המקדש <milestone type="line" n="18"/>כי מעלת ולא לך לכבוד <milestone type="line" n="19"/>מיהוה אלהים</verse>
+<verse osisID="2Chr.26.19">ויזעף <seg type="x-duvidosa">עזיהו</seg> <milestone type="line" n="20"/>ובידו מקטרת להקטיר <milestone type="line" n="21"/>ובזעפו עם הכהנים והצרעת <milestone type="line" n="22"/>זרחה במצחו לפני הכהנים <milestone type="line" n="23"/>בבית יהוה מעל למזבח <milestone type="line" n="24"/>הקטרת</verse>
+<verse osisID="2Chr.26.20">ויפן אליו <seg type="x-duvidosa">עזריהו</seg> <milestone type="line" n="25"/>כהן הראש וכל הכהנים <milestone type="line" n="26"/>והנה הוא מצרע במצחו <milestone type="line" n="27"/><seg type="x-duvidosa">ויבהלוהו</seg> משם וגם הוא <milestone type="line" n="28"/>נדחף לצאת כי נגעו יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

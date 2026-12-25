@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p465-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.21">
+<verse osisID="2Chr.21.17"><milestone type="line" n="1"/>הָרְכוּשׁ הַנִּמְצָא לְבֵית הַמֶּלֶךְ <milestone type="line" n="2"/>וְגַם בָּנָיו וְנָשָׁיו וְלֹא נִשְׁאַר לוֹ בֵּן <milestone type="line" n="3"/>כִּי אִם יְהוֹאָחָז קְטֹן בָּנָיו</verse>
+<verse osisID="2Chr.21.18"><milestone type="line" n="4"/>וְאַחֲרֵי כָּל זֹאת נְגָפוֹ יְהוָה <milestone type="line" n="5"/>בְּמֵעָיו לָחֳלִי לְאֵין מַרְפֵּא</verse>
+<verse osisID="2Chr.21.19"><milestone type="line" n="6"/>וַיְהִי לְיָמִים מִיָּמִים וּכְעֵת <milestone type="line" n="7"/>צֵאת הַקֵּץ לְיָמִים שְׁנַיִם <milestone type="line" n="8"/>יָצְאוּ מֵעָיו עִם חָלְיוֹ וַיָּמָת <milestone type="line" n="9"/>בְּתַחֲלֻאִים רָעִים וְלֹא עָשׂוּ <milestone type="line" n="10"/>לוֹ עַמּוֹ שְׂרֵפָה כִּשְׂרֵפַת <milestone type="line" n="11"/>אֲבֹתָיו</verse>
+<verse osisID="2Chr.21.20">בֶּן שְׁלֹשִׁים וּשְׁתַּיִם <milestone type="line" n="12"/>הָיָה בְמָלְכוֹ וּשְׁמוֹנֶה שָׁנִים <milestone type="line" n="13"/>מָלַךְ בִּירוּשָׁלִָם וַיֵּלֶךְ בְּלֹא <milestone type="line" n="14"/>חֶמְדָּה וַיִּקְבְּרֻהוּ בְּעִיר <milestone type="line" n="15"/>דָּוִיד וְלֹא בְּקִבְרוֹת הַמְּלָכִים</verse>
+</chapter>
+<chapter osisID="2Chr.22">
+<verse osisID="2Chr.22.1"><milestone type="line" n="16"/>וַיַּמְלִיכוּ יוֹשְׁבֵי יְרוּשָׁלִַם <milestone type="line" n="17"/>אֶת אֲחַזְיָהוּ בְנוֹ הַקָּטֹן <milestone type="line" n="18"/>תַּחְתָּיו כִּי כָל <seg type="x-duvidosa">הָרִאשֹׁנִים</seg> <milestone type="line" n="19"/>הָרַג הַגְּדוּד הַבָּא בָעַרְבִים <milestone type="line" n="20"/>לַמַּחֲנֶה וַיִּמְלֹךְ אֲחַזְיָהוּ <milestone type="line" n="21"/>בֶן יְהוֹרָם מֶלֶךְ יְהוּדָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

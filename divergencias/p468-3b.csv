@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c1fdff48ca,conferir,,17,[אֲ]רָם֒,אֲ,אֲ,אֲ,,certeza
+ff5c50936c,leitura,acentos,19,שָׂ[רֵ֖]י,רֵ֖,רֵ֥,רֵ֥,,certeza
+1d8c7a9d09,conferir,,22,[אֲ]נָשִׁ֜ים,אֲ,אֲ,אֲ,,certeza
+f41fe7fe2f,conferir,,22,[אֲ]רָ֗ם,אֲ,אֲ,אֲ,,certeza
+f15c14eef4,conferir,,25,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+0aba25a5da,conferir,,25,[אֲ]בוֹתֵיהֶ֑ם,אֲ,אֲ,אֲ,,certeza
+0c140c173a,leitura,acentos,25,אֲ[ב]וֹתֵיהֶ֑ם,ב,ב֥,ב,,certeza
+0e5eb3c300,leitura,acentos,27,[כִּ]י־,כִּ,כִּ֥,כִּֽ,,certeza
+9bc160ca1d,conferir,,27,בְּמַ[חֲ]לֻיִ֣ים,חֲ,חֲ,חֲ,,certeza
+07a640f84f,leitura,vogais,27,בְּמַחֲ[לֻ]יִ֣ים,לֻ,לִ,ל,,certeza
+48260e508b,leitura,consoantes,27,בְּמַחֲלֻ[יִ֣]ים,יִ֣,נִ,י,,certeza
+efbee7315a,variante?,vogais acentos,27,בְּמַחֲלֻיִ֣[י]ם,י,י,יִ֣,,certeza
+0f173f6344,qere esperado,qere,27,בְּמַחֲלֻיִ֣ים,sem nota,sem nota,במחלוים,,revisar

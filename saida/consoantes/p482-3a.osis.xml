@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p482-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.33"><milestone type="line" n="1"/>לעבוד את יהוה אלהיהם <milestone type="line" n="2"/>כל ימיו לא סרו מאחרי <milestone type="line" n="3"/>יהוה אלהי אבותיהם</verse>
+</chapter>
+<chapter osisID="2Chr.35">
+<verse osisID="2Chr.35.1"><milestone type="line" n="4"/>ויעש יאשיהו בירושלם <milestone type="line" n="5"/>פסח ליהוה וישחטו הפסח <milestone type="line" n="6"/>בארבעה עשר לחדש <milestone type="line" n="7"/>הראשון</verse>
+<verse osisID="2Chr.35.2">ויעמד הכהנים <milestone type="line" n="8"/>על משמרותם ויחזקם <milestone type="line" n="9"/>לעבודת בית יהוה</verse>
+<verse osisID="2Chr.35.3"><milestone type="line" n="10"/>ויאמר ללוים <seg type="x-ketiv">המבונים</seg><note type="variant" subType="x-incerta"><catchWord>המבונים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/>לכל ישראל הקדושים <milestone type="line" n="12"/>ליהוה תנו את ארון הקדש <milestone type="line" n="13"/>בבית אשר בנה שלמה <milestone type="line" n="14"/>בן דויד מלך ישראל אין <milestone type="line" n="15"/>לכם משא בכתף עתה <milestone type="line" n="16"/>עבדו את יהוה אלהיכם <milestone type="line" n="17"/>ואת עמו ישראל</verse>
+<verse osisID="2Chr.35.4"><seg type="x-duvidosa">והכונו</seg> <milestone type="line" n="18"/>לבית אבותיכם <seg type="x-duvidosa">כמחלקותיכם</seg> <milestone type="line" n="19"/>בכתב דויד מלך ישראל <milestone type="line" n="20"/>ובמכתב שלמה בנו</verse>
+<verse osisID="2Chr.35.5">ועמדו <milestone type="line" n="21"/>בקדש <seg type="x-duvidosa">לפלגות</seg> בית <seg type="x-duvidosa">האבות</seg> <milestone type="line" n="22"/>לאחיכם בני העם וחלקת <milestone type="line" n="23"/>בית אב ללוים</verse>
+<verse osisID="2Chr.35.6">ושחטו הפסח <milestone type="line" n="24"/><seg type="x-duvidosa">והתקדשו</seg> והכינו לאחיכם <milestone type="line" n="25"/>לעשות כדבר יהוה ביד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

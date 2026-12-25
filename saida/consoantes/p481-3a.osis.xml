@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p481-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.15"><milestone type="line" n="1"/>שפן</verse>
+<verse osisID="2Chr.34.16">ויבא שפן את הספר <milestone type="line" n="2"/>אל המלך וישב עוד את <milestone type="line" n="3"/>המלך דבר לאמר כל <milestone type="line" n="4"/>אשר נתן ביד עבדיך הם <milestone type="line" n="5"/>עשים</verse>
+<verse osisID="2Chr.34.17">ויתיכו את הכסף <milestone type="line" n="6"/>הנמצא בבית יהוה <seg type="x-duvidosa">ויתנוהו</seg> <milestone type="line" n="7"/>על יד המפקדים ועל יד <milestone type="line" n="8"/>עושי המלאכה</verse>
+<verse osisID="2Chr.34.18">ויגד <milestone type="line" n="9"/>שפן הסופר למלך לאמר <milestone type="line" n="10"/>ספר נתן לי חלקיהו <milestone type="line" n="11"/>הכהן ויקרא בו שפן <milestone type="line" n="12"/>לפני המלך</verse>
+<verse osisID="2Chr.34.19"><seg type="x-duvidosa">ויהי</seg> כשמע <milestone type="line" n="13"/>המלך את דברי התורה <milestone type="line" n="14"/>ויקרע את בגדיו</verse>
+<verse osisID="2Chr.34.20">ויצו <milestone type="line" n="15"/>המלך את חלקיהו ואת <milestone type="line" n="16"/>אחיקם בן שפן ואת <milestone type="line" n="17"/>עבדון בן מיכה ואת שפן <milestone type="line" n="18"/>הסופר ואת עשיה עבד <milestone type="line" n="19"/>המלך לאמר</verse>
+<verse osisID="2Chr.34.21">לכו דרשו <milestone type="line" n="20"/>את יהוה בעדי ובעד <milestone type="line" n="21"/>הנשאר בישראל וביהודה <milestone type="line" n="22"/>על דברי הספר אשר <milestone type="line" n="23"/>נמצא <seg type="x-duvidosa">כי</seg> גדולה חמת יהוה <milestone type="line" n="24"/>אשר נתכה בנו על אשר <milestone type="line" n="25"/><seg type="x-duvidosa">לא</seg> שמרו אבותינו את <milestone type="line" n="26"/>דבר יהוה לעשות ככל <milestone type="line" n="27"/>הכתוב על הספר הזה</verse>
+<verse osisID="2Chr.34.22">וילך <milestone type="line" n="28"/>חלקיהו ואשר המלך אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

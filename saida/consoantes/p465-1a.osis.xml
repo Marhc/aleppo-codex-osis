@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p465-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.21">
+<verse osisID="2Chr.21.3"><milestone type="line" n="1"/>להם אביהם מתנות רבות <milestone type="line" n="2"/>לכסף ולזהב ולמגדנות עם <milestone type="line" n="3"/>ערי מצרות ביהודה ואת <milestone type="line" n="4"/>הממלכה נתן ליהורם כי <milestone type="line" n="5"/>הוא הבכור</verse>
+<verse osisID="2Chr.21.4"><milestone type="line" n="6"/>ויקם יהורם על <seg type="x-duvidosa">ממלכת</seg> <milestone type="line" n="7"/>אביו ויתחזק ויהרג את <milestone type="line" n="8"/>כל אחיו בחרב וגם משרי <milestone type="line" n="9"/>ישראל</verse>
+<verse osisID="2Chr.21.5">בן שלשים ושתים <milestone type="line" n="10"/>שנה יהורם במלכו ושמונה <milestone type="line" n="11"/>שנים מלך בירושלם</verse>
+<verse osisID="2Chr.21.6">וילך <milestone type="line" n="12"/>בדרך מלכי ישראל <milestone type="line" n="13"/>כאשר עשו בית אחאב <milestone type="line" n="14"/>כי בת אחאב היתה לו <milestone type="line" n="15"/>אשה ויעש הרע בעיני <milestone type="line" n="16"/>יהוה</verse>
+<verse osisID="2Chr.21.7">ולא אבה יהוה <milestone type="line" n="17"/>להשחית את בית דויד <milestone type="line" n="18"/>למען הברית אשר כרת <milestone type="line" n="19"/>לדויד וכאשר אמר לתת <milestone type="line" n="20"/>לו ניר ולבניו כל הימים</verse>
+<verse osisID="2Chr.21.8"><milestone type="line" n="21"/>בימיו פשע אדום מתחת <milestone type="line" n="22"/>יד יהודה וימליכו עליהם <milestone type="line" n="23"/>מלך</verse>
+<verse osisID="2Chr.21.9">ויעבר יהורם עם <milestone type="line" n="24"/>שריו וכל הרכב <milestone type="line" n="25"/>עמו <seg type="x-duvidosa">ויהי</seg> קם לילה ויך <milestone type="line" n="26"/>את אדום הסובב אליו <milestone type="line" n="27"/>ואת שרי הרכב</verse>
+<verse osisID="2Chr.21.10">ויפשע <milestone type="line" n="28"/>אדום מתחת יד יהודה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

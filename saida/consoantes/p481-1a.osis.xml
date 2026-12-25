@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p481-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.4"><milestone type="line" n="1"/>והפסלים והמסכות שבר <milestone type="line" n="2"/>והדק ויזרק על פני הקברים <milestone type="line" n="3"/>הזבחים להם</verse>
+<verse osisID="2Chr.34.5">ועצמות כהנים <milestone type="line" n="4"/>שרף על <seg type="x-ketiv"><seg type="x-duvidosa">מזבחותים</seg></seg><note type="variant" subType="x-incerta"><catchWord>מזבחותים</catchWord><rdg type="x-qere-sem-nota"/></note> ויטהר <milestone type="line" n="5"/>את יהודה ואת ירושלם</verse>
+<verse osisID="2Chr.34.6"><milestone type="line" n="6"/>ובערי מנשה ואפרים <milestone type="line" n="7"/>ושמעון ועד נפתלי <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">בהר</seg></seg> <seg type="x-ketiv">בתיהם</seg><note type="variant" subType="x-incerta"><catchWord>בהר בתיהם</catchWord><rdg type="x-qere-sem-nota"/></note> סביב</verse>
+<verse osisID="2Chr.34.7">וינתץ <milestone type="line" n="9"/>את המזבחות ואת האשרים <milestone type="line" n="10"/>והפסלים כתת להדק וכל <milestone type="line" n="11"/>החמנים גדע בכל ארץ <milestone type="line" n="12"/>ישראל וישב לירושלם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p482-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.28"><milestone type="line" n="1"/>אל <seg type="x-duvidosa">קברתיך</seg> בשלום ולא <milestone type="line" n="2"/>תראינה עיניך בכל <seg type="x-duvidosa">הרעה</seg> <milestone type="line" n="3"/>אשר אני מביא על המקום <milestone type="line" n="4"/>הזה ועל <seg type="x-duvidosa">ישביו</seg> וישיבו <milestone type="line" n="5"/>את המלך דבר</verse>
+<verse osisID="2Chr.34.29"><milestone type="line" n="6"/>וישלח המלך ויאסף <milestone type="line" n="7"/>את כל זקני יהודה וירושלם</verse>
+<verse osisID="2Chr.34.30"><milestone type="line" n="8"/>ויעל המלך בית יהוה וכל <milestone type="line" n="9"/>איש יהודה וישבי ירושלם <milestone type="line" n="10"/><seg type="x-duvidosa">והכהנים</seg> והלוים וכל העם <milestone type="line" n="11"/>מגדול ועד קטן ויקרא <milestone type="line" n="12"/>באזניהם את כל דברי <milestone type="line" n="13"/>ספר הברית הנמצא בית <milestone type="line" n="14"/>יהוה</verse>
+<verse osisID="2Chr.34.31">ויעמד המלך על <milestone type="line" n="15"/>עמדו ויכרת את הברית <milestone type="line" n="16"/>לפני יהוה <seg type="x-duvidosa">ללכת</seg> אחרי <milestone type="line" n="17"/>יהוה ולשמור את מצותיו <milestone type="line" n="18"/>ועדותיו וחקיו בכל לבבו <milestone type="line" n="19"/>ובכל נפשו לעשות את <milestone type="line" n="20"/>דברי הברית הכתובים על <milestone type="line" n="21"/>הספר הזה</verse>
+<verse osisID="2Chr.34.32">ויעמד את כל <milestone type="line" n="22"/>הנמצא בירושלם ובנימן <milestone type="line" n="23"/>ויעשו <seg type="x-duvidosa">ישבי</seg> ירושלם <milestone type="line" n="24"/>כברית אלהים אלהי <milestone type="line" n="25"/>אבותיהם</verse>
+<verse osisID="2Chr.34.33">ויסר יאשיהו <milestone type="line" n="26"/>את כל <seg type="x-duvidosa">התועבות</seg> מכל הארצות <milestone type="line" n="27"/>אשר לבני ישראל ויעבד <milestone type="line" n="28"/>את כל הנמצא בישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

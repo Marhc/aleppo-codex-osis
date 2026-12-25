@@ -1,0 +1,7 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+00874616c1,conferir,,23,[אֱ]לֹהָ֑יו,אֱ,אֱ,אֱ,,certeza
+91800f8537,leitura,acentos,25,וְ֠[גַ]ם,גַ,גַ֡,גַ,,certeza
+0f5ee7ed2b,leitura,consoantes,25,נְב֥וּ[בַ]דְנֶאצַּר֨,בַ,כַ,כַ,,certeza
+0b3cc4837f,leitura,acentos,25,נְב֥וּבַדְנֶאצַּ[ר֨],ר֨,ר,ר֙,,certeza
+7f99ef1483,conferir,,26,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+8d47d07995,variante?,acentos,26,[בֵּ]אלֹהִ֑ים,בֵּ,בֵּ,בֵּֽ,,certeza

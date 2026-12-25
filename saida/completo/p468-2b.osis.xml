@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p468-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.24">
+<verse osisID="2Chr.24.17"><milestone type="line" n="18"/>וְאַחֲרֵ֥י מוֹת֙ יְה֣וֹיָדָ֔ע בָּ֚אוּ <milestone type="line" n="19"/>שָׂרֵ֣י יְהוּדָ֔ה וַיִּֽשְׁתַּחֲו֖וּ <milestone type="line" n="20"/>לַמֶּ֑לֶךְ אָ֛ז שָׁמַ֥ע הַמֶּ֖לֶךְ <milestone type="line" n="21"/>אֲלֵיהֶֽם</verse>
+<verse osisID="2Chr.24.18">וַיַּעַזְב֗וּ אֶת־בֵּ֤ית <milestone type="line" n="22"/>יְהוָה֙ אֱלֹהֵ֣י <seg type="x-duvidosa">אֲבוֹתֵיהֶ֔ם</seg> <milestone type="line" n="23"/>וַיַּעַבְד֥וּ אֶת־הָאֲשֵׁרִ֖ים וְאֶת־<milestone type="line" n="24"/>הָעֲצַבִּ֑ים וַֽיְהִי־קֶ֗צֶף עַל־<milestone type="line" n="25"/>יְהוּדָה֙ וִיר֣וּשָׁלִַ֔ם בְּאַשְׁמָתָ֖ם <milestone type="line" n="26"/>זֹֽאת</verse>
+<verse osisID="2Chr.24.19">וַיִּשְׁלַ֤ח בָּהֶם֙ נְבִאִ֔ים <milestone type="line" n="27"/>לַהֲשִׁיבָ֖ם אֶל־יְהוָ֑ה וַיָּעִ֥ידוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

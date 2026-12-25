@@ -1,0 +1,21 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a582587c03,leitura,acentos,2,וְ[יֶ֛]תֶר,יֶ֛,יֶ֥,יֶ֛,,certeza
+7dcd7eac98,conferir,,2,וַ[חֲ]סָדָ֑יו,חֲ,חֲ,חֲ,,certeza
+d994cc3c1c,leitura,vogais,3,וּדְבָ[רָ֕]יו,רָ֕,רַ֕,רָ֕,,certeza
+a521017c1f,conferir,,4,וְהָאַ[חֲ]רֹנִ֑ים,חֲ,חֲ,חֲ,,certeza
+192d2dcd4c,leitura,acentos,5,[כְּ]תוּבִ֔ים,כְּ,כְּ֥,כְּ,,certeza
+b6b486ee30,leitura,acentos,6,[וִ]יהוּדָ֥ה,וִ,וִ֥,וִ,,certeza
+8657a593ac,leitura,vogais,7,יְה[ו]אָחָ֖ז,ו,וֹ,וֹ,,certeza
+35ffcf56b3,conferir,,11,[חֳ]דָשִׁ֔ים,חֳ,חֳ,חֳ,,certeza
+0835a1f1bb,variante?,vogais,12,וַ[יְּ]סִירֵ֥הוּ,יְּ,יְּ,יְ,,certeza
+e7978c799a,leitura,acentos,13,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+bb684664e1,variante?,acentos,13,[בִּ]ירוּשָׁלִָ֑ם,בִּ,בִּ,בִּֽ,,certeza
+d1235898f3,conferir,,14,וַ֥יַּ[עֲ]נֹשׁ֨,עֲ,עֲ,עֲ,,certeza
+ab4dc5dd22,leitura,consoantes,14,[הָ]אָ֔רֶץ,הָ,חָ,הָ,,certeza
+d5f0d6edd2,leitura,acentos,15,זָ[הָ֥]ב,הָ֥,הָ֖,הָֽ,,certeza
+5d21a259c6,leitura,acentos,15,[וַ]יַּמְלֵ֨ךְ,וַ,וַ֥,וַ,,certeza
+eaa839e410,leitura,acentos,16,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+b55c683503,variante?,vogais,16,אֶלְיָ[ק֣]וֹם,ק֣,ק֣,קִ֣,,certeza
+70f29f2d6f,variante?,consoantes,16,אֶלְיָק֣[וֹ]ם,וֹ,וֹ,י,,certeza
+12dbabe4f6,variante?,vogais,20,מִ[צִ]רַיְמָה,צִ,צִ,צְ,,certeza
+12acfe20f2,variante?,vogais acentos,20,מִצִ[רַ]יְמָה,רַ,רַ,רָֽ,,certeza

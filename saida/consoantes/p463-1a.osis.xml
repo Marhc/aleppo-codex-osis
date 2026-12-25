@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Chr">
 <chapter osisID="2Chr.19">
-<verse osisID="2Chr.19.10"><milestone type="line" n="1"/>למצוה לחקים ולמשפטים <milestone type="line" n="2"/>והזהרתם אתם ולא יאשמו <milestone type="line" n="3"/><seg type="x-duvidosa">ליהוה</seg> והיה <seg type="x-duvidosa">קצף</seg> עליכם <milestone type="line" n="4"/>ועל אחיכם <seg type="x-duvidosa">כה</seg> תעשון ולא <milestone type="line" n="5"/>תאשמו</verse>
+<verse osisID="2Chr.19.10"><milestone type="line" n="1"/>למצוה לחקים ולמשפטים <milestone type="line" n="2"/>והזהרתם אתם ולא יאשמו <milestone type="line" n="3"/><seg type="x-duvidosa">ליהוה</seg> והיה קצף עליכם <milestone type="line" n="4"/>ועל אחיכם <seg type="x-duvidosa">כה</seg> תעשון ולא <milestone type="line" n="5"/>תאשמו</verse>
 <verse osisID="2Chr.19.11">והנה אמריהו כהן <milestone type="line" n="6"/>הראש עליכם לכל דבר <milestone type="line" n="7"/>יהוה וזבדיהו בן ישמעאל <milestone type="line" n="8"/>הנגיד לבית יהודה לכל <milestone type="line" n="9"/>דבר המלך ושטרים הלוים <milestone type="line" n="10"/>לפניכם חזקו ועשו ויהי <milestone type="line" n="11"/>יהוה עם הטוב</verse>
 </chapter>
 <chapter osisID="2Chr.20">

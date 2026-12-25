@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p471-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.27">
+<verse osisID="2Chr.27.1"><milestone type="line" n="14"/>בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ <milestone type="line" n="15"/>יוֹתָ֣ם בְּמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה <milestone type="line" n="16"/>שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם <milestone type="line" n="17"/>אִמּ֔וֹ יְרוּשָׁ֖ה בַּת־צָדֽוֹק</verse>
+<verse osisID="2Chr.27.2"><milestone type="line" n="18"/>וַיַּ֨עַשׂ הַיָּשָׁ֜ר בְּעֵינֵ֣י יְהוָ֗ה <milestone type="line" n="19"/>כְּכֹ֤ל אֲשֶׁר־עָשָׂה֙ עֻזִּיָּ֣הוּ <milestone type="line" n="20"/>אָבִ֔יו רַ֕ק לֹא־בָ֖א אֶל־הֵיכַ֣ל <milestone type="line" n="21"/>יְהוָ֑ה וְע֥וֹד הָעָ֖ם מַשְׁחִיתִֽים</verse>
+<verse osisID="2Chr.27.3"><milestone type="line" n="22"/>ה֗וּא בָּנָ֛ה אֶת־שַׁ֥עַר בֵּית־<milestone type="line" n="23"/>יְהוָ֖ה הָעֶלְי֑וֹן וּבְחוֹמַ֥ת <milestone type="line" n="24"/>הָעֹ֛פֶל בָּנָ֖ה לָרֹֽב</verse>
+<verse osisID="2Chr.27.4">וְעָרִ֥ים <milestone type="line" n="25"/>בָּנָ֖ה בְּהַר־יְהוּדָ֑ה וּבֶחֳרָשִׁ֣ים <milestone type="line" n="26"/>בָּנָ֔ה <seg type="x-duvidosa">בִּירָנִיּ֖וֹת</seg> וּמִגְדָּלִֽים</verse>
+<verse osisID="2Chr.27.5"><milestone type="line" n="27"/>וְ֠הוּא נִלְחַ֞ם עִם־מֶ֣לֶךְ <seg type="x-duvidosa">בְּנֵי־</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d959db7363,conferir,,6,[אֲ]מַצְיָ֨הוּ֨,אֲ,אֲ,אֲ,,certeza
+474c78fbe2,leitura,consoantes,6,יְהוּדָ֔[לו],לו,ו,ה,,certeza
+5bd832fb36,variante?,consoantes,7,בֶּ[הְ־]הוֹאָ֡הָ֡,הְ־,הְ־,ן־יְ,,certeza
+88c4838eb5,leitura,acentos,7,בֶּהְ־הוֹ[אָ֡]הָ֡,אָ֡,אָ,אָ,,certeza
+6f29973dfc,leitura,consoantes,7,בֶּהְ־הוֹאָ֡[הָ֡],הָ֡,תָ֜,חָ֧ז,,certeza
+8c0eb79ada,variante?,vogais acentos,9,לְ[ךָ֖],ךָ֖,ךָ֖,ך,,certeza
+9fd5cee596,leitura,acentos,10,יִשְׂרָ[אֵ֗]ל,אֵ֗,אֵ֑,אֵ֗,,certeza
+9cd1416672,conferir,,11,[אֲ]מַצְיָ֣הוּ,אֲ,אֲ,אֲ,,certeza
+c55eb2edd6,leitura,acentos,11,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+5e070501b1,leitura,vogais,12,הַ[ח֜]וֹחַ,ח֜,חּ֜,ח֜,,certeza
+f139d98828,leitura,vogais,12,הַח֜[וֹ]חַ,וֹ,וַ,וֹ,,certeza
+182aefa070,conferir,,12,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+3e7a31b480,leitura,consoantes,13,הָאֶ֜רֶ[ז],ז,ן,ז,,certeza
+07886e5736,conferir,,13,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+e8a8ad85b3,conferir,,15,וַ֥תַּ[עֲ]בֹ֞ד,עֲ,עֲ,עֲ,,certeza
+fd0eba5fcb,leitura,consoantes,15,וַ֥תַּעֲבֹ֞[ד],ד,ר,ר,,certeza
+3cf0455b3f,conferir,,16,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+2f1c080302,leitura,consoantes,16,בַּלְּבָנ֔[חֹ],חֹ,וֹן,וֹן,,certeza
+a750a779ba,leitura,acentos,17,אָ[מַ֗]רְתָּ,מַ֗,מַ,מַ֗,,certeza
+d2846a3fc0,leitura,consoantes,18,הִנֵּ֤[ה],ה,ר,ה,,certeza
+3a80634b69,conferir,,18,[אֱ]ד֔וֹם,אֱ,אֱ,אֱ,,certeza
+e28a08803b,conferir,,19,וּנְשָׂ[אֲ]ךָ֥,אֲ,אֲ,אֲ,,certeza
+3808783f2d,leitura,consoantes,22,[וִ]יהוּדָ֥ה,וִ,יִ֥,וִ,,certeza
+320878b3dd,leitura,acentos,22,וְ[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+649e942973,leitura,vogais,23,[שָּׁ]מַ֣ע,שָּׁ,שָׁ,שָׁ,,certeza
+6f4eeec216,conferir,,23,[אֲ]מַצְיָ֔הוּ,אֲ,אֲ,אֲ,,certeza
+c639964a92,leitura,acentos,23,מֵ[הָ֥]אֱלֹהְים֨,הָ֥,הָ,הָֽ,,certeza
+7538bee357,conferir,,23,מֵהָ֥[אֱ]לֹהְים֨,אֱ,אֱ,אֱ,,certeza
+e02becd5b1,leitura,acentos,23,מֵהָ֥אֱ[לֹ]הְים֨,לֹ,לֹ֡,לֹ,,certeza
+bb7502607f,leitura,vogais,23,מֵהָ֥אֱלֹ[הְ]ים֨,הְ,ה,הִ,,certeza
+4ab9c07309,leitura,consoantes,25,[דָ]רְשׁ֔וּ,דָ,וְרָ,דָֽ,,certeza
+ca749db527,conferir,,25,[אֱ]לֹהֵ֥י,אֱ,אֱ,אֱ,,certeza
+4b604a0695,conferir,,25,[אֱ]ד֥וֹם,אֱ,אֱ,אֱ,,certeza
+0f391a4ce0,conferir,,27,וַ[אֲ]מַצְיָ֖הוּ,אֲ,אֲ,אֲ,,certeza
+59aa782cf3,variante?,acentos,27,וַאֲמַצְ[יָ֖]הוּ,יָ֖,יָ֖,יָ֣,,certeza
+01f12361e9,qere esperado,qere,9,לְךָ֖,sem nota,sem nota,לכה,,revisar

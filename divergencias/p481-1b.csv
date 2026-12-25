@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8462adffbe,leitura,vogais,13,וּבִשְׁנַ֨[ת],ת,תַ,ת,,certeza
+3fc1e3803e,leitura,acentos,14,לְטַ[הֵ֥]ר,הֵ֥,הֵ֖,הֵ֥,,certeza
+0d94992d7c,conferir,,16,[אֲ]צַלְיָ֜הוּ,אֲ,אֲ,אֲ,,certeza
+040bbc04fc,conferir,,16,מַ[עֲ]שֵׂיָ֣הוּ,עֲ,עֲ,עֲ,,certeza
+b2695a7276,conferir,,19,[אֱ]לֹהָ֥יו,אֱ,אֱ,אֱ,,certeza
+d20dcae462,conferir,,22,[אֱ]לֹהִים֒,אֱ,אֱ,אֱ,,certeza
+dfc5b1f656,conferir,,22,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ff2898582c,variante?,vogais,23,שֹׁמְ[רֵּ֨]י,רֵּ֨,רֵּ֨,רֵ֨,,certeza
+b48f584efa,leitura,acentos,23,מִ[יַּ֧]ד,יַּ֧,יַּ֤,יַּ֧,,certeza
+ff26fb4ea4,variante?,consoantes,26,וַיָּשֻׁ֖ב[וּ],וּ,וּ,י,,certeza
+d0996883b5,variante?,acentos,27,יְ[ר]וּשָׁלִָ֥ם,ר,ר,רֽ,,certeza
+22d01004f8,leitura,consoantes,27,[יַ]ד֨,יַ,וַ,יַ,,certeza
+d906b195d3,qere esperado,qere,26,וַיָּשֻׁ֖בוּ,sem nota,sem nota,וישבו,,revisar

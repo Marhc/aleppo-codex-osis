@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p474-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.29">
+<verse osisID="2Chr.29.12"><milestone type="line" n="7"/>ויקמו הלוים מחת בן עמשי <milestone type="line" n="8"/>ויואל בן עזריהו מן בני <milestone type="line" n="9"/><seg type="x-duvidosa">הקהתי</seg> ומן בני מררי קיש <milestone type="line" n="10"/>בן עבדי ועזריהו בן <milestone type="line" n="11"/>יהללאל ומן הגרשני <milestone type="line" n="12"/>יואח בן זמה ועדן בן יואח</verse>
+<verse osisID="2Chr.29.13"><milestone type="line" n="13"/>ומן בני אליצפן שמרי <milestone type="line" n="14"/><seg type="x-ketiv">ויעואל</seg><note type="variant" subType="x-incerta"><catchWord>ויעואל</catchWord><rdg type="x-qere-sem-nota"/></note> ומן בני אסף <milestone type="line" n="15"/>זכריהו ומתניהו</verse>
+<verse osisID="2Chr.29.14"><milestone type="line" n="16"/>ומן בני הימן <seg type="x-ketiv">יחואל</seg><note type="variant" subType="x-incerta"><catchWord>יחואל</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="17"/>ושמעי ומן בני <milestone type="line" n="18"/>ידותון שמעיה ועזיאל</verse>
+<verse osisID="2Chr.29.15"><milestone type="line" n="19"/><seg type="x-duvidosa">ויאספו</seg> את אחיהם ויתקדשו <milestone type="line" n="20"/>ויבאו כמצות המלך בדברי <milestone type="line" n="21"/>יהוה לטהר בית יהוה</verse>
+<verse osisID="2Chr.29.16"><milestone type="line" n="22"/>ויבאו הכהנים לפנימה בית <milestone type="line" n="23"/>יהוה לטהר <seg type="x-duvidosa">ויוציאו</seg> <seg type="x-duvidosa">את</seg> <milestone type="line" n="24"/>כל הטמאה אשר <seg type="x-duvidosa">מצאו</seg> <milestone type="line" n="25"/>בהיכל יהוה לחצר בית <milestone type="line" n="26"/>יהוה ויקבלו הלוים <seg type="x-duvidosa">להו<milestone type="line" n="27"/>ציא</seg> לנחל קדרון חוצה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

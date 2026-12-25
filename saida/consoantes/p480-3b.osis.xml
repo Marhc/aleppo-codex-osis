@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p480-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.33">
+<verse osisID="2Chr.33.22"><milestone type="line" n="2"/>עשה מנשה אביו <seg type="x-duvidosa">ולכל</seg> <milestone type="line" n="3"/>הפסילים אשר עשה <milestone type="line" n="4"/>מנשה אביו זבח אמון <milestone type="line" n="5"/>ויעבדם</verse>
+<verse osisID="2Chr.33.23">ולא נכנע מלפני <milestone type="line" n="6"/>יהוה כהכנע מנשה אביו <milestone type="line" n="7"/>כי הוא אמון הרבה אשמה</verse>
+<verse osisID="2Chr.33.24"><milestone type="line" n="8"/><seg type="x-duvidosa">ויקשרו</seg> עליו עבדיו וימיתהו <milestone type="line" n="9"/>בביתו</verse>
+<verse osisID="2Chr.33.25">ויכו עם הארץ את <milestone type="line" n="10"/>כל הקשרים על המלך <milestone type="line" n="11"/>אמון וימליכו עם הארץ <milestone type="line" n="12"/>את יאשיהו בנו <seg type="x-duvidosa">תחתיו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

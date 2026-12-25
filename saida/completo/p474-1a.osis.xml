@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p474-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.29">
+<verse osisID="2Chr.29.10"><milestone type="line" n="1"/>לְבָבִ֔י לִכְר֣וֹת בְּרִ֔ית לַיהוָ֖ה <milestone type="line" n="2"/>אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וְיָשֹׁ֥ב מִמֶּ֖נּוּ <milestone type="line" n="3"/>חֲר֥וֹן אַפּֽוֹ</verse>
+<verse osisID="2Chr.29.11">בָּנַ֕י עַתָּ֖ה אַל־<milestone type="line" n="4"/>תִּשָּׁל֑וּ כִּֽי־בָכֶ֞ם בָּחַ֣ר יְהוָ֗ה <milestone type="line" n="5"/>לַעֲמֹ֤ד לְפָנָיו֙ לְשָׁ֣רְת֔וֹ וְלִהְי֥וֹת <milestone type="line" n="6"/>ל֖וֹ מְשָׁרְתִ֥ים וּמַקְטִרִֽים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

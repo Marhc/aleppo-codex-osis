@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p481-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.4"><milestone type="line" n="1"/>וְהַפְּסִלִים וְהַמַּסֵּכוֹת שִׁבַּר <milestone type="line" n="2"/>וְהֵדַק וַיִּזְרֹק עַל פְּנֵי הַקְּבָרִים <milestone type="line" n="3"/>הַזֹּבְחִים לָהֶם</verse>
+<verse osisID="2Chr.34.5">וְעַצְמוֹת כֹּהֲנִים <milestone type="line" n="4"/>שָׂרַף עַל <seg type="x-ketiv"><seg type="x-duvidosa">מִזְבְּחוֹתָים</seg></seg><note type="variant" subType="x-incerta"><catchWord>מזבחותים</catchWord><rdg type="x-qere-sem-nota"/></note> וַיְטַהֵר <milestone type="line" n="5"/>אֶת יְהוּדָה וְאֶת יְרוּשָׁלִָם</verse>
+<verse osisID="2Chr.34.6"><milestone type="line" n="6"/>וּבְעָרֵי מְנַשֶּׁה וְאֶפְרַיִם <milestone type="line" n="7"/>וְשִׁמְעוֹן וְעַד נַפְתָּלִי <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">בְּהרְ</seg></seg> <seg type="x-ketiv">בֹתֵיהֶם</seg><note type="variant" subType="x-incerta"><catchWord>בהר בתיהם</catchWord><rdg type="x-qere-sem-nota"/></note> סָבִיב</verse>
+<verse osisID="2Chr.34.7">וַיְנַתֵּץ <milestone type="line" n="9"/>אֶת הַמִּזְבְּחוֹת וְאֶת הָאֲשֵׁרִים <milestone type="line" n="10"/>וְהַפְּסִלִים כִּתַּת לְהֵדַק וְכָל <milestone type="line" n="11"/>הַחַמָּנִים גִּדַּע בְּכָל אֶרֶץ <milestone type="line" n="12"/>יִשְׂרָאֵל וַיָּשָׁב לִירוּשָׁלִָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

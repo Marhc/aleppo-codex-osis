@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p470-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.25">
+<verse osisID="2Chr.25.21"><milestone type="line" n="1"/><seg type="x-duvidosa">מלך</seg> יהודה בבית שמש <milestone type="line" n="2"/>אשר ליהודה</verse>
+<verse osisID="2Chr.25.22">וינגף <milestone type="line" n="3"/>יהודה לפני ישראל וינסו <milestone type="line" n="4"/>איש לאהליו</verse>
+<verse osisID="2Chr.25.23">ואת <milestone type="line" n="5"/>אמציהו <seg type="x-duvidosa">מלך</seg> יהודה <milestone type="line" n="6"/>בן יואש בן יהואחז <seg type="x-duvidosa">תפש</seg> <seg type="x-duvidosa">י<milestone type="line" n="7"/>ואש</seg> <seg type="x-duvidosa">מלך</seg> ישראל בבית <milestone type="line" n="8"/>שמש ויביאהו ירושלם <milestone type="line" n="9"/>ויפרץ בחומת ירושלם <milestone type="line" n="10"/>משער אפרים עד שער <milestone type="line" n="11"/>הפונה ארבע מאות <milestone type="line" n="12"/>אמה</verse>
+<verse osisID="2Chr.25.24">וכל הזהב והכסף <milestone type="line" n="13"/>ואת כל הכלים הנמצאים <milestone type="line" n="14"/>בבית האלהים עם עבד <milestone type="line" n="15"/>אדום ואת <seg type="x-duvidosa">אצרות</seg> בית <milestone type="line" n="16"/>המלך ואת בני התערבות <milestone type="line" n="17"/>וישב שמרון</verse>
+<verse osisID="2Chr.25.25"><milestone type="line" n="18"/>ויחי אמציהו בן יואש מלך <milestone type="line" n="19"/><seg type="x-duvidosa">יהודה</seg> אחרי מות <seg type="x-duvidosa">יואש</seg> <seg type="x-duvidosa">ב<milestone type="line" n="20"/>ן</seg> יהואחז מלך ישראל <milestone type="line" n="21"/><seg type="x-duvidosa">חמש</seg> עשרה שנה</verse>
+<verse osisID="2Chr.25.26">וית <seg type="x-duvidosa">ד<milestone type="line" n="22"/>וברי</seg> אמציהו הראשנים <milestone type="line" n="23"/><seg type="x-duvidosa">והאחרונים</seg> הלא <seg type="x-duvidosa">הנם</seg> <seg type="x-duvidosa">כ<milestone type="line" n="24"/>תובים</seg> על ספר <seg type="x-duvidosa">מלכי</seg> <seg type="x-duvidosa">י<milestone type="line" n="25"/>הודה</seg> וישראל</verse>
+<verse osisID="2Chr.25.27">ומעת <milestone type="line" n="26"/><seg type="x-duvidosa">אשר</seg> סר אמציהו מאחרי <milestone type="line" n="27"/><seg type="x-duvidosa">יהוה</seg> ויקשרו עלי ו קשר <milestone type="line" n="28"/><seg type="x-duvidosa">בירושלם</seg> וינס לכישה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Chr">
 <chapter osisID="2Chr.19">
-<verse osisID="2Chr.19.10"><milestone type="line" n="1"/>לְמִצְוָה֮ לְחֻקִּ֣ים וּלְמִשְׁפָּטִים֒ <milestone type="line" n="2"/>וְהִזְהַרְתֶּ֣ם אֹתָ֔ם וְלֹ֤א יֶאְשְׁמוּ֙ <milestone type="line" n="3"/><seg type="x-duvidosa">לַיהוָ֔ה</seg> וְהָיָה־<seg type="x-duvidosa">קֶ֥צֶף</seg> עֲלֵיכֶ֖ם <milestone type="line" n="4"/>וְעַל־אֲחֵיכֶ֑ם <seg type="x-duvidosa">כֹּ֥ה</seg> תַעֲשׂ֖וּן וְלֹ֥א <milestone type="line" n="5"/>תֶאְשָֽׁמוּ</verse>
+<verse osisID="2Chr.19.10"><milestone type="line" n="1"/>לְמִצְוָה֮ לְחֻקִּ֣ים וּלְמִשְׁפָּטִים֒ <milestone type="line" n="2"/>וְהִזְהַרְתֶּ֣ם אֹתָ֔ם וְלֹ֤א יֶאְשְׁמוּ֙ <milestone type="line" n="3"/><seg type="x-duvidosa">לַיהוָ֔ה</seg> וְהָיָה־קֶ֥צֶף עֲלֵיכֶ֖ם <milestone type="line" n="4"/>וְעַל־אֲחֵיכֶ֑ם <seg type="x-duvidosa">כֹּ֥ה</seg> תַעֲשׂ֖וּן וְלֹ֥א <milestone type="line" n="5"/>תֶאְשָֽׁמוּ</verse>
 <verse osisID="2Chr.19.11">וְהִנֵּ֡ה אֲמַרְיָ֣הוּ כֹהֵן֩ <milestone type="line" n="6"/>הָרֹ֨אשׁ עֲלֵיכֶ֜ם לְכֹ֣ל דְּבַר־<milestone type="line" n="7"/>יְהוָ֗ה וּזְבַדְיָ֨הוּ בֶן־יִשְׁמָעֵ֜אל <milestone type="line" n="8"/>הַנָּגִ֤יד לְבֵית־יְהוּדָה֙ לְכֹ֣ל <milestone type="line" n="9"/>דְּבַר־הַמֶּ֔לֶךְ וְשֹׁטְרִ֥ים הַלְוִיִּ֖ם <milestone type="line" n="10"/>לִפְנֵיכֶ֑ם חִזְק֣וּ וַעֲשׂ֔וּ וִיהִ֥י <milestone type="line" n="11"/>יְהוָ֖ה עִם־הַטּֽוֹב</verse>
 </chapter>
 <chapter osisID="2Chr.20">

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p475-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.30">
+<verse osisID="2Chr.30.1"><milestone type="line" n="6"/>וַיִּשְׁלַ֨ח יְחִזְקִיָּ֜הוּ עַל־כָּל־<milestone type="line" n="7"/>יִשְׂרָאֵ֣ל <seg type="x-duvidosa">וִיהוּדָ֗ה</seg> <seg type="x-duvidosa">וְגַֽם־</seg><milestone type="line" n="8"/>אִגְּרוֹת֙ כָּתַב֙ עַל־אֶפְרַ֣יִם <milestone type="line" n="9"/>וּמְנַשֶּׁ֔ה לָב֥וֹא לְבֵית־יְהוָ֖ה <milestone type="line" n="10"/>בִּירוּשָׁלִָ֑ם לַעֲשׂ֣וֹת פֶּ֔סַח <milestone type="line" n="11"/>לַיהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="2Chr.30.2"><milestone type="line" n="12"/>וַיִּוָּעַ֨ץ הַמֶּ֧לֶךְ וְשָׂרָ֛יו וְכָל־<milestone type="line" n="13"/>הַקָּהָ֖ל בִּירוּשָׁלִָ֑ם לַעֲשׂ֥וֹת <milestone type="line" n="14"/>הַפֶּ֖סַח בַּחֹ֥דֶשׁ הַשֵּׁנִֽי</verse>
+<verse osisID="2Chr.30.3">כִּ֣י לֹ֧א <milestone type="line" n="15"/>יָכְל֛וּ לַעֲשֹׂת֖וֹ בָּעֵ֣ת הַהִ֑יא <milestone type="line" n="16"/>כִּ֤י <seg type="x-duvidosa">הַכֹּהֲנִים֙</seg> לֹֽא־<seg type="x-duvidosa">הִתְקַדְּשׁ֣וּ</seg> <milestone type="line" n="17"/>לְמַ דַּ֔י וְהָעָ֖ם לֹא־נֶאֶסְפ֥וּ <milestone type="line" n="18"/>לִירוּשָׁלִָֽם</verse>
+<verse osisID="2Chr.30.4">וַיִּישַׁ֥ר הַדָּבָ֖ר <milestone type="line" n="19"/>בְּעֵינֵ֣י הַמֶּ֑לֶךְ וּבְעֵינֵ֖י כָּל־<milestone type="line" n="20"/>הַקָּהָֽל</verse>
+<verse osisID="2Chr.30.5">וַיַּעֲמִ֣ידוּ דָבָ֗ר <milestone type="line" n="21"/>לְהַעֲבִ֨יר ק֤וֹל בְּכָל־יִשְׂרָאֵל֙ <milestone type="line" n="22"/>מִבְּאֵֽר־שֶׁ֣בַע וְעַד־דָּ֔ן לָב֞וֹא <milestone type="line" n="23"/>לַעֲשׂ֥וֹת פֶּ֛סַח לַיהוָ֥ה אֱלֹהֵֽי־<milestone type="line" n="24"/>יִשְׂרָאֵ֖ל בִּירוּשָׁלִָ֑ם כִּ֣י לֹ֥א <milestone type="line" n="25"/>לָרֹ֛ב עָשׂ֖וּ כַּכָּתֽוּב</verse>
+<verse osisID="2Chr.30.6">וַיֵּלְכוּ֩ <milestone type="line" n="26"/>הָרָצִ֨ים <seg type="x-duvidosa">בָּאִגְּר֜וֹת</seg> <seg type="x-duvidosa">מִיַּ֧ד</seg> הַמֶּ֣לֶךְ <milestone type="line" n="27"/>וְשָׂרָ֗יו בְּכָל־יִשְׂרָאֵל֙ וִֽיהוּדָ֔ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

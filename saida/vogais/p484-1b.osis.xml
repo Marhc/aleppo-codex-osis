@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p484-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.36">
+<verse osisID="2Chr.36.5"><milestone type="line" n="21"/>בֶּן עֶשְׂרִים וְחָמֵשׁ שָׁנָה <milestone type="line" n="22"/>יְהוֹיָקִים בְּמָלְכוֹ וְאַחַת <milestone type="line" n="23"/>עֶשְׂרֵה שָׁנָה מָלַךְ בִּירוּשָׁלִָם <milestone type="line" n="24"/>וַיַּעַשׂ הָרַע בְּעֵינֵי יְהוָה <milestone type="line" n="25"/>אֱלֹהָיו</verse>
+<verse osisID="2Chr.36.6">עָלָיו עָלָה נְבוּכַדְנֶאצַּר <milestone type="line" n="26"/>מֶלֶךְ בָּבֶל <seg type="x-duvidosa">וַיַּאַסְרֵהוּ</seg> <seg type="x-duvidosa">בַּנְחֻשְׁתַּיִם</seg> <milestone type="line" n="27"/>לְהֹלִיכוֹ בָּבֶלָה</verse>
+<verse osisID="2Chr.36.7">וּמִכְּלֵי בֵּית</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

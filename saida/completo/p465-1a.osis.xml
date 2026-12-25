@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p465-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.21">
+<verse osisID="2Chr.21.3"><milestone type="line" n="1"/>לָהֶ֣ם׀ אֲ֠בִיהֶם מַתָּנ֨וֹת רַבּ֜וֹת <milestone type="line" n="2"/>לְכֶ֤סֶף וּלְזָהָב֙ וּלְמִגְדָּנ֔וֹת עִם־<milestone type="line" n="3"/>עָרֵ֥י מְצֻר֖וֹת בִּֽיהוּדָ֑ה וְאֶת־<milestone type="line" n="4"/>הַמַּמְלָכָ֛ה נָתַ֥ן לִֽיהוֹרָ֖ם כִּי־<milestone type="line" n="5"/>ה֥וּא הַבְּכֽוֹר</verse>
+<verse osisID="2Chr.21.4"><milestone type="line" n="6"/>וַיָּ֨קָם יְהוֹרָ֜ם עַל־<seg type="x-duvidosa">מַמְלֶ֤כֶת</seg> <milestone type="line" n="7"/>אָבִיו֙ וַיִּתְחַזַּ֔ק וַיַּהֲרֹ֥ג אֶת־<milestone type="line" n="8"/>כָּל־אֶחָ֖יו בֶּחָ֑רֶב וְגַ֖ם מִשָּׂרֵ֥י <milestone type="line" n="9"/>יִשְׂרָאֵֽל</verse>
+<verse osisID="2Chr.21.5">בֶּן־שְׁלֹשִׁ֥ים וּשְׁתַּ֛יִם <milestone type="line" n="10"/>שָׁנָ֖ה יְהוֹרָ֣ם בְּמָלְכ֑וֹ וּשְׁמוֹנֶ֣ה <milestone type="line" n="11"/>שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָֽם</verse>
+<verse osisID="2Chr.21.6">וַיֵּ֜לֶךְ <milestone type="line" n="12"/>בְּדֶ֣רֶךְ׀ מַלְכֵ֣י יִשְׂרָאֵ֗ל <milestone type="line" n="13"/>כַּאֲשֶׁ֤ר עָשׂוּ֙ בֵּ֣ית אַחְאָ֔ב <milestone type="line" n="14"/>כִּ֚י בַּת־אַחְאָ֔ב הָ֥יְתָה לּ֖וֹ <milestone type="line" n="15"/>אִשָּׁ֑ה וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֥י <milestone type="line" n="16"/>יְהוָֽה</verse>
+<verse osisID="2Chr.21.7">וְלֹא־אָבָ֣ה יְהוָ֗ה <milestone type="line" n="17"/>לְהַשְׁחִית֙ אֶת־בֵּ֣ית דָּוִ֔יד <milestone type="line" n="18"/>לְמַ֣עַן הַבְּרִ֔ית אֲשֶׁ֥ר כָּרַ֖ת <milestone type="line" n="19"/>לְדָוִ֑יד וְכַאֲשֶׁ֣ר אָמַ֗ר לָתֵ֨ת <milestone type="line" n="20"/>ל֥וֹ נִ֛יר וּלְבָנָ֖יו כָּל־הַיָּמִֽים</verse>
+<verse osisID="2Chr.21.8"><milestone type="line" n="21"/>בְּיָמָיו֙ פָּשַׁ֣ע אֱד֔וֹם מִתַּ֖חַת <milestone type="line" n="22"/>יַד־יְהוּדָ֑ה וַיַּמְלִ֥יכוּ עֲלֵיהֶ֖ם <milestone type="line" n="23"/>מֶֽלֶךְ</verse>
+<verse osisID="2Chr.21.9">וַיַּעֲבֹ֤ר יְהוֹרָם֙ עִם־<milestone type="line" n="24"/>שָׂרָ֔יו וְכָל־הָרֶ֖כֶב <milestone type="line" n="25"/>עִמּ֑וֹ <seg type="x-duvidosa">וַיְהִי֙</seg> קָ֣ם לַ֔יְלָה וַיַּ֗ךְ <milestone type="line" n="26"/>אֶת־אֱדוֹם֙ הַסּוֹבֵ֣ב אֵלָ֔יו <milestone type="line" n="27"/>וְאֵ֖ת שָׂרֵ֥י הָרָֽכֶב</verse>
+<verse osisID="2Chr.21.10">וַיִּפְשַׁ֨ע <milestone type="line" n="28"/>אֱד֜וֹם מִתַּ֣חַת יַד־יְהוּדָ֗ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

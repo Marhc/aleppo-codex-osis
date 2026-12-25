@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p474-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.29">
+<verse osisID="2Chr.29.12"><milestone type="line" n="7"/>וַיָּקֻמוּ הַלְוִיִּם מַחַת בֶּן עֲמָשַׂי <milestone type="line" n="8"/>וְיוֹאֵל בֶּן עֲזַרְיָהוּ מִן בְּנֵי <milestone type="line" n="9"/><seg type="x-duvidosa">הַקְּהָתִי</seg> וּמִן בְּנֵי מְרָרִי קִישׁ <milestone type="line" n="10"/>בֶּן עַבְדִּי וַעֲזַרְיָהוּ בֶּן <milestone type="line" n="11"/>יְהַלֶּלְאֵל וּמִן הַגֵּרְשֻׁנִּי <milestone type="line" n="12"/>יוֹאָח בֶּן זִמָּה וְעֵדֶן בֶּן יוֹאָח</verse>
+<verse osisID="2Chr.29.13"><milestone type="line" n="13"/>וּמִן בְּנֵי אֱלִיצָפָן שִׁמְרִי <milestone type="line" n="14"/><seg type="x-ketiv">וִיעִואֵל</seg><note type="variant" subType="x-incerta"><catchWord>ויעואל</catchWord><rdg type="x-qere-sem-nota"/></note> וּמִן בְּנֵי אָסָף <milestone type="line" n="15"/>זְכַרְיָהוּ וּמַתַּנְיָהוּ</verse>
+<verse osisID="2Chr.29.14"><milestone type="line" n="16"/>וּמִן בְּנֵי הֵימָן <seg type="x-ketiv">יְחִואֵל</seg><note type="variant" subType="x-incerta"><catchWord>יחואל</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="17"/>וְשִׁמְעִי וּמִן בְּנֵי <milestone type="line" n="18"/>יְדוּתוּן שְׁמַעְיָה וְעֻזִּיאֵל</verse>
+<verse osisID="2Chr.29.15"><milestone type="line" n="19"/><seg type="x-duvidosa">וַיַּאַסְפוּ</seg> אֶת אֲחֵיהֶם וַיִּתְקַדְּשׁוּ <milestone type="line" n="20"/>וַיָּבֹאוּ כְמִצְוַת הַמֶּלֶךְ בְּדִבְרֵי <milestone type="line" n="21"/>יְהוָה לְטַהֵר בֵּית יְהוָה</verse>
+<verse osisID="2Chr.29.16"><milestone type="line" n="22"/>וַיָּבֹאוּ הַכֹּהֲנִים לִפְנִימָה בֵית <milestone type="line" n="23"/>יְהוָה לְטַהֵר <seg type="x-duvidosa">וַיּוֹצִיאוּ</seg> <seg type="x-duvidosa">אֵת</seg> <milestone type="line" n="24"/>כָּל הַטֻּמְאָה אֲשֶׁר <seg type="x-duvidosa">מָצְאוּ</seg> <milestone type="line" n="25"/>בְּהֵיכַל יְהוָה לַחֲצַר בֵּית <milestone type="line" n="26"/>יְהוָה וַיְקַבְּלוּ הַלְוִיִּם <seg type="x-duvidosa">לְהוֹ<milestone type="line" n="27"/>צִיא</seg> לְנַחַל קִדְרוֹן חוּצָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

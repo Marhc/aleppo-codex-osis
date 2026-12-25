@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+70a50b741f,conferir,,7,[עֲ]מָשַׂ֞י,עֲ,עֲ,עֲ,,certeza
+6d3e55dcdd,leitura,consoantes,8,בֶּ[ן־],ן־,,ן־,,certeza
+3b7ce0a156,conferir,,8,[עֲ]זַרְיָהוּ֘,עֲ,עֲ,עֲ,,certeza
+f4cffafb47,leitura,vogais acentos,9,הַ[קֳּ]הָתִי֒,קֳּ,קָּ֥,קְּ,,certeza
+31bf335d93,leitura,acentos,9,הַקֳּהָתִ[י֒],י֒,י֔,י֒,,certeza
+77f7abe4bb,conferir,,10,וַ[עֲ]זַרְיָ֖הוּ,עֲ,עֲ,עֲ,,certeza
+dbd22336c5,conferir,,13,[אֱ]לִ֣יצָפָּ֔ז,אֱ,אֱ,אֱ,,certeza
+13cb9fa5bf,leitura,vogais,13,אֱלִ֣יצָ[פָּ֔]ז,פָּ֔,פָ֔,פָ֔,,certeza
+3381319c16,leitura,consoantes,13,אֱלִ֣יצָפָּ֔[ז],ז,ה,ן,,certeza
+57fff0e576,leitura,vogais,14,וִ[י]עִיאֵ֑ל,י,יֹ,י,,certeza
+6032dfe48c,variante?,consoantes,14,וִיעִ[י]אֵ֑ל,י,י,ו,,certeza
+3d2f9d51b6,leitura,consoantes,16,יְחִ[י]אֵ֣ל,י,ו,ו,,certeza
+312d8d3b27,leitura,acentos,18,שְׁ[מַ֥]עְיָ֖ה,מַ֥,מַ֖,מַֽ,,certeza
+e6f989677d,conferir,,18,שְׁמַ֥[עְ]יָ֖ה,עְ,עְ,עְ,,certeza
+007ece6ebb,leitura,consoantes,18,וְעֻ[זִּ]יאֵ֥ל,זִּ,וִּ,זִּ,,certeza
+916fbb99e8,variante?,acentos,19,וַ[יַּ]אַסְפ֤וּ,יַּ,יַּ,יַּֽ,,certeza
+a10487cf57,conferir,,19,[אֲ]חֵיהֶם֨,אֲ,אֲ,אֲ,,certeza
+d1240486ba,leitura,vogais,19,וַיִּ֥תְקַדְּשׁ֔[וּ],וּ,ו,וּ,,certeza
+236d0833f9,leitura,acentos,22,הַ֠[כֹּ]הֲנִים,כֹּ,כֹּ֥,כֹּ,,certeza
+d2e7ec4433,conferir,,22,הַ֠כֹּ[הֲ]נִים,הֲ,הֲ,הֲ,,certeza
+75db8748b0,variante?,acentos,23,וַיּוֹ[צִ֔]יאוּ,צִ֔,צִ֔,צִ֗,,certeza
+77d5389a40,leitura,vogais,23,[אֶ֤]ת,אֶ֤,אֵ֤,אֵ֤,,certeza
+d81c578154,conferir,,24,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+c1aef389be,leitura,acentos,24,[מָ֥]צְאוּ֨,מָ֥,מָ,מָֽ,,certeza
+c202567295,conferir,,25,לַ[חֲ]צַ֖ר,חֲ,חֲ,חֲ,,certeza
+8f24b35d90,leitura,vogais,26,[ל]הוֹלְהוֹצִ֥יא,ל,לְ,לְ,,certeza
+233dd35f72,leitura,acentos,26,לה[וֹ]לְהוֹצִ֥יא,וֹ,וֹ֘,וֹ,,certeza
+3bc77e10f8,variante?,consoantes,27,להוֹ[לְהוֹ]צִ֥יא,לְהוֹ,לְהוֹ,,,certeza
+49e6b053f1,variante?,acentos,27,לְ[נַ]חַל־,נַ,נַ,נַֽ,,certeza
+6bf59e3f5f,qere esperado,qere,14,וִיעִיאֵ֑ל,sem nota,sem nota,ויעיאל,,revisar
+515db1c313,qere esperado,qere,16,יְחִיאֵ֣ל,sem nota,sem nota,יחיאל,,revisar

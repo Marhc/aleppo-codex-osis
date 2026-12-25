@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p468-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.24">
+<verse osisID="2Chr.24.17"><milestone type="line" n="18"/>ואחרי מות יהוידע באו <milestone type="line" n="19"/>שרי יהודה וישתחוו <milestone type="line" n="20"/>למלך אז שמע המלך <milestone type="line" n="21"/>אליהם</verse>
+<verse osisID="2Chr.24.18">ויעזבו את בית <milestone type="line" n="22"/>יהוה אלהי <seg type="x-duvidosa">אבותיהם</seg> <milestone type="line" n="23"/>ויעבדו את האשרים ואת <milestone type="line" n="24"/>העצבים ויהי קצף על <milestone type="line" n="25"/>יהודה וירושלם באשמתם <milestone type="line" n="26"/>זאת</verse>
+<verse osisID="2Chr.24.19">וישלח בהם נבאים <milestone type="line" n="27"/>להשיבם אל יהוה ויעידו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

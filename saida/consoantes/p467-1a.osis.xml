@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p467-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.23">
+<verse osisID="2Chr.23.8"><milestone type="line" n="1"/>עם יוצאי השבת כי לא <milestone type="line" n="2"/>פטר יהוידע הכהן את <milestone type="line" n="3"/>המחלקות</verse>
+<verse osisID="2Chr.23.9">ויתן יהוידע <milestone type="line" n="4"/>הכהן לשרי המאות את <milestone type="line" n="5"/><seg type="x-duvidosa">החניתים</seg> ואת <seg type="x-duvidosa">המגנות</seg> ואת <milestone type="line" n="6"/>השלטים אשר למלך דויד <milestone type="line" n="7"/>אשר בית האלהים</verse>
+<verse osisID="2Chr.23.10">ויעמד <milestone type="line" n="8"/>את כל העם ואיש שלחו <milestone type="line" n="9"/>בידו מכתף הבית הימנית <milestone type="line" n="10"/>עד כתף הבית השמאלית <milestone type="line" n="11"/>למזבח ולבית על המלך <milestone type="line" n="12"/>סביב</verse>
+<verse osisID="2Chr.23.11">ויוציאו את בן המלך <milestone type="line" n="13"/>ויתנו עליו את הנזר ואת <milestone type="line" n="14"/>העדות וימליכו אתו <milestone type="line" n="15"/>וימשחהו יהוידע ובניו <milestone type="line" n="16"/>ויאמרו יחי המלך</verse>
+<verse osisID="2Chr.23.12"><milestone type="line" n="17"/>ותשמע עתליהו את <milestone type="line" n="18"/>קול העם הרצים <seg type="x-duvidosa">והמהללים</seg> <milestone type="line" n="19"/>את המלך ותבוא אל העם <milestone type="line" n="20"/>בית יהוה</verse>
+<verse osisID="2Chr.23.13">ותרא והנה <milestone type="line" n="21"/>המלך עומד על עמודו <milestone type="line" n="22"/>במבוא והשרים והחצצרות <milestone type="line" n="23"/>על המלך וכל עם הארץ <milestone type="line" n="24"/>שמח <seg type="x-duvidosa">ותוקע</seg> בחצצרות <milestone type="line" n="25"/>והמשוררים בכלי השיר <milestone type="line" n="26"/>ומודיעים להלל ותקרע <milestone type="line" n="27"/>עתליהו את בגדיה ותאמר <milestone type="line" n="28"/><seg type="x-duvidosa">קשר</seg> קשר</verse>
+<verse osisID="2Chr.23.14">ויוצא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+74d896debd,variante?,acentos,7,[וִ]יהוּדָ֗ה,וִ,וִ,וִֽ,,certeza
+5154804c3d,leitura,acentos,7,וְ[גַ֥]ם־,גַ֥,גַ,גַֽ,,certeza
+e4e210f964,variante?,acentos,10,[בִּ]ירוּשָׁלִָ֑ם,בִּ,בִּ,בִּֽ,,certeza
+39a176b836,conferir,,10,לַ[עֲ]שׂ֣וֹת,עֲ,עֲ,עֲ,,certeza
+c598569f43,conferir,,11,[אֱ]לֹהֵ֥י,אֱ,אֱ,אֱ,,certeza
+91c13cf163,leitura,consoantes,12,וַיִּ[וָּ֨]עַץ,וָּ֨,יָּ֨,וָּ,,certeza
+f67a6c10be,variante?,acentos,12,וַיִּוָּ֨[עַ]ץ,עַ,עַ,עַ֨,,certeza
+c891f86e99,conferir,,13,לַ[עֲ]שׂ֥וֹת,עֲ,עֲ,עֲ,,certeza
+a0309e4bfc,leitura,acentos,14,[לֹ֧]א,לֹ֧,לֹ֤,לֹ֧,,certeza
+013c0a4c43,conferir,,15,לַ[עֲ]שֹׂת֖וֹ,עֲ,עֲ,עֲ,,certeza
+4ccdac6159,variante?,acentos,16,הַ[כֹּ֥]הֲנִים֨,כֹּ֥,כֹּ֥,כֹּ,,certeza
+f4a89631d3,conferir,,16,הַכֹּ֥[הֲ]נִים֨,הֲ,הֲ,הֲ,,certeza
+6bf7116402,leitura,vogais,16,[הִ]תְקַדְּש֣וּ,הִ,הִּ,הִ,,certeza
+e4d5296cb6,leitura,vogais,16,הִתְקַדְּ[ש֣]וּ,ש֣,שׁ֣,שׁ֣,,certeza
+bda2fae3ea,leitura,vogais acentos,17,[לֹ]א־,לֹ,לֹּ֥,לֹ,,certeza
+dd3384d590,leitura,vogais,17,[נֶּ]אֶסְפ֥וּ,נֶּ,נֶ,נֶ,,certeza
+2c13c302bb,leitura,consoantes,17,נֶּאֶסְ[פ֥]וּ,פ֥,מ֥,פ֥,,certeza
+d3219feff1,variante?,acentos,18,[לִ]ירוּשָׁלִָ֥ם,לִ,לִ,לִֽ,,certeza
+68a9e946ac,variante?,acentos,20,וַ[יַּ]עֲמִ֣ידוּ,יַּ,יַּ,יַּֽ,,certeza
+d912d8a45c,conferir,,20,וַיַּ[עֲ]מִ֣ידוּ,עֲ,עֲ,עֲ,,certeza
+2d3a5e3359,conferir,,21,לְהַ[עֲ]בִ֨יר,עֲ,עֲ,עֲ,,certeza
+b16f90813e,leitura,consoantes,22,דָּ֔[ן],ן,ו,ן,,certeza
+7246809357,conferir,,23,לַ[עֲ]שׂ֥וֹת,עֲ,עֲ,עֲ,,certeza
+247b4c5fcd,conferir,,23,[אֱ]לֹהֵ֥י־,אֱ,אֱ,אֱ,,certeza
+ee41f52b60,leitura,acentos,23,אֱלֹ[הֵ֥]י־,הֵ֥,הֵ֖,הֵֽ,,certeza
+aa365717d8,leitura,consoantes,24,[בִּ]ירוּשָׁלִָ֑ם,בִּ,כִּ֕,בִּ,,certeza
+1a05ff95a4,variante?,acentos,26,[בָּ]אִגְּר֜וֹת,בָּ,בָּ,בָּֽ,,certeza
+a3d13edc04,leitura,vogais acentos,26,מִ[יַ֧]דַ֤,יַ֧,יַּ֤,יַּ֧,,certeza
+15339a1ff3,leitura,vogais acentos,26,מִיַ֧[דַ֤],דַ֤,ד,ד,,certeza
+ed166e6c3c,leitura,consoantes,26,הַמֶּ֣[ךְ],ךְ,ל,לֶךְ,,certeza
+aea9ab29f8,leitura,consoantes,27,[וִ֥]יהוּרָ֔ה,וִ֥,יִ֥,וִֽ,,certeza
+1a40831ad9,variante?,consoantes,27,וִ֥יהוּ[רָ֔]ה,רָ֔,רָ֔,דָ֔,,certeza

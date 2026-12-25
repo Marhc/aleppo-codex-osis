@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p464-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.20">
+<verse osisID="2Chr.20.25"><milestone type="line" n="1"/>חמדות וינצלו להם לאין <milestone type="line" n="2"/>משא <seg type="x-duvidosa">ויהיו</seg> ימים שלושה <milestone type="line" n="3"/><seg type="x-duvidosa">בזזים</seg> את השלל כי רב <milestone type="line" n="4"/>הוא</verse>
+<verse osisID="2Chr.20.26">וביום הרבעי נקהלו <milestone type="line" n="5"/>לעמק ברכה כי שם ברכו <milestone type="line" n="6"/>את יהוה על כן קראו את <milestone type="line" n="7"/>שם המקום ההוא עמק <milestone type="line" n="8"/>ברכה עד היום</verse>
+<verse osisID="2Chr.20.27">וישבו כל <milestone type="line" n="9"/>איש יהודה <seg type="x-duvidosa">וירושלם</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">ויהושפט</seg> בראשם לשוב <milestone type="line" n="11"/>אל ירושלם בשמחה כי <milestone type="line" n="12"/>שמחם יהוה מאויביהם</verse>
+<verse osisID="2Chr.20.28"><milestone type="line" n="13"/>ויבאו ירושלם בנבלים <milestone type="line" n="14"/>ובכנרות <seg type="x-duvidosa">ובחצצרות</seg> אל <milestone type="line" n="15"/>בית יהוה</verse>
+<verse osisID="2Chr.20.29">ויהי פחד אלהים <milestone type="line" n="16"/>על כל ממלכות הארצות <milestone type="line" n="17"/>בשמעם כי נלחם יהוה <milestone type="line" n="18"/>עם אויבי ישראל</verse>
+<verse osisID="2Chr.20.30">ותשקט <milestone type="line" n="19"/>מלכות יהושפט <seg type="x-duvidosa">וינח</seg> <seg type="x-duvidosa">לו</seg> <milestone type="line" n="20"/>אלהיו מסביב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

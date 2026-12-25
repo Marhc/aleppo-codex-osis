@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p464-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.20">
+<verse osisID="2Chr.20.32"><milestone type="line" n="1"/>הישר בעיני יהוה</verse>
+<verse osisID="2Chr.20.33">אך <milestone type="line" n="2"/>הבמות לא סרו ועוד העם <milestone type="line" n="3"/>לא הכינו לבבם לאלהי <milestone type="line" n="4"/>אבתיהם</verse>
+<verse osisID="2Chr.20.34">ויתר דברי <milestone type="line" n="5"/>יהושפט הראשנים <milestone type="line" n="6"/>והאחרנים הנם כתובים <milestone type="line" n="7"/>בדברי יהוא בן חנני אשר <milestone type="line" n="8"/>העלה על ספר מלכי <milestone type="line" n="9"/>ישראל</verse>
+<verse osisID="2Chr.20.35">ואחרי כן אתחבר <milestone type="line" n="10"/>יהושפט <seg type="x-duvidosa">מלך</seg> יהודה עם <milestone type="line" n="11"/>אחזיה <seg type="x-duvidosa">מלך</seg> ישראל הוא <milestone type="line" n="12"/>הרשיע לעשות</verse>
+<verse osisID="2Chr.20.36">ויחברהו <milestone type="line" n="13"/>עמו לעשות אניות ללכת <milestone type="line" n="14"/>תרשיש ויעשו אניות <milestone type="line" n="15"/>בעציון גבר</verse>
+<verse osisID="2Chr.20.37">ויתנבא <seg type="x-duvidosa">אליעזר</seg> <milestone type="line" n="16"/>בן דדוהו ממרשה על <milestone type="line" n="17"/>יהושפט לאמר כהתחברך <milestone type="line" n="18"/>עם אחזיהו פרץ יהוה את <milestone type="line" n="19"/>מעשיך וישברו אניות <milestone type="line" n="20"/>ולא עצרו ללכת אל <milestone type="line" n="21"/>תרשיש</verse>
+</chapter>
+<chapter osisID="2Chr.21">
+<verse osisID="2Chr.21.1">וישכב יהושפט <milestone type="line" n="22"/>עם אבתיו ויקבר עם <milestone type="line" n="23"/>אבתיו בעיר דויד וימלך <milestone type="line" n="24"/>יהורם בנו תחתיו</verse>
+<verse osisID="2Chr.21.2"><seg type="x-duvidosa">ולו</seg> אחים <milestone type="line" n="25"/>בני יהושפט עזריה ויחיאל <milestone type="line" n="26"/>וזכריהו ועזריהו ומיכאל <milestone type="line" n="27"/>ושפטיהו כל אלה <seg type="x-duvidosa">בני</seg> <milestone type="line" n="28"/><seg type="x-duvidosa">יהושפט</seg> <seg type="x-duvidosa">מלך</seg> ישראל</verse>
+<verse osisID="2Chr.21.3">ויתן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

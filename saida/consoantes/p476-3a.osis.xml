@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p476-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.30">
+<verse osisID="2Chr.30.25"><milestone type="line" n="1"/>מישראל והגרים הבאים <milestone type="line" n="2"/>מארץ ישראל והיושבים <milestone type="line" n="3"/>ביהודה</verse>
+<verse osisID="2Chr.30.26">ותהי שמחה <milestone type="line" n="4"/>גדולה בירושלם כי מימי <milestone type="line" n="5"/>שלמה בן דויד מלך <milestone type="line" n="6"/>ישראל לא כזאת <milestone type="line" n="7"/>בירושלם</verse>
+<verse osisID="2Chr.30.27">ויקמו <milestone type="line" n="8"/>הכהנים הלוים ויברכו <milestone type="line" n="9"/>את העם וישמע בקולם <milestone type="line" n="10"/>ותבוא תפלתם למעון <milestone type="line" n="11"/>קדשו לשמים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

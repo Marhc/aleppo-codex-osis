@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p480-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.33">
+<verse osisID="2Chr.33.22"><milestone type="line" n="2"/>עָשָׂ֖ה מְנַשֶּׁ֣ה אָבִ֑יו <seg type="x-duvidosa">וּלְכָל־</seg><milestone type="line" n="3"/>הַפְּסִילִ֗ים אֲשֶׁ֤ר עָשָׂה֙ <milestone type="line" n="4"/>מְנַשֶּׁ֣ה אָבִ֔יו זִבַּ֥ח אָמ֖וֹן <milestone type="line" n="5"/>וַיַּעַבְדֵֽם</verse>
+<verse osisID="2Chr.33.23">וְלֹ֤א נִכְנַע֙ מִלִּפְנֵ֣י <milestone type="line" n="6"/>יְהוָ֔ה כְּהִכָּנַ֖ע מְנַשֶּׁ֣ה אָבִ֑יו <milestone type="line" n="7"/>כִּ֛י ה֥וּא אָמ֖וֹן הִרְבָּ֥ה אַשְׁמָֽה</verse>
+<verse osisID="2Chr.33.24"><milestone type="line" n="8"/><seg type="x-duvidosa">וַיִּקְשְׁר֤וּ</seg> עָלָיו֙ עֲבָדָ֔יו וַיְמִיתֻ֖הוּ <milestone type="line" n="9"/>בְּבֵיתֽוֹ</verse>
+<verse osisID="2Chr.33.25">וַיַּכּוּ֙ עַם־הָאָ֔רֶץ אֵ֥ת <milestone type="line" n="10"/>כָּל־הַקֹּשְׁרִ֖ים עַל־הַמֶּ֣לֶךְ <milestone type="line" n="11"/>אָמ֑וֹן וַיַּמְלִ֧יכוּ עַם־הָאָ֛רֶץ <milestone type="line" n="12"/>אֶת־יֹאשִׁיָּ֥הוּ בְנ֖וֹ <seg type="x-duvidosa">תַּחְתָּֽיו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

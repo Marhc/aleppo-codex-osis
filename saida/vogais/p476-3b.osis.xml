@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p476-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.31">
+<verse osisID="2Chr.31.1"><milestone type="line" n="12"/>וּכְכַלּוֹת כָּל זֹאת יָצְאוּ <seg type="x-duvidosa">כָל</seg> <milestone type="line" n="13"/>יִשְׂרָאֵל הַנִּמְצְאִים לְעָרֵי <milestone type="line" n="14"/>יְהוּדָה וַיְשַׁבְּרוּ הַמַּצֵּבוֹת <milestone type="line" n="15"/>וַיְגַדְּעוּ הָאֲשֵׁרִים וַיְנַתְּצוּ <milestone type="line" n="16"/>אֶת הַבָּמוֹת וְאֶת <seg type="x-duvidosa">הַמִּזְבְּחֹת</seg> <milestone type="line" n="17"/>מִכָּל יְהוּדָה וּבִנְיָמִן וּבְאֶפְרַיִם <milestone type="line" n="18"/>וּמְנַשֶּׁה עַד לְכַלֵּה וַיָּשׁוּבוּ <milestone type="line" n="19"/>כָּל בְּנֵי יִשְׂרָאֵל אִישׁ <milestone type="line" n="20"/>לַאֲחֻזָּתוֹ לְעָרֵיהֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

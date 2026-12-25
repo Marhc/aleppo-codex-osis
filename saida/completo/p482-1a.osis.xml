@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p482-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.34">
+<verse osisID="2Chr.34.22"><milestone type="line" n="1"/>חֻלְדָּ֨ה הַנְּבִיאָ֜ה אֵ֣שֶׁת׀ שַׁלֻּ֣ם בֶּן־<milestone type="line" n="2"/><seg type="x-ketiv"><seg type="x-duvidosa">תָּוקְהַ֗ת</seg></seg><note type="variant" subType="x-incerta"><catchWord>תוקהת</catchWord><rdg type="x-qere-sem-nota"/></note> בֶּן־חַסְרָה֙ שׁוֹמֵ֣ר הַבְּגָדִ֔ים <milestone type="line" n="3"/>וְהִ֛יא יוֹשֶׁ֥בֶת בִּירוּשָׁלִַ֖ם בַּמִּשְׁנֶ֑ה <milestone type="line" n="4"/>וַיְדַבְּר֥וּ אֵלֶ֖יהָ כָּזֹֽאת</verse>
+<verse osisID="2Chr.34.23">וַתֹּ֣אמֶר <milestone type="line" n="5"/>לָהֶ֔ם <seg type="x-duvidosa">כֹּה־</seg>אָמַ֥ר יְהוָ֖ה אֱלֹהֵ֣י <milestone type="line" n="6"/>יִשְׂרָאֵ֑ל אִמְר֣וּ לָאִ֔ישׁ אֲשֶׁר־<milestone type="line" n="7"/>שָׁלַ֥ח אֶתְכֶ֖ם אֵלָֽי</verse>
+<verse osisID="2Chr.34.24"><milestone type="line" n="8"/>כֹּ֚ה אָמַ֣ר יְהוָ֔ה הִנְנִ֨י <milestone type="line" n="9"/>מֵבִ֥יא רָעָ֛ה עַל־הַמָּק֥וֹם הַזֶּ֖ה <milestone type="line" n="10"/>וְעַל־<seg type="x-duvidosa">יוֹשְׁבָ֑יו</seg> אֵ֤ת כָּל־הָאָלוֹת֙ <milestone type="line" n="11"/>הַכְּתוּב֣וֹת עַל־הַסֵּ֔פֶר אֲשֶׁ֣ר <milestone type="line" n="12"/>קָֽרְא֔וּ לִפְנֵ֖י מֶ֥לֶךְ יְהוּדָֽה</verse>
+<verse osisID="2Chr.34.25"><milestone type="line" n="13"/>תַּ֣חַת׀ אֲשֶׁ֣ר עֲזָב֗וּנִי <seg type="x-ketiv">וַֽיְקַטְּירוּ֙</seg><note type="variant" subType="x-incerta"><catchWord>ויקטירו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="14"/>לֵאלֹהִ֣ים אֲחֵרִ֔ים לְמַ֨עַן֙ <milestone type="line" n="15"/>הַכְעִיסֵ֔נִי בְּכֹ֖ל מַעֲשֵׂ֣י יְדֵיהֶ֑ם <milestone type="line" n="16"/>וְתִתַּ֧ךְ חֲמָתִ֛י בַּמָּק֥וֹם הַזֶּ֖ה <milestone type="line" n="17"/>וְלֹ֥א <seg type="x-duvidosa">תִכְבְה</seg></verse>
+<verse osisID="2Chr.34.26">וְאֶל־מֶ֣לֶךְ יְהוּדָ֗ה <milestone type="line" n="18"/><seg type="x-duvidosa">הַשֹּׁלֵ֤חַ</seg> אֶתְכֶם֙ לִדְר֣וֹשׁ <seg type="x-duvidosa">בַּיהוָ֔ה</seg> <milestone type="line" n="19"/>כֹּ֥ה תֹאמְר֖וּ אֵלָ֑יו <milestone type="line" n="20"/>כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י <milestone type="line" n="21"/>יִשְׂרָאֵ֔ל הַדְּבָרִ֖ים אֲשֶׁ֥ר <milestone type="line" n="22"/>שָׁמָֽעְתָּ</verse>
+<verse osisID="2Chr.34.27">יַ֠עַן רַךְ־לְבָ֨בְךָ֜ וַתִּכָּנַ֣ע׀ <milestone type="line" n="23"/>מִלִּפְנֵ֣י אֱלֹהִ֗ים בְּשָׁמְעֲךָ֤ אֶת־<milestone type="line" n="24"/>דְּבָרָיו֙ עַל־הַמָּק֤וֹם הַזֶּה֙ וְעַל־<milestone type="line" n="25"/>יֹ֣שְׁבָ֔יו וַתִּכָּנַ֣ע לְפָנַ֔י וַתִּקְרַ֥ע <milestone type="line" n="26"/>אֶת־בְּגָדֶ֖יךָ וַתֵּ֣בְךְּ לְפָנָ֑י וְגַם־<milestone type="line" n="27"/>אֲנִ֥י שָׁמַ֖עְתִּי נְאֻם־יְהוָֽה</verse>
+<verse osisID="2Chr.34.28">הִנְנִ֨י <milestone type="line" n="28"/><seg type="x-duvidosa">אֹסִפְךָ֜</seg> אֶל־אֲבֹתֶ֗יךָ וְנֶאֱסַפְתָּ֣</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

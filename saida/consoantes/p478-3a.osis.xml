@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p478-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.32">
+<verse osisID="2Chr.32.14"><milestone type="line" n="1"/>עמו מידי כי יוכל אלהיכם <milestone type="line" n="2"/>להציל אתכם מידי</verse>
+<verse osisID="2Chr.32.15">ועתה <milestone type="line" n="3"/>אל <seg type="x-duvidosa">ישיא</seg> אתכם חזקיהו <milestone type="line" n="4"/>ואל יסית אתכם כזאת <milestone type="line" n="5"/>ואל תאמינו <seg type="x-duvidosa">לו</seg> <seg type="x-duvidosa">כי</seg> לא <milestone type="line" n="6"/>יוכל כל <seg type="x-duvidosa">אלוה</seg> כל גוי <milestone type="line" n="7"/>וממלכה להציל עמו <milestone type="line" n="8"/>מידי ומיד אבותי אף כי <milestone type="line" n="9"/><seg type="x-duvidosa">אלהיכם</seg> לא יצילו אתכם <milestone type="line" n="10"/>מידי</verse>
+<verse osisID="2Chr.32.16">ועוד דברו עבדיו <milestone type="line" n="11"/>על יהוה <seg type="x-duvidosa">האלהים</seg> ועל <milestone type="line" n="12"/>יחזקיהו עבדו</verse>
+<verse osisID="2Chr.32.17">וספרים <milestone type="line" n="13"/>כתב לחרף ליהוה אלהי <milestone type="line" n="14"/>ישראל ולאמר עליו לאמר <milestone type="line" n="15"/><seg type="x-duvidosa">כאלהי</seg> <seg type="x-duvidosa">גויי</seg> <seg type="x-duvidosa">הארצות</seg> אשר <milestone type="line" n="16"/><seg type="x-duvidosa">לא</seg> הצילו עמם מידי כן <milestone type="line" n="17"/>לא יציל אלהי יחזקיהו <milestone type="line" n="18"/>עמו מידי</verse>
+<verse osisID="2Chr.32.18">ויקראו בקול <milestone type="line" n="19"/>גדול יהודית על עם <milestone type="line" n="20"/><seg type="x-duvidosa">ירושלם</seg> אשר על החומה <milestone type="line" n="21"/><seg type="x-duvidosa">ליראם</seg> <seg type="x-duvidosa">ולבהלם</seg> למען <milestone type="line" n="22"/>ילכדו את העיר</verse>
+<verse osisID="2Chr.32.19">וידברו אל <milestone type="line" n="23"/>אלהי ירושלם כעל אלהי <milestone type="line" n="24"/>עמי הארץ מעשה ידי <milestone type="line" n="25"/>האדם</verse>
+<verse osisID="2Chr.32.20">ויתפלל <milestone type="line" n="26"/>יחזקיהו המלך <seg type="x-duvidosa">וישעיהו</seg> <milestone type="line" n="27"/>בן אמוץ הנביא על זאת <milestone type="line" n="28"/>ויזעקו השמים</verse>
+<verse osisID="2Chr.32.21">וישלח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

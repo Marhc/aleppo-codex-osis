@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p472-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.28">
+<verse osisID="2Chr.28.1"><milestone type="line" n="19"/>בֶּן־עֶשְׂרִ֤ים שָׁנָה֙ אָחָ֣ז <milestone type="line" n="20"/>בְּמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה <milestone type="line" n="21"/>מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְלֹא־עָשָׂ֧ה <milestone type="line" n="22"/>הַיָּשָׁ֛ר בְּעֵינֵ֥י יְהוָ֖ה כְּדָוִ֥יד <milestone type="line" n="23"/>אָבִֽיו</verse>
+<verse osisID="2Chr.28.2">וַיֵּ֕לֶךְ בְּדַרְכֵ֖י מַלְכֵ֣י <milestone type="line" n="24"/>יִשְׂרָאֵ֑ל וְגַ֧ם מַסֵּכ֛וֹת עָשָׂ֖ה <milestone type="line" n="25"/>לַבְּעָלִֽים</verse>
+<verse osisID="2Chr.28.3">וְה֥וּא הִקְטִ֖יר <milestone type="line" n="26"/>בְּגֵ֣יא בֶן־הִנֹּ֑ם וַיַּבְעֵ֤ר אֶת־<milestone type="line" n="27"/>בָּנָיו֙ בָּאֵ֔שׁ כְּתֹֽעֲבוֹת֙ הַגּוֹיִ֔ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

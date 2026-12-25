@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9eb3131e01,leitura,consoantes,1,[וְ]הַפְּסִלִ֤ים,וְ,יְ,וְ,,certeza
+29255aebbf,conferir,,3,כֹּ֥[הֲ]נִ֔ים,הֲ,הֲ,הֲ,,certeza
+2fca8154fc,leitura,vogais,4,מִזְבְּחוֹתָ֑[יִ]ם,יִ,י,י,,certeza
+88bc984b0d,variante?,consoantes,8,בְּ[חַ]רְ,חַ,חַ,ה,,certeza
+beda434275,leitura,vogais,9,וְאֶ[תּ־],תּ־,ת־,ת־,,certeza
+c07b798992,conferir,,9,הָ[אֲ]שֵׁרִ֤ים,אֲ,אֲ,אֲ,,certeza
+d979089a68,variante?,acentos,11,[הַ]חַמָּנִ֥ים,הַ,הַ,הַֽ,,certeza
+b40959bccc,variante?,acentos,12,לִירוּשָׁ[לִָ֖]ם,לִָ֖,לִָ֖,לִָֽ,,certeza
+674bf506c5,qere esperado,qere,4,מִזְבְּחוֹתָ֑יִם,sem nota,sem nota,מזבחותם,,revisar
+bf5065ba34,qere esperado,qere,8,בְּחַרְ בֹתֵיהֶ֖ם,sem nota,sem nota,בחרבתיהם,,revisar

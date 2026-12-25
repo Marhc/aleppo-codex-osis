@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p466-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.23">
+<verse osisID="2Chr.23.1"><milestone type="line" n="21"/>וּבַשָּׁנָ֨ה הַשְּׁבִעִ֜ית הִתְחַזַּ֣ק <milestone type="line" n="22"/>יְהוֹיָדָ֗ע וַיִּקַּ֣ח אֶת־שָׂרֵ֣י <milestone type="line" n="23"/>הַמֵּא֡וֹ <seg type="x-duvidosa">ת</seg> <seg type="x-duvidosa">לַעֲזַרְיְהוּבֶן־יְרֹ</seg> <seg type="x-duvidosa">חָ֡ם</seg> <milestone type="line" n="24"/>וּלְיִשְׁמָעֵ֣אל בֶּן־<seg type="x-duvidosa">יְ֠הוֹחָנָן</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">וְלַעֲזַרְיָ֨הוּ</seg> בֶן־עוֹבֵ֜ד וְאֶת־<milestone type="line" n="26"/>מַעֲשֵׂיָ֧הוּ בֶן־עֲדָיָ֛הוּ וְאֶת־<milestone type="line" n="27"/>אֱלִישָׁפָ֥ט בֶּן־זִכְרִ֖י עִמּ֥וֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

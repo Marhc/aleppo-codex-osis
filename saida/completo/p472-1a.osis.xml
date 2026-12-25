@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p472-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.27">
+<verse osisID="2Chr.27.5"><milestone type="line" n="1"/>עַמּוֹן֮ וַיֶּחֱזַ֣ק עֲלֵיהֶם֒ וַיִּתְּנוּ־<milestone type="line" n="2"/>ל֨וֹ בְנֵי־עַמּ֜וֹן בַּשָּׁנָ֣ה הַהִ֗יא <milestone type="line" n="3"/>מֵאָה֙ כִּכַּר־כֶּ֔סֶף וַעֲשֶׂ֨רֶת <milestone type="line" n="4"/>אֲלָפִ֤ים כֹּרִים֙ חִטִּ֔ים וּשְׂעוֹרִ֖ים <milestone type="line" n="5"/>עֲשֶׂ֣רֶת אֲלָפִ֑ים זֹ֗את הֵשִׁ֤יבוּ <milestone type="line" n="6"/>לוֹ֙ בְּנֵ֣י עַמּ֔וֹן וּבַשָּׁנָ֥ה הַשֵּׁנִ֖ית <milestone type="line" n="7"/>וְהַשְּׁלִשִֽׁית</verse>
+<verse osisID="2Chr.27.6">וַיִּתְחַזֵּ֖ק יוֹתָ֑ם <milestone type="line" n="8"/>כִּ֚י הֵכִ֣ין דְּרָכָ֔יו לִפְנֵ֖י יְהוָ֥ה <milestone type="line" n="9"/>אֱלֹהָֽיו</verse>
+<verse osisID="2Chr.27.7"><seg type="x-duvidosa">וְיֶתֶר֙</seg> דִּבְרֵ֣י יוֹתָ֔ם <milestone type="line" n="10"/>וְכָל־מִלְחֲמֹתָ֖יו וּדְרָכָ֑יו <milestone type="line" n="11"/>הִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֥פֶר מַלְכֵֽי־<milestone type="line" n="12"/>יִשְׂרָאֵ֖ל וִיהוּדָֽה</verse>
+<verse osisID="2Chr.27.8">בֶּן־<milestone type="line" n="13"/>עֶשְׂרִ֧ים וְחָמֵ֛שׁ שָׁנָ֖ה הָיָ֣ה <milestone type="line" n="14"/>בְמָלְכ֑וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה <milestone type="line" n="15"/>מָלַ֖ךְ בִּירוּשָׁלִָֽם</verse>
+<verse osisID="2Chr.27.9">וַיִּשְׁכַּ֤ב <milestone type="line" n="16"/>יוֹתָם֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ <milestone type="line" n="17"/>אֹת֖וֹ בְּעִ֣יר דָּוִ֑יד וַיִּמְלֹ֛ךְ <milestone type="line" n="18"/>אָחָ֥ז בְּנ֖וֹ תַּחְתָּֽיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
