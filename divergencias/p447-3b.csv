@@ -1,0 +1,26 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+5dd2b24304,conferir,,9,הַכֹּ[הֲ]נִ֖ים,הֲ,הֲ,הֲ,,certeza
+1cf2c35259,conferir,,10,הַכֹּ[הֲ]נִ֤ים,הֲ,הֲ,הֲ,,certeza
+64ac47f802,conferir,,12,לְמַ[חְ]לְק֥וֹת,חְ,חְ,חְ,,certeza
+bd2bfe1502,leitura,acentos,13,לְכֻ[לָּ֜]ם,לָּ֜,לָּ֔,לָּ֡,,certeza
+5d087f4889,leitura,consoantes,13,לְאָ[סָ֡]ף,סָ֡,קָ֡,סָ֡,,certeza
+ad541c5d60,variante?,acentos,14,[לִ֠]ידֻתוּן,לִ֠,לִ֠,לִֽ֠,,certeza
+e23fe05113,conferir,,15,וְלַ[אֲ]חֵיהֶ֜ם,אֲ,אֲ,אֲ,,certeza
+b99b3a74f2,conferir,,18,כֹּ֥[הֲ]נִים֨,הֲ,הֲ,הֲ,,certeza
+decb8fac92,conferir,,19,מַ[חְ]צְרִ֖רִים,חְ,חְ,חְ,,certeza
+0e45a9deac,leitura,consoantes,19,מַחְצְ[רִ֖]רִים,רִ֖,דִ֖,רִ֖,,certeza
+0e27f35319,leitura,vogais,19,מַחְצְרִ֖[רִ]ים,רִ,ר,ר,,certeza
+078a28e2b8,conferir,,19,בַּ[חֲ]צֹצְר֥וֹת,חֲ,חֲ,חֲ,,certeza
+7be5cf7052,variante?,acentos,19,בַּחֲ[צֹ]צְר֥וֹת,צֹ,צֹ,צֹֽ,,certeza
+b0f7acade0,variante?,vogais,20,לַמְחַצְּ[צֲ]רִ֨ים,צֲ,צֲ,צ,,certeza
+a78ba59365,variante?,acentos,21,וְלַמְ[שֹׁ]רֲרִ֜ים,שֹׁ,שֹׁ,שֹֽׁ,,certeza
+0224f06ec2,leitura,acentos,23,לַיהוָ[ה֒],ה֒,ה֘,ה֒,,certeza
+f44848ec5d,conferir,,24,בַּ[חֲ]צֹצְר֨וֹת,חֲ,חֲ,חֲ,,certeza
+76570585c1,leitura,vogais acentos,24,וּבִמְצִ[לְ]תַּ֜יִם,לְ,לְַּ֜,לְ,,certeza
+db46f35896,leitura,consoantes,24,וּבִמְצִלְ[תַּ֜]יִם,תַּ֜,,תַּ֜,,certeza
+2f93bee019,leitura,consoantes,24,וּבִמְצִלְתַּ֜יִ[ם],ם,ה,ם,,certeza
+0bbf74501d,variante?,acentos,25,[לַ֥]יהוָה֨,לַ֥,לַ֥,לַ,,certeza
+9a4a32333e,leitura,consoantes,26,חַסְ[דּ֑]וֹ,דּ֑,זּ֑,דּ֑,,certeza
+53c67ee586,leitura,consoantes,27,וְ[ח]הַבַּ֛יִת,ח,,,,certeza
+ff7eadcc31,qere esperado,qere,19,מַחְצְרִ֖רִים,sem nota,sem nota,מחצרים,,revisar
+3720b77727,qere esperado,qere,20,לַמְחַצְּצֲרִ֨ים,sem nota,sem nota,למחצרים,,revisar

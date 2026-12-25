@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p442-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.29">
+<verse osisID="1Chr.29.10"><milestone type="line" n="15"/>וַיְבָרֶךְ דָּוִיד אֶת יְהוָה לְעֵינֵי <milestone type="line" n="16"/>כָּל הַקָּהָל וַיֹּאמֶר דָּוִיד <milestone type="line" n="17"/>בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵי <milestone type="line" n="18"/>יִשְׂרָאֵל אָבִינוּ מֵעוֹלָם וְעַד <milestone type="line" n="19"/><seg type="x-duvidosa">עוֹלָם</seg></verse>
+<verse osisID="1Chr.29.11">לְךָ יְהוָה הַגְּדֻלָּה <milestone type="line" n="20"/>וְהַגְּבוּרָה וְהַתִּפְאֶרֶת וְהַנֵּצַח <milestone type="line" n="21"/>וְהַהוֹד כִּי כֹל בַּשָּׁמַיִם <milestone type="line" n="22"/>וּבָאָרֶץ לְךָ יְהוָה הַמַּמְלָכָה <milestone type="line" n="23"/>וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ</verse>
+<verse osisID="1Chr.29.12"><milestone type="line" n="24"/>וְהָעֹשֶׁר וְהַכָּבוֹד מִלְּפָנֶיךָ <milestone type="line" n="25"/>וְאַתָּה מוֹשֵׁל בַּכֹּל וּבְיָדְךָ <milestone type="line" n="26"/>כֹּחַ וּגְבוּרָה וּבְיָדְךָ לְגַדֵּל <milestone type="line" n="27"/>וּלְחַזֵּק לַכֹּל</verse>
+<verse osisID="1Chr.29.13">וְעַתָּה אֱלֹהֵינוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

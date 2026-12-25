@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p450-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.7">
+<verse osisID="2Chr.7.6"><milestone type="line" n="1"/>לְעוֹלָ֣ם חַסְדּ֔וֹ בְּהַלֵּ֥ל דָּוִ֖יד <milestone type="line" n="2"/>בְּיָדָ֑ם <seg type="x-duvidosa">וְהַכֹּהֲנִים֙</seg> <seg type="x-ketiv"><seg type="x-duvidosa">מַחְצצְרִ֣ים</seg></seg><note type="variant" subType="x-incerta"><catchWord>מחצצרים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="3"/>נֶגְדָּ֔ם וְכָל־יִשְׂרָאֵ֖ל עֹמְדִֽים</verse>
+<verse osisID="2Chr.7.7"><milestone type="line" n="4"/>וַיְקַדֵּ֣שׁ שְׁלֹמֹ֗ה <milestone type="line" n="5"/>אֶת־תּ֤וֹךְ הֶחָצֵר֙ אֲשֶׁר֙ <milestone type="line" n="6"/>לִפְנֵ֣י בֵית־יְהוָ֔ה כִּי־עָ֤שָׂה <milestone type="line" n="7"/>שָׁם֙ <seg type="x-duvidosa">הָעֹל֔וֹת</seg> וְאֵ֖ת חֶלְבֵ֣י <milestone type="line" n="8"/>הַשְּׁלָמִ֑ים כִּֽי־מִזְבַּ֤ח הַנְּחֹ֨שֶׁת֙ <milestone type="line" n="9"/>אֲשֶׁ֣ר עָשָׂ֣ה שְׁלֹמֹ֔ה לֹ֣א <milestone type="line" n="10"/>יָכ֗וֹל לְהָכִ֛יל אֶת־הָעֹלָ֥ה <milestone type="line" n="11"/>וְאֶת־הַמִּנְחָ֖ה וְאֶת־הַחֲלָבִֽים</verse>
+<verse osisID="2Chr.7.8"><milestone type="line" n="12"/>וַיַּ֣עַשׂ שְׁלֹמֹ֣ה אֶת־הֶ֠חָג <milestone type="line" n="13"/>בָּעֵ֨ת הַהִ֜יא שִׁבְעַ֤ת יָמִים֙ <milestone type="line" n="14"/>וְכָל־יִשְׂרָאֵ֣ל עִמּ֔וֹ קָהָ֖ל <milestone type="line" n="15"/>גָּד֣וֹל מְאֹ֑ד מִלְּב֥וֹא חֲמָ֖ת <milestone type="line" n="16"/>עַד־נַ֥חַל מִצְרָֽיִם</verse>
+<verse osisID="2Chr.7.9">וַֽיַּעֲשׂ֛וּ <milestone type="line" n="17"/><seg type="x-duvidosa">בַּיּ֥וֹם</seg> הַשְּׁמִינִ֖י עֲצָ֑רֶת כִּ֣י׀ <milestone type="line" n="18"/>חֲנֻכַּ֣ת הַמִּזְבֵּ֗חַ עָשׂוּ֙ שִׁבְעַ֣ת <milestone type="line" n="19"/>יָמִ֔ים וְהֶחָ֖ג שִׁבְעַ֥ת יָמִֽים</verse>
+<verse osisID="2Chr.7.10"><milestone type="line" n="20"/>וּבְי֨וֹם עֶשְׂרִ֤ים וּשְׁלֹשָׁה֙ <milestone type="line" n="21"/>לַחֹ֣דֶשׁ הַשְּׁבִיעִ֔י שִׁלַּ֥ח <milestone type="line" n="22"/>אֶת־הָעָ֖ם לְאָהֳלֵיהֶ֑ם <milestone type="line" n="23"/>שְׂמֵחִים֙ וְט֣וֹבֵי לֵ֔ב עַל־<milestone type="line" n="24"/>הַטּוֹבָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה יְהוָה֙ <milestone type="line" n="25"/>לְדָוִ֣יד וְלִשְׁלֹמֹ֔ה וּלְיִשְׂרָאֵ֖ל <milestone type="line" n="26"/>עַמּֽוֹ</verse>
+<verse osisID="2Chr.7.11">וַיְכַ֧ל שְׁלֹמֹ֛ה אֶת־<milestone type="line" n="27"/>בֵּ֥ית יְהוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ <milestone type="line" n="28"/>וְאֵ֨ת כָּל־הַבָּ֜א עַל־לֵ֣ב שְׁלֹמֹ֗ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

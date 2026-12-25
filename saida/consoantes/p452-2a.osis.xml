@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p452-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.8">
+<verse osisID="2Chr.8.16"><milestone type="line" n="1"/>כל מלאכת שלמה עד <milestone type="line" n="2"/>היום מוסד בית יהוה ועד <milestone type="line" n="3"/>כלתו שלם בית יהוה</verse>
+<verse osisID="2Chr.8.17"><milestone type="line" n="4"/>אז הלך שלמה לעציון <milestone type="line" n="5"/>גבר ואל אילות על שפת <milestone type="line" n="6"/>הים בארץ אדום</verse>
+<verse osisID="2Chr.8.18"><seg type="x-duvidosa">וישלח</seg> <milestone type="line" n="7"/>לו חורם ביד עבדיו <seg type="x-ketiv">אוניות</seg><note type="variant" subType="x-incerta"><catchWord>אוניות</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/>ועבדים יודעי ים ויבאו <milestone type="line" n="9"/>עם עבדי שלמה אופירה <milestone type="line" n="10"/>ויקחו משם ארבע מאות <milestone type="line" n="11"/>וחמשים ככר זהב ויביאו <milestone type="line" n="12"/>אל המלך שלמה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p463-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.20">
+<verse osisID="2Chr.20.6"><milestone type="line" n="1"/>אֱלֹהֵי אֲבֹתֵינוּ הֲלֹא אַתָּה <milestone type="line" n="2"/>הוּא אֱלֹהִים בַּשָּׁמַיִם וְאַתָּה <milestone type="line" n="3"/>מוֹשֵׁל בְּכֹל מַמְלְכוֹת הַגּוֹיִם <milestone type="line" n="4"/><seg type="x-duvidosa">וּבְיָדְךָ</seg> כֹּחַ וּגְבוּרָה וְאֵין <milestone type="line" n="5"/>עִמְּךָ לְהִתְיַצֵּב</verse>
+<verse osisID="2Chr.20.7">הֲלֹא אַתָּה <milestone type="line" n="6"/>אֱלֹהֵינוּ הוֹרַשְׁתָּ אֶת <seg type="x-duvidosa">יֹשְׁבֵי</seg> <milestone type="line" n="7"/>הָאָרֶץ הַזֹּאת מִלִּפְנֵי <seg type="x-duvidosa">עַמְּךָ</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">יִשְׂרָאֵל</seg> וַתִּתְּנָהּ לְזֶרַע <milestone type="line" n="9"/><seg type="x-duvidosa">אַבְרָהָם</seg> <seg type="x-duvidosa">אֹהַבְךָ</seg> לְעוֹלָם</verse>
+<verse osisID="2Chr.20.8"><milestone type="line" n="10"/>וַיֵּשְׁבוּ בָהּ וַיִּבְנוּ <seg type="x-duvidosa">לְךָ</seg> בָּהּ <milestone type="line" n="11"/>מִקְדָּשׁ <seg type="x-duvidosa">לְשִׁמְךָ</seg> לֵאמֹר</verse>
+<verse osisID="2Chr.20.9"><milestone type="line" n="12"/>אִם תָּבוֹא עָלֵינוּ רָעָה חֶרֶב <milestone type="line" n="13"/>שְׁפוֹט וְדֶבֶר וְרָעָב <seg type="x-duvidosa">נַעַמְדָה</seg> <milestone type="line" n="14"/>לִפְנֵי הַבַּיִת הַזֶּה וּלְפָנֶיךָ כִּי <milestone type="line" n="15"/>שִׁמְךָ בַּבַּיִת הַזֶּה וְנִזְעַק <milestone type="line" n="16"/>אֵלֶיךָ מִצָּרָתֵנוּ וְתִשְׁמַע <milestone type="line" n="17"/>וְתוֹשִׁיעַ</verse>
+<verse osisID="2Chr.20.10">וְעַתָּה הִנֵּה בְנֵי <milestone type="line" n="18"/>עַמּוֹן וּמוֹאָב וְהַר שֵׂעִיר <milestone type="line" n="19"/>אֲשֶׁר לֹא נָתַתָּה לְיִשְׂרָאֵל <milestone type="line" n="20"/>לָבוֹא בָהֶם בְּבֹאָם מֵאֶרֶץ <milestone type="line" n="21"/>מִצְרָיִם כִּי סָרוּ מֵעֲלֵיהֶם <milestone type="line" n="22"/>וְלֹא הִשְׁמִידוּם</verse>
+<verse osisID="2Chr.20.11">וְהִנֵּה הֵם <milestone type="line" n="23"/>גֹּמְלִים עָלֵינוּ לָבוֹא <milestone type="line" n="24"/>לְגָרְשֵׁנוּ מִיְּרֻשָּׁתְךָ אֲשֶׁר <milestone type="line" n="25"/><seg type="x-duvidosa">הוֹרַשְׁתָּנוּ</seg></verse>
+<verse osisID="2Chr.20.12">אֱלֹהֵינוּ הֲלֹא <milestone type="line" n="26"/>תִשְׁפָּט בָּם כִּי אֵין בָּנוּ כֹּחַ <milestone type="line" n="27"/>לִפְנֵי הֶהָמוֹן הָרָב הַזֶּה הַבָּא <milestone type="line" n="28"/>עָלֵינוּ וַאֲנַחְנוּ לֹא נֵדַע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

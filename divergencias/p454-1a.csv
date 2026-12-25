@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+da0c86655e,conferir,,1,יֶ[עְ]דּ֣וֹ,עְ,עְ,עְ,,certeza
+ab1e37e7a4,leitura,vogais,1,יֶעְ[דּ֣]וֹ,דּ֣,דֹּ֣,דּ֣,,certeza
+0a853d754b,leitura,consoantes,1,יֶעְדּ֣[וֹ],וֹ,י,י,,certeza
+7aedcda0a1,leitura,consoantes,1,נְבָ֥[ט],ט,יִן,ט,,certeza
+979482fec1,variante?,acentos,2,[בִ]ירוּשָׁלִַ֛ם,בִ,בִ,בִֽ,,certeza
+ab749b368f,conferir,,4,[אֲ]בֹתָ֔יו,אֲ,אֲ,אֲ,,certeza
+bf20d167e0,leitura,consoantes,4,אֲבֹתָ֔י[ו],ו,ן,ו,,certeza
+ef37b628a1,variante?,consoantes,5,אָ[כִ֑]יו,כִ֑,כִ֑,בִ֑,,certeza
+c038f9d3e9,conferir,,6,תַּ[חְ]תָּ֥יו,חְ,חְ,חְ,,certeza
+781ec3e388,qere esperado,qere,1,יֶעְדּ֣וֹ,sem nota,sem nota,יעדו,,revisar

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p449-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.6">
+<verse osisID="2Chr.6.26"><milestone type="line" n="3"/>בְּהֵעָצֵר הַשָּׁמַיִם <seg type="x-duvidosa">וְלֹא</seg> <milestone type="line" n="4"/>יִהְיֶה מָטָר כִּי יֶחֶטְאוּ לָךְ <milestone type="line" n="5"/>וְהִתְפַּלְלוּ אֶל הַמָּקוֹם <milestone type="line" n="6"/>הַזֶּה וְהוֹדוּ אֶת שְׁמֶךָ <milestone type="line" n="7"/>מֵחַטָּאתָם יְשׁוּבוּן כִּי <milestone type="line" n="8"/>תַעֲנֵם</verse>
+<verse osisID="2Chr.6.27">וְאַתָּה תִּשְׁמַע <milestone type="line" n="9"/>הַשָּׁמַיִם וְסָלַחְתָּ לְחַטַּאת <milestone type="line" n="10"/>עֲבָדֶיךָ וְעַמְּךָ יִשְׂרָאֵל <milestone type="line" n="11"/>כִּי תוֹרֵם אֶל הַדֶּרֶךְ הַטּוֹבָה <milestone type="line" n="12"/>אֲשֶׁר יֵלְכוּ בָהּ וְנָתַתָּה <milestone type="line" n="13"/>מָטָר עַל אַרְצְךָ אֲשֶׁר <milestone type="line" n="14"/>נָתַתָּה לְעַמְּךָ לְנַחֲלָה</verse>
+<verse osisID="2Chr.6.28"><milestone type="line" n="15"/>רָעָב כִּי יִהְיֶה <milestone type="line" n="16"/>בָאָרֶץ דֶּבֶר כִּי <seg type="x-duvidosa">יִהְיֶה</seg> <milestone type="line" n="17"/>שִׁדָּפוֹן וְיֵרָקוֹן אַרְבֶּה <milestone type="line" n="18"/>וְחָסִיל כִּי <seg type="x-duvidosa">יִהְיֶה</seg> כִּי <seg type="x-duvidosa">יָצַר</seg> <milestone type="line" n="19"/>לוֹ <seg type="x-duvidosa">אוֹיְבָיו</seg> בְּאֶרֶץ שְׁעָרָיו <milestone type="line" n="20"/>כָּל נֶגַע <seg type="x-duvidosa">וְכָל</seg> מַחֲלָה</verse>
+<verse osisID="2Chr.6.29">כָּל <milestone type="line" n="21"/>תְּפִלָּה כָל תְּחִנָּה אֲשֶׁר <milestone type="line" n="22"/><seg type="x-duvidosa">יִהְיֶה</seg> לְכָל הָאָדָם וּלְכֹל <milestone type="line" n="23"/>עַמְּךָ יִשְׂרָאֵל אֲשֶׁר יֵדְעוּ <milestone type="line" n="24"/>אִישׁ נִגְעוֹ וּמַכְאֹבוֹ וּפָרַשׂ <milestone type="line" n="25"/>כַּפָּיו אֶל הַבַּיִת הַזֶּה</verse>
+<verse osisID="2Chr.6.30"><milestone type="line" n="26"/>וְאַתָּה תִּשְׁמַע מִן הַשָּׁמַיִם <milestone type="line" n="27"/>מְכוֹן <seg type="x-duvidosa">שִׁבְתֶּךָ</seg> וְסָלַחְתָּ וְנָתַתָּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

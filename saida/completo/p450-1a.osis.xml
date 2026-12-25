@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p450-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.6">
+<verse osisID="2Chr.6.35"><milestone type="line" n="1"/>מִן־הַשָּׁמַ֔יִם אֶת־תְּפִלָּתָ֖ם וְאֶת־<milestone type="line" n="2"/>תְּחִנָּתָ֑ם וְעָשִׂ֖יתָ מִשְׁפָּטָֽם</verse>
+<verse osisID="2Chr.6.36"><milestone type="line" n="3"/>כִּ֣י יֶחֶטְאוּ־לָ֗ךְ כִּ֣י אֵ֤ין אָדָם֙ <milestone type="line" n="4"/>אֲשֶׁ֣ר לֹא־יֶחֱטָ֔א וְאָנַפְתָּ֣ <milestone type="line" n="5"/>בָ֔ם וּנְתַתָּ֖ם לִפְנֵ֣י אוֹיֵ֑ב וְשָׁב֧וּם <milestone type="line" n="6"/>שׁוֹבֵיהֶ֛ם אֶל־אֶ֥רֶץ רְחוֹקָ֖ה <milestone type="line" n="7"/>א֥וֹ קְרוֹבָֽה</verse>
+<verse osisID="2Chr.6.37">וְהֵשִׁ֨יבוּ֙ אֶל־<milestone type="line" n="8"/>לְבָבָ֔ם בָּאָ֖רֶץ אֲשֶׁ֣ר נִשְׁבּוּ־<milestone type="line" n="9"/>שָׁ֑ם וְשָׁ֣בוּ׀ וְהִֽתְחַנְּנ֣וּ אֵלֶ֗יךָ <milestone type="line" n="10"/>בְּאֶ֤רֶץ שִׁבְיָם֙ לֵאמֹ֔ר חָטָ֥אנוּ <milestone type="line" n="11"/>הֶעֱוִ֖ינוּ וְרָשָֽׁעְנוּ</verse>
+<verse osisID="2Chr.6.38">וְשָׁ֣בוּ <milestone type="line" n="12"/>אֵלֶ֗יךָ בְּכָל־לִבָּם֙ וּבְכָל־<milestone type="line" n="13"/>נַפְשָׁ֔ם בְּאֶ֥רֶץ שִׁבְיָ֖ם אֲשֶׁר־<milestone type="line" n="14"/>שָׁב֣וּ אֹתָ֑ם <seg type="x-duvidosa">וְהִֽתְפַּֽלְל֗וּ</seg> דֶּ֤רֶךְ <milestone type="line" n="15"/>אַרְצָם֙ אֲשֶׁ֣ר נָתַ֣תָּה <seg type="x-duvidosa">לַאֲבוֹתָ֔ם</seg> <milestone type="line" n="16"/>וְהָעִיר֙ אֲשֶׁ֣ר בָּחַ֔רְתָּ וְלַבַּ֖יִת <milestone type="line" n="17"/>אֲשֶׁר־בָּנִ֥יתִי לִשְׁמֶֽךָ</verse>
+<verse osisID="2Chr.6.39">וְשָׁמַעְתָּ֨ <milestone type="line" n="18"/>מִן־הַשָּׁמַ֜יִם מִמְּכ֣וֹן שִׁבְתְּךָ֗ <milestone type="line" n="19"/>אֶת־תְּפִלָּתָם֙ וְאֶת־תְּחִנֹּ֣תֵיהֶ֔ם <milestone type="line" n="20"/>וְעָשִׂ֖יתָ מִשְׁפָּטָ֑ם וְסָלַחְתָּ֥ <milestone type="line" n="21"/>לְעַמְּךָ֖ אֲשֶׁ֥ר חָטְאוּ־לָֽךְ</verse>
+<verse osisID="2Chr.6.40"><milestone type="line" n="22"/>עַתָּ֣ה אֱלֹהַ֗י <seg type="x-duvidosa">יִֽהְיוּ־</seg>נָ֤א עֵינֶ֨יךָ֙ <milestone type="line" n="23"/>פְּתֻח֔וֹת וְאָזְנֶ֖יךָ קַשֻּׁב֑וֹת <milestone type="line" n="24"/>לִתְפִלַּ֖ת הַמָּק֥וֹם הַזֶּֽה</verse>
+<verse osisID="2Chr.6.41"><milestone type="line" n="25"/>וְעַתָּ֗ה קוּמָ֞ה יְהוָ֤ה <milestone type="line" n="26"/>אֱלֹהִים֙ לְֽנוּחֶ֔ךָ אַתָּ֖ה וַאֲר֣וֹן <milestone type="line" n="27"/>עֻזֶּ֑ךָ כֹּהֲנֶ֜יךָ יְהוָ֤ה אֱלֹהִים֙ <milestone type="line" n="28"/>יִלְבְּשׁ֣וּ תְשׁוּעָ֔ה וַחֲסִידֶ֖יךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

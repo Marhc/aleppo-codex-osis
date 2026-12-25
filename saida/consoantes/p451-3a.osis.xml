@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p451-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.8">
+<verse osisID="2Chr.8.2"><milestone type="line" n="1"/>שם את בני ישראל</verse>
+<verse osisID="2Chr.8.3">וילך <milestone type="line" n="2"/>שלמה חמת צובה ויחזק <milestone type="line" n="3"/>עליה</verse>
+<verse osisID="2Chr.8.4"><seg type="x-duvidosa">ויבן</seg> את תדמר במדבר <milestone type="line" n="4"/>ואת כל ערי המסכנות אשר <milestone type="line" n="5"/>בנה בחמת</verse>
+<verse osisID="2Chr.8.5">ויבן את בית <milestone type="line" n="6"/>חורון העליון ואת בית <milestone type="line" n="7"/>חורון התחתון ערי מצור <milestone type="line" n="8"/>חומות דלתים ובריח</verse>
+<verse osisID="2Chr.8.6">ואת <milestone type="line" n="9"/>בעלת ואת כל ערי המסכנות <milestone type="line" n="10"/>אשר היו לשלמה ואת <milestone type="line" n="11"/>כל ערי הרכב ואת ערי <milestone type="line" n="12"/>הפרשים ואת כל חשק <milestone type="line" n="13"/>שלמה אשר חשק לבנות <milestone type="line" n="14"/><seg type="x-duvidosa">בירושלם</seg> ובלבנון ובכל <milestone type="line" n="15"/>ארץ ממשלתו</verse>
+<verse osisID="2Chr.8.7">כל העם <milestone type="line" n="16"/>הנותר מן החתי והאמרי <milestone type="line" n="17"/>והפרזי והחוי והיבוסי <milestone type="line" n="18"/>אשר לא מישראל המה</verse>
+<verse osisID="2Chr.8.8"><milestone type="line" n="19"/>מן בניהם אשר נותרו <milestone type="line" n="20"/><seg type="x-duvidosa">אחריהם</seg> בארץ אשר לא <milestone type="line" n="21"/>כלום בני ישראל ויעלם <milestone type="line" n="22"/>שלמה למס עד היום הזה</verse>
+<verse osisID="2Chr.8.9"><milestone type="line" n="23"/>ומן בני ישראל <seg type="x-duvidosa">אשר</seg> לא <milestone type="line" n="24"/>נתן שלמה לעבדים <milestone type="line" n="25"/>למלאכתו כי המה אנשי <milestone type="line" n="26"/>מלחמה ושרי שלישיו <milestone type="line" n="27"/>ושרי רכבו ופרשיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

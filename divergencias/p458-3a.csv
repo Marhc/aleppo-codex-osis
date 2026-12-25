@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f8ba3295cb,variante?,vogais,4,[יֹ]שְׁבֵ֖י,יֹ,יֹ,י,,certeza
+4eb9ae72d0,variante?,consoantes,4,יֹ[]שְׁבֵ֖י,,,וֹ,,certeza
+8f5ab3bae5,conferir,,4,הָ[אֲ]דָצ֥וֹת,אֲ,אֲ,אֲ,,certeza
+a4283324e3,leitura,consoantes,4,הָאֲ[דָ]צ֥וֹת,דָ,רָ,רָ,,certeza
+d9d1c902ae,variante?,consoantes,5,בְּ[נ֖]וֹי,נ֖,נ֖,ג֖,,certeza
+288ab787f9,conferir,,6,[אֱ]לֹהִ֥ים,אֱ,אֱ,אֱ,,certeza
+049fbd3e1e,conferir,,6,[הֲ]מָמָ֖ם,הֲ,הֲ,הֲ,,certeza
+8172a29b74,leitura,consoantes,8,יְ[דֵ]יכֶ֑ם,דֵ,הֵ,דֵ,,certeza
+3bf79c8c6f,leitura,acentos,10,אָ[סָ֜]א,סָ֜,סָ֞,סָ֜,,certeza
+95465a8c6e,leitura,acentos,11,וְהַנְּבוּאָ[ה֘],ה֘,ה֩,ה֮,,certeza
+bdb4bf22c1,leitura,vogais acentos,12,הִתְ[חַ]וַּ֗ק,חַ,ח֥,חַ,,certeza
+aa5c996316,leitura,consoantes,12,הִתְחַ[וַּ֗]ק,וַּ֗,וֹ,זַּ֗,,certeza
+681b54eb7e,conferir,,12,וַיַּ[עֲ]בֵ֤ר,עֲ,עֲ,עֲ,,certeza
+a4b9c9dd7c,leitura,acentos,12,וַיַּעֲ[בֵ֤]ר,בֵ֤,בֵ֞,בֵ֤,,certeza
+eb1fb86741,leitura,vogais,14,הֶ֣[עָ]רִ֔ים,עָ,עֲ,עָ,,certeza
+f488e5398d,conferir,,15,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+f8e9776304,leitura,consoantes,15,מֵ[]הַ֣ר,,י,,,certeza
+01a8fc8b86,conferir,,17,[אֲ]שֶׁ֕ר,אֲ,אֲ,אֲ,,certeza
+c4e10bd9e9,leitura,consoantes,17,[יְ]הָ֥ה,יְ,אְוָוָ֥,יְ,,certeza
+61f14eb2ee,leitura,vogais acentos,17,יְ[הָ֥]ה,הָ֥,ה,ה,,certeza
+4d9cef46a8,leitura,consoantes,17,יְהָ֥[ה],ה,,וָֽה,,certeza
+5717b9692e,leitura,consoantes,18,יְהוּ[דָ]ה֨,דָ,רָ,דָ,,certeza
+72fa5a096e,leitura,vogais,19,עִ[מָּ]הֶ֔ם,מָּ,מָ,מָּ,,certeza
+1df2b9b27a,leitura,consoantes,20,וּמִשִּׁמְ[עֹ֑]ן,עֹ֑,שׂ,ע֑וֹ,,certeza
+03b0b57add,leitura,acentos,21,נָפְ[ל]וּ,ל,ל֨,ל֨,,certeza
+7631d57334,leitura,acentos,22,בִּרְאֹ[תָ]ם,תָ,תָ֕,תָ֕,,certeza
+44fcea25f6,conferir,,23,[אֱ]לֹהָ֖יוּ,אֱ,אֱ,אֱ,,certeza
+99fac1f26d,leitura,vogais,23,אֱלֹהָ֖י[וּ],וּ,ו,ו,,certeza
+e24a5c652d,leitura,vogais,24,וַיִּקָּבְ[צ֥]וּ,צ֥,צִ֥,צ֥,,certeza
+b2033993da,variante?,consoantes,25,הַשְּׁלִ[]שִׁ֑י,,,י,,certeza
+36daa52242,conferir,,25,[חֲ]מֵשׁ־,חֲ,חֲ,חֲ,,certeza
+b0952bc29c,variante?,consoantes,27,וַיִּ[יְ]בְּח֤וּ,יְ,יְ,זְ,,certeza
+5daab10553,variante?,acentos,27,[לַ֥]יהוָהָ֨,לַ֥,לַ֥,לַ,,certeza
+532c975fa7,variante?,vogais,27,לַ֥יהוָ[הָ֨],הָ֨,הָ֨,ה֙,,certeza

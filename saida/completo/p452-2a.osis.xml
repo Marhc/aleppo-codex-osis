@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p452-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.8">
+<verse osisID="2Chr.8.16"><milestone type="line" n="1"/>כָּל־מְלֶ֣אכֶת שְׁלֹמֹ֔ה עַד־<milestone type="line" n="2"/>הַיּ֛וֹם מוּסַ֥ד בֵּית־יְהוָ֖ה וְעַד־<milestone type="line" n="3"/>כְּלֹת֑וֹ שָׁלֵ֖ם בֵּ֥ית יְהוָֽה</verse>
+<verse osisID="2Chr.8.17"><milestone type="line" n="4"/>אָז֩ הָלַ֨ךְ שְׁלֹמֹ֜ה לְעֶצְיֽוֹן־<milestone type="line" n="5"/>גֶּ֧בֶר וְאֶל־אֵיל֛וֹת עַל־שְׂפַ֥ת <milestone type="line" n="6"/>הַיָּ֖ם בְּאֶ֥רֶץ אֱדֽוֹם</verse>
+<verse osisID="2Chr.8.18"><seg type="x-duvidosa">וַיִּֽשְׁלַֽח־</seg><milestone type="line" n="7"/>לוֹ֩ חוּרָ֨ם בְּיַד־עֲבָדָ֜יו <seg type="x-ketiv">אֳונִיּ֗וֹת</seg><note type="variant" subType="x-incerta"><catchWord>אוניות</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/>וַעֲבָדִים֮ י֣וֹדְעֵי יָם֒ וַיָּבֹ֜אוּ <milestone type="line" n="9"/>עִם־עַבְדֵ֤י שְׁלֹמֹה֙ אוֹפִ֔ירָה <milestone type="line" n="10"/>וַיִּקְח֣וּ מִשָּׁ֔ם אַרְבַּע־מֵא֥וֹת <milestone type="line" n="11"/>וַחֲמִשִּׁ֖ים כִּכַּ֣ר זָהָ֑ב וַיָּבִ֖יאוּ <milestone type="line" n="12"/>אֶל־הַמֶּ֥לֶךְ שְׁלֹמֹֽה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

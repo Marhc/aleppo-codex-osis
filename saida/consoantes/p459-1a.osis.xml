@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p459-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.15">
+<verse osisID="2Chr.15.11"><milestone type="line" n="1"/>שבע מאות וצאן שבעת <milestone type="line" n="2"/>אלפים</verse>
+<verse osisID="2Chr.15.12">ויבאו בברית <milestone type="line" n="3"/>לדרוש את יהוה אלהי <milestone type="line" n="4"/>אבותיהם בכל לבבם ובכל <milestone type="line" n="5"/>נפשם</verse>
+<verse osisID="2Chr.15.13">וכל אשר לא ידרש <milestone type="line" n="6"/>ליהוה אלהי ישראל יומת <milestone type="line" n="7"/>למן קטן ועד גדול למאיש <milestone type="line" n="8"/>ועד אשה</verse>
+<verse osisID="2Chr.15.14">וישבעו <seg type="x-duvidosa">ליהוה</seg> <milestone type="line" n="9"/>בקול גדול ובתרועה <milestone type="line" n="10"/>ובחצצרות ובשופרות</verse>
+<verse osisID="2Chr.15.15"><milestone type="line" n="11"/>וישמחו כל יהודה על <milestone type="line" n="12"/>השבועה כי בכל לבבם <milestone type="line" n="13"/>נשבעו ובכל רצונם בקשהו <milestone type="line" n="14"/>וימצא להם וינח יהוה להם <milestone type="line" n="15"/>מסביב</verse>
+<verse osisID="2Chr.15.16"><seg type="x-duvidosa">וגם</seg> מעכה אם <milestone type="line" n="16"/>אסא המלך הסירה <milestone type="line" n="17"/>מגבירה אשר עשתה <milestone type="line" n="18"/><seg type="x-duvidosa">לאשרה</seg> מפלצת ויכרת <milestone type="line" n="19"/>אסא את מפלצתה וידק <milestone type="line" n="20"/>וישרף בנחל קדרון</verse>
+<verse osisID="2Chr.15.17">והבמות <milestone type="line" n="21"/>לא סרו מישראל <seg type="x-duvidosa">רק</seg> לבב <milestone type="line" n="22"/>אסא היה שלם כל ימיו</verse>
+<verse osisID="2Chr.15.18"><milestone type="line" n="23"/><seg type="x-duvidosa">ויבא</seg> את קדשי אביו <milestone type="line" n="24"/>וקדשיו בית האלהים כסף <milestone type="line" n="25"/>וזהב וכלים</verse>
+<verse osisID="2Chr.15.19">ומלחמה לא <milestone type="line" n="26"/>היתה עד שנת שלשים<milestone type="line" n="27"/>וחמש למלכות אסא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

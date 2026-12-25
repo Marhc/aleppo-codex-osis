@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p454-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.9">
+<verse osisID="2Chr.9.29"><milestone type="line" n="1"/><seg type="x-ketiv"><seg type="x-duvidosa">יֶעְדּי</seg></seg><note type="variant" subType="x-incerta"><catchWord>יעדי</catchWord><rdg type="x-qere-sem-nota"/></note> הַחֹזֶה עַל יָרָבְעָם בֶּן נְבָט</verse>
+<verse osisID="2Chr.9.30"><milestone type="line" n="2"/>וַיִּמְלֹךְ שְׁלֹמֹה בִירוּשָׁלִַם עַל <milestone type="line" n="3"/>כָּל יִשְׂרָאֵל אַרְבָּעִים שָׁנָה</verse>
+<verse osisID="2Chr.9.31"><milestone type="line" n="4"/>וַיִּשְׁכַּב שְׁלֹמֹה עִם אֲבֹתָיו <milestone type="line" n="5"/>וַיִּקְבְּרֻהוּ בְּעִיר דָּוִיד אָבִיו <milestone type="line" n="6"/>וַיִּמְלֹךְ רְחַבְעָם בְּנוֹ תַּחְתָּיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

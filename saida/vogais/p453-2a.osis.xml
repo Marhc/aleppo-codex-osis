@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p453-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.9">
+<verse osisID="2Chr.9.15"><milestone type="line" n="1"/>עַל הַצִּנָּה הָאֶחָת</verse>
+<verse osisID="2Chr.9.16">וּשְׁלֹשׁ <milestone type="line" n="2"/>מֵאוֹת מָגִנִּים זָהָב שָׁחוּט <milestone type="line" n="3"/>שְׁלֹשׁ מֵאוֹת זָהָב יַעֲלֶה <milestone type="line" n="4"/>עַל הַמָּגֵן הָאֶחָת וַיִּתְּנֵם <milestone type="line" n="5"/>הַמֶּלֶךְ בְּבֵית יַעַר הַלְּבָנוֹן</verse>
+<verse osisID="2Chr.9.17"><milestone type="line" n="6"/>וַיַּעַשׂ הַמֶּלֶךְ כִּסֵּא שֵׁן <milestone type="line" n="7"/>גָּדוֹל <seg type="x-duvidosa">וַיְצַפֵּהוּ</seg> זָהָב טָהוֹר</verse>
+<verse osisID="2Chr.9.18"><milestone type="line" n="8"/>וְשֵׁשׁ מַעֲלוֹת לַכִּסֵּא וְכֶבֶשׁ <milestone type="line" n="9"/>בַּזָּהָב לַכִּסֵּא מָאֳחָזִים <milestone type="line" n="10"/>וְיָדוֹת מִזֶּה וּמִזֶּה עַל <milestone type="line" n="11"/>מְקוֹם הַשָּׁבֶת וּשְׁנַיִם <milestone type="line" n="12"/>אֲרָיוֹת עֹמְדִים אֵצֶל <milestone type="line" n="13"/>הַיָּדוֹת</verse>
+<verse osisID="2Chr.9.19">וּשְׁנֵים עָשָׂר אֲרָיוֹת <milestone type="line" n="14"/>עֹמְדִים שָׁם עַל שֵׁשׁ <milestone type="line" n="15"/>הַמַּעֲלוֹת מִזֶּה וּמִזֶּה לֹא <milestone type="line" n="16"/><seg type="x-duvidosa">נַעֲשָׂה</seg> כֵן לְכָל מַמְלָכָה</verse>
+<verse osisID="2Chr.9.20"><milestone type="line" n="17"/>וְכֹל כְּלֵי מַשְׁקֵה הַמֶּלֶךְ <milestone type="line" n="18"/>שְׁלֹמֹה זָהָב וְכֹל כְּלֵי בֵּית <milestone type="line" n="19"/>יַעַר הַלְּבָנוֹן זָהָב סָגוּר <milestone type="line" n="20"/>אֵין כֶּסֶף נֶחְשָׁב בִּימֵי <milestone type="line" n="21"/>שְׁלֹמֹה לִמְאוּמָה</verse>
+<verse osisID="2Chr.9.21">כִּי אֳנִיּוֹת <milestone type="line" n="22"/>לַמֶּלֶךְ הֹלְכוֹת תַּרְשִׁישׁ <milestone type="line" n="23"/>עִם עַבְדֵי חוּרָם אַחַת <milestone type="line" n="24"/>לְשָׁלוֹשׁ שָׁנִים תָּבוֹאנָה <milestone type="line" n="25"/>אֳנִיּוֹת תַּרְשִׁישׁ נֹשְׂאוֹת <milestone type="line" n="26"/>זָהָב וָכֶסֶף שֶׁנְהַבִּים וְקוֹפִים <milestone type="line" n="27"/>וְתוּכִּיִּים</verse>
+<verse osisID="2Chr.9.22"><milestone type="line" n="28"/>וַיִּגְדַּל הַמֶּלֶךְ שְׁלֹמֹה מִכֹּל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

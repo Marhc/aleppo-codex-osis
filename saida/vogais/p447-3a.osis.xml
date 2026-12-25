@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p447-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.5">
+<verse osisID="2Chr.5.9"><milestone type="line" n="1"/>הַבַּדִּים וַיֵּרָאוּ רָאשֵׁי הַבַּדִּים <milestone type="line" n="2"/>מִן הָאָרוֹן עַל פְּנֵי הַדְּבִיר <milestone type="line" n="3"/>וְלֹא יֵרָאוּ הַחוּצָה וַיְהִי <milestone type="line" n="4"/>שָׁם עַד הַיּוֹם הַזֶּה</verse>
+<verse osisID="2Chr.5.10">אֵין <milestone type="line" n="5"/><seg type="x-duvidosa">בָּאָרוֹן</seg> רַק שְׁנֵי הַלֻּחוֹת <milestone type="line" n="6"/>אֲשֶׁר נָתַן מֹשֶׁה בְּחֹרֵב <milestone type="line" n="7"/>אֲשֶׁר כָּרַת יְהוָה עִם בְּנֵי <milestone type="line" n="8"/>יִשְׂרָאֵל בְּצֵאתָם מִמִּצְרָיִם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

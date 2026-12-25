@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+ea31c9bc9f,leitura,consoantes,4,אָ[ז֩],ז֩,ן֩,ז֩,,certeza
+bff2aa5acc,leitura,vogais,5,[גֶּ֧]בֶר,גֶּ֧,גֵּ֧,גֶּ֧,,certeza
+244fb3daed,leitura,vogais,5,שְׂ[פַ֥]ת,פַ֥,פָ֥,פַ֥,,certeza
+4c7a7ff7b0,leitura,acentos,6,הַ[יָּ֖]ם,יָּ֖,יָּ֑,יָּ֖,,certeza
+198ef6dd1d,conferir,,6,[אֱ]ד֥וֹם,אֱ,אֱ,אֱ,,certeza
+e30a2d3796,leitura,acentos,6,וַ[יִּ֥]שְׁלַ֥ח־,יִּ֥,יִּ,יִּֽ,,certeza
+bf471e9465,conferir,,7,[עֲ]בָדָ֜יו,עֲ,עֲ,עֲ,,certeza
+263d606d7c,leitura,vogais,7,[אֳ]ונִיּ֗וֹת,אֳ,א,אֳ,,certeza
+41311d2da0,leitura,vogais,7,אֳ[ו]נִיּ֗וֹת,ו,וֹ,ו,,certeza
+9ead526cb9,conferir,,8,וַ[עֲ]בָדִים֘,עֲ,עֲ,עֲ,,certeza
+6e2d90cd52,conferir,,11,וַ[חֲ]מִשִּׁ֖ים,חֲ,חֲ,חֲ,,certeza
+366fd7e72d,qere esperado,qere,7,אֳונִיּ֗וֹת,sem nota,sem nota,אניות,,revisar

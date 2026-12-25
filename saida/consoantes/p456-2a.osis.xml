@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p456-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.12">
+<verse osisID="2Chr.12.9"><milestone type="line" n="1"/><seg type="x-duvidosa">אצרות</seg> בית המלך את <milestone type="line" n="2"/>הכל לקח ויקח את מגני <milestone type="line" n="3"/>הזהב אשר עשה שלמה</verse>
+<verse osisID="2Chr.12.10"><milestone type="line" n="4"/>ויעש המלך רחבעם <milestone type="line" n="5"/>תחתיהם מגני נחשת <milestone type="line" n="6"/>והפקיד על יד שרי <milestone type="line" n="7"/>הרצים השמרים פתח <milestone type="line" n="8"/>בית המלך</verse>
+<verse osisID="2Chr.12.11">ויהי מדי בוא <milestone type="line" n="9"/>המלך בית יהוה באו <milestone type="line" n="10"/><seg type="x-duvidosa">הרצים</seg> ונשאום והשבום <milestone type="line" n="11"/>אל תא הרצים</verse>
+<verse osisID="2Chr.12.12">ובהכנעו <milestone type="line" n="12"/>שב ממנו אף יהוה ולא <milestone type="line" n="13"/>להשחית לכלה וגם <milestone type="line" n="14"/>ביהודה היה דברים טובים</verse>
+<verse osisID="2Chr.12.13"><milestone type="line" n="15"/>ויתחזק המלך <milestone type="line" n="16"/>רחבעם בירושלם וימלך <milestone type="line" n="17"/>כי בן ארבעים ואחת שנה <milestone type="line" n="18"/>רחבעם במלכו ושבע <milestone type="line" n="19"/>עשרה שנה מלך בירושלם <milestone type="line" n="20"/>העיר אשר בחר יהוה <milestone type="line" n="21"/>לשום את שמו שם מכל <milestone type="line" n="22"/>שבטי ישראל ושם אמו <milestone type="line" n="23"/>נעמה העמנית</verse>
+<verse osisID="2Chr.12.14">ויעש <milestone type="line" n="24"/>הרע כי לא הכין לבו <seg type="x-duvidosa">ל<milestone type="line" n="25"/>דרוש</seg> את יהוה</verse>
+<verse osisID="2Chr.12.15"><milestone type="line" n="26"/>ודברי רחבעם <milestone type="line" n="27"/><seg type="x-duvidosa">הראשנים</seg> <seg type="x-duvidosa">והאחרונים</seg> הלא <milestone type="line" n="28"/>הם כתובים בדברי שמעיה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

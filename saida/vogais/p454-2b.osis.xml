@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p454-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.10">
+<verse osisID="2Chr.10.12"><milestone type="line" n="24"/>וַיָּבֹא יָרָבְעָם וְכָל הָעָם אֶל <milestone type="line" n="25"/>רְחַבְעָם בַּיּוֹם הַשְּׁלִשִׁי <milestone type="line" n="26"/>כַּאֲשֶׁר דִּבֶּר הַמֶּלֶךְ לֵאמֹר <milestone type="line" n="27"/>שׁוּבוּ אֵלַי <seg type="x-duvidosa">בַּיּוֹם</seg> הַשְּׁלִשִׁי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,60 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f0014b7c33,leitura,acentos,1,[מַ֥]ה־,מַ֥,מַ֖,מַֽ,,certeza
+d5b95abc44,conferir,,1,נַּ[עֲ]שֶׂ֔ה,עֲ,עֲ,עֲ,,certeza
+e192b156a0,leitura,acentos,1,נַּעֲ[שֶׂ֔]ה,שֶׂ֔,שֶׂ֜,שֶׂ֔,,certeza
+3d11812bdc,leitura,consoantes,1,[]עֵינֵ֥ינוּ,,אֵ,,,certeza
+c46b4d7e60,leitura,acentos,1,[עֵ]ינֵ֥ינוּ,עֵ,עֵ֥,עֵ,,certeza
+eae6f0512c,leitura,vogais acentos,1,עֵי[נֵ֥]ינוּ,נֵ֥,נ,נֵֽ,,certeza
+2aae3f7239,leitura,consoantes,1,עֵינֵ֥[ינ]וּ,ינ,,ינ,,certeza
+6110f86ce3,conferir,,5,וְיַ[חֲ]זִיאֵ֨ל,חֲ,חֲ,חֲ,,certeza
+f027d8bc42,leitura,acentos,5,וְיַחֲזִי[אֵ֨]ל,אֵ֨,אֵ֡,אֵ֡,,certeza
+a3e8a45cd0,leitura,acentos,7,אָ[סָ֑]ף,סָ֑,סָ֖,סָ֑,,certeza
+3c953231d5,leitura,vogais,8,ר֣וּ[חַ],חַ,ח,חַ,,certeza
+e71b3802f5,leitura,consoantes,11,[כֹּ]ה־,כֹּ,בֹּ,כֹּֽ,,certeza
+67b7e827ea,variante?,vogais,12,תִּ֥ירְא֤[ו],ו,ו,וּ,,certeza
+e18cc2b58e,leitura,consoantes,13,הָ[דָ]ב֨,דָ,רָ,רָ,,certeza
+f360d94e9c,leitura,consoantes,14,[יַוְוֶ֛הכָ֣רהִא],יַוְוֶ֛הכָ֣רהִא,טַיַּיֶּתַ֣,הַזֶּ֔הכִּ֣ילֹ֥א,,certeza
+6774579269,leitura,acentos,14,[הַ]כִּלְחָמָ֖ה,הַ,הַ֖,הַ,,certeza
+cb90d3206f,leitura,consoantes,14,הַ[כִּ]לְחָמָ֖ה,כִּ,יְּ,מִּ,,certeza
+6c7747632d,conferir,,16,[עֲ]לֵיהֶ֔ם,עֲ,עֲ,עֲ,,certeza
+a826dae5d2,conferir,,16,בְּמַ[עֲ]לֵ֣ה,עֲ,עֲ,עֲ,,certeza
+0fa356d2ce,leitura,consoantes,18,הַ[גַּ֔]חַל,גַּ֔,נַּ֔,נַּ֔,,certeza
+167d235fa7,variante?,consoantes,18,מִדְ[כַּ֥]ר,כַּ֥,כַּ֥,בַּ֥,,certeza
+b2e3afc7d9,leitura,consoantes,19,[לֹ]אֲ,לֹ,ה,לֹ֥,,certeza
+ead540175d,leitura,vogais acentos,19,לֹ[אֲ],אֲ,אַ֠,א,,certeza
+627e8c9990,leitura,acentos,19,לָ[כֶ֖]ם,כֶ֖,כֶ֜,כֶ֖,,certeza
+e1ed1c5e18,leitura,consoantes,19,לָכֶ֖[םלְילִלָלָּ֥תִםבָּאִ]את,םלְילִלָלָּ֥תִםבָּאִ,מיָאֵ֣,םלְהִלָּחֵ֣םבָּזֹ֑,,certeza
+13a1fc2d4d,leitura,consoantes,19,בָּאִא[ת],ת,יָ,ת,,certeza
+74aca991aa,leitura,vogais,20,הִתְ[יַ]צְּב֣וּ,יַ,יְַּ,יַ,,certeza
+0a99bf6247,leitura,consoantes,20,הִתְיַ[צְּ]ב֣וּ,צְּ,,צְּ,,certeza
+62620b6687,leitura,acentos,20,עִ[מְ]ד֡וּ,מְ,מְ֞,מְ,,certeza
+642af671ac,leitura,consoantes,20,עִמְ[ד֡]וּ,ד֡,,ד֡,,certeza
+504ab86f71,leitura,consoantes,21,יְה[וָ֨ה],וָ֨ה,רָ֨ר,וָ֨ה,,certeza
+07fef4f035,leitura,consoantes,21,עִמָּ[כֶ֜]ם,כֶ֜,בֶ֜,כֶ֜,,certeza
+5fdebdde11,variante?,vogais acentos,21,יְה[וָּ֣]דָה,וָּ֣,וָּ֣,וּ,,certeza
+880fe67d80,leitura,vogais acentos,21,יְהוָּ֣[דָ]ה,דָ,דֶ,דָ֣,,certeza
+ccbc5f25e8,variante?,acentos,22,[וִ]ירוּשָׁלִַ֗ם,וִ,וִ,וִֽ,,certeza
+ab69b436d1,leitura,consoantes,22,וִירוּשָׁ[]לִַ֗ם,,ל,,,certeza
+c03b331e24,leitura,consoantes,23,לִפְנֵי[הֶ֔]ם,הֶ֔,רֶ֔,הֶ֔,,certeza
+d4eadf7f0f,leitura,consoantes,24,וַיה[יָ֖]ה,יָ֖,וָ֖,וָ֖,,certeza
+bd578f6f59,leitura,acentos,24,וַיִּ[קֹּ֧]ד,קֹּ֧,קֹּ֤,קֹּ֧,,certeza
+a206fd2e80,leitura,consoantes,25,אָ֑רְצָ[ה],ה,ד,ה,,certeza
+13d9c9709a,leitura,acentos,25,[יְ]רוּדָ֞ה,יְ,יְ֠,יְ,,certeza
+8f868ac57f,leitura,consoantes,25,יְ[רוּדָ֞]ה,רוּדָ֞,דוּרָ֞,הוּדָ֞,,certeza
+2c7c6ba48d,leitura,consoantes,26,וְ[לֹשְׁ]בֵ֣וְרוּשָׁ֞לַּס,לֹשְׁ,יקעְ,יֹשְׁ,,certeza
+7133acd370,leitura,consoantes,26,וְלֹשְׁבֵ֣[וְ]רוּשָׁ֞לַּס,וְ,יאְֹ,ייְ,,certeza
+7ca5b5c3a3,leitura,consoantes,26,וְלֹשְׁבֵ֣וְרוּ[שָׁ֞]לַּס,שָׁ֞,אָ֠זְ,שָׁ,,certeza
+398b9c6e6b,variante?,vogais acentos,26,וְלֹשְׁבֵ֣וְרוּשָׁ֞[לַּ]ס,לַּ,לַּ,לִַ֗,,certeza
+1f79560562,leitura,consoantes,26,וְלֹשְׁבֵ֣וְרוּשָׁ֞לַּ[ס],ס,ם,ם,,certeza
+7d7d1c03c6,leitura,consoantes,26,נָ֥[פְ]לוּ֨,פְ,מְ,פְ,,certeza
+cc4ffd240b,leitura,consoantes,26,[לִ]נְעֵ֣י,לִ,יִמְ,לִפְ,,certeza
+983385c8b0,leitura,vogais acentos,26,לִ[נְ]עֵ֣י,נְ,נֵ֣,נֵ֣,,certeza
+4cdfc50024,leitura,consoantes,26,לִנְ[עֵ֣]י,עֵ֣,,,,certeza
+b5eaa97392,leitura,consoantes,27,לְ[הִ֥]שְׁתַּחֲוֹ֖ת,הִ֥,קִ֥,הִֽ,,certeza
+143062d7df,conferir,,27,לְהִ֥שְׁתַּ[חֲ]וֹ֖ת,חֲ,חֲ,חֲ,,certeza
+2dc07a7e19,leitura,consoantes,28,לַיהוָ֥ה[קֵ֧יחַ]לְוִיֶּ֥ם,קֵ֧יחַ,רָּ֤ביַהַ,וַיָּקֻ֧מוּהַ,,certeza
+4e157dbf5a,leitura,consoantes,28,לַיהוָ֥הקֵ֧יחַלְ[וִ]יֶּ֥ם,וִ,רִ֣,וִ,,certeza
+b242ccbf50,leitura,vogais acentos,28,לַיהוָ֥הקֵ֧יחַלְוִ[יֶּ֥]ם,יֶּ֥,י,יִּ֛,,certeza
+32cb05d83d,leitura,consoantes,28,מִ[ן־בְ]נֵ֥י,ן־בְ,וֹהְ,ן־בְּ,,certeza
+b34de783c5,leitura,vogais,28,בְנֵ֥[י],י,יַ,י,,certeza
+bda13dcc24,leitura,consoantes,28,[יַדְקָהָ]תִ֖ים,יַדְקָהָ,דְּרָןחָ,הַקְּהָ,,certeza

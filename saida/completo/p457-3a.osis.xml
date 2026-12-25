@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p457-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.19"><milestone type="line" n="1"/>וְאֶת־בְּנוֹתֶ֔יהָ וְאֶת־יְשָׁנָ֖ה <milestone type="line" n="2"/>וְאֶת־בְּנוֹתֶ֑יהָ וְאֶת־<seg type="x-ketiv"><seg type="x-duvidosa">עֶפְרַ֖ון</seg></seg><note type="variant" subType="x-incerta"><catchWord>עפרון</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="3"/>וּבְנֹתֶֽיהָ</verse>
+<verse osisID="2Chr.13.20">וְלֹֽא־<seg type="x-duvidosa">עָצַ֧ר</seg> כֹּֽחַ־<milestone type="line" n="4"/>יָרָבְעָ֛ם ע֖וֹד בִּימֵ֣י אֲבִיָּ֑הוּ <milestone type="line" n="5"/>וַיִּגְּפֵ֥הוּ יְהוָ֖ה וַיָּמֹֽת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

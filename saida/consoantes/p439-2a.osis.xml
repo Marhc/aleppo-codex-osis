@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p439-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.27">
+<verse osisID="1Chr.27.1"><milestone type="line" n="1"/>ראשי האבות ושרי האלפים <milestone type="line" n="2"/>והמאות ושטריהם המשרתים <milestone type="line" n="3"/>את המלך לכל דבר <milestone type="line" n="4"/>המחלקות הבאה והיצאת <milestone type="line" n="5"/>חדש בחדש לכל חדשי <milestone type="line" n="6"/>השנה <seg type="x-duvidosa">המחלקת</seg> <seg type="x-duvidosa">האחת</seg> <milestone type="line" n="7"/>עשרים וארבעה אלף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

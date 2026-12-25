@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p456-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.12">
+<verse osisID="2Chr.12.15"><milestone type="line" n="1"/>הַנָּבִיא וְעִדּוֹ הַחֹזֶה לְהִתְיַחֵשׂ <milestone type="line" n="2"/>וּמִלְחֲמוֹת רְחַבְעָם וְיָרָבְעָם <milestone type="line" n="3"/>כָּל הַיָּמִים</verse>
+<verse osisID="2Chr.12.16">וַיִּשְׁכַּב רְחַבְעָם <milestone type="line" n="4"/>עִם אֲבֹתָיו וַיִּקָּבֵר בְּעִיר <milestone type="line" n="5"/>דָּוִיד וַיִּמְלֹךְ אֲבִיָּה בְנוֹ <milestone type="line" n="6"/>תַּחְתָּיו</verse>
+</chapter>
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.1"><milestone type="line" n="7"/>בִּשְׁנַת שְׁמוֹנֶה עֶשְׂרֵה <milestone type="line" n="8"/>לַמֶּלֶךְ יָרָבְעָם וַיִּמְלֹךְ אֲבִיָּה <milestone type="line" n="9"/>עַל יְהוּדָה</verse>
+<verse osisID="2Chr.13.2">שָׁלוֹשׁ שָׁנִים <milestone type="line" n="10"/>מָלַךְ בִּירוּשָׁלִַם וְשֵׁם אִמּוֹ <milestone type="line" n="11"/>מִיכָיָהוּ בַת אוּרִיאֵל מִן <milestone type="line" n="12"/>גִּבְעָה וּמִלְחָמָה <seg type="x-duvidosa">הָיְתָה</seg> בֵּין <milestone type="line" n="13"/>אֲבִיָּה וּבֵין יָרָבְעָם</verse>
+<verse osisID="2Chr.13.3">וַיֶּאְסֹר <milestone type="line" n="14"/>אֲבִיָּה אֶת הַמִּלְחָמָה בְּחַיִל <milestone type="line" n="15"/>גִּבּוֹרֵי מִלְחָמָה אַרְבַּע מֵאוֹת <milestone type="line" n="16"/>אֶלֶף אִישׁ בָּחוּר <milestone type="line" n="17"/>וְיָרָבְעָם עָרַךְ עִמּוֹ <milestone type="line" n="18"/>מִלְחָמָה בִּשְׁמוֹנֶה מֵאוֹת <milestone type="line" n="19"/>אֶלֶף אִישׁ בָּחוּר גִּבּוֹר חָיִל</verse>
+<verse osisID="2Chr.13.4"><milestone type="line" n="20"/>וַיָּקָם אֲבִיָּה מֵעַל <milestone type="line" n="21"/><seg type="x-duvidosa">לְהַר</seg> צְמָרַיִם אֲשֶׁר בְּהַר <milestone type="line" n="22"/>אֶפְרָיִם וַיֹּאמֶר שְׁמָעוּנִי <milestone type="line" n="23"/>יָרָבְעָם וְכָל יִשְׂרָאֵל</verse>
+<verse osisID="2Chr.13.5">הֲלֹא <milestone type="line" n="24"/>לָכֶם לָדַעַת כִּי יְהוָה אֱלֹהֵי <milestone type="line" n="25"/>יִשְׂרָאֵל נָתַן מַמְלָכָה לְדָוִיד <milestone type="line" n="26"/>עַל יִשְׂרָאֵל לְעוֹלָם לוֹ <milestone type="line" n="27"/>וּלְבָנָיו בְּרִית מֶלַח</verse>
+<verse osisID="2Chr.13.6"><milestone type="line" n="28"/>וַיָּקָם יָרָבְעָם בֶּן נְבָט עֶבֶד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p463-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.20">
+<verse osisID="2Chr.20.6"><milestone type="line" n="1"/>אלהי אבתינו הלא אתה <milestone type="line" n="2"/>הוא אלהים בשמים ואתה <milestone type="line" n="3"/>מושל בכל ממלכות הגוים <milestone type="line" n="4"/><seg type="x-duvidosa">ובידך</seg> כח וגבורה ואין <milestone type="line" n="5"/>עמך להתיצב</verse>
+<verse osisID="2Chr.20.7">הלא אתה <milestone type="line" n="6"/>אלהינו הורשת את <seg type="x-duvidosa">ישבי</seg> <milestone type="line" n="7"/>הארץ הזאת מלפני <seg type="x-duvidosa">עמך</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">ישראל</seg> ותתנה לזרע <milestone type="line" n="9"/><seg type="x-duvidosa">אברהם</seg> <seg type="x-duvidosa">אהבך</seg> לעולם</verse>
+<verse osisID="2Chr.20.8"><milestone type="line" n="10"/>וישבו בה ויבנו <seg type="x-duvidosa">לך</seg> בה <milestone type="line" n="11"/>מקדש <seg type="x-duvidosa">לשמך</seg> לאמר</verse>
+<verse osisID="2Chr.20.9"><milestone type="line" n="12"/>אם תבוא עלינו רעה חרב <milestone type="line" n="13"/>שפוט ודבר ורעב <seg type="x-duvidosa">נעמדה</seg> <milestone type="line" n="14"/>לפני הבית הזה ולפניך כי <milestone type="line" n="15"/>שמך בבית הזה ונזעק <milestone type="line" n="16"/>אליך מצרתנו ותשמע <milestone type="line" n="17"/>ותושיע</verse>
+<verse osisID="2Chr.20.10">ועתה הנה בני <milestone type="line" n="18"/>עמון ומואב והר שעיר <milestone type="line" n="19"/>אשר לא נתתה לישראל <milestone type="line" n="20"/>לבוא בהם בבאם מארץ <milestone type="line" n="21"/>מצרים כי סרו מעליהם <milestone type="line" n="22"/>ולא השמידום</verse>
+<verse osisID="2Chr.20.11">והנה הם <milestone type="line" n="23"/>גמלים עלינו לבוא <milestone type="line" n="24"/>לגרשנו מירשתך אשר <milestone type="line" n="25"/><seg type="x-duvidosa">הורשתנו</seg></verse>
+<verse osisID="2Chr.20.12">אלהינו הלא <milestone type="line" n="26"/>תשפט בם כי אין בנו כח <milestone type="line" n="27"/>לפני ההמון הרב הזה הבא <milestone type="line" n="28"/>עלינו ואנחנו לא נדע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

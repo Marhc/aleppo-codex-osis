@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p460-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.17">
+<verse osisID="2Chr.17.1"><milestone type="line" n="10"/>וימלך יהושפט בנו תחתיו <milestone type="line" n="11"/>ויתחזק על ישראל</verse>
+<verse osisID="2Chr.17.2">ויתן <milestone type="line" n="12"/>חיל בכל ערי יהודה <milestone type="line" n="13"/>הבצרות ויתן נציבים <milestone type="line" n="14"/>בארץ יהודה ובערי <milestone type="line" n="15"/>אפרים אשר לכד אסא <milestone type="line" n="16"/>אביו</verse>
+<verse osisID="2Chr.17.3">ויהי יהוה עם <milestone type="line" n="17"/>יהושפט כי הלך בדרכי <milestone type="line" n="18"/><seg type="x-duvidosa">דויד</seg> אביו הראשנים <milestone type="line" n="19"/>ולא דרש לבעלים</verse>
+<verse osisID="2Chr.17.4">כי <milestone type="line" n="20"/>לאלהי אביו דרש <milestone type="line" n="21"/>ובמצותיו הלך ולא <milestone type="line" n="22"/>כמעשה ישראל</verse>
+<verse osisID="2Chr.17.5">ויכן <milestone type="line" n="23"/>יהוה את הממלכה בידו <milestone type="line" n="24"/>ויתנו כל יהודה מנחה <milestone type="line" n="25"/><seg type="x-duvidosa">ליהושפט</seg> <seg type="x-duvidosa">ויהי</seg> לו <seg type="x-duvidosa">עשר</seg> <milestone type="line" n="26"/>וכבוד לרב</verse>
+<verse osisID="2Chr.17.6">ויגבה לבו <milestone type="line" n="27"/>בדרכי יהוה ועוד הסיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

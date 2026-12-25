@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+18f442e899,variante?,acentos,1,[פֹּ]רְשִׂ֖ים,פֹּ,פֹּ,פֹּֽ,,certeza
+dc12aa18ac,conferir,,9,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+a4f2dd09ed,leitura,consoantes,15,עַ[ל־],ל־,,ל־,,certeza
+6c51f81715,leitura,acentos,18,וְ[שֵׁ֖]ם,שֵׁ֖,שֵׁ֥,שֵׁ֥,,certeza
+967def2817,leitura,consoantes,19,בֹּ֥עַ[ז],ז,ן,ז,,certeza
+5565bb4164,conferir,,22,רָ[חְ]בּ֑וֹ,חְ,חְ,חְ,,certeza
+c5376c687d,variante?,consoantes,23,[יְ]עֶ֥שֶׂר,יְ,יְ,וְ,,certeza
+5437db4139,leitura,consoantes,24,[וַּרֶעאַ]יָּ֖־ם,וַּרֶעאַ,,וַיַּ֥עַשׂאֶת־הַ,,certeza
+d4be4225c3,leitura,vogais acentos,24,אַ[יָּ֖־]ם,יָּ֖־,יַ֨־,יָּ֖,,certeza
+eb4f08bd74,leitura,consoantes,24,אַיָּ֖־[]ם,,היָנָ֜,,,certeza
+9b30f8c976,variante?,acentos,25,מוּ[צָ֖]ק,צָ֖,צָ֖,צָ֑,,certeza
+8477ab3bcb,leitura,acentos,25,[עֶ֣]שֶׂר,עֶ֣,עֶ֥,עֶ֣,,certeza
+d9b830bf2f,variante?,acentos,25,[בָּ֠]אַמָּה,בָּ֠,בָּ֠,בָּֽ֠,,certeza
+b2836a7d8c,leitura,acentos,25,בָּ֠אַ[מָּ]ה,מָּ,מָּ֥,מָּ,,certeza
+1e4f7d48ce,leitura,consoantes,25,בָּ֠אַמָּ[ה],ה,ד,ה,,certeza
+2e87b95503,leitura,vogais,25,מִ[שְּׂ]פָת֔וֹ,שְּׂ,שְׂ,שְּׂ,,certeza
+c10e74ed66,leitura,acentos,25,מִשְּׂפָ[ת֔]וֹ,ת֔,ת֡,ת֨,,certeza
+65b7b5deb1,leitura,consoantes,26,אֶ[ל־],ל־,,ל־,,certeza
+c0bc8bc9d5,leitura,consoantes,26,שְׂפָ[ת֜]וֹ,ת֜,ר֕,ת֜,,certeza
+7704d274e2,leitura,consoantes,26,[עָג֣וֹ]ל׀,עָג֣וֹ,אָ֡נַ֣,עָג֣וֹ,,certeza
+2a11db4361,leitura,vogais acentos,27,וְ[חָ]מֵ֤שׁ,חָ,חֵָ֤,חָ,,certeza
+6c275ab3c9,leitura,consoantes,27,וְחָ[מֵ֤]שׁ,מֵ֤,,מֵ֤,,certeza
+00963f775f,variante?,acentos,27,[ק]וֹמָת֔וֹ,ק,ק,קֽ,,certeza
+2479c3d0d7,leitura,vogais,27,קוֹמָת֔[וֹ],וֹ,ו,וֹ,,certeza
+45897060ee,leitura,consoantes,28,שְׁלֹשִׁ֣י[ם],ם,ון,ם,,certeza
+0410f71ba0,leitura,acentos,28,[בָּ]אַמָּ֗ה,בָּ,בָּ֥,בָּֽ,,certeza
+c11180ac73,leitura,consoantes,28,בָּאַ[מָּ֗]ה,מָּ֗,כָּ,מָּ֔,,certeza
+25f29ed18e,leitura,acentos,28,יָ[סֹ֛]ב,סֹ֛,סֹ֣,סֹ֥,,certeza
+2d947f750a,leitura,consoantes,28,יָסֹ֛[ב],ב,כַ,ב,,certeza
+c217b1b4ef,leitura,vogais,28,[אֹ]ת֖ו,אֹ,אִ,אֹ,,certeza
+9fa1d55d4c,leitura,vogais,28,אֹת֖[ו],ו,וֹ,וֹ,,certeza
+1bd7ffd1b8,qere esperado,qere,18,הַיְמָינִי֨,sem nota,sem nota,הימני,,revisar

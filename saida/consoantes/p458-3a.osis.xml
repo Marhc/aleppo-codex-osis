@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p458-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.15">
+<verse osisID="2Chr.15.4"><milestone type="line" n="1"/>ישראל ויבקשהו וימצא <milestone type="line" n="2"/>להם</verse>
+<verse osisID="2Chr.15.5">ובעתים ההם אין שלום <milestone type="line" n="3"/>ליוצא ולבא כי מהומת <milestone type="line" n="4"/>רבות על כל <seg type="x-duvidosa">יושבי</seg> הארצות</verse>
+<verse osisID="2Chr.15.6"><milestone type="line" n="5"/>וכתתו גוי בגוי ועיר בעיר <milestone type="line" n="6"/>כי אלהים הממם בכל <milestone type="line" n="7"/>צרה</verse>
+<verse osisID="2Chr.15.7">ואתם חזקו ואל <milestone type="line" n="8"/>ירפו ידיכם כי יש שכר <milestone type="line" n="9"/>לפעלתכם</verse>
+<verse osisID="2Chr.15.8"><milestone type="line" n="10"/>וכשמע אסא <milestone type="line" n="11"/>הדברים האלה והנבואה <milestone type="line" n="12"/>עדד הנביא התחזק ויעבר <milestone type="line" n="13"/>השקוצים מכל ארץ <milestone type="line" n="14"/>יהודה ובנימן ומן הערים <milestone type="line" n="15"/>אשר לכד מהר אפרים <milestone type="line" n="16"/>ויחדש את מזבח יהוה <milestone type="line" n="17"/>אשר לפני אולם <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="2Chr.15.9"><milestone type="line" n="18"/>ויקבץ את כל יהודה <milestone type="line" n="19"/>ובנימן והגרים עמהם <milestone type="line" n="20"/>מאפרים ומנשה ומשמעון <milestone type="line" n="21"/>כי נפלו עליו מישראל <milestone type="line" n="22"/>לרב בראתם כי יהוה <milestone type="line" n="23"/>אלהיו עמו</verse>
+<verse osisID="2Chr.15.10"><milestone type="line" n="24"/>ויקבצו ירושלם בחדש <milestone type="line" n="25"/><seg type="x-duvidosa">השלישי</seg> לשנת חמש <milestone type="line" n="26"/>עשרה למלכות אסא</verse>
+<verse osisID="2Chr.15.11"><milestone type="line" n="27"/>ויזבחו <seg type="x-duvidosa">ליהוה</seg> ביום ההוא <milestone type="line" n="28"/>מן השלל הביאו בקר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

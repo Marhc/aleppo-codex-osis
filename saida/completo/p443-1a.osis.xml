@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p443-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.29">
+<verse osisID="1Chr.29.20"><milestone type="line" n="1"/>אֱלֹהֵ֣י אֲבֹתֵיהֶ֔ם וַיִּקְּד֧וּ <milestone type="line" n="2"/><seg type="x-duvidosa">וַיִּֽשְׁתַּחֲו֛וּ</seg> לַיהוָ֖ה וְלַמֶּֽלֶךְ</verse>
+<verse osisID="1Chr.29.21"><milestone type="line" n="3"/>וַיִּזְבְּח֣וּ לַיהוָ֣ה׀ זְ֠בָחִים וַיַּעֲל֨וּ <milestone type="line" n="4"/>עֹל֜וֹת לַיהוָ֗ה לְֽמָחֳרַת֮ הַיּ֣וֹם <milestone type="line" n="5"/>הַהוּא֒ פָּרִ֨ים אֶ֜לֶף <seg type="x-duvidosa">אֵילִ֥ים</seg> <milestone type="line" n="6"/>אֶ֛לֶף כְּבָשִׂ֥ים אֶ֖לֶף וְנִסְכֵּיהֶ֑ם <milestone type="line" n="7"/>וּזְבָחִ֥ים לָרֹ֖ב לְכָל־יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.29.22"><milestone type="line" n="8"/>וַיֹּאכְל֨וּ וַיִּשְׁתּ֜וּ לִפְנֵ֧י יְהוָ֛ה <milestone type="line" n="9"/>בַּיּ֥וֹם הַה֖וּא בְּשִׂמְחָ֣ה <milestone type="line" n="10"/>גְדוֹלָ֑ה וַיַּמְלִ֤יכוּ שֵׁנִית֙ <milestone type="line" n="11"/>לִשְׁלֹמֹ֣ה בֶן־דָּוִ֔יד וַיִּמְשְׁח֧וּ <milestone type="line" n="12"/>לַיהוָ֛ה <seg type="x-duvidosa">לְנָגִ֥יד</seg> <seg type="x-duvidosa">וּלְצָד֖וֹק</seg> <milestone type="line" n="13"/>לְכֹהֵֽן</verse>
+<verse osisID="1Chr.29.23">וַיֵּ֣שֶׁב שְׁ֠לֹמֹה עַל־<milestone type="line" n="14"/>כִּסֵּ֨א יְהוָ֧ה׀ לְמֶ֛לֶךְ תַּחַת־<milestone type="line" n="15"/>דָּוִ֥יד אָבִ֖יו וַיַּצְלַ֑ח וַיִּשְׁמְע֥וּ <milestone type="line" n="16"/>אֵלָ֖יו כָּל־יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.29.24"><seg type="x-duvidosa">וְכָל־</seg><milestone type="line" n="17"/>הַשָּׂרִים֙ <seg type="x-duvidosa">וְהַגִּבֹּרִ֔ים</seg> וְגַ֕ם כָּל־<milestone type="line" n="18"/>בְּנֵ֖י הַמֶּ֣לֶךְ דָּוִ֑יד נָ֣תְנוּ יָ֔ד <milestone type="line" n="19"/>תַּ֖חַת שְׁלֹמֹ֥ה הַמֶּֽלֶךְ</verse>
+<verse osisID="1Chr.29.25">וַיְגַדֵּ֨ל <milestone type="line" n="20"/>יְהוָ֤ה אֶת־שְׁלֹמֹה֙ לְמַ֔עְלָה <milestone type="line" n="21"/>לְעֵינֵ֖י כָּל־יִשְׂרָאֵ֑ל וַיִּתֵּ֤ן <milestone type="line" n="22"/>עָלָיו֙ ה֣וֹד מַלְכ֔וּת אֲ֠שֶׁר <milestone type="line" n="23"/><seg type="x-duvidosa">לֹא־</seg>הָיָ֧ה עַל־כָּל־מֶ֛לֶךְ לְפָנָ֖יו <milestone type="line" n="24"/>עַל־יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.29.26"><milestone type="line" n="25"/>וְדָוִיד֙ בֶּן־<seg type="x-duvidosa">יִשָׁ֔י</seg> מָלַ֖ךְ עַל־כָּל־<milestone type="line" n="26"/>יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.29.27">וְהַיָּמִ֗ים אֲשֶׁ֤ר <milestone type="line" n="27"/><seg type="x-duvidosa">מָלַךְ֙</seg> עַל־יִשְׂרָאֵ֔ל אַרְבָּעִ֖ים <milestone type="line" n="28"/>שָׁנָ֑ה בְּחֶבְר֤וֹן מָלַךְ֙ שֶׁ֣בַע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

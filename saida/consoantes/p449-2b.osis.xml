@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p449-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.6">
+<verse osisID="2Chr.6.26"><milestone type="line" n="3"/>בהעצר השמים <seg type="x-duvidosa">ולא</seg> <milestone type="line" n="4"/>יהיה מטר כי יחטאו לך <milestone type="line" n="5"/>והתפללו אל המקום <milestone type="line" n="6"/>הזה והודו את שמך <milestone type="line" n="7"/>מחטאתם ישובון כי <milestone type="line" n="8"/>תענם</verse>
+<verse osisID="2Chr.6.27">ואתה תשמע <milestone type="line" n="9"/>השמים וסלחת לחטאת <milestone type="line" n="10"/>עבדיך ועמך ישראל <milestone type="line" n="11"/>כי תורם אל הדרך הטובה <milestone type="line" n="12"/>אשר ילכו בה ונתתה <milestone type="line" n="13"/>מטר על ארצך אשר <milestone type="line" n="14"/>נתתה לעמך לנחלה</verse>
+<verse osisID="2Chr.6.28"><milestone type="line" n="15"/>רעב כי יהיה <milestone type="line" n="16"/>בארץ דבר כי <seg type="x-duvidosa">יהיה</seg> <milestone type="line" n="17"/>שדפון וירקון ארבה <milestone type="line" n="18"/>וחסיל כי <seg type="x-duvidosa">יהיה</seg> כי <seg type="x-duvidosa">יצר</seg> <milestone type="line" n="19"/>לו <seg type="x-duvidosa">אויביו</seg> בארץ שעריו <milestone type="line" n="20"/>כל נגע <seg type="x-duvidosa">וכל</seg> מחלה</verse>
+<verse osisID="2Chr.6.29">כל <milestone type="line" n="21"/>תפלה כל תחנה אשר <milestone type="line" n="22"/><seg type="x-duvidosa">יהיה</seg> לכל האדם ולכל <milestone type="line" n="23"/>עמך ישראל אשר ידעו <milestone type="line" n="24"/>איש נגעו ומכאבו ופרש <milestone type="line" n="25"/>כפיו אל הבית הזה</verse>
+<verse osisID="2Chr.6.30"><milestone type="line" n="26"/>ואתה תשמע מן השמים <milestone type="line" n="27"/>מכון <seg type="x-duvidosa">שבתך</seg> וסלחת ונתתה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

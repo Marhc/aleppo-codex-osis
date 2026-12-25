@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p461-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.18">
+<verse osisID="2Chr.18.2"><milestone type="line" n="1"/>צֹאן וּבָקָר לָרֹב וְלָעָם אֲשֶׁר <milestone type="line" n="2"/>עִמּוֹ וַיְסִיתֵהוּ לַעֲלוֹת אֶל <milestone type="line" n="3"/><seg type="x-duvidosa">רָמֹוֹת</seg> גִּלְעָד</verse>
+<verse osisID="2Chr.18.3">וַיֹּאמֶר אַחְאָב <milestone type="line" n="4"/><seg type="x-duvidosa">מֶלֶךְ</seg> יִשְׂרָאֵל אֶל <seg type="x-duvidosa">יְהוֹשָׁפָט</seg> <milestone type="line" n="5"/>מֶלֶךְ יְהוּדָה הֲתֵלֵךְ עִמִּי <milestone type="line" n="6"/>רָמֹת גִּלְעָד וַיֹּאמֶר לוֹ כָּמוֹנִי <milestone type="line" n="7"/>כָמוֹךָ וּכְעַמְּךָ עַמִּי וְעִמְּךָ <milestone type="line" n="8"/>בַּמִּלְחָמָה</verse>
+<verse osisID="2Chr.18.4">וַיֹּאמֶר יְהוֹשָׁפָט <milestone type="line" n="9"/>אֶל מֶלֶךְ יִשְׂרָאֵל דְּרָשׁ נָא <milestone type="line" n="10"/>כַיּוֹם אֶת דְּבַר יְהוָה</verse>
+<verse osisID="2Chr.18.5">וַיִּקְבֹּץ <milestone type="line" n="11"/><seg type="x-duvidosa">מֶלֶךְ</seg> יִשְׂרָאֵל אֶת הַנְּבִאִים <milestone type="line" n="12"/>אַרְבַּע מֵאוֹת אִישׁ וַיֹּאמֶר <milestone type="line" n="13"/>אֲלֵהֶם הֲנֵלֵךְ אֶל רָמֹת גִּלְעָד <milestone type="line" n="14"/>לַמִּלְחָמָה אִם אֶחְדָּל וַיֹּאמְרוּ <milestone type="line" n="15"/>עֲלֵה וְיִתֵּן הָאֱלֹהִים בְּיַד <milestone type="line" n="16"/>הַמֶּלֶךְ</verse>
+<verse osisID="2Chr.18.6">וַיֹּאמֶר <seg type="x-duvidosa">יְהוֹשָׁפָט</seg> <milestone type="line" n="17"/>הַאֵין פֹּה נָבִיא לַיהוָה עוֹד <milestone type="line" n="18"/>וְנִדְרְשָׁה מֵאֹתוֹ</verse>
+<verse osisID="2Chr.18.7">וַיֹּאמֶר <seg type="x-duvidosa">מֶלֶךְ</seg> <milestone type="line" n="19"/>יִשְׂרָאֵל <seg type="x-duvidosa">אֶל</seg> יְהוֹשָׁפָט עוֹד <milestone type="line" n="20"/>אִישׁ אֶחָד לִדְרוֹשׁ אֶת <milestone type="line" n="21"/>יְהוָה מֵאֹתוֹ וַאֲנִי שְׂנֵאתִיהוּ <milestone type="line" n="22"/>כִּי <seg type="x-duvidosa">אֵינֶנּוּ</seg> מִתְנַבֵּא עָלַי לְטוֹבָה <milestone type="line" n="23"/>כִּי כָל יָמָיו לְרָעָה הוּא <milestone type="line" n="24"/>מִיכָיְהוּ בֶן יִמְלָא וַיֹּאמֶר <milestone type="line" n="25"/>יְהוֹשָׁפָט אַל יֹאמַר הַמֶּלֶךְ <milestone type="line" n="26"/>כֵּן</verse>
+<verse osisID="2Chr.18.8">וַיִּקְרָא מֶלֶךְ יִשְׂרָאֵל <milestone type="line" n="27"/>אֶל סָרִיס אֶחָד וַיֹּאמֶר <milestone type="line" n="28"/>מַהֵר <seg type="x-ketiv">מִיכָהוּ</seg><note type="variant" subType="x-incerta"><catchWord>מיכהו</catchWord><rdg type="x-qere-sem-nota"/></note> בֶן יִמְלָא</verse>
+<verse osisID="2Chr.18.9"><seg type="x-duvidosa">וּמֵלֶךְ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p456-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.12">
+<verse osisID="2Chr.12.2"><milestone type="line" n="1"/>כִּי מָעֲלוּ בַּיהוָה</verse>
+<verse osisID="2Chr.12.3">בְּאֶלֶף <milestone type="line" n="2"/>וּמָאתַיִם רֶכֶב וּבְשִׁשִּׁים אֶלֶף <milestone type="line" n="3"/>פָּרָשִׁים וְאֵין מִסְפָּר לָעָם <milestone type="line" n="4"/>אֲשֶׁר בָּאוּ עִמּוֹ מִמִּצְרַיִם <milestone type="line" n="5"/>לוּבִים סֻכִּיִּים וְכוּשִׁים</verse>
+<verse osisID="2Chr.12.4">וַיִּלְכֹּד <milestone type="line" n="6"/>אֶת עָרֵי הַמְּצֻרוֹת אֲשֶׁר <milestone type="line" n="7"/><seg type="x-duvidosa">לִיהוּדָה</seg> וַיָּבֹא עַד יְרוּשָׁלִָם</verse>
+<verse osisID="2Chr.12.5"><milestone type="line" n="8"/>וּשְׁמַעְיָה הַנָּבִיא <milestone type="line" n="9"/>בָּא אֶל רְחַבְעָם וְשָׂרֵי <milestone type="line" n="10"/>יְהוּדָה אֲשֶׁר נֶאֶסְפוּ אֶל <milestone type="line" n="11"/>יְרוּשָׁלִַם מִפְּנֵי שִׁישָׁק <milestone type="line" n="12"/>וַיֹּאמֶר לָהֶם כֹּה אָמַר יְהוָה <milestone type="line" n="13"/>אַתֶּם עֲזַבְתֶּם אֹתִי וְאַף <milestone type="line" n="14"/>אֲנִי עָזַבְתִּי אֶתְכֶם בְּיַד <milestone type="line" n="15"/>שִׁישָׁק</verse>
+<verse osisID="2Chr.12.6">וַיִּכָּנְעוּ שָׂרֵי <milestone type="line" n="16"/>יִשְׂרָאֵל וְהַמֶּלֶךְ וַיֹּאמְרוּ <milestone type="line" n="17"/>צַדִּיק יְהוָה</verse>
+<verse osisID="2Chr.12.7">וּבִרְאוֹת יְהוָה <milestone type="line" n="18"/>כִּי נִכְנָעוּ הָיָה דְבַר יְהוָה <milestone type="line" n="19"/>אֶל שְׁמַעְיָה לֵאמֹר <milestone type="line" n="20"/>נִכְנְעוּ לֹא אַשְׁחִיתֵם <milestone type="line" n="21"/>וְנָתַתִּי לָהֶם כִּמְעַט לִפְלֵיטָה <milestone type="line" n="22"/>וְלֹא תִתַּךְ חֲמָתִי בִּירוּשָׁלִַם <milestone type="line" n="23"/>בְּיַד שִׁישָׁק</verse>
+<verse osisID="2Chr.12.8">כִּי <seg type="x-duvidosa">יִהְיוּ</seg> לוֹ <milestone type="line" n="24"/>לַעֲבָדִים <seg type="x-duvidosa">וְיֵדְעוּ</seg> עֲבוֹדָתִי <milestone type="line" n="25"/>וַעֲבוֹדַת מַמְלְכוֹת הָאֲרָצוֹת</verse>
+<verse osisID="2Chr.12.9"><milestone type="line" n="26"/>וַיַּעַל שִׁישַׁק <seg type="x-duvidosa">מֶלֶךְ</seg> <milestone type="line" n="27"/>מִצְרַיִם עַל יְרוּשָׁלִַם וַיִּקַּח אֶת <milestone type="line" n="28"/>אֹצְרוֹת בֵּית יְהוָה וְאֶת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

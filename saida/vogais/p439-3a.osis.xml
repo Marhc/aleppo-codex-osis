@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p439-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.27">
+<verse osisID="1Chr.27.7"><milestone type="line" n="1"/>אֲחִי יוֹאָב וּזְבַדְיָה בְנוֹ <milestone type="line" n="2"/>אַחֲרָיו וְעַל מַחֲלֻקְתּוֹ עֶשְׂרִים <milestone type="line" n="3"/>וְאַרְבָּעָה אָלֶף</verse>
+<verse osisID="1Chr.27.8"><milestone type="line" n="4"/><seg type="x-duvidosa">הַחַמִישִׁי</seg> לַחֹדֶשׁ <milestone type="line" n="5"/>הַחֲמִישִׁי הַשַּׂר שַׁמְהוּת <milestone type="line" n="6"/>הַיִּזְרָח וְעַל מַחֲלֻקְתּוֹ <milestone type="line" n="7"/>עֶשְׂרִים וְאַרְבָּעָה אָלֶף</verse>
+<verse osisID="1Chr.27.9"><milestone type="line" n="8"/>הַשִּׁשִּׁי לַחֹדֶשׁ <milestone type="line" n="9"/>הַשִּׁשִּׁי עִירָא בֶן עִקֵּשׁ <milestone type="line" n="10"/>הַתְּקוֹעִי וְעַל מַחֲלֻקְתּוֹ <milestone type="line" n="11"/>עֶשְׂרִים וְאַרְבָּעָה אָלֶף</verse>
+<verse osisID="1Chr.27.10"><milestone type="line" n="12"/>הַשְּׁבִיעִי לַחֹדֶשׁ <milestone type="line" n="13"/>הַשְּׁבִיעִי חֶלֶץ <seg type="x-duvidosa">הַפְּלוֹנִי</seg> מִן <milestone type="line" n="14"/>בְּנֵי אֶפְרָיִם וְעַל <seg type="x-duvidosa">מַחֲלֻקְתּוֹ</seg> <milestone type="line" n="15"/>עֶשְׂרִים וְאַרְבָּעָה <seg type="x-duvidosa">אָלֶ<milestone type="line" n="16"/>ף</seg></verse>
+<verse osisID="1Chr.27.11"><seg type="x-duvidosa">הַשְׁמִינִי</seg> לַחֹדֶשׁ <milestone type="line" n="17"/>הַשְּׁמִינִי סִבְּכַי הַחֻשָׁתִי <milestone type="line" n="18"/>לַזַּרְחִי וְעַל מַחֲלֻקְתּוֹ <milestone type="line" n="19"/>עֶשְׂרִים וְאַרְבָּעָה אָלֶף</verse>
+<verse osisID="1Chr.27.12"><milestone type="line" n="20"/>הַתְּשִׁיעִי לַחֹדֶשׁ <milestone type="line" n="21"/>הַתְּשִׁיעִי <seg type="x-duvidosa">אֲבִיעֶזֶר</seg> הָעַנְּתֹתִי <milestone type="line" n="22"/><seg type="x-ketiv">לַבֵּניְמִינִי</seg><note type="variant" subType="x-incerta"><catchWord>לבנימיני</catchWord><rdg type="x-qere-sem-nota"/></note> וְעַל מַחֲלֻקְתּוֹ <milestone type="line" n="23"/>עֶשְׂרִים וְאַרְבָּעָה אָלֶף</verse>
+<verse osisID="1Chr.27.13"><milestone type="line" n="24"/><seg type="x-duvidosa">הָעֲשִׂירִי</seg> לַחֹדֶשׁ <milestone type="line" n="25"/>הָעֲשִׂירִי מַהְרַי <seg type="x-duvidosa">הַנְּטוֹפָתִי</seg> <milestone type="line" n="26"/><seg type="x-duvidosa">לַזַּרְחִי</seg> וְעַל <seg type="x-duvidosa">מַחֲלֻקְתּוֹ</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">עֶשְׂרִי</seg> <seg type="x-duvidosa">ם</seg> <seg type="x-duvidosa">וְאַרְבָּעָהָ</seg> <seg type="x-duvidosa">אֶ</seg></verse>
+<verse osisID="1Chr.27.14"><milestone type="line" n="28"/><seg type="x-duvidosa">עַשְבֵּי</seg> <seg type="x-duvidosa">עָשָׂר</seg> <seg type="x-duvidosa">לְעַשְׁתֵּי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

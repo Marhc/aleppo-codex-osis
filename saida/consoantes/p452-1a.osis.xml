@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p452-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.8">
+<verse osisID="2Chr.8.10"><milestone type="line" n="1"/><seg type="x-duvidosa">ואלה</seg> <seg type="x-duvidosa">שרי</seg> <seg type="x-ketiv">הנציבים</seg><note type="variant" subType="x-incerta"><catchWord>הנציבים</catchWord><rdg type="x-qere-sem-nota"/></note> אשר <milestone type="line" n="2"/>למלך שלמה חמשים <milestone type="line" n="3"/>ומאתים הרדים בעם</verse>
+<verse osisID="2Chr.8.11">ואת <milestone type="line" n="4"/>בת פרעה העלה שלמה <milestone type="line" n="5"/>מעיר דויד לבית אשר <milestone type="line" n="6"/>בנה לה כי אמר לא תשב <milestone type="line" n="7"/>אשה לי בבית דויד <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="8"/>ישראל <seg type="x-duvidosa">כי</seg> קדש המה <milestone type="line" n="9"/>אשר באה אליהם ארון</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

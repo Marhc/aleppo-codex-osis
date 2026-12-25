@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p442-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.28">
+<verse osisID="1Chr.28.21"><milestone type="line" n="1"/>וְהַשָּׂרִים וְכָל הָעָם לְכָל <milestone type="line" n="2"/>דְּבָרֶיךָ</verse>
+</chapter>
+<chapter osisID="1Chr.29">
+<verse osisID="1Chr.29.1">וַיֹּאמֶר <milestone type="line" n="3"/>דָּוִיד הַמֶּלֶךְ לְכָל הַקָּהָל <milestone type="line" n="4"/>שְׁלֹמֹה בְנִי אֶחָד בָּחַר בּוֹ <milestone type="line" n="5"/>אֱלֹהִים נַעַר וָרָךְ וְהַמְּלָאכָה <milestone type="line" n="6"/>גְדוֹלָה כִּי לֹא לְאָדָם הַבִּירָה <milestone type="line" n="7"/>כִּי לַיהוָה אֱלֹהִים</verse>
+<verse osisID="1Chr.29.2"><seg type="x-duvidosa">וּכְכָל</seg> כֹּחִי <milestone type="line" n="8"/>הֲכִינוֹתִי לְבֵית אֱלֹהַי הַזָּהָב <milestone type="line" n="9"/>לַזָּהָב וְהַכֶּסֶף לַכֶּסֶף וְהַנְּחֹשֶׁת <milestone type="line" n="10"/>לַנְּחֹשֶׁת הַבַּרְזֶל לַבַּרְזֶל <milestone type="line" n="11"/>וְהָעֵצִים לָעֵצִים אַבְנֵי <milestone type="line" n="12"/>שֹׁהַם וּמִלּוּאִים אַבְנֵי פוּךְ <milestone type="line" n="13"/>וְרִקְמָה וְכֹל אֶבֶן יְקָרָה <milestone type="line" n="14"/>וְאַבְנֵי שַׁיִשׁ לָרֹב</verse>
+<verse osisID="1Chr.29.3">וְעוֹד <milestone type="line" n="15"/>בִּרְצוֹתִי בְּבֵית אֱלֹהַי יֶשׁ <milestone type="line" n="16"/>לִי סְגֻלָּה זָהָב וָכָסֶף נָתַתִּי <milestone type="line" n="17"/>לְבֵית אֱלֹהַי לְמַעְלָה מִכָּל <milestone type="line" n="18"/>הֲכִינוֹתִי לְבֵית הַקֹּדֶשׁ</verse>
+<verse osisID="1Chr.29.4"><milestone type="line" n="19"/>שְׁלֹשֶׁת אֲלָפִים כִּכְּרֵי זָהָב <milestone type="line" n="20"/>מִזְּהַב אוֹפִיר וְשִׁבְעַת <milestone type="line" n="21"/>אֲלָפִים כִּכַּר כֶּסֶף מְזֻקָּק <milestone type="line" n="22"/>לָטוּחַ קִירוֹת הַבָּתִּים</verse>
+<verse osisID="1Chr.29.5"><milestone type="line" n="23"/>לַזָּהָב לַזָּהָב וְלַכֶּסֶף לַכֶּסֶף <milestone type="line" n="24"/><seg type="x-duvidosa">וּלְכָל</seg> מְלָאכָה בְּיַד חָרָשִׁים <milestone type="line" n="25"/>וּמִי מִתְנַדֵּב לְמַלֹּאות יָדוֹ <milestone type="line" n="26"/>הַיּוֹם לַיהוָה</verse>
+<verse osisID="1Chr.29.6">וַיִּתְנַדְּבוּ <milestone type="line" n="27"/>שָׂרֵי הָאָבוֹת וְשָׂרֵי שִׁבְטֵי <milestone type="line" n="28"/>יִשְׂרָאֵל וְשָׂרֵי הָאֲלָפִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p454-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.10">
+<verse osisID="2Chr.10.7"><milestone type="line" n="1"/>אם <seg type="x-duvidosa">תהיה</seg> לטוב להעם <milestone type="line" n="2"/>הזה ורציתם <seg type="x-duvidosa">ודברת</seg> אלהם <milestone type="line" n="3"/>דברים טובים והיו <seg type="x-duvidosa">לך</seg> <milestone type="line" n="4"/>עבדים כל הימים</verse>
+<verse osisID="2Chr.10.8">ויעזב <milestone type="line" n="5"/>את עצת הזקנים אשר <milestone type="line" n="6"/>יעצהו ויועץ את הילדים <milestone type="line" n="7"/>אשר גדלו אתו העמדים <milestone type="line" n="8"/>לפניו</verse>
+<verse osisID="2Chr.10.9">ויאמר אלהם מה <milestone type="line" n="9"/>אתם נועצים ונשיב דבר <milestone type="line" n="10"/>את העם הזה אשר דברו <milestone type="line" n="11"/>אלי לאמר הקל מן <milestone type="line" n="12"/>העל אשר נתן אביך <seg type="x-duvidosa">עלינו</seg></verse>
+<verse osisID="2Chr.10.10"><milestone type="line" n="13"/>וידברו אתו הילדים אשר <milestone type="line" n="14"/>גדלו אתו לאמר <seg type="x-duvidosa">כה</seg> <milestone type="line" n="15"/>תאמר לעם אשר דברו <milestone type="line" n="16"/><seg type="x-duvidosa">אליך</seg> לאמר אביך הכביד <milestone type="line" n="17"/>את עלנו ואתה הקל <milestone type="line" n="18"/>מעלינו כה תאמר אלהם <milestone type="line" n="19"/><seg type="x-duvidosa">קטני</seg> עבה ממתני אבי</verse>
+<verse osisID="2Chr.10.11"><milestone type="line" n="20"/>ועתה אבי העמיס עליכם <milestone type="line" n="21"/>על כבד ואני אסיף על <milestone type="line" n="22"/>עלכם אבי יסר אתכם <milestone type="line" n="23"/>בשוטים ואני <seg type="x-duvidosa">בעקרבים</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

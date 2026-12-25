@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p450-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.6">
+<verse osisID="2Chr.6.35"><milestone type="line" n="1"/>מן השמים את תפלתם ואת <milestone type="line" n="2"/>תחנתם ועשית משפטם</verse>
+<verse osisID="2Chr.6.36"><milestone type="line" n="3"/>כי יחטאו לך כי אין אדם <milestone type="line" n="4"/>אשר לא יחטא ואנפת <milestone type="line" n="5"/>בם ונתתם לפני אויב ושבום <milestone type="line" n="6"/>שוביהם אל ארץ רחוקה <milestone type="line" n="7"/>או קרובה</verse>
+<verse osisID="2Chr.6.37">והשיבו אל <milestone type="line" n="8"/>לבבם בארץ אשר נשבו <milestone type="line" n="9"/>שם ושבו והתחננו אליך <milestone type="line" n="10"/>בארץ שבים לאמר חטאנו <milestone type="line" n="11"/>העוינו ורשענו</verse>
+<verse osisID="2Chr.6.38">ושבו <milestone type="line" n="12"/>אליך בכל לבם ובכל <milestone type="line" n="13"/>נפשם בארץ שבים אשר <milestone type="line" n="14"/>שבו אתם <seg type="x-duvidosa">והתפללו</seg> דרך <milestone type="line" n="15"/>ארצם אשר נתתה <seg type="x-duvidosa">לאבותם</seg> <milestone type="line" n="16"/>והעיר אשר בחרת ולבית <milestone type="line" n="17"/>אשר בניתי לשמך</verse>
+<verse osisID="2Chr.6.39">ושמעת <milestone type="line" n="18"/>מן השמים ממכון שבתך <milestone type="line" n="19"/>את תפלתם ואת תחנתיהם <milestone type="line" n="20"/>ועשית משפטם וסלחת <milestone type="line" n="21"/>לעמך אשר חטאו לך</verse>
+<verse osisID="2Chr.6.40"><milestone type="line" n="22"/>עתה אלהי <seg type="x-duvidosa">יהיו</seg> נא עיניך <milestone type="line" n="23"/>פתחות ואזניך קשבות <milestone type="line" n="24"/>לתפלת המקום הזה</verse>
+<verse osisID="2Chr.6.41"><milestone type="line" n="25"/>ועתה קומה יהוה <milestone type="line" n="26"/>אלהים לנוחך אתה וארון <milestone type="line" n="27"/>עזך כהניך יהוה אלהים <milestone type="line" n="28"/>ילבשו תשועה וחסידיך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

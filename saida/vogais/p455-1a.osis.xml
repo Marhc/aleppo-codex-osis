@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p455-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.10">
+<verse osisID="2Chr.10.18"><milestone type="line" n="1"/>לָנוּס יְרוּשָׁלִָם</verse>
+<verse osisID="2Chr.10.19"><milestone type="line" n="2"/>וַיִּפְשְׁעוּ יִשְׂרָאֵל בְּבֵית <milestone type="line" n="3"/>דָּוִיד עַד הַיּוֹם הַזֶּה</verse>
+</chapter>
+<chapter osisID="2Chr.11">
+<verse osisID="2Chr.11.1">וַיָּבֹא <milestone type="line" n="4"/>רְחַבְעָם יְרוּשָׁלִַם <seg type="x-duvidosa">וַיַּקְהֵל</seg> <milestone type="line" n="5"/>אֶת בֵּית יְהוּדָה וּבִנְיָמִן <milestone type="line" n="6"/>מֵאָה וּשְׁמוֹנִים אֶלֶף בָּחוּר <milestone type="line" n="7"/>עֹשֵׂה מִלְחָמָה לְהִלָּחֵם <milestone type="line" n="8"/>עִם יִשְׂרָאֵל לְהָשִׁיב אֶת <milestone type="line" n="9"/>הַמַּמְלָכָה לִרְחַבְעָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
