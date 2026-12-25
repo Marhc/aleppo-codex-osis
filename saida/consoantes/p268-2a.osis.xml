@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p268-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.7">
+<verse osisID="Jer.7.3"><milestone type="line" n="1"/>צבאות אלהי ישראל <milestone type="line" n="2"/>היטיבו דרכיכם ומעלליכם <milestone type="line" n="3"/>ואשכנה אתכם <seg type="x-duvidosa">במקום</seg> <milestone type="line" n="4"/>הזה</verse>
+<verse osisID="Jer.7.4">אל תבטחו לכם אל <milestone type="line" n="5"/>דברי השקר לאמר <milestone type="line" n="6"/>היכל יהוה היכל יהוה <milestone type="line" n="7"/>היכל יהוה המה</verse>
+<verse osisID="Jer.7.5">כי אם <milestone type="line" n="8"/>היטיב תיטיבו את <milestone type="line" n="9"/>דרכיכם ואת מעלליכם <milestone type="line" n="10"/>אם עשו תעשו משפט <milestone type="line" n="11"/>בין איש ובין רעהו</verse>
+<verse osisID="Jer.7.6">גר <milestone type="line" n="12"/>יתום ואלמנה לא <milestone type="line" n="13"/>תעשקו ודם נקי אל <milestone type="line" n="14"/>תשפכו במקום הזה <milestone type="line" n="15"/>ואחרי אלהים אחרים לא <milestone type="line" n="16"/>תלכו לרע לכם</verse>
+<verse osisID="Jer.7.7">ושכנתי <milestone type="line" n="17"/>אתכם במקום הזה בארץ <milestone type="line" n="18"/>אשר נתתי לאבותיכם <milestone type="line" n="19"/>למן עולם ועד עולם</verse>
+<verse osisID="Jer.7.8"><milestone type="line" n="20"/>הנה אתם בטחים לכם <milestone type="line" n="21"/>על דברי השקר לבלתי <milestone type="line" n="22"/>הועיל</verse>
+<verse osisID="Jer.7.9">הגנב <seg type="x-duvidosa">רצח</seg> <seg type="x-duvidosa">ונאף</seg> <milestone type="line" n="23"/>והשבע לשקר וקטר <milestone type="line" n="24"/>לבעל והלך אחרי <milestone type="line" n="25"/>אלהים אחרים אשר <milestone type="line" n="26"/>לא ידעתם</verse>
+<verse osisID="Jer.7.10">ובאתם <milestone type="line" n="27"/>ועמדתם לפני בבית הזה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p267-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.6">
+<verse osisID="Jer.6.18"><milestone type="line" n="1"/>הַגּוֹיִם וּדְעִי עֵדָה אֶת <milestone type="line" n="2"/>אֲשֶׁר בָּם</verse>
+<verse osisID="Jer.6.19">שִׁמְעִי הָאָרֶץ <milestone type="line" n="3"/>הִנֵּה אָנֹכִי מֵבִיא רָעָה <milestone type="line" n="4"/>אֶל הָעָם הַזֶּה פְּרִי <milestone type="line" n="5"/>מַחְשְׁבוֹתָם כִּי עַל דְּבָרַי <milestone type="line" n="6"/>לֹא הִקְשִׁיבוּ וְתוֹרָתִי <milestone type="line" n="7"/>וַיִּמְאֲסוּ בָהּ</verse>
+<verse osisID="Jer.6.20">לָמָּה זֶּה <milestone type="line" n="8"/><seg type="x-duvidosa">לִי</seg> לְבוֹנָה מִשְּׁבָא תָבוֹא <milestone type="line" n="9"/>וְקָנֶה הַטּוֹב מֵאֶרֶץ <milestone type="line" n="10"/>מֶרְחָק עֹלוֹתֵיכֶם לֹא <milestone type="line" n="11"/>לְרָצוֹן וְזִבְחֵיכֶם לֹא <milestone type="line" n="12"/>עָרְבוּ לִי</verse>
+<verse osisID="Jer.6.21">לָכֵן כֹּה אָמַר <milestone type="line" n="13"/>יְהוָה הִנְנִי נֹתֵן אֶל הָעָם <milestone type="line" n="14"/>הַזֶּה מִכְשֹׁלִים וְכָשְׁלוּ <milestone type="line" n="15"/>בָם אָבוֹת וּבָנִים יַחְדָּו <milestone type="line" n="16"/>שָׁכֵן וְרֵעוֹ <seg type="x-ketiv"><seg type="x-duvidosa">יְאָבָדוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יאבדו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

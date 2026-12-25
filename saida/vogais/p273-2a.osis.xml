@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p273-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.10">
+<verse osisID="Jer.10.21"><milestone type="line" n="1"/>הָרֹעִים וְאֶת יְהוָה לֹא <milestone type="line" n="2"/>דָרָשׁוּ עַל כֵּן לֹא הִשְׂכִּילוּ <milestone type="line" n="3"/>וְכָל מַרְעִיתָם נָפוֹצָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

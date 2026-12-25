@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p288-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.23">
+<verse osisID="Jer.23.38"><milestone type="line" n="1"/>תֹּאמֵרוּ לָכֵן כֹּה אָמַר יְהוָה <milestone type="line" n="2"/>יַעַן אֲמָרְכֶם אֶת הַדָּבָר הַזֶּה <milestone type="line" n="3"/>מַשָּׂא יְהוָה וָאֶשְׁלַח אֲלֵיכֶם <milestone type="line" n="4"/>לֵאמֹר לֹא תֹאמְרוּ מַשָּׂא <milestone type="line" n="5"/>יְהוָה</verse>
+<verse osisID="Jer.23.39">לָכֵן הִנְנִי וְנָשִׁיתִי <milestone type="line" n="6"/>אֶתְכֶם נָשֹׁא וְנָטַשְׁתִּי <milestone type="line" n="7"/>אֶתְכֶם וְאֶת הָעִיר אֲשֶׁר <milestone type="line" n="8"/>נָתַתִּי לָכֶם וְלַאֲבוֹתֵיכֶם <milestone type="line" n="9"/>מֵעַל פָּנָי</verse>
+<verse osisID="Jer.23.40">וְנָתַתִּי עֲלֵיכֶם <milestone type="line" n="10"/>חֶרְפַּת עוֹלָם וּכְלִמּוּת עוֹלָם <milestone type="line" n="11"/>אֲשֶׁר לֹא תִשָּׁכֵחַ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

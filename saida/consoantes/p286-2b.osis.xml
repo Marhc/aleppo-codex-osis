@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p286-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.23">
+<verse osisID="Jer.23.1"><milestone type="line" n="17"/>הוי רעים מאבדים ומפצים <milestone type="line" n="18"/>את צאן מרעיתי נאם <milestone type="line" n="19"/>יהוה</verse>
+<verse osisID="Jer.23.2">לכן כה <milestone type="line" n="20"/>אמר יהוה אלהי ישראל <milestone type="line" n="21"/>על הרעים הרעים את <milestone type="line" n="22"/>עמי אתם הפצתם את <milestone type="line" n="23"/>צאני ותדחום ולא פקדתם <milestone type="line" n="24"/>אתם הנני <seg type="x-duvidosa">פקד</seg> עליכם <milestone type="line" n="25"/>את רע מעלליכם נאם <milestone type="line" n="26"/>יהוה</verse>
+<verse osisID="Jer.23.3">ואני אקבץ את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

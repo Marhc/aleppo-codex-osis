@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p282-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.18">
+<verse osisID="Jer.18.13"><milestone type="line" n="5"/>לכן כה אמר יהוה שאלו <milestone type="line" n="6"/>נא בגוים מי שמע כאלה <milestone type="line" n="7"/>שעררת עשתה מאד <milestone type="line" n="8"/>בתולת ישראל</verse>
+<verse osisID="Jer.18.14">היעזב <milestone type="line" n="9"/>מצור שדי שלג לבנון <milestone type="line" n="10"/>אם ינתשו מים זרים קרים <milestone type="line" n="11"/>נוזלים</verse>
+<verse osisID="Jer.18.15">כי שכחני עמי <milestone type="line" n="12"/>לשוא יקטרו ויכשלום <milestone type="line" n="13"/>בדרכיהם שבילי עולם <milestone type="line" n="14"/>ללכת נתיבות דרך לא <milestone type="line" n="15"/>סלולה</verse>
+<verse osisID="Jer.18.16">לשום ארצם <milestone type="line" n="16"/>לשמה <seg type="x-ketiv"><seg type="x-duvidosa">שרוקת</seg></seg><note type="variant" subType="x-incerta"><catchWord>שרוקת</catchWord><rdg type="x-qere-sem-nota"/></note> עולם כל <milestone type="line" n="17"/>עובר עליה ישם ויניד <milestone type="line" n="18"/>בראשו</verse>
+<verse osisID="Jer.18.17">כרוח קדים <milestone type="line" n="19"/>אפיצם לפני אויב <seg type="x-duvidosa">ערף</seg> <milestone type="line" n="20"/>ולא פנים אראם ביום <milestone type="line" n="21"/>אידם</verse>
+<verse osisID="Jer.18.18">ויאמרו <milestone type="line" n="22"/>לכו <seg type="x-duvidosa">ונחשבה</seg> על ירמיהו <milestone type="line" n="23"/>מחשבות כי לא תאבד <milestone type="line" n="24"/>תורה מכהן ועצה מחכם <milestone type="line" n="25"/>ודבר מנביא לכו ונכהו <milestone type="line" n="26"/>בלשון ואל נקשיבה אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p291-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.26">
+<verse osisID="Jer.26.7"><milestone type="line" n="21"/>וַֽיִּשְׁמְע֛וּ הַכֹּהֲנִ֥ים וְהַנְּבִאִ֖ים <milestone type="line" n="22"/>וְכָל־הָעָ֑ם אֶֽת־יִרְמְיָ֔הוּ מְדַבֵּ֛ר <milestone type="line" n="23"/>אֶת־הַדְּבָרִ֥ים הָאֵ֖לֶּה בְּבֵ֥ית <milestone type="line" n="24"/>יְהוָֽה</verse>
+<verse osisID="Jer.26.8">וַיְהִ֣י׀ כְּכַלּ֣וֹת יִרְמְיָ֗הוּ <milestone type="line" n="25"/>לְדַבֵּר֙ אֵ֣ת כָּל־אֲשֶׁר־צִוָּ֣ה <milestone type="line" n="26"/>יְהוָ֔ה לְדַבֵּ֖ר אֶל־כָּל־הָעָ֑ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

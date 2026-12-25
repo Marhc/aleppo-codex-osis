@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p273-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.11">
+<verse osisID="Jer.11.6"><milestone type="line" n="15"/>ויאמר יהוה אלי <seg type="x-duvidosa">קרא</seg> <milestone type="line" n="16"/>את כל הדברים האלה <milestone type="line" n="17"/>בערי יהודה ובחצות <milestone type="line" n="18"/>ירושלם לאמר שמעו <milestone type="line" n="19"/>את דברי הברית הזאת <milestone type="line" n="20"/>ועשיתם אותם</verse>
+<verse osisID="Jer.11.7">כי העד <milestone type="line" n="21"/>העדתי באבותיכם ביום <milestone type="line" n="22"/>העלותי אותם מארץ <milestone type="line" n="23"/>מצרים ועד היום הזה <milestone type="line" n="24"/>השכם והעד <seg type="x-duvidosa">לאמר</seg> <milestone type="line" n="25"/>שמעו בקולי</verse>
+<verse osisID="Jer.11.8">ולא <seg type="x-duvidosa">שמעו</seg> <milestone type="line" n="26"/>ולא הטו את אזנם <seg type="x-duvidosa">וילכו</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">איש</seg> בשרירות לבם <seg type="x-duvidosa">הרע</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

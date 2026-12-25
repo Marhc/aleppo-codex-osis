@@ -1,0 +1,7 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9e99d5c09c,leitura,vogais,20,הִ[נֵּ֥]ה־,נֵּ֥,נֵ֥,נֵּֽ,,certeza
+780bf9ca42,leitura,acentos,21,וְ[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+9893746e17,conferir,,23,הַ[הֲ]רֵגָ֥ה,הֲ,הֲ,הֲ,,certeza
+a24759e22b,conferir,,24,[עֲ]צַ֨ת,עֲ,עֲ,עֲ,,certeza
+783d5e8538,leitura,vogais,25,[וִ]ירוּשָׁלִַם֨,וִ,וְ,וִ,,certeza
+b8ad5f7bf4,variante?,acentos,25,וִירוּשָׁ[לִַ]ם֨,לִַ,לִַ,לִַ֨,,certeza

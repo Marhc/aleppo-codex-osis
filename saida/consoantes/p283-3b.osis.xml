@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p283-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.20">
+<verse osisID="Jer.20.7"><milestone type="line" n="17"/>פתיתני יהוה ואפת חזקתני <milestone type="line" n="18"/>ותוכל הייתי לשחוק כל <milestone type="line" n="19"/>היום כלה לעג לי</verse>
+<verse osisID="Jer.20.8">כי מדי <milestone type="line" n="20"/>אדבר אזעק חמס ושד <milestone type="line" n="21"/>אקרא כי היה דבר יהוה <milestone type="line" n="22"/>לי לחרפה ולקלס כל <milestone type="line" n="23"/>היום</verse>
+<verse osisID="Jer.20.9">ואמרתי לא אזכרנו <milestone type="line" n="24"/>ולא אדבר עוד בשמו <milestone type="line" n="25"/>והיה בלבי כאש בערת <milestone type="line" n="26"/>עצר בעצמתי ונלאיתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

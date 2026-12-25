@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p271-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.9">
+<verse osisID="Jer.9.14"><milestone type="line" n="15"/>לכן כה אמר יהוה צבאות <milestone type="line" n="16"/>אלהי ישראל הנני <milestone type="line" n="17"/>מאכילם את העם הזה <milestone type="line" n="18"/>לענה והשקיתים מי <milestone type="line" n="19"/>ראש</verse>
+<verse osisID="Jer.9.15">והפצותים <seg type="x-duvidosa">בגוים</seg> <milestone type="line" n="20"/>אשר לא ידעו המה <milestone type="line" n="21"/>ואבותם ושלחתי אחריהם <milestone type="line" n="22"/>את החרב עד כלותי <milestone type="line" n="23"/>אותם</verse>
+<verse osisID="Jer.9.16"><milestone type="line" n="24"/>כה אמר יהוה צבאות <milestone type="line" n="25"/>התבוננו וקראו <seg type="x-duvidosa">למקוננות</seg> <milestone type="line" n="26"/>ותבואינה ואל החכמות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

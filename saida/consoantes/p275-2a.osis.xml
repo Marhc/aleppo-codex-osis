@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p275-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.12">
+<verse osisID="Jer.12.11"><milestone type="line" n="1"/>כי אין איש שם על לב</verse>
+<verse osisID="Jer.12.12"><milestone type="line" n="2"/>על כל שפים במדבר <milestone type="line" n="3"/>באו <seg type="x-duvidosa">שדדים</seg> כי חרב ליהוה <milestone type="line" n="4"/><seg type="x-duvidosa">אכלה</seg> מקצה ארץ ועד <milestone type="line" n="5"/>קצה הארץ אין שלום <milestone type="line" n="6"/>לכל בשר</verse>
+<verse osisID="Jer.12.13">זרעו <milestone type="line" n="7"/>חטים וקצים קצרו נחלו <milestone type="line" n="8"/>לא יועלו ובשו מתבואתיכם <milestone type="line" n="9"/>מחרון אף יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

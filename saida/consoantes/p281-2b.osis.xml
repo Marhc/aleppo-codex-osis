@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p281-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.18">
+<verse osisID="Jer.18.1"><milestone type="line" n="18"/>הדבר אשר היה אל ירמיהו <milestone type="line" n="19"/>מאת יהוה לאמר</verse>
+<verse osisID="Jer.18.2">קום <milestone type="line" n="20"/>וירדת בית היוצר ושמה <milestone type="line" n="21"/>אשמיעך את דברי</verse>
+<verse osisID="Jer.18.3">וארד <milestone type="line" n="22"/>בית היוצר <seg type="x-ketiv"><seg type="x-duvidosa">והנהו</seg></seg><note type="variant" subType="x-incerta"><catchWord>והנהו</catchWord><rdg type="x-qere-sem-nota"/></note> עשה <milestone type="line" n="23"/>מלאכה על האבנים</verse>
+<verse osisID="Jer.18.4"><milestone type="line" n="24"/>ונשחת הכלי אשר הוא <milestone type="line" n="25"/>עשה בחמר ביד היוצר <milestone type="line" n="26"/>ושב ויעשהו כלי אחר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

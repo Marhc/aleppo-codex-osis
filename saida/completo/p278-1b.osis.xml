@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p278-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.14">
+<verse osisID="Jer.14.20"><milestone type="line" n="2"/>כִּ֥י חָטָ֖אנוּ לָֽךְ</verse>
+<verse osisID="Jer.14.21">אַל־תִּנְאַץ֙ <milestone type="line" n="3"/>לְמַ֣עַן שִׁמְךָ֔ אַל־תְּנַבֵּ֖ל כִּסֵּ֣א <milestone type="line" n="4"/>כְבוֹדֶ֑ךָ זְכֹ֕ר אַל־תָּפֵ֥ר בְּרִיתְךָ֖ <milestone type="line" n="5"/>אִתָּֽנוּ</verse>
+<verse osisID="Jer.14.22">הֲיֵ֨שׁ בְּהַבְלֵ֤י הַגּוֹיִם֙ <milestone type="line" n="6"/>מַגְשִׁמִ֔ים וְאִם־הַשָּׁמַ֖יִם יִתְּנ֣וּ <milestone type="line" n="7"/>רְבִבִ֑ים הֲלֹ֨א אַתָּה־ה֜וּא <milestone type="line" n="8"/>יְהוָ֤ה אֱלֹהֵ֨ינוּ֙ <seg type="x-duvidosa">וּנְקַוֶּה־</seg>לָּ֔ךְ <milestone type="line" n="9"/>כִּֽי־אַתָּ֥ה עָשִׂ֖יתָ אֶת־כָּל־אֵֽלֶּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

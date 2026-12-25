@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+839975f8fb,leitura,vogais,1,הֶ[חֱ]זֻקַ֔תְנוּ,חֱ,חֶ,חֱ,,certeza
+1479722487,leitura,vogais,1,הֶחֱ[זֻ]קַ֔תְנוּ,זֻ,ז,זִ,,certeza
+5eed8646f3,variante?,consoantes,1,הֶחֱזֻ[]קַ֔תְנוּ,,,י,,certeza
+bef8c80d3b,variante?,consoantes,2,תֵּ֥צְא[וּ֨],וּ֨,וּ֨,י,,certeza
+33f82e67d0,variante?,consoantes,3,תֵּלֵ֑כ[וּ],וּ,וּ,י,,certeza
+a28c4ddb88,conferir,,6,[עֲ]שִׂ֣י,עֲ,עֲ,עֲ,,certeza
+f635a5a4c5,leitura,acentos,11,כֻּלָּ[ם֩],ם֩,ם֨,ם֙,,certeza
+1b7abe3bf3,variante?,acentos,11,[ס]וֹדֲרִ֔ים,ס,ס,סֽ,,certeza
+bc7666b380,variante?,consoantes,11,סוֹ[דֲ]רִ֔ים,דֲ,דֲ,רְ,,certeza
+1a2e64fb07,variante?,vogais,14,מַ[פֶּ֔]חַ,פֶּ֔,פֶּ֔,פֻּ֔,,certeza
+17c1591c1f,variante?,consoantes,17,יְהוָ֖ה[],,,בָּהֶֽם,,certeza
+f14965c533,qere esperado,qere,2,תֵּ֥צְאוּ֨,sem nota,sem nota,תצאו,,revisar
+be34bac12a,qere esperado,qere,3,תֵּלֵ֑כוּ,sem nota,sem nota,תלכו,,revisar
+30b8dcff32,qere esperado,qere,14,מֵאֵ֖שׁתַּ֣ם,sem nota,sem nota,מאש תם,,revisar

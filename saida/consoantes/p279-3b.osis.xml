@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p279-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.16">
+<verse osisID="Jer.16.14"><milestone type="line" n="15"/>לכן הנה ימים באים נאם <milestone type="line" n="16"/>יהוה ולא יאמר עוד חי <milestone type="line" n="17"/>יהוה אשר העלה את <milestone type="line" n="18"/>בני ישראל מארץ מצרים</verse>
+<verse osisID="Jer.16.15"><milestone type="line" n="19"/>כי אם חי יהוה אשר העלה <milestone type="line" n="20"/>את בני ישראל מארץ <milestone type="line" n="21"/>צפון ומכל הארצות אשר <milestone type="line" n="22"/>הדיחם שמה והשבתים <milestone type="line" n="23"/>על אדמתם אשר נתתי <milestone type="line" n="24"/>לאבותם</verse>
+<verse osisID="Jer.16.16"><milestone type="line" n="25"/>הנני שלח <seg type="x-ketiv"><seg type="x-duvidosa">לדוגים</seg></seg><note type="variant" subType="x-incerta"><catchWord>לדוגים</catchWord><rdg type="x-qere-sem-nota"/></note> רבים <milestone type="line" n="26"/>נאם יהוה ודיגום ואחרי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

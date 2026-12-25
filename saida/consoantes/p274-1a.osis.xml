@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p274-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.11">
+<verse osisID="Jer.11.8"><milestone type="line" n="1"/>ואביא עליהם את כל דברי <milestone type="line" n="2"/>הברית הזאת אשר <seg type="x-duvidosa">צויתי</seg> <milestone type="line" n="3"/>לעשות ולא עשו</verse>
+<verse osisID="Jer.11.9"><milestone type="line" n="4"/>ויאמר יהוה אלי <milestone type="line" n="5"/>נמצא קשר באיש יהודה <milestone type="line" n="6"/>ובישבי ירושלם</verse>
+<verse osisID="Jer.11.10"><seg type="x-duvidosa">שבו</seg> <milestone type="line" n="7"/>על עונת אבותם הראשנים <milestone type="line" n="8"/>אשר מאנו לשמוע את <milestone type="line" n="9"/>דברי והמה הלכו אחרי <milestone type="line" n="10"/>אלהים אחרים לעבדם <milestone type="line" n="11"/>הפרו בית ישראל ובית <milestone type="line" n="12"/>יהודה את בריתי אשר <milestone type="line" n="13"/>כרתי את אבותם</verse>
+<verse osisID="Jer.11.11"><milestone type="line" n="14"/>לכן כה אמר יהוה <milestone type="line" n="15"/>הנני מביא אליהם רעה <milestone type="line" n="16"/>אשר לא יוכלו לצאת <milestone type="line" n="17"/>ממנה וזעקו אלי ולא <milestone type="line" n="18"/>אשמע אליהם</verse>
+<verse osisID="Jer.11.12"><seg type="x-duvidosa">והלכו</seg> ערי <milestone type="line" n="19"/>יהודה <seg type="x-duvidosa">וישבי</seg> ירושלם <milestone type="line" n="20"/>וזעקו אל האלהים אשר <milestone type="line" n="21"/>הם מקטרים להם והושע <milestone type="line" n="22"/>לא יושיעו להם בעת <milestone type="line" n="23"/>רעתם</verse>
+<verse osisID="Jer.11.13">כי מספר עריך <milestone type="line" n="24"/>היו אלהיך יהודה ומספר <milestone type="line" n="25"/>חצות ירושלם שמתם <milestone type="line" n="26"/>מזבחות לבשת מזבחות <milestone type="line" n="27"/>לקטר לבעל</verse>
+<verse osisID="Jer.11.14"><milestone type="line" n="28"/>ואתה אל תתפלל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

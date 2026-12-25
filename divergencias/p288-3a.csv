@@ -1,0 +1,5 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1fd866b690,leitura,consoantes,1,טֹ[ב֣]וֹת,ב֣,כ֣,ב֣,,certeza
+07e0e7e25d,leitura,acentos,2,וְ[הָ֥]רָעוֹת֨,הָ֥,הָ,הָֽ,,certeza
+cc1ff333b6,conferir,,3,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+a94676f2f2,leitura,acentos,3,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza

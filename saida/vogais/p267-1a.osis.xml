@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p267-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.6">
+<verse osisID="Jer.6.4"><milestone type="line" n="1"/>מִלְחָמָה קוּמוּ וְנַעֲלֶה <milestone type="line" n="2"/>בַצָּהֳרָיִם אוֹי לָנוּ <seg type="x-duvidosa">כִּי</seg> פָנָה הַיּוֹם <milestone type="line" n="3"/>כִּי <seg type="x-duvidosa">יִנָּטוּ</seg> צִלְלֵי עָרֶב</verse>
+<verse osisID="Jer.6.5">קוּמוּ <milestone type="line" n="4"/>וְנַעֲלֶה בַלָּיְלָה וְנַשְׁחִיתָה <milestone type="line" n="5"/>אַרְמְנוֹתֶיהָ</verse>
+<verse osisID="Jer.6.6"><milestone type="line" n="6"/>כִּי כֹה אָמַר יְהוָה צְבָאוֹת <milestone type="line" n="7"/>כִּרְתוּ עֵצָה וְשִׁפְכוּ עַל <milestone type="line" n="8"/>יְרוּשָׁלִַם <seg type="x-duvidosa">סֹלְלָה</seg> הִיא הָעִיר <milestone type="line" n="9"/>הָפְקַד כֻּלָּהּ עֹשֶׁק בְּקִרְבָּהּ</verse>
+<verse osisID="Jer.6.7"><milestone type="line" n="10"/>כְּהָקִיר <seg type="x-ketiv"><seg type="x-duvidosa">בַּור</seg></seg><note type="variant" subType="x-incerta"><catchWord>בור</catchWord><rdg type="x-qere-sem-nota"/></note> מֵימֶיהָ כֵּן <milestone type="line" n="11"/>הֵקֵרָה רָעָתָהּ חָמָס וָשֹׁד <milestone type="line" n="12"/>יִשָּׁמַע בָּהּ עַל פָּנַי תָּמִיד <milestone type="line" n="13"/>חֳלִי וּמַכָּה</verse>
+<verse osisID="Jer.6.8"><seg type="x-duvidosa">הִוָּסְרִי</seg> יְרוּשָׁלִַם <milestone type="line" n="14"/>פֶּן תֵּקַע נַפְשִׁי מִמֵּךְ פֶּן <milestone type="line" n="15"/>אֲשִׂימֵךְ שְׁמָמָה אֶרֶץ <milestone type="line" n="16"/>לוֹא נוֹשָׁבָה</verse>
+<verse osisID="Jer.6.9"><milestone type="line" n="17"/>כֹּה אָמַר <seg type="x-duvidosa">יְהֹוָה</seg> צְבָאוֹת עוֹלֵל <milestone type="line" n="18"/><seg type="x-duvidosa">יְעוֹלְלוּ</seg> כַגֶּפֶן שְׁאֵרִית <milestone type="line" n="19"/>יִשְׂרָאֵל הָשֵׁב <seg type="x-duvidosa">יָדְךָ</seg> כְּבוֹצֵר <milestone type="line" n="20"/>עַל סַלְסִלּוֹת</verse>
+<verse osisID="Jer.6.10">עַל מִי <milestone type="line" n="21"/>אֲדַבְּרָה וְאָעִידָה וְיִשְׁמָעוּ <milestone type="line" n="22"/>הִנֵּה עֲרֵלָה אָזְנָם וְלֹא <milestone type="line" n="23"/>יוּכְלוּ לְהַקְשִׁיב הִנֵּה דְבַר <milestone type="line" n="24"/>יְהוָה הָיָה לָהֶם לְחֶרְפָּה <milestone type="line" n="25"/>לֹא יַחְפְּצוּ בוֹ</verse>
+<verse osisID="Jer.6.11">וְאֵת חֲמַת <milestone type="line" n="26"/>יְהוָה מָלֵאתִי נִלְאֵיתִי <milestone type="line" n="27"/>הָכִיל שְׁפֹךְ עַל עוֹלָל בַּחוּץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

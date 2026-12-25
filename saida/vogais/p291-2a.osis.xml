@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p291-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.26">
+<verse osisID="Jer.26.8"><milestone type="line" n="1"/>וַיִּתְפְּשׂוּ אֹתוֹ הַכֹּהֲנִים וְהַנְּבִאִים <milestone type="line" n="2"/>וְכָל הָעָם לֵאמֹר מוֹת תָּמוּת</verse>
+<verse osisID="Jer.26.9"><milestone type="line" n="3"/>מַדּוּעַ נִבֵּיתָ בְשֵׁם יְהוָה <milestone type="line" n="4"/>לֵאמֹר <seg type="x-duvidosa">כְּשִׁלוֹ</seg> <seg type="x-duvidosa">יִהְיֶה</seg> הַבַּיִת <milestone type="line" n="5"/>הַזֶּה וְהָעִיר הַזֹּאת תֶּחֱרַב <milestone type="line" n="6"/>מֵאֵין יוֹשֵׁב וַיִּקָּהֵל כָּל <milestone type="line" n="7"/>הָעָם אֶל יִרְמְיָהוּ בְּבֵית <milestone type="line" n="8"/>יְהוָה</verse>
+<verse osisID="Jer.26.10">וַיִּשְׁמְעוּ שָׂרֵי יְהוּדָה <milestone type="line" n="9"/>אֵת הַדְּבָרִים הָאֵלֶּה וַיַּעֲלוּ <milestone type="line" n="10"/>מִבֵּית הַמֶּלֶךְ בֵּית יְהוָה <milestone type="line" n="11"/>וַיֵּשְׁבוּ בְּפֶתַח שַׁעַר יְהוָה <milestone type="line" n="12"/>הֶחָדָשׁ</verse>
+<verse osisID="Jer.26.11"><milestone type="line" n="13"/>וַיֹּאמְרוּ הַכֹּהֲנִים וְהַנְּבִאִים <milestone type="line" n="14"/>אֶל הַשָּׂרִים וְאֶל כָּל הָעָם <milestone type="line" n="15"/>לֵאמֹר מִשְׁפַּט מָוֶת לָאִישׁ <milestone type="line" n="16"/>הַזֶּה כִּי נִבָּא אֶל הָעִיר <milestone type="line" n="17"/>הַזֹּאת כַּאֲשֶׁר שְׁמַעְתֶּם <milestone type="line" n="18"/>בְּאָזְנֵיכֶם</verse>
+<verse osisID="Jer.26.12">וַיֹּאמֶר יִרְמְיָהוּ <milestone type="line" n="19"/>אֶל כָּל הַשָּׂרִים וְאֶל כָּל <milestone type="line" n="20"/>הָעָם לֵאמֹר יְהוָה שְׁלָחַנִי <milestone type="line" n="21"/>לְהִנָּבֵא אֶל הַבַּיִת הַזֶּה וְאֶל <milestone type="line" n="22"/>הָעִיר הַזֹּאת אֵת כָּל <milestone type="line" n="23"/>הַדְּבָרִים אֲשֶׁר שְׁמַעְתֶּם</verse>
+<verse osisID="Jer.26.13"><milestone type="line" n="24"/>וְעַתָּה הֵיטִיבוּ דַרְכֵיכֶם <milestone type="line" n="25"/><seg type="x-duvidosa">וּמַעַלְלֵיכֶם</seg> וְשִׁמְעוּ בְּקוֹל <milestone type="line" n="26"/>יְהוָה אֱלֹהֵיכֶם וְיִנָּחֵם יְהוָה <milestone type="line" n="27"/>אֶל הָרָעָה אֲשֶׁר דִּבֶּר עֲלֵיכֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

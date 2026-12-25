@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p269-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.7">
+<verse osisID="Jer.7.16"><milestone type="line" n="1"/>ואתה אל <seg type="x-duvidosa">תתפלל</seg> בעד העם <milestone type="line" n="2"/>הזה ואל תשא בעדם רנה <milestone type="line" n="3"/>ותפלה ואל תפגע בי <seg type="x-duvidosa">כי</seg> <milestone type="line" n="4"/>אינני שמע אתך</verse>
+<verse osisID="Jer.7.17">האינך <milestone type="line" n="5"/>ראה מה המה עשים בערי <milestone type="line" n="6"/>יהודה ובחצות ירושלם</verse>
+<verse osisID="Jer.7.18"><milestone type="line" n="7"/>הבנים מלקטים עצים <milestone type="line" n="8"/>והאבות מבערים את <milestone type="line" n="9"/>האש והנשים לשות <milestone type="line" n="10"/>בצק לעשות כונים <milestone type="line" n="11"/>למלכת השמים והסך <milestone type="line" n="12"/>נסכים לאלהים אחרים <milestone type="line" n="13"/>למען הכעסני</verse>
+<verse osisID="Jer.7.19">האתי הם <milestone type="line" n="14"/>מכעסים נאם יהוה הלוא <milestone type="line" n="15"/>אתם למען בשת פניהם</verse>
+<verse osisID="Jer.7.20"><milestone type="line" n="16"/>לכן כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="17"/>הנה אפי וחמתי נתכת <milestone type="line" n="18"/>אל המקום הזה על <seg type="x-duvidosa">האדם</seg> <milestone type="line" n="19"/>ועל הבהמה ועל עץ <milestone type="line" n="20"/>השדה ועל פרי האדמה <milestone type="line" n="21"/>ובערה ולא תכבה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

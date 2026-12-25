@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p276-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.13">
+<verse osisID="Jer.13.9"><milestone type="line" n="1"/>אשחית את גאון יהודה <milestone type="line" n="2"/>ואת גאון ירושלם הרב</verse>
+<verse osisID="Jer.13.10"><milestone type="line" n="3"/>העם הזה הרע המאנים <milestone type="line" n="4"/>לשמוע את דברי ההלכים <milestone type="line" n="5"/>בשררות לבם וילכו אחרי <milestone type="line" n="6"/>אלהים אחרים לעבדם <milestone type="line" n="7"/>ולהשתחות להם ויהי <milestone type="line" n="8"/>כאזור הזה אשר <seg type="x-duvidosa">לא</seg> יצלח <milestone type="line" n="9"/>לכל</verse>
+<verse osisID="Jer.13.11">כי כאשר <milestone type="line" n="10"/>ידבק האזור אל מתני <milestone type="line" n="11"/>איש כן הדבקתי אלי <milestone type="line" n="12"/>את כל בית ישראל ואת <milestone type="line" n="13"/>כל בית יהודה נאם יהוה <milestone type="line" n="14"/><seg type="x-duvidosa">להיות</seg> לי לעם ולשם <milestone type="line" n="15"/>ולתהלה ולתפארת ולא <milestone type="line" n="16"/>שמעו</verse>
+<verse osisID="Jer.13.12">ואמרת אליהם <milestone type="line" n="17"/>את הדבר הזה <milestone type="line" n="18"/>כה אמר יהוה אלהי <milestone type="line" n="19"/>ישראל כל נבל ימלא <milestone type="line" n="20"/>יין ואמרו אליך <seg type="x-duvidosa">הידע</seg> <milestone type="line" n="21"/>לא נדע כי כל נבל ימלא <milestone type="line" n="22"/>יין</verse>
+<verse osisID="Jer.13.13">ואמרת אליהם כה <milestone type="line" n="23"/>אמר יהוה הנני ממלא <milestone type="line" n="24"/>את כל ישבי <seg type="x-duvidosa">הארץ</seg> <seg type="x-duvidosa">הזאת</seg> <milestone type="line" n="25"/>ואת המלכים הישבים <milestone type="line" n="26"/>לדוד על כסאו ואת <milestone type="line" n="27"/>הכהנים ואת הנביאים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

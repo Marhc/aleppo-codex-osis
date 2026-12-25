@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p284-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.20">
+<verse osisID="Jer.20.9"><milestone type="line" n="1"/>כַּֽלְכֵ֖ל וְלֹ֥א אוּכָֽל</verse>
+<verse osisID="Jer.20.10">כִּ֣י שָׁמַ֜עְתִּי <milestone type="line" n="2"/>דִּבַּ֣ת רַבִּים֮ מָג֣וֹר מִסָּבִיב֒ הַגִּ֨ידוּ֙ <milestone type="line" n="3"/>וְנַגִּידֶ֔נּוּ כֹּ֚ל אֱנ֣וֹשׁ <seg type="x-duvidosa">שְׁלֹוֹמִ֔י</seg> <milestone type="line" n="4"/>שֹׁמְרֵ֖י צַלְעִ֑י אוּלַ֤י יְפֻתֶּה֙ <milestone type="line" n="5"/>וְנ֣וּכְלָה ל֔וֹ וְנִקְחָ֥ה נִקְמָתֵ֖נוּ <milestone type="line" n="6"/>מִמֶּֽנּוּ</verse>
+<verse osisID="Jer.20.11">וַיהוָ֤ה אוֹתִי֙ כְּגִבּ֣וֹר <milestone type="line" n="7"/>עָרִ֔יץ עַל־כֵּ֛ן רֹדְפַ֥י יִכָּשְׁל֖וּ <milestone type="line" n="8"/>וְלֹ֣א יֻכָ֑לוּ <seg type="x-duvidosa">בֹּ֤שׁוּ</seg> מְאֹד֙ כִּי־לֹ֣א <milestone type="line" n="9"/>הִשְׂכִּ֔ילוּ כְּלִמַּ֥ת עוֹלָ֖ם לֹ֥א <milestone type="line" n="10"/>תִשָּׁכֵֽחַ</verse>
+<verse osisID="Jer.20.12">וַיהוָ֤ה צְבָאוֹת֙ בֹּחֵ֣ן <milestone type="line" n="11"/>צַדִּ֔יק רֹאֶ֥ה כְלָי֖וֹת וָלֵ֑ב <milestone type="line" n="12"/>אֶרְאֶ֤ה נִקְמָֽתְךָ֙ מֵהֶ֔ם כִּ֥י <milestone type="line" n="13"/>אֵלֶ֖יךָ גִּלִּ֥יתִי אֶת־רִיבִֽי</verse>
+<verse osisID="Jer.20.13"><milestone type="line" n="14"/>שִׁ֚ירוּ לַֽיהוָ֔ה הַֽלְל֖וּ <milestone type="line" n="15"/>אֶת־יְהוָ֑ה כִּ֥י הִצִּ֛יל אֶת־<milestone type="line" n="16"/>נֶ֥פֶשׁ אֶבְי֖וֹן מִיַּ֥ד מְרֵעִֽים</verse>
+<verse osisID="Jer.20.14"><milestone type="line" n="17"/>אָר֣וּר הַיּ֔וֹם אֲשֶׁ֥ר <milestone type="line" n="18"/>יֻלַּ֖דְתִּי בּ֑וֹ י֛וֹם אֲשֶׁר־יְלָדַ֥תְנִי <milestone type="line" n="19"/>אִמִּ֖י אַל־יְהִ֥י בָרֽוּךְ</verse>
+<verse osisID="Jer.20.15">אָר֣וּר <milestone type="line" n="20"/>הָאִ֗ישׁ אֲשֶׁ֨ר בִּשַּׂ֤ר אֶת־<milestone type="line" n="21"/>אָבִי֙ לֵאמֹ֔ר יֻֽלַּד־לְךָ֖ בֵּ֣ן <milestone type="line" n="22"/>זָכָ֑ר שַׂמֵּ֖חַ <seg type="x-duvidosa">שִׂמְּחָֽהוּ</seg></verse>
+<verse osisID="Jer.20.16">וְהָיָה֙ <milestone type="line" n="23"/>הָאִ֣ישׁ הַה֔וּא כֶּעָרִ֛ים אֲשֶׁר־<milestone type="line" n="24"/>הָפַ֥ךְ יְהוָ֖ה וְלֹ֣א נִחָ֑ם וְשָׁמַ֤ע <milestone type="line" n="25"/>זְעָקָה֙ בַּבֹּ֔קֶר וּתְרוּעָ֖ה בְּעֵ֥ת <milestone type="line" n="26"/>צָהֳרָֽיִם</verse>
+<verse osisID="Jer.20.17">אֲשֶׁ֥ר לֹא־<seg type="x-duvidosa">מוֹתְתַ֖נִי</seg> <milestone type="line" n="27"/>מֵרָ֑חֶם וַתְּהִי־לִ֤י אִמִּי֙ קִבְרִ֔י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

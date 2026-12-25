@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p289-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.8"><milestone type="line" n="13"/>לָכֵ֕ן כֹּ֥ה אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת <milestone type="line" n="14"/>יַ֕עַן אֲשֶׁ֥ר לֹֽא־שְׁמַעְתֶּ֖ם <milestone type="line" n="15"/>אֶת־דְּבָרָֽי</verse>
+<verse osisID="Jer.25.9">הִנְנִ֣י שֹׁלֵ֡חַ <milestone type="line" n="16"/>וְלָקַחְתִּי֩ אֶת־כָּל־מִשְׁפְּח֨וֹת <milestone type="line" n="17"/>צָפ֜וֹן נְאֻם־יְהוָ֗ה וְאֶל־<milestone type="line" n="18"/>נְבוּכַדְרֶאצַּ֣ר מֶלֶךְ־בָּבֶל֮ <milestone type="line" n="19"/>עַבְדִּי֒ וַהֲבִ֨אֹתִ֜ים עַל־הָאָ֤רֶץ <milestone type="line" n="20"/>הַזֹּאת֙ וְעַל־יֹ֣שְׁבֶ֔יהָ וְעַ֛ל <milestone type="line" n="21"/>כָּל־הַגּוֹיִ֥ם הָאֵ֖לֶּה סָבִ֑יב <milestone type="line" n="22"/>וְהַ֣חֲרַמְתִּ֔ים וְשַׂמְתִּים֙ לְשַׁמָּ֣ה <milestone type="line" n="23"/>וְלִשְׁרֵקָ֔ה וּלְחָרְב֖וֹת עוֹלָֽם</verse>
+<verse osisID="Jer.25.10"><milestone type="line" n="24"/>וְהַאֲבַדְתִּ֣י מֵהֶ֗ם ק֤וֹל שָׂשׂוֹן֙ <milestone type="line" n="25"/>וְק֣וֹל שִׂמְחָ֔ה ק֥וֹל חָתָ֖ן וְק֣וֹל <milestone type="line" n="26"/>כַּלָּ֑ה ק֥וֹל רֵחַ֖יִם וְא֥וֹר נֵֽר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

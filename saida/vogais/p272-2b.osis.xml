@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p272-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.10">
+<verse osisID="Jer.10.1"><milestone type="line" n="12"/>שִׁמְעוּ אֶת הַדָּבָר אֲשֶׁר <milestone type="line" n="13"/>דִּבֶּר יְהוָה עֲלֵיכֶם בֵּית <milestone type="line" n="14"/>יִשְׂרָאֵל</verse>
+<verse osisID="Jer.10.2">כֹּה אָמַר יְהוָה <milestone type="line" n="15"/>אֶל דֶּרֶךְ הַגּוֹיִם אַל <milestone type="line" n="16"/>תִּלְמָדוּ וּמֵאֹתוֹת הַשָּׁמַיִם <milestone type="line" n="17"/>אַל תֵּחָתּוּ כִּי יֵחַתּוּ הַגּוֹיִם <milestone type="line" n="18"/>מֵהֵמָּה</verse>
+<verse osisID="Jer.10.3">כִּי חֻקּוֹת הָעַמִּים <milestone type="line" n="19"/>הֶבֶל הוּא כִּי עֵץ מִיַּעַר <milestone type="line" n="20"/>כְּרָתוֹ מַעֲשֵׂה יְדֵי חָרָשׁ <milestone type="line" n="21"/>בַּמַּעֲצָד</verse>
+<verse osisID="Jer.10.4">בְּכֶסֶף וּבְזָהָב <milestone type="line" n="22"/>יְיַפֵּהוּ בְּמַסְמְרוֹת <milestone type="line" n="23"/>וּבְמַקָּבוֹת יְחַזְּקוּם וְלוֹא <milestone type="line" n="24"/>יָפִיק</verse>
+<verse osisID="Jer.10.5">כְּתֹמֶר מִקְשָׁה <milestone type="line" n="25"/>הֵמָּה וְלֹא יְדַבֵּרוּ נָשׂוֹא <milestone type="line" n="26"/>יִנָּשׂוּא כִּי לֹא יִצְעָדוּ אַל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

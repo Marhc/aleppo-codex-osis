@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p282-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.18">
+<verse osisID="Jer.18.11"><milestone type="line" n="1"/>וְהֵיטִ֥יבוּ דַרְכֵיכֶ֖ם וּמַעַלְלֵיכֶֽם</verse>
+<verse osisID="Jer.18.12"><milestone type="line" n="2"/>וְאָמְר֖וּ נוֹאָ֑שׁ כִּֽי־אַחֲרֵ֤י <milestone type="line" n="3"/>מַחְשְׁבוֹתֵ֨ינוּ֙ נֵלֵ֔ךְ וְאִ֛ישׁ <milestone type="line" n="4"/>שְׁרִר֥וּת לִבּֽוֹ־הָרָ֖ע נַעֲשֶֽׂה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

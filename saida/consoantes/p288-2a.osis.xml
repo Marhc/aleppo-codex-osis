@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p288-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.23">
+<verse osisID="Jer.23.38"><milestone type="line" n="1"/>תאמרו לכן כה אמר יהוה <milestone type="line" n="2"/>יען אמרכם את הדבר הזה <milestone type="line" n="3"/>משא יהוה ואשלח אליכם <milestone type="line" n="4"/>לאמר לא תאמרו משא <milestone type="line" n="5"/>יהוה</verse>
+<verse osisID="Jer.23.39">לכן הנני ונשיתי <milestone type="line" n="6"/>אתכם נשא ונטשתי <milestone type="line" n="7"/>אתכם ואת העיר אשר <milestone type="line" n="8"/>נתתי לכם ולאבותיכם <milestone type="line" n="9"/>מעל פני</verse>
+<verse osisID="Jer.23.40">ונתתי עליכם <milestone type="line" n="10"/>חרפת עולם וכלמות עולם <milestone type="line" n="11"/>אשר לא תשכח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

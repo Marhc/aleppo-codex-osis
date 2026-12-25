@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+6a9563ffb8,leitura,vogais,2,[יָ]קָּבֶ֑ר,יָ,יִ,יִ,,certeza
+af597cf176,leitura,vogais,2,יָקָּ[בֶ֑]ר,בֶ֑,בֵ֑,בֵ֑,,certeza
+441938e92f,conferir,,3,לְשַׁ[עֲ]רֵ֥י,עֲ,עֲ,עֲ,,certeza
+fdf7427f28,leitura,vogais,3,לְשַׁעֲ[רֵ֥]י,רֵ֥,רִ֥,רֵ֥,,certeza
+31b3243bcb,conferir,,4,[עֲ]לִ֤י,עֲ,עֲ,עֲ,,certeza
+12cb6b1163,leitura,vogais,4,וּ֥[צָ]עָ֔קִי,צָ,צְ,צְ,,certeza
+0c328c3fee,leitura,vogais acentos,5,קוֹ[לֵ֑]ךְ,לֵ֑,לֶּ,לֵ֑,,certeza
+5f67b2d247,conferir,,5,וְצַ֥[עֲ]קִי֨,עֲ,עֲ,עֲ,,certeza
+f9c8ef4622,variante?,acentos,6,[מֵ]עֲבָרִ֔ים,מֵ,מֵ,מֵֽ,,certeza
+121c6c9c23,conferir,,6,מֵ[עֲ]בָרִ֔ים,עֲ,עֲ,עֲ,,certeza
+cb56e9fde2,conferir,,7,מְאַ[הֲ]בָ֥יִךְ,הֲ,הֲ,הֲ,,certeza
+8728eb9400,leitura,acentos,10,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+40b950d52a,leitura,vogais,11,רֹעַ֨[יִ]ךְ֨,יִ,יִּ,יִ,,certeza
+8f3211b54d,leitura,consoantes,11,[ד֔]וּחַ,ד֔,ר֔,ר֔,,certeza
+d71745bb2d,conferir,,11,וּ֥מְאַ[הֲ]בַ֖יִךְ,הֲ,הֲ,הֲ,,certeza
+c4006c0bcd,leitura,acentos,12,בַּשְּׁ[בִ֣]י,בִ֣,בִ,בִ֣,,certeza
+a0fa750893,variante?,vogais,14,יֹשַׁבְ[תִּ֨]י,תִּ֨,תִּ֨,תְּ֙,,certeza
+03126b57b3,leitura,vogais,14,מְקֻנַּ֖נְ[תְּ]י,תְּ,תִּ,תְּ,,certeza
+72300b96fd,leitura,acentos,15,[בָּ]אֲרָזִ֑ים,בָּ,בָּ֥,בָּֽ,,certeza
+80bb7b8bb5,conferir,,15,בָּ[אֲ]רָזִ֑ים,אֲ,אֲ,אֲ,,certeza
+9a478b9ee0,conferir,,16,[חֲ]בָלִ֔ים,חֲ,חֲ,חֲ,,certeza
+f47e4de7d7,conferir,,18,יִ[הְ]יֶ֞ה,הְ,הְ,הְ,,certeza
+05450404de,leitura,acentos,18,יְ[ה]וֹיָקִים֨,ה,ה֥,הֽ,,certeza
+8cbd101a12,leitura,vogais,20,אֶתְּ[קֵ֥]נְךָּ,קֵ֥,קֶ֥,קֶֽ,,certeza
+b929811e5b,conferir,,22,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+653a68611d,leitura,vogais,24,נְבוּכַדְרֶא[צַּ֥]ר,צַּ֥,צַ֥,צַּ֥,,certeza
+c58d3da424,leitura,acentos,24,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+e4cfb160e1,variante?,acentos,25,וְ[הֵ]טַלְתִּ֣י,הֵ,הֵ,הֵֽ,,certeza
+005cbaf02e,conferir,,26,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+d429c4ed6c,leitura,acentos,27,אַ[חֶ]רֶ֔ת,חֶ,חֶ֔,חֶ֔,,certeza
+4cec3a6161,leitura,acentos,27,אַחֶ[רֶ֔]ת,רֶ֔,רֶ,רֶ,,certeza
+2427bb5624,conferir,,28,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+1d514871ce,qere esperado,qere,14,יֹשַׁבְתִּ֨י,sem nota,sem nota,ישבת,,revisar
+8b7a4a9110,qere esperado,qere,14,מְקֻנַּ֖נְתְּי,sem nota,sem nota,מקננת,,revisar

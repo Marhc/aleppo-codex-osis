@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p272-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.10">
+<verse osisID="Jer.10.11"><milestone type="line" n="20"/>כדנה תאמרון להום <milestone type="line" n="21"/>אלהיא די שמיא <milestone type="line" n="22"/>וארקא לא עבדו יאבדו <milestone type="line" n="23"/>מארעא ומן תחות שמיא <milestone type="line" n="24"/>אלה</verse>
+<verse osisID="Jer.10.12">עשה <milestone type="line" n="25"/>ארץ בכחו מכין תבל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p281-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.18">
+<verse osisID="Jer.18.1"><milestone type="line" n="18"/>הַדָּבָר֙ אֲשֶׁ֣ר הָיָ֣ה אֶֽל־יִרְמְיָ֔הוּ <milestone type="line" n="19"/>מֵאֵ֥ת יְהוָ֖ה לֵאמֹֽר</verse>
+<verse osisID="Jer.18.2">ק֥וּם <milestone type="line" n="20"/>וְיָרַדְתָּ֖ בֵּ֣ית הַיּוֹצֵ֑ר וְשָׁ֖מָּה <milestone type="line" n="21"/>אַשְׁמִיעֲךָ֥ אֶת־דְּבָרָֽי</verse>
+<verse osisID="Jer.18.3">וָאֵרֵ֖ד <milestone type="line" n="22"/>בֵּ֣ית הַיּוֹצֵ֑ר <seg type="x-ketiv"><seg type="x-duvidosa">וְהִנֵּהוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>והנהו</catchWord><rdg type="x-qere-sem-nota"/></note> עֹשֶׂ֥ה <milestone type="line" n="23"/>מְלָאכָ֖ה עַל־הָאָבְנָֽיִם</verse>
+<verse osisID="Jer.18.4"><milestone type="line" n="24"/>וְנִשְׁחַ֣ת הַכְּלִ֗י אֲשֶׁ֨ר ה֥וּא <milestone type="line" n="25"/>עֹשֶׂ֛ה בַּחֹ֖מֶר בְּיַ֣ד הַיּוֹצֵ֑ר <milestone type="line" n="26"/>וְשָׁ֗ב וַֽיַּעֲשֵׂ֨הוּ֙ כְּלִ֣י אַחֵ֔ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

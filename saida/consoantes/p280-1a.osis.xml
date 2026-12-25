@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p280-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.16">
+<verse osisID="Jer.16.16"><milestone type="line" n="1"/>כן אשלח לרבים צידים <milestone type="line" n="2"/>וצדום מעל כל הר ומעל <milestone type="line" n="3"/>כל גבעה ומנקיקי הסלעים</verse>
+<verse osisID="Jer.16.17"><milestone type="line" n="4"/>כי עיני על כל דרכיהם לא <milestone type="line" n="5"/>נסתרו מלפני ולא <seg type="x-duvidosa">נצפן</seg> עונם <milestone type="line" n="6"/>מנגד עיני</verse>
+<verse osisID="Jer.16.18">ושלמתי ראשונה <milestone type="line" n="7"/>משנה עונם וחטאתם על <milestone type="line" n="8"/>חללם את ארצי בנבלת <milestone type="line" n="9"/>שקוציהם ותועבותיהם <milestone type="line" n="10"/>מלאו את נחלתי</verse>
+<verse osisID="Jer.16.19"><milestone type="line" n="11"/>יהוה עזי ומעזי ומנוסי <milestone type="line" n="12"/>ביום צרה אליך גוים יבאו <milestone type="line" n="13"/>מאפסי ארץ ויאמרו אך <milestone type="line" n="14"/>שקר נחלו אבותינו הבל <milestone type="line" n="15"/>ואין בם מועיל</verse>
+<verse osisID="Jer.16.20">היעשה <milestone type="line" n="16"/>לו אדם אלהים והמה לא <milestone type="line" n="17"/>אלהים</verse>
+<verse osisID="Jer.16.21">לכן הנני מודיעם <milestone type="line" n="18"/>בפעם הזאת אודיעם את <milestone type="line" n="19"/>ידי ואת גבורתי וידעו <seg type="x-duvidosa">כי</seg> <milestone type="line" n="20"/>שמי יהוה</verse>
+</chapter>
+<chapter osisID="Jer.17">
+<verse osisID="Jer.17.1"><milestone type="line" n="21"/>חטאת יהודה כתובה <milestone type="line" n="22"/>בעט ברזל בצפרן שמיר <milestone type="line" n="23"/>חרושה על לוח לבם <milestone type="line" n="24"/>ולקרנות מזבחותיכם</verse>
+<verse osisID="Jer.17.2">כזכר <milestone type="line" n="25"/>בניהם מזבחותם ואשריהם <milestone type="line" n="26"/>על עץ רענן על גבעות <milestone type="line" n="27"/>הגבהות</verse>
+<verse osisID="Jer.17.3">הררי בשדה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

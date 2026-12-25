@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p287-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.23">
+<verse osisID="Jer.23.9"><milestone type="line" n="1"/>לַנְּבִאִ֞ים נִשְׁבַּ֧ר לִבִּ֣י בְקִרְבִּ֗י <milestone type="line" n="2"/>רָֽחֲפוּ֙ כָּל־עַצְמוֹתַ֔י הָיִ֨יתִי֙ <milestone type="line" n="3"/>כְּאִ֣ישׁ שִׁכּ֔וֹר וּכְגֶ֖בֶר עֲבָ֣רוֹ <milestone type="line" n="4"/>יָ֑יִן מִפְּנֵ֣י יְהוָ֔ה וּמִפְּנֵ֖י דִּבְרֵ֥י <milestone type="line" n="5"/>קָדְשֽׁוֹ</verse>
+<verse osisID="Jer.23.10">כִּ֤י מְנָֽאֲפִים֙ מָלְאָ֣ה <milestone type="line" n="6"/>הָאָ֔רֶץ כִּֽי־מִפְּנֵ֤י אָלָה֙ אָבְלָ֣ה <milestone type="line" n="7"/>הָאָ֔רֶץ יָבְשׁ֖וּ נְא֣וֹת מִדְבָּ֑ר <milestone type="line" n="8"/>וַתְּהִ֤י מְרֽוּצָתָם֙ רָעָ֔ה וּגְבוּרָתָ֖ם <milestone type="line" n="9"/>לֹא־כֵֽן</verse>
+<verse osisID="Jer.23.11">כִּֽי־גַם־נָבִ֥יא גַם־כֹּהֵ֖ן <milestone type="line" n="10"/>חָנֵ֑פוּ גַּם־בְּבֵיתִ֛י מָצָ֥אתִי <milestone type="line" n="11"/>רָעָתָ֖ם נְאֻם־יְהוָֽה</verse>
+<verse osisID="Jer.23.12">לָכֵן֩ יִהְיֶ֨ה <milestone type="line" n="12"/>דַרְכָּ֜ם לָהֶ֗ם כַּחֲלַקְלַקּוֹת֙ <milestone type="line" n="13"/>בָּאֲפֵלָ֔ה יִדַּ֖חוּ וְנָ֣פְלוּ בָ֑הּ כִּי־<milestone type="line" n="14"/>אָבִ֨יא עֲלֵיהֶ֥ם רָעָ֛ה שְׁנַ֥ת <milestone type="line" n="15"/>פְּקֻדָּתָ֖ם נְאֻם־יְהוָֽה</verse>
+<verse osisID="Jer.23.13">וּבִנְבִיאֵ֥י <milestone type="line" n="16"/>שֹׁמְר֖וֹן רָאִ֣יתִי תִפְלָ֑ה <milestone type="line" n="17"/>הִנַּבְּא֣וּ בַבַּ֔עַל וַיַּתְע֥וּ אֶת־<milestone type="line" n="18"/>עַמִּ֖י אֶת־יִשְׂרָאֵֽל</verse>
+<verse osisID="Jer.23.14">וּבִנְבִאֵ֨י <milestone type="line" n="19"/>יְרוּשָׁלִַ֜ם רָאִ֣יתִי שַׁעֲרוּרָ֗ה <milestone type="line" n="20"/>נָא֞וֹף וְהָלֹ֤ךְ בַּשֶּׁ֨קֶר֙ וְחִזְּקוּ֙ <milestone type="line" n="21"/>יְדֵ֣י מְרֵעִ֔ים לְבִ֨לְתִּי־שָׁ֔בוּ <milestone type="line" n="22"/>אִ֖ישׁ מֵרָעָת֑וֹ הָיוּ־לִ֤י כֻלָּם֙ <milestone type="line" n="23"/>כִּסְדֹ֔ם וְיֹשְׁבֶ֖יהָ כַּעֲמֹרָֽה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

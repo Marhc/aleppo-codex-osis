@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p275-3c (vogais)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.13">
+<verse osisID="Jer.13.8"><milestone type="line" n="24"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Jer.13.9"><milestone type="line" n="25"/>כֹּה אָמַר יְהוָה כָּכָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

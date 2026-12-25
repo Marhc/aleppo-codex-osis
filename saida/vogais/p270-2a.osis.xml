@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p270-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.8">
+<verse osisID="Jer.8.5"><milestone type="line" n="1"/>מְשֻׁבָה נִצַּחַת הֶחֱזִיקוּ <milestone type="line" n="2"/>בַּתַּרְמִית מֵאֲנוּ לָשׁוּב</verse>
+<verse osisID="Jer.8.6"><milestone type="line" n="3"/>הִקְשַׁבְתִּי וָאֶשְׁמָע לוֹא <milestone type="line" n="4"/>כֵן יְדַבֵּרוּ אֵין אִישׁ נִחָם <milestone type="line" n="5"/>עַל רָעָתוֹ לֵאמֹר מֶה <milestone type="line" n="6"/>עָשִׂיתִי כֻּלֹּה שָׁב <seg type="x-ketiv"><seg type="x-duvidosa">במְר<milestone type="line" n="7"/>צָותָם</seg></seg><note type="variant" subType="x-incerta"><catchWord>במרצותם</catchWord><rdg type="x-qere-sem-nota"/></note> כְּסוּס שׁוֹטֵף <milestone type="line" n="8"/>בַּמִּלְחָמָה</verse>
+<verse osisID="Jer.8.7">גַּם חֲסִידָה <milestone type="line" n="9"/>בַשָּׁמַיִם יָדְעָה מוֹעֲדֶיהָ <milestone type="line" n="10"/>וְתֹר <seg type="x-ketiv">וְסִוס</seg><note type="variant" subType="x-incerta"><catchWord>וסוס</catchWord><rdg type="x-qere-sem-nota"/></note> וְעָגוּר שָׁמְרוּ <milestone type="line" n="11"/>אֶת עֵת בֹּאָנָה וְעַמִּי <milestone type="line" n="12"/>לֹא יָדְעוּ אֵת מִשְׁפַּט <milestone type="line" n="13"/>יְהוָה</verse>
+<verse osisID="Jer.8.8">אֵיכָה תֹאמְרוּ <milestone type="line" n="14"/>חֲכָמִים אֲנַחְנוּ וְתוֹרַת <milestone type="line" n="15"/>יְהוָה אִתָּנוּ אָכֵן הִנֵּה <milestone type="line" n="16"/>לַשֶּׁקֶר עָשָׂה עֵט שֶׁקֶר <milestone type="line" n="17"/>סֹפְרִים</verse>
+<verse osisID="Jer.8.9">הֹבִישׁוּ חֲכָמִים חַתּוּ <milestone type="line" n="18"/>וַיִּלָּכֵדוּ הִנֵּה בִדְבַר יְהוָה <milestone type="line" n="19"/>מָאָסוּ וְחָכְמַת מֶה לָהֶם</verse>
+<verse osisID="Jer.8.10"><milestone type="line" n="20"/>לָכֵן אֶתֵּן אֶת נְשֵׁיהֶם <milestone type="line" n="21"/>לַאֲחֵרִים שְׂדוֹתֵיהֶם <milestone type="line" n="22"/>לְיוֹרְשִׁים כִּי מִקָּטֹן וְעַד <milestone type="line" n="23"/>גָּדוֹל כֻּלֹּה בֹּצֵעַ בָּצַע <milestone type="line" n="24"/>מִנָּבִיא וְעַד כֹּהֵן כֻּלֹּה <milestone type="line" n="25"/>עֹשֶׂה שָּׁקֶר</verse>
+<verse osisID="Jer.8.11">וַיְרַפּוּ אֶת <milestone type="line" n="26"/>שֶׁבֶר בַּת עַמִּי עַל נְקַלָּה <milestone type="line" n="27"/>לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

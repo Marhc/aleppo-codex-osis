@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p289-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.5"><milestone type="line" n="1"/>נא איש מדרכו הרעה <milestone type="line" n="2"/>ומרע מעלליכם ושבו <milestone type="line" n="3"/>על האדמה אשר נתן <milestone type="line" n="4"/>יהוה לכם ולאבותיכם <milestone type="line" n="5"/>למן עולם ועד עולם</verse>
+<verse osisID="Jer.25.6">ואל <milestone type="line" n="6"/>תלכו אחרי אלהים אחרים <milestone type="line" n="7"/>לעבדם ולהשתחות להם <milestone type="line" n="8"/>ולא תכעיסו אותי במעשה <milestone type="line" n="9"/>ידיכם ולא ארע לכם</verse>
+<verse osisID="Jer.25.7">ולא <milestone type="line" n="10"/>שמעתם אלי נאם יהוה <milestone type="line" n="11"/>למען <seg type="x-ketiv">הכעסוני</seg><note type="variant" subType="x-incerta"><catchWord>הכעסוני</catchWord><rdg type="x-qere-sem-nota"/></note> במעשה <milestone type="line" n="12"/>ידיכם לרע לכם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

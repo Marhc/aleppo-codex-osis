@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p278-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.14">
+<verse osisID="Jer.14.20"><milestone type="line" n="2"/>כי חטאנו לך</verse>
+<verse osisID="Jer.14.21">אל תנאץ <milestone type="line" n="3"/>למען שמך אל תנבל כסא <milestone type="line" n="4"/>כבודך זכר אל תפר בריתך <milestone type="line" n="5"/>אתנו</verse>
+<verse osisID="Jer.14.22">היש בהבלי הגוים <milestone type="line" n="6"/>מגשמים ואם השמים יתנו <milestone type="line" n="7"/>רבבים הלא אתה הוא <milestone type="line" n="8"/>יהוה אלהינו <seg type="x-duvidosa">ונקוה</seg> לך <milestone type="line" n="9"/>כי אתה עשית את כל אלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

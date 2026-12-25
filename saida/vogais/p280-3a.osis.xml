@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p280-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.17">
+<verse osisID="Jer.17.10"><milestone type="line" n="1"/>מַעֲלָלָיו</verse>
+<verse osisID="Jer.17.11">קֹרֵא <milestone type="line" n="2"/>דָגַר וְלֹא יָלָד עֹשֶׂה עֹשֶׁר <milestone type="line" n="3"/>וְלֹא <seg type="x-duvidosa">בְמִשְׁפָט</seg> בַּחֲצִי <seg type="x-ketiv">יָמָו</seg><note type="variant" subType="x-incerta"><catchWord>ימו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/>יַעַזְבֶנּוּ וּבְאַחֲרִיתוֹ יִהְיֶה <milestone type="line" n="5"/>נָבָל</verse>
+<verse osisID="Jer.17.12">כִּסֵּא כָבוֹד מָרוֹם <milestone type="line" n="6"/>מֵרִאשׁוֹן מְקוֹם מִקְדָּשֵׁנוּ</verse>
+<verse osisID="Jer.17.13"><milestone type="line" n="7"/>מִקְוֵה יִשְׂרָאֵל יְהוָה <milestone type="line" n="8"/>כָּל עֹזְבֶיךָ יֵבֹשׁוּ <seg type="x-ketiv"><seg type="x-duvidosa">יְסוּרַי</seg></seg><note type="variant" subType="x-incerta"><catchWord>יסורי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="9"/>בָּאָרֶץ יִכָּתֵבוּ כִּי עָזְבוּ <milestone type="line" n="10"/>מְקוֹר מַיִם חַיִּים אֶת יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

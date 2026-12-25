@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p270-3a (completo)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.8">
+<verse osisID="Jer.8.11"><milestone type="line" n="1"/>שָׁלֽוֹם</verse>
+<verse osisID="Jer.8.12">הֹבִ֕שׁוּ כִּ֥י תוֹעֵבָ֖ה <milestone type="line" n="2"/>עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵבֹ֗שׁוּ <milestone type="line" n="3"/>וְהִכָּלֵם֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֣וּ <milestone type="line" n="4"/>בַנֹּפְלִ֗ים בְּעֵ֧ת פְּקֻדָּתָ֛ם <milestone type="line" n="5"/>יִכָּשְׁל֖וּ אָמַ֥ר יְהוָֽה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

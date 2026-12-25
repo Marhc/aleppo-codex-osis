@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p265-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.4">
+<verse osisID="Jer.4.29"><milestone type="line" n="1"/>בָּהֵן אִישׁ</verse>
+<verse osisID="Jer.4.30"><seg type="x-ketiv"><seg type="x-duvidosa">וְאַתְּי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ואתי</catchWord><rdg type="x-qere-sem-nota"/></note> שָׁדוּד מַה <milestone type="line" n="2"/>תַּעֲשִׂי כִּי תִלְבְּשִׁי שָׁנִי <seg type="x-duvidosa">כִּי</seg> <milestone type="line" n="3"/>תַעְדִּי <seg type="x-duvidosa">עֲדִי</seg> זָהָב כִּי תִקְרְעִי <milestone type="line" n="4"/>בַפּוּךְ עֵינַיִךְ לַשָּׁוְא תִּתְיַפִּי <milestone type="line" n="5"/>מָאֲסוּ בָךְ עֹגְבִים נַפְשֵׁךְ <milestone type="line" n="6"/>יְבַקֵּשׁוּ</verse>
+<verse osisID="Jer.4.31">כִּי קוֹל כְּחוֹלָה <milestone type="line" n="7"/>שָׁמַעְתִּי צָרָה כְּמַבְכִּירָה <milestone type="line" n="8"/>קוֹל בַּת צִיּוֹן תִּתְיַפֵּחַ <milestone type="line" n="9"/>תְּפָרֵשׂ כַּפֶּיהָ אוֹי נָא לִי <milestone type="line" n="10"/>כִּי עָיְפָה נַפְשִׁי לְהֹרְגִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

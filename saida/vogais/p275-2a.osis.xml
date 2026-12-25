@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p275-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.12">
+<verse osisID="Jer.12.11"><milestone type="line" n="1"/>כִּי אֵין אִישׁ שָׂם עַל לֵב</verse>
+<verse osisID="Jer.12.12"><milestone type="line" n="2"/>עַל כָּל שְׁפָיִם בַּמִּדְבָּר <milestone type="line" n="3"/>בָּאוּ <seg type="x-duvidosa">שֹׁדְדִים</seg> כִּי חֶרֶב לַיהוָה <milestone type="line" n="4"/><seg type="x-duvidosa">אֹכְלָה</seg> מִקְצֵה אֶרֶץ וְעַד <milestone type="line" n="5"/>קְצֵה הָאָרֶץ אֵין שָׁלוֹם <milestone type="line" n="6"/>לְכָל בָּשָׂר</verse>
+<verse osisID="Jer.12.13">זָרְעוּ <milestone type="line" n="7"/>חִטִּים וְקֹצִים קָצָרוּ נֶחְלוּ <milestone type="line" n="8"/>לֹא יוֹעִלוּ וּבֹשׁוּ מִתְּבוּאֹתֵיכֶם <milestone type="line" n="9"/>מֵחֲרוֹן אַף יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

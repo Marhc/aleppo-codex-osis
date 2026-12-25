@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p286-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.23">
+<verse osisID="Jer.23.1"><milestone type="line" n="17"/>הוֹי רֹעִים מְאַבְּדִים וּמְפִצִים <milestone type="line" n="18"/>אֶת צֹאן מַרְעִיתִי נְאֻם <milestone type="line" n="19"/>יְהוָה</verse>
+<verse osisID="Jer.23.2">לָכֵן כֹּה <milestone type="line" n="20"/>אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל <milestone type="line" n="21"/>עַל הָרֹעִים הָרֹעִים אֶת <milestone type="line" n="22"/>עַמִּי אַתֶּם הֲפִצֹתֶם אֶת <milestone type="line" n="23"/>צֹאנִי וַתַּדִּחוּם וְלֹא פְקַדְתֶּם <milestone type="line" n="24"/>אֹתָם הִנְנִי <seg type="x-duvidosa">פֹקֵד</seg> עֲלֵיכֶם <milestone type="line" n="25"/>אֶת רֹעַ מַעַלְלֵיכֶם נְאֻם <milestone type="line" n="26"/>יְהוָה</verse>
+<verse osisID="Jer.23.3">וַאֲנִי אֲקַבֵּץ אֶת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

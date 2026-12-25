@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p289-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.15"><milestone type="line" n="18"/>כי כה אמר יהוה אלהי <milestone type="line" n="19"/>ישראל אלי קח את כוס <milestone type="line" n="20"/>היין החמה הזאת מידי <milestone type="line" n="21"/>והשקיתה אתו את כל <milestone type="line" n="22"/>הגוים אשר אנכי שלח <milestone type="line" n="23"/>אותך אליהם</verse>
+<verse osisID="Jer.25.16">ושתו <milestone type="line" n="24"/>והתגעשו והתהללו מפני <milestone type="line" n="25"/>החרב אשר אנכי שלח <milestone type="line" n="26"/>בינתם</verse>
+<verse osisID="Jer.25.17">ואקח את הכוס</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

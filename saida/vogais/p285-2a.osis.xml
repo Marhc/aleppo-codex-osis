@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p285-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.22">
+<verse osisID="Jer.22.4"><milestone type="line" n="1"/>וּבַסּוּסִים הוּא <seg type="x-ketiv">וַעֲבָדָו</seg><note type="variant" subType="x-incerta"><catchWord>ועבדו</catchWord><rdg type="x-qere-sem-nota"/></note> וְעַמּוֹ</verse>
+<verse osisID="Jer.22.5"><milestone type="line" n="2"/>וְאִם לֹא תִשְׁמְעוּ אֶת הַדְּבָרִים <milestone type="line" n="3"/>הָאֵלֶּה בִּי נִשְׁבַּעְתִּי נְאֻם <milestone type="line" n="4"/>יְהוָה <seg type="x-duvidosa">כִּי</seg> לְחָרְבָּה <seg type="x-duvidosa">יִהְיֶה</seg> הַבַּיִת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

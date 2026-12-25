@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p288-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.24">
+<verse osisID="Jer.24.4"><milestone type="line" n="4"/>וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר</verse>
+<verse osisID="Jer.24.5"><milestone type="line" n="5"/>כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י <milestone type="line" n="6"/>יִשְׂרָאֵ֔ל כַּתְּאֵנִ֥ים הַטֹּב֖וֹת <milestone type="line" n="7"/>הָאֵ֑לֶּה כֵּֽן־אַכִּ֞יר אֶת־גָּל֣וּת <milestone type="line" n="8"/>יְהוּדָ֗ה אֲשֶׁ֨ר שִׁלַּ֜חְתִּי מִן־<milestone type="line" n="9"/>הַמָּק֥וֹם הַזֶּ֛ה אֶ֥רֶץ <seg type="x-duvidosa">כַּשְׂדִּ֖ים</seg> <milestone type="line" n="10"/>לְטוֹבָֽה</verse>
+<verse osisID="Jer.24.6">וְשַׂמְתִּ֨י עֵינִ֤י <milestone type="line" n="11"/>עֲלֵיהֶם֙ לְטוֹבָ֔ה וַהֲשִׁבֹתִ֖ים <milestone type="line" n="12"/>עַל־הָאָ֣רֶץ הַזֹּ֑את וּבְנִיתִים֙ <milestone type="line" n="13"/>וְלֹ֣א אֶהֱרֹ֔ס וּנְטַעְתִּ֖ים וְלֹ֥א <milestone type="line" n="14"/>אֶתּֽוֹשׁ</verse>
+<verse osisID="Jer.24.7">וְנָתַתִּי֩ לָהֶ֨ם לֵ֜ב <milestone type="line" n="15"/>לָדַ֣עַת אֹתִ֗י כִּ֚י אֲנִ֣י יְהוָ֔ה <milestone type="line" n="16"/>וְהָיוּ־לִ֣י לְעָ֔ם וְאָ֣נֹכִ֔י אֶהְיֶ֥ה <milestone type="line" n="17"/>לָהֶ֖ם לֵאלֹהִ֑ים כִּֽי־יָשֻׁ֥בוּ <milestone type="line" n="18"/>אֵלַ֖י בְּכָל־לִבָּֽם</verse>
+<verse osisID="Jer.24.8"><milestone type="line" n="19"/>וְכַתְּאֵנִים֙ הָרָע֔וֹת <milestone type="line" n="20"/>אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹ֑עַ <milestone type="line" n="21"/>כִּי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה כֵּ֣ן אֶ֠תֵּן <milestone type="line" n="22"/>אֶת־צִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֤ה <milestone type="line" n="23"/>וְאֶת־שָׂרָיו֙ וְאֵ֣ת׀ שְׁאֵרִ֣ית <milestone type="line" n="24"/>יְרוּשָׁלִַ֗ם הַנִּשְׁאָרִים֙ בָּאָ֣רֶץ <milestone type="line" n="25"/>הַזֹּ֔את וְהַיֹּשְׁבִ֖ים בְּאֶ֥רֶץ <milestone type="line" n="26"/>מִצְרָֽיִם</verse>
+<verse osisID="Jer.24.9">וּנְתַתִּים֙ <seg type="x-ketiv"><seg type="x-duvidosa">לְזַוָ֣עה</seg></seg><note type="variant" subType="x-incerta"><catchWord>לזועה</catchWord><rdg type="x-qere-sem-nota"/></note> לְרָעָ֔ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

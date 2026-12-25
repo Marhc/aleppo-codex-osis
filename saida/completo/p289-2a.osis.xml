@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p289-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.5"><milestone type="line" n="1"/>נָ֞א אִ֣ישׁ מִדַּרְכּ֤וֹ הָרָעָה֙ <milestone type="line" n="2"/>וּמֵרֹ֣עַ מַעַלְלֵיכֶ֔ם וּשְׁבוּ֙ <milestone type="line" n="3"/>עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר נָתַ֧ן <milestone type="line" n="4"/>יְהוָ֛ה לָכֶ֖ם וְלַאֲבֽוֹתֵיכֶ֑ם <milestone type="line" n="5"/>לְמִן־עוֹלָ֖ם וְעַד־עוֹלָֽם</verse>
+<verse osisID="Jer.25.6">וְאַל־<milestone type="line" n="6"/>תֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים <milestone type="line" n="7"/>לְעָבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם <milestone type="line" n="8"/>וְלֹֽא־תַכְעִ֤יסוּ אוֹתִי֙ בְּמַעֲשֵׂ֣ה <milestone type="line" n="9"/>יְדֵיכֶ֔ם וְלֹ֥א אָרַ֖ע לָכֶֽם</verse>
+<verse osisID="Jer.25.7">וְלֹא־<milestone type="line" n="10"/>שְׁמַעְתֶּ֥ם אֵלַ֖י נְאֻם־יְהוָ֑ה <milestone type="line" n="11"/>לְמַ֧עַן <seg type="x-ketiv">הַכְעִסֵ֛ונִי</seg><note type="variant" subType="x-incerta"><catchWord>הכעסוני</catchWord><rdg type="x-qere-sem-nota"/></note> בְּמַעֲשֵׂ֥ה <milestone type="line" n="12"/>יְדֵיכֶ֖ם לְרַ֥ע לָכֶֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

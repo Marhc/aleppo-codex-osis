@@ -1,0 +1,9 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+236acfc86c,conferir,,18,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ae55e09cc4,variante?,acentos,21,אַשְׁ[מִ]יעֲךָ֥,מִ,מִ,מִֽ,,certeza
+b7fd922327,conferir,,21,אַשְׁמִי[עֲ]ךָ֥,עֲ,עֲ,עֲ,,certeza
+f3e3d75b09,variante?,acentos,22,וְהִנֵּ[ה֛]וּ,ה֛,ה֛,ה,,certeza
+151ec4bded,conferir,,24,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+9eb8a597cc,leitura,acentos,26,וְ[שָׁ֗]ב,שָׁ֗,שָׁ,שָׁ֗,,certeza
+3a2a7630ad,conferir,,26,וַ֥יַּ[עֲ]שֵׂ֨הוּ֨,עֲ,עֲ,עֲ,,certeza
+a1b69c9edc,qere esperado,qere,22,וְהִנֵּה֛וּ,sem nota,sem nota,והנה הוא,,revisar

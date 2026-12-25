@@ -1,0 +1,27 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+cc3836b59b,leitura,vogais,1,הֶ[חֱ]זִ֨יקוּ֨,חֱ,חֲ,חֱ,,certeza
+8abf9127a5,variante?,consoantes,2,בַּתַּרְמִ֔[]ת,,,י,,certeza
+29c9c75a46,conferir,,2,מֵ[אֲ]נ֖וּ,אֲ,אֲ,אֲ,,certeza
+7f27a3a71d,leitura,acentos,6,[שָׁ֤]ב,שָׁ֤,שָׁ,שָׁ֚,,certeza
+a1f0fc814a,leitura,vogais,6,[ב]מרבִּמְרֻ֣צָותָ֔ם,ב,בֹ,בִּ,,certeza
+a98b15030c,variante?,vogais,6,ב[מ]רבִּמְרֻ֣צָותָ֔ם,מ,מ,מְ,,certeza
+27b8155ebf,variante?,acentos,6,במ[ר]בִּמְרֻ֣צָותָ֔ם,ר,ר,ר֣,,certeza
+f6c03f20b3,leitura,consoantes,7,במר[בִּמְרֻ֣]צָותָ֔ם,בִּמְרֻ֣,בִּמְרֹ֣,,,certeza
+08a2c558ca,leitura,consoantes,7,כְּס֥וּ[ם],ם,ס,ס,,certeza
+f1a4c3cc5f,conferir,,8,[חֲ]סִידָ֣ה,חֲ,חֲ,חֲ,,certeza
+574b7fa7f0,variante?,acentos,9,[מ]וֹעֲדֶ֔יהָ,מ,מ,מֽ,,certeza
+7dea5243a8,conferir,,9,מוֹ[עֲ]דֶ֔יהָ,עֲ,עֲ,עֲ,,certeza
+68aca1ac7c,leitura,vogais,10,וְסִ[ו]ס֨,ו,וּ,ו,,certeza
+0667ecaa38,leitura,acentos,10,וְעָג֔[וּ]ר,וּ,וּ֔,וּ,,certeza
+69102a9579,variante?,acentos,12,[יָ]דְע֔וּ,יָ,יָ,יָֽ,,certeza
+64f8cad0b7,leitura,vogais,12,מִשְׁ[פַּ֥]ט,פַּ֥,פַ֥,פַּ֥,,certeza
+3f7a1a99d7,conferir,,14,[חֲ]כָמִ֣ים,חֲ,חֲ,חֲ,,certeza
+1e695c234a,conferir,,14,[אֲ]נַ֔חְנוּ,אֲ,אֲ,אֲ,,certeza
+aeca52171e,conferir,,14,אֲנַ֔[חְ]נוּ,חְ,חְ,חְ,,certeza
+cc2f4e7a90,variante?,consoantes,17,[חֹ]בִ֣שׁוּ,חֹ,חֹ,הֹ,,certeza
+a2fa41f9df,variante?,consoantes,17,חֹבִ֣[]שׁוּ,,,י,,certeza
+f2a5e6e6f9,conferir,,17,[חֲ]כָמִ֔ים,חֲ,חֲ,חֲ,,certeza
+afbeef5cf7,leitura,acentos,21,[לַ]אֲחֵרִ֗ים,לַ,לַ֥,לַ,,certeza
+a0e5d87fef,conferir,,21,לַ[אֲ]חֵרִ֗ים,אֲ,אֲ,אֲ,,certeza
+f00eca729b,qere esperado,qere,6,במרבִּמְרֻ֣צָותָ֔ם,sem nota,sem nota,במרוצתם,,revisar
+425fd0307a,qere esperado,qere,10,וְסִוס֨,sem nota,sem nota,וסיס,,revisar

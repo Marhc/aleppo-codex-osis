@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p289-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.8"><milestone type="line" n="13"/>לכן כה אמר יהוה צבאות <milestone type="line" n="14"/>יען אשר לא שמעתם <milestone type="line" n="15"/>את דברי</verse>
+<verse osisID="Jer.25.9">הנני שלח <milestone type="line" n="16"/>ולקחתי את כל משפחות <milestone type="line" n="17"/>צפון נאם יהוה ואל <milestone type="line" n="18"/>נבוכדראצר מלך בבל <milestone type="line" n="19"/>עבדי והבאתים על הארץ <milestone type="line" n="20"/>הזאת ועל ישביה ועל <milestone type="line" n="21"/>כל הגוים האלה סביב <milestone type="line" n="22"/>והחרמתים ושמתים לשמה <milestone type="line" n="23"/>ולשרקה ולחרבות עולם</verse>
+<verse osisID="Jer.25.10"><milestone type="line" n="24"/>והאבדתי מהם קול ששון <milestone type="line" n="25"/>וקול שמחה קול חתן וקול <milestone type="line" n="26"/>כלה קול רחים ואור נר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
