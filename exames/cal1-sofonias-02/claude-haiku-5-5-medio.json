@@ -1,0 +1,15 @@
+{
+ "examinador": "claude-haiku-5-5-medio",
+ "modelo": "claude-haiku-5-5",
+ "data": "2026-12-25",
+ "instrucao": "5706759d4c8afac83887c64a74a842b83239822181303412ca9dc3f74b8ae1e1",
+ "parametros": {
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "medium"
+  }
+ },
+ "sha256": "8639f0247aac90b89c992dea3bda10a2fc446c2c9e376a638781eae91f23447f"
+}
