@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+60a4cc4c57,leitura,vogais,1,לָמ֣וּ[ג],ג,גְ,ג,,certeza
+0493056a0b,conferir,,2,שַׁ֣[עֲ]רֵיהֶ֔ם,עֲ,עֲ,עֲ,,certeza
+ba5ba7f6a1,conferir,,3,[עֲ]שׂוּיָ֥ה,עֲ,עֲ,עֲ,,certeza
+7ff64c6776,conferir,,4,הִתְאַ[חֲ]דִ֥י,חֲ,חֲ,חֲ,,certeza
+c383273780,leitura,vogais,5,הַ[שְּׂ]מִ֑ילִי,שְּׂ,שְׂ,שְׂ,,certeza
+f9076623a3,variante?,vogais,6,פָּנַ֥[יִּ]ךְ,יִּ,יִּ,יִ,,certeza
+64e673c8ce,leitura,vogais,6,[מֻ]עָד֥וֹת,מֻ,מְֻ,מֻ,,certeza
+3892691996,conferir,,6,[אֲ]נִ֗י,אֲ,אֲ,אֲ,,certeza
+161e0ceeaf,leitura,acentos,6,אֲ[נִ֗]י,נִ֗,נִ,נִ֗,,certeza
+6c55b83ca3,conferir,,7,וַ[הֲ]נִיחֹתִ֖י,הֲ,הֲ,הֲ,,certeza
+769302dcd9,variante?,consoantes,7,וַהֲנִ[י]חֹתִ֖י,י,י,,,certeza
+9ed8dbe205,conferir,,7,[חֲ]מָתִ֑י,חֲ,חֲ,חֲ,,certeza
+c622e672f1,conferir,,8,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza

@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1af34a6c62,leitura,consoantes,1,וּמָ[דַ֤]ד,דַ֤,רַ֤,דַ֤,,certeza
+5fe30fbea8,leitura,vogais,1,וְאֵ֣ילַ[מָּ֔]ו,מָּ֔,מּ֔,מָּ֔,,certeza
+fc1bb8ee71,leitura,vogais,1,וְאֵ֣ילַמָּ֔[ו],ו,וֹ,ו,,certeza
+5dd210c11a,variante?,vogais,4,כְּהַ[חַ]לֹּנ֖וֹת,חַ,חַ,חֲ,,certeza
+56f68b674c,conferir,,4,[חֲ]מִשִּׁ֤ים,חֲ,חֲ,חֲ,,certeza
+b89523dcf5,conferir,,6,וּמַ[עֲ]ל֤וֹת,עֲ,עֲ,עֲ,,certeza
+df58768423,variante?,acentos,7,וְ[אֵ]לַמָּ֖ו,אֵ,אֵ,אֵֽ,,certeza
+671dc55b2b,leitura,acentos,11,מִ[שַּׁ֧]עַר,שַּׁ֧,שַּׁ֤,שַּׁ֧,,certeza
+c04490e8b3,leitura,consoantes,14,הַ[הָּ]ר֑וֹם,הָּ,דָ,דָּ,,certeza
+199f32573f,leitura,consoantes,16,[בַּ]מִּדּ֖וֹת,בַּ,כַּ,כַּ,,certeza
+97f936b685,leitura,consoantes,17,[כַּ]מִּדּ֣וֹת,כַּ,בַּ,כַּ,,certeza
+bca70f8b34,conferir,,19,[חֲ]מִשִּׁ֤ים,חֲ,חֲ,חֲ,,certeza
+ce7e80611a,leitura,vogais,20,וְ[חָ]מֵ֖שׁ,חָ,חֲ,חָ,,certeza
+04c4cd2e57,variante?,acentos,21,וְ[אֵ]לַמּ֖וֹת,אֵ,אֵ,אֵֽ,,certeza
+176296a7cd,leitura,consoantes,25,אֵילָ֑[ו],ו,י,ו,,certeza
+9e52d7f3a5,conferir,,25,וּמַ[עֲ]ל֥וֹת,עֲ,עֲ,עֲ,,certeza
+607249596a,conferir,,25,מַ[עֲ]לָ֥ו,עֲ,עֲ,עֲ,,certeza
+e08cf0d4ef,leitura,consoantes,25,מַעֲלָ֥[ו],ו,י,ו,,certeza
+d45eac3f3c,leitura,consoantes,26,הַפְּ[נִ]ימִ֖י,נִ,גִ,נִ,,certeza
+3b2668caa6,leitura,vogais,27,[דֶ֣]רֶךְ,דֶ֣,דֶּ֣,דֶּ֣,,certeza
+bbcf8697dc,qere esperado,qere,1,אֵילָו֨,sem nota,sem nota,איליו,,revisar
+2ae845a847,qere esperado,qere,1,וְאֵ֣ילַמָּ֔ו,sem nota,sem nota,ואילמיו,,revisar
+c97b2391b2,qere esperado,qere,3,וּלְאֵ֥ילַמָּו֨,sem nota,sem nota,ולאילמיו,,revisar
+8517364ef8,qere esperado,qere,7,עֹ֥לוֹתָ֔ו,sem nota,sem nota,עלותיו,,revisar
+8619605b94,qere esperado,qere,7,וְאֵלַמָּ֖ו,sem nota,sem nota,ואלמיו,,revisar
+2f923611f1,qere esperado,qere,9,אֵילָ֥ו,sem nota,sem nota,איליו,,revisar
+f997e26555,qere esperado,qere,16,וְתָאָ֞ו,sem nota,sem nota,ותאיו,,revisar
+6444ed9628,qere esperado,qere,16,וְאֵילָ֤ו,sem nota,sem nota,ואיליו,,revisar
+0ba428b007,qere esperado,qere,17,וְאֵ֥לַמָּו֨,sem nota,sem nota,ואלמיו,,revisar
+8a5d60c88f,qere esperado,qere,18,וּלְאֵלַמָּ֖ו,sem nota,sem nota,ולאלמיו,,revisar
+0dfad9d140,qere esperado,qere,25,אֵילָ֑ו,sem nota,sem nota,איליו,,revisar
+3e60ed1da4,qere esperado,qere,25,מַעֲלָ֥ו,sem nota,sem nota,מעליו,,revisar
+97abd7bd41,qere esperado,qere,28,וְתָאָ֞ו,sem nota,sem nota,ותאיו,,revisar

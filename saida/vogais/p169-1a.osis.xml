@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p169-1a (vogais)</title>
-<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.16">

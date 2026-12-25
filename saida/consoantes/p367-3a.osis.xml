@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p367-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.40">
+<verse osisID="Ezek.40.2"><milestone type="line" n="1"/>במראות אלהים הביאני <milestone type="line" n="2"/>אל ארץ ישראל ויניחני <milestone type="line" n="3"/>אל הר <seg type="x-duvidosa">גבה</seg> מאד ועליו <milestone type="line" n="4"/>כמבנה עיר מנגב</verse>
+<verse osisID="Ezek.40.3">ויביא <milestone type="line" n="5"/>אותי שמה והנה איש מראהו <milestone type="line" n="6"/>כמראה נחשת ופתיל <milestone type="line" n="7"/>פשתים בידו וקנה המדה <milestone type="line" n="8"/>והוא עמד בשער</verse>
+<verse osisID="Ezek.40.4">וידבר <milestone type="line" n="9"/>אלי האיש בן אדם ראה <milestone type="line" n="10"/>בעיניך ובאזניך שמע ושים <milestone type="line" n="11"/>לבך לכל אשר אני מראה <milestone type="line" n="12"/>אותך כי למען הראותכה <milestone type="line" n="13"/>הבאתה הנה הגד את כל <milestone type="line" n="14"/>אשר אתה ראה לבית <milestone type="line" n="15"/>ישראל</verse>
+<verse osisID="Ezek.40.5">והנה חומה מחוץ <milestone type="line" n="16"/>לבית סביב סביב וביד <milestone type="line" n="17"/>האיש קנה המדה שש <milestone type="line" n="18"/>אמות באמה וטפח וימד <milestone type="line" n="19"/>את רחב הבנין קנה אחד <milestone type="line" n="20"/>וקומה קנה אחד</verse>
+<verse osisID="Ezek.40.6">ויבוא <milestone type="line" n="21"/>אל שער אשר פניו דרך <milestone type="line" n="22"/>הקדימה ויעל <seg type="x-ketiv">במעלותו</seg><note type="variant" subType="x-incerta"><catchWord>במעלותו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="23"/>וימד את סף השער קנה <milestone type="line" n="24"/>אחד רחב ואת סף אחד <milestone type="line" n="25"/>קנה אחד רחב</verse>
+<verse osisID="Ezek.40.7">והתא קנה <milestone type="line" n="26"/>אחד ארך וקנה אחד רחב <milestone type="line" n="27"/>ובין התאים חמש אמות <milestone type="line" n="28"/><seg type="x-duvidosa">וסף</seg> השער מאצל <seg type="x-duvidosa">אולם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

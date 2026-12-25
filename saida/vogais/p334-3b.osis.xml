@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p334-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.12">
+<verse osisID="Ezek.12.8"><milestone type="line" n="14"/>וַיְהִי דְבַר יְהוָה אֵלַי <milestone type="line" n="15"/><seg type="x-duvidosa">בַּבֹּקֶר</seg> לֵאמֹר</verse>
+<verse osisID="Ezek.12.9">בֶּן אָדָם הֲלֹא <milestone type="line" n="16"/>אָמְרוּ אֵלֶיךָ בֵּית יִשְׂרָאֵל <milestone type="line" n="17"/>בֵּית הַמֶּרִי מָה אַתָּה עֹשֶׂה</verse>
+<verse osisID="Ezek.12.10"><milestone type="line" n="18"/>אֱמֹר אֲלֵיהֶם כֹּה אָמַר <milestone type="line" n="19"/><seg type="x-duvidosa">אֲדֹנָי</seg> יְהֹוִה הַנָּשִׂיא הַמַּשָּׂא <milestone type="line" n="20"/>הַזֶּה בִּירוּשָׁלִַם וְכָל בֵּית <milestone type="line" n="21"/>יִשְׂרָאֵל אֲשֶׁר הֵמָּה בְתוֹכָם</verse>
+<verse osisID="Ezek.12.11"><milestone type="line" n="22"/>אֱמֹר אֲנִי מוֹפֶתְכֶם כַּאֲשֶׁר <milestone type="line" n="23"/>עָשִׂיתִי כֵּן יֵעָשֶׂה לָהֶם <milestone type="line" n="24"/>בַּגּוֹלָה בַשְּׁבִי יֵלֵכוּ</verse>
+<verse osisID="Ezek.12.12"><seg type="x-duvidosa">וְהַנָּשִׂיא</seg> <milestone type="line" n="25"/>אֲשֶׁר בְּתוֹכָם אֶל כָּתֵף <milestone type="line" n="26"/>יִשָּׂא בָּעֲלָטָה וְיֵצֵא בַּקִּיר <milestone type="line" n="27"/>יַחְתְּרוּ לְהוֹצִיא בוֹ פָּנָיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

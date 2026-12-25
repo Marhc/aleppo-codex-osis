@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.21"><milestone type="line" n="1"/>עד אשר הפיצותם אותנה <milestone type="line" n="2"/>אל החוצה</verse>
+<verse osisID="Ezek.34.22">והושעתי <milestone type="line" n="3"/>לצאני ולא תהיינה עוד <milestone type="line" n="4"/>לבז ושפטתי בין שה לשה</verse>
+<verse osisID="Ezek.34.23"><milestone type="line" n="5"/>והקמתי עליהם רעה אחד <milestone type="line" n="6"/>ורעה אתהן את עבדי דויד <milestone type="line" n="7"/>הוא ירעה אתם והוא יהיה <milestone type="line" n="8"/>להן לרעה</verse>
+<verse osisID="Ezek.34.24">ואני יהוה אהיה <milestone type="line" n="9"/>להם לאלהים ועבדי דוד <milestone type="line" n="10"/>נשיא בתוכם אני יהוה <milestone type="line" n="11"/>דברתי</verse>
+<verse osisID="Ezek.34.25">וכרתי להם ברית <milestone type="line" n="12"/>שלום והשבתי חיה רעה <milestone type="line" n="13"/>מן הארץ וישבו במדבר <milestone type="line" n="14"/>לבטח וישנו ביערים</verse>
+<verse osisID="Ezek.34.26">ונתתי <milestone type="line" n="15"/>אותם וסביבות גבעתי <milestone type="line" n="16"/>ברכה והורדתי הגשם בעתו <milestone type="line" n="17"/>גשמי ברכה יהיו</verse>
+<verse osisID="Ezek.34.27">ונתן עץ <milestone type="line" n="18"/>השדה את פריו והארץ <milestone type="line" n="19"/>תתן יבולה והיו על אדמתם <milestone type="line" n="20"/>לבטח וידעו <seg type="x-duvidosa">כי</seg> אני יהוה <milestone type="line" n="21"/>בשברי את מטות עלם <milestone type="line" n="22"/>והצלתים מיד העבדים <milestone type="line" n="23"/>בהם</verse>
+<verse osisID="Ezek.34.28">ולא יהיו עוד בז לגוים <milestone type="line" n="24"/>וחית הארץ לא תאכלם <milestone type="line" n="25"/>וישבו לבטח ואין מחריד</verse>
+<verse osisID="Ezek.34.29"><milestone type="line" n="26"/>והקמתי להם מטע לשם <milestone type="line" n="27"/>ולא יהיו עוד אספי רעב <milestone type="line" n="28"/>בארץ ולא ישאו עוד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

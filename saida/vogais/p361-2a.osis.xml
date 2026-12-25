@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.21"><milestone type="line" n="1"/>עַד אֲשֶׁר הֲפִיצוֹתֶם אוֹתָנָה <milestone type="line" n="2"/>אֶל הַחוּצָה</verse>
+<verse osisID="Ezek.34.22">וְהוֹשַׁעְתִּי <milestone type="line" n="3"/>לְצֹאנִי וְלֹא תִהְיֶינָה עוֹד <milestone type="line" n="4"/>לָבַז וְשָׁפַטְתִּי בֵּין שֶׂה לָשֶׂה</verse>
+<verse osisID="Ezek.34.23"><milestone type="line" n="5"/>וַהֲקִמֹתִי עֲלֵיהֶם רֹעֶה אֶחָד <milestone type="line" n="6"/>וְרָעָה אֶתְהֶן אֵת עַבְדִּי דָוִיד <milestone type="line" n="7"/>הוּא יִרְעֶה אֹתָם וְהוּא יִהְיֶה <milestone type="line" n="8"/>לָהֶן לְרֹעֶה</verse>
+<verse osisID="Ezek.34.24">וַאֲנִי יְהוָה אֶהְיֶה <milestone type="line" n="9"/>לָהֶם לֵאלֹהִים וְעַבְדִּי דָוִד <milestone type="line" n="10"/>נָשִׂיא בְתוֹכָם אֲנִי יְהוָה <milestone type="line" n="11"/>דִּבַּרְתִּי</verse>
+<verse osisID="Ezek.34.25">וְכָרַתִּי לָהֶם בְּרִית <milestone type="line" n="12"/>שָׁלוֹם וְהִשְׁבַּתִּי חַיָּה רָעָה <milestone type="line" n="13"/>מִן הָאָרֶץ וְיָשְׁבוּ בַמִּדְבָּר <milestone type="line" n="14"/>לָבֶטַח וְיָשְׁנוּ בַּיְּעָרִים</verse>
+<verse osisID="Ezek.34.26">וְנָתַתִּי <milestone type="line" n="15"/>אוֹתָם וּסְבִיבוֹת גִּבְעָתִי <milestone type="line" n="16"/>בְּרָכָה וְהוֹרַדְתִּי הַגֶּשֶׁם בְּעִתּוֹ <milestone type="line" n="17"/>גִּשְׁמֵי בְרָכָה יִהְיוּ</verse>
+<verse osisID="Ezek.34.27">וְנָתַן עֵץ <milestone type="line" n="18"/>הַשָּׂדֶה אֶת פִּרְיוֹ וְהָאָרֶץ <milestone type="line" n="19"/>תִּתֵּן יְבוּלָהּ וְהָיוּ עַל אַדְמָתָם <milestone type="line" n="20"/>לָבֶטַח וְיָדְעוּ <seg type="x-duvidosa">כִּי</seg> אֲנִי יְהוָה <milestone type="line" n="21"/>בְּשִׁבְרִי אֶת מֹטוֹת עֻלָּם <milestone type="line" n="22"/>וְהִצַּלְתִּים מִיַּד הָעֹבְדִים <milestone type="line" n="23"/>בָּהֶם</verse>
+<verse osisID="Ezek.34.28">וְלֹא יִהְיוּ עוֹד בַּז לַגּוֹיִם <milestone type="line" n="24"/>וְחַיַּת הָאָרֶץ לֹא תֹאכְלֵם <milestone type="line" n="25"/>וְיָשְׁבוּ לָבֶטַח וְאֵין מַחֲרִיד</verse>
+<verse osisID="Ezek.34.29"><milestone type="line" n="26"/>וַהֲקִמֹתִי לָהֶם מַטָּע לְשֵׁם <milestone type="line" n="27"/>וְלֹא יִהְיוּ עוֹד אֲסֻפֵי רָעָב <milestone type="line" n="28"/>בָּאָרֶץ וְלֹא יִשְׂאוּ עוֹד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

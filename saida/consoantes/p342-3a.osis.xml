@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p342-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.18">
+<verse osisID="Ezek.18.30"><milestone type="line" n="1"/>עון</verse>
+<verse osisID="Ezek.18.31">השליכו מעליכם את <milestone type="line" n="2"/>כל פשעיכם אשר פשעתם <milestone type="line" n="3"/>בם ועשו לכם לב חדש ורוח <milestone type="line" n="4"/>חדשה ולמה תמתו בית <milestone type="line" n="5"/>ישראל</verse>
+<verse osisID="Ezek.18.32">כי לא אחפץ במות <milestone type="line" n="6"/>המת נאם <seg type="x-duvidosa">אדני</seg> יהוה והשיבו <seg type="x-duvidosa">וחיו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

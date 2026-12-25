@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p359-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.33">
+<verse osisID="Ezek.33.7"><milestone type="line" n="15"/>וְאַתָּה בֶן אָדָם צֹפֶה נְתַתִּיךָ <milestone type="line" n="16"/>לְבֵית יִשְׂרָאֵל וְשָׁמַעְתָּ מִפִּי <milestone type="line" n="17"/>דָּבָר וְהִזְהַרְתָּ אֹתָם מִמֶּנִּי</verse>
+<verse osisID="Ezek.33.8"><milestone type="line" n="18"/>בְּאָמְרִי לָרָשָׁע רָשָׁע מוֹת <milestone type="line" n="19"/>תָּמוּת וְלֹא דִבַּרְתָּ לְהַזְהִיר <milestone type="line" n="20"/>רָשָׁע מִדַּרְכּוֹ הוּא רָשָׁע <milestone type="line" n="21"/>בַּעֲוֺנוֹ יָמוּת וְדָמוֹ מִיָּדְךָ <milestone type="line" n="22"/>אֲבַקֵּשׁ</verse>
+<verse osisID="Ezek.33.9">וְאַתָּה <seg type="x-duvidosa">כִּי</seg> הִזְהַרְתָּ <milestone type="line" n="23"/>רָשָׁע מִדַּרְכּוֹ לָשׁוּב מִמֶּנָּה <milestone type="line" n="24"/>וְלֹא שָׁב מִדַּרְכּוֹ הוּא בַּעֲוֺנוֹ <milestone type="line" n="25"/>יָמוּת וְאַתָּה נַפְשְׁךָ הִצַּלְתָּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

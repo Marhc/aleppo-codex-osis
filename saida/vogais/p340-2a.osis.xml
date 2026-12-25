@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p340-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.16">
+<verse osisID="Ezek.16.59"><milestone type="line" n="1"/><seg type="x-ketiv">וְעָשִׂיתִ</seg><note type="variant" subType="x-incerta"><catchWord>ועשית</catchWord><rdg type="x-qere-sem-nota"/></note> אוֹתָךְ כַּאֲשֶׁר עָשִׂית <milestone type="line" n="2"/>אֲשֶׁר בָּזִית אָלָה לְהָפֵר בְּרִית</verse>
+<verse osisID="Ezek.16.60"><milestone type="line" n="3"/>וְזָכַרְתִּי אֲנִי אֶת בְּרִיתִי אוֹתָךְ <milestone type="line" n="4"/>בִּימֵי נְעוּרָיִךְ וַהֲקִמוֹתִי לָךְ <milestone type="line" n="5"/>בְּרִית עוֹלָם</verse>
+<verse osisID="Ezek.16.61">וְזָכַרְתְּ אֶת דְּרָכַיִךְ <milestone type="line" n="6"/>וְנִכְלַמְתְּ בְּקַחְתֵּךְ אֶת אֲחוֹתַיִךְ <milestone type="line" n="7"/>הַגְּדֹלוֹת מִמֵּךְ אֶל הַקְּטַנּוֹת <milestone type="line" n="8"/>מִמֵּךְ וְנָתַתִּי אֶתְהֶן לָךְ לְבָנוֹת <milestone type="line" n="9"/>וְלֹא מִבְּרִיתֵךְ</verse>
+<verse osisID="Ezek.16.62"><seg type="x-duvidosa">וַהֲקִימֹוֹתִי</seg> אֲנִי <milestone type="line" n="10"/>אֶת בְּרִיתִי אִתָּךְ וְיָדַעַתְּ כִּי אֲנִי <milestone type="line" n="11"/>יְהוָה</verse>
+<verse osisID="Ezek.16.63">לְמַעַן תִּזְכְּרִי וָבֹשְׁתְּ <milestone type="line" n="12"/>וְלֹא יִהְיֶה לָּךְ עוֹד פִּתְחוֹן <seg type="x-duvidosa">פֶּה</seg> <milestone type="line" n="13"/>מִפְּנֵי כְּלִמָּתֵךְ בְּכַפְּרִי לָךְ לְכָל <milestone type="line" n="14"/>אֲשֶׁר עָשִׂית נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

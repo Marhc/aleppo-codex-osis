@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p340-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.17">
+<verse osisID="Ezek.17.1"><milestone type="line" n="15"/><seg type="x-duvidosa">וַיְהִי</seg> דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר</verse>
+<verse osisID="Ezek.17.2">בֶּן־<milestone type="line" n="16"/>אָדָ֕ם ח֥וּד חִידָ֖ה וּמְשֹׁ֣ל מָשָׁ֑ל <milestone type="line" n="17"/>אֶל־בֵּ֖ית יִשְׂרָאֵֽל</verse>
+<verse osisID="Ezek.17.3">וְאָמַרְתָּ֞ כֹּה־<milestone type="line" n="18"/>אָמַ֣ר׀ <seg type="x-duvidosa">אֲדֹנָ֣י</seg> <seg type="x-duvidosa">יְהוִ֗ה</seg> הַנֶּ֤שֶׁר הַגָּדוֹל֙ <milestone type="line" n="19"/>גְּד֤וֹל הַכְּנָפַ֨יִם֙ אֶ֣רֶךְ הָאֵ֔בֶר <milestone type="line" n="20"/>מָלֵא֙ הַנּוֹצָ֔ה אֲשֶׁר־ל֖וֹ הָרִקְמָ֑ה <milestone type="line" n="21"/>בָּ֚א אֶל־<seg type="x-duvidosa">הַלְּבָנ֔וֹן</seg> וַיִּקַּ֖ח אֶת־<milestone type="line" n="22"/>צַמֶּ֥רֶת הָאָֽרֶז</verse>
+<verse osisID="Ezek.17.4">אֵ֛ת רֹ֥אשׁ יְנִיקוֹתָ֖יו <milestone type="line" n="23"/>קָטָ֑ף וַיְבִיאֵ֨הוּ֙ אֶל־אֶ֣רֶץ כְּנַ֔עַן <milestone type="line" n="24"/>בְּעִ֥יר רֹכְלִ֖ים שָׂמֽוֹ</verse>
+<verse osisID="Ezek.17.5">וַיִּקַּח֙ מִזֶּ֣רַע <milestone type="line" n="25"/>הָאָ֔רֶץ <seg type="x-duvidosa">וַֽיִּתְּנֵ֖הוּ</seg> בִּשְׂדֵה־זָ֑רַע קָ֚ח <milestone type="line" n="26"/>עַל־מַ֣יִם רַבִּ֔ים צַפְצָפָ֖ה שָׂמֽוֹ</verse>
+<verse osisID="Ezek.17.6"><milestone type="line" n="27"/>וַיִּצְמַ֡ח וַיְהִי֩ לְגֶ֨פֶן סֹרַ֜חַת שִׁפְלַ֣ת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

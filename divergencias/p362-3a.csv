@@ -1,0 +1,67 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9e06f08e66,leitura,vogais,1,[בְ]קִנְאָתִ֤י,בְ,בָ,בְ,,certeza
+38d6664261,variante?,acentos,1,וּ[בַ֥]חֲמָתִי֨,בַ֥,בַ֥,בַ,,certeza
+e9e10b91ba,conferir,,1,וּבַ֥[חֲ]מָתִי֨,חֲ,חֲ,חֲ,,certeza
+5448186593,leitura,vogais,1,יַ֛[עַ]ן,עַ,ע,עַ,,certeza
+590ec3002b,leitura,consoantes,1,יַ֛עַ[ןבְּ]לִמַּ֥ת,ןבְּ,ובְּ,ןכְּ,,certeza
+2883820b2b,conferir,,3,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+5382b49f12,leitura,vogais,3,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,certeza
+b717df6773,variante?,vogais,3,יְה[וֹ֔]ה,וֹ֔,וֹ֔,וִ֔,,certeza
+9d774ccdb4,conferir,,3,[אֲ]נִ֖י,אֲ,אֲ,אֲ,,certeza
+130b7b8de2,leitura,consoantes,4,יָ[דִ֑]י,דִ֑,רִ֑,דִ֑,,certeza
+83ce17c2f6,conferir,,4,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ef5bd2ba47,variante?,vogais,6,[יְ]שָׂ֥אוּ,יְ,יְ,יִ,,certeza
+821f7bf26b,variante?,vogais,6,יְ[שָׂ֥]אוּ,שָׂ֥,שָׂ֥,שָּֽׂ,,certeza
+9b6da937a2,leitura,acentos,6,יִשְׂרָאֵ[ל],ל,ל֨,ל֙,,certeza
+d0037663d0,leitura,vogais,8,לְ[עֲ]מִּ֣י,עֲ,עַ,עַ,,certeza
+e39e5f4919,variante?,vogais,9,[קִ]רְב֖וּ,קִ,קִ,קֵ,,certeza
+8bbb178d62,conferir,,9,[אֲ]לֵיכֶ֑ם,אֲ,אֲ,אֲ,,certeza
+960d8e5c0e,conferir,,10,[אֲ]לֵיכֶ֔ם,אֲ,אֲ,אֲ,,certeza
+735c44cf8c,conferir,,10,וְנֶ[עֱ]בַדְתֶּ֖םנִזְרַעְתֶּ֥ם,עֱ,עֱ,עֱ,,certeza
+f4777a40b9,leitura,consoantes,11,וְנֶעֱבַדְתֶּ֖ם[]נִזְרַעְתֶּ֥ם,,וְ,וְ,,certeza
+760c7c8d7d,conferir,,11,וְנֶעֱבַדְתֶּ֖םנִזְרַ[עְ]תֶּ֥ם,עְ,עְ,עְ,,certeza
+e2dcac26db,conferir,,11,[עֲ]לֵיכֶם֨,עֲ,עֲ,עֲ,,certeza
+9b4cc1c7d5,leitura,consoantes,13,[יְ]נֹ֥שְׁבוּ֨,יְ,וְ,וְ,,certeza
+f98d7cb2fb,leitura,acentos,13,יְ[נֹ֥]שְׁבוּ֨,נֹ֥,נֹ,נֹֽ,,certeza
+1e2450ce87,variante?,acentos,13,[הֶ]עָרִ֔ים,הֶ,הֶ,הֶֽ,,certeza
+0add24c294,leitura,vogais,13,וְהֶ[חֳ]רָב֖וֹת,חֳ,חָ,חֳ,,certeza
+d9f910486e,conferir,,14,[עֲ]לֵיכֶ֛ם,עֲ,עֲ,עֲ,,certeza
+66abde011b,variante?,consoantes,16,[יְ]הוֹשַׁבְתִּ֨י,יְ,יְ,וְ,,certeza
+3fd7fdd109,leitura,consoantes,16,כְּקַדְמ֥וֹתֵי[כֶ֗]ם,כֶ֗,נֶ֗,כֶ֗,,certeza
+9178d491c3,leitura,consoantes,17,[יְ]הֵיטִ֥בֹתִי֨,יְ,וְ,וְ,,certeza
+23d0eec145,variante?,consoantes,17,יְהֵ[י]טִ֥בֹתִי֨,י,י,,,certeza
+2bd854597f,leitura,acentos,17,יְהֵי[טִ֥]בֹתִי֨,טִ֥,טִ,טִֽ,,certeza
+111b26ecd8,variante?,acentos,18,[וִ]ידַעְתֶּ֖ם,וִ,וִ,וִֽ,,certeza
+a52bd9e297,leitura,vogais,18,וִ[י]דַעְתֶּ֖ם,י,יְ,י,,certeza
+90c3531191,conferir,,18,וִידַ[עְ]תֶּ֖ם,עְ,עְ,עְ,,certeza
+7f240d94c0,conferir,,18,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+062020bd03,conferir,,19,[עֲ]לֵיכֶ֨ם,עֲ,עֲ,עֲ,,certeza
+b84e65f140,leitura,vogais acentos,20,[וִ]ירֵשׁ֔וּךָ,וִ,וְ,וִֽ,,certeza
+2c98e0a74d,conferir,,21,לְנַ[חֲ]לָ֑ה,חֲ,חֲ,חֲ,,certeza
+3dcc513489,leitura,acentos,21,וְ[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+22c7286e54,leitura,acentos,21,תוֹ[סִ֥]ף,סִ֥,סִ,סִ֥,,certeza
+a8f2404cd0,conferir,,23,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+7507a5a966,variante?,vogais,23,אֲ[ד]נָ֣י,ד,ד,דֹ,,certeza
+7f7afb7d3e,variante?,vogais,23,יְה[וֹ֔]ה,וֹ֔,וֹ֔,וִ֔,,certeza
+7bbdd0fa4c,variante?,vogais,25,אָ֑[תִּ]י,תִּ,תִּ,תְּ,,certeza
+dff3fbc3b9,variante?,acentos,25,גּ[וֹ֖]יִךְ,וֹ֖,וֹ֖,וֹ,,certeza
+0665e0c7d5,variante?,vogais acentos,25,גּוֹ֖[יִ]ךְ,יִ,יִ,יַ֖,,certeza
+7d08338058,leitura,acentos,26,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+adf45174de,leitura,vogais,27,וְגוֹ[יַ֖]ךְ,יַ֖,יִ֖,יַ֖,,certeza
+c633323456,variante?,vogais,27,תְכְּ[שַׁ]לִי־,שַׁ,שַׁ,ש,,certeza
+8ff60bea2f,leitura,vogais,27,[ע֑]וֹר,ע֑,עֹ֑,ע֑,,certeza
+1be8d9a948,leitura,vogais,27,ע֑[וֹ]ר,וֹ,ו,וֹ,,certeza
+573eac3d98,leitura,consoantes,27,ע֑וֹ[ר],ר,ד,ד,,certeza
+f06e81fb0e,leitura,vogais,28,נְ[אֶ֖]ם,אֶ֖,אֻ֖,אֻ֖,,certeza
+ed4c82b828,conferir,,28,[אֲ]דנָ֥י,אֲ,אֲ,אֲ,,certeza
+d7e348a43d,leitura,vogais,28,אֲ[ד]נָ֥י,ד,דֹ,דֹ,,certeza
+648cf47629,leitura,vogais,28,יְ[הֹ]וִ֥ה,הֹ,ה,ה,,certeza
+3941670fd8,leitura,vogais,28,יְהֹ[וִ֥]ה,וִ֥,וֹ֥,וִֽ,,certeza
+d2f71497a7,leitura,acentos,28,וְ[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+de266e9941,leitura,consoantes,28,אַשְׁ[מִ֨]יַע֨,מִ֨,נִ֨,מִ֨,,certeza
+e8e1f138b7,leitura,vogais acentos,28,אַשְׁמִ֨[יַ]ע֨,יַ,יַ֨,י,,certeza
+00ef01ff51,leitura,consoantes,28,אַשְׁמִ֨יַ[ע֨],ע֨,,עַ,,certeza
+a795e3f730,qere esperado,qere,25,אָ֑תִּי,sem nota,sem nota,את,,revisar
+60efe859fb,qere esperado,qere,25,גּוֹ֖יִךְ,sem nota,sem nota,גוייך,,revisar
+3996af8aa6,qere esperado,qere,27,וְגוֹיַ֖ךְ,sem nota,sem nota,וגוייך,,revisar
+88f3db1506,qere esperado,qere,27,תְכְּשַׁלִי־,sem nota,sem nota,תשכלי,,revisar

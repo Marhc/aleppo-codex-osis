@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p346-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.35"><milestone type="line" n="1"/>נבראת בארץ מכרותיך <milestone type="line" n="2"/>אשפט אתך</verse>
+<verse osisID="Ezek.21.36">ושפכתי עליך <milestone type="line" n="3"/>זעמי באש עברתי אפיח <milestone type="line" n="4"/>עליך ונתתיך ביד אנשים <milestone type="line" n="5"/>בערים חרשי משחית</verse>
+<verse osisID="Ezek.21.37"><milestone type="line" n="6"/>לאש תהיה לאכלה דמך <milestone type="line" n="7"/>יהיה בתוך הארץ לא <milestone type="line" n="8"/><seg type="x-duvidosa">תזכרי</seg> כי אני יהוה דברתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p338-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.16">
+<verse osisID="Ezek.16.14"><milestone type="line" n="1"/>כליל הוא <seg type="x-duvidosa">בהדרי</seg> אשר <milestone type="line" n="2"/>שמתי עליך נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.16.15"><milestone type="line" n="3"/>ותבטחי ביפיך ותזני על שמך <milestone type="line" n="4"/>ותשפכי את תזנותיך על כל <milestone type="line" n="5"/>עובר לו יהי</verse>
+<verse osisID="Ezek.16.16">ותקחי מבגדיך <milestone type="line" n="6"/>ותעשי לך במות טלאות <milestone type="line" n="7"/>ותזני עליהם לא באות ולא <milestone type="line" n="8"/>יהיה</verse>
+<verse osisID="Ezek.16.17">ותקחי כלי תפארתך <milestone type="line" n="9"/>מזהבי ומכספי אשר נתתי <milestone type="line" n="10"/>לך ותעשי לך צלמי זכר <milestone type="line" n="11"/>ותזני בם</verse>
+<verse osisID="Ezek.16.18">ותקחי את בגדי <milestone type="line" n="12"/>רקמתך ותכסים ושמני <milestone type="line" n="13"/>וקטרתי <seg type="x-ketiv"><seg type="x-duvidosa">נתתי</seg></seg><note type="variant" subType="x-incerta"><catchWord>נתתי</catchWord><rdg type="x-qere-sem-nota"/></note> לפניהם</verse>
+<verse osisID="Ezek.16.19"><milestone type="line" n="14"/>ולחמי אשר נתתי לך סלת <milestone type="line" n="15"/>ושמן ודבש האכלתיך <milestone type="line" n="16"/>ונתתיהו לפניהם לריח <milestone type="line" n="17"/>ניחח <seg type="x-duvidosa">ויהי</seg> נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.16.20"><milestone type="line" n="18"/>ותקחי את בניך ואת בנותיך <milestone type="line" n="19"/>אשר ילדת <seg type="x-duvidosa">לי</seg> ותזבחים <seg type="x-duvidosa">להם</seg> <milestone type="line" n="20"/><seg type="x-duvidosa">לאכול</seg> המעט <seg type="x-ketiv">מתזנתך</seg><note type="variant" subType="x-incerta"><catchWord>מתזנתך</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ezek.16.21"><milestone type="line" n="21"/>ותשחטי את בני <seg type="x-duvidosa">ותתנים</seg> <milestone type="line" n="22"/>בהעביר אותם להם</verse>
+<verse osisID="Ezek.16.22">ואת <milestone type="line" n="23"/>כל תועבתיך ותזנתיך לא <milestone type="line" n="24"/><seg type="x-ketiv"><seg type="x-duvidosa">זכרתי</seg></seg><note type="variant" subType="x-incerta"><catchWord>זכרתי</catchWord><rdg type="x-qere-sem-nota"/></note> את ימי נעוריך בהיותך <milestone type="line" n="25"/>ערם ועריה מתבוססת <milestone type="line" n="26"/>בדמך היית</verse>
+<verse osisID="Ezek.16.23">ויהי אחרי כל <seg type="x-duvidosa">רעתך</seg> <milestone type="line" n="27"/>אוי אוי לך נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.16.24"><milestone type="line" n="28"/>ותבני לך <seg type="x-duvidosa">גב</seg> ותעשי לך רמה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

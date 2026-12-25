@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p342-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.19">
+<verse osisID="Ezek.19.1"><milestone type="line" n="7"/>ואתה שא קינה אל נשיאי <milestone type="line" n="8"/>ישראל</verse>
+<verse osisID="Ezek.19.2">ואמרת מה אמך <milestone type="line" n="9"/>לביא בין אריות רבצה בתוך <milestone type="line" n="10"/>כפרים רבתה גוריה</verse>
+<verse osisID="Ezek.19.3">ותעל <milestone type="line" n="11"/>אחד מגריה כפיר היה <seg type="x-duvidosa">וילמד</seg> <milestone type="line" n="12"/>לטרף טרף אדם אכל</verse>
+<verse osisID="Ezek.19.4"><milestone type="line" n="13"/>וישמעו אליו גוים בשחתם <milestone type="line" n="14"/>נתפש ויבאהו בחחים אל <milestone type="line" n="15"/>ארץ מצרים</verse>
+<verse osisID="Ezek.19.5">ותרא כי נוחלה <milestone type="line" n="16"/>אבדה תקותה ותקח אחד <milestone type="line" n="17"/>מגריה כפיר שמתהו</verse>
+<verse osisID="Ezek.19.6">ויתהלך <milestone type="line" n="18"/>בתוך אריות כפיר היה <milestone type="line" n="19"/>וילמד לטרף טרף אדם אכל</verse>
+<verse osisID="Ezek.19.7"><milestone type="line" n="20"/>וידע אלמנותיו ועריהם <milestone type="line" n="21"/>החריב ותשם ארץ <seg type="x-duvidosa">ומלאה</seg> <milestone type="line" n="22"/>מקול שאגתו</verse>
+<verse osisID="Ezek.19.8">ויתנו עליו <milestone type="line" n="23"/>גוים סביב ממדינות <seg type="x-duvidosa">ויפרשו</seg> <milestone type="line" n="24"/>עליו רשתם בשחתם נתפש</verse>
+<verse osisID="Ezek.19.9"><milestone type="line" n="25"/><seg type="x-duvidosa">ויתנהו</seg> בסוגר בחחים ויבאהו <milestone type="line" n="26"/>אל מלך בבל יבאהו במצדות <milestone type="line" n="27"/>למען לא ישמע קולו עוד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.29"><milestone type="line" n="1"/>כְּלִמַּת הַגּוֹיִם</verse>
+<verse osisID="Ezek.34.30">וְיָדְעוּ כִּי אֲנִי <milestone type="line" n="2"/>יְהוָה אֱלֹהֵיהֶם אִתָּם וְהֵמָּה <milestone type="line" n="3"/>עַמִּי בֵּית יִשְׂרָאֵל נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> <milestone type="line" n="4"/>יְהוִה</verse>
+<verse osisID="Ezek.34.31">וְאַתֵּן צֹאנִי צֹאן <milestone type="line" n="5"/>מַרְעִיתִי אָדָם אַתֶּם אֲנִי <milestone type="line" n="6"/>אֱלֹהֵיכֶם נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> <seg type="x-duvidosa">יְהוִה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

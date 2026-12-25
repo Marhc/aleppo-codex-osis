@@ -1,0 +1,43 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+b27cc26444,leitura,vogais acentos,1,וְאֵ[לָ֑]ו,לָ֑,לַ֤,לָ֤,,certeza
+91897ff9a0,leitura,consoantes,1,וְאֵ֥לַמָּ[ן֨],ן֨,ו֨,ו֙,,certeza
+02a7e41a12,leitura,consoantes,3,אֹ֤[דֶ]ךְ,דֶ,רֶ,רֶ,,certeza
+240377bc2c,conferir,,3,[חֲ]מִשִּׁ֣ים,חֲ,חֲ,חֲ,,certeza
+ee1cef033e,variante?,acentos,4,[לֶ]חָצֵר֨,לֶ,לֶ,לֶֽ,,certeza
+649e140d5e,conferir,,6,מַ[עֲ]ל֖וֹת,עֲ,עֲ,עֲ,,certeza
+cdf6e82624,conferir,,7,מַ[עֲ]לָ֥ו,עֲ,עֲ,עֲ,,certeza
+a881d68d7e,leitura,consoantes,7,שַׁ֣עַר[],,הַצ,,,certeza
+261fda34f0,variante?,acentos,9,וְ[אֵ]לַמָּ֔ו,אֵ,אֵ,אֵֽ,,certeza
+67702a610c,leitura,vogais,9,וְאֵלַמָּ֔[ו],ו,וֹ,ו,,certeza
+2467a690eb,leitura,consoantes,9,וְחַלּוֹנ֥[וֹ]ת,וֹ,,וֹ,,certeza
+0426440247,conferir,,10,[חֲ]מִשִּׁ֣ים,חֲ,חֲ,חֲ,,certeza
+681f917760,variante?,acentos,12,[לֶ]חָצֵר֨,לֶ,לֶ,לֶֽ,,certeza
+f52f692a1d,leitura,vogais,13,אֵילָ֖[ו],ו,וֹ,ו,,certeza
+29201df55b,leitura,vogais,13,[ו]מִפּ֑וֹ,ו,וֹ,וּ,,certeza
+8576da7c88,variante?,consoantes,14,וּשְׁמֹנֶ֥[ר],ר,ר,ה,,certeza
+e0ab3a635c,conferir,,14,מַ[עֲ]ל֖וֹת,עֲ,עֲ,עֲ,,certeza
+ff4c05fdb2,conferir,,14,מַ[עֲ]לָ֥ו,עֲ,עֲ,עֲ,,certeza
+0eee8a8d15,leitura,consoantes,14,מַעֲלָ֥[ו],ו,י,ו,,certeza
+1febf1e088,leitura,consoantes,16,וּ[בְ]אֻלָ֣ם,בְ,כְ,בְ,,certeza
+e55b119c50,leitura,vogais,18,וּשְׁנַ֥[יִ]ם,יִ,י,יִ,,certeza
+dd2e0247f2,conferir,,19,[אֲ]לֵיהֶם֨,אֲ,אֲ,אֲ,,certeza
+52dfce9778,leitura,acentos,19,[הָ]עוֹלָ֔ה,הָ,הָ֥,הָ,,certeza
+4af0a27504,leitura,acentos,21,[לָ֥]עוֹלֶה֨,לָ֥,לָ֖,לָ,,certeza
+5f7a97f334,conferir,,23,[אֲ]שֶׁר֨,אֲ,אֲ,אֲ,,certeza
+ffcfe350a2,leitura,consoantes,25,שֻׁלְ[חָ]נ֜וֹת,חָ,יָזָ,חָ,,certeza
+2850e967d6,conferir,,27,[אֲ]לֵיהֶ֥םשְׁחָ֥טוּ,אֲ,אֲ,אֲ,,certeza
+976ce121f5,leitura,consoantes,28,אֲלֵיהֶ֥ם[]שְׁחָ֥טוּ,,וְ,יִ,,certeza
+4a0750f99a,leitura,vogais,28,אֲלֵיהֶ֥ם[שְׁ]חָ֥טוּ,שְׁ,שְׂ,שְׁ,,certeza
+c1c2764bec,leitura,vogais,28,[שֻׁ]לְחָנ֨וֹת,שֻׁ,שֶׁ,שֻׁ,,certeza
+5f4bdc83c1,qere esperado,qere,1,וְאֵלָ֑ו,sem nota,sem nota,ואליו,,revisar
+7a72967912,qere esperado,qere,1,וְאֵ֥לַמָּן֨,sem nota,sem nota,ואלמיו,,revisar
+d728bb5351,qere esperado,qere,2,וּלְאֵלַמָּ֖ו,sem nota,sem nota,ולאלמיו,,revisar
+3d8ae2e93b,qere esperado,qere,4,וְאֵלַמָּ֗ו,sem nota,sem nota,ואלמיו,,revisar
+a601b47b37,qere esperado,qere,5,אֵלָ֖ו,sem nota,sem nota,אליו,,revisar
+cd92fe7c6d,qere esperado,qere,7,מַעֲלָ֥ו,sem nota,sem nota,מעליו,,revisar
+af18d01774,qere esperado,qere,9,תָּאָו֨,sem nota,sem nota,תאיו,,revisar
+8244846870,qere esperado,qere,9,אֵלָ֣ו,sem nota,sem nota,אליו,,revisar
+04198b0e75,qere esperado,qere,9,וְאֵלַמָּ֔ו,sem nota,sem nota,ואלמיו,,revisar
+6765ca47e5,qere esperado,qere,12,וְאֵילָ֗ו,sem nota,sem nota,ואיליו,,revisar
+de6c89c4b3,qere esperado,qere,13,אֵילָ֖ו,sem nota,sem nota,איליו,,revisar
+95082fb257,qere esperado,qere,14,מַעֲלָ֥ו,sem nota,sem nota,מעליו,,revisar

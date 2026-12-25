@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p364-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.37">
+<verse osisID="Ezek.37.1"><milestone type="line" n="5"/>הָיְתָה עָלַי יַד יְהוָה וַיּוֹצִאֵנִי <milestone type="line" n="6"/>בְרוּחַ יְהוָה וַיְנִיחֵנִי בְּתוֹךְ <milestone type="line" n="7"/>הַבִּקְעָה וְהִיא מְלֵאָה עֲצָמוֹת</verse>
+<verse osisID="Ezek.37.2"><milestone type="line" n="8"/>וְהֶעֱבִירַנִי עֲלֵיהֶם סָבִיב <milestone type="line" n="9"/>סָבִיב וְהִנֵּה רַבּוֹת מְאֹד עַל <milestone type="line" n="10"/>פְּנֵי הַבִּקְעָה וְהִנֵּה יְבֵשׁוֹת <milestone type="line" n="11"/>מְאֹד</verse>
+<verse osisID="Ezek.37.3">וַיֹּאמֶר אֵלַי בֶּן אָדָם <milestone type="line" n="12"/><seg type="x-duvidosa">הֲתִחְיֶינָה</seg> הָעֲצָמוֹת הָאֵלֶּה <milestone type="line" n="13"/>וָאֹמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה אַתָּה <milestone type="line" n="14"/>יָדָעְתָּ</verse>
+<verse osisID="Ezek.37.4">וַיֹּאמֶר אֵלַי הִנָּבֵא <milestone type="line" n="15"/>עַל הָעֲצָמוֹת הָאֵלֶּה וְאָמַרְתָּ <milestone type="line" n="16"/>אֲלֵיהֶם <seg type="x-duvidosa">הָעֲצָמוֹת</seg> הַיְבֵשׁוֹת <milestone type="line" n="17"/>שִׁמְעוּ דְּבַר יְהוָה</verse>
+<verse osisID="Ezek.37.5">כֹּה אָמַר <milestone type="line" n="18"/><seg type="x-duvidosa">אֲדֹנָי</seg> <seg type="x-duvidosa">יְהוִה</seg> לָעֲצָמוֹת הָאֵלֶּה <milestone type="line" n="19"/>הִנֵּה אֲנִי מֵבִיא בָכֶם רוּחַ <milestone type="line" n="20"/>וִחְיִיתֶם</verse>
+<verse osisID="Ezek.37.6">וְנָתַתִּי עֲלֵיכֶם גִּדִים <milestone type="line" n="21"/>וְהַעֲלֵתִי עֲלֵיכֶם בָּשָׂר וְקָרַמְתִּי <milestone type="line" n="22"/>עֲלֵיכֶם עוֹר וְנָתַתִּי בָכֶם רוּחַ <milestone type="line" n="23"/>וִחְיִיתֶם וִידַעְתֶּם כִּי אֲנִי יְהוָה</verse>
+<verse osisID="Ezek.37.7"><milestone type="line" n="24"/>וְנִבֵּאתִי כַּאֲשֶׁר צֻוֵּיתִי וַיְהִי <milestone type="line" n="25"/>קוֹל כְּהִנָּבְאִי וְהִנֵּה רַעַשׁ <milestone type="line" n="26"/>וַתִּקְרְבוּ עֲצָמוֹת עֶצֶם אֶל <milestone type="line" n="27"/>עַצְמוֹ</verse>
+<verse osisID="Ezek.37.8">וְרָאִיתִי וְהִנֵּה עֲלֵיהֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

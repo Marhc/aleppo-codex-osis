@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p345-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.20">
+<verse osisID="Ezek.20.40"><milestone type="line" n="1"/>יְהוִה שָׁם יַעַבְדֻנִי כָּל בֵּית <milestone type="line" n="2"/>יִשְׂרָאֵל כֻּלֹּה בָּאָרֶץ שָׁם <milestone type="line" n="3"/>אֶרְצֵם וְשָׁם אֶדְרוֹשׁ אֶת <milestone type="line" n="4"/><seg type="x-duvidosa">תְּרוּמֹתֵיכֶם</seg> וְאֶת רֵאשִׁית <milestone type="line" n="5"/>מַשְׂאוֹתֵיכֶם בְּכָל קָדְשֵׁיכֶם</verse>
+<verse osisID="Ezek.20.41"><milestone type="line" n="6"/>בְּרֵיחַ נִיחֹחַ אֶרְצֶה אֶתְכֶם <milestone type="line" n="7"/>בְּהוֹצִיאִי אֶתְכֶם מִן הָעַמִּים <milestone type="line" n="8"/>וְקִבַּצְתִּי אֶתְכֶם מִן הָאֲרָצוֹת <milestone type="line" n="9"/>אֲשֶׁר נְפֹצֹתֶם בָּם וְנִקְדַּשְׁתִּי <milestone type="line" n="10"/>בָכֶם לְעֵינֵי הַגּוֹיִם</verse>
+<verse osisID="Ezek.20.42">וִידַעְתֶּם <milestone type="line" n="11"/>כִּי אֲנִי יְהוָה בַּהֲבִיאִי אֶתְכֶם <milestone type="line" n="12"/>אֶל אַדְמַת יִשְׂרָאֵל אֶל הָאָרֶץ <milestone type="line" n="13"/>אֲשֶׁר נָשָׂאתִי אֶת יָדִי לָתֵת <milestone type="line" n="14"/>אוֹתָהּ לַאֲבוֹתֵיכֶם</verse>
+<verse osisID="Ezek.20.43">וּזְכַרְתֶּם <milestone type="line" n="15"/>שָׁם אֶת דַּרְכֵיכֶם וְאֵת כָּל <milestone type="line" n="16"/>עֲלִילוֹתֵיכֶם אֲשֶׁר נִטְמֵאתֶם <milestone type="line" n="17"/>בָּם וּנְקֹטֹתֶם בִּפְנֵיכֶם בְּכָל <milestone type="line" n="18"/>רָעוֹתֵיכֶם אֲשֶׁר עֲשִׂיתֶם</verse>
+<verse osisID="Ezek.20.44"><milestone type="line" n="19"/>וִידַעְתֶּם כִּי אֲנִי יְהוָה בַּעֲשׂוֹתִי <milestone type="line" n="20"/>אִתְּכֶם לְמַעַן שְׁמִי לֹא <milestone type="line" n="21"/>כְדַרְכֵיכֶם הָרָעִים וְכַעֲלִילוֹתֵיכֶם <milestone type="line" n="22"/>הַנִּשְׁחָתוֹת בֵּית יִשְׂרָאֵל נְאֻם <milestone type="line" n="23"/><seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה</verse>
+</chapter>
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.1"><milestone type="line" n="24"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.21.2"><milestone type="line" n="25"/>בֶּן אָדָם שִׂים פָּנֶיךָ דֶּרֶךְ <milestone type="line" n="26"/>תֵּימָנָה וְהַטֵּף אֶל דָּרוֹם <milestone type="line" n="27"/>וְהִנָּבֵא אֶל יַעַר הַשָּׂדֶה נֶגֶב</verse>
+<verse osisID="Ezek.21.3"><milestone type="line" n="28"/>וְאָמַרְתָּ לְיַעַר הַנֶּגֶב שְׁמַע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

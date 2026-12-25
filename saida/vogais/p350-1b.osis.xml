@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p350-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.24">
+<verse osisID="Ezek.24.9"><milestone type="line" n="6"/>לָכֵן כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה אוֹי <milestone type="line" n="7"/>עִיר הַדָּמִים גַּם אֲנִי אַגְדִּיל <milestone type="line" n="8"/>הַמְּדוּרָה</verse>
+<verse osisID="Ezek.24.10">הַרְבֵּה הָעֵצִים <milestone type="line" n="9"/>הַדְלֵק הָאֵשׁ הָתֵם הַבָּשָׂר <milestone type="line" n="10"/>וְהַרְקַח הַמֶּרְקָחָה וְהָעֲצָמוֹת <milestone type="line" n="11"/>יֵחָרוּ</verse>
+<verse osisID="Ezek.24.11">וְהַעֲמִידֶהָ עַל גֶּחָלֶיהָ <milestone type="line" n="12"/>רֵקָה לְמַעַן תֵּחַם וְחָרָה <milestone type="line" n="13"/>נְחֻשְׁתָּהּ וְנִתְּכָה בְתוֹכָהּ <milestone type="line" n="14"/>טֻמְאָתָהּ תִּתֻּם חֶלְאָתָהּ</verse>
+<verse osisID="Ezek.24.12"><milestone type="line" n="15"/>תְּאֻנִים הֶלְאָת וְלֹא תֵצֵא <milestone type="line" n="16"/>מִמֶּנָּה רַבַּת חֶלְאָתָהּ בְּאֵשׁ <milestone type="line" n="17"/>חֶלְאָתָהּ</verse>
+<verse osisID="Ezek.24.13"><seg type="x-duvidosa">בְּטֻמְאָתֵךְ</seg> זִמָּה <milestone type="line" n="18"/>יַעַן טִהַרְתִּיךְ וְלֹא טָהַרְתְּ <milestone type="line" n="19"/>מִטֻּמְאָתֵךְ לֹא תִטְהֲרִי עוֹד <milestone type="line" n="20"/>עַד הֲנִיחִי אֶת חֲמָתִי בָּךְ</verse>
+<verse osisID="Ezek.24.14">אֲנִי <milestone type="line" n="21"/>יְהוָה דִּבַּרְתִּי בָּאָה וְעָשִׂיתִי <milestone type="line" n="22"/>לֹא אֶפְרַע וְלֹא אָחוּס וְלֹא <milestone type="line" n="23"/>אֶנָּחֵם כִּדְרָכַיִךְ וְכַעֲלִילוֹתַיִךְ <milestone type="line" n="24"/>שְׁפָטוּךְ נְאֻם אֲדֹנָי יְהֹוִה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.20"><milestone type="line" n="23"/>לָכֵן כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה <milestone type="line" n="24"/>אֲלֵיהֶם הִנְנִי אָנִי וְשָׁפַטְתִּי <milestone type="line" n="25"/>בֵּין שֶׂה בִרְיָה וּבֵין שֶׂה רָזָה</verse>
+<verse osisID="Ezek.34.21"><milestone type="line" n="26"/>יַעַן בְּצַד וּבְכָתֵף תֶּהְדֹּפוּ <milestone type="line" n="27"/>וּבְקַרְנֵיכֶם תְּנַגְּחוּ כָּל הַנַּחְלוֹת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

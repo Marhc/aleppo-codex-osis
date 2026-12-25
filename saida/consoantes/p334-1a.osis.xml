@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p334-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.11">
+<verse osisID="Ezek.11.15"><milestone type="line" n="1"/>כלה אשר אמרו להם ישבי <milestone type="line" n="2"/>ירושלם רחקו מעל יהוה <milestone type="line" n="3"/>לנו היא נתנה הארץ <milestone type="line" n="4"/>למורשה</verse>
+<verse osisID="Ezek.11.16">לכן <milestone type="line" n="5"/>אמר כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="6"/>כי הרחקתים בגוים וכי <milestone type="line" n="7"/>הפיצותים בארצות ואהי <milestone type="line" n="8"/>להם למקדש מעט <milestone type="line" n="9"/>בארצות אשר באו שם</verse>
+<verse osisID="Ezek.11.17"><milestone type="line" n="10"/>לכן אמר כה אמר <milestone type="line" n="11"/><seg type="x-duvidosa">אדני</seg> יהוה וקבצתי אתכם <milestone type="line" n="12"/>מן העמים ואספתי אתכם <milestone type="line" n="13"/>מן הארצות אשר נפצותם <milestone type="line" n="14"/>בהם ונתתי לכם את אדמת <milestone type="line" n="15"/>ישראל</verse>
+<verse osisID="Ezek.11.18">ובאו שמה <milestone type="line" n="16"/>והסירו את כל <seg type="x-duvidosa">שקוציה</seg> <milestone type="line" n="17"/>ואת כל תועבותיה ממנה</verse>
+<verse osisID="Ezek.11.19"><milestone type="line" n="18"/>ונתתי להם לב אחד ורוח <milestone type="line" n="19"/>חדשה אתן בקרבכם <milestone type="line" n="20"/>והסרתי לב האבן מבשרם <milestone type="line" n="21"/>ונתתי להם לב בשר</verse>
+<verse osisID="Ezek.11.20"><milestone type="line" n="22"/>למען בחקתי ילכו ואת <milestone type="line" n="23"/>משפטי ישמרו ועשו <milestone type="line" n="24"/>אתם והיו לי לעם ואני <milestone type="line" n="25"/>אהיה להם לאלהים</verse>
+<verse osisID="Ezek.11.21"><milestone type="line" n="26"/>ואל לב שקוציהם <milestone type="line" n="27"/>ותועבותיהם לבם הלך <milestone type="line" n="28"/>דרכם בראשם נתתי <seg type="x-duvidosa">נאם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

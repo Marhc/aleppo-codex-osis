@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p369-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.40">
+<verse osisID="Ezek.40.33"><milestone type="line" n="1"/><seg type="x-ketiv">ואלו</seg><note type="variant" subType="x-incerta"><catchWord>ואלו</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">ואלמו</seg><note type="variant" subType="x-incerta"><catchWord>ואלמו</catchWord><rdg type="x-qere-sem-nota"/></note> כמדות האלה <milestone type="line" n="2"/>וחלונות לו <seg type="x-ketiv">ולאלמו</seg><note type="variant" subType="x-incerta"><catchWord>ולאלמו</catchWord><rdg type="x-qere-sem-nota"/></note> סביב סביב <milestone type="line" n="3"/>ארך חמשים אמה ורחב חמש <milestone type="line" n="4"/>ועשרים אמה</verse>
+<verse osisID="Ezek.40.34"><seg type="x-ketiv">ואלמו</seg><note type="variant" subType="x-incerta"><catchWord>ואלמו</catchWord><rdg type="x-qere-sem-nota"/></note> לחצר <milestone type="line" n="5"/>החיצונה ותמרים אל <seg type="x-ketiv">אלו</seg><note type="variant" subType="x-incerta"><catchWord>אלו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="6"/>מפו ומפו ושמנה מעלות <milestone type="line" n="7"/><seg type="x-ketiv">מעלו</seg><note type="variant" subType="x-incerta"><catchWord>מעלו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ezek.40.35">ויביאני אל שער <milestone type="line" n="8"/>הצפון ומדד כמדות האלה</verse>
+<verse osisID="Ezek.40.36"><milestone type="line" n="9"/><seg type="x-ketiv">תאו</seg><note type="variant" subType="x-incerta"><catchWord>תאו</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">אלו</seg><note type="variant" subType="x-incerta"><catchWord>אלו</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-ketiv">ואלמו</seg><note type="variant" subType="x-incerta"><catchWord>ואלמו</catchWord><rdg type="x-qere-sem-nota"/></note> וחלונות לו <milestone type="line" n="10"/>סביב סביב ארך חמשים <milestone type="line" n="11"/>אמה ורחב חמש ועשרים <milestone type="line" n="12"/>אמה</verse>
+<verse osisID="Ezek.40.37"><seg type="x-ketiv">ואילו</seg><note type="variant" subType="x-incerta"><catchWord>ואילו</catchWord><rdg type="x-qere-sem-nota"/></note> לחצר החיצונה <milestone type="line" n="13"/>ותמרים אל <seg type="x-ketiv">אילו</seg><note type="variant" subType="x-incerta"><catchWord>אילו</catchWord><rdg type="x-qere-sem-nota"/></note> מפו <seg type="x-duvidosa">ומפו</seg> <milestone type="line" n="14"/>ושמנה מעלות <seg type="x-ketiv">מעלו</seg><note type="variant" subType="x-incerta"><catchWord>מעלו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ezek.40.38">ולשכה <milestone type="line" n="15"/>ופתחה באילים השערים <milestone type="line" n="16"/>שם ידיחו את העלה</verse>
+<verse osisID="Ezek.40.39">ובאלם <milestone type="line" n="17"/>השער שנים שלחנות מפו <milestone type="line" n="18"/>ושנים שלחנות מפה לשחוט <milestone type="line" n="19"/>אליהם העולה והחטאת <milestone type="line" n="20"/>והאשם</verse>
+<verse osisID="Ezek.40.40">ואל הכתף מחוצה <milestone type="line" n="21"/><seg type="x-duvidosa">לעולה</seg> לפתח השער הצפונה <milestone type="line" n="22"/>שנים שלחנות ואל הכתף <milestone type="line" n="23"/>האחרת אשר לאלם השער <milestone type="line" n="24"/>שנים שלחנות</verse>
+<verse osisID="Ezek.40.41">ארבעה <milestone type="line" n="25"/>שלחנות מפה וארבעה <milestone type="line" n="26"/>שלחנות מפה לכתף השער <milestone type="line" n="27"/>שמונה שלחנות אליהם <milestone type="line" n="28"/>ישחטו</verse>
+<verse osisID="Ezek.40.42">וארבעה שלחנות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

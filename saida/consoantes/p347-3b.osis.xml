@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p347-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.23">
+<verse osisID="Ezek.23.1"><milestone type="line" n="21"/>ויהי דבר יהוה אלי לאמר</verse>
+<verse osisID="Ezek.23.2"><milestone type="line" n="22"/>בן אדם שתים נשים בנות <milestone type="line" n="23"/>אם אחת היו</verse>
+<verse osisID="Ezek.23.3">ותזנינה במצרים <milestone type="line" n="24"/>בנעוריהן זנו שמה מעכו <milestone type="line" n="25"/>שדיהן ושם עשו דדי <milestone type="line" n="26"/>בתוליהן</verse>
+<verse osisID="Ezek.23.4">ושמותן אהלה <milestone type="line" n="27"/>הגדולה ואהליבה אחותה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

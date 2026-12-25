@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p359-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.33">
+<verse osisID="Ezek.33.2"><milestone type="line" n="1"/>לְצֹפֶֽה</verse>
+<verse osisID="Ezek.33.3">וְרָאָ֥ה אֶת־הַחֶ֖רֶב בָּאָ֣ה <milestone type="line" n="2"/>עַל־הָאָ֑רֶץ וְתָקַ֥ע בַּשּׁוֹפָ֖ר <milestone type="line" n="3"/>וְהִזְהִ֥יר אֶת־הָעָֽם</verse>
+<verse osisID="Ezek.33.4">וְשָׁמַ֨ע <milestone type="line" n="4"/>הַשֹּׁמֵ֜עַ אֶת־ק֤וֹל הַשּׁוֹפָר֙ <milestone type="line" n="5"/>וְלֹ֣א נִזְהָ֔ר וַתָּ֥בוֹא חֶ֖רֶב <milestone type="line" n="6"/>וַתִּקָּחֵ֑הוּ <seg type="x-duvidosa">דָּמ֥וֹ</seg> <seg type="x-duvidosa">בְרֹאשׁ֖וֹ</seg> <seg type="x-duvidosa">יִֽהְיֶֽה</seg></verse>
+<verse osisID="Ezek.33.5"><milestone type="line" n="7"/>אֵת֩ ק֨וֹל הַשּׁוֹפָ֤ר שָׁמַע֙ וְלֹ֣א <milestone type="line" n="8"/>נִזְהָ֔ר דָּמ֖וֹ בּ֣וֹ <seg type="x-duvidosa">יִֽהְיֶ֑ה</seg> וְה֥וּא <milestone type="line" n="9"/>נִזְהָ֖ר נַפְשׁ֥וֹ מִלֵּֽט</verse>
+<verse osisID="Ezek.33.6">וְ֠הַצֹּפֶה <milestone type="line" n="10"/>כִּי־<seg type="x-duvidosa">יִרְאֶ֨ה</seg> אֶת־הַחֶ֜רֶב בָּאָ֗ה <milestone type="line" n="11"/>וְלֹֽא־תָקַ֤ע בַּשּׁוֹפָר֙ וְהָעָ֣ם <milestone type="line" n="12"/>לֹֽא־נִזְהָ֔ר וַתָּב֣וֹא חֶ֔רֶב וַתִּקַּ֥ח <milestone type="line" n="13"/>מֵהֶ֖ם נָ֑פֶשׁ ה֚וּא בַּעֲוֺנ֣וֹ נִלְקָ֔ח <milestone type="line" n="14"/>וְדָמ֖וֹ <seg type="x-duvidosa">מִיַּֽד־</seg>הַצֹּפֶ֥ה אֶדְרֹֽשׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

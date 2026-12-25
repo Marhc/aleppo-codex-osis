@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0cec729a71,leitura,acentos,1,וְ[שָׁ֥]דֲדוּ֨,שָׁ֥,שָׁ,שָֽׁ,,certeza
+f8b6777e77,variante?,vogais,1,וְשָׁ֥[דֲ]דוּ֨,דֲ,דֲ,דְ,,certeza
+ee518763a1,conferir,,2,[הֲ]מוֹנָ֥תּ,הֲ,הֲ,הֲ,,certeza
+e74db6745e,leitura,consoantes,2,הֲמוֹנָ֥[תּ],תּ,תְּ,הּ,,certeza
+5fb868e963,conferir,,3,וְהַ֥[אֲ]בַדְתִּי֨,אֲ,אֲ,אֲ,,certeza
+33c5726273,leitura,vogais,3,בְּהֶמְתָּ֔[הּ],הּ,ה,הּ,,certeza
+124bd2757f,leitura,consoantes,6,אָ֤[ז],ז,ן,ז,,certeza
+4739b8d0c3,variante?,acentos,7,[מֵ]ימֵיהֶ֔ם,מֵ,מֵ,מֵֽ,,certeza
+5ff83b4008,conferir,,7,וְנַ[הֲ]רוֹתָ֖ם,הֲ,הֲ,הֲ,,certeza
+d227904ac1,conferir,,8,[אֲ]דנָ֥י,אֲ,אֲ,אֲ,,certeza
+28a6edd826,leitura,vogais,8,אֲ[ד]נָ֥י,ד,דֹ,דֹ,,certeza
+7388dd37df,leitura,vogais,8,יְ[הֹ]וִ֥ה,הֹ,ה,ה,,certeza
+f53b26546e,variante?,acentos,8,בְּתִתִּ[י֨],י֨,י֨,י֩,,certeza
+3643d05167,leitura,acentos,10,וּנְשַׁ[מָּ֗]ה,מָּ֗,מָּ֔,מָּ֗,,certeza
+add84535be,leitura,acentos,12,[כִּ]י־,כִּ,כִּ֥,כִּֽ,,certeza
+ef68ccf4d9,conferir,,12,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+39f8f4e016,leitura,vogais,13,וְק֣וֹ[נֲ]נ֔וּהָ,נֲ,נְ,נְ,,certeza
+599053f583,conferir,,15,[הֲ]מוֹנָהּ֨,הֲ,הֲ,הֲ,,certeza
+49f57a8b67,leitura,vogais,15,אוֹתָ֔[הִּ],הִּ,הּ,הּ,,certeza
+2036217f8e,conferir,,16,[אֲ]דנָ֥י,אֲ,אֲ,אֲ,,certeza
+1b4f470558,leitura,vogais,16,אֲ[ד]נָ֥י,ד,דֹ,דֹ,,certeza
+7101ab1620,leitura,vogais,16,יְ[הֹ]וִ֥האַ֥,הֹ,ה,ה,,certeza
+4ea3c82390,leitura,vogais,16,יְהֹ[וִ֥]האַ֥,וִ֥,וֹ֥,וִֽ,,certeza
+d926892cae,leitura,consoantes,17,יְהֹוִ֥ה[אַ֥],אַ֥,,,,certeza
+e183491087,leitura,vogais acentos,17,[ו֥]יְהִי֨,ו֥,וַ,וַֽ,,certeza
+129ec2f47b,conferir,,18,בַּ[חֲ]מִשָּׁ֥ה,חֲ,חֲ,חֲ,,certeza
+b0ae6f9018,conferir,,20,[הֲ]מ֥וֹן,הֲ,הֲ,הֲ,,certeza
+88d1500f92,leitura,acentos,21,[א]וֹתָהּ,א,א֠,א֠,,certeza
+15cbb9b2e3,leitura,acentos,21,וּבְ[נ֨]וֹת,נ֨,נ֔,נ֨,,certeza
+761dbf3ecc,leitura,vogais acentos,21,גּ[וִ֧]ים,וִ֧,וִ֤,וֹ,,certeza
+0dc3347884,variante?,vogais acentos,21,גּוִ֧[י]ם,י,י,יִ֧,,certeza
+11e0c161d3,conferir,,22,תַּ[חְ]תִּיּ֖וֹת,חְ,חְ,חְ,,certeza
+3b83a70e8b,conferir,,24,[עֲ]רֵלִ֥ים,עֲ,עֲ,עֲ,,certeza
+c76711dd97,leitura,vogais,26,[מָ]שְׁכ֥וּ,מָ,מְ,מָ,,certeza
+df6d8199f5,conferir,,27,[הֲ]מוֹנֶ֥יהָ,הֲ,הֲ,הֲ,,certeza

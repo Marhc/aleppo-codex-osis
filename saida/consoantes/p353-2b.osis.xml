@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p353-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.28">
+<verse osisID="Ezek.28.1"><milestone type="line" n="24"/>ויהי דבר יהוה אלי לאמר</verse>
+<verse osisID="Ezek.28.2"><milestone type="line" n="25"/>בן אדם אמר לנגיד צר כה <milestone type="line" n="26"/>אמר <seg type="x-duvidosa">אדני</seg> יהוה יען גבה <milestone type="line" n="27"/>לבך ותאמר אל אני מושב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

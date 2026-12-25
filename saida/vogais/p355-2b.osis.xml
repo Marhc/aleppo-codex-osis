@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p355-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.30">
+<verse osisID="Ezek.30.1"><milestone type="line" n="22"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.30.2"><milestone type="line" n="23"/>בֶּן אָדָם הִנָּבֵא וְאָמַרְתָּ כֹּה <milestone type="line" n="24"/>אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה <seg type="x-duvidosa">הֵילִילוּ</seg> <milestone type="line" n="25"/>הָהּ לַיּוֹם</verse>
+<verse osisID="Ezek.30.3">כִּי קָרוֹב יוֹם <milestone type="line" n="26"/>וְקָרוֹב יוֹם לַיהוָה יוֹם עָנָן <milestone type="line" n="27"/>עֵת גּוֹיִם יִהְיֶה</verse>
+<verse osisID="Ezek.30.4">וּבָאָה חֶרֶב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

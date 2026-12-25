@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p348-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.23">
+<verse osisID="Ezek.23.28"><milestone type="line" n="21"/>כִּ֣י כֹ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִי֙ <milestone type="line" n="22"/><seg type="x-duvidosa">נֹֽתְנָ֔ךְ</seg> בְּיַ֖ד אֲשֶׁ֣ר שָׂנֵ֑את בְּיַ֛ד <milestone type="line" n="23"/>אֲשֶׁר־נָקְעָ֥ה נַפְשֵׁ֖ךְ מֵהֶֽם</verse>
+<verse osisID="Ezek.23.29"><milestone type="line" n="24"/>וְעָשׂ֨וּ אוֹתָ֜ךְ בְּשִׂנְאָ֗ה <seg type="x-duvidosa">וְלָקְחוּ֙</seg> <milestone type="line" n="25"/>כָּל־יְגִיעֵ֔ךְ וַעֲזָב֖וּךְ עֵירֹ֣ם <milestone type="line" n="26"/>וְעֶרְיָ֑ה וְנִגְלָה֙ עֶרְוַ֣ת זְנוּנַ֔יִךְ <milestone type="line" n="27"/>וְזִמָּתֵ֖ךְ וְתַזְנוּתָֽיִךְ</verse>
+<verse osisID="Ezek.23.30">עָשֹׂ֥ה אֵ֖לֶּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

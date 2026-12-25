@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.13"><milestone type="line" n="1"/><seg type="x-duvidosa">וַהֲבִיאתִים</seg> אֶל אַדְמָתָם וּרְעִיתִים <milestone type="line" n="2"/>אֶל הָרֵי יִשְׂרָאֵל בָּאֲפִיקִים וּבְכֹל <milestone type="line" n="3"/>מוֹשְׁבֵי הָאָרֶץ</verse>
+<verse osisID="Ezek.34.14">בְּמִרְעֶה טּוֹב <milestone type="line" n="4"/>אֶרְעֶה אֹתָם וּבְהָרֵי מְרוֹם <milestone type="line" n="5"/>יִשְׂרָאֵל יִהְיֶה נְוֵהֶם שָׁם תִּרְבַּצְנָה <milestone type="line" n="6"/>בְּנָוֶה טּוֹב וּמִרְעֶה שָׁמֵן תִּרְעֶינָה <milestone type="line" n="7"/>אֶל הָרֵי יִשְׂרָאֵל</verse>
+<verse osisID="Ezek.34.15">אֲנִי אֶרְעֶה <milestone type="line" n="8"/>צֹאנִי וַאֲנִי אַרְבִּיצֵם נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">יְהוִה</seg></verse>
+<verse osisID="Ezek.34.16">אֶת הָאֹבֶדֶת אֲבַקֵּשׁ וְאֶת <milestone type="line" n="10"/>הַנִּדַּחַת אָשִׁיב וְלַנִּשְׁבֶּרֶת <seg type="x-duvidosa">אֶחֱבֹשׁ</seg> <milestone type="line" n="11"/>וְאֶת הַחוֹלָה אֲחַזֵּק וְאֶת <milestone type="line" n="12"/>הַשְּׁמֵנָה וְאֶת הַחֲזָקָה אַשְׁמִיד <milestone type="line" n="13"/>אֶרְעֶנָּה בְמִשְׁפָּט</verse>
+<verse osisID="Ezek.34.17">וְאַתֵּנָה <milestone type="line" n="14"/>צֹאנִי כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה <milestone type="line" n="15"/>הִנְנִי שֹׁפֵט בֵּין שֶׂה לָשֶׂה <milestone type="line" n="16"/>לָאֵילִים וְלָעַתּוּדִים</verse>
+<verse osisID="Ezek.34.18">הַמְעַט <milestone type="line" n="17"/>מִכֶּם הַמִּרְעֶה הַטּוֹב תִּרְעוּ <milestone type="line" n="18"/>וְיֶתֶר מִרְעֵיכֶם תִּרְמְסוּ בְּרַגְלֵיכֶם <milestone type="line" n="19"/>וּמִשְׁקַע מַיִם תִּשְׁתּוּ וְאֵת <milestone type="line" n="20"/>הַנּוֹתָרִים בְּרַגְלֵיכֶם תִּרְפֹּשׂוּן</verse>
+<verse osisID="Ezek.34.19"><milestone type="line" n="21"/>וְצֹאנִי מִרְמַס רַגְלֵיכֶם תִּרְעֶינָה <milestone type="line" n="22"/>וּמִרְפַּשׂ רַגְלֵיכֶם תִּשְׁתֶּינָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

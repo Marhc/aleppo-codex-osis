@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p346-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.20"><milestone type="line" n="1"/>לְמַעַן לָמוּג לֵב וְהַרְבֵּה הַמִּכְשֹׁלִים <milestone type="line" n="2"/>עַל כָּל שַׁעֲרֵיהֶם נָתַתִּי אִבְחַת <milestone type="line" n="3"/>חָרֶב אָח עֲשׂוּיָה לְבָרָק <milestone type="line" n="4"/>מְעֻטָּה לְטָבַח</verse>
+<verse osisID="Ezek.21.21">הִתְאַחֲדִי <milestone type="line" n="5"/>הֵימִנִי הָשִׂימִי הַשְׂמִילִי אָנָה <milestone type="line" n="6"/><seg type="x-duvidosa">פָּנַיִךְ</seg> מֻעָדוֹת</verse>
+<verse osisID="Ezek.21.22">וְגַם אֲנִי אַכֶּה <milestone type="line" n="7"/>כַפִּי אֶל כַּפִּי וַהֲנִחֹתִי חֲמָתִי <milestone type="line" n="8"/>אֲנִי יְהוָה דִּבַּרְתִּי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p334-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.11">
+<verse osisID="Ezek.11.21"><milestone type="line" n="1"/><seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Ezek.11.22">וישאו הכרובים <milestone type="line" n="2"/>את כנפיהם והאופנים <milestone type="line" n="3"/>לעמתם וכבוד אלהי <milestone type="line" n="4"/>ישראל עליהם מלמעלה</verse>
+<verse osisID="Ezek.11.23"><milestone type="line" n="5"/>ויעל כבוד יהוה מעל <milestone type="line" n="6"/>תוך העיר ויעמד על <milestone type="line" n="7"/>ההר אשר מקדם לעיר</verse>
+<verse osisID="Ezek.11.24"><milestone type="line" n="8"/>ורוח נשאתני <seg type="x-duvidosa">ותביאני</seg> <milestone type="line" n="9"/>כשדימה אל הגולה <milestone type="line" n="10"/>במראה ברוח אלהים <milestone type="line" n="11"/>ויעל מעלי המראה <milestone type="line" n="12"/>אשר ראיתי</verse>
+<verse osisID="Ezek.11.25">ואדבר <milestone type="line" n="13"/>אל הגולה את כל דברי <milestone type="line" n="14"/>יהוה אשר הראני</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

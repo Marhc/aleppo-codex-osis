@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p363-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.36">
+<verse osisID="Ezek.36.22"><milestone type="line" n="22"/>לכן אמר לבית ישראל <milestone type="line" n="23"/>כה אמר <seg type="x-duvidosa">אדני</seg> יהוה לא <milestone type="line" n="24"/>למענכם אני עשה בית <milestone type="line" n="25"/>ישראל כי אם לשם קדשי <milestone type="line" n="26"/>אשר חללתם בגוים אשר <milestone type="line" n="27"/>באתם שם</verse>
+<verse osisID="Ezek.36.23">וקדשתי את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

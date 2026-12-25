@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p346-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.23"><milestone type="line" n="9"/>ויהי דבר יהוה אלי לאמר</verse>
+<verse osisID="Ezek.21.24"><milestone type="line" n="10"/>ואתה בן אדם שים לך <seg type="x-duvidosa">שנים</seg> <milestone type="line" n="11"/>דרכים לבוא חרב מלך בבל <milestone type="line" n="12"/>מארץ אחד יצאו שניהם <milestone type="line" n="13"/>ויד ברא בראש דרך עיר <milestone type="line" n="14"/>ברא</verse>
+<verse osisID="Ezek.21.25">דרך תשים לבוא חרב <milestone type="line" n="15"/>את רבת בני עמון ואת יהודה <milestone type="line" n="16"/>בירושלם בצורה</verse>
+<verse osisID="Ezek.21.26">כי עמד <milestone type="line" n="17"/>מלך בבל אל אם הדרך <milestone type="line" n="18"/>בראש שני הדרכים לקסם <milestone type="line" n="19"/>קסם קלקל בחצים שאל <milestone type="line" n="20"/>בתרפים ראה בכבד</verse>
+<verse osisID="Ezek.21.27">בימינו <milestone type="line" n="21"/>היה הקסם ירושלם לשום <milestone type="line" n="22"/>כרים לפתח פה ברצח להרים <milestone type="line" n="23"/>קול בתרועה לשום כרים <milestone type="line" n="24"/>על שערים לשפך <seg type="x-duvidosa">סללה</seg> <milestone type="line" n="25"/>לבנות דיק</verse>
+<verse osisID="Ezek.21.28">והיה להם <milestone type="line" n="26"/><seg type="x-ketiv">כקסום</seg><note type="variant" subType="x-incerta"><catchWord>כקסום</catchWord><rdg type="x-qere-sem-nota"/></note> שוא בעיניהם <milestone type="line" n="27"/>שבעי שבעות להם והוא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

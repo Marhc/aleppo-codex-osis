@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p354-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.28">
+<verse osisID="Ezek.28.22"><milestone type="line" n="1"/>וְנִכְבַּדְתִּי בְּתוֹכֵךְ <seg type="x-duvidosa">וְיָדְעוּ</seg> כִּי <milestone type="line" n="2"/>אֲנִי יְהוָה <seg type="x-duvidosa">בַּעֲשׂוֹתִי</seg> בָהּ שְׁפָטִים <milestone type="line" n="3"/>וְנִקְדַּשְׁתִּי בָהּ</verse>
+<verse osisID="Ezek.28.23">וְשִׁלַּחְתִּי בָהּ <milestone type="line" n="4"/>דֶּבֶר וָדָם בְּחוּצוֹתֶיהָ וְנִפְלַל <milestone type="line" n="5"/>חָלָל בְּתוֹכָהּ בְּחֶרֶב עָלֶיהָ <milestone type="line" n="6"/>מִסָּבִיב וְיָדְעוּ כִּי אֲנִי יְהוָה</verse>
+<verse osisID="Ezek.28.24"><milestone type="line" n="7"/><seg type="x-duvidosa">וְלֹא</seg> יִהְיֶה עוֹד לְבֵית יִשְׂרָאֵל <milestone type="line" n="8"/>סִלּוֹן מַמְאִיר וְקוֹץ מַכְאִב <milestone type="line" n="9"/>מִכֹּל סְבִיבֹתָם הַשָּׁאטִים <milestone type="line" n="10"/>אוֹתָם וְיָדְעוּ כִּי אֲנִי אֲדֹנָי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

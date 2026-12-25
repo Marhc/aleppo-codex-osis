@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p338-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.16">
+<verse osisID="Ezek.16.5"><milestone type="line" n="1"/>מאלה לחמלה עליך ותשלכי <milestone type="line" n="2"/>אל פני השדה בגעל נפשך <milestone type="line" n="3"/>ביום הלדת אתך</verse>
+<verse osisID="Ezek.16.6">ואעבר <milestone type="line" n="4"/>עליך <seg type="x-duvidosa">ואראך</seg> מתבוססת <milestone type="line" n="5"/>בדמיך ואמר לך בדמיך חיי <milestone type="line" n="6"/>ואמר לך בדמיך חיי</verse>
+<verse osisID="Ezek.16.7">רבבה <milestone type="line" n="7"/>כצמח השדה נתתיך ותרבי <milestone type="line" n="8"/>ותגדלי ותבאי בעדי עדיים <milestone type="line" n="9"/>שדים נכנו ושערך צמח <milestone type="line" n="10"/>ואת ערם ועריה</verse>
+<verse osisID="Ezek.16.8">ואעבר עליך <milestone type="line" n="11"/>ואראך והנה עתך עת דדים <milestone type="line" n="12"/>ואפרש כנפי <seg type="x-duvidosa">עליך</seg> ואכסה <milestone type="line" n="13"/>ערותך ואשבע לך ואבוא <milestone type="line" n="14"/>בברית אתך נאם <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="15"/>ותהיי לי</verse>
+<verse osisID="Ezek.16.9">וארחצך במים <milestone type="line" n="16"/>ואשטף דמיך מעליך ואסכך <milestone type="line" n="17"/>בשמן</verse>
+<verse osisID="Ezek.16.10">ואלבישך רקמה <milestone type="line" n="18"/>ואנעלך תחש ואחבשך <milestone type="line" n="19"/>בשש ואכסך משי</verse>
+<verse osisID="Ezek.16.11"><seg type="x-duvidosa">ואעדך</seg> <milestone type="line" n="20"/>עדי ואתנה צמידים על ידיך <milestone type="line" n="21"/>ורביד על גרונך</verse>
+<verse osisID="Ezek.16.12"><seg type="x-duvidosa">ואתן</seg> נזם <milestone type="line" n="22"/>על אפך ועגילים על <seg type="x-duvidosa">אזניך</seg> <milestone type="line" n="23"/>ועטרת תפארת בראשך</verse>
+<verse osisID="Ezek.16.13"><milestone type="line" n="24"/>ותעדי זהב וכסף ומלבושך <milestone type="line" n="25"/><seg type="x-ketiv">ששי</seg><note type="variant" subType="x-incerta"><catchWord>ששי</catchWord><rdg type="x-qere-sem-nota"/></note> ומשי ורקמה סלת <milestone type="line" n="26"/>ודבש ושמן <seg type="x-ketiv"><seg type="x-duvidosa">אכלתי</seg></seg><note type="variant" subType="x-incerta"><catchWord>אכלתי</catchWord><rdg type="x-qere-sem-nota"/></note> ותיפי <milestone type="line" n="27"/>במאד מאד <seg type="x-duvidosa">ותצלחי</seg> למלוכה</verse>
+<verse osisID="Ezek.16.14"><milestone type="line" n="28"/>ויצא <seg type="x-duvidosa">לך</seg> שם בגוים <seg type="x-duvidosa">ביפיך</seg> כי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

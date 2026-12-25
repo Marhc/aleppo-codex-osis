@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p350-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.25">
+<verse osisID="Ezek.25.1"><milestone type="line" n="15"/>וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר</verse>
+<verse osisID="Ezek.25.2"><milestone type="line" n="16"/>בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ אֶל־בְּנֵ֣י <milestone type="line" n="17"/>עַמּ֑וֹן וְהִנָּבֵ֖א עֲלֵיהֶֽם</verse>
+<verse osisID="Ezek.25.3"><milestone type="line" n="18"/>וְאָֽמַרְתָּ֙ לִבְנֵ֣י עַמּ֔וֹן שִׁמְע֖וּ <milestone type="line" n="19"/>דְּבַר־<seg type="x-duvidosa">אֲדֹנָ֣י</seg> יְהוִ֑ה כֹּה־אָמַ֣ר <milestone type="line" n="20"/><seg type="x-duvidosa">אֲדֹנָ֣י</seg> יְהוִ֡ה יַעַן֩ אָמְרֵ֨ךְ <milestone type="line" n="21"/>הֶאָ֜ח אֶל־מִקְדָּשִׁ֣י כִי־נִחָ֗ל <milestone type="line" n="22"/>וְאֶל־אַדְמַ֤ת יִשְׂרָאֵל֙ כִּ֣י <milestone type="line" n="23"/>נָשַׁ֔מָּה וְאֶל־בֵּ֣ית יְהוּדָ֔ה כִּ֥י <milestone type="line" n="24"/>הָלְכ֖וּ בַּגּוֹלָֽה</verse>
+<verse osisID="Ezek.25.4">לָכֵ֡ן הִנְנִי֩ <milestone type="line" n="25"/>נֹתְנָ֨ךְ לִבְנֵי־קֶ֜דֶם <seg type="x-duvidosa">לְמוֹרָשָׁ֗ה</seg> <milestone type="line" n="26"/>וְיִשְּׁב֤וּ <seg type="x-duvidosa">טִירֽוֹתֵיהֶם֙</seg> בָּ֔ךְ וְנָ֥תְנוּ <milestone type="line" n="27"/>בָ֖ךְ מִשְׁכְּנֵיהֶ֑ם הֵ֚מָּה יֹאכְל֣וּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

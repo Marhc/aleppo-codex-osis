@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p364-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.37">
+<verse osisID="Ezek.37.8"><milestone type="line" n="1"/>גדים ובשר עלה ויקרם <milestone type="line" n="2"/>עליהם עור מלמעלה ורוח <milestone type="line" n="3"/>אין בהם</verse>
+<verse osisID="Ezek.37.9">ויאמר אלי <milestone type="line" n="4"/>הנבא אל הרוח הנבא בן <milestone type="line" n="5"/>אדם ואמרת אל הרוח <milestone type="line" n="6"/>כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="7"/>מארבע רוחות באי הרוח <milestone type="line" n="8"/>ופחי בהרוגים האלה <seg type="x-duvidosa">ויחיו</seg></verse>
+<verse osisID="Ezek.37.10"><milestone type="line" n="9"/>והנבאתי כאשר צוני ותבוא <milestone type="line" n="10"/>בהם הרוח <seg type="x-duvidosa">ויחיו</seg> ויעמדו <milestone type="line" n="11"/>על רגליהם חיל גדול מאד <milestone type="line" n="12"/>מאד</verse>
+<verse osisID="Ezek.37.11">ויאמר אלי בן אדם <milestone type="line" n="13"/>העצמות האלה כל בית <milestone type="line" n="14"/>ישראל המה הנה אמרים <milestone type="line" n="15"/>יבשו עצמותינו ואבדה <milestone type="line" n="16"/>תקותנו נגזרנו לנו</verse>
+<verse osisID="Ezek.37.12">לכן <milestone type="line" n="17"/>הנבא ואמרת אליהם כה <milestone type="line" n="18"/>אמר <seg type="x-duvidosa">אדני</seg> יהוה הנה אני <milestone type="line" n="19"/>פתח את קברותיכם <milestone type="line" n="20"/>והעליתי אתכם מקברותיכם <milestone type="line" n="21"/>עמי והבאתי אתכם אל <milestone type="line" n="22"/>אדמת ישראל</verse>
+<verse osisID="Ezek.37.13">וידעתם <milestone type="line" n="23"/>כי אני יהוה בפתחי את <milestone type="line" n="24"/>קברותיכם ובהעלותי אתכם <milestone type="line" n="25"/>מקברותיכם עמי</verse>
+<verse osisID="Ezek.37.14"><seg type="x-duvidosa">ונתתיאר</seg> <milestone type="line" n="26"/>רוחי בכם וחייתם והנחתי <milestone type="line" n="27"/>אתכם על <seg type="x-duvidosa">אדמתכם</seg> וידעתם <milestone type="line" n="28"/><seg type="x-duvidosa">כי</seg> אני יהוה דברתי ועשיתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p353-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.28">
+<verse osisID="Ezek.28.11"><milestone type="line" n="22"/>וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר</verse>
+<verse osisID="Ezek.28.12"><milestone type="line" n="23"/>בֶּן־אָדָ֕ם שָׂ֥א קִינָ֖ה עַל־מֶ֣לֶךְ <milestone type="line" n="24"/>צ֑וֹר וְאָמַ֣רְתָּ לּ֗וֹ כֹּ֤ה אָמַר֙ <milestone type="line" n="25"/><seg type="x-duvidosa">אֲדֹנָ֣י</seg> יְהוִ֔ה אַתָּה֙ חוֹתֵ֣ם תָּכְנִ֔ית <milestone type="line" n="26"/>מָלֵ֥א חָכְמָ֖ה וּכְלִ֥יל <seg type="x-duvidosa">יֹֽפִי</seg></verse>
+<verse osisID="Ezek.28.13"><seg type="x-duvidosa">בְּעֵ֨דֶן</seg> <milestone type="line" n="27"/>גַּן־אֱלֹהִ֜ים הָיִ֗יתָ כָּל־אֶ֨בֶן יְקָרָ֤ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

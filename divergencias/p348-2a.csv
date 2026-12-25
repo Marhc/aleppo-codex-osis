@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+ea581626d1,leitura,acentos,1,מְחֻ[קֶּ]ה,קֶּ,קֶּ֗,קֶּ֣,,certeza
+22aeb34d65,conferir,,2,[חֲ]קֻקִ֖ים,חֲ,חֲ,חֲ,,certeza
+bb9a15fb94,conferir,,3,[חֲ]גוֹרֵ֨י,חֲ,חֲ,חֲ,,certeza
+d45992b315,leitura,vogais,4,טְבוּלִ[י]ם֨,י,יִ,י,,certeza
+3b638394d0,conferir,,7,וַתַּ[עְ]גְּבָ֥,עְ,עְ,עְ,,certeza
+3ef1a6eedb,leitura,vogais,7,וַתַּעְ[גְּ]בָ֥,גְּ,גְ,גְּ,,certeza
+18d48377da,conferir,,7,[עֲ]לֵיהֶ֖ם,עֲ,עֲ,עֲ,,certeza
+de54260205,conferir,,8,[אֲ]לֵיהֶ֖ם,אֲ,אֲ,אֲ,,certeza
+2105d2ad6b,leitura,acentos,9,אֵ[לֶ֤]יהָ,לֶ֤,לֶ֧,לֶ֤,,certeza
+116e250363,leitura,consoantes,11,אוֹתָ֖[ם],ם,ה,הּ,,certeza
+7d094bfe61,leitura,vogais,13,עֶרְוָתָ֑[הּ],הּ,ה,הּ,,certeza
+176d2953a6,variante?,acentos,14,[מֵ]עָלֶ֔יהָ,מֵ,מֵ,מֵֽ,,certeza
+e800d73a4b,conferir,,14,כַּ[אֲ]שֶׁ֛ר,אֲ,אֲ,אֲ,,certeza
+2e2cf00dc8,conferir,,15,[אֲ]חוֹתָ֥הּ,אֲ,אֲ,אֲ,,certeza
+00624d3880,conferir,,17,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+cf6916b250,conferir,,18,וַ֥תַּ[עְ]גְּבָ֔ה,עְ,עְ,עְ,,certeza
+cf9c21bb56,conferir,,19,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+c5ed4d31d8,conferir,,20,[חֲ]מוֹרִים֨,חֲ,חֲ,חֲ,,certeza
+24c4a4e07e,leitura,consoantes,21,[זִ]רְמָתָ֥ם,זִ,יִ,זִ,,certeza
+ef4e70f75d,conferir,,22,בַּ[עְ]שׂ֤וֹת,עְ,עְ,עְ,,certeza
+16a3f3d027,conferir,,24,אָ[הֳ]לִיבָ֗ה,הֳ,הֳ,הֳ,,certeza
+a129cfac9c,leitura,acentos,24,[כֹּ]ה־,כֹּ,כֹּ֥,כֹּֽ,,certeza
+ebc8af7f7a,conferir,,25,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+1c2b8e8be3,leitura,vogais,25,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,certeza
+5a20b14e26,leitura,vogais,25,יְ[הֹ]וִה֒,הֹ,ה,ה,,certeza
+f0c4beecae,leitura,vogais,25,יְהֹ[וִ]ה֒,וִ,וֹ,וִ,,certeza
+29c7267678,conferir,,26,מְאַ[הֲ]בַ֨יִךְ֨,הֲ,הֲ,הֲ,,certeza
+2535aedabe,conferir,,27,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+f1b1df6282,leitura,acentos,27,נָקְ[עָ֥]ה,עָ֥,עָ֖,עָ֥,,certeza
+845c078b44,conferir,,28,וַ[הֲ]בֵאתִ֥ים,הֲ,הֲ,הֲ,,certeza
+33f9631159,leitura,acentos,28,עָ[לַ֥]יִךְ,לַ֥,לַ֣,לַ֖,,certeza
+f5818b9192,leitura,acentos,28,בְּ[נֵ֧]י,נֵ֧,נֵ֤,נֵ֧,,certeza
+445da2143b,qere esperado,qere,2,כַשְׂדִּ֔יים,sem nota,sem nota,כשדים,,revisar
+9b5b6fabc2,qere esperado,qere,7,וַתַּעְגְּבָ֥,sem nota,sem nota,ותעגבה,,revisar

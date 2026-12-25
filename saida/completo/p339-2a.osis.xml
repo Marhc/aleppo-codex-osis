@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p339-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.16">
+<verse osisID="Ezek.16.34"><milestone type="line" n="1"/>וּבְתִתֵּ֣ךְ אֶתְנָ֗ן <seg type="x-duvidosa">וְאֶתְנַ֛ן</seg> לֹ֥א נִתַּן־<milestone type="line" n="2"/>לָ֖ךְ וַתְּהִ֥י לְהֶֽפֶךְ</verse>
+<verse osisID="Ezek.16.35">לָכֵ֣ן זוֹנָ֔ה <milestone type="line" n="3"/>שִׁמְעִ֖י דְּבַר־יְהוָֽה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

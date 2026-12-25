@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p356-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.31">
+<verse osisID="Ezek.31.1"><milestone type="line" n="1"/>היה דבר יהוה אלי <seg type="x-duvidosa">לאמר</seg></verse>
+<verse osisID="Ezek.31.2"><milestone type="line" n="2"/>בן אדם אמר אל פרעה <milestone type="line" n="3"/><seg type="x-duvidosa">מלך</seg> מצרים ואל <seg type="x-duvidosa">המונו</seg> <milestone type="line" n="4"/>אל מי דמית <seg type="x-duvidosa">בגדלך</seg></verse>
+<verse osisID="Ezek.31.3">הנה <milestone type="line" n="5"/>אשור ארז בלבנון יפה <milestone type="line" n="6"/>ענף וחרש מצל וגבה <milestone type="line" n="7"/>קומה ובין עבתים היתה <milestone type="line" n="8"/>צמרתו</verse>
+<verse osisID="Ezek.31.4">מים גדלוהו תהום <milestone type="line" n="9"/><seg type="x-duvidosa">רממתהו</seg> את נהרתיה הלך <milestone type="line" n="10"/>סביבות מטעה ואת תעלתיה <milestone type="line" n="11"/>שלחה אל כל עצי השדה</verse>
+<verse osisID="Ezek.31.5"><milestone type="line" n="12"/>על כן גבהא קמתו מכל <milestone type="line" n="13"/>עצי השדה ותרבינה <milestone type="line" n="14"/><seg type="x-duvidosa">סרעפתיו</seg> ותארכנה <seg type="x-ketiv">פארתו</seg><note type="variant" subType="x-incerta"><catchWord>פארתו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="15"/>ממים רבים בשלחו</verse>
+<verse osisID="Ezek.31.6"><milestone type="line" n="16"/>בסעפתיו <seg type="x-duvidosa">קננו</seg> כל עוף <milestone type="line" n="17"/>השמים ותחת פארתיו <milestone type="line" n="18"/><seg type="x-duvidosa">ילדו</seg> כל חית השדה ובצלו <milestone type="line" n="19"/>ישבו כל גוים רבים</verse>
+<verse osisID="Ezek.31.7"><seg type="x-duvidosa">וייף</seg> בגדלו <milestone type="line" n="20"/>בארך דליותיו כי היה <milestone type="line" n="21"/>שרשו אל מים רבים</verse>
+<verse osisID="Ezek.31.8">ארזים <milestone type="line" n="22"/>לא עממהו בגן אלהים <milestone type="line" n="23"/>ברושים לא דמו אל <milestone type="line" n="24"/>סעפתיו וערמנים לא היו <milestone type="line" n="25"/><seg type="x-duvidosa">כפארתיו</seg> כל עץ בגן אלהים <milestone type="line" n="26"/>לא דמה אליו ביפיו</verse>
+<verse osisID="Ezek.31.9">יפה <milestone type="line" n="27"/>עשיתיו ברב דליותיו <milestone type="line" n="28"/>ויקנאהו כל עצי עדן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

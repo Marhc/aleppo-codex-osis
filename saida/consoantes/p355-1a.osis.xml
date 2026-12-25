@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p355-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.29">
+<verse osisID="Ezek.29.10"><milestone type="line" n="1"/>הנני אליך ואל יאריך ונתתי <milestone type="line" n="2"/>את ארץ מצרים לחרבות <milestone type="line" n="3"/>חרב שממה ממגדל סונה <milestone type="line" n="4"/>ועד גבול כוש</verse>
+<verse osisID="Ezek.29.11">לא <seg type="x-duvidosa">תעבר</seg> בה <milestone type="line" n="5"/>רגל אדם <seg type="x-duvidosa">ורגל</seg> בהמה לא <milestone type="line" n="6"/><seg type="x-duvidosa">תעבר</seg> בה ולא תשב ארבעים <milestone type="line" n="7"/>שנה</verse>
+<verse osisID="Ezek.29.12">ונתתי את ארץ מצרים <milestone type="line" n="8"/>שממה בתוך ארצות נשמות <milestone type="line" n="9"/>ועריה בתוך ערים <seg type="x-duvidosa">מחרבות</seg> <milestone type="line" n="10"/>תהיין שממה ארבעים <milestone type="line" n="11"/>שנה והפצתי את מצרים <milestone type="line" n="12"/>בגוים וזריתים בארצות</verse>
+<verse osisID="Ezek.29.13"><milestone type="line" n="13"/>כי כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="14"/>מקץ ארבעים שנה אקבץ <milestone type="line" n="15"/>את מצרים מן העמים <milestone type="line" n="16"/>אשר נפצו שמה</verse>
+<verse osisID="Ezek.29.14">ושבתי <milestone type="line" n="17"/>את שבות מצרים והשבתי <milestone type="line" n="18"/>אתם ארץ פתרוס על <milestone type="line" n="19"/>ארץ מכורתם והיו שם <milestone type="line" n="20"/>ממלכה שפלה</verse>
+<verse osisID="Ezek.29.15">מן הממלכות <milestone type="line" n="21"/><seg type="x-duvidosa">תהיה</seg> שפלה ולא <seg type="x-duvidosa">תתנשא</seg> <milestone type="line" n="22"/>עוד על הגוים והמעטתים <milestone type="line" n="23"/>לבלתי רדות בגוים</verse>
+<verse osisID="Ezek.29.16">ולא <milestone type="line" n="24"/><seg type="x-duvidosa">יהיה</seg> עוד לבית <seg type="x-duvidosa">ישראל</seg> <milestone type="line" n="25"/>למבטח מזכיר עון בפנותם <milestone type="line" n="26"/>אחריהם <seg type="x-duvidosa">וידעו</seg> כי אני <milestone type="line" n="27"/><seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.29.17"><milestone type="line" n="28"/>ויהי בעשרים <seg type="x-duvidosa">ושבע</seg> שנה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

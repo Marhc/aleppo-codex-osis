@@ -1,0 +1,38 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+785075d00b,leitura,acentos,3,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+9661074ecc,variante?,acentos,4,[חֻ]בְּשָׁה,חֻ,חֻ,חֻ֠,,certeza
+3131a0965c,leitura,vogais acentos,4,רְ[פֻ]א֜וֹת,פֻ,פָ֖,פֻ,,certeza
+5ce33b8585,conferir,,7,[אֲ]דנָ֣י,אֲ,אֲ,אֲ,,certeza
+901b6eef0b,leitura,vogais,7,אֲ[ד]נָ֣י,ד,דֹ,דֹ,,certeza
+487fba1c1f,leitura,vogais,8,יְ[הֹ]וִ֗ה,הֹ,ה,הֹ,,certeza
+779860d00d,leitura,vogais,8,יְהֹ[וִ֗]ה,וִ֗,וֹ֗,וִ֗,,certeza
+ed6f309943,leitura,acentos,8,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+d10677cd05,conferir,,10,הַ[חֲ]זָקָ֖ה,חֲ,חֲ,חֲ,,certeza
+6c5932530d,leitura,vogais,12,וַ[הֲ]פִצוֹתִ֥י,הֲ,הַ,הֲ,,certeza
+da35137738,leitura,vogais,12,וַהֲ[פִ]צוֹתִ֥י,פִ,פְ,פִ,,certeza
+7e76ab98ab,leitura,vogais,12,מִצְרַ֖[יִ]ם,יִ,י,יִ,,certeza
+0cc00fa8d3,leitura,consoantes,13,וְ[זֵ]רִיתֶ֖ם,זֵ,יֵ,זֵ,,certeza
+249c5340b8,leitura,vogais,13,וְזֵרִי[תֶ֖]ם,תֶ֖,תִ֖,תִ֖,,certeza
+d5630c5519,conferir,,13,בָּ[אֲ]רָצ֥וֹת,אֲ,אֲ,אֲ,,certeza
+8ba80a632d,leitura,vogais,13,וְחִ[זַּ]קְתִּ֗י,זַּ,זּ,זַּ,,certeza
+6907562b0e,leitura,acentos,14,וְנָתַ[תִּ֥]י,תִּ֥,תִּ,תִּ֥,,certeza
+ae3841e339,variante?,acentos,15,וְ[שָׁ֥]בַרְתֵּי֨,שָׁ֥,שָׁ֥,שָׁ,,certeza
+b155cd8d07,variante?,vogais,15,וְשָׁ֥בַרְ[תֵּ]י֨,תֵּ,תֵּ,תִּ,,certeza
+473509408e,conferir,,17,נַ[אֲ]ק֥וֹת,אֲ,אֲ,אֲ,,certeza
+6bed6a406e,conferir,,17,וְהַ[חֲ]זַקְתִּ֗י,חֲ,חֲ,חֲ,,certeza
+b83ab93d10,leitura,consoantes,18,[וְ]רֹעוֹת֨,וְ,זְ,זְ,,certeza
+c58fc8b6dc,leitura,acentos,20,[וְ֥]יָדְע֞וּ,וְ֥,וְ,וְֽ,,certeza
+fdcfdb1e91,variante?,acentos,20,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+713044a5c6,conferir,,20,[אֲ]נִ֣י,אֲ,אֲ,אֲ,,certeza
+32ea5ae28c,variante?,acentos,20,בְּתִ[תִּ֧]י,תִּ֧,תִּ֧,תִּ֤,,certeza
+58fb6d242f,leitura,acentos,21,[מֶ֥]לֶךְ־,מֶ֥,מֶ֖,מֶֽ,,certeza
+e35cc2e28b,conferir,,23,וַ[הֲ]פִצוֹתִ֤י,הֲ,הֲ,הֲ,,certeza
+dabd23da73,leitura,acentos,24,אוֹ[תָ֖]מִ֑,תָ֖,תָ,תָ֖,,certeza
+3deadae9c6,leitura,consoantes,24,אוֹתָ֖[מִ֑],מִ֑,מִ֧יהָ,ם,,certeza
+36faaaf8ec,leitura,vogais acentos,24,[בָ֛]דכָשְּ֑וֹת,בָ֛,בֵּ֛,בָּ,,certeza
+042f5ede84,leitura,consoantes,24,בָ֛[דכָשְּ֑]וֹת,דכָשְּ֑,ארָּ֑,אֲרָצ֑,,certeza
+12c55e7854,conferir,,25,[אֲ]נִ֥יְ,אֲ,אֲ,אֲ,,certeza
+df00420f23,leitura,vogais,25,אֲנִ֥[יְ],יְ,י,י,,certeza
+d0a0cad9b4,leitura,consoantes,25,[זָ֥]וֶה,זָ֥,,יְה,,certeza
+7546098c3f,leitura,vogais acentos,25,זָ֥[וֶ]ה,וֶ,וְ,וָֽ,,certeza
+576fca74d5,leitura,consoantes,25,זָ֥וֶ[]ה,,קֲוָ֥י,,,certeza

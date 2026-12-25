@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p345-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.13"><milestone type="line" n="6"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.21.14"><milestone type="line" n="7"/>בֶּן אָדָם הִנָּבֵא וְאָמַרְתָּ כֹּה <milestone type="line" n="8"/>אָמַר אֲדֹנָי אֱמֹר חֶרֶב חֶרֶב <milestone type="line" n="9"/>הוּחַדָּה וְגַם מְרוּטָה</verse>
+<verse osisID="Ezek.21.15">לְמַעַן <milestone type="line" n="10"/>טְבֹחַ טֶבַח הוּחַדָּה לְמַעַן <milestone type="line" n="11"/>הֱיֵה לָהּ <seg type="x-duvidosa">בָּרָק</seg> מֹרָטָּה אוֹ <milestone type="line" n="12"/>נָשִׂישׂ שֵׁבֶט בְּנִי מֹאֶסֶת כָּל <milestone type="line" n="13"/>עֵץ</verse>
+<verse osisID="Ezek.21.16">וַיִּתֵּן אֹתָהּ לְמָרְטָה <milestone type="line" n="14"/>לִתְפֹּשׂ בַּכָּף הִיא הוּחַדָּה חֶרֶב <milestone type="line" n="15"/>וְהִיא מֹרָטָּה לָתֵת אוֹתָהּ <milestone type="line" n="16"/>בְּיַד הוֹרֵג</verse>
+<verse osisID="Ezek.21.17">זְעַק וְהֵילֵל בֶּן <milestone type="line" n="17"/>אָדָם כִּי הִיא <seg type="x-duvidosa">הָיתָה</seg> בְעַמִּי <milestone type="line" n="18"/>הִיא בְּכָל נְשִׂיאֵי יִשְׂרָאֵל <milestone type="line" n="19"/>מְגוּרֵי אֶל חֶרֶב הָיוּ אֶת עַמִּי <milestone type="line" n="20"/>לָכֵן סְפֹק אֶל יָרֵךְ</verse>
+<verse osisID="Ezek.21.18">כִּי בֹחַן <milestone type="line" n="21"/>וּמָה אִם גַּם שֵׁבֶט מֹאֶסֶת <milestone type="line" n="22"/>לֹא <seg type="x-duvidosa">יִהְיֶה</seg> נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p347-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.22">
+<verse osisID="Ezek.22.26"><milestone type="line" n="1"/>לחל לא הבדילו ובין הטמא <milestone type="line" n="2"/>לטהור לא הודיעו <milestone type="line" n="3"/><seg type="x-duvidosa">ומשבתותי</seg> העלימו עיניהם <milestone type="line" n="4"/>ואחל בתוכם</verse>
+<verse osisID="Ezek.22.27">שריה בקרבה <milestone type="line" n="5"/>כזאבים טרפי טרף לשפך <milestone type="line" n="6"/>דם לאבד נפשות למען <milestone type="line" n="7"/>בצע בצע</verse>
+<verse osisID="Ezek.22.28">ונביאיה טחו <milestone type="line" n="8"/>להם תפל חזים שוא וקסמים <milestone type="line" n="9"/>להם כזב אמרים כה אמר <milestone type="line" n="10"/><seg type="x-duvidosa">אדני</seg> יהוה ויהוה לא דבר</verse>
+<verse osisID="Ezek.22.29"><milestone type="line" n="11"/>עם הארץ עשקו עשק <milestone type="line" n="12"/>וגזלו גזל ועני ואביון הונו <milestone type="line" n="13"/>ואת הגר עשקו בלא <milestone type="line" n="14"/>משפט</verse>
+<verse osisID="Ezek.22.30">ואבקש מהם איש <milestone type="line" n="15"/>גדר גדר ועמד בפרץ לפני <milestone type="line" n="16"/>בעד הארץ לבלתי שחתה <milestone type="line" n="17"/>ולא מצאתי</verse>
+<verse osisID="Ezek.22.31">ואשפך <milestone type="line" n="18"/>עליהם זעמי באש עברתי <milestone type="line" n="19"/>כליתים דרכם בראשם <milestone type="line" n="20"/>נתתי נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

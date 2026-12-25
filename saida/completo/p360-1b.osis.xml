@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p360-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.33">
+<verse osisID="Ezek.33.30"><milestone type="line" n="20"/>וְאַתָּ֣ה בֶן־אָדָ֔ם בְּנֵ֣י עַמְּךָ֗ <milestone type="line" n="21"/>הַנִּדְבָּרִ֤ים בְּךָ֙ אֵ֣צֶל הַקִּיר֔וֹת <milestone type="line" n="22"/>וּבְפִתְחֵ֖י הַבָּתִּ֑ים וְדִבֶּר־חַ֣ד <milestone type="line" n="23"/>אֶת־אַחַ֗ד אִ֤ישׁ אֶת־אָחִיו֙ <milestone type="line" n="24"/>לֵאמֹ֔ר בֹּאוּ־נָ֣א וְשִׁמְע֔וּ מָ֣ה <milestone type="line" n="25"/>הַדָּבָ֔ר הַיּוֹצֵ֖א מֵאֵ֥ת יְהוָֽה</verse>
+<verse osisID="Ezek.33.31"><milestone type="line" n="26"/>וְיָב֣וֹאוּ אֵ֠לֶיךָ כִּמְבוֹא־עָ֞ם <milestone type="line" n="27"/>וְיֵשְׁב֤וּ לְפָנֶ֨יךָ֙ עַמִּ֔י וְשָֽׁמְעוּ֙</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

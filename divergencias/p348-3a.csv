@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+dc111d2742,leitura,acentos,5,עָ[לַ֞]יִךְ,לַ֞,לַ֕,לַ֡,,certeza
+58f952e2f9,leitura,consoantes,10,[בְּ]מִשְׁפְּטֵיהֶ֥ם,בְּ,כְּ,בְּ,,certeza
+33d688236d,leitura,vogais,10,וְנָ[תַ]תִּ֨י,תַ,תַּ,תַ,,certeza
+5d0ba9e780,leitura,acentos,11,אַ[פֵּ֧]ךְ,פֵּ֧,פֵּ֤,פֵּ֤,,certeza
+c31892ab43,leitura,consoantes,12,וְאָזְ[נַ֨]יִךְ֨,נַ֨,גַ֨,נַ֨,,certeza
+9ffa90bc45,conferir,,12,וְאַ[חֲ]רִיתֵ֖ךְ,חֲ,חֲ,חֲ,,certeza
+a816b08b1b,leitura,consoantes,13,בָּ[נַ֤]יִךְ,נַ֤,גַ֤,נַ֤,,certeza
+898c598eda,conferir,,14,וְאַ[חֲ]רִיתֵ֖ךְ,חֲ,חֲ,חֲ,,certeza
+b1fa03caa7,leitura,vogais,18,[ז]נְוּתֵ֖ךְ,ז,זְ,זְ,,certeza
+190427a080,leitura,vogais,18,ז[נְ]וּתֵ֖ךְ,נְ,נ,נ,,certeza
+b8814e100c,conferir,,20,[אֲ]לֵיהֶ֔ם,אֲ,אֲ,אֲ,,certeza
+06019a7b3e,leitura,consoantes,20,תִזְ[בְּ]רִי־,בְּ,כְּ,כְּ,,certeza

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p345-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.3"><milestone type="line" n="1"/>דְּבַר יְהוָה כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> <milestone type="line" n="2"/>יְהוִה הִנְנִי מַצִּית בְּךָ אֵשׁ <milestone type="line" n="3"/>וְאָכְלָה בְךָ כָל עֵץ לַח וְכָל <milestone type="line" n="4"/>עֵץ יָבֵשׁ לֹא תִכְבֶּה לַהֶבֶת <milestone type="line" n="5"/>שַׁלְהֶבֶת וְנִצְרְבוּ בָהּ כָּל פָּנִים <milestone type="line" n="6"/>מִנֶּגֶב צָפוֹנָה</verse>
+<verse osisID="Ezek.21.4">וְרָאוּ כָּל בָּשָׂר <milestone type="line" n="7"/>כִּי אֲנִי יְהוָה בִּעַרְתִּיהָ לֹא <milestone type="line" n="8"/>תִּכְבֶּה</verse>
+<verse osisID="Ezek.21.5">וָאֹמַר אֲהָהּ אֲדֹנָי <milestone type="line" n="9"/><seg type="x-duvidosa">יְהוִה</seg> הֵמָּה אֹמְרִים לִי הֲלֹא <milestone type="line" n="10"/>מְמַשֵּׁל מְשָׁלִים הוּא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

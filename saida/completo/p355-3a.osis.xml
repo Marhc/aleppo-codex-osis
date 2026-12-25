@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p355-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.30">
+<verse osisID="Ezek.30.4"><milestone type="line" n="1"/>בְּמִצְרַ֔יִם וְהָיְתָ֤ה חַלְחָלָה֙ <milestone type="line" n="2"/>בְּכ֔וּשׁ בִּנְפֹ֥ל חָלָ֖ל בְּמִצְרָ֑יִם <milestone type="line" n="3"/>וְלָקְח֣וּ הֲמוֹנָ֔הּ וְנֶהֶרְס֖וּ <milestone type="line" n="4"/><seg type="x-duvidosa">יְסוֹדתֶֽיהָ</seg></verse>
+<verse osisID="Ezek.30.5">כּ֣וּשׁ וּפ֤וּט וְלוּד֙ <milestone type="line" n="5"/>וְכָל־הָעֶ֣רֶב וְכ֔וּב וּבְנֵ֖י אֶ֣רֶץ <milestone type="line" n="6"/>הַבְּרִ֑ית אִתָּ֖ם בַּחֶ֥רֶב יִפֹּֽלוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

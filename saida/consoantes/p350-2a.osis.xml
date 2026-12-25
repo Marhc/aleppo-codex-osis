@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p350-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.24">
+<verse osisID="Ezek.24.16"><milestone type="line" n="1"/>מחמד עיניך במגפה ולא <milestone type="line" n="2"/>תספד ולא תבכה ולוא <milestone type="line" n="3"/>תבוא דמעתך</verse>
+<verse osisID="Ezek.24.17">האנק דם <milestone type="line" n="4"/>מתים אבל לא תעשה <milestone type="line" n="5"/><seg type="x-duvidosa">פארך</seg> חבוש עליך ונעליך <milestone type="line" n="6"/>תשים ברגליך ולא תעטה <milestone type="line" n="7"/>על שפם ולחם אנשים <milestone type="line" n="8"/>לא תאכל</verse>
+<verse osisID="Ezek.24.18">ואדבר אל העם <milestone type="line" n="9"/>בבקר ותמת אשתי בערב <milestone type="line" n="10"/>ואעש בבקר כאשר צויתי</verse>
+<verse osisID="Ezek.24.19"><milestone type="line" n="11"/>ויאמרו אלי העם הלא <milestone type="line" n="12"/>תגיד לנו מה אלה <seg type="x-duvidosa">לנו</seg> כי <milestone type="line" n="13"/>אתה עשה</verse>
+<verse osisID="Ezek.24.20">ואמר אליהם <milestone type="line" n="14"/>דבר יהוה היה אלי לאמר</verse>
+<verse osisID="Ezek.24.21"><milestone type="line" n="15"/>אמר לבית ישראל כה <milestone type="line" n="16"/>אמר <seg type="x-duvidosa">אדני</seg> יהוה הנני <milestone type="line" n="17"/>מחלל את מקדשי גאון <milestone type="line" n="18"/>עזכם מחמד עיניכם <milestone type="line" n="19"/>ומחמל נפשכם ובניכם <milestone type="line" n="20"/>ובנותיכם אשר עזבתם <milestone type="line" n="21"/>בחרב יפלו</verse>
+<verse osisID="Ezek.24.22">ועשיתם כאשר <milestone type="line" n="22"/>עשיתי על שפם לא תעטו <milestone type="line" n="23"/>ולחם אנשים לא תאכלו</verse>
+<verse osisID="Ezek.24.23"><milestone type="line" n="24"/>ופארכם על ראשיכם <milestone type="line" n="25"/>ונעליכם ברגליכם לא <milestone type="line" n="26"/>תספדו ולא תבכו ונמקתם <milestone type="line" n="27"/>בעונתיכם <seg type="x-duvidosa">ונהמתם</seg> איש <milestone type="line" n="28"/>אל אחיו</verse>
+<verse osisID="Ezek.24.24">והיה יחזקאל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

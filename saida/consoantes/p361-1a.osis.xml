@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.13"><milestone type="line" n="1"/><seg type="x-duvidosa">והביאתים</seg> אל אדמתם ורעיתים <milestone type="line" n="2"/>אל הרי ישראל באפיקים ובכל <milestone type="line" n="3"/>מושבי הארץ</verse>
+<verse osisID="Ezek.34.14">במרעה טוב <milestone type="line" n="4"/>ארעה אתם ובהרי מרום <milestone type="line" n="5"/>ישראל יהיה נוהם שם תרבצנה <milestone type="line" n="6"/>בנוה טוב ומרעה שמן תרעינה <milestone type="line" n="7"/>אל הרי ישראל</verse>
+<verse osisID="Ezek.34.15">אני ארעה <milestone type="line" n="8"/>צאני ואני ארביצם נאם <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Ezek.34.16">את האבדת אבקש ואת <milestone type="line" n="10"/>הנדחת אשיב ולנשברת <seg type="x-duvidosa">אחבש</seg> <milestone type="line" n="11"/>ואת החולה אחזק ואת <milestone type="line" n="12"/>השמנה ואת החזקה אשמיד <milestone type="line" n="13"/>ארענה במשפט</verse>
+<verse osisID="Ezek.34.17">ואתנה <milestone type="line" n="14"/>צאני כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="15"/>הנני שפט בין שה לשה <milestone type="line" n="16"/>לאילים ולעתודים</verse>
+<verse osisID="Ezek.34.18">המעט <milestone type="line" n="17"/>מכם המרעה הטוב תרעו <milestone type="line" n="18"/>ויתר מרעיכם תרמסו ברגליכם <milestone type="line" n="19"/>ומשקע מים תשתו ואת <milestone type="line" n="20"/>הנותרים ברגליכם תרפשון</verse>
+<verse osisID="Ezek.34.19"><milestone type="line" n="21"/>וצאני מרמס רגליכם תרעינה <milestone type="line" n="22"/>ומרפש רגליכם תשתינה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

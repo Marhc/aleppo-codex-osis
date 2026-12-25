@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p359-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.33">
+<verse osisID="Ezek.33.16"><milestone type="line" n="1"/>חטא לא תזכרנה לו משפט <milestone type="line" n="2"/>וצדקה עשה חיו יחיה</verse>
+<verse osisID="Ezek.33.17"><milestone type="line" n="3"/><seg type="x-duvidosa">ואמרו</seg> בני עמך לא יתכן <milestone type="line" n="4"/>דרך <seg type="x-duvidosa">אדני</seg> והמה דרכם לא <milestone type="line" n="5"/>יתכן</verse>
+<verse osisID="Ezek.33.18">בשוב צדיק מצדקתו <milestone type="line" n="6"/>ועשה עול ומת בהם</verse>
+<verse osisID="Ezek.33.19">ובשוב <milestone type="line" n="7"/>רשע מרשעתו ועשה <milestone type="line" n="8"/>משפט וצדקה עליהם הוא <milestone type="line" n="9"/>יחיה</verse>
+<verse osisID="Ezek.33.20">ואמרתם לא יתכן <milestone type="line" n="10"/>דרך אדני איש כדרכיו <milestone type="line" n="11"/>אשפוט אתכם בית ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

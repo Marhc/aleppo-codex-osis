@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p364-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.37">
+<verse osisID="Ezek.37.8"><milestone type="line" n="1"/>גִּדִים וּבָשָׂר עָלָה וַיִּקְרַם <milestone type="line" n="2"/>עֲלֵיהֶם עוֹר מִלְמָעְלָה וְרוּחַ <milestone type="line" n="3"/>אֵין בָּהֶם</verse>
+<verse osisID="Ezek.37.9">וַיֹּאמֶר אֵלַי <milestone type="line" n="4"/>הִנָּבֵא אֶל הָרוּחַ הִנָּבֵא בֶן <milestone type="line" n="5"/>אָדָם וְאָמַרְתָּ אֶל הָרוּחַ <milestone type="line" n="6"/>כֹּה אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה <milestone type="line" n="7"/>מֵאַרְבַּע רוּחוֹת בֹּאִי הָרוּחַ <milestone type="line" n="8"/>וּפְחִי בַּהֲרוּגִים הָאֵלֶּה <seg type="x-duvidosa">וְיִחְיוּ</seg></verse>
+<verse osisID="Ezek.37.10"><milestone type="line" n="9"/>וְהִנַּבֵּאתִי כַּאֲשֶׁר צִוָּנִי וַתָּבוֹא <milestone type="line" n="10"/>בָהֶם הָרוּחַ <seg type="x-duvidosa">וַיִּחְיוּ</seg> וַיַּעַמְדוּ <milestone type="line" n="11"/>עַל רַגְלֵיהֶם חַיִל גָּדוֹל מְאֹד <milestone type="line" n="12"/>מְאֹד</verse>
+<verse osisID="Ezek.37.11">וַיֹּאמֶר אֵלַי בֶּן אָדָם <milestone type="line" n="13"/>הָעֲצָמוֹת הָאֵלֶּה כָּל בֵּית <milestone type="line" n="14"/>יִשְׂרָאֵל הֵמָּה הִנֵּה אֹמְרִים <milestone type="line" n="15"/>יָבְשׁוּ עַצְמוֹתֵינוּ וְאָבְדָה <milestone type="line" n="16"/>תִקְוָתֵנוּ נִגְזַרְנוּ לָנוּ</verse>
+<verse osisID="Ezek.37.12">לָכֵן <milestone type="line" n="17"/>הִנָּבֵא וְאָמַרְתָּ אֲלֵיהֶם כֹּה <milestone type="line" n="18"/>אָמַר <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה הִנֵּה אֲנִי <milestone type="line" n="19"/>פֹתֵחַ אֶת קִבְרוֹתֵיכֶם <milestone type="line" n="20"/>וְהַעֲלֵיתִי אֶתְכֶם מִקִּבְרוֹתֵיכֶם <milestone type="line" n="21"/>עַמִּי וְהֵבֵאתִי אֶתְכֶם אֶל <milestone type="line" n="22"/>אַדְמַת יִשְׂרָאֵל</verse>
+<verse osisID="Ezek.37.13">וִידַעְתֶּם <milestone type="line" n="23"/>כִּי אֲנִי יְהוָה בְּפִתְחִי אֶת <milestone type="line" n="24"/>קִבְרוֹתֵיכֶם וּבְהַעֲלוֹתִי אֶתְכֶם <milestone type="line" n="25"/>מִקִּבְרוֹתֵיכֶם עַמִּי</verse>
+<verse osisID="Ezek.37.14"><seg type="x-duvidosa">וְנָתַתִּיאֹר</seg> <milestone type="line" n="26"/>רוּחִי בָכֶם וִחְיִיתֶם וְהִנַּחְתִּי <milestone type="line" n="27"/>אֶתְכֶם עַל <seg type="x-duvidosa">אַדְמַתְכֶם</seg> וִידַעְתֶּם <milestone type="line" n="28"/><seg type="x-duvidosa">כִּי</seg> אֲנִי יְהוָה דִּבַּרְתִּי וְעָשִׂיתִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

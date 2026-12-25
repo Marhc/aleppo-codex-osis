@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p358-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.32">
+<verse osisID="Ezek.32.21"><milestone type="line" n="1"/><seg type="x-duvidosa">עזריו</seg> <seg type="x-duvidosa">ירדו</seg> שכבו הערלים <milestone type="line" n="2"/>חללי חרב</verse>
+<verse osisID="Ezek.32.22">שם אשור וכל <milestone type="line" n="3"/><seg type="x-duvidosa">קהלה</seg> סביבותיו קברתיו <milestone type="line" n="4"/>כלם חללים הנפלים בחרב</verse>
+<verse osisID="Ezek.32.23"><milestone type="line" n="5"/>אשר נתנו קברתיה בירכתי <milestone type="line" n="6"/>בור ויהי קהלה סביבות <milestone type="line" n="7"/>קברתה כלם חללים נפלים <milestone type="line" n="8"/>בחרב אשר נתנו חתית <milestone type="line" n="9"/>בארץ חיים</verse>
+<verse osisID="Ezek.32.24">שם עילם <milestone type="line" n="10"/>וכל המונה סביבות קברתה <milestone type="line" n="11"/>כלם חללים הנפלים בחרב <milestone type="line" n="12"/>אשר ירדו ערלים אל <milestone type="line" n="13"/>ארץ תחתיות אשר נתנו <milestone type="line" n="14"/>חתיתם בארץ חיים וישאו <milestone type="line" n="15"/>כלמתם את יורדי בור</verse>
+<verse osisID="Ezek.32.25">בתוך <milestone type="line" n="16"/>חללים נתנו משכב לה <milestone type="line" n="17"/>בכל המונה סביבותיו קברתה <milestone type="line" n="18"/>כלם ערלים חללי חרב <seg type="x-duvidosa">כי</seg> <milestone type="line" n="19"/>נתן חתיתם בארץ חיים <milestone type="line" n="20"/>וישאו כלמתם את יורדי <milestone type="line" n="21"/>בור בתוך חללים נתן</verse>
+<verse osisID="Ezek.32.26">שם <milestone type="line" n="22"/>משך תבל וכל המונה <milestone type="line" n="23"/>סביבותיו קברותיה כלם <milestone type="line" n="24"/>ערלים מחללי חרב כי נתנו <milestone type="line" n="25"/>חתיתם בארץ חיים</verse>
+<verse osisID="Ezek.32.27">ולא <milestone type="line" n="26"/>ישכבו את גבורים נפלים <milestone type="line" n="27"/>מערלים אשר ירדו שאול <milestone type="line" n="28"/>בכלי מלחמתם ויתנו את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

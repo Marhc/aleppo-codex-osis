@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p354-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.28">
+<verse osisID="Ezek.28.20"><milestone type="line" n="24"/>וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר</verse>
+<verse osisID="Ezek.28.21"><milestone type="line" n="25"/>בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ אֶל־צִיד֑וֹן <milestone type="line" n="26"/>וְהִנָּבֵ֖א עָלֶֽיהָ</verse>
+<verse osisID="Ezek.28.22">וְאָמַרְתָּ֗ כֹּ֤ה אָמַר֙ <milestone type="line" n="27"/>אֲדֹנָ֣י <seg type="x-duvidosa">יְהוָ֔ה</seg> הִנְנִ֤י עָלַ֨יִךְ֙ צִיד֔וֹן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p334-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.12">
+<verse osisID="Ezek.12.1"><milestone type="line" n="15"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.12.2"><milestone type="line" n="16"/>בֶּן אָדָם בְּתוֹךְ בֵּית הַמֶּרִי <milestone type="line" n="17"/>אַתָּה יֹשֵׁב אֲשֶׁר עֵינַיִם <milestone type="line" n="18"/>לָהֶם לִרְאוֹת וְלֹא רָאוּ <milestone type="line" n="19"/>אָזְנַיִם לָהֶם <seg type="x-duvidosa">לִשְׁמֹעַ</seg> וְלֹא <milestone type="line" n="20"/>שָׁמֵעוּ כִּי בֵּית מְרִי הֵם</verse>
+<verse osisID="Ezek.12.3"><milestone type="line" n="21"/>וְאַתָּה בֶן אָדָם עֲשֵׂה לְךָ <milestone type="line" n="22"/>כְּלֵי גוֹלָה וּגְלֵה יוֹמָם <milestone type="line" n="23"/>לְעֵינֵיהֶם וְגָלִיתָ מִמְּקוֹמְךָ <milestone type="line" n="24"/>אֶל מָקוֹם אַחֵר לְעֵינֵיהֶם <milestone type="line" n="25"/>אוּלַי יִרְאוּ כִּי בֵּית מְרִי <milestone type="line" n="26"/>הֵמָּה</verse>
+<verse osisID="Ezek.12.4">וְהוֹצֵאתָ כֵלֶיךָ כִּכְלֵי <milestone type="line" n="27"/>גוֹלָה יוֹמָם לְעֵינֵיהֶם וְאַתָּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

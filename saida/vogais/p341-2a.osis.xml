@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p341-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.17">
+<verse osisID="Ezek.17.22"><milestone type="line" n="1"/>כֹּה אָמַר אֲדֹנָי <seg type="x-duvidosa">יְהוִה</seg> וְלָקַחְתִּי <milestone type="line" n="2"/>אָנִי מִצַּמֶּרֶת הָאֶרֶז הָרָמָה <milestone type="line" n="3"/>וְנָתָתִּי מֵרֹאשׁ <seg type="x-duvidosa">יֹנְקוֹתָיו</seg> רַךְ <milestone type="line" n="4"/>אֶקְטֹף וְשָׁתַלְתִּי אָנִי עַל הַר <milestone type="line" n="5"/>גָּבֹהַ וְתָלוּל</verse>
+<verse osisID="Ezek.17.23">בְּהַר מְרוֹם יִשְׂרָאֵל <milestone type="line" n="6"/><seg type="x-duvidosa">אֶשְׁתֳּלֶנּוּ</seg> וְנָשָׂא עָנָף וְעָשָׂה <milestone type="line" n="7"/>פֶרִי וְהָיָה לְאֶרֶז אַדִּיר וְשָׁכְנוּ <milestone type="line" n="8"/>תַחְתָּיו כֹּל צִפּוֹר כָּל כָּנָף <milestone type="line" n="9"/>בְּצֵל דָּלִיּוֹתָיו תִּשְׁכֹּנָּה</verse>
+<verse osisID="Ezek.17.24"><seg type="x-duvidosa">וְיָדְעוּ</seg> <milestone type="line" n="10"/>כָּל עֲצֵי הַשָּׂדֶה כִּי אֲנִי יְהוָה <milestone type="line" n="11"/>הִשְׁפַּלְתִּי עֵץ <seg type="x-duvidosa">גָּבֹהַ</seg> הִגְבַּהְתִּי <milestone type="line" n="12"/>עֵץ שָׁפָל הוֹבַשְׁתִּי עֵץ לָח <milestone type="line" n="13"/>וְהִפְרַחְתִּי עֵץ יָבֵשׁ אֲנִי יְהוָה <milestone type="line" n="14"/>דִּבַּרְתִּי וְעָשִׂיתִי</verse>
+</chapter>
+<chapter osisID="Ezek.18">
+<verse osisID="Ezek.18.1"><milestone type="line" n="15"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.18.2"><milestone type="line" n="16"/>מַה לָּכֶם אַתֶּם מֹשְׁלִים אֶת <milestone type="line" n="17"/>הַמָּשָׁל הַזֶּה עַל אַדְמַת <milestone type="line" n="18"/>יִשְׂרָאֵל לֵאמֹר אָבוֹת יֹאכְלוּ <milestone type="line" n="19"/>בֹסֶר וְשִׁנֵּי הַבָּנִים תִּקְהֶינָה</verse>
+<verse osisID="Ezek.18.3"><milestone type="line" n="20"/>חַי אָנִי נְאֻם <seg type="x-duvidosa">אֲדֹנָי</seg> יְהוִה אִם <milestone type="line" n="21"/>יִהְיֶה לָכֶם עוֹד מְשֹׁל הַמָּשָׁל <milestone type="line" n="22"/>הַזֶּה בְּיִשְׂרָאֵל</verse>
+<verse osisID="Ezek.18.4">הֵן כָּל <seg type="x-duvidosa">הַנְּפָשׁוֹת</seg> <milestone type="line" n="23"/>לִי הֵנָּה כְּנֶפֶשׁ הָאָב וּכְנֶפֶשׁ <milestone type="line" n="24"/>הַבֵּן לִי הֵנָּה הַנֶּפֶשׁ הַחֹטֵאת <milestone type="line" n="25"/>הִיא תָמוּת</verse>
+<verse osisID="Ezek.18.5">וְאִישׁ <seg type="x-duvidosa">כִּי</seg> יִהְיֶה <milestone type="line" n="26"/>צַדִּיק וְעָשָׂה מִשְׁפָּט וּצְדָקָה</verse>
+<verse osisID="Ezek.18.6"><milestone type="line" n="27"/>אֶל הֶהָרִים לֹא אָכָל וְעֵינָיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

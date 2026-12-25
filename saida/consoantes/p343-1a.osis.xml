@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p343-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.19">
+<verse osisID="Ezek.19.9"><milestone type="line" n="1"/>אל הרי ישראל</verse>
+<verse osisID="Ezek.19.10"><milestone type="line" n="2"/>אמך כגפן בדמך על מים <milestone type="line" n="3"/>שתולה <seg type="x-duvidosa">פריה</seg> וענפה היתה <milestone type="line" n="4"/>ממים רבים</verse>
+<verse osisID="Ezek.19.11">ויהיו לה מטות <milestone type="line" n="5"/>עז אל שבטי <seg type="x-duvidosa">משלים</seg> ותגבה <milestone type="line" n="6"/>קומתו על בין עבתים וירא <milestone type="line" n="7"/>בגבהו ברב דליתיו</verse>
+<verse osisID="Ezek.19.12">ותתש <milestone type="line" n="8"/>בחמה לארץ השלכה ורוח <milestone type="line" n="9"/>הקדים הוביש <seg type="x-duvidosa">פריה</seg> התפרקו <milestone type="line" n="10"/>ויבשו מטה עזה אש אכלתהו</verse>
+<verse osisID="Ezek.19.13"><milestone type="line" n="11"/>ועתה שתולה במדבר בארץ <milestone type="line" n="12"/>ציה וצמא</verse>
+<verse osisID="Ezek.19.14">ותצא אש ממטה <milestone type="line" n="13"/>בדיה <seg type="x-duvidosa">פריה</seg> אכלה ולא היה <milestone type="line" n="14"/>בה מטה עז שבט למשול <milestone type="line" n="15"/>קינה היא ותהי לקינה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

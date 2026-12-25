@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p340-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.17">
+<verse osisID="Ezek.17.11"><milestone type="line" n="21"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
+<verse osisID="Ezek.17.12"><milestone type="line" n="22"/>אֱמָר נָא לְבֵית הַמֶּרִי הֲלֹא <milestone type="line" n="23"/>יְדַעְתֶּם מָה אֵלֶּה אֱמֹר הִנֵּה <milestone type="line" n="24"/>בָא מֶלֶךְ בָּבֶל <seg type="x-duvidosa">יְרוּשָׁלִַם</seg> וַיִּקַּח <milestone type="line" n="25"/>אֶת מַלְכָּהּ וְאֶת <seg type="x-duvidosa">שָׂרֶיהָ</seg> וַיָּבֵא <milestone type="line" n="26"/>אוֹתָם אֵלָיו בָּבֶלָה</verse>
+<verse osisID="Ezek.17.13">וַיִּקַּח <milestone type="line" n="27"/>מִזֶּרַע <seg type="x-duvidosa">הַמְּלוּכָה</seg> וַיִּכְרֹת אִתּוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

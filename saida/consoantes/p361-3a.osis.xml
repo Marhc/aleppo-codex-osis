@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p361-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.34">
+<verse osisID="Ezek.34.29"><milestone type="line" n="1"/>כלמת הגוים</verse>
+<verse osisID="Ezek.34.30">וידעו כי אני <milestone type="line" n="2"/>יהוה אלהיהם אתם והמה <milestone type="line" n="3"/>עמי בית ישראל נאם <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="4"/>יהוה</verse>
+<verse osisID="Ezek.34.31">ואתן צאני צאן <milestone type="line" n="5"/>מרעיתי אדם אתם אני <milestone type="line" n="6"/>אלהיכם נאם <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

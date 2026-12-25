@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p365-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.38">
+<verse osisID="Ezek.38.10"><milestone type="line" n="1"/><seg type="x-duvidosa">אדני</seg> יהוה והיה ביום ההוא <milestone type="line" n="2"/>יעלו דברים על לבבך וחשבת <milestone type="line" n="3"/>מחשבת רעה</verse>
+<verse osisID="Ezek.38.11">ואמרת אעלה <milestone type="line" n="4"/>על ארץ פרזות אבוא <milestone type="line" n="5"/>השקטים ישבי לבטח <milestone type="line" n="6"/>כלם ישבים באין חומה <milestone type="line" n="7"/>ובריח ודלתים אין להם</verse>
+<verse osisID="Ezek.38.12"><milestone type="line" n="8"/>לשלל שלל ולבז בז <milestone type="line" n="9"/>להשיב ידך על חרבות <milestone type="line" n="10"/><seg type="x-duvidosa">נושבת</seg> ואל עם מאסף <milestone type="line" n="11"/>מגוים עשה מקנה וקנין <milestone type="line" n="12"/>ישבי על טבור הארץ</verse>
+<verse osisID="Ezek.38.13">שבא <milestone type="line" n="13"/>ודדן וסחרי תרשיש וכל <milestone type="line" n="14"/>כפריה יאמרו לך הלשלל <milestone type="line" n="15"/>שלל אתה בא הלבז בז <milestone type="line" n="16"/>הקהלת קהלך לשאת כסף <milestone type="line" n="17"/>וזהב לקחת מקנה <milestone type="line" n="18"/>וקנין לשלל שלל גדול</verse>
+<verse osisID="Ezek.38.14"><milestone type="line" n="19"/>לכן הנבא בן אדם <milestone type="line" n="20"/>ואמרת לגוג כה אמר <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="21"/><seg type="x-duvidosa">יהוה</seg> הלוא ביום ההוא <milestone type="line" n="22"/>בשבת עמי ישראל לבטח <milestone type="line" n="23"/>תדע</verse>
+<verse osisID="Ezek.38.15">ובאת ממקומך מירכתי <milestone type="line" n="24"/>צפון אתה ועמים רבים <milestone type="line" n="25"/>אתך רכבי סוסים כלם <milestone type="line" n="26"/>קהל גדול וחיל רב</verse>
+<verse osisID="Ezek.38.16">ועלית <milestone type="line" n="27"/>על עמי ישראל כענן <milestone type="line" n="28"/>לכסות הארץ באחרית הימים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p346-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.21">
+<verse osisID="Ezek.21.28"><milestone type="line" n="2"/>מַזְכִּ֥יר עָוֺ֖ן <seg type="x-duvidosa">לְהִתָּפֵֽשׂ</seg></verse>
+<verse osisID="Ezek.21.29"><milestone type="line" n="3"/>לָכֵ֗ן כֹּה־<seg type="x-duvidosa">אָמַר֮</seg> <seg type="x-duvidosa">אֲדֹנָ֣י</seg> <milestone type="line" n="4"/>יְהוִה֒ <seg type="x-duvidosa">יַ֗עַן</seg> הַזְכַּרְכֶם֙ עֲוֺ֣נְכֶ֔ם <milestone type="line" n="5"/>בְּהִגָּל֣וֹת פִּשְׁעֵיכֶ֗ם לְהֵֽרָאוֹת֙ <milestone type="line" n="6"/>חַטֹּ֣אותֵיכֶ֔ם בְּכֹ֖ל עֲלִילֽוֹתֵיכֶ֑ם <milestone type="line" n="7"/>יַ֚עַן הִזָּ֣כֶרְכֶ֔ם בַּכַּ֖ף תִּתָּפֵֽשׂוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

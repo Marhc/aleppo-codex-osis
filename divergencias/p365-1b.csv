@@ -1,0 +1,10 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+115f9994a6,leitura,consoantes,29,[קִּןדֵׂפֵּיֵּ־],קִּןדֵׂפֵּיֵּ־,בֹּ֥א֥גןתֶי־,וַיְהִ֥ידְבַר־,,certeza
+bc55abf155,leitura,vogais,29,[יֵ]הועִּתִתּלַָ֖הֵַ֖יָ,יֵ,י,יְ,,certeza
+7a776982fa,leitura,consoantes,29,יֵ[ה]ועִּתִתּלַָ֖הֵַ֖יָ,ה,םֶ֣יש֨נֶּ,ה,,certeza
+91b8d0edbf,variante?,vogais acentos,29,יֵה[ו]עִּתִתּלַָ֖הֵַ֖יָ,ו,ו,וָ֖,,certeza
+70b703a8f7,leitura,consoantes,29,יֵהו[עִּתִתּ]לַָ֖הֵַ֖יָ,עִּתִתּ,תנרוֹתִיּואָ,האֵ,,certeza
+711c7c5e3a,leitura,vogais acentos,30,יֵהועִּתִתּ[לַָ֖]הֵַ֖יָ,לַָ֖,לַ,לַ֥,,certeza
+e391275c4a,leitura,consoantes,30,יֵהועִּתִתּלַָ֖[הֵַ֖]יָ,הֵַ֖,,,,certeza
+28d63bb56b,leitura,vogais acentos,30,יֵהועִּתִתּלַָ֖הֵַ֖[יָ],יָ,יָ֧,י,,certeza
+5a0eb7b28a,leitura,consoantes,30,[וֵהֵָיָ],וֵהֵָיָ,יייֶ֖בֶייִ֣ייֶ֣עֶיניֶייָּ֣יתָ,לֵאמֹֽ,,certeza

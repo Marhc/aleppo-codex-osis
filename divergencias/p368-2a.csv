@@ -1,0 +1,31 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1fea83727c,variante?,acentos,1,[הֶ]חָצֵר֨,הֶ,הֶ,הֶֽ,,certeza
+33559a8043,leitura,acentos,3,וְ[רִ֥]צְפָ֔ה,רִ֥,רִ,רִֽ,,certeza
+342936001e,leitura,consoantes,3,עָשׂ֥וּ[ו],ו,י,י,,certeza
+021195f5d1,leitura,acentos,5,הָ[רִ֥]צְפָ֥ה,רִ֥,רִ,רִֽ,,certeza
+61518e28f3,leitura,acentos,7,הָ[רִ֥]צְפָ֖ה,רִ֥,רִ,רִֽ,,certeza
+d97be7de61,conferir,,8,הַתַּ[חְ]תּוֹנָ֥ה,חְ,חְ,חְ,,certeza
+a9537c3ac3,conferir,,9,הַתַּ[חְ]תּ֜וֹנָה,חְ,חְ,חְ,,certeza
+ecb857d4db,leitura,consoantes,11,וְהַצָּ[פ֥]וֹן,פ֥,מ֥,פֽ,,certeza
+0dafe5c28f,conferir,,12,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+20780bb829,variante?,acentos,13,הַ[חִ]יצוֹנָ֑ה,חִ,חִ,חִֽ,,certeza
+ce2ad5bc5b,conferir,,14,וְרָ[חְ]בּ֥וֹ,חְ,חְ,חְ,,certeza
+7e7afffeaa,leitura,consoantes,16,וְאֵילָ֤[ו],ו,י,ו,,certeza
+01a9ca970a,leitura,consoantes,16,וְאֵ֥לַמָּ[ן֨],ן֨,ו֨,ו֙,,certeza
+be90afe845,conferir,,17,[חֲ]מִשִּׁ֤ים,חֲ,חֲ,חֲ,,certeza
+567cf1727c,leitura,vogais,18,אָרְ[כ֔]וֹ,כ֔,כּ֔,כּ֔,,certeza
+72b087b21c,variante?,consoantes,20,וְאֵ֥[י]לַמָּו֨,י,י,,,certeza
+2dddcae239,variante?,consoantes,20,וְתִ֣[י]מֹרָ֔ו,י,י,,,certeza
+86571fa4b4,conferir,,21,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+bc1ca04bcf,conferir,,22,וּבְמַ[עֲ]ל֥וֹת,עֲ,עֲ,עֲ,,certeza
+a2a666f589,variante?,acentos,23,[יַ]עֲלוּ־,יַ,יַ,יַֽ,,certeza
+880ff33d52,conferir,,23,יַ[עֲ]לוּ־,עֲ,עֲ,עֲ,,certeza
+6da54f8f23,variante?,acentos,23,וְ[אֵ]ילַמָּ֖ו,אֵ,אֵ,אֵֽ,,certeza
+19f7c7c571,leitura,acentos,24,[נֶ֣]גֶד,נֶ֣,נֶ֥,נֶ֣,,certeza
+a30a89e3f0,qere esperado,qere,14,וְתָאָ֗ו,sem nota,sem nota,ותאיו,,revisar
+52508a70b3,qere esperado,qere,16,וְאֵילָ֤ו,sem nota,sem nota,ואיליו,,revisar
+4f9577dbc5,qere esperado,qere,16,וְאֵ֥לַמָּן֨,sem nota,sem nota,ואלמיו,,revisar
+049ef52420,qere esperado,qere,19,וְחַלּוֹנָ֤ו,sem nota,sem nota,וחלוניו,,revisar
+356a6a4859,qere esperado,qere,20,וְאֵ֥ילַמָּו֨,sem nota,sem nota,ואלמיו,,revisar
+915020d7d4,qere esperado,qere,20,וְתִ֣ימֹרָ֔ו,sem nota,sem nota,ותמריו,,revisar
+011ba4d81c,qere esperado,qere,23,וְאֵילַמָּ֖ו,sem nota,sem nota,ואילמיו,,revisar

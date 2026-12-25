@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p343-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.20">
+<verse osisID="Ezek.20.11"><milestone type="line" n="1"/><seg type="x-duvidosa">וחי</seg> בהם</verse>
+<verse osisID="Ezek.20.12">וגם את שבתותי נתתי <milestone type="line" n="2"/>להם להיות לאות ביני <milestone type="line" n="3"/>וביניהם לדעת כי אני יהוה <milestone type="line" n="4"/>מקדשם</verse>
+<verse osisID="Ezek.20.13">וימרו בי בית <milestone type="line" n="5"/>ישראל במדבר בחקותי <milestone type="line" n="6"/>לא הלכו ואת משפטי <seg type="x-duvidosa">מאסו</seg> <milestone type="line" n="7"/>אשר יעשה אתם האדם <milestone type="line" n="8"/>וחי בהם ואת שבתתי חללו <milestone type="line" n="9"/>מאד ואמר <seg type="x-duvidosa">לשפך</seg> חמתי <milestone type="line" n="10"/>עליהם במדבר לכלותם</verse>
+<verse osisID="Ezek.20.14"><milestone type="line" n="11"/>ואעשה למען שמי לבלתי <milestone type="line" n="12"/>החל לעיני הגוים אשר <milestone type="line" n="13"/>הוצאתים לעיניהם</verse>
+<verse osisID="Ezek.20.15">וגם <milestone type="line" n="14"/>אני נשאתי ידי להם במדבר <milestone type="line" n="15"/>לבלתי הביא אותם אל <milestone type="line" n="16"/>הארץ אשר נתתי זבת <milestone type="line" n="17"/>חלב ודבש צבי היא לכל <milestone type="line" n="18"/>הארצות</verse>
+<verse osisID="Ezek.20.16">יען במשפטי <milestone type="line" n="19"/>מאסו ואת חקותי לא הלכו <milestone type="line" n="20"/>בהם ואת שבתותי חללו <milestone type="line" n="21"/>כי אחרי גלוליהם לבם הלך</verse>
+<verse osisID="Ezek.20.17"><milestone type="line" n="22"/>ותחס עיני עליהם משחתם <milestone type="line" n="23"/>ולא עשיתי אותם כלה <milestone type="line" n="24"/>במדבר</verse>
+<verse osisID="Ezek.20.18">ואמר אל בניהם <milestone type="line" n="25"/>במדבר בחוקי אבותיכם <milestone type="line" n="26"/>אל תלכו ואת משפטיהם <milestone type="line" n="27"/>אל תשמרו ובגלוליהם אל <milestone type="line" n="28"/>תטמאו</verse>
+<verse osisID="Ezek.20.19">אני יהוה אלהיכם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
