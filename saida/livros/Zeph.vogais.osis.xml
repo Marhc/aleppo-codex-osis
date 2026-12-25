@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Sofonias / Aleppo Codex: Zephaniah (vogais)</title>
-<description>Situação: provisorio / Status: provisional. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. O códice perdeu a folha seguinte: 3:20 termina em עמי, e faltam as últimas sete palavras do livro. Leitura A de uma IA geral, que conhecia o texto; leitura B de um modelo treinado em Alepo.</description>
+<description>Situação: provisorio / Status: provisional. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. O códice perdeu a folha seguinte: 3:20 termina em עמי, e faltam as últimas sete palavras do livro. Leitura A de uma IA geral, que conhecia o texto; leitura B de um modelo treinado em Alepo. A margem de Alepo traz qere em 2:7 e não em 2:9, onde Leningrado tem um. Uma IA percorreu de novo todas as margens e não achou outro; em 1:8–15, a margem direita está em parte escondida pela encadernação.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.1">

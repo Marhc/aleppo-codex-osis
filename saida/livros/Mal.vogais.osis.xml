@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Malaquias / Aleppo Codex: Malachi (vogais)</title>
-<description>Situação: triado / Status: triaged. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. Leningrado não traz qere em Malaquias. As notas da margem de Alepo (massorá) não foram lidas.</description>
+<description>Situação: triado / Status: triaged. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. Uma IA percorreu as margens de Alepo em busca de notas de qere e não achou nenhuma; Leningrado também não traz. As outras notas da margem (massorá) não foram transcritas.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mal">
 <chapter osisID="Mal.1">
