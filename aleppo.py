@@ -1538,9 +1538,9 @@ def pagina_livro(livro, ev=None):
                 if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
                     g = ler_sinais(m)
                     g[-1]['s'] |= set(fim)
-                    ops.setdefault(str(v(t)), (m, ''.join(map(grupo, g))))
+                    ops.setdefault(tuple(v(t)), (m, ''.join(map(grupo, g))))
                 else:
-                    ops.setdefault(str(v(t)), (m or '∅', m or '∅'))
+                    ops.setdefault(tuple(v(t)), (m or '∅', m or '∅'))
             a, b = re.fullmatch(r'(.*?)\[.*\](.*)', d['contexto'], re.S).groups()
             nov = d.get('_novo')
             if a and nov and nov[0]:     # começa palavra: separa da anterior
