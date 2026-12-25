@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1351c848dd,conferir,,2,[עֲ]נִיִּ֖ים,עֲ,עֲ,עֲ,,certeza
+974412aa12,conferir,,3,[אֲ]דנָ֥י,אֲ,אֲ,אֲ,,certeza
+c12cac8e1f,leitura,vogais,3,אֲ[ד]נָ֥י,ד,דֹ,דֹ,,certeza
+647259b422,leitura,vogais,3,יְ[הֹ]וִ֖ה,הֹ,ה,ה,,certeza
+b3e11d3dc5,leitura,vogais,3,יְהֹ[וִ֖]ה,וִ֖,וֹ֖,וִ֖,,certeza
+acee58b4ad,variante?,acentos,6,נְטוּ[וֹ֣]ת,וֹ֣,וֹ֣,וֹ,,certeza
+fea5a5b817,leitura,acentos,6,[וּ֥]מְשַׂקְּר֖וֹת,וּ֥,וּ,וּֽ,,certeza
+3dfc608358,variante?,consoantes,7,וּ[כְ]רַגְלֵיהֶ֖ם,כְ,כְ,בְ,,certeza
+7a75ddf2c9,conferir,,8,[אֲ]דנָ֔י,אֲ,אֲ,אֲ,,certeza
+5c823d8e66,leitura,vogais,8,אֲ[ד]נָ֔י,ד,דֹ,דֹ,,certeza
+df6b6dbec0,conferir,,11,[אֲ]דֹנָ֗י,אֲ,אֲ,אֲ,,certeza
+99462b2ac1,conferir,,11,הָ[עֲ]כָסִ֛ים,עֲ,עֲ,עֲ,,certeza
+0edcd96e89,conferir,,12,וְהַשַּׂ[הֲ]רֹנִ֥ים,הֲ,הֲ,הֲ,,certeza
+6604d76a98,variante?,consoantes,13,הַנְּטִ[]פ֥וֹת,,,י,,certeza
+b36eceac86,variante?,acentos,13,וְ[הָ]רְעָל֥וֹת,הָ,הָ,הָֽ,,certeza
+24ae36b7d8,leitura,vogais,14,וְהַקִּ[שֻּׁ]רִ֔ים,שֻּׁ,שְּׁ,שֻּׁ,,certeza
+9520d017ce,conferir,,17,הַמַּ֥[חֲ]לָצוֹת֨,חֲ,חֲ,חֲ,,certeza
+88835cad6d,conferir,,17,וְהַמַּ֣[עֲ]טָפ֔וֹת,עֲ,עֲ,עֲ,,certeza
+63f5dc68bf,conferir,,18,וְהָ[חֲ]רִיטִ֥ים,חֲ,חֲ,חֲ,,certeza
+7e9d17b94d,leitura,consoantes,20,[בֹּ֜]שֶׂם,בֹּ֜,כֹּ֨,בֹּ֜,,certeza
+3b2339b45d,leitura,vogais acentos,21,[יִ֥]הְיֶ֗ה,יִ֥,יְִ,יִֽ,,certeza
+c1ed3b54c6,conferir,,21,יִ֥[הְ]יֶ֗ה,הְ,הְ,הְ,,certeza
+b95404980b,conferir,,21,[חֲ]גוֹרָ֤ה,חֲ,חֲ,חֲ,,certeza
+f642ad6796,conferir,,22,מַ[עֲ]שֶׂ֤ה,עֲ,עֲ,עֲ,,certeza
+9b670621c7,leitura,acentos,22,מִקְ[שֶׁ]ה֨,שֶׁ,שֶׁ֨,שֶׁ,,certeza
+9bc8ed4926,conferir,,23,מַ[חֲ]גֹ֣רֶת,חֲ,חֲ,חֲ,,certeza
+c5af3a70d8,leitura,consoantes,25,וּגְ[ב]וּרָתֵ֖ךְ,ב,ר,ב,,certeza
+d198168ec7,leitura,acentos,25,וּגְבוּרָ[תֵ֖]ךְ,תֵ֖,תֵ֑,תֵ֖,,certeza
+ec2005aff0,leitura,acentos,26,פְּתָ[חֶ֑]יהָ,חֶ֑,חֶ֜,חֶ֑,,certeza
+dbbb1b8eab,leitura,vogais acentos,26,וְנִ[קָּ֛]תָה,קָּ֛,קַּ֧,קָּ֖,,certeza
+4da16da2a3,conferir,,27,וְהֶ[חֱ]זִיקוּ֩,חֱ,חֱ,חֱ,,certeza
+931a864ee2,qere esperado,qere,1,מַלָּכֶם֨,sem nota,sem nota,מה לכם,,revisar
+44c62ec9e4,qere esperado,qere,6,נְטוּוֹ֣ת,sem nota,sem nota,נטויות,,revisar

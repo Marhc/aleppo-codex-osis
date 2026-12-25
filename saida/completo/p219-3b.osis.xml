@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p219-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.14">
+<verse osisID="Isa.14.28"><milestone type="line" n="5"/>בִּשְׁנַת־מ֖וֹת הַמֶּ֣לֶךְ אָחָ֑ז הָיָ֖ה <milestone type="line" n="6"/>הַמַּשָּׂ֥א הַזֶּֽה</verse>
+<verse osisID="Isa.14.29">אַֽל־תִּשְׂמְחִ֤י <milestone type="line" n="7"/>פְלֶ֨שֶׁת֙ כֻּלֵּ֔ךְ כִּ֥י נִשְׁבַּ֖ר שֵׁ֣בֶט <milestone type="line" n="8"/>מַכֵּ֑ךְ כִּֽי־מִשֹּׁ֤רֶשׁ נָחָשׁ֙ יֵ֣צֵא <milestone type="line" n="9"/>צֶ֔פַע וּפִרְי֖וֹ שָׂרָ֥ף מְעוֹפֵֽף</verse>
+<verse osisID="Isa.14.30"><milestone type="line" n="10"/>וְרָעוּ֙ בְּכוֹרֵ֣י דַלִּ֔ים וְאֶבְיוֹנִ֖ים <milestone type="line" n="11"/>לָבֶ֣טַח יִרְבָּ֑צוּ וְהֵמַתִּ֤י <seg type="x-duvidosa">בָרָעָב֙</seg> <milestone type="line" n="12"/>שָׁרְשֵׁ֔ךְ וּשְׁאֵרִיתֵ֖ךְ יַהֲרֹֽג</verse>
+<verse osisID="Isa.14.31"><milestone type="line" n="13"/>הֵילִ֤ילִֽי שַׁ֨עַר֙ זַֽעֲקִי־עִ֔יר <milestone type="line" n="14"/>נָמ֖וֹג פְּלֶ֣שֶׁת כֻּלֵּ֑ךְ כִּ֤י מִצָּפוֹן֙ <milestone type="line" n="15"/>עָשָׁ֣ן בָּ֔א וְאֵ֥ין בּוֹדֵ֖ד בְּמוֹעָדָֽיו</verse>
+<verse osisID="Isa.14.32"><milestone type="line" n="16"/>וּמַֽה־יַּעֲנֶ֖ה מַלְאֲכֵי־ג֑וֹי כִּ֤י <milestone type="line" n="17"/>יְהוָה֙ יִסַּ֣ד צִיּ֔וֹן וּבָ֥הּ יֶחֱס֖וּ <milestone type="line" n="18"/><seg type="x-duvidosa">עֲנִיֵּ֥י</seg> עַמּֽוֹ</verse>
+</chapter>
+<chapter osisID="Isa.15">
+<verse osisID="Isa.15.1"><milestone type="line" n="19"/>מַשָּׂ֖א מוֹאָ֑ב כִּ֠י <seg type="x-duvidosa">בְּלֵ֞יל</seg> שֻׁדַּ֨ד <milestone type="line" n="20"/>עָ֤ר מוֹאָב֙ נִדְמָ֔ה כִּ֗י בְּלֵ֛יל <milestone type="line" n="21"/>שֻׁדַּ֥ד קִיר־מוֹאָ֖ב נִדְמָֽה</verse>
+<verse osisID="Isa.15.2"><milestone type="line" n="22"/>עָלָ֨ה הַבַּ֧יִת וְדִיבֹ֛ן הַבָּמ֖וֹת <milestone type="line" n="23"/>לְבֶ֑כִי עַל־נְב֞וֹ וְעַ֤ל מֵֽידְבָא֙ <milestone type="line" n="24"/>מוֹאָ֣ב <seg type="x-duvidosa">יְיֵלִ֔יל</seg> בְּכָל־רֹאשָׁ֣יו <milestone type="line" n="25"/>קָרְחָ֔ה כָּל־זָקָ֖ן גְּרוּעָֽה</verse>
+<verse osisID="Isa.15.3"><milestone type="line" n="26"/>בְּחוּצֹתָ֖יו חָ֣גְרוּ שָׂ֑ק עַ֣ל <milestone type="line" n="27"/>גַּגּוֹתֶ֧יהָ וּבִרְחֹבֹתֶ֛יהָ כֻּלֹּ֥ה יְיֵלִ֖יל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

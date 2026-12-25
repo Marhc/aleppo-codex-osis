@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p197-2a (consoantes)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.13">
+<verse osisID="2Kgs.13.13"><milestone type="line" n="1"/>וירבעם ישב על כסאו <milestone type="line" n="2"/>ויקבר יואש בשמרון עם <milestone type="line" n="3"/>מלכי ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

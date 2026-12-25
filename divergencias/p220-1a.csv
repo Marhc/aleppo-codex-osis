@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a64820fba3,leitura,consoantes,1,[יֹ]רֵ֥ד,יֹ,וֹ,יֹ,,certeza
+1ce30522bb,conferir,,3,[חֲ]לֻצֵ֤י,חֲ,חֲ,חֲ,,certeza
+de58cd8d31,leitura,acentos,3,[מ]וֹאָב֨,מ,מ֥,מ,,certeza
+e54e52ac16,leitura,consoantes,6,עֶ[גְ]לַ֣ת,גְ,נְ,גְ,,certeza
+696e502917,conferir,,7,מַ[עֲ]לֵ֣ה,עֲ,עֲ,עֲ,,certeza
+59757a0b76,leitura,vogais,7,יַ֥[עְ]לֶה־,עְ,עֲ,עֲ,,certeza
+c7cf5dcaea,conferir,,8,זַ[עֲ]קַת־,עֲ,עֲ,עֲ,,certeza
+1b9134e84a,variante?,acentos,9,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+6af052af3f,leitura,acentos,10,[יִ֥]הְי֑וּ,יִ֥,יִ,יִֽ,,certeza
+bfc7d4e27f,conferir,,10,יִ֥[הְ]י֑וּ,הְ,הְ,הְ,,certeza
+50dcfc671a,leitura,acentos,12,[וּ]פְקֻדָּתָ֔ם,וּ,וּ֨,וּ,,certeza
+9abd5cdf4d,conferir,,13,הָ[עֲ]רָבִ֖ים,עֲ,עֲ,עֲ,,certeza
+c13a833680,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+901be36a52,conferir,,20,[אֲ]דָמָ֥ה,אֲ,אֲ,אֲ,,certeza
+f0aa6d7464,leitura,acentos,22,כְ[ע]וֹף־,ע,ע֥,ע,,certeza
+a9d5251b2b,leitura,vogais,23,מְשֻׁ[לָּ֑]ח,לָּ֑,לָ֑,לָּ֑,,certeza
+f9ea5f2e88,leitura,acentos,23,[תִּ֥]הְיֶ֨ינָה֨,תִּ֥,תִּ,תִּֽ,,certeza
+65c4a8091c,conferir,,23,תִּ֥[הְ]יֶ֨ינָה֨,הְ,הְ,הְ,,certeza
+1f0602c533,conferir,,24,מַ[עְ]בָּרֹ֖ת,עְ,עְ,עְ,,certeza
+840f65becd,leitura,acentos,24,הָבִ֤י[אִ]י,אִ,אִ֖,אִ,,certeza
+fe6bb67d76,variante?,consoantes,24,הָבִ֤יאִ[י],י,י,ו,,certeza
+f12df08c82,conferir,,25,[עֲ]שׂ֣וּ,עֲ,עֲ,עֲ,,certeza
+bd0b650450,leitura,acentos,25,[שִׁ֧]יתִי,שִׁ֧,שִׁ֤,שִׁ֧,,certeza
+82d033db5b,leitura,vogais acentos,26,כַ[לַ֥]יִל,לַ֥,לַּ֛,לַּ֛,,certeza
+08e954a701,leitura,vogais,26,[צֻ]לֵּ֖ךְ,צֻ,צִ,צִ,,certeza
+c167613cf4,conferir,,26,צָ[הֳ]רָ֑יִם,הֳ,הֳ,הֳ,,certeza
+835b5129f2,leitura,consoantes,27,[קִ]תְּרִי֨,קִ,הַ,סַ,,certeza
+b20cd76cca,variante?,consoantes,27,[]יג֤וּרוּ,,,י,,certeza
+8cb12d8013,variante?,vogais,27,[י]ג֤וּרוּ,י,י,יָ,,certeza
+62843d24a6,leitura,consoantes,28,י[]ג֤וּרוּ,,וְּ,,,certeza
+d17fd2f3e7,leitura,vogais,28,י[ג֤]וּרוּ,ג֤,גּ֤,ג֤,,certeza
+5c283d4b16,conferir,,28,[הֱ]וִי־,הֱ,הֱ,הֱ,,certeza
+4f304fc0d5,qere esperado,qere,24,הָבִ֤יאִי,sem nota,sem nota,הביאי,,revisar

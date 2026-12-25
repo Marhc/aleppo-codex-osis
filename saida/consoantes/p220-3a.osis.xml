@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p220-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.16">
+<verse osisID="Isa.16.12"><milestone type="line" n="1"/>מקדשו להתפלל ולא יוכל</verse>
+<verse osisID="Isa.16.13"><milestone type="line" n="2"/>זה הדבר אשר דבר <milestone type="line" n="3"/>יהוה אל מואב מאז</verse>
+<verse osisID="Isa.16.14">ועתה <milestone type="line" n="4"/>דבר יהוה לאמר בשלש <milestone type="line" n="5"/>שנים כשני שכיר ונקלה <milestone type="line" n="6"/>כבוד מואב בכל ההמון <milestone type="line" n="7"/>הרב ושאר מעט מזער <milestone type="line" n="8"/>לוא כביר</verse>
+</chapter>
+<chapter osisID="Isa.17">
+<verse osisID="Isa.17.1"><milestone type="line" n="9"/>משא דמשק הנה דמשק <milestone type="line" n="10"/>מוסר מעיר והיתה מעי <milestone type="line" n="11"/>מפלה</verse>
+<verse osisID="Isa.17.2">עזבות ערי ערער <milestone type="line" n="12"/>לעדרים תהיינה ורבצו <milestone type="line" n="13"/>ואין מחריד</verse>
+<verse osisID="Isa.17.3">ונשבת מבצר <milestone type="line" n="14"/>מאפרים וממלכה מדמשק <milestone type="line" n="15"/>ושאר ארם ככבוד בני <milestone type="line" n="16"/>ישראל <seg type="x-duvidosa">יהיו</seg> נאם יהוה <milestone type="line" n="17"/>צבאות</verse>
+<verse osisID="Isa.17.4"><milestone type="line" n="18"/>והיה ביום ההוא ידל כבוד <milestone type="line" n="19"/>יעקב ומשמן בשרו ירזה</verse>
+<verse osisID="Isa.17.5"><milestone type="line" n="20"/>והיה כאסף קציר קמה <milestone type="line" n="21"/>וזרעו <seg type="x-duvidosa">שבלים</seg> יקצור והיה <milestone type="line" n="22"/>כמלקט <seg type="x-duvidosa">שבלים</seg> בעמק <milestone type="line" n="23"/>רפאים</verse>
+<verse osisID="Isa.17.6">ונשאר בו עוללת <milestone type="line" n="24"/>כנקף זית שנים שלשה <milestone type="line" n="25"/>גרגרים בראש אמיר <milestone type="line" n="26"/>ארבעה חמשה בסעפיה <milestone type="line" n="27"/>פריה נאם יהוה אלהי ישראל</verse>
+<verse osisID="Isa.17.7"><milestone type="line" n="28"/>ביום ההוא <seg type="x-duvidosa">ישעה</seg> האדם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p211-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.4">
+<verse osisID="Isa.4.1"><milestone type="line" n="1"/>לֵאמֹר לַחְמֵנוּ נֹאכֵל וְשִׂמְלָתֵנוּ <milestone type="line" n="2"/>נִלְבָּשׁ רַק יִקָּרֵא שִׁמְךָ <milestone type="line" n="3"/>עָלֵינוּ אֱסֹף חֶרְפָּתֵנוּ</verse>
+<verse osisID="Isa.4.2"><milestone type="line" n="4"/>בַּיּוֹם הַהוּא <seg type="x-duvidosa">יִהְיֶה</seg> צֶמַח <milestone type="line" n="5"/>יְהוָה לִצְבִי וּלְכָבוֹד וּפְרִי <milestone type="line" n="6"/>הָאָרֶץ לְגָאוֹן וּלְתִפְאֶרֶת <milestone type="line" n="7"/>לִפְלֵיטַת יִשְׂרָאֵל</verse>
+<verse osisID="Isa.4.3">וְהָיָה <milestone type="line" n="8"/>הַנִּשְׁאָר בְּצִיּוֹן וְהַנּוֹתָר <milestone type="line" n="9"/>בִּירוּשָׁלִַם קָדוֹשׁ יֵאָמֶר <milestone type="line" n="10"/>לוֹ כָּל הַכָּתוּב לַחַיִּים <milestone type="line" n="11"/>בִּירוּשָׁלִָם</verse>
+<verse osisID="Isa.4.4">אִם רָחַץ אֲדֹנָי <milestone type="line" n="12"/>אֵת צֹאַת בְּנוֹת צִיּוֹן וְאֶת <milestone type="line" n="13"/>דְּמֵי יְרוּשָׁלִַם יָדִיחַ מִקִּרְבָּהּ <milestone type="line" n="14"/>בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵר</verse>
+<verse osisID="Isa.4.5"><milestone type="line" n="15"/>וּבָרָא יְהוָה <seg type="x-duvidosa">עַל</seg> כָּל מְכוֹן <milestone type="line" n="16"/>הַר צִיּוֹן וְעַל מִקְרָאֶהָ עָנָן <milestone type="line" n="17"/>יוֹמָם וְעָשָׁן וְנֹגַהּ אֵשׁ לֶהָבָה <milestone type="line" n="18"/>לָיְלָה כִּי עַל כָּל כָּבוֹד חֻפָּה</verse>
+<verse osisID="Isa.4.6"><milestone type="line" n="19"/>וְסֻכָּה תִּהְיֶה לְצֵל יוֹמָם <milestone type="line" n="20"/>מֵחֹרֶב וּלְמַחְסֶה וּלְמִסְתּוֹר <milestone type="line" n="21"/>מִזֶּרֶם וּמִמָּטָר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

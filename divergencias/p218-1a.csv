@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1e71f130b3,conferir,,2,וַ[אֲ]מַרְתֶּ֞ם,אֲ,אֲ,אֲ,,certeza
+eea7a7f38d,leitura,vogais acentos,4,[בֻ]עַמִּ֖ים,בֻ,בְ,בָֽ,,certeza
+d44d2a6a32,conferir,,4,[עֲ]לִילֹתָ֑יו,עֲ,עֲ,עֲ,,certeza
+4820329b8d,leitura,vogais acentos,4,עֲ[לִ]ילֹתָ֑יו,לִ,לַ,לִֽ,,certeza
+d4b511e784,variante?,acentos,6,גֵ[א֥]וּת,א֥,א֥,א֖,,certeza
+a66f7f5dba,leitura,consoantes,6,מ[יּ]דַ֥עַת,יּ,וּ,י,,certeza
+92635f12a6,conferir,,7,צַ[הֲ]לִ֥י,הֲ,הֲ,הֲ,,certeza
+589d9a29e0,leitura,acentos,7,וָרֹ֖[נִּ]י,נִּ,נִּ֗,נִּ,,certeza
+f5cd742d22,variante?,acentos,8,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+13ae95ddbb,leitura,consoantes,9,קְ[ד֥]וֹשׁ,ד֥,ר֥,ד֥,,certeza
+e24364b222,leitura,consoantes,10,[בָּ]בֶ֑ל,בָּ,כָּ,בָּ,,certeza
+ed3df77f9f,conferir,,10,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+e2accd2deb,leitura,acentos,11,יְ[שַׁ֥]עְיָ֖הוּ,שַׁ֥,שַׁ,שַׁ,,certeza
+89925c26d1,conferir,,11,יְשַׁ֥[עְ]יָ֖הוּ,עְ,עְ,עְ,,certeza
+b56c2b6a8c,conferir,,14,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+04617309a1,leitura,vogais,14,לִמְ[קֻ]דָּשָׁ֑י,קֻ,קְ,קֻ,,certeza
+55efb0b15a,conferir,,16,גַּ[אֲ]זָתִ֥י,אֲ,אֲ,אֲ,,certeza
+c88b5a749e,leitura,consoantes,16,גַּאֲ[זָ]תִ֥י,זָ,וָ,וָ,,certeza
+5ca1d51886,variante?,acentos,17,[בֶּ]הָרִ֖ים,בֶּ,בֶּ,בֶּֽ,,certeza
+fd9fafdc34,leitura,acentos,17,[ק֠]וֹל,ק֠,ק֗,ק֠,,certeza
+ec5a2d1085,variante?,acentos,18,[נֶ]אֱסָפִ֔ים,נֶ,נֶ,נֶֽ,,certeza
+61ca6f104f,conferir,,18,נֶ[אֱ]סָפִ֔ים,אֱ,אֱ,אֱ,,certeza
+d8238a1ed2,leitura,vogais,21,[מֶ]רְחָ֖ק,מֶ,מִ,מֶ,,certeza
+9e2df2e018,conferir,,22,זַ[עְ]מ֔וֹ,עְ,עְ,עְ,,certeza
+bfe3193814,leitura,acentos,24,יְה[וָ֖]ה,וָ֖,וָ֣,וָ֑,,certeza
+c9de620359,leitura,acentos,25,[כֵּ֖]ן,כֵּ֖,כֵּ֥,כֵּ֖,,certeza
+b333bb7055,conferir,,26,[אֱ]נ֖וֹשׁ,אֱ,אֱ,אֱ,,certeza
+7bd199ebb8,variante?,acentos,26,יִ[מָּ֥]ס,מָּ֥,מָּ֥,מָּ,,certeza
+2413e10f1b,variante?,vogais,26,וְ֥[נִּ]בְהָלוּ׀,נִּ,נִּ,נִ,,certeza
+0295f474df,variante?,acentos,26,וְ֥נִּבְ[הָ]לוּ׀,הָ,הָ,הָ֓,,certeza
+ab3f754f28,variante?,acentos,27,[וַ]חֲבָלִים֨,וַ,וַ,וַֽ,,certeza
+197f926529,conferir,,27,וַ[חֲ]בָלִים֨,חֲ,חֲ,חֲ,,certeza
+571fd26746,variante?,vogais,28,[כִּ]יּוֹלֵדָ֖ה,כִּ,כִּ,כַּ,,certeza
+74a23b2414,qere esperado,qere,6,מיּדַ֥עַת,sem nota,sem nota,מודעת,,revisar

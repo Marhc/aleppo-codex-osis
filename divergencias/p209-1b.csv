@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c190c5a491,variante?,consoantes,15,[]אֹ־,,,חֲזוֹן֙יְשַֽׁעְיָ֣הוּבֶן־,,certeza
+fcc2607309,leitura,vogais acentos,15,[אֹ־],אֹ־,א־,אָ,,certeza
+dec91cefb7,variante?,consoantes,15,[]ל֨־,,,מ֔וֹץאֲשֶׁ֣רחָזָ֔העַ,,certeza
+951bc152d2,leitura,acentos,15,[ל֨־],ל֨־,ל־,ל־,,certeza
+8ad9f5b336,leitura,consoantes,15,[וּ],וּ,ף,יְהוּדָ֖ה,,certeza
+bb3d23e1ac,leitura,vogais,15,[וַ],וַ,וְ,וִ,,certeza
+2e23e264c8,variante?,consoantes,15,[חֹ]משִׁ,חֹ,חֹ,ירוּשָׁלִָ֑םבִּי,,certeza
+f1251f1c95,leitura,vogais acentos,15,חֹ[מ]שִׁ,מ,מִ,מֵ֨,,certeza
+67a58098e4,leitura,consoantes,15,חֹמ[שִׁמאוּ]ת֨,שִׁמאוּ,שמֹא,יעֻזִּיָּ֧הוּיוֹ,,certeza
+381565f7b6,leitura,vogais acentos,15,אוּ[ת֨],ת֨,ת,תָ֛,,certeza
+a9606f9cf4,variante?,consoantes,15,[]וּ,,,םאָחָ֥זיְחִזְקִיָּ֖ה,,certeza
+abcfcf55fb,leitura,consoantes,15,[שׂר֨]יִ,שׂר֨,עֹר֨,מַלְכֵ֥,,certeza
+7a5436e698,leitura,vogais,15,שׂר֨[יִ],יִ,יַ,י,,certeza
+97dcf80dca,variante?,consoantes,15,[ם],ם,ם,יְהוּדָֽה,,certeza

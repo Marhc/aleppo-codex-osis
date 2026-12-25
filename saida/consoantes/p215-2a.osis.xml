@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p215-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.8">
+<verse osisID="Isa.8.23"><milestone type="line" n="1"/>הקל ארצה זבלון וארצה <milestone type="line" n="2"/>נפתלי והאחרון הכביד <milestone type="line" n="3"/>דרך הים עבר הירדן <milestone type="line" n="4"/>גליל הגוים</verse>
+</chapter>
+<chapter osisID="Isa.9">
+<verse osisID="Isa.9.1">העם ההלכים <milestone type="line" n="5"/>בחשך ראו אור גדול <milestone type="line" n="6"/><seg type="x-duvidosa">ישבי</seg> בארץ צלמות אור <milestone type="line" n="7"/>נגה עליהם</verse>
+<verse osisID="Isa.9.2">הרבית הגוי <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">לא</seg></seg><note type="variant" subType="x-incerta"><catchWord>לא</catchWord><rdg type="x-qere-sem-nota"/></note> הגדלת השמחה שמחו <milestone type="line" n="9"/>לפניך כשמחת בקציר <milestone type="line" n="10"/>כאשר יגילו <seg type="x-duvidosa">בחלקם</seg> שלל</verse>
+<verse osisID="Isa.9.3"><milestone type="line" n="11"/>כי את על סבלו ואת מטה <milestone type="line" n="12"/>שכמו שבט הנגש בו <milestone type="line" n="13"/>החתת כיום מדין</verse>
+<verse osisID="Isa.9.4">כי כל <milestone type="line" n="14"/>סאון סאן ברעש ושמלה <milestone type="line" n="15"/>מגוללה בדמים והיתה <milestone type="line" n="16"/>לשרפה מאכלת אש</verse>
+<verse osisID="Isa.9.5"><seg type="x-duvidosa">כי</seg> <milestone type="line" n="17"/>ילד ילד לנו בן נתן לנו <milestone type="line" n="18"/>ותהי המשרה על שכמו <milestone type="line" n="19"/>ויקרא שמו <seg type="x-duvidosa">פלא</seg> יועץ <milestone type="line" n="20"/>אל גבור אבי עד שר <milestone type="line" n="21"/>שלום</verse>
+<verse osisID="Isa.9.6"><seg type="x-ketiv">לםרבה</seg><note type="variant" subType="x-incerta"><catchWord>לםרבה</catchWord><rdg type="x-qere-sem-nota"/></note> המשרה <milestone type="line" n="22"/>ולשלום אין קץ על כסא <milestone type="line" n="23"/>דוד ועל ממלכתו להכין <milestone type="line" n="24"/>אתה <seg type="x-duvidosa">ולסעדה</seg> במשפט <milestone type="line" n="25"/>ובצדקה <seg type="x-duvidosa">מעתה</seg> ועד עולם <milestone type="line" n="26"/>קנאת יהוה צבאות <milestone type="line" n="27"/>תעשה זאת</verse>
+<verse osisID="Isa.9.7"><milestone type="line" n="28"/>דבר שלח <seg type="x-duvidosa">אדני</seg> ביעקב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

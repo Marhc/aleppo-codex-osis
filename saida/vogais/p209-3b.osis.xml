@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p209-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.1">
+<verse osisID="Isa.1.21"><milestone type="line" n="17"/>אֵיכָה הָיְתָה לְזוֹנָה קִרְיָה <milestone type="line" n="18"/>נֶאֱמָנָה מְלֵאֲתִי מִשְׁפָּט צֶדֶק <milestone type="line" n="19"/>יָלִין בָּהּ וְעַתָּה מְרַצְּחִים</verse>
+<verse osisID="Isa.1.22"><milestone type="line" n="20"/>כַּסְפֵּךְ הָיָה לְסִיגִים סָבְאֵךְ <milestone type="line" n="21"/>מָהוּל בַּמָּיִם</verse>
+<verse osisID="Isa.1.23">שָׂרַיִךְ <seg type="x-duvidosa">סוֹרְרִים</seg> <milestone type="line" n="22"/>וְחַבְרֵי <seg type="x-duvidosa">גַּנָּבִים</seg> כֻּלּוֹ אֹהֵב שֹׁחַד <milestone type="line" n="23"/>וְרֹדֵף שַׁלְמֹנִים יָתוֹם לֹא יִשְׁפֹּטוּ <milestone type="line" n="24"/>וְרִיב אַלְמָנָה לֹא יָבוֹא אֲלֵיהֶם</verse>
+<verse osisID="Isa.1.24"><milestone type="line" n="25"/>לָכֵן נְאֻם הָאָדוֹן יְהוָה <milestone type="line" n="26"/>צְבָאוֹת אֲבִיר <seg type="x-duvidosa">יִשְׂרָאֵל</seg> <seg type="x-duvidosa">הוֹי</seg> <milestone type="line" n="27"/>אֶנָּחֵם מִצָּרַי וְאִנָּקְמָה <seg type="x-duvidosa">מֵאוֹיְבָי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

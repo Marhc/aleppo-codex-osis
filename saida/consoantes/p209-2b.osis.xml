@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p209-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.1">
+<verse osisID="Isa.1.10"><milestone type="line" n="16"/>שמעו דבר יהוה קציני סדם <milestone type="line" n="17"/>האזינו תורת אלהינו עם עמרה</verse>
+<verse osisID="Isa.1.11"><milestone type="line" n="18"/>למה לי רב זבחיכם יאמר יהוה <milestone type="line" n="19"/>שבעתי עלות אילים וחלב <milestone type="line" n="20"/>מריאים ודם פרים וכבשים <milestone type="line" n="21"/>ועתודים לא חפצתי</verse>
+<verse osisID="Isa.1.12">כי תבאו <milestone type="line" n="22"/><seg type="x-duvidosa">לראות</seg> פני <seg type="x-duvidosa">מי</seg> בקש זאת <milestone type="line" n="23"/>מידכם רמס חצרי</verse>
+<verse osisID="Isa.1.13">לא תוסיפו <milestone type="line" n="24"/>הביא מנחת שוא קטרת <milestone type="line" n="25"/>תועבה היא לי חדש ושבת <milestone type="line" n="26"/>קרא מקרא לא אוכל און <milestone type="line" n="27"/>ועצרה</verse>
+<verse osisID="Isa.1.14">חדשיכם <seg type="x-duvidosa">ומועדיכם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

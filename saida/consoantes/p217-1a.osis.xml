@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p217-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.10">
+<verse osisID="Isa.10.24"><milestone type="line" n="1"/>ציון מאשור בשבט יככה <milestone type="line" n="2"/>ומטהו ישא עליך בדרך <milestone type="line" n="3"/><seg type="x-duvidosa">מצרים</seg></verse>
+<verse osisID="Isa.10.25">כי עוד מעט מזער <milestone type="line" n="4"/>וכלה זעם ואפי על תבליתם</verse>
+<verse osisID="Isa.10.26"><milestone type="line" n="5"/>ועורר עליו יהוה צבאות שוט <milestone type="line" n="6"/>כמכת מדין בצור עורב <milestone type="line" n="7"/>ומטהו על הים ונשאו בדרך <milestone type="line" n="8"/>מצרים</verse>
+<verse osisID="Isa.10.27">והיה ביום ההוא יסור <milestone type="line" n="9"/><seg type="x-duvidosa">סבלו</seg> מעל שכמך ועלו <seg type="x-duvidosa">מעל</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">צוארך</seg> וחבל על מפני שמן</verse>
+<verse osisID="Isa.10.28"><milestone type="line" n="11"/>בא על עית עבר במגרון <milestone type="line" n="12"/>למכמש יפקיד <seg type="x-duvidosa">כליו</seg></verse>
+<verse osisID="Isa.10.29">עברו <milestone type="line" n="13"/>מעברה גבע מלון לנו חרדה <milestone type="line" n="14"/>הרמה <seg type="x-duvidosa">גבעת</seg> שאול נסה</verse>
+<verse osisID="Isa.10.30"><milestone type="line" n="15"/><seg type="x-duvidosa">צהלי</seg> קולך בת גלים הקשיבי <milestone type="line" n="16"/>לישה עניה ענתות</verse>
+<verse osisID="Isa.10.31"><seg type="x-duvidosa">נדדה</seg> <milestone type="line" n="17"/>מדמנה ישבי <seg type="x-duvidosa">הגבים</seg> העיזו</verse>
+<verse osisID="Isa.10.32"><milestone type="line" n="18"/>עוד היום בנב לעמד <seg type="x-duvidosa">ינפף</seg> <milestone type="line" n="19"/>ידו הר <seg type="x-ketiv"><seg type="x-duvidosa">בית</seg></seg><note type="variant" subType="x-incerta"><catchWord>בית</catchWord><rdg type="x-qere-sem-nota"/></note> ציון גבעת <milestone type="line" n="20"/>ירושלם</verse>
+<verse osisID="Isa.10.33"><milestone type="line" n="21"/>הנה האדון יהוה צבאות <milestone type="line" n="22"/><seg type="x-duvidosa">מסעף</seg> פארה במערצה <milestone type="line" n="23"/>ורמי הקומה גדועים והגבהים <milestone type="line" n="24"/>ישפלו</verse>
+<verse osisID="Isa.10.34"><seg type="x-duvidosa">ונקף</seg> <seg type="x-duvidosa">סבכי</seg> היער <milestone type="line" n="25"/>בברזל והלבנון באדיר <milestone type="line" n="26"/>יפול</verse>
+</chapter>
+<chapter osisID="Isa.11">
+<verse osisID="Isa.11.1">ויצא חטר <milestone type="line" n="27"/><seg type="x-duvidosa">מגזע</seg> <seg type="x-duvidosa">ישי</seg> ונצר משרשיו <milestone type="line" n="28"/><seg type="x-duvidosa">יפרה</seg></verse>
+<verse osisID="Isa.11.2">ונחה עליו רוח יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

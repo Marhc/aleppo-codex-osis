@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p211-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.5">
+<verse osisID="Isa.5.1"><milestone type="line" n="22"/>אָשִׁ֤ירָה נָּא֙ לִֽידִידִ֔י שִׁירַ֥ת <milestone type="line" n="23"/>דּוֹדִ֖י לְכַרְמ֑וֹ כֶּ֛רֶם הָיָ֥ה לִידִידִ֖י <milestone type="line" n="24"/>בְּקֶ֥רֶן בֶּן־שָֽׁמֶן</verse>
+<verse osisID="Isa.5.2">וַֽיְעַזְּקֵ֣הוּ <milestone type="line" n="25"/>וַֽיְסַקְּלֵ֗הוּ וַיִּטָּעֵ֨הוּ֙ שֹׂרֵ֔ק <milestone type="line" n="26"/>וַיִּ֤בֶן מִגְדָּל֙ בְּתוֹכ֔וֹ וְגַם־יֶ֖קֶב <milestone type="line" n="27"/>חָצֵ֣ב בּ֑וֹ <seg type="x-duvidosa">וַיְקַ֛ו</seg> לַעֲשׂ֥וֹת עֲנָבִ֖ים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

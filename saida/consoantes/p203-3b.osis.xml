@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p203-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.22">
+<verse osisID="2Kgs.22.1"><milestone type="line" n="14"/>בן שמנה שנה יאשיהו <milestone type="line" n="15"/>במלכו ושלשים ואחת שנה <milestone type="line" n="16"/>מלך בירושלם ושם אמו <milestone type="line" n="17"/>ידידה בת <seg type="x-duvidosa">עדיה</seg> מבצקת</verse>
+<verse osisID="2Kgs.22.2"><milestone type="line" n="18"/>ויעש הישר בעיני יהוה וילך <milestone type="line" n="19"/>בכל דרך דוד אביו ולא סר <milestone type="line" n="20"/>ימין ושמאול</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

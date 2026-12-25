@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7d6a5ad293,conferir,,1,[חֲ]מָ֔ת,חֲ,חֲ,חֲ,,certeza
+3a5d8a73db,variante?,vogais,1,[בִ]מְּלֹ֖ד,בִ,בִ,ב,,certeza
+dac09ae595,leitura,consoantes,1,בִמְּלֹ֖[ד],ד,ךְ,ךְ,,certeza
+3ec6105aaa,leitura,vogais acentos,1,בִּירוּשָׁ[לָ]ם,לָ,לָ֖,לִָ֑,,certeza
+62ce016ac7,leitura,consoantes,1,בִּירוּשָׁלָ[ם],ם,ק,ם,,certeza
+9ce9de34bd,leitura,acentos,3,וַיַּמְלֵ[ךְ֨],ךְ֨,ךְ֩,ךְ֩,,certeza
+89267e3f2d,leitura,vogais,7,לָ[קַ֔]ח,קַ֔,קָ֔,קָ֔,,certeza
+020a11c4c7,leitura,vogais,7,וַיָּ֥[מַ]ת,מַ,מָ,מָ,,certeza
+05ae2622ad,variante?,acentos,8,יְ[ה֥]וֹיָקִים֨,ה֥,ה֥,ה,,certeza
+bb6f936604,conferir,,9,הֶ[עֱ]רִ֣יךְ,עֱ,עֱ,עֱ,,certeza
+2998a2876d,leitura,acentos,9,הָ[אָ֕]רֶץ,אָ֕,אָ֔,אָ֔,,certeza
+a725596cb2,leitura,vogais,10,פַרְ[עֻ֑]ה,עֻ֑,עָ֑,עֹ֑,,certeza
+3b70fc8227,variante?,vogais,11,כְּעֶרְ[כ֗]וֹ,כ֗,כ֗,כּ֗,,certeza
+c8f00a818b,variante?,vogais,14,[בֶ]ן־,בֶ,בֶ,בֶּ,,certeza
+5fd08d02ec,variante?,acentos,14,שָׁ[נָ]ה֨,נָ,נָ,נָ֨,,certeza
+020e7cc3f3,variante?,acentos,14,שָׁנָ[ה֨],ה֨,ה֨,ה,,certeza
+e38fe81364,variante?,consoantes,17,זְב[וּ]דָּ֥ה,וּ,וּ,י,,certeza
+3faf171fa3,variante?,vogais,18,[בְ]עֵינֵ֣י,בְ,בְ,בְּ,,certeza
+6f714699bc,conferir,,19,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+dfc58999c7,conferir,,19,[אֲ]בֹתָ֥יו,אֲ,אֲ,אֲ,,certeza
+7d59fec13f,conferir,,24,[אֲ]דָ֜ם,אֲ,אֲ,אֲ,,certeza
+ab19fff5f3,leitura,consoantes,24,אֲ[דָ֜]ם,דָ֜,רָ֜,רָ֜,,certeza
+3217e1a33e,leitura,acentos,25,עַ[מּ֔]וֹן,מּ֔,מּ,מּ֔,,certeza
+13e06b7b68,leitura,acentos,26,[בִּ]יהוּדָ֖ה,בִּ,בִּ֥,בִּֽ,,certeza
+9758e2b6f4,variante?,acentos,26,לְ[הַ]אֲבִיד֑וֹ,הַ,הַ,הַֽ,,certeza
+4e0f54d978,conferir,,26,לְהַ[אֲ]בִיד֑וֹ,אֲ,אֲ,אֲ,,certeza
+b253745dee,leitura,consoantes,26,כִּ[דְ]בַ֣ד,דְ,תְ,דְ,,certeza
+b997930757,leitura,consoantes,26,כִּדְבַ֣[ד],ד,ר,ר,,certeza
+a095ba3ace,conferir,,27,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ce22c1df66,leitura,acentos,27,בְּ[יַ֖]ד,יַ֖,יַ,יַ֖,,certeza
+2aa7ca2d1f,conferir,,27,[עֲ]בָדָ֥יו,עֲ,עֲ,עֲ,,certeza
+c0a33460ef,qere esperado,qere,1,בִמְּלֹ֖ד,sem nota,sem nota,ממלך,,revisar
+2559f737bf,qere esperado,qere,17,זְבוּדָּ֥ה,sem nota,sem nota,זבודה,,revisar

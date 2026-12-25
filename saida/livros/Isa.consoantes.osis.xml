@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: Isaías / Aleppo Codex: Isaiah (consoantes)</title>
+<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.1">
+<verse osisID="Isa.1.1"><milestone type="column" n="209.1"/><milestone type="line" n="15"/><seg type="x-duvidosa">חזוןישעיהובן</seg> <seg type="x-duvidosa">אמוץאשרחזהע</seg> ל <seg type="x-duvidosa">יהודה</seg> <seg type="x-duvidosa">ו</seg> <seg type="x-duvidosa">ירושלםבימי</seg> <seg type="x-duvidosa">ע</seg> <seg type="x-duvidosa">זיהויותםאחזיחזקיה</seg> ו <seg type="x-duvidosa">מלכי</seg> <seg type="x-duvidosa">יהודה</seg> <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="16"/>חזון ישעיהו בן אמוץ אשר <milestone type="line" n="17"/>חזה על יהודה <seg type="x-duvidosa">וירושלם</seg> <milestone type="line" n="18"/>בימי עזיהו יותם אחז <seg type="x-duvidosa">יחזקיהו</seg> <milestone type="line" n="19"/>מלכי יהודה</verse>
+<verse osisID="Isa.1.2">שמעו שמים <milestone type="line" n="20"/>והאזיני ארץ כי יהוה דבר <milestone type="line" n="21"/>בנים גדלתי ורוממתי והם <milestone type="line" n="22"/>פשעו בי</verse>
+<verse osisID="Isa.1.3">ידע שור קנהו <milestone type="line" n="23"/>וחמור אבוס בעליו ישראל <milestone type="line" n="24"/>לא ידע עמי לא התבונן</verse>
+<verse osisID="Isa.1.4">הוי <milestone type="line" n="25"/>גוי חטא עם כבד עון זרע <milestone type="line" n="26"/>מרעים בנים משחיתים עזבו <milestone type="line" n="27"/>את יהוה <seg type="x-duvidosa">נאצו</seg> את קדוש <milestone type="column" n="209.2"/><milestone type="line" n="1"/>ישראל נזרו אחור</verse>
+<verse osisID="Isa.1.5">על מה <milestone type="line" n="2"/>תכו עוד תוסיפו סרה כל <milestone type="line" n="3"/>ראש <seg type="x-duvidosa">לחלי</seg> וכל לבב דוי</verse>
+<verse osisID="Isa.1.6"><milestone type="line" n="4"/>מכף רגל ועד ראש אין בו <milestone type="line" n="5"/>מתם פצע וחבורה ומכה טריה <milestone type="line" n="6"/>לא זרו ולא חבשו ולא רככה <milestone type="line" n="7"/>בשמן</verse>
+<verse osisID="Isa.1.7">ארצכם שממה <milestone type="line" n="8"/>עריכם שרפות אש אדמתכם <milestone type="line" n="9"/>לנגדכם זרים אכלים אתה <milestone type="line" n="10"/>ושממה כמהפכת זרים</verse>
+<verse osisID="Isa.1.8"><milestone type="line" n="11"/>ונותרה בת ציון כסכה בכרם <milestone type="line" n="12"/>כמלונה במקשה כעיר <milestone type="line" n="13"/>נצורה</verse>
+<verse osisID="Isa.1.9">לולי יהוה צבאות <milestone type="line" n="14"/>הותיר לנו שריד כמעט <milestone type="line" n="15"/>כסדם היינו לעמרה דמינו</verse>
+<verse osisID="Isa.1.10"><milestone type="line" n="16"/>שמעו דבר יהוה קציני סדם <milestone type="line" n="17"/>האזינו תורת אלהינו עם עמרה</verse>
+<verse osisID="Isa.1.11"><milestone type="line" n="18"/>למה לי רב זבחיכם יאמר יהוה <milestone type="line" n="19"/>שבעתי עלות אילים וחלב <milestone type="line" n="20"/>מריאים ודם פרים וכבשים <milestone type="line" n="21"/>ועתודים לא חפצתי</verse>
+<verse osisID="Isa.1.12">כי תבאו <milestone type="line" n="22"/><seg type="x-duvidosa">לראות</seg> פני <seg type="x-duvidosa">מי</seg> בקש זאת <milestone type="line" n="23"/>מידכם רמס חצרי</verse>
+<verse osisID="Isa.1.13">לא תוסיפו <milestone type="line" n="24"/>הביא מנחת שוא קטרת <milestone type="line" n="25"/>תועבה היא לי חדש ושבת <milestone type="line" n="26"/>קרא מקרא לא אוכל און <milestone type="line" n="27"/>ועצרה</verse>
+<verse osisID="Isa.1.14">חדשיכם <seg type="x-duvidosa">ומועדיכם</seg> <milestone type="column" n="209.3"/><milestone type="line" n="1"/><seg type="x-duvidosa">שנאה</seg> נפשי היו עלי לטרח <milestone type="line" n="2"/>נלאיתי נשא</verse>
+<verse osisID="Isa.1.15">ובפרשכם <seg type="x-duvidosa">כפיכם</seg> <milestone type="line" n="3"/>אעלים עיני מכם גם כי תרבו <milestone type="line" n="4"/>תפלה אינני שמע ידיכם דמים <milestone type="line" n="5"/>מלאו</verse>
+<verse osisID="Isa.1.16"><seg type="x-duvidosa">רחצו</seg> הזכו הסירו רע <milestone type="line" n="6"/>מעלליכם מנגד עיני חדלו <milestone type="line" n="7"/>הרע</verse>
+<verse osisID="Isa.1.17">למדו היטב דרשו <milestone type="line" n="8"/>משפט אשרו חמוץ שפטו <milestone type="line" n="9"/>יתום ריבו אלמנה</verse>
+<verse osisID="Isa.1.18"><milestone type="line" n="10"/>לכו נא <seg type="x-duvidosa">וניכחה</seg> יאמר יהוה <milestone type="line" n="11"/>אם יהיו חטאיכם כשנים <milestone type="line" n="12"/>כשלג ילבינו אם יאדימו <milestone type="line" n="13"/>כתולע כצמר <seg type="x-duvidosa">יהיו</seg></verse>
+<verse osisID="Isa.1.19">אם תאבו <milestone type="line" n="14"/>ושמעתם טוב הארץ <milestone type="line" n="15"/>תאכלו</verse>
+<verse osisID="Isa.1.20">ואם תמאנו ומריתם <milestone type="line" n="16"/>חרב תאכלו כי פי יהוה דבר</verse>
+<verse osisID="Isa.1.21"><milestone type="line" n="17"/>איכה היתה לזונה קריה <milestone type="line" n="18"/>נאמנה מלאתי משפט צדק <milestone type="line" n="19"/>ילין בה ועתה מרצחים</verse>
+<verse osisID="Isa.1.22"><milestone type="line" n="20"/>כספך היה לסיגים סבאך <milestone type="line" n="21"/>מהול במים</verse>
+<verse osisID="Isa.1.23">שריך <seg type="x-duvidosa">סוררים</seg> <milestone type="line" n="22"/>וחברי <seg type="x-duvidosa">גנבים</seg> כלו אהב שחד <milestone type="line" n="23"/>ורדף שלמנים יתום לא ישפטו <milestone type="line" n="24"/>וריב אלמנה לא יבוא אליהם</verse>
+<verse osisID="Isa.1.24"><milestone type="line" n="25"/>לכן נאם האדון יהוה <milestone type="line" n="26"/>צבאות אביר <seg type="x-duvidosa">ישראל</seg> <seg type="x-duvidosa">הוי</seg> <milestone type="line" n="27"/>אנחם מצרי ואנקמה <seg type="x-duvidosa">מאויבי</seg></verse>
+<verse osisID="Isa.1.25"><milestone type="column" n="210.1"/><milestone type="line" n="1"/>ואשיבה ידי עליך ואצרף כבר <milestone type="line" n="2"/>סיגיך ואסירה כל בדיליך</verse>
+<verse osisID="Isa.1.26"><milestone type="line" n="3"/>ואשיבה שפטיך כבראשנה <milestone type="line" n="4"/>ויעציך כבתחלה <seg type="x-duvidosa">אחרי</seg> כן <milestone type="line" n="5"/>יקרא לך עיר הצדק קריה <milestone type="line" n="6"/>נאמנה</verse>
+<verse osisID="Isa.1.27">ציון במשפט תפדה <milestone type="line" n="7"/>ושביה בצדקה</verse>
+<verse osisID="Isa.1.28">ושבר פשעים <milestone type="line" n="8"/>וחטאים יחדו ועזבי יהוה <milestone type="line" n="9"/>יכלו</verse>
+<verse osisID="Isa.1.29">כי יבשו מאילים אשר <milestone type="line" n="10"/>חמדתם ותחפרו מהגנות <milestone type="line" n="11"/>אשר בחרתם</verse>
+<verse osisID="Isa.1.30">כי <seg type="x-duvidosa">תהיו</seg> כאלה <milestone type="line" n="12"/>נבלת עלה וכגנה אשר מים <milestone type="line" n="13"/>אין לה</verse>
+<verse osisID="Isa.1.31">והיה החסן לנערת <milestone type="line" n="14"/>ופעלו לניצוץ ובערו שניהם <milestone type="line" n="15"/>יחדו ואין מכבה</verse>
+</chapter>
+<chapter osisID="Isa.2">
+<verse osisID="Isa.2.1"><milestone type="line" n="16"/>הדבר אשר חזה ישעיהו בן <milestone type="line" n="17"/>אמוץ על יהודה וירושלם</verse>
+<verse osisID="Isa.2.2"><milestone type="line" n="18"/>והיה באחרית הימים נכון <milestone type="line" n="19"/><seg type="x-duvidosa">יהיה</seg> הר בית יהוה בראש <milestone type="line" n="20"/>ההרים ונשא מגבעות ונהרו <milestone type="line" n="21"/>אליו כל הגוים</verse>
+<verse osisID="Isa.2.3">והלכו עמים <milestone type="line" n="22"/>רבים <seg type="x-duvidosa">ואמרו</seg> לכו ונעלה <milestone type="line" n="23"/>אל הר יהוה אל בית אלהי <milestone type="line" n="24"/>יעקב וירנו מדרכיו ונלכה <milestone type="line" n="25"/>בארחתיו כי מציון תצא <milestone type="line" n="26"/>תורה ודבר יהוה מירושלם</verse>
+<verse osisID="Isa.2.4"><milestone type="line" n="27"/>ושפט בין הגוים והוכיח לעמים <milestone type="line" n="28"/>רבים וכתתו חרבותם <seg type="x-duvidosa">לאתים<milestone type="line" n="29"/>הוכ</seg> <seg type="x-duvidosa">יחלעמים</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">רביםוכתתוחרבותםלאתיםוחניתות</seg> <seg type="x-duvidosa">יהםלמזמרותלא</seg> י <seg type="x-duvidosa">שאגויאלגויחרבולאילמדועודמלחמה</seg> <milestone type="column" n="210.2"/><milestone type="line" n="1"/>וחניתותיהם למזמרות לא <milestone type="line" n="2"/>ישא גוי אל גוי חרב <seg type="x-duvidosa">ולא</seg> <milestone type="line" n="3"/>ילמדו עוד מלחמה</verse>
+<verse osisID="Isa.2.5"><milestone type="line" n="4"/>בית יעקב לכו ונלכה באור <milestone type="line" n="5"/>יהוה</verse>
+<verse osisID="Isa.2.6">כי נטשתה עמך בית <milestone type="line" n="6"/>יעקב כי <seg type="x-duvidosa">מלאו</seg> מקדם ועננים <milestone type="line" n="7"/>כפלשתים ובילדי נכרים <milestone type="line" n="8"/>ישפיקו</verse>
+<verse osisID="Isa.2.7">ותמלא ארצו כסף <milestone type="line" n="9"/>וזהב ואין קצה לאצרתיו <milestone type="line" n="10"/>ותמלא ארצו סוסים ואין <milestone type="line" n="11"/>קצה למרכבתיו</verse>
+<verse osisID="Isa.2.8">ותמלא <milestone type="line" n="12"/>ארצו אלילים למעשה ידיו <milestone type="line" n="13"/>ישתחוו לאשר עשו אצבעתיו</verse>
+<verse osisID="Isa.2.9"><milestone type="line" n="14"/>וישח אדם וישפל איש <milestone type="line" n="15"/>ואל תשא להם</verse>
+<verse osisID="Isa.2.10">בוא בצור <milestone type="line" n="16"/>והטמן בעפר מפני פחד יהוה <milestone type="line" n="17"/>ומהדר גאנו</verse>
+<verse osisID="Isa.2.11">עיני גבהות <milestone type="line" n="18"/>אדם שפל ושח רום אנשים <milestone type="line" n="19"/>ונשגב יהוה לבדו ביום <milestone type="line" n="20"/>ההוא</verse>
+<verse osisID="Isa.2.12"><milestone type="line" n="21"/>כי יום ליהוה צבאות על כל <milestone type="line" n="22"/>גאה ורם ועל כל נשא <milestone type="line" n="23"/>ושפל</verse>
+<verse osisID="Isa.2.13">ועל כל ארזי הלבנון <milestone type="line" n="24"/>הרמים והנשאים ועל כל <milestone type="line" n="25"/>אלוני הבשן</verse>
+<verse osisID="Isa.2.14">ועל כל ההרים <milestone type="line" n="26"/>הרמים ועל כל הגבעות <milestone type="line" n="27"/>הנשאות</verse>
+<verse osisID="Isa.2.15">ועל כל מגדל <milestone type="line" n="28"/><seg type="x-duvidosa">גבה</seg> ועל <seg type="x-duvidosa">כל</seg> חומה בצורה</verse>
+<verse osisID="Isa.2.16"><milestone type="column" n="210.3"/><milestone type="line" n="1"/>ועל כל אניות תרשיש ועל <milestone type="line" n="2"/>כל שכיות החמדה</verse>
+<verse osisID="Isa.2.17">ושח <milestone type="line" n="3"/>גבהות האדם ושפל רום <milestone type="line" n="4"/>אנשים ונשגב יהוה לבדו <milestone type="line" n="5"/>ביום ההוא</verse>
+<verse osisID="Isa.2.18">והאלילים כליל <milestone type="line" n="6"/>יחלף</verse>
+<verse osisID="Isa.2.19">ובאו במערות צרים <milestone type="line" n="7"/>ובמחלות עפר מפני פחד <milestone type="line" n="8"/>יהוה ומהדר גאונו בקומו <milestone type="line" n="9"/>לערץ הארץ</verse>
+<verse osisID="Isa.2.20">ביום ההוא <milestone type="line" n="10"/>ישליך האדם את אלילי <milestone type="line" n="11"/>כספו ואת אלילי זהבו <milestone type="line" n="12"/>אשר <seg type="x-duvidosa">עשו</seg> לו להשתחות <milestone type="line" n="13"/>לחפר פרות ולעטלפים</verse>
+<verse osisID="Isa.2.21">לבוא <milestone type="line" n="14"/>בנקרות הצרים ובסעפי <milestone type="line" n="15"/>הסלעים מפני פחד יהוה <milestone type="line" n="16"/>ומהדר גאונו בקומו לערץ <milestone type="line" n="17"/>הארץ</verse>
+<verse osisID="Isa.2.22">חדלו לכם מן האדם <milestone type="line" n="18"/>אשר נשמה באפו כי במה <milestone type="line" n="19"/>נחשב הוא</verse>
+</chapter>
+<chapter osisID="Isa.3">
+<verse osisID="Isa.3.1"><milestone type="line" n="20"/>כי הנה האדון יהוה צבאות <milestone type="line" n="21"/>מסיר <seg type="x-duvidosa">מירושלם</seg> ומיהודה <milestone type="line" n="22"/>משען ומשענה כל משען <milestone type="line" n="23"/>לחם וכל משען מים</verse>
+<verse osisID="Isa.3.2">גבור <milestone type="line" n="24"/>ואיש מלחמה שופט ונביא <milestone type="line" n="25"/>וקסם <seg type="x-duvidosa">וזקן</seg></verse>
+<verse osisID="Isa.3.3">שר חמשים ונשוא <milestone type="line" n="26"/>פנים ויועץ וחכם חרשים <milestone type="line" n="27"/>ונבון לחש</verse>
+<verse osisID="Isa.3.4">ונתתי נערים <milestone type="line" n="28"/>שריהם ותעלולים <seg type="x-duvidosa">ימשלובם</seg></verse>
+<verse osisID="Isa.3.5"><milestone type="column" n="211.1"/><milestone type="line" n="1"/>ונגש העם איש באיש <milestone type="line" n="2"/>ואיש ברעהו ירהבו הנער <milestone type="line" n="3"/>בזקן והנקלה בנכבד</verse>
+<verse osisID="Isa.3.6">כי יתפש <milestone type="line" n="4"/>איש באחיו בית אביו שמלה <milestone type="line" n="5"/>לכה קצין תהיה לנו והמכשלה <milestone type="line" n="6"/>הזאת תחת ידך</verse>
+<verse osisID="Isa.3.7">ישא ביום <milestone type="line" n="7"/>ההוא לאמר לא אהיה <milestone type="line" n="8"/>חבש ובביתי אין לחם ואין <milestone type="line" n="9"/>שמלה לא תשימני קצין <milestone type="line" n="10"/>עם</verse>
+<verse osisID="Isa.3.8">כי <seg type="x-duvidosa">כשלה</seg> ירושלם <milestone type="line" n="11"/>ויהודה נפל כי לשונם <milestone type="line" n="12"/>ומעלליהם אל יהוה למרות <milestone type="line" n="13"/>עני כבודו</verse>
+<verse osisID="Isa.3.9">הכרת פניהם <milestone type="line" n="14"/>ענתה בם וחטאתם כסדם <milestone type="line" n="15"/>הגידו לא כחדו אוי לנפשם <milestone type="line" n="16"/>כי גמלו להם רעה</verse>
+<verse osisID="Isa.3.10">אמרו <milestone type="line" n="17"/>צדיק כי טוב כי פרי <milestone type="line" n="18"/>מעלליהם יאכלו</verse>
+<verse osisID="Isa.3.11">אוי <milestone type="line" n="19"/>לרשע רע כי גמול ידיו <milestone type="line" n="20"/>יעשה לו</verse>
+<verse osisID="Isa.3.12">עמי נגשיו מעולל <milestone type="line" n="21"/>ונשים משלו בו עמי <milestone type="line" n="22"/>מאשריך מתעים ודרך <milestone type="line" n="23"/>ארחתיך בלעו</verse>
+<verse osisID="Isa.3.13"><milestone type="line" n="24"/>נצב לריב יהוה ועמד לדין <milestone type="line" n="25"/>עמים</verse>
+<verse osisID="Isa.3.14">יהוה במשפט יבוא <milestone type="line" n="26"/>עם זקני עמו ושריו ואתם <milestone type="line" n="27"/>בערתם הכרם גזלת העני <milestone type="column" n="211.2"/><milestone type="line" n="1"/>בבתיכם</verse>
+<verse osisID="Isa.3.15"><seg type="x-ketiv">מלכם</seg><note type="variant" subType="x-incerta"><catchWord>מלכם</catchWord><rdg type="x-qere-sem-nota"/></note> תדכאו עמי <milestone type="line" n="2"/>ופני עניים תטחנו נאם <milestone type="line" n="3"/><seg type="x-duvidosa">אדני</seg> יהוה צבאות</verse>
+<verse osisID="Isa.3.16"><milestone type="line" n="4"/>ויאמר יהוה יען כי <milestone type="line" n="5"/>גבהו בנות ציון ותלכנה <milestone type="line" n="6"/><seg type="x-ketiv"><seg type="x-duvidosa">נטוות</seg></seg><note type="variant" subType="x-incerta"><catchWord>נטוות</catchWord><rdg type="x-qere-sem-nota"/></note> גרון <seg type="x-duvidosa">ומשקרות</seg> עינים <milestone type="line" n="7"/>הלוך וטפף תלכנה וברגליהם <milestone type="line" n="8"/>תעכסנה</verse>
+<verse osisID="Isa.3.17">ושפח אדני קדקד <milestone type="line" n="9"/>בנות ציון ויהוה פתהן יערה</verse>
+<verse osisID="Isa.3.18"><milestone type="line" n="10"/>ביום ההוא יסיר <milestone type="line" n="11"/>אדני את תפארת העכסים <milestone type="line" n="12"/>והשביסים והשהרנים</verse>
+<verse osisID="Isa.3.19"><milestone type="line" n="13"/>הנטיפות והשירות והרעלות</verse>
+<verse osisID="Isa.3.20"><milestone type="line" n="14"/>הפארים והצעדות והקשרים <milestone type="line" n="15"/>ובתי הנפש והלחשים</verse>
+<verse osisID="Isa.3.21"><milestone type="line" n="16"/>הטבעות ונזמי האף</verse>
+<verse osisID="Isa.3.22"><milestone type="line" n="17"/>המחלצות והמעטפות <milestone type="line" n="18"/>והמטפחות והחריטים</verse>
+<verse osisID="Isa.3.23"><milestone type="line" n="19"/>והגלינים והסדינים והצניפות <milestone type="line" n="20"/>והרדידים</verse>
+<verse osisID="Isa.3.24">והיה תחת בשם <milestone type="line" n="21"/>מק יהיה ותחת חגורה נקפה <milestone type="line" n="22"/>ותחת מעשה מקשה קרחה <milestone type="line" n="23"/>ותחת פתיגיל מחגרת שק <milestone type="line" n="24"/>כי תחת יפי</verse>
+<verse osisID="Isa.3.25">מתיך בחרב יפלו <milestone type="line" n="25"/>וגבורתך במלחמה</verse>
+<verse osisID="Isa.3.26">ואנו <milestone type="line" n="26"/>ואבלו פתחיה ונקתה לארץ <milestone type="line" n="27"/>תשב</verse>
+</chapter>
+<chapter osisID="Isa.4">
+<verse osisID="Isa.4.1">והחזיקו שבע נשים <milestone type="line" n="28"/>באיש אחד ביום ההוא <milestone type="column" n="211.3"/><milestone type="line" n="1"/>לאמר לחמנו נאכל ושמלתנו <milestone type="line" n="2"/>נלבש רק יקרא שמך <milestone type="line" n="3"/>עלינו אסף חרפתנו</verse>
+<verse osisID="Isa.4.2"><milestone type="line" n="4"/>ביום ההוא <seg type="x-duvidosa">יהיה</seg> צמח <milestone type="line" n="5"/>יהוה לצבי ולכבוד ופרי <milestone type="line" n="6"/>הארץ לגאון ולתפארת <milestone type="line" n="7"/>לפליטת ישראל</verse>
+<verse osisID="Isa.4.3">והיה <milestone type="line" n="8"/>הנשאר בציון והנותר <milestone type="line" n="9"/>בירושלם קדוש יאמר <milestone type="line" n="10"/>לו כל הכתוב לחיים <milestone type="line" n="11"/>בירושלם</verse>
+<verse osisID="Isa.4.4">אם רחץ אדני <milestone type="line" n="12"/>את צאת בנות ציון ואת <milestone type="line" n="13"/>דמי ירושלם ידיח מקרבה <milestone type="line" n="14"/>ברוח משפט וברוח בער</verse>
+<verse osisID="Isa.4.5"><milestone type="line" n="15"/>וברא יהוה <seg type="x-duvidosa">על</seg> כל מכון <milestone type="line" n="16"/>הר ציון ועל מקראה ענן <milestone type="line" n="17"/>יומם ועשן ונגה אש להבה <milestone type="line" n="18"/>לילה כי על כל כבוד חפה</verse>
+<verse osisID="Isa.4.6"><milestone type="line" n="19"/>וסכה תהיה לצל יומם <milestone type="line" n="20"/>מחרב ולמחסה ולמסתור <milestone type="line" n="21"/>מזרם וממטר</verse>
+</chapter>
+<chapter osisID="Isa.5">
+<verse osisID="Isa.5.1"><milestone type="line" n="22"/>אשירה נא לידידי שירת <milestone type="line" n="23"/>דודי לכרמו כרם היה לידידי <milestone type="line" n="24"/>בקרן בן שמן</verse>
+<verse osisID="Isa.5.2">ויעזקהו <milestone type="line" n="25"/>ויסקלהו ויטעהו שרק <milestone type="line" n="26"/>ויבן מגדל בתוכו וגם יקב <milestone type="line" n="27"/>חצב בו <seg type="x-duvidosa">ויקו</seg> לעשות ענבים <milestone type="column" n="212.1"/><milestone type="line" n="1"/>ויעש באשים</verse>
+<verse osisID="Isa.5.3">ועתה יושב <milestone type="line" n="2"/>ירושלם ואיש יהודה שפטו <milestone type="line" n="3"/>נא ביני ובין כרמי</verse>
+<verse osisID="Isa.5.4">מה לעשות <milestone type="line" n="4"/>עוד לכרמי ולא עשיתי בו <milestone type="line" n="5"/>מדוע קויתי לעשות ענבים <milestone type="line" n="6"/>ויעש באשים</verse>
+<verse osisID="Isa.5.5">ועתה אודיעה <milestone type="line" n="7"/>נא אתכם את אשר אני <milestone type="line" n="8"/>עשה לכרמי הסר משוכתו <milestone type="line" n="9"/>והיה לבער פרץ גדרו והיה <milestone type="line" n="10"/>למרמס</verse>
+<verse osisID="Isa.5.6">ואשיתהו בתה לא <milestone type="line" n="11"/>יזמר ולא יעדר ועלה <milestone type="line" n="12"/>שמיר ושית ועל <seg type="x-duvidosa">העבים</seg> <milestone type="line" n="13"/>אצוה מהמטיר עליו מטר</verse>
+<verse osisID="Isa.5.7"><milestone type="line" n="14"/>כי כרם יהוה צבאות בית <milestone type="line" n="15"/>ישראל ואיש יהודה נטע <milestone type="line" n="16"/>שעשועיו <seg type="x-duvidosa">ויקו</seg> למשפט <milestone type="line" n="17"/>והנה משפח לצדקה <seg type="x-duvidosa">והנהצעקה</seg></verse>
+<verse osisID="Isa.5.8"><milestone type="line" n="18"/>הוי מגיעי בית בבית שדה <milestone type="line" n="19"/>בשדה יקריבו עד אפס <milestone type="line" n="20"/>מקום והושבתם לבדכם <milestone type="line" n="21"/>בקרב הארץ</verse>
+<verse osisID="Isa.5.9">באזני יהוה <milestone type="line" n="22"/>צבאות אם לא בתים רבים <milestone type="line" n="23"/>לשמה <seg type="x-duvidosa">יהיו</seg> גדלים וטובים <milestone type="line" n="24"/>מאין יושב</verse>
+<verse osisID="Isa.5.10">כי עשרת צמדי <milestone type="line" n="25"/>כרם יעשו בת אחת וזרע <milestone type="line" n="26"/>חמר יעשה איפה</verse>
+<verse osisID="Isa.5.11"><milestone type="line" n="27"/>הוי <seg type="x-duvidosa">משכימי</seg> <seg type="x-duvidosa">בבקר<milestone type="line" n="28"/>הו</seg> <milestone type="column" n="212.2"/><milestone type="line" n="1"/>שכר ירדפו מאחרי בנשף <milestone type="line" n="2"/>יין ידליקם</verse>
+<verse osisID="Isa.5.12">והיה כנור ונבל <milestone type="line" n="3"/>תף וחליל ויין משתיהם <milestone type="line" n="4"/>ואת פעל יהוה לא יביטו <milestone type="line" n="5"/>ומעשה ידיו לא ראו</verse>
+<verse osisID="Isa.5.13">לכן <milestone type="line" n="6"/>גלה עמי מבלי דעת וכבודו <milestone type="line" n="7"/>מתי רעב והמונו צחה צמא</verse>
+<verse osisID="Isa.5.14"><milestone type="line" n="8"/>לכן הרחיבה שאול נפשה <milestone type="line" n="9"/>ופערה פיה לבלי חק וירד <milestone type="line" n="10"/>הדרה והמונה ושאונה <milestone type="line" n="11"/>ועלז בה</verse>
+<verse osisID="Isa.5.15">וישח אדם וישפל <milestone type="line" n="12"/>איש ועיני גבהים תשפלנה</verse>
+<verse osisID="Isa.5.16"><milestone type="line" n="13"/><seg type="x-duvidosa">ויגבה</seg> יהוה צבאות במשפט <milestone type="line" n="14"/>והאל הקדוש נקדש <milestone type="line" n="15"/>בצדקה</verse>
+<verse osisID="Isa.5.17">ורעו כבשים כדברם <milestone type="line" n="16"/>וחרבות מחים גרים יאכלו</verse>
+<verse osisID="Isa.5.18"><milestone type="line" n="17"/>הוי משכי העון <milestone type="line" n="18"/>בחבלי השוא וכעבות <milestone type="line" n="19"/>העגלה חטאה</verse>
+<verse osisID="Isa.5.19">האמרים <milestone type="line" n="20"/>ימהר יחישה מעשהו למען <milestone type="line" n="21"/>נראה ותקרב ותבואה עצת <milestone type="line" n="22"/>קדוש ישראל ונדעה</verse>
+<verse osisID="Isa.5.20"><milestone type="line" n="23"/>הוי האמרים לרע טוב <milestone type="line" n="24"/>ולטוב רע שמים חשך <milestone type="line" n="25"/>לאור ואור לחשך שמים <milestone type="line" n="26"/>מר למתוק ומתוק למר</verse>
+<verse osisID="Isa.5.21"><milestone type="line" n="27"/>הוי חכמים בעיניהם <milestone type="column" n="212.3"/><milestone type="line" n="1"/>ונגד פניהם נבנים</verse>
+<verse osisID="Isa.5.22">הוי <milestone type="line" n="2"/>גבורים לשתות יין ואנשי <milestone type="line" n="3"/>חיל למסך שכר</verse>
+<verse osisID="Isa.5.23">מצדיקי <milestone type="line" n="4"/>רשע עקב שחד וצדקת <milestone type="line" n="5"/>צדיקים יסירו ממנו</verse>
+<verse osisID="Isa.5.24"><milestone type="line" n="6"/>לכן כאכל קש לשון אש <milestone type="line" n="7"/>וחשש להבה ירפה שרשם <milestone type="line" n="8"/>כמק <seg type="x-duvidosa">יהיה</seg> ופרחם כאבק <milestone type="line" n="9"/>יעלה כי מאסו את תורת <milestone type="line" n="10"/>יהוה צבאות ואת אמרת <milestone type="line" n="11"/>קדוש ישראל נאצו</verse>
+<verse osisID="Isa.5.25">על כן <milestone type="line" n="12"/>חרה אף יהוה בעמו ויט <milestone type="line" n="13"/>ידו עליו ויכהו וירגזו ההרים <milestone type="line" n="14"/>ותהי נבלתם כסוחה בקרב <milestone type="line" n="15"/>חוצות בכל זאת לא שב <milestone type="line" n="16"/>אפו ועוד ידו נטויה</verse>
+<verse osisID="Isa.5.26">ונשא <milestone type="line" n="17"/>נס לגוים מרחוק ושרק <milestone type="line" n="18"/>לו מקצה הארץ והנה <milestone type="line" n="19"/>מהרה קל יבוא</verse>
+<verse osisID="Isa.5.27">אין <seg type="x-duvidosa">עיף</seg> <milestone type="line" n="20"/>ואין כושל בו לא ינום ולא <milestone type="line" n="21"/>יישן ולא נפתח אזור חלציו <milestone type="line" n="22"/>ולא נתק שרוך נעליו</verse>
+<verse osisID="Isa.5.28">אשר <milestone type="line" n="23"/>חציו שנונים וכל קשתתיו <milestone type="line" n="24"/>דרכות פרסות סוסיו כצר <milestone type="line" n="25"/>נחשבו וגלגליו כסופה</verse>
+<verse osisID="Isa.5.29"><milestone type="line" n="26"/>שאגה לו כלביא <seg type="x-ketiv"><seg type="x-duvidosa">ושאג</seg></seg><note type="variant" subType="x-incerta"><catchWord>ושאג</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="27"/><seg type="x-duvidosa">ככפירים</seg> וינהם ויאחז טרף <milestone type="column" n="213.1"/><milestone type="line" n="1"/>ויפליט ואין מציל</verse>
+<verse osisID="Isa.5.30">וינהם עליו <milestone type="line" n="2"/>ביום ההוא כנהמת ים ונבט <milestone type="line" n="3"/>לארץ והנה חשך צר ואור <milestone type="line" n="4"/>חשך בעריפיה</verse>
+</chapter>
+<chapter osisID="Isa.6">
+<verse osisID="Isa.6.1"><milestone type="line" n="5"/>בשנת מות המלך <seg type="x-duvidosa">עזיהו</seg> <milestone type="line" n="6"/>ואראה את <seg type="x-duvidosa">אדני</seg> ישב על <milestone type="line" n="7"/>כסא רם ונשא ושוליו מלאים <milestone type="line" n="8"/>את ההיכל</verse>
+<verse osisID="Isa.6.2">שרפים עמדים <milestone type="line" n="9"/>ממעל לו שש כנפים שש <milestone type="line" n="10"/>כנפים לאחד בשתים יכסה <milestone type="line" n="11"/>פניו ובשתים יכסה רגליו <milestone type="line" n="12"/>ובשתים יעופף</verse>
+<verse osisID="Isa.6.3">וקרא זה <milestone type="line" n="13"/>אל זה ואמר קדוש קדוש <milestone type="line" n="14"/>קדוש יהוה צבאות מלא כל <milestone type="line" n="15"/>הארץ כבודו</verse>
+<verse osisID="Isa.6.4">וינעו אמות <milestone type="line" n="16"/>הספים מקול הקורא והבית <milestone type="line" n="17"/>ימלא עשן</verse>
+<verse osisID="Isa.6.5">ואמר אוי לי כי <milestone type="line" n="18"/>נדמיתי כי איש טמא שפתים <milestone type="line" n="19"/>אנכי ובתוך עם טמא שפתים <milestone type="line" n="20"/>אנכי יושב כי את המלך <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="21"/>צבאות ראו עיני</verse>
+<verse osisID="Isa.6.6">ויעף אלי <milestone type="line" n="22"/>אחד מן השרפים ובידו <milestone type="line" n="23"/>רצפה במלקחים לקח מעל <milestone type="line" n="24"/>המזבח</verse>
+<verse osisID="Isa.6.7">ויגע על פי ויאמר <milestone type="line" n="25"/>הנה נגע זה על שפתיך וסר <milestone type="line" n="26"/>עונך וחטאתך תכפר</verse>
+<verse osisID="Isa.6.8"><milestone type="line" n="27"/>ואשמע את קול <seg type="x-duvidosa">אדני</seg> אמר <milestone type="line" n="28"/>את מי אשלח ומי ילך לנו <milestone type="column" n="213.2"/><milestone type="line" n="1"/>ואמר הנני שלחני</verse>
+<verse osisID="Isa.6.9">ויאמר <milestone type="line" n="2"/>לך ואמרת לעם הזה שמעו <milestone type="line" n="3"/>שמוע ואל תבינו <seg type="x-duvidosa">וראו</seg> ראו <milestone type="line" n="4"/>ואל תדעו</verse>
+<verse osisID="Isa.6.10">השמן לב העם <milestone type="line" n="5"/>הזה ואזניו הכבד ועיניו <milestone type="line" n="6"/>השע פן יראה בעיניו <milestone type="line" n="7"/>ובאזניו ישמע ולבבו יבין <milestone type="line" n="8"/>ושב ורפא לו</verse>
+<verse osisID="Isa.6.11">ואמר עד מתי <milestone type="line" n="9"/><seg type="x-duvidosa">אדני</seg> ויאמר עד אשר אם <milestone type="line" n="10"/>שאו ערים מאין יושב <milestone type="line" n="11"/>ובתים מאין אדם והאדמה <milestone type="line" n="12"/>תשאה שממה</verse>
+<verse osisID="Isa.6.12">ורחק יהוה <milestone type="line" n="13"/>את האדם ורבה העזובה <milestone type="line" n="14"/>בקרב הארץ</verse>
+<verse osisID="Isa.6.13">ועוד בה <milestone type="line" n="15"/><seg type="x-duvidosa">עשריה</seg> ושבה <seg type="x-duvidosa">והיתה</seg> <milestone type="line" n="16"/>לבער כאלה וכאלון אשר <milestone type="line" n="17"/>בשלכת מצבת בם זרע <milestone type="line" n="18"/>קדש מצבתה</verse>
+</chapter>
+<chapter osisID="Isa.7">
+<verse osisID="Isa.7.1"><milestone type="line" n="19"/>ויהי בימי אחז בן יותם בן <milestone type="line" n="20"/>עזיהו מלך יהודה <seg type="x-duvidosa">עלה</seg> <milestone type="line" n="21"/>רצין מלך ארם ופקח בן <milestone type="line" n="22"/>רמליהו מלך ישראל <milestone type="line" n="23"/>ירושלם למלחמה עליה <milestone type="line" n="24"/>ולא יכל להלחם עליה</verse>
+<verse osisID="Isa.7.2">ויגד <milestone type="line" n="25"/>לבית דוד לאמר נחה ארם <milestone type="line" n="26"/>על אפרים וינע לבבו ולבב <milestone type="line" n="27"/><seg type="x-duvidosa">עמו</seg> כנוע עצי יער מפני <milestone type="line" n="28"/>רוח</verse>
+<verse osisID="Isa.7.3">ויאמר <milestone type="column" n="213.3"/><milestone type="line" n="1"/>יהוה אל <seg type="x-duvidosa">ישעיהו</seg> צא נא <milestone type="line" n="2"/>לקראת אחז אתה ושאר <milestone type="line" n="3"/>ישוב בנך אל קצה תעלת <milestone type="line" n="4"/>הברכה העליונה אל מסלת <milestone type="line" n="5"/>שדה כובס</verse>
+<verse osisID="Isa.7.4">ואמרת <seg type="x-duvidosa">אליו</seg> <milestone type="line" n="6"/>השמר והשקט אל תירא <milestone type="line" n="7"/><seg type="x-duvidosa">ולבבך</seg> אל ירך משני זנבות <milestone type="line" n="8"/>האודים העשנים האלה <milestone type="line" n="9"/>בחרי אף רצין וארם ובן <milestone type="line" n="10"/>רמליהו</verse>
+<verse osisID="Isa.7.5">יען כי יעץ עליך <milestone type="line" n="11"/>ארם רעה אפרים ובן רמליהו <milestone type="line" n="12"/>לאמר</verse>
+<verse osisID="Isa.7.6"><seg type="x-duvidosa">נעלה</seg> ביהודה ונקיצנה <milestone type="line" n="13"/>ונבקענה אלינו ונמליך מלך <milestone type="line" n="14"/>בתוכה את בן טבאל</verse>
+<verse osisID="Isa.7.7"><milestone type="line" n="15"/>כה אמר <seg type="x-duvidosa">אדני</seg> יהוה לא תקום <milestone type="line" n="16"/>ולא <seg type="x-duvidosa">תהיה</seg></verse>
+<verse osisID="Isa.7.8">כי ראש ארם <milestone type="line" n="17"/>דמשק וראש דמשק רצין <milestone type="line" n="18"/>ובעוד ששים וחמש שנה <milestone type="line" n="19"/>יחת אפרים מעם</verse>
+<verse osisID="Isa.7.9">וראש <milestone type="line" n="20"/>אפרים שמרון וראש שמרון <milestone type="line" n="21"/>בן רמליהו אם לא תאמינו <milestone type="line" n="22"/>כי לא תאמנו</verse>
+<verse osisID="Isa.7.10"><milestone type="line" n="23"/>ויוסף יהוה דבר אל אחז <milestone type="line" n="24"/>לאמר</verse>
+<verse osisID="Isa.7.11">שאל לך אות <seg type="x-duvidosa">מעם</seg> <milestone type="line" n="25"/>יהוה אלהיך העמק שאלה <milestone type="line" n="26"/>או הגבה למעלה</verse>
+<verse osisID="Isa.7.12">ויאמר <milestone type="line" n="27"/>אחז לא <seg type="x-duvidosa">אשאל</seg> ולא <seg type="x-duvidosa">אנסה</seg> <milestone type="column" n="214.1"/><milestone type="line" n="1"/>את יהוה</verse>
+<verse osisID="Isa.7.13">ויאמר שמעו נא <milestone type="line" n="2"/>בית דוד המעט מכם הלאות <milestone type="line" n="3"/>אנשים כי תלאו גם את אלהי</verse>
+<verse osisID="Isa.7.14"><milestone type="line" n="4"/>לכן יתן <seg type="x-duvidosa">אדני</seg> הוא לכם אות <milestone type="line" n="5"/>הנה העלמה הרה וילדת <milestone type="line" n="6"/>בן וקראת שמו עמנו אל</verse>
+<verse osisID="Isa.7.15"><milestone type="line" n="7"/>חמאה ודבש יאכל לדעתו <milestone type="line" n="8"/>מאוס ברע ובחור בטוב</verse>
+<verse osisID="Isa.7.16"><milestone type="line" n="9"/>כי בטרם ידע הנער מאס <milestone type="line" n="10"/>ברע ובחר בטוב תעזב <milestone type="line" n="11"/>האדמה אשר אתה קץ מפני <milestone type="line" n="12"/>שני מלכיה</verse>
+<verse osisID="Isa.7.17">יביא יהוה עליך <milestone type="line" n="13"/>ועל עמך ועל בית אביך <milestone type="line" n="14"/>ימים אשר לא באו למיום <milestone type="line" n="15"/>סור אפרים מעל יהודה את <milestone type="line" n="16"/>מלך אשור</verse>
+<verse osisID="Isa.7.18"><milestone type="line" n="17"/>והיה ביום ההוא ישרק <milestone type="line" n="18"/>יהוה לזבוב אשר בקצה <milestone type="line" n="19"/>יארי מצרים ולדבורה אשר <milestone type="line" n="20"/>בארץ אשור</verse>
+<verse osisID="Isa.7.19">ובאו ונחו <milestone type="line" n="21"/>כלם בנחלי הבתות ובנקיקי <milestone type="line" n="22"/>הסלעים ובכל הנעצוצים <milestone type="line" n="23"/>ובכל הנהללים</verse>
+<verse osisID="Isa.7.20">ביום ההוא <milestone type="line" n="24"/>יגלח <seg type="x-duvidosa">אדני</seg> בתער השכירה <milestone type="line" n="25"/>בעברי נהר במלך אשור <milestone type="line" n="26"/>את הראש ושער הרגלים <milestone type="line" n="27"/>וגם את הזקן תספה</verse>
+<verse osisID="Isa.7.21"><milestone type="line" n="28"/>והיה ביום ההוא יחיה איש <milestone type="column" n="214.2"/><milestone type="line" n="1"/>עגלת בקר ושתי צאן</verse>
+<verse osisID="Isa.7.22">והיה <milestone type="line" n="2"/>מרב עשות חלב יאכל חמאה <milestone type="line" n="3"/>כי חמאה ודבש יאכל כל <milestone type="line" n="4"/>הנותר בקרב הארץ</verse>
+<verse osisID="Isa.7.23"><milestone type="line" n="5"/>והיה ביום ההוא יהיה <milestone type="line" n="6"/>כל מקום אשר יהיה שם <milestone type="line" n="7"/>אלף גפן באלף כסף לשמיר <milestone type="line" n="8"/>ולשית יהיה</verse>
+<verse osisID="Isa.7.24">בחצים <seg type="x-duvidosa">ובקשת</seg> <milestone type="line" n="9"/>יבוא שמה <seg type="x-duvidosa">כי</seg> שמיר ושית <milestone type="line" n="10"/>תהיה כל הארץ</verse>
+<verse osisID="Isa.7.25">וכל ההרים <milestone type="line" n="11"/>אשר במעדר יעדרון לא <milestone type="line" n="12"/><seg type="x-duvidosa">תבוא</seg> שמה יראת שמיר <milestone type="line" n="13"/>ושית והיה למשלח שור <milestone type="line" n="14"/>ולמרמס שה</verse>
+</chapter>
+<chapter osisID="Isa.8">
+<verse osisID="Isa.8.1"><milestone type="line" n="15"/>ויאמר יהוה אלי קח לך <seg type="x-duvidosa">גליון</seg> <milestone type="line" n="16"/>גדול וכתב עליו בחרט <milestone type="line" n="17"/>אנוש למהר שלל חש בז</verse>
+<verse osisID="Isa.8.2"><milestone type="line" n="18"/>ואעידה לי עדים נאמנים <milestone type="line" n="19"/>את אוריה הכהן ואת זכריהו <milestone type="line" n="20"/>בן יברכיהו</verse>
+<verse osisID="Isa.8.3"><seg type="x-duvidosa">ואקרב</seg> אל <milestone type="line" n="21"/>הנביאה ותהר ותלד בן <milestone type="line" n="22"/>ויאמר יהוה אלי <milestone type="line" n="23"/>קרא שמו מהר שלל חש <milestone type="line" n="24"/>בז</verse>
+<verse osisID="Isa.8.4">כי בטרם ידע הנער <milestone type="line" n="25"/>קרא אבי ואמי ישא את <milestone type="line" n="26"/>חיל דמשק ואת שלל <milestone type="line" n="27"/>שמרון לפני מלך אשור</verse>
+<verse osisID="Isa.8.5"><milestone type="line" n="28"/>ויסף יהוה דבר אלי <milestone type="column" n="214.3"/><milestone type="line" n="1"/>עוד לאמר</verse>
+<verse osisID="Isa.8.6">יען כי מאס <milestone type="line" n="2"/>העם הזה את מי השלח <milestone type="line" n="3"/>ההלכים לאט ומשוש <milestone type="line" n="4"/>את רצין ובן רמליהו</verse>
+<verse osisID="Isa.8.7">ולכן <milestone type="line" n="5"/>הנה <seg type="x-duvidosa">אדני</seg> מעלה עליהם <milestone type="line" n="6"/>את מי הנהר העצומים <milestone type="line" n="7"/>והרבים את מלך אשור <milestone type="line" n="8"/>ואת כל כבודו ועלה על <milestone type="line" n="9"/>כל אפיקיו והלך על כל <milestone type="line" n="10"/>גדותיו</verse>
+<verse osisID="Isa.8.8">וחלף ביהודה <milestone type="line" n="11"/>שטף ועבר עד צואר יגיע <milestone type="line" n="12"/>והיה מטות כנפיו מלא <milestone type="line" n="13"/><seg type="x-duvidosa">רחב</seg> ארצך עמנו אל</verse>
+<verse osisID="Isa.8.9"><milestone type="line" n="14"/>רעו עמים וחתו <milestone type="line" n="15"/>והאזינו כל מרחקי ארץ <milestone type="line" n="16"/>התאזרו וחתו התאזרו <milestone type="line" n="17"/>וחתו</verse>
+<verse osisID="Isa.8.10">עצו עצה ותפר דברו <milestone type="line" n="18"/>דבר ולא יקום כי עמנו אל</verse>
+<verse osisID="Isa.8.11"><milestone type="line" n="19"/>כי כה אמר יהוה <seg type="x-duvidosa">אלי</seg> <milestone type="line" n="20"/>כחזקת היד ויסרני מלכת <seg type="x-duvidosa">ב<milestone type="line" n="21"/>בדרך</seg> <seg type="x-duvidosa">העם</seg> הזה לאמר</verse>
+<verse osisID="Isa.8.12"><milestone type="line" n="22"/>לא תאמרון קשר לכל <milestone type="line" n="23"/>אשר יאמר העם הזה <milestone type="line" n="24"/>קשר ואת מוראו לא <milestone type="line" n="25"/>תיראו ולא תעריצו</verse>
+<verse osisID="Isa.8.13">את <milestone type="line" n="26"/>יהוה צבאות אתו <seg type="x-duvidosa">תקדישו</seg> <milestone type="line" n="27"/>והוא מוראכם והוא <seg type="x-duvidosa">מערצכם</seg></verse>
+<verse osisID="Isa.8.14"><milestone type="line" n="28"/>והיה למקדש ולאב <seg type="x-duvidosa">ן</seg> <seg type="x-duvidosa">נגףולצורמכשוללשניבתיישראללפחולמוקשליושבירושלם</seg> <milestone type="column" n="215.1"/><milestone type="line" n="1"/>ולצור מכשול לשני בתי <milestone type="line" n="2"/>ישראל לפח ולמוקש <milestone type="line" n="3"/>ליושב ירושלם</verse>
+<verse osisID="Isa.8.15">וכשלו <milestone type="line" n="4"/>בם רבים ונפלו <seg type="x-duvidosa">ונשברו</seg> <milestone type="line" n="5"/>ונוקשו ונלכדו</verse>
+<verse osisID="Isa.8.16"><milestone type="line" n="6"/>צור תעודה חתום תורה <milestone type="line" n="7"/>בלמדי</verse>
+<verse osisID="Isa.8.17">וחכיתי ליהוה <milestone type="line" n="8"/>המסתיר פניו מבית יעקב <milestone type="line" n="9"/>וקויתי לו</verse>
+<verse osisID="Isa.8.18">הנה אנכי <milestone type="line" n="10"/>והילדים אשר נתן לי יהוה <milestone type="line" n="11"/>לאתות ולמופתים בישראל <milestone type="line" n="12"/>מעם יהוה צבאות השכן <milestone type="line" n="13"/>בהר ציון</verse>
+<verse osisID="Isa.8.19">וכי <milestone type="line" n="14"/>יאמרו אליכם דרשו אל <milestone type="line" n="15"/><seg type="x-duvidosa">האבות</seg> ואל הידענים <milestone type="line" n="16"/>המצפצפים והמהגים <milestone type="line" n="17"/>הלוא עם אל אלהיו ידרש <milestone type="line" n="18"/>בעד החיים אל המתים</verse>
+<verse osisID="Isa.8.20"><milestone type="line" n="19"/>לתורה ולתעודה אם לא <milestone type="line" n="20"/>יאמרו כדבר הזה אשר <milestone type="line" n="21"/>אין לו שחר</verse>
+<verse osisID="Isa.8.21">ועבר בה <milestone type="line" n="22"/>נקשה ורעב <seg type="x-duvidosa">והיה</seg> כי ירעב <milestone type="line" n="23"/><seg type="x-duvidosa">והתקצף</seg> וקלל במלכו <milestone type="line" n="24"/>ובאלהיו ופנה למעלה</verse>
+<verse osisID="Isa.8.22">ואל <milestone type="line" n="25"/>ארץ יביט והנה צרה <milestone type="line" n="26"/>וחשכה מעוף צוקה ואפלה <milestone type="line" n="27"/><seg type="x-duvidosa">מנדח</seg></verse>
+<verse osisID="Isa.8.23">כי לא מועף לאשר <milestone type="line" n="28"/><seg type="x-duvidosa">מוצק</seg> <seg type="x-duvidosa">לה</seg> כעת הראשון <milestone type="column" n="215.2"/><milestone type="line" n="1"/>הקל ארצה זבלון וארצה <milestone type="line" n="2"/>נפתלי והאחרון הכביד <milestone type="line" n="3"/>דרך הים עבר הירדן <milestone type="line" n="4"/>גליל הגוים</verse>
+</chapter>
+<chapter osisID="Isa.9">
+<verse osisID="Isa.9.1">העם ההלכים <milestone type="line" n="5"/>בחשך ראו אור גדול <milestone type="line" n="6"/><seg type="x-duvidosa">ישבי</seg> בארץ צלמות אור <milestone type="line" n="7"/>נגה עליהם</verse>
+<verse osisID="Isa.9.2">הרבית הגוי <milestone type="line" n="8"/><seg type="x-ketiv"><seg type="x-duvidosa">לא</seg></seg><note type="variant" subType="x-incerta"><catchWord>לא</catchWord><rdg type="x-qere-sem-nota"/></note> הגדלת השמחה שמחו <milestone type="line" n="9"/>לפניך כשמחת בקציר <milestone type="line" n="10"/>כאשר יגילו <seg type="x-duvidosa">בחלקם</seg> שלל</verse>
+<verse osisID="Isa.9.3"><milestone type="line" n="11"/>כי את על סבלו ואת מטה <milestone type="line" n="12"/>שכמו שבט הנגש בו <milestone type="line" n="13"/>החתת כיום מדין</verse>
+<verse osisID="Isa.9.4">כי כל <milestone type="line" n="14"/>סאון סאן ברעש ושמלה <milestone type="line" n="15"/>מגוללה בדמים והיתה <milestone type="line" n="16"/>לשרפה מאכלת אש</verse>
+<verse osisID="Isa.9.5"><seg type="x-duvidosa">כי</seg> <milestone type="line" n="17"/>ילד ילד לנו בן נתן לנו <milestone type="line" n="18"/>ותהי המשרה על שכמו <milestone type="line" n="19"/>ויקרא שמו <seg type="x-duvidosa">פלא</seg> יועץ <milestone type="line" n="20"/>אל גבור אבי עד שר <milestone type="line" n="21"/>שלום</verse>
+<verse osisID="Isa.9.6"><seg type="x-ketiv">לםרבה</seg><note type="variant" subType="x-incerta"><catchWord>לםרבה</catchWord><rdg type="x-qere-sem-nota"/></note> המשרה <milestone type="line" n="22"/>ולשלום אין קץ על כסא <milestone type="line" n="23"/>דוד ועל ממלכתו להכין <milestone type="line" n="24"/>אתה <seg type="x-duvidosa">ולסעדה</seg> במשפט <milestone type="line" n="25"/>ובצדקה <seg type="x-duvidosa">מעתה</seg> ועד עולם <milestone type="line" n="26"/>קנאת יהוה צבאות <milestone type="line" n="27"/>תעשה זאת</verse>
+<verse osisID="Isa.9.7"><milestone type="line" n="28"/>דבר שלח <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">ביעקב<milestone type="column" n="215.3"/><milestone type="line" n="1"/>יביעקבו</seg> נפל בישראל</verse>
+<verse osisID="Isa.9.8"><seg type="x-duvidosa">וידעו</seg> העם <milestone type="line" n="2"/>כלו אפרים ויושב שמרון <milestone type="line" n="3"/>בגאוה ובגדל לבב לאמר</verse>
+<verse osisID="Isa.9.9"><milestone type="line" n="4"/>לבנים נפלו וגזית נבנה <milestone type="line" n="5"/>שקמים גדעו וארזים <milestone type="line" n="6"/>נחליף</verse>
+<verse osisID="Isa.9.10">וישגב יהוה את <milestone type="line" n="7"/>צרי רצין עליו ואת איביו <milestone type="line" n="8"/>יסכסך</verse>
+<verse osisID="Isa.9.11">ארם מקדם ופלשתים <milestone type="line" n="9"/>מאחור ויאכלו את ישראל <milestone type="line" n="10"/>בכל פה בכל זאת לא שב <milestone type="line" n="11"/>אפו ועוד ידו נטויה</verse>
+<verse osisID="Isa.9.12">והעם <milestone type="line" n="12"/>לא שב עד המכהו ואת <milestone type="line" n="13"/>יהוה צבאות לא דרשו</verse>
+<verse osisID="Isa.9.13"><milestone type="line" n="14"/>ויכרת יהוה מישראל <milestone type="line" n="15"/>ראש וזנב כפה ואגמון <milestone type="line" n="16"/>יום אחד</verse>
+<verse osisID="Isa.9.14">זקן <seg type="x-duvidosa">ונשוא</seg> פנים <milestone type="line" n="17"/>הוא הראש ונביא מורה <milestone type="line" n="18"/>שקר הוא הזנב</verse>
+<verse osisID="Isa.9.15"><seg type="x-duvidosa">ויהיו</seg> <milestone type="line" n="19"/>מאשרי <seg type="x-duvidosa">העם</seg> הזה מתעים <milestone type="line" n="20"/>ומאשריו מבלעים</verse>
+<verse osisID="Isa.9.16">על <milestone type="line" n="21"/>כן על בחוריו לא ישמח <milestone type="line" n="22"/>אדני ואת יתמיו ואת <milestone type="line" n="23"/><seg type="x-duvidosa">אלמנתיו</seg> לא ירחם כי כלו <milestone type="line" n="24"/>חנף ומרע וכל פה דבר <milestone type="line" n="25"/>נבלה בכל זאת לא <seg type="x-duvidosa">שב</seg> <milestone type="line" n="26"/>אפו ועוד ידו נטויה</verse>
+<verse osisID="Isa.9.17">כי <milestone type="line" n="27"/>בערה כאש רשעה שמיר <milestone type="line" n="28"/>ושית תאכל ותצת <seg type="x-duvidosa">בסבכי</seg> <milestone type="column" n="216.1"/><milestone type="line" n="1"/>היער ויתאבכו גאות עשן</verse>
+<verse osisID="Isa.9.18"><milestone type="line" n="2"/>בעברת יהוה צבאות נעתם <milestone type="line" n="3"/>ארץ ויהי העם כמאכלת <milestone type="line" n="4"/>אש איש אל אחיו לא יחמלו</verse>
+<verse osisID="Isa.9.19"><milestone type="line" n="5"/>ויגזר על ימין ורעב ויאכל <milestone type="line" n="6"/>על שמאול ולא שבעו <milestone type="line" n="7"/>איש בשר זרעו יאכלו</verse>
+<verse osisID="Isa.9.20"><milestone type="line" n="8"/>מנשה את אפרים ואפרים <milestone type="line" n="9"/>את מנשה יחדו המה על <milestone type="line" n="10"/>יהודה בכל זאת לא שב <milestone type="line" n="11"/>אפו ועוד ידו נטויה</verse>
+</chapter>
+<chapter osisID="Isa.10">
+<verse osisID="Isa.10.1"><milestone type="line" n="12"/>הוי החקקים חקקי <milestone type="line" n="13"/>און <seg type="x-duvidosa">ומכתבים</seg> עמל כתבו</verse>
+<verse osisID="Isa.10.2"><milestone type="line" n="14"/>להטות מדין דלים ולגזל <milestone type="line" n="15"/>משפט עניי עמי <seg type="x-duvidosa">להיות</seg> <milestone type="line" n="16"/>אלמנות שללם ואת יתומים <milestone type="line" n="17"/><seg type="x-duvidosa">יבזו</seg></verse>
+<verse osisID="Isa.10.3">ומה תעשו ליום פקדה <milestone type="line" n="18"/>ולשואה ממרחק תבוא <milestone type="line" n="19"/>על מי תנוסו לעזרה ואנה <milestone type="line" n="20"/>תעזבו כבודכם</verse>
+<verse osisID="Isa.10.4">בלתי כרע <milestone type="line" n="21"/>תחת אסיר ותחת הרוגים <milestone type="line" n="22"/>יפלו בכל זאת לא שב אפו <milestone type="line" n="23"/>ועוד ידו נטויה</verse>
+<verse osisID="Isa.10.5"><milestone type="line" n="24"/>הוי אשור שבט אפי ומטה <milestone type="line" n="25"/>הוא בידם זעמי</verse>
+<verse osisID="Isa.10.6">בגוי חנף <milestone type="line" n="26"/>אשלחנו ועל עם עברתי <milestone type="line" n="27"/>אצונו לשלל שלל ולבז <milestone type="line" n="28"/><seg type="x-duvidosa">בז</seg> <seg type="x-ketiv">ולשימו</seg><note type="variant" subType="x-incerta"><catchWord>ולשימו</catchWord><rdg type="x-qere-sem-nota"/></note> מרמס כחמר <milestone type="column" n="216.2"/><milestone type="line" n="1"/>חוצות</verse>
+<verse osisID="Isa.10.7">והוא לא כן ידמה <milestone type="line" n="2"/>ולבבו לא כן יחשב כי <milestone type="line" n="3"/>להשמיד בלבבו ולהכרית <milestone type="line" n="4"/>גוים לא מעט</verse>
+<verse osisID="Isa.10.8">כי יאמר <milestone type="line" n="5"/>הלא שרי יחדו מלכים</verse>
+<verse osisID="Isa.10.9"><milestone type="line" n="6"/>הלא ככרכמיש כלנו אם <milestone type="line" n="7"/>לא כארפד חמת אם לא <milestone type="line" n="8"/>כדמשק שמרון</verse>
+<verse osisID="Isa.10.10"><seg type="x-duvidosa">כאשר</seg> <milestone type="line" n="9"/>מצאה ידי לממלכת <milestone type="line" n="10"/>האליל ופסיליהם מירושלם <milestone type="line" n="11"/>ומשמרון</verse>
+<verse osisID="Isa.10.11"><seg type="x-duvidosa">הלא</seg> כאשר <milestone type="line" n="12"/>עשיתי לשמרון ולאליליה <milestone type="line" n="13"/>כן אעשה לירושלם <milestone type="line" n="14"/>ולעצביה</verse>
+<verse osisID="Isa.10.12"><milestone type="line" n="15"/>והיה כי יבצע <seg type="x-duvidosa">אדני</seg> את כל <milestone type="line" n="16"/><seg type="x-duvidosa">מעשהו</seg> בהר ציון ובירושלם <milestone type="line" n="17"/>אפקד על <seg type="x-duvidosa">פרי</seg> גדל לבב <milestone type="line" n="18"/><seg type="x-duvidosa">מלך</seg> אשור ועל תפארת <milestone type="line" n="19"/>רום עיניו</verse>
+<verse osisID="Isa.10.13">כי אמר בכח ידי <milestone type="line" n="20"/>עשיתי ובחכמתי כי נבנותי <milestone type="line" n="21"/>ואסיר גבולת עמים <milestone type="line" n="22"/><seg type="x-ketiv"><seg type="x-duvidosa">ועתידתיהם</seg></seg><note type="variant" subType="x-incerta"><catchWord>ועתידתיהם</catchWord><rdg type="x-qere-sem-nota"/></note> שושתי ואוריד <milestone type="line" n="23"/>כאביר יושבים</verse>
+<verse osisID="Isa.10.14">ותמצא <milestone type="line" n="24"/>כקן ידי לחיל העמים <milestone type="line" n="25"/><seg type="x-duvidosa">וכאסף</seg> ביצים עזבות כל <milestone type="line" n="26"/>הארץ אני אספתי ולא <milestone type="line" n="27"/>היה נדד כנף ופצה פה <milestone type="line" n="28"/>ומצפצף</verse>
+<verse osisID="Isa.10.15">היתפאר הגרזן <milestone type="column" n="216.3"/><milestone type="line" n="1"/>על החצב בו אם יתגדל המשור <milestone type="line" n="2"/>על מניפו כהניף שבט ואת <milestone type="line" n="3"/>מרימיו כהרים מטה <seg type="x-duvidosa">לאעץ</seg></verse>
+<verse osisID="Isa.10.16"><milestone type="line" n="4"/>לכן ישלח האדון יהוה צבאות <milestone type="line" n="5"/>במשמניו רזון ותחת כבדו <milestone type="line" n="6"/>יקד יקד כיקוד אש</verse>
+<verse osisID="Isa.10.17">והיה <milestone type="line" n="7"/>אור ישראל לאש וקדושו <milestone type="line" n="8"/>ללהבה ובערה ואכלה <milestone type="line" n="9"/>שיתו ושמירו ביום אחד</verse>
+<verse osisID="Isa.10.18"><milestone type="line" n="10"/>וכבוד יערו וכרמלו <seg type="x-duvidosa">מנפש</seg> <milestone type="line" n="11"/>ועד בשר יכלה והיה <seg type="x-duvidosa">כמסס</seg> <milestone type="line" n="12"/>נסס</verse>
+<verse osisID="Isa.10.19">ושאר עץ יערו <seg type="x-duvidosa">מספר</seg> <milestone type="line" n="13"/>יהיו ונער יכתבם</verse>
+<verse osisID="Isa.10.20"><milestone type="line" n="14"/>והיה ביום ההוא <seg type="x-duvidosa">לא</seg> <milestone type="line" n="15"/>יוסיף עוד שאר ישראל <milestone type="line" n="16"/>ופליטת בית יעקב להשען <milestone type="line" n="17"/>על מכהו ונשען על יהוה <milestone type="line" n="18"/>קדוש ישראל באמת</verse>
+<verse osisID="Isa.10.21">שאר <milestone type="line" n="19"/>ישוב שאר יעקב אל אל גבור</verse>
+<verse osisID="Isa.10.22"><milestone type="line" n="20"/>כי אם יהיה עמך ישראל <milestone type="line" n="21"/>כחול הים שאר ישוב בו <milestone type="line" n="22"/>כליון חרוץ שוטף צדקה</verse>
+<verse osisID="Isa.10.23"><milestone type="line" n="23"/>כי כלה ונחרצה <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="24"/>צבאות עשה בקרב כל <milestone type="line" n="25"/>הארץ</verse>
+<verse osisID="Isa.10.24"><milestone type="line" n="26"/>לכן כה אמר <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="27"/>צבאות אל תירא עמי <seg type="x-duvidosa">ישבציוןמאשור</seg> <seg type="x-duvidosa">ב</seg> <milestone type="column" n="217.1"/><milestone type="line" n="1"/>ציון מאשור בשבט יככה <milestone type="line" n="2"/>ומטהו ישא עליך בדרך <milestone type="line" n="3"/><seg type="x-duvidosa">מצרים</seg></verse>
+<verse osisID="Isa.10.25">כי עוד מעט מזער <milestone type="line" n="4"/>וכלה זעם ואפי על תבליתם</verse>
+<verse osisID="Isa.10.26"><milestone type="line" n="5"/>ועורר עליו יהוה צבאות שוט <milestone type="line" n="6"/>כמכת מדין בצור עורב <milestone type="line" n="7"/>ומטהו על הים ונשאו בדרך <milestone type="line" n="8"/>מצרים</verse>
+<verse osisID="Isa.10.27">והיה ביום ההוא יסור <milestone type="line" n="9"/><seg type="x-duvidosa">סבלו</seg> מעל שכמך ועלו <seg type="x-duvidosa">מעל</seg> <milestone type="line" n="10"/><seg type="x-duvidosa">צוארך</seg> וחבל על מפני שמן</verse>
+<verse osisID="Isa.10.28"><milestone type="line" n="11"/>בא על עית עבר במגרון <milestone type="line" n="12"/>למכמש יפקיד <seg type="x-duvidosa">כליו</seg></verse>
+<verse osisID="Isa.10.29">עברו <milestone type="line" n="13"/>מעברה גבע מלון לנו חרדה <milestone type="line" n="14"/>הרמה <seg type="x-duvidosa">גבעת</seg> שאול נסה</verse>
+<verse osisID="Isa.10.30"><milestone type="line" n="15"/><seg type="x-duvidosa">צהלי</seg> קולך בת גלים הקשיבי <milestone type="line" n="16"/>לישה עניה ענתות</verse>
+<verse osisID="Isa.10.31"><seg type="x-duvidosa">נדדה</seg> <milestone type="line" n="17"/>מדמנה ישבי <seg type="x-duvidosa">הגבים</seg> העיזו</verse>
+<verse osisID="Isa.10.32"><milestone type="line" n="18"/>עוד היום בנב לעמד <seg type="x-duvidosa">ינפף</seg> <milestone type="line" n="19"/>ידו הר <seg type="x-ketiv"><seg type="x-duvidosa">בית</seg></seg><note type="variant" subType="x-incerta"><catchWord>בית</catchWord><rdg type="x-qere-sem-nota"/></note> ציון גבעת <milestone type="line" n="20"/>ירושלם</verse>
+<verse osisID="Isa.10.33"><milestone type="line" n="21"/>הנה האדון יהוה צבאות <milestone type="line" n="22"/><seg type="x-duvidosa">מסעף</seg> פארה במערצה <milestone type="line" n="23"/>ורמי הקומה גדועים והגבהים <milestone type="line" n="24"/>ישפלו</verse>
+<verse osisID="Isa.10.34"><seg type="x-duvidosa">ונקף</seg> <seg type="x-duvidosa">סבכי</seg> היער <milestone type="line" n="25"/>בברזל והלבנון באדיר <milestone type="line" n="26"/>יפול</verse>
+</chapter>
+<chapter osisID="Isa.11">
+<verse osisID="Isa.11.1">ויצא חטר <milestone type="line" n="27"/><seg type="x-duvidosa">מגזע</seg> <seg type="x-duvidosa">ישי</seg> ונצר משרשיו <milestone type="line" n="28"/><seg type="x-duvidosa">יפרה</seg></verse>
+<verse osisID="Isa.11.2">ונחה עליו רוח יהוה <milestone type="column" n="217.2"/><milestone type="line" n="1"/><seg type="x-duvidosa">רוח</seg> חכמה ובינה רוח עצה <milestone type="line" n="2"/>וגבורה רוח <seg type="x-duvidosa">דעת</seg> ויראת <milestone type="line" n="3"/>יהוה</verse>
+<verse osisID="Isa.11.3">והריחו ביראת יהוה <milestone type="line" n="4"/>ולא למראה עיניו <seg type="x-duvidosa">ישפוט</seg> <milestone type="line" n="5"/><seg type="x-duvidosa">ולא</seg> למשמע אזניו יוכיח</verse>
+<verse osisID="Isa.11.4"><milestone type="line" n="6"/>ושפט בצדק דלים והוכיח <milestone type="line" n="7"/><seg type="x-duvidosa">במישור</seg> לענוי ארץ והכה <milestone type="line" n="8"/>ארץ בשבט פיו וברוח <milestone type="line" n="9"/>שפתיו ימית רשע</verse>
+<verse osisID="Isa.11.5">והיה <milestone type="line" n="10"/><seg type="x-duvidosa">צדק</seg> אזור מתניו והאמונה <milestone type="line" n="11"/><seg type="x-duvidosa">אזור</seg> חלציו</verse>
+<verse osisID="Isa.11.6">וגר זאב עם <milestone type="line" n="12"/>כבש ונמר עם גדי ירבץ <milestone type="line" n="13"/>ועגל וכפיר ומריא יחדו <milestone type="line" n="14"/>ונער קטן נהג בם</verse>
+<verse osisID="Isa.11.7">ופרה <milestone type="line" n="15"/>ודב תרעינה יחדו ירבצו <milestone type="line" n="16"/>ילדיהן ואריה כבקר יאכל <milestone type="line" n="17"/>תבן</verse>
+<verse osisID="Isa.11.8"><seg type="x-duvidosa">ושעשע</seg> יונק על חר <milestone type="line" n="18"/>פתן ועל מאורת צפעוני <milestone type="line" n="19"/>גמול ידו הדה</verse>
+<verse osisID="Isa.11.9">לא ירעו <milestone type="line" n="20"/>ולא ישחיתו בכל הר קדשי <milestone type="line" n="21"/>כי מלאה הארץ דעה את <milestone type="line" n="22"/>יהוה <seg type="x-duvidosa">כמים</seg> לים מכסים</verse>
+<verse osisID="Isa.11.10"><milestone type="line" n="23"/>והיה ביום ההוא <milestone type="line" n="24"/>שרש ישי אשר עמד לנס <milestone type="line" n="25"/>עמים אליו גוים ידרשו <milestone type="line" n="26"/><seg type="x-duvidosa">והיתה</seg> מנחתו כבוד</verse>
+<verse osisID="Isa.11.11"><milestone type="line" n="27"/>והיה ביום ההוא יוסיף אדני <milestone type="column" n="217.3"/><milestone type="line" n="1"/>שנית ידו לקנות את שאר <milestone type="line" n="2"/>עמו אשר ישאר מאשור <milestone type="line" n="3"/>וממצרים ומפתרוס ומכוש <milestone type="line" n="4"/>ומעילם ומשנער ומחמת <milestone type="line" n="5"/><seg type="x-duvidosa">ומאיי</seg> הים</verse>
+<verse osisID="Isa.11.12">ונשא נס לגוים <milestone type="line" n="6"/>ואסף נדחי ישראל ונפצות <milestone type="line" n="7"/>יהודה יקבץ מארבע כנפות <milestone type="line" n="8"/>הארץ</verse>
+<verse osisID="Isa.11.13">וסרה קנאת אפרים <milestone type="line" n="9"/>וצררי יהודה יכרתו אפרים <milestone type="line" n="10"/>לא יקנא את יהודה ויהודה <milestone type="line" n="11"/>לא יצר את אפרים</verse>
+<verse osisID="Isa.11.14">ועפו <milestone type="line" n="12"/>בכתף פלשתים ימה יחדו <milestone type="line" n="13"/>יבזו את בני קדם אדום <milestone type="line" n="14"/>ומואב <seg type="x-duvidosa">משלוח</seg> ידם ובני <milestone type="line" n="15"/>עמון משמעתם</verse>
+<verse osisID="Isa.11.15">והחרים <milestone type="line" n="16"/>יהוה את לשון ים מצרים <milestone type="line" n="17"/>והניף ידו על הנהר בעים <milestone type="line" n="18"/>רוחו והכהו לשבעה נחלים <milestone type="line" n="19"/>והדריך בנעלים</verse>
+<verse osisID="Isa.11.16">והיתה <milestone type="line" n="20"/>מסלה לשאר עמו אשר <milestone type="line" n="21"/>ישאר מאשור כאשר היתה <milestone type="line" n="22"/>לישראל ביום עלתו מארץ <milestone type="line" n="23"/>מצרים</verse>
+</chapter>
+<chapter osisID="Isa.12">
+<verse osisID="Isa.12.1">ואמרת ביום ההוא <milestone type="line" n="24"/>אודך יהוה כי אנפת בי ישב <milestone type="line" n="25"/>אפך <seg type="x-duvidosa">ותנחמני</seg></verse>
+<verse osisID="Isa.12.2">הנה אל <milestone type="line" n="26"/>ישועתי אבטח ולא אפחד <milestone type="line" n="27"/>כי <seg type="x-duvidosa">עזי</seg> וזמרת יה יהוה <seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="28"/>לי לישועה</verse>
+<verse osisID="Isa.12.3">ושאבתם <seg type="x-duvidosa">מים</seg> <milestone type="column" n="218.1"/><milestone type="line" n="1"/>בששון ממעיני הישועה</verse>
+<verse osisID="Isa.12.4"><milestone type="line" n="2"/>ואמרתם ביום ההוא הודו <milestone type="line" n="3"/>ליהוה קראו בשמו הודיעו <milestone type="line" n="4"/><seg type="x-duvidosa">בעמים</seg> <seg type="x-duvidosa">עלילתיו</seg> הזכירו כי <milestone type="line" n="5"/>נשגב שמו</verse>
+<verse osisID="Isa.12.5">זמרו יהוה כי <milestone type="line" n="6"/><seg type="x-duvidosa">גאות</seg> עשה <seg type="x-ketiv"><seg type="x-duvidosa">מידעת</seg></seg><note type="variant" subType="x-incerta"><catchWord>מידעת</catchWord><rdg type="x-qere-sem-nota"/></note> זאת <milestone type="line" n="7"/>בכל הארץ</verse>
+<verse osisID="Isa.12.6">צהלי ורני <milestone type="line" n="8"/>יושבת ציון כי גדול בקרבך <milestone type="line" n="9"/>קדוש ישראל</verse>
+</chapter>
+<chapter osisID="Isa.13">
+<verse osisID="Isa.13.1"><milestone type="line" n="10"/>משא בבל אשר חזה <milestone type="line" n="11"/><seg type="x-duvidosa">ישעיהו</seg> בן אמוץ</verse>
+<verse osisID="Isa.13.2">על הר <milestone type="line" n="12"/>נשפה שאו נס הרימו קול <milestone type="line" n="13"/>להם הניפו יד ויבאו פתחי <milestone type="line" n="14"/>נדיבים</verse>
+<verse osisID="Isa.13.3">אני צויתי למקדשי <milestone type="line" n="15"/>גם קראתי גבורי לאפי <milestone type="line" n="16"/>עליזי גאותי</verse>
+<verse osisID="Isa.13.4">קול המון <milestone type="line" n="17"/>בהרים דמות עם רב קול <milestone type="line" n="18"/>שאון ממלכות גוים נאספים <milestone type="line" n="19"/>יהוה צבאות מפקד צבא <milestone type="line" n="20"/>מלחמה</verse>
+<verse osisID="Isa.13.5">באים מארץ <milestone type="line" n="21"/>מרחק מקצה השמים יהוה <milestone type="line" n="22"/>וכלי זעמו לחבל כל הארץ</verse>
+<verse osisID="Isa.13.6"><milestone type="line" n="23"/>הילילו כי קרוב יום <milestone type="line" n="24"/><seg type="x-duvidosa">יהוה</seg> כשד משדי יבוא</verse>
+<verse osisID="Isa.13.7"><milestone type="line" n="25"/>על כן כל ידים תרפינה וכל <milestone type="line" n="26"/>לבב אנוש <seg type="x-duvidosa">ימס</seg></verse>
+<verse osisID="Isa.13.8"><seg type="x-duvidosa">ונבהלו</seg> <milestone type="line" n="27"/>צירים וחבלים יאחזון <milestone type="line" n="28"/><seg type="x-duvidosa">כיולדה</seg> יחילון איש אל <milestone type="column" n="218.2"/><milestone type="line" n="1"/>רעהו יתמהו פני להבים <milestone type="line" n="2"/>פניהם</verse>
+<verse osisID="Isa.13.9">הנה יום יהוה בא <milestone type="line" n="3"/>אכזרי ועברה וחרון אף <milestone type="line" n="4"/>לשום <seg type="x-duvidosa">הארץ</seg> לשמה <milestone type="line" n="5"/>וחטאיה ישמיד ממנה</verse>
+<verse osisID="Isa.13.10"><milestone type="line" n="6"/>כי כוכבי השמים וכסיליהם <milestone type="line" n="7"/>לא יהלו אורם חשך <milestone type="line" n="8"/>השמש בצאתו וירח לא <milestone type="line" n="9"/>יגיה אורו</verse>
+<verse osisID="Isa.13.11">ופקדתי על <milestone type="line" n="10"/>תבל רעה ועל רשעים <milestone type="line" n="11"/>עונם והשבתי גאון זדים <milestone type="line" n="12"/>וגאות עריצים אשפיל</verse>
+<verse osisID="Isa.13.12"><milestone type="line" n="13"/>אוקיר אנוש מפז ואדם <milestone type="line" n="14"/>מכתם אופיר</verse>
+<verse osisID="Isa.13.13">על כן <seg type="x-duvidosa">שמים</seg> <milestone type="line" n="15"/>ארגיז ותרעש הארץ <milestone type="line" n="16"/>ממקומה בעברת יהוה <milestone type="line" n="17"/>צבאות וביום חרון אפו</verse>
+<verse osisID="Isa.13.14"><milestone type="line" n="18"/>והיה כצבי מדח וכצאן <milestone type="line" n="19"/>ואין מקבץ איש אל עמו <milestone type="line" n="20"/>יפנו ואיש אל ארצו <seg type="x-duvidosa">ינוסו</seg></verse>
+<verse osisID="Isa.13.15"><milestone type="line" n="21"/>כל הנמצא ידקר וכל <milestone type="line" n="22"/>הנספה יפול בחרב</verse>
+<verse osisID="Isa.13.16">ועלליהם <milestone type="line" n="23"/>ירטשו לעיניהם ישסו <milestone type="line" n="24"/>בתיהם ונשיהם <seg type="x-ketiv"><seg type="x-duvidosa">תשגלנה</seg></seg><note type="variant" subType="x-incerta"><catchWord>תשגלנה</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Isa.13.17"><milestone type="line" n="25"/>הנני מעיר עליהם את מדי <milestone type="line" n="26"/>אשר כסף לא יחשבו וזהב <milestone type="line" n="27"/>לא יחפצו בו</verse>
+<verse osisID="Isa.13.18">וקשתות <milestone type="line" n="28"/>נערים תרטשנה ופרי בטן <milestone type="column" n="218.3"/><milestone type="line" n="1"/>לא ירחמו על בנים לא תחוס <milestone type="line" n="2"/>עינם</verse>
+<verse osisID="Isa.13.19">והיתה בבל צבי ממלכות <milestone type="line" n="3"/>תפארת גאון כשדים <milestone type="line" n="4"/>כמהפכת אלהים את סדם <milestone type="line" n="5"/>ואת עמרה</verse>
+<verse osisID="Isa.13.20">לא תשב לנצח <milestone type="line" n="6"/>ולא תשכן עד דור ודור <milestone type="line" n="7"/>ולא יהל שם ערבי ורעים <milestone type="line" n="8"/>לא ירבצו שם</verse>
+<verse osisID="Isa.13.21">ורבצו שם <milestone type="line" n="9"/>ציים ומלאו בתיהם אחים <milestone type="line" n="10"/>ושכנו שם בנות יענה <milestone type="line" n="11"/>ושעירים ירקדו שם</verse>
+<verse osisID="Isa.13.22"><seg type="x-duvidosa">וענה</seg> <milestone type="line" n="12"/>איים <seg type="x-duvidosa">באלמנותיו</seg> ותנים <milestone type="line" n="13"/>בהיכלי ענג וקרוב לבוא <milestone type="line" n="14"/>עתה וימיה לא ימשכו</verse>
+</chapter>
+<chapter osisID="Isa.14">
+<verse osisID="Isa.14.1">כי <milestone type="line" n="15"/>ירחם יהוה את יעקב ובחר <milestone type="line" n="16"/>עוד בישראל והניחם על <milestone type="line" n="17"/>אדמתם ונלוה הגר עליהם <milestone type="line" n="18"/>ונספחו על בית יעקב</verse>
+<verse osisID="Isa.14.2">ולקחום <milestone type="line" n="19"/>עמים <seg type="x-duvidosa">והביאום</seg> אל מקומם <milestone type="line" n="20"/>והתנחלום בית ישראל על <milestone type="line" n="21"/>אדמת יהוה לעבדים <milestone type="line" n="22"/>ולשפחות והיו שבים <milestone type="line" n="23"/>לשביהם ורדו בנגשיהם</verse>
+<verse osisID="Isa.14.3"><milestone type="line" n="24"/>והיה ביום הניח <milestone type="line" n="25"/><seg type="x-duvidosa">יהוה</seg> לך מעצבך <seg type="x-duvidosa">ומרגזך</seg> <milestone type="line" n="26"/>ומן <seg type="x-duvidosa">העבדה</seg> הקשה אשר <milestone type="line" n="27"/>עבד בך</verse>
+<verse osisID="Isa.14.4">ונשאת המשל הזה <milestone type="line" n="28"/>על מלך בבל ואמרת איך <milestone type="column" n="219.1"/><milestone type="line" n="1"/>שבת נגש שבתה מדהבה</verse>
+<verse osisID="Isa.14.5"><milestone type="line" n="2"/>שבר יהוה מטה רשעים <milestone type="line" n="3"/>שבט משלים</verse>
+<verse osisID="Isa.14.6">מכה עמים <milestone type="line" n="4"/>בעברה מכת בלתי סרה רדה <milestone type="line" n="5"/>באף גוים מרדף בלי חשך</verse>
+<verse osisID="Isa.14.7"><milestone type="line" n="6"/>נחה שקטה כל הארץ פצחו <milestone type="line" n="7"/>רנה</verse>
+<verse osisID="Isa.14.8">גם ברושים שמחו לך <milestone type="line" n="8"/>ארזי לבנון מאז שכבת לא <milestone type="line" n="9"/>יעלה הכרת עלינו</verse>
+<verse osisID="Isa.14.9">שאול <milestone type="line" n="10"/>מתחת רגזה לך לקראת <milestone type="line" n="11"/>בואך עורר לך רפאים כל <milestone type="line" n="12"/>עתודי ארץ הקים מכסאותם <milestone type="line" n="13"/>כל מלכי גוים</verse>
+<verse osisID="Isa.14.10">כלם יענו <milestone type="line" n="14"/>ויאמרו אליך גם אתה חלית <milestone type="line" n="15"/>כמונו אלינו נמשלת</verse>
+<verse osisID="Isa.14.11">הורד <milestone type="line" n="16"/>שאול גאונך המית נבליך <milestone type="line" n="17"/>תחתיך יצע רמה ומכסיך <milestone type="line" n="18"/>תולעה</verse>
+<verse osisID="Isa.14.12">איך נפלת משמים <milestone type="line" n="19"/>הילל בן שחר נגדעת לארץ <milestone type="line" n="20"/>חולש על גוים</verse>
+<verse osisID="Isa.14.13">ואתה <milestone type="line" n="21"/>אמרת בלבבך השמים <milestone type="line" n="22"/>אעלה ממעל לכוכבי אל <milestone type="line" n="23"/>ארים כסאי ואשב בהר <milestone type="line" n="24"/>מועד בירכתי צפון</verse>
+<verse osisID="Isa.14.14">אעלה <milestone type="line" n="25"/>על <seg type="x-duvidosa">במתי</seg> עב אדמה <seg type="x-duvidosa">לעליון</seg></verse>
+<verse osisID="Isa.14.15"><milestone type="line" n="26"/>אך אל שאול תורד אל <milestone type="line" n="27"/>ירכתי בור</verse>
+<verse osisID="Isa.14.16">ראיך אליך <milestone type="line" n="28"/>ישגיחו אליך יתבוננו הזה <milestone type="column" n="219.2"/><milestone type="line" n="1"/>האיש מרגיז הארץ מרעיש <milestone type="line" n="2"/>ממלכות</verse>
+<verse osisID="Isa.14.17">שם תבל כמדבר <milestone type="line" n="3"/>ועריו הרס אסיריו לא פתח <milestone type="line" n="4"/>ביתה</verse>
+<verse osisID="Isa.14.18">כל מלכי גוים כלם <milestone type="line" n="5"/>שכבו בכבוד איש בביתו</verse>
+<verse osisID="Isa.14.19"><milestone type="line" n="6"/>ואתה השלכת מקברך כנצר <milestone type="line" n="7"/>נתעב <seg type="x-duvidosa">לבוש</seg> הרגים מטעני <milestone type="line" n="8"/>חרב יורדי אל אבני בור <milestone type="line" n="9"/>כפגר מובס</verse>
+<verse osisID="Isa.14.20">לא תחד אתם <milestone type="line" n="10"/>בקבורה כי ארצך שחת <milestone type="line" n="11"/>עמך הרגת לא יקרא לעולם <milestone type="line" n="12"/>זרע מרעים</verse>
+<verse osisID="Isa.14.21">הכינו לבניו <milestone type="line" n="13"/>מטבח בעון אבותם בל <milestone type="line" n="14"/>יקמו וירשו ארץ ומלאו <milestone type="line" n="15"/><seg type="x-duvidosa">פני</seg> תבל ערים</verse>
+<verse osisID="Isa.14.22">וקמתי עליהם <milestone type="line" n="16"/>נאם יהוה צבאות והכרתי <milestone type="line" n="17"/>לבבל שם ושאר ונין ונכד <milestone type="line" n="18"/>נאם יהוה</verse>
+<verse osisID="Isa.14.23">ושמתיה למורש <milestone type="line" n="19"/>קפד ואגמי מים וטאטאתיה <milestone type="line" n="20"/>במטאטא השמד נאם <milestone type="line" n="21"/>יהוה צבאות</verse>
+<verse osisID="Isa.14.24"><milestone type="line" n="22"/>נשבע יהוה צבאות <milestone type="line" n="23"/>לאמר אם לא כאשר דמיתי <milestone type="line" n="24"/>כן היתה וכאשר יעצתי <milestone type="line" n="25"/>היא תקום</verse>
+<verse osisID="Isa.14.25">לשבר אשור <milestone type="line" n="26"/>בארצי ועל הרי אבוסנו <milestone type="line" n="27"/>וסר מעליהם עלו <seg type="x-duvidosa">וסבלו</seg> מעל <milestone type="line" n="28"/>שכמו יסור</verse>
+<verse osisID="Isa.14.26">זאת העצה <milestone type="column" n="219.3"/><milestone type="line" n="1"/>היעוצה על כל הארץ וזאת <milestone type="line" n="2"/>היד הנטויה על כל <seg type="x-duvidosa">הגוים</seg></verse>
+<verse osisID="Isa.14.27"><milestone type="line" n="3"/>כי יהוה צבאות יעץ ומי <milestone type="line" n="4"/>יפר וידו הנטויה ומי ישיבנה</verse>
+<verse osisID="Isa.14.28"><milestone type="line" n="5"/>בשנת מות המלך אחז היה <milestone type="line" n="6"/>המשא הזה</verse>
+<verse osisID="Isa.14.29">אל תשמחי <milestone type="line" n="7"/>פלשת כלך כי נשבר שבט <milestone type="line" n="8"/>מכך כי משרש נחש יצא <milestone type="line" n="9"/>צפע ופריו שרף מעופף</verse>
+<verse osisID="Isa.14.30"><milestone type="line" n="10"/>ורעו בכורי דלים ואביונים <milestone type="line" n="11"/>לבטח ירבצו והמתי <seg type="x-duvidosa">ברעב</seg> <milestone type="line" n="12"/>שרשך ושאריתך יהרג</verse>
+<verse osisID="Isa.14.31"><milestone type="line" n="13"/>הילילי שער זעקי עיר <milestone type="line" n="14"/>נמוג פלשת כלך כי מצפון <milestone type="line" n="15"/>עשן בא ואין בודד במועדיו</verse>
+<verse osisID="Isa.14.32"><milestone type="line" n="16"/>ומה יענה מלאכי גוי כי <milestone type="line" n="17"/>יהוה יסד ציון ובה יחסו <milestone type="line" n="18"/><seg type="x-duvidosa">עניי</seg> עמו</verse>
+</chapter>
+<chapter osisID="Isa.15">
+<verse osisID="Isa.15.1"><milestone type="line" n="19"/>משא מואב כי <seg type="x-duvidosa">בליל</seg> שדד <milestone type="line" n="20"/>ער מואב נדמה כי בליל <milestone type="line" n="21"/>שדד קיר מואב נדמה</verse>
+<verse osisID="Isa.15.2"><milestone type="line" n="22"/>עלה הבית ודיבן הבמות <milestone type="line" n="23"/>לבכי על נבו ועל מידבא <milestone type="line" n="24"/>מואב <seg type="x-duvidosa">ייליל</seg> בכל ראשיו <milestone type="line" n="25"/>קרחה כל זקן גרועה</verse>
+<verse osisID="Isa.15.3"><milestone type="line" n="26"/>בחוצתיו חגרו שק על <milestone type="line" n="27"/>גגותיה וברחבתיה כלה ייליל <milestone type="column" n="220.1"/><milestone type="line" n="1"/>ירד בבכי</verse>
+<verse osisID="Isa.15.4">ותזעק חשבון <milestone type="line" n="2"/>ואלעלה עד יהץ נשמע <milestone type="line" n="3"/>קולם על כן חלצי מואב <milestone type="line" n="4"/>יריעו נפשו ירעה לו</verse>
+<verse osisID="Isa.15.5">לבי <milestone type="line" n="5"/>למואב יזעק בריחה עד <milestone type="line" n="6"/>צער עגלת שלשיה כי <milestone type="line" n="7"/>מעלה הלוחית בבכי יעלה <milestone type="line" n="8"/>בו כי דרך חורנים זעקת <milestone type="line" n="9"/>שבר יעערו</verse>
+<verse osisID="Isa.15.6">כי מי נמרים <milestone type="line" n="10"/>משמות <seg type="x-duvidosa">יהיו</seg> כי יבש חציר <milestone type="line" n="11"/>כלה דשא ירק לא היה</verse>
+<verse osisID="Isa.15.7"><milestone type="line" n="12"/>על כן יתרה עשה ופקדתם <milestone type="line" n="13"/>על נחל הערבים ישאום</verse>
+<verse osisID="Isa.15.8"><milestone type="line" n="14"/><seg type="x-duvidosa">כי</seg> הקיפה הזעקה את <milestone type="line" n="15"/>גבול מואב עד אגלים יללתה <milestone type="line" n="16"/>ובאר אילים יללתה</verse>
+<verse osisID="Isa.15.9">כי מי <milestone type="line" n="17"/>דימון מלאו דם כי אשית <milestone type="line" n="18"/>על דימון נוספות לפליטת <milestone type="line" n="19"/>מואב אריה ולשארית <milestone type="line" n="20"/>אדמה</verse>
+</chapter>
+<chapter osisID="Isa.16">
+<verse osisID="Isa.16.1">שלחו כר משל ארץ <milestone type="line" n="21"/>מסלע מדברה אל הר בת <milestone type="line" n="22"/>ציון</verse>
+<verse osisID="Isa.16.2">והיה כעוף נודד קן <milestone type="line" n="23"/>משלח תהיינה בנות מואב <milestone type="line" n="24"/>מעברת לארנון</verse>
+<verse osisID="Isa.16.3"><seg type="x-ketiv">הביאו</seg><note type="variant" subType="x-incerta"><catchWord>הביאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="25"/>עצה עשו פלילה שיתי <milestone type="line" n="26"/><seg type="x-duvidosa">כליל</seg> צלך בתוך צהרים <milestone type="line" n="27"/>סתרי נדחים נדד אל <seg type="x-duvidosa">תגלי</seg></verse>
+<verse osisID="Isa.16.4"><seg type="x-duvidosa">י<milestone type="line" n="28"/>גורו</seg> בך נדחי מואב הוי <milestone type="column" n="220.2"/><milestone type="line" n="1"/>סתר למו מפני שודד כי <milestone type="line" n="2"/>אפס המץ כלה שד תמו <milestone type="line" n="3"/>רמס מן הארץ</verse>
+<verse osisID="Isa.16.5"><milestone type="line" n="4"/>והוכן בחסד כסא <milestone type="line" n="5"/>וישב עליו באמת באהל <milestone type="line" n="6"/>דוד שפט ודרש משפט <milestone type="line" n="7"/>ומהר צדק</verse>
+<verse osisID="Isa.16.6">שמענו גאון <milestone type="line" n="8"/>מואב גא מאד גאותו <milestone type="line" n="9"/>וגאונו ועברתו לא כן בדיו</verse>
+<verse osisID="Isa.16.7"><milestone type="line" n="10"/>לכן ייליל מואב למואב <milestone type="line" n="11"/>כלה ייליל לאשישי קיר <milestone type="line" n="12"/>חרשת תהגו אך נכאים</verse>
+<verse osisID="Isa.16.8"><milestone type="line" n="13"/>כי שדמות חשבון אמלל <milestone type="line" n="14"/>גפן שבמה בעלי גוים הלמו <milestone type="line" n="15"/>שרוקיה עד יעזר נגעו <milestone type="line" n="16"/>תעו מדבר שלחותיה נטשו <milestone type="line" n="17"/>עברו ים</verse>
+<verse osisID="Isa.16.9">על כן אבכה בבכי <milestone type="line" n="18"/>יעזר גפן שבמה אריוך <milestone type="line" n="19"/>דמעתי חשבון ואלעלה כי <milestone type="line" n="20"/>על <seg type="x-duvidosa">קיצך</seg> ועל קצירך הידד <milestone type="line" n="21"/>נפל</verse>
+<verse osisID="Isa.16.10">ונאסף שמחה וגיל מן <milestone type="line" n="22"/>הכרמל ובכרמים לא ירנן <milestone type="line" n="23"/>לא ירעע יין ביקבים לא <milestone type="line" n="24"/>ידרך הדרך הידד השבתי</verse>
+<verse osisID="Isa.16.11"><milestone type="line" n="25"/>על כן מעי למואב ככנור <milestone type="line" n="26"/><seg type="x-duvidosa">יהמו</seg> וקרבי לקיר חרש</verse>
+<verse osisID="Isa.16.12"><milestone type="line" n="27"/>והיה כי נראה כי נלאה <milestone type="line" n="28"/>מואב על הבמה ובא אל <milestone type="column" n="220.3"/><milestone type="line" n="1"/>מקדשו להתפלל ולא יוכל</verse>
+<verse osisID="Isa.16.13"><milestone type="line" n="2"/>זה הדבר אשר דבר <milestone type="line" n="3"/>יהוה אל מואב מאז</verse>
+<verse osisID="Isa.16.14">ועתה <milestone type="line" n="4"/>דבר יהוה לאמר בשלש <milestone type="line" n="5"/>שנים כשני שכיר ונקלה <milestone type="line" n="6"/>כבוד מואב בכל ההמון <milestone type="line" n="7"/>הרב ושאר מעט מזער <milestone type="line" n="8"/>לוא כביר</verse>
+</chapter>
+<chapter osisID="Isa.17">
+<verse osisID="Isa.17.1"><milestone type="line" n="9"/>משא דמשק הנה דמשק <milestone type="line" n="10"/>מוסר מעיר והיתה מעי <milestone type="line" n="11"/>מפלה</verse>
+<verse osisID="Isa.17.2">עזבות ערי ערער <milestone type="line" n="12"/>לעדרים תהיינה ורבצו <milestone type="line" n="13"/>ואין מחריד</verse>
+<verse osisID="Isa.17.3">ונשבת מבצר <milestone type="line" n="14"/>מאפרים וממלכה מדמשק <milestone type="line" n="15"/>ושאר ארם ככבוד בני <milestone type="line" n="16"/>ישראל <seg type="x-duvidosa">יהיו</seg> נאם יהוה <milestone type="line" n="17"/>צבאות</verse>
+<verse osisID="Isa.17.4"><milestone type="line" n="18"/>והיה ביום ההוא ידל כבוד <milestone type="line" n="19"/>יעקב ומשמן בשרו ירזה</verse>
+<verse osisID="Isa.17.5"><milestone type="line" n="20"/>והיה כאסף קציר קמה <milestone type="line" n="21"/>וזרעו <seg type="x-duvidosa">שבלים</seg> יקצור והיה <milestone type="line" n="22"/>כמלקט <seg type="x-duvidosa">שבלים</seg> בעמק <milestone type="line" n="23"/>רפאים</verse>
+<verse osisID="Isa.17.6">ונשאר בו עוללת <milestone type="line" n="24"/>כנקף זית שנים שלשה <milestone type="line" n="25"/>גרגרים בראש אמיר <milestone type="line" n="26"/>ארבעה חמשה בסעפיה <milestone type="line" n="27"/>פריה נאם יהוה אלהי ישראל</verse>
+<verse osisID="Isa.17.7"><milestone type="line" n="28"/>ביום ההוא <seg type="x-duvidosa">ישעה</seg> האדם <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p219-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.14">
+<verse osisID="Isa.14.26"><milestone type="line" n="1"/>הַיְּעוּצָ֖ה עַל־כָּל־הָאָ֑רֶץ וְזֹ֛את <milestone type="line" n="2"/>הַיָּ֥ד הַנְּטוּיָ֖ה עַל־כָּל־<seg type="x-duvidosa">הַגּוִ֥ים</seg></verse>
+<verse osisID="Isa.14.27"><milestone type="line" n="3"/>כִּֽי־יְהוָ֧ה צְבָא֛וֹת יָעָ֖ץ וּמִ֣י <milestone type="line" n="4"/>יָפֵ֑ר וְיָד֥וֹ הַנְּטוּיָ֖ה וּמִ֥י יְשִׁיבֶֽנָּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

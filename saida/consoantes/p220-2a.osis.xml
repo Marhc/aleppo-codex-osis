@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p220-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.16">
+<verse osisID="Isa.16.4"><milestone type="line" n="1"/>סתר למו מפני שודד כי <milestone type="line" n="2"/>אפס המץ כלה שד תמו <milestone type="line" n="3"/>רמס מן הארץ</verse>
+<verse osisID="Isa.16.5"><milestone type="line" n="4"/>והוכן בחסד כסא <milestone type="line" n="5"/>וישב עליו באמת באהל <milestone type="line" n="6"/>דוד שפט ודרש משפט <milestone type="line" n="7"/>ומהר צדק</verse>
+<verse osisID="Isa.16.6">שמענו גאון <milestone type="line" n="8"/>מואב גא מאד גאותו <milestone type="line" n="9"/>וגאונו ועברתו לא כן בדיו</verse>
+<verse osisID="Isa.16.7"><milestone type="line" n="10"/>לכן ייליל מואב למואב <milestone type="line" n="11"/>כלה ייליל לאשישי קיר <milestone type="line" n="12"/>חרשת תהגו אך נכאים</verse>
+<verse osisID="Isa.16.8"><milestone type="line" n="13"/>כי שדמות חשבון אמלל <milestone type="line" n="14"/>גפן שבמה בעלי גוים הלמו <milestone type="line" n="15"/>שרוקיה עד יעזר נגעו <milestone type="line" n="16"/>תעו מדבר שלחותיה נטשו <milestone type="line" n="17"/>עברו ים</verse>
+<verse osisID="Isa.16.9">על כן אבכה בבכי <milestone type="line" n="18"/>יעזר גפן שבמה אריוך <milestone type="line" n="19"/>דמעתי חשבון ואלעלה כי <milestone type="line" n="20"/>על <seg type="x-duvidosa">קיצך</seg> ועל קצירך הידד <milestone type="line" n="21"/>נפל</verse>
+<verse osisID="Isa.16.10">ונאסף שמחה וגיל מן <milestone type="line" n="22"/>הכרמל ובכרמים לא ירנן <milestone type="line" n="23"/>לא ירעע יין ביקבים לא <milestone type="line" n="24"/>ידרך הדרך הידד השבתי</verse>
+<verse osisID="Isa.16.11"><milestone type="line" n="25"/>על כן מעי למואב ככנור <milestone type="line" n="26"/><seg type="x-duvidosa">יהמו</seg> וקרבי לקיר חרש</verse>
+<verse osisID="Isa.16.12"><milestone type="line" n="27"/>והיה כי נראה כי נלאה <milestone type="line" n="28"/>מואב על הבמה ובא אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

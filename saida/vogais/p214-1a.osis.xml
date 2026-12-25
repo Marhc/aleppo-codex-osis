@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p214-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.7">
+<verse osisID="Isa.7.12"><milestone type="line" n="1"/>אֶת יְהוָה</verse>
+<verse osisID="Isa.7.13">וַיֹּאמֶר שִׁמְעוּ נָא <milestone type="line" n="2"/>בֵּית דָּוִד הַמְעַט מִכֶּם הַלְאוֹת <milestone type="line" n="3"/>אֲנָשִׁים כִּי תַלְאוּ גַּם אֶת אֱלֹהָי</verse>
+<verse osisID="Isa.7.14"><milestone type="line" n="4"/>לָכֵן יִתֵּן <seg type="x-duvidosa">אֲדֹנָי</seg> הוּא לָכֶם אוֹת <milestone type="line" n="5"/>הִנֵּה הָעַלְמָה הָרָה וְיֹלֶדֶת <milestone type="line" n="6"/>בֵּן וְקָרָאת שְׁמוֹ עִמָּנוּ אֵל</verse>
+<verse osisID="Isa.7.15"><milestone type="line" n="7"/>חֶמְאָה וּדְבַשׁ יֹאכֵל לְדַעְתּוֹ <milestone type="line" n="8"/>מָאוֹס בָּרָע וּבָחוֹר בַּטּוֹב</verse>
+<verse osisID="Isa.7.16"><milestone type="line" n="9"/>כִּי בְּטֶרֶם יֵדַע הַנַּעַר מָאֹס <milestone type="line" n="10"/>בָּרָע וּבָחֹר בַּטּוֹב תֵּעָזֵב <milestone type="line" n="11"/>הָאֲדָמָה אֲשֶׁר אַתָּה קָץ מִפְּנֵי <milestone type="line" n="12"/>שְׁנֵי מְלָכֶיהָ</verse>
+<verse osisID="Isa.7.17">יָבִיא יְהוָה עָלֶיךָ <milestone type="line" n="13"/>וְעַל עַמְּךָ וְעַל בֵּית אָבִיךָ <milestone type="line" n="14"/>יָמִים אֲשֶׁר לֹא בָאוּ לְמִיּוֹם <milestone type="line" n="15"/>סוּר אֶפְרַיִם מֵעַל יְהוּדָה אֵת <milestone type="line" n="16"/>מֶלֶךְ אַשּׁוּר</verse>
+<verse osisID="Isa.7.18"><milestone type="line" n="17"/>וְהָיָה בַּיּוֹם הַהוּא יִשְׁרֹק <milestone type="line" n="18"/>יְהוָה לַזְּבוּב אֲשֶׁר בִּקְצֵה <milestone type="line" n="19"/>יְאֹרֵי מִצְרָיִם וְלַדְּבוֹרָה אֲשֶׁר <milestone type="line" n="20"/>בְּאֶרֶץ אַשּׁוּר</verse>
+<verse osisID="Isa.7.19">וּבָאוּ וְנָחוּ <milestone type="line" n="21"/>כֻלָּם בְּנַחֲלֵי הַבַּתּוֹת וּבִנְקִיקֵי <milestone type="line" n="22"/>הַסְּלָעִים וּבְכֹל הַנַּעֲצוּצִים <milestone type="line" n="23"/>וּבְכֹל הַנַּהֲלֹלִים</verse>
+<verse osisID="Isa.7.20">בַּיּוֹם הַהוּא <milestone type="line" n="24"/>יְגַלַּח <seg type="x-duvidosa">אֲדֹנָי</seg> בְּתַעַר הַשְּׂכִירָה <milestone type="line" n="25"/>בְּעֶבְרֵי נָהָר בְּמֶלֶךְ אַשּׁוּר <milestone type="line" n="26"/>אֶת הָרֹאשׁ וְשַׂעַר הָרַגְלָיִם <milestone type="line" n="27"/>וְגַם אֶת הַזָּקָן תִּסְפֶּה</verse>
+<verse osisID="Isa.7.21"><milestone type="line" n="28"/>וְהָיָה בַּיּוֹם הַהוּא יְחַיֶּה אִישׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

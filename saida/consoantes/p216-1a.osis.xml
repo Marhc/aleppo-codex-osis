@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p216-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.9">
+<verse osisID="Isa.9.17"><milestone type="line" n="1"/>היער ויתאבכו גאות עשן</verse>
+<verse osisID="Isa.9.18"><milestone type="line" n="2"/>בעברת יהוה צבאות נעתם <milestone type="line" n="3"/>ארץ ויהי העם כמאכלת <milestone type="line" n="4"/>אש איש אל אחיו לא יחמלו</verse>
+<verse osisID="Isa.9.19"><milestone type="line" n="5"/>ויגזר על ימין ורעב ויאכל <milestone type="line" n="6"/>על שמאול ולא שבעו <milestone type="line" n="7"/>איש בשר זרעו יאכלו</verse>
+<verse osisID="Isa.9.20"><milestone type="line" n="8"/>מנשה את אפרים ואפרים <milestone type="line" n="9"/>את מנשה יחדו המה על <milestone type="line" n="10"/>יהודה בכל זאת לא שב <milestone type="line" n="11"/>אפו ועוד ידו נטויה</verse>
+</chapter>
+<chapter osisID="Isa.10">
+<verse osisID="Isa.10.1"><milestone type="line" n="12"/>הוי החקקים חקקי <milestone type="line" n="13"/>און <seg type="x-duvidosa">ומכתבים</seg> עמל כתבו</verse>
+<verse osisID="Isa.10.2"><milestone type="line" n="14"/>להטות מדין דלים ולגזל <milestone type="line" n="15"/>משפט עניי עמי <seg type="x-duvidosa">להיות</seg> <milestone type="line" n="16"/>אלמנות שללם ואת יתומים <milestone type="line" n="17"/><seg type="x-duvidosa">יבזו</seg></verse>
+<verse osisID="Isa.10.3">ומה תעשו ליום פקדה <milestone type="line" n="18"/>ולשואה ממרחק תבוא <milestone type="line" n="19"/>על מי תנוסו לעזרה ואנה <milestone type="line" n="20"/>תעזבו כבודכם</verse>
+<verse osisID="Isa.10.4">בלתי כרע <milestone type="line" n="21"/>תחת אסיר ותחת הרוגים <milestone type="line" n="22"/>יפלו בכל זאת לא שב אפו <milestone type="line" n="23"/>ועוד ידו נטויה</verse>
+<verse osisID="Isa.10.5"><milestone type="line" n="24"/>הוי אשור שבט אפי ומטה <milestone type="line" n="25"/>הוא בידם זעמי</verse>
+<verse osisID="Isa.10.6">בגוי חנף <milestone type="line" n="26"/>אשלחנו ועל עם עברתי <milestone type="line" n="27"/>אצונו לשלל שלל ולבז <milestone type="line" n="28"/><seg type="x-duvidosa">בז</seg> <seg type="x-ketiv">ולשימו</seg><note type="variant" subType="x-incerta"><catchWord>ולשימו</catchWord><rdg type="x-qere-sem-nota"/></note> מרמס כחמר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+765f079d0d,leitura,acentos,1,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+806cf55eb3,leitura,consoantes,1,תָח֥וּ[ם],ם,ס,ס,,certeza
+bfb08e25e0,leitura,acentos,2,וְ[הָ]יְתָ֤ה,הָ,הָ֥,הָ,,certeza
+850a0b3619,conferir,,4,כְּמַ[הְ]פֵּכַ֣ת,הְ,הְ,הְ,,certeza
+0eb0ec0258,conferir,,4,[אֱ]לֹהִ֔ים,אֱ,אֱ,אֱ,,certeza
+6747aed792,conferir,,5,[עֲ]מֹרָ֥ה,עֲ,עֲ,עֲ,,certeza
+4efd59b352,leitura,acentos,5,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+dd9916e3e0,leitura,acentos,7,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+f31e0139c6,conferir,,7,[עֲ]רָבִ֔י,עֲ,עֲ,עֲ,,certeza
+81132eaef3,leitura,acentos,8,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+c64e26a5ee,leitura,consoantes,9,צִ[יִּ֔]ים,יִּ֔,וִּ֔,יִּ֔,,certeza
+e14a9b02c1,variante?,acentos,10,[יַ]עֲנָ֔ה,יַ,יַ,יַֽ,,certeza
+9293dba0cb,conferir,,10,יַ[עֲ]נָ֔ה,עֲ,עֲ,עֲ,,certeza
+f35713dfe6,leitura,acentos,11,וְעָ[נָ֧]ה,נָ֧,נָ֑,נָ֤,,certeza
+ab4893431e,variante?,vogais,12,בְּאַלְ[מְ]נוֹתָ֔יו,מְ,מְ,מ,,certeza
+c34d17def1,conferir,,15,יַ[עֲ]קֹ֗ב,עֲ,עֲ,עֲ,,certeza
+83aea3b0d7,conferir,,17,[עֲ]לֵיהֶ֔ם,עֲ,עֲ,עֲ,,certeza
+6628871570,conferir,,18,יַ[עֲ]קֹ֥ב,עֲ,עֲ,עֲ,,certeza
+e0489eccb5,leitura,acentos,19,עַמִּי[ם֘],ם֘,ם֨,ם֮,,certeza
+812eb711d0,variante?,vogais,19,[וְ]הֶ֥בִיא֣וּם,וְ,וְ,וֶ,,certeza
+1527fec255,leitura,vogais acentos,19,וְ[הֶ֥]בִיא֣וּם,הֶ֥,הֶ,הֱ,,certeza
+825260265e,conferir,,20,וְהִ֥תְנַ[חֲ]ל֣וּם,חֲ,חֲ,חֲ,,certeza
+a8739911f3,variante?,acentos,20,[בֵּ]ית־,בֵּ,בֵּ,בֵּֽ,,certeza
+9782a3d14f,conferir,,21,לַ[עֲ]בָדִ֖ים,עֲ,עֲ,עֲ,,certeza
+4999e232bf,leitura,acentos,23,לְ[שֹׁ]בֵיהֶ֔ם,שֹׁ,שֹׁ֥,שֹֽׁ,,certeza
+d208480b5d,leitura,acentos,23,בְּנֹגְשֵׂי[הֶ֥]ם,הֶ֥,הֶ֖,הֶֽ,,certeza
+10bd2d37d5,leitura,acentos,24,[בְּ֨]י֨וֹם,בְּ֨,בְּ,בְּ,,certeza
+e61a0c049a,variante?,vogais,25,יְה[וָּ]ה֨,וָּ,וָּ,וָ,,certeza
+dc935fdffe,leitura,vogais,25,[לְ]ךָ֔,לְ,לָּ,לְ,,certeza
+b13b146ad1,leitura,vogais acentos,25,וּ[מִ֥]רָגְזֶ֑ךָ,מִ֥,מִ,מֵ,,certeza
+2e8ad8b17e,leitura,vogais,26,וּ[מִ]ן־,מִ,מִֹ,מִ,,certeza
+8780d3756d,leitura,consoantes,26,הָ[עֲעַ]בדָ֥ה,עֲעַ,עְַ֡,עֲ,,certeza
+5ac480c659,leitura,vogais,26,הָעֲעַ[ב]דָ֥ה,ב,בְ,בֹ,,certeza
+d3933a87c9,leitura,acentos,26,הָעֲעַב[דָ֥]ה,דָ֥,דָ֖,דָ֥,,certeza
+8db801b9ef,conferir,,26,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza

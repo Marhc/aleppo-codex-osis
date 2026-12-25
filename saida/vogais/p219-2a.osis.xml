@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p219-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.14">
+<verse osisID="Isa.14.16"><milestone type="line" n="1"/>הָאִישׁ מַרְגִּיז הָאָרֶץ מַרְעִישׁ <milestone type="line" n="2"/>מַמְלָכוֹת</verse>
+<verse osisID="Isa.14.17">שָׂם תֵּבֵל כַּמִּדְבָּר <milestone type="line" n="3"/>וְעָרָיו הָרָס אֲסִירָיו לֹא פָתַח <milestone type="line" n="4"/>בָּיְתָה</verse>
+<verse osisID="Isa.14.18">כָּל מַלְכֵי גוֹיִם כֻּלָּם <milestone type="line" n="5"/>שָׁכְבוּ בְכָבוֹד אִישׁ בְּבֵיתוֹ</verse>
+<verse osisID="Isa.14.19"><milestone type="line" n="6"/>וְאַתָּה הָשְׁלַכְתָּ מִקִּבְרְךָ כְּנֵצֶר <milestone type="line" n="7"/>נִתְעָב <seg type="x-duvidosa">לְבֻוּשׁ</seg> הֲרֻגִים מְטֹעֲנֵי <milestone type="line" n="8"/>חָרֶב יוֹרְדֵי אֶל אַבְנֵי בוֹר <milestone type="line" n="9"/>כְּפֶגֶר מוּבָס</verse>
+<verse osisID="Isa.14.20">לֹא תֵחַד אִתָּם <milestone type="line" n="10"/>בִּקְבוּרָה כִּי אַרְצְךָ שִׁחַתָּ <milestone type="line" n="11"/>עַמְּךָ הָרָגְתָּ לֹא יִקָּרֵא לְעוֹלָם <milestone type="line" n="12"/>זֶרַע מְרֵעִים</verse>
+<verse osisID="Isa.14.21">הָכִינוּ לְבָנָיו <milestone type="line" n="13"/>מַטְבֵּחַ בַּעֲוֺן אֲבוֹתָם בַּל <milestone type="line" n="14"/>יָקֻמוּ וְיָרְשׁוּ אָרֶץ וּמָלְאוּ <milestone type="line" n="15"/><seg type="x-duvidosa">פְנֵי</seg> תֵבֵל עָרִים</verse>
+<verse osisID="Isa.14.22">וְקַמְתִּי עֲלֵיהֶם <milestone type="line" n="16"/>נְאֻם יְהוָה צְבָאוֹת וְהִכְרַתִּי <milestone type="line" n="17"/>לְבָבֶל שֵׁם וּשְׁאָר וְנִין וָנֶכֶד <milestone type="line" n="18"/>נְאֻם יְהוָה</verse>
+<verse osisID="Isa.14.23">וְשַׂמְתִּיהָ לְמוֹרַשׁ <milestone type="line" n="19"/>קִפֹּד וְאַגְמֵי מָיִם וְטֵאטֵאתִיהָ <milestone type="line" n="20"/>בְּמַטְאֲטֵא הַשְׁמֵד נְאֻם <milestone type="line" n="21"/>יְהוָה צְבָאוֹת</verse>
+<verse osisID="Isa.14.24"><milestone type="line" n="22"/>נִשְׁבַּע יְהוָה צְבָאוֹת <milestone type="line" n="23"/>לֵאמֹר אִם לֹא כַּאֲשֶׁר דִּמִּיתִי <milestone type="line" n="24"/>כֵּן הָיָתָה וְכַאֲשֶׁר יָעַצְתִּי <milestone type="line" n="25"/>הִיא תָקוּם</verse>
+<verse osisID="Isa.14.25">לִשְׁבֹּר אַשּׁוּר <milestone type="line" n="26"/>בְּאַרְצִי וְעַל הָרַי אֲבוּסֶנּוּ <milestone type="line" n="27"/>וְסָר מֵעֲלֵיהֶם עֻלּוֹ <seg type="x-duvidosa">וְסֻבֳּלוֹ</seg> מֵעַל <milestone type="line" n="28"/>שִׁכְמוֹ יָסוּר</verse>
+<verse osisID="Isa.14.26">זֹאת הָעֵצָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

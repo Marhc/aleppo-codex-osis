@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p204-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.22">
+<verse osisID="2Kgs.22.4"><milestone type="line" n="1"/>יְהוָ֑ה אֲשֶׁ֥ר אָסְפ֛וּ שֹׁמְרֵ֥י הַסַּ֖ף <milestone type="line" n="2"/>מֵאֵ֥ת הָעָֽם</verse>
+<verse osisID="2Kgs.22.5"><seg type="x-ketiv">וְיִתְּנֻ֗ה</seg><note type="variant" subType="x-incerta"><catchWord>ויתנה</catchWord><rdg type="x-qere-sem-nota"/></note> עַל־יַד֙ עֹשֵׂ֣י <milestone type="line" n="3"/>הַמְּלָאכָ֔ה הַמֻּפְקָדִ֖ים <seg type="x-ketiv"><seg type="x-duvidosa">בבֵּ֣ית</seg></seg><note type="variant" subType="x-incerta"><catchWord>בבית</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/>יְהוָ֑ה וְיִתְּנ֣וּ אֹת֗וֹ לְעֹשֵׂ֤י הַמְּלָאכָה֙ <milestone type="line" n="5"/>אֲשֶׁר֙ בְּבֵ֣ית יְהוָ֔ה לְחַזֵּ֖ק <milestone type="line" n="6"/>בֶּ֥דֶק הַבָּֽיִת</verse>
+<verse osisID="2Kgs.22.6">לֶחָ֣רָשִׁ֔ים וְלַבֹּנִ֖ים <milestone type="line" n="7"/>וְלַגֹּֽדְרִ֑ים וְלִקְנ֤וֹת עֵצִים֙ וְאַבְנֵ֣י <milestone type="line" n="8"/>מַחְצֵ֔ב לְחַזֵּ֖ק אֶת־הַבָּֽיִת</verse>
+<verse osisID="2Kgs.22.7">אַ֚ךְ לֹא־<milestone type="line" n="9"/>יֵחָשֵׁ֣ב אִתָּ֔ם הַכֶּ֖סֶף הַנִּתָּ֣ן עַל־<milestone type="line" n="10"/>יָדָ֑ם כִּ֥י בֶאֱמוּנָ֖ה הֵ֥ם עֹשִֽׂים</verse>
+<verse osisID="2Kgs.22.8"><milestone type="line" n="11"/>וַ֠יֹּאמֶר חִלְקִיָּ֜הוּ הַכֹּהֵ֤ן הַגָּדוֹל֙ <milestone type="line" n="12"/>עַל־שָׁפָ֣ן הַסֹּפֵ֔ר סֵ֧פֶר הַתּוֹרָ֛ה <milestone type="line" n="13"/>מָצָ֖אתִי בְּבֵ֣ית יְהוָ֑ה וַיִּתֵּ֨ן <milestone type="line" n="14"/>חִלְקִיָּ֧ה אֶת־הַסֵּ֛פֶר אֶל־שָׁפָ֖ן <milestone type="line" n="15"/>וַיִּקְרָאֵֽהוּ</verse>
+<verse osisID="2Kgs.22.9">וַיָּבֹ֞א שָׁפָ֤ן הַסֹּפֵר֙ אֶל־<milestone type="line" n="16"/>הַמֶּ֔לֶךְ וַיָּ֥שֶׁב אֶת־הַמֶּ֖לֶךְ דָּבָ֑ר <milestone type="line" n="17"/>וַיֹּ֗אמֶר הִתִּ֤יכוּ עֲבָדֶ֨יךָ֙ אֶת־<milestone type="line" n="18"/>הַכֶּ֨סֶף֙ הַנִּמְצָ֣א בַבַּ֔יִת וַֽיִּתְּנֻ֗הוּ <milestone type="line" n="19"/>עַל־יַד֙ עֹשֵׂ֣י הַמְּלָאכָ֔ה הַמֻּפְקָדִ֖ים <milestone type="line" n="20"/>בֵּ֥ית יְהוָֽה</verse>
+<verse osisID="2Kgs.22.10">וַיַּגֵּ֞ד שָׁפָ֤ן הַסֹּפֵר֙ <milestone type="line" n="21"/>לַמֶּ֣לֶךְ לֵאמֹ֔ר סֵ֚פֶר נָ֣תַן לִ֔י <milestone type="line" n="22"/>חִלְקִיָּ֖ה הַכֹּהֵ֑ן וַיִּקְרָאֵ֥הוּ שָׁפָ֖ן <milestone type="line" n="23"/>לִפְנֵ֥י הַמֶּֽלֶךְ</verse>
+<verse osisID="2Kgs.22.11">וַֽיְהִי֙ כִּשְׁמֹ֣עַ הַמֶּ֔לֶךְ <milestone type="line" n="24"/>אֶת־דִּבְרֵ֖י סֵ֣פֶר הַתּוֹרָ֑ה וַיִּקְרַ֖ע <milestone type="line" n="25"/>אֶת־בְּגָדָֽיו</verse>
+<verse osisID="2Kgs.22.12">וַיְצַ֣ו הַמֶּ֡לֶךְ אֶת־<milestone type="line" n="26"/>חִלְקִיָּ֣ה הַכֹּהֵ֡ן וְאֶת־אֲחִיקָ֣ם <milestone type="line" n="27"/>בֶּן־שָׁ֠פָן וְאֶת־עַכְבּ֨וֹר בֶּן־מִיכָיָ֜ה <milestone type="line" n="28"/>וְאֵ֣ת׀ שָׁפָ֣ן הַסֹּפֵ֗ר וְאֵ֛ת עֲשָׂיָ֥ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

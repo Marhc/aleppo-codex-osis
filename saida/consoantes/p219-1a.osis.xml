@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p219-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.14">
+<verse osisID="Isa.14.4"><milestone type="line" n="1"/>שבת נגש שבתה מדהבה</verse>
+<verse osisID="Isa.14.5"><milestone type="line" n="2"/>שבר יהוה מטה רשעים <milestone type="line" n="3"/>שבט משלים</verse>
+<verse osisID="Isa.14.6">מכה עמים <milestone type="line" n="4"/>בעברה מכת בלתי סרה רדה <milestone type="line" n="5"/>באף גוים מרדף בלי חשך</verse>
+<verse osisID="Isa.14.7"><milestone type="line" n="6"/>נחה שקטה כל הארץ פצחו <milestone type="line" n="7"/>רנה</verse>
+<verse osisID="Isa.14.8">גם ברושים שמחו לך <milestone type="line" n="8"/>ארזי לבנון מאז שכבת לא <milestone type="line" n="9"/>יעלה הכרת עלינו</verse>
+<verse osisID="Isa.14.9">שאול <milestone type="line" n="10"/>מתחת רגזה לך לקראת <milestone type="line" n="11"/>בואך עורר לך רפאים כל <milestone type="line" n="12"/>עתודי ארץ הקים מכסאותם <milestone type="line" n="13"/>כל מלכי גוים</verse>
+<verse osisID="Isa.14.10">כלם יענו <milestone type="line" n="14"/>ויאמרו אליך גם אתה חלית <milestone type="line" n="15"/>כמונו אלינו נמשלת</verse>
+<verse osisID="Isa.14.11">הורד <milestone type="line" n="16"/>שאול גאונך המית נבליך <milestone type="line" n="17"/>תחתיך יצע רמה ומכסיך <milestone type="line" n="18"/>תולעה</verse>
+<verse osisID="Isa.14.12">איך נפלת משמים <milestone type="line" n="19"/>הילל בן שחר נגדעת לארץ <milestone type="line" n="20"/>חולש על גוים</verse>
+<verse osisID="Isa.14.13">ואתה <milestone type="line" n="21"/>אמרת בלבבך השמים <milestone type="line" n="22"/>אעלה ממעל לכוכבי אל <milestone type="line" n="23"/>ארים כסאי ואשב בהר <milestone type="line" n="24"/>מועד בירכתי צפון</verse>
+<verse osisID="Isa.14.14">אעלה <milestone type="line" n="25"/>על <seg type="x-duvidosa">במתי</seg> עב אדמה <seg type="x-duvidosa">לעליון</seg></verse>
+<verse osisID="Isa.14.15"><milestone type="line" n="26"/>אך אל שאול תורד אל <milestone type="line" n="27"/>ירכתי בור</verse>
+<verse osisID="Isa.14.16">ראיך אליך <milestone type="line" n="28"/>ישגיחו אליך יתבוננו הזה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p209-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.1">
+<verse osisID="Isa.1.21"><milestone type="line" n="17"/>איכה היתה לזונה קריה <milestone type="line" n="18"/>נאמנה מלאתי משפט צדק <milestone type="line" n="19"/>ילין בה ועתה מרצחים</verse>
+<verse osisID="Isa.1.22"><milestone type="line" n="20"/>כספך היה לסיגים סבאך <milestone type="line" n="21"/>מהול במים</verse>
+<verse osisID="Isa.1.23">שריך <seg type="x-duvidosa">סוררים</seg> <milestone type="line" n="22"/>וחברי <seg type="x-duvidosa">גנבים</seg> כלו אהב שחד <milestone type="line" n="23"/>ורדף שלמנים יתום לא ישפטו <milestone type="line" n="24"/>וריב אלמנה לא יבוא אליהם</verse>
+<verse osisID="Isa.1.24"><milestone type="line" n="25"/>לכן נאם האדון יהוה <milestone type="line" n="26"/>צבאות אביר <seg type="x-duvidosa">ישראל</seg> <seg type="x-duvidosa">הוי</seg> <milestone type="line" n="27"/>אנחם מצרי ואנקמה <seg type="x-duvidosa">מאויבי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
