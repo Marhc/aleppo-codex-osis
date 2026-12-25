@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p21-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.8">
+<verse osisID="Josh.8.35"><milestone type="line" n="1"/>בְּקִרְבָּֽם</verse>
+</chapter>
+<chapter osisID="Josh.9">
+<verse osisID="Josh.9.1">וַיְהִ֣י כִשְׁמֹ֣עַ כָּֽל־הַמְּלָכִ֡ים <milestone type="line" n="2"/>אֲשֶׁר֩ בְּעֵ֨בֶר הַיַּרְדֵּ֜ן בָּהָ֣ר <milestone type="line" n="3"/>וּבַשְּׁפֵלָ֗ה וּבְכֹל֙ ח֚וֹף הַיָּ֣ם <milestone type="line" n="4"/>הַגָּד֔וֹל אֶל־מ֖וּל הַלְּבָנ֑וֹן הַֽחִתִּי֙ <milestone type="line" n="5"/>וְהָ֣אֱמֹרִ֔י הַֽכְּנַעֲנִי֙ <seg type="x-duvidosa">הַפְּרִזִּ֔י</seg> הַחִוִּ֖י <milestone type="line" n="6"/>וְהַיְבוּסִֽי</verse>
+<verse osisID="Josh.9.2">וַיִּֽתְקַבְּצ֣וּ יַחְדָּ֔ו <milestone type="line" n="7"/>לְהִלָּחֵ֥ם עִם־יְהוֹשֻׁ֖עַ וְעִם־<milestone type="line" n="8"/>יִשְׂרָאֵ֑ל פֶּ֖ה אֶחָֽד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

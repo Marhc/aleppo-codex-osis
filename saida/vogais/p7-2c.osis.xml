@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.31">
-<verse osisID="Deut.31.30"><milestone type="line" n="8"/>ר <seg type="x-duvidosa">מֹ</seg> <seg type="x-duvidosa">שֶׁהבְּאָזְנֵיכָּלקְהַליִשְׂראַל</seg> <seg type="x-duvidosa">אָתדִּ</seg> <seg type="x-duvidosa">בִרֵיהַ</seg></verse>
+<verse osisID="Deut.31.30"><milestone type="line" n="8"/>ר <seg type="x-duvidosa">וָ</seg> <seg type="x-duvidosa">דֹרשְׁאַל</seg> <seg type="x-duvidosa">אָתדִּ</seg> <seg type="x-duvidosa">בִרֵיהַ</seg></verse>
 </chapter>
 </div>
 </osisText>
