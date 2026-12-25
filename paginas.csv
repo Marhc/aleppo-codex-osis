@@ -69,7 +69,7 @@ pagina,colunas,avisos
 61,p61-1a p61-2a p61-3a,"p61-3b: retirada (1 linha(s)), acerto de 25% com Judg.15.6-Judg.15.6"
 62,p62-1a p62-1b p62-2a p62-3a p62-3b p62-3c,
 64,p64-1a p64-2a p64-2b p64-3a,
-59,p59-1a p59-1b p59-2a p59-2b p59-2c p59-2d p59-2e,p59-3a: p59-3a: não achei a linha 16 perto de y=2333; confira a região em colunas.csv
+59,p59-1a p59-1b p59-2a p59-2b p59-2c p59-2d p59-2e p59-1c p59-2f p59-2g,p59-3a: p59-3a: não achei a linha 16 perto de y=2333; confira a região em colunas.csv
 65,p65-1a p65-1b p65-1c p65-2a p65-3a,
 67,p67-1a p67-2a p67-3a,
 66,p66-1a p66-2a p66-2b p66-3a,"p66-3b: retirada (1 linha(s)), acerto de 27% com Judg.19.10-Judg.19.10"
@@ -181,7 +181,7 @@ pagina,colunas,avisos
 173,p173-1a p173-2a p173-3a p173-3b,
 174,p174-1a p174-2a p174-3a p174-3b p174-3c,
 175,p175-1a p175-2a p175-3a,
-177,p177-1a p177-2a p177-2b p177-2c p177-3a,
+177,p177-1a p177-2a p177-2b p177-2c p177-3a p177-2d,
 178,p178-1a p178-2a p178-3a,
 179,p179-1b p179-2a p179-2b p179-3b,"p179-3a: dois livros na mesma parte; p179-1a: retirada (1 linha(s)), acerto de 12% com 1Kgs.22.32-1Kgs.22.32"
 176,p176-1a p176-1b p176-2a p176-3a,
@@ -229,7 +229,7 @@ pagina,colunas,avisos
 221,p221-1b p221-1c p221-2a p221-3a,"p221-1a: retirada (1 linha(s)), acerto de 30% com Isa.17.7-Isa.17.7"
 222,p222-1a p222-2a p222-3a p222-3b,
 228,p228-1a p228-1b p228-2a p228-3a,
-224,p224-1a p224-2a p224-2b p224-3a,"p224-1b: retirada (1 linha(s)), acerto de 19% com Isa.22.24-Isa.22.24"
+224,p224-1a p224-2a p224-2b p224-3a p224-2c,"p224-1b: retirada (1 linha(s)), acerto de 19% com Isa.22.24-Isa.22.24"
 225,p225-1a p225-1b p225-2a p225-3a,"p225-3b: retirada (1 linha(s)), acerto de 17% com Isa.25.5-Isa.25.5"
 226,p226-1a p226-1b p226-2a p226-2b p226-3a p226-3b p226-3c,
 223,p223-1a p223-1b p223-2a p223-2b p223-3a,
@@ -261,7 +261,7 @@ pagina,colunas,avisos
 254,p254-1a p254-2a p254-3a,
 255,p255-1a p255-2a p255-3a,
 253,p253-1a p253-2a p253-3a p253-3b,
-256,p256-1a p256-1b p256-2a p256-3a,"p256-1c: retirada (1 linha(s)), acerto de 50% com Isa.62.5-Isa.62.5"
+256,p256-1a p256-1b p256-2a p256-3a p256-1c,"p256-1c: retirada (1 linha(s)), acerto de 50% com Isa.62.5-Isa.62.5"
 258,p258-1a p258-2a p258-3a,
 262,p262-1a p262-2a p262-3a,
 257,p257-1a p257-2a p257-3a p257-3b,
@@ -357,7 +357,7 @@ pagina,colunas,avisos
 347,p347-1a p347-1b p347-2a p347-3a p347-3b,
 351,p351-1a p351-1b p351-2a p351-2b p351-3a,
 352,p352-1a p352-2a p352-3a,
-350,p350-1a p350-1b p350-1c p350-2a p350-3a p350-3b,"p350-3c: retirada (1 linha(s)), acerto de 33% com Ezek.25.4-Ezek.25.4"
+350,p350-1a p350-1b p350-1c p350-2a p350-3a p350-3b p350-1d,"p350-3c: retirada (1 linha(s)), acerto de 33% com Ezek.25.4-Ezek.25.4"
 353,p353-1a p353-2a p353-2b p353-3a p353-3b,
 356,p356-1a p356-1b p356-2a p356-2b p356-3a,
 355,p355-1a p355-2a p355-2b p355-3a p355-3b,
@@ -437,7 +437,7 @@ pagina,colunas,avisos
 441,p441-1a p441-2a p441-3a,
 448,p448-1a p448-1b p448-2a p448-3a,
 445,p445-1a p445-1b p445-2a p445-3a,
-440,p440-1a p440-2a p440-3a p440-3b,
+440,p440-1a p440-2a p440-3a p440-3b p440-3c,
 444,p444-1a p444-2a,p444-3a: p444-3a: não achei a linha 6 perto de y=1117; confira a região em colunas.csv
 447,p447-1a p447-2a p447-3a p447-3b,
 439,p439-1a p439-1b p439-1c p439-2a p439-2b p439-3a p439-1d,
