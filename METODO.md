@@ -54,6 +54,11 @@ Os itens de qere trazem `qere` na coluna `camadas`.
 
 **4. Revisão humana** em `revisao/COLUNA.html`. A página mostra o recorte da linha e as opções sem dizer de quem são. Cada revisor grava seu arquivo sem ver o do outro.
 
+O sentido só entra quando a foto não decide:
+
+- Se a foto é clara, vale a foto, por estranha que seja a palavra. Corrigi-la apagaria as leituras próprias de Alepo.
+- Se a foto permite duas letras ou dois sinais, desempatam o sentido e o uso no próprio livro. A leitura continua marcada como incerta, e a nota da decisão diz o motivo.
+
 **5. Medição.** A comparação não vê um erro que A, B e controle repitam juntos. Por isso:
 
 - **Amostra:** duas pessoas que não participaram conferem, em separado, todas as letras e sinais de trechos sorteados, com semente publicada antes. Conte os erros por camada e use `limite ERROS TOTAL`.

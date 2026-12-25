@@ -149,6 +149,8 @@ O revisor voltou à foto nesses pontos, com a letra marcada:
 | 3:3 `אריות` | só pataḥ, deslocado para a esquerda, com espaço para outro sinal à direita | pataḥ, sem mudança |
 | 3:19 `הארץ` | nenhum sinal legível sob o resh, só um sombreado | sem vogal, incerto |
 
+Depois da v2, 2:5 passou a `חֶ֥בֶל`, ainda incerto. Ao lado de outras letras da coluna, a foto permite as duas: o teto avança como no he, e a perna sai grossa como no ḥet. Desempatou o sentido, com `חבל הים` também em 2:6. Restam 5 diferenças do near-Aleppo.
+
 O ḥolam de 1:7 era um erro que as duas leituras e o controle repetiam juntos, do tipo que a comparação não vê. Entrou como ponto `apontado` (`apontados.csv`). Como foi o near-Aleppo que o revelou, a medida limpa continua a ser a da v1, com 7 diferenças; na v2 restam 6, quatro delas marcadas como incertas.
 
 Limites: um erro que o texto, o near-Aleppo e Leningrado tenham em comum não aparece aqui; a leitura A foi de uma IA que conhecia edições do texto.
