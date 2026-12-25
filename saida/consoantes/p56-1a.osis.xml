@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p56-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.56"><milestone type="line" n="1"/>את שבעים אחיו</verse>
+<verse osisID="Judg.9.57">ואת כל <milestone type="line" n="2"/>רעת אנשי שכם השיב <milestone type="line" n="3"/>אלהים בראשם ותבא <milestone type="line" n="4"/>אליהם <seg type="x-duvidosa">קללת</seg> יותם בן <milestone type="line" n="5"/>ירבעל</verse>
+</chapter>
+<chapter osisID="Judg.10">
+<verse osisID="Judg.10.1"><milestone type="line" n="6"/>ויקם אחרי אבימלך להושיע <milestone type="line" n="7"/>את ישראל תולע בן <milestone type="line" n="8"/>פואה בן דודו איש <milestone type="line" n="9"/>יששכר והוא ישב בשמיר <milestone type="line" n="10"/>בהר אפרים</verse>
+<verse osisID="Judg.10.2">וישפט את <milestone type="line" n="11"/>ישראל עשרים ושלש <milestone type="line" n="12"/>שנה וימת ויקבר בשמיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

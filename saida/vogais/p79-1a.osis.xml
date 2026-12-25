@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p79-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.8">
+<verse osisID="1Sam.8.4"><milestone type="line" n="1"/>וַיָּבֹאוּ אֶל שְׁמוּאֵל הָרָמָתָה</verse>
+<verse osisID="1Sam.8.5"><milestone type="line" n="2"/>וַיֹּאמְרוּ אֵלָיו הִנֵּה אַתָּה זָקַנְתָּ <milestone type="line" n="3"/>וּבָנֶיךָ לֹא הָלְכוּ בִּדְרָכֶיךָ עַתָּה <milestone type="line" n="4"/>שִׂימָה לָּנוּ מֶלֶךְ לְשָׁפְטֵנוּ כְּכָל <milestone type="line" n="5"/>הַגּוֹיִם</verse>
+<verse osisID="1Sam.8.6">וַיֵּרַע הַדָּבָר בְּעֵינֵי <milestone type="line" n="6"/>שְׁמוּאֵל כַּאֲשֶׁר <seg type="x-duvidosa">אָמְרוּ</seg> תְּנָה <milestone type="line" n="7"/>לָּנוּ מֶלֶךְ לְשָׁפְטֵנוּ וַיִּתְפַּלֵּל <milestone type="line" n="8"/>שְׁמוּאֵל אֶל יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

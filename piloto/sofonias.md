@@ -154,3 +154,7 @@ Em 2:5, ao lado de outras letras da coluna, a foto admite as duas: o teto avanç
 O ḥolam de 1:7 era um erro que as duas leituras e o controle repetiam juntos, do tipo que a comparação não vê. Entrou como ponto `apontado` (`apontados.csv`). Como foi o near-Aleppo que o revelou, a medida limpa continua a ser a da v1, com 7 diferenças; na v2 restam 6, quatro delas marcadas como incertas.
 
 Limites: um erro que o texto, o near-Aleppo e Leningrado tenham em comum não aparece aqui; a leitura A foi de uma IA que conhecia edições do texto.
+
+## Última volta aos pontos incertos, 25/12/2026
+
+O revisor viu de novo os 18 pontos com nota, cada letra marcada na foto. Cinco deixaram de ser incertos (1:15, o bet de 3:5, 3:9, 3:11 e 3:15). As hipóteses de zayin em 3:5 e 3:13 saíram das notas. Em 2:14 `ורבצו`, o sheva saiu do texto por ser incerto; como o near-Aleppo e Leningrado o trazem, as diferenças do near-Aleppo passam de 6 para 7, cinco delas em palavras marcadas. Ficam 12 palavras incertas.

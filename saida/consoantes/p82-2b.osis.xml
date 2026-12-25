@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p82-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.11">
+<verse osisID="1Sam.11.1"><milestone type="line" n="15"/>ויעל נחש <seg type="x-duvidosa">העמוני</seg> ויחן על <milestone type="line" n="16"/>יבש גלעד ויאמרו כל <milestone type="line" n="17"/>אנשי יביש אל נחש כרת <milestone type="line" n="18"/>לנו ברית ונעבדך</verse>
+<verse osisID="1Sam.11.2">ויאמר <milestone type="line" n="19"/>אליהם נחש העמוני <milestone type="line" n="20"/>בזאת אכרת לכם בנקור <milestone type="line" n="21"/>לכם כל עין ימין ושמתיה <milestone type="line" n="22"/>חרפה על כל ישראל</verse>
+<verse osisID="1Sam.11.3"><milestone type="line" n="23"/>ויאמרו אליו זקני יביש <milestone type="line" n="24"/>הרף לנו שבעת <seg type="x-duvidosa">ימים</seg> <milestone type="line" n="25"/>ונשלחה מלאכים בכל <milestone type="line" n="26"/>גבול ישראל ואם אין <milestone type="line" n="27"/>מושיע אתנו ויצאנו אליך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

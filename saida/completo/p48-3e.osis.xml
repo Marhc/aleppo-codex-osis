@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p48-3e (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.6">
+<verse osisID="Judg.6.1"><milestone type="line" n="17"/><seg type="x-duvidosa">וַיְעֲשׂ֧וָ֛</seg> <seg type="x-duvidosa">בְנֵי־</seg><seg type="x-duvidosa">ישׁרָאֶל</seg> <milestone type="line" n="18"/><seg type="x-duvidosa">הָ</seg> <seg type="x-duvidosa">רַ֖עבְּעֵיהֶעֱלֵ֤יתִיאֶתְכֶם֨<milestone type="line" n="19"/>דמִצְרַ֔יִםוּמִיַּ֣דכָּללֹחֲצֵיכֶ֑ם<milestone type="line" n="20"/>אֲנִי֨</seg> <seg type="x-duvidosa">יְהוָ֣הוַיִּתְּנֵ֧םיְהוָ֛הבְּיַד־מִדְיָ֖ןשֶׁ֥בַעשָׁנִֽים</seg></verse>
+<verse osisID="Judg.6.2"><seg type="x-duvidosa">וַתָּ֥עָזיַד־מִדְיָ֖ןעַל־יִשְׂרָ</seg> <seg type="x-duvidosa">אֱ־לֹמִפְּנֵ֨ימִדְיָ֜ןעָשֽׂוּלָ</seg> <seg type="x-duvidosa">הֵם׀בְּנֵ֣</seg> י׀ <seg type="x-duvidosa">יִשְׂרָאֵ֗לֹ֤</seg> <seg type="x-duvidosa">א<milestone type="line" n="21"/>ת־הַמִּנְהָרוֹת֙</seg> <seg type="x-duvidosa">א־שְׁרבֶּֽהָרִ֔יםוְאֶת־הַ</seg> <seg type="x-duvidosa">מַ־עְר֖וֹתֶּ֖</seg> <seg type="x-duvidosa">וֹאֶ</seg> <seg type="x-duvidosa">ת־הַמְּצָדֽוֹת</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

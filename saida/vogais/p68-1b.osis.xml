@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p68-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.1"><milestone type="line" n="4"/>וַיֵּצְאוּ כָּל בְּנֵי יִשְׂרָאֵל וַתִּקָּהֵל <milestone type="line" n="5"/>הָעֵדָה כְּאִישׁ אֶחָד לְמִדָּן <milestone type="line" n="6"/>וְעַד בְּאֵר שֶׁבַע וְאֶרֶץ הַגִּלְעָד <milestone type="line" n="7"/>אֶל יְהוָה הַמִּצְפָּה</verse>
+<verse osisID="Judg.20.2">וַיִּתְיַצְּבוּ <milestone type="line" n="8"/>פִּנּוֹת כָּל הָעָם כֹּל שִׁבְטֵי <milestone type="line" n="9"/>יִשְׂרָאֵל בִּקְהַל עַם הָאֱלֹהִים <milestone type="line" n="10"/>אַרְבַּע מֵאוֹת אֶלֶף אִישׁ <milestone type="line" n="11"/>רַגְלִי שֹׁלֵף חָרֶב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

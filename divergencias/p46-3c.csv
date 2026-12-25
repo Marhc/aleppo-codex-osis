@@ -1,0 +1,26 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+4fcd55dbd1,variante?,vogais acentos,19,[בִּ]י,בִּ,בִּ,בִ֣,,certeza
+0bea370974,variante?,consoantes,19,[]מֵ֞,,,ן,,certeza
+230915b021,variante?,vogais acentos,19,[מֵ֞],מֵ֞,מֵ֞,מֶֽ,,certeza
+347e1f526e,variante?,consoantes,19,[]י־,,,לֶךְ־כְּנָ֑עַןעַ֚דאֲשֶׁ֣רהִכְרִ֔,,certeza
+31afc93d72,variante?,acentos,19,[י־],י־,י־,י,,certeza
+f847891c24,variante?,consoantes,19,[]שַׁ־,,,תוּאֵ֖תיָבִ֥יןמֶֽלֶךְ־כְּנָֽעַןוַתָּ֣,,certeza
+3a6b200760,variante?,acentos,19,[שַׁ־],שַׁ־,שַׁ־,שַׁ,,certeza
+f64d99919b,variante?,consoantes,19,[]מְ־גַּ֤ר,,,רדְּבוֹרָ֔הוּבָרָ֖קבֶּן־אֲבִינֹ֑עַםבַּיּ֥וֹםהַה֖וּאלֵא,,certeza
+6a988f852f,variante?,vogais acentos,19,[מְ־]גַּ֤ר,מְ־,מְ־,מֹֽ,,certeza
+5930ca13cb,variante?,consoantes,19,מְ־[גַּ֤]ר,גַּ֤,גַּ֤,,,certeza
+deb293fb7b,variante?,vogais,19,[בֶּ]ן,בֶּ,בֶּ,בִּ,,certeza
+6ade4c3f2a,leitura,consoantes,19,בֶּ[ןז]וֹתוְהֹלְכֵ֣יוֹחָדְל֧וּפְרָז֛וֹן,ןז,ןוהֵ֞,פְרֹ֤עַפְּרָע,,certeza
+c9578e9f3d,variante?,acentos,20,זוֹ[ת]וְהֹלְכֵ֣יוֹחָדְל֧וּפְרָז֛וֹן,ת,ת,ת֙,,certeza
+1e6d9df8ab,leitura,consoantes,20,זוֹת[וְהֹלְכֵ֣יוֹחָדְל֧וּפְרָז֛וֹן],וְהֹלְכֵ֣יוֹחָדְל֧וּפְרָז֛וֹן,וְהֹלְכֵ֣יחָדְל֧וּפְרָז֛וֹן,,,certeza
+7fd2893ccf,variante?,acentos,21,בְּיִשְׂרָ[אֵ֖]ליְאֵ֖ם,אֵ֖,אֵ֖,אֵ֔,,certeza
+a9c7ccfa11,leitura,consoantes,22,בְּיִשְׂרָאֵ֖ל[יְאֵ֖ם],יְאֵ֖ם,אִוְאֵ֖ם,,,certeza
+3c3b3241db,leitura,consoantes,22,בְּ[יִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶ]ה֨אֵ֥ללִבִּי֨הַמִּ֥תְנַדְּבִ֖יםבָּ,יִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶ,יִשְׂרָאֵ֥ליִבְחַר֨וִימָגֵ֤ןאִםיֵ֥רָאֶ,,,certeza
+2894926c8a,variante?,vogais acentos,23,בְּיִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶ[ה֨]אֵ֥ללִבִּי֨הַמִּ֥תְנַדְּבִ֖יםבָּ,ה֨,ה֨,הִ,,certeza
+01f2fa1b9c,leitura,consoantes,24,בְּיִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶה֨[אֵ֥ללִבִּי֨הַמִּ֥]תְנַדְּבִ֖יםבָּ,אֵ֥ללִבִּי֨הַמִּ֥,וִֹאֶללִבִּי֨הַמִּ֥,,,certeza
+dc9d6a4450,variante?,vogais acentos,25,בְּיִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶה֨אֵ֥ללִבִּי֨הַמִּ֥תְנַ[דְּ]בִ֖יםבָּ,דְּ,דְּ,דֵּ֖,,certeza
+3bc6a1825a,variante?,consoantes,25,בְּיִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶה֨אֵ֥ללִבִּי֨הַמִּ֥תְנַדְּ[בִ֖ים]בָּ,בִ֖ים,בִ֖ים,,,certeza
+2b3d1bd799,variante?,vogais,25,בְּיִשְׂרָאֵ֥ליִבְחַר֨מָגֵ֤ןאִםיֵ֥רָאֶה֨אֵ֥ללִבִּי֨הַמִּ֥תְנַדְּבִ֖ים[בָּ],בָּ,בָּ,ב,,certeza
+45c09a6b77,variante?,vogais,25,בָּ[רְ]כ֖וּ,רְ,רְ,רֲ,,certeza
+c7bac2f016,leitura,vogais,25,בָּרְכ֖[וּ],וּ,ו,וּ,,certeza
+05db03f65d,leitura,consoantes,25,בָּרְכ֖וּ[],,וִ֛י,,,certeza

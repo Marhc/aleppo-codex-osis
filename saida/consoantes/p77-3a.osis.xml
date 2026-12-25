@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p77-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.6">
+<verse osisID="1Sam.6.17"><milestone type="line" n="1"/>אשר השיבו פלשתים <milestone type="line" n="2"/>אשם ליהוה לאשדוד <milestone type="line" n="3"/>אחד לעזה <milestone type="line" n="4"/>אחד לאשקלון <milestone type="line" n="5"/>אחד לגת <milestone type="line" n="6"/>אחד לעקרון <milestone type="line" n="7"/>אחד</verse>
+<verse osisID="1Sam.6.18">ועכברי הזהב <milestone type="line" n="8"/>מספר כל ערי פלשתים <milestone type="line" n="9"/>לחמשת הסרנים מעיר <milestone type="line" n="10"/>מבצר ועד כפר הפרזי <milestone type="line" n="11"/>ועד אבל הגדולה אשר <milestone type="line" n="12"/>הניחו עליה את ארון <milestone type="line" n="13"/>יהוה עד היום הזה בשדה <milestone type="line" n="14"/>יהושע בית השמשי</verse>
+<verse osisID="1Sam.6.19">ויך <milestone type="line" n="15"/>באנשי בית שמש כי ראו <milestone type="line" n="16"/>בארון יהוה ויך בעם <milestone type="line" n="17"/>שבעים איש חמשים <milestone type="line" n="18"/>אלף איש ויתאבלו העם <milestone type="line" n="19"/>כי הכה יהוה בעם מכה <milestone type="line" n="20"/>גדולה</verse>
+<verse osisID="1Sam.6.20">ויאמרו אנשי בית <milestone type="line" n="21"/>שמש מי יוכל לעמד לפני <milestone type="line" n="22"/>יהוה האלהים הקדוש <milestone type="line" n="23"/>הזה ואל מי יעלה מעלינו</verse>
+<verse osisID="1Sam.6.21"><milestone type="line" n="24"/>וישלחו מלאכים אל <milestone type="line" n="25"/>יושבי קרית יערים לאמר <milestone type="line" n="26"/>השבו פלשתים את ארון <milestone type="line" n="27"/>יהוה רדו העלו אתו <milestone type="line" n="28"/>אליכם</verse>
+</chapter>
+<chapter osisID="1Sam.7">
+<verse osisID="1Sam.7.1">ויבאו <seg type="x-duvidosa">אנשיקר</seg> <seg type="x-duvidosa">ית</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

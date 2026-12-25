@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.1">
-<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יום ענן <seg type="x-duvidosa">וערפל</seg><note type="x-leitura" xml:lang="pt">Não é certo se o traço sob o pe é vertical ou inclinado. Leningrado: וַעֲרָפֶֽל.</note><note type="x-leitura" xml:lang="en">It is uncertain whether the stroke under the pe is vertical or slanted. Leningrad: וַעֲרָפֶֽל.</note></verse>
+<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יום ענן וערפל</verse>
 <verse osisID="Zeph.1.16">יום שופר <milestone type="line" n="2"/>ותרועה על הערים הבצרות <milestone type="line" n="3"/>ועל הפנות הגבהות</verse>
 <verse osisID="Zeph.1.17">והצרתי <milestone type="line" n="4"/>לאדם והלכו כעורים כי <milestone type="line" n="5"/>ליהוה חטאו ושפך דמם <milestone type="line" n="6"/>כעפר ולחמם כגללים</verse>
 <verse osisID="Zeph.1.18"><milestone type="line" n="7"/>גם כספם גם זהבם לא <milestone type="line" n="8"/>יוכל להצילם ביום <milestone type="line" n="9"/>עברת יהוה ובאש קנאתו <milestone type="line" n="10"/>תאכל כל הארץ כי כלה <milestone type="line" n="11"/>אך נבהלה יעשה את <milestone type="line" n="12"/>כל ישבי הארץ</verse>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p69-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.34"><milestone type="line" n="1"/>ישראל והמלחמה כבדה <milestone type="line" n="2"/>והם לא ידעו כי נגעת <milestone type="line" n="3"/>עליהם הרעה</verse>
+<verse osisID="Judg.20.35"><milestone type="line" n="4"/>ויגף יהוה את בנימן לפני <milestone type="line" n="5"/>ישראל וישחיתו בני <milestone type="line" n="6"/>ישראל בבנימן ביום <milestone type="line" n="7"/>ההוא עשרים וחמשה אלף <milestone type="line" n="8"/>ומאה איש כל אלה <seg type="x-duvidosa">שלף</seg> <milestone type="line" n="9"/>חרב</verse>
+<verse osisID="Judg.20.36">ויראו בני בנימן כי <milestone type="line" n="10"/>נגפו ויתנו איש ישראל <milestone type="line" n="11"/>מקום לבנימן כי בטחו <milestone type="line" n="12"/>אל הארב אשר שמו אל <milestone type="line" n="13"/>הגבעה</verse>
+<verse osisID="Judg.20.37">והארב החישו <milestone type="line" n="14"/>ויפשטו אל הגבעה וימשך <milestone type="line" n="15"/>הארב ויך את כל העיר <milestone type="line" n="16"/>לפי חרב</verse>
+<verse osisID="Judg.20.38">והמועד היה <milestone type="line" n="17"/>לאיש ישראל עם הארב <milestone type="line" n="18"/>הרב להעלותם משאת <milestone type="line" n="19"/>העשן מן העיר</verse>
+<verse osisID="Judg.20.39">ויהפך <milestone type="line" n="20"/>איש ישראל במלחמה <milestone type="line" n="21"/>ובנימן החל להכות <milestone type="line" n="22"/>חללים באיש ישראל <milestone type="line" n="23"/>כשלשים איש כי אמרו <milestone type="line" n="24"/>אך נגוף נגף הוא לפנינו <milestone type="line" n="25"/>כמלחמה הראשנה</verse>
+<verse osisID="Judg.20.40"><milestone type="line" n="26"/>והמשאת החלה לעלות <milestone type="line" n="27"/>מן העיר עמוד עשן ויפן <milestone type="line" n="28"/>בנימן אחריו והנה עלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

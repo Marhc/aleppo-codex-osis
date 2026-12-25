@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p48-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.6">
+<verse osisID="Judg.6.4"><milestone type="line" n="6"/><seg type="x-duvidosa">הַםוַיַּשְׁ</seg> <seg type="x-duvidosa">חַיתוֹ</seg> <seg type="x-duvidosa">אֶתְּ־</seg><seg type="x-duvidosa">יַבֵּ֛</seg> <seg type="x-duvidosa">וּלהָאֵ֥ם</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">לָ־</seg><seg type="x-duvidosa">ב֔וֹא</seg> <seg type="x-duvidosa">ךָ֖עַזָּ֑הוְלֹֽא־יַשְׁאִ֤ירוּמִֽחְיָה֙בְּיִ<milestone type="line" n="8"/>שָׂראֵ֔ל</seg> <seg type="x-duvidosa">וֹשֶׂ֥הָ</seg> <seg type="x-duvidosa">וָשׁ֖וֹר</seg> <seg type="x-duvidosa">וַחֲמֽוֹר</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

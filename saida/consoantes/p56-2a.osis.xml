@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p56-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.10">
+<verse osisID="Judg.10.6"><milestone type="line" n="1"/>ואת אלהי מואב ואת <milestone type="line" n="2"/>אלהי <seg type="x-duvidosa">בני</seg> עמון ואת אלהי <milestone type="line" n="3"/>פלשתים ויעזבו את יהוה <milestone type="line" n="4"/>ולא עבדוהו</verse>
+<verse osisID="Judg.10.7">ויחר אף <milestone type="line" n="5"/>יהוה בישראל וימכרם <milestone type="line" n="6"/>ביד פלשתים וביד בני <milestone type="line" n="7"/>עמון</verse>
+<verse osisID="Judg.10.8">וירעצו <seg type="x-duvidosa">וירצצו</seg> את <milestone type="line" n="8"/>בני ישראל בשנה ההיא <milestone type="line" n="9"/>שמנה עשרה שנה את <milestone type="line" n="10"/>כל בני ישראל אשר <milestone type="line" n="11"/>בעבר הירדן בארץ <milestone type="line" n="12"/>האמרי אשר בגלעד</verse>
+<verse osisID="Judg.10.9"><milestone type="line" n="13"/>ויעברו בני עמון את <milestone type="line" n="14"/>הירדן להלחם גם ביהודה <milestone type="line" n="15"/>ובבנימין ובבית אפרים <milestone type="line" n="16"/>ותצר לישראל מאד</verse>
+<verse osisID="Judg.10.10"><milestone type="line" n="17"/>ויזעקו בני ישראל אל <milestone type="line" n="18"/>יהוה לאמר חטאנו לך <milestone type="line" n="19"/>וכי עזבנו את אלהינו <milestone type="line" n="20"/>ונעבד את הבעלים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

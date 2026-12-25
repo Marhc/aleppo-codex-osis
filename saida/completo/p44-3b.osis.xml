@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p44-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.3">
+<verse osisID="Judg.3.20"><milestone type="line" n="29"/><seg type="x-duvidosa">אֵה֣וּ</seg> י׀ <seg type="x-duvidosa">ווְהֽוּא־יֹ֠שֵׁבבַּעֲלִיַּ֨תהַמְּקֵרָ֤האֲשֶׁר־לוֹ֙לְבַדּ֔וֹוַיֹּ֣אמֶראֵה֔וּדדְּבַר־אֱלֹהִ֥יםלִ֖יאֵלֶ֑יךָוַיָּ֖קָםמֵעַ֥להַכִּסֵּֽא</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

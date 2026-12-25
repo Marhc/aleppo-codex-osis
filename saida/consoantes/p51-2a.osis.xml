@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p51-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.7">
+<verse osisID="Judg.7.16"><milestone type="line" n="1"/>ויחץ את שלש מאות האיש <milestone type="line" n="2"/>שלשה ראשים ויתן <milestone type="line" n="3"/>שופרות ביד כלם וכדים <milestone type="line" n="4"/>רקים ולפדים בתוך הכדים</verse>
+<verse osisID="Judg.7.17"><milestone type="line" n="5"/>ויאמר אליהם ממני תראו <milestone type="line" n="6"/>וכן תעשו והנה אנכי בא <milestone type="line" n="7"/>בקצה המחנה והיה <seg type="x-duvidosa">כאשר</seg> <milestone type="line" n="8"/>אעשה כן תעשון</verse>
+<verse osisID="Judg.7.18"><seg type="x-duvidosa">ותקעתי</seg> <milestone type="line" n="9"/>בשופר אנכי וכל אשר <milestone type="line" n="10"/>אתי ותקעתם בשופרות <milestone type="line" n="11"/>גם אתם סביבות כל המחנה <milestone type="line" n="12"/>ואמרתם ליהוה ולגדעון</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

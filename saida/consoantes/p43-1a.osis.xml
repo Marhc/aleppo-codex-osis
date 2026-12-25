@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p43-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.2">
+<verse osisID="Judg.2.1"><milestone type="line" n="1"/>ואביא אתכם אל הארץ <milestone type="line" n="2"/>אשר נשבעתי לאבתיכם <milestone type="line" n="3"/>ואמר לא אפר בריתי אתכם <milestone type="line" n="4"/>לעולם</verse>
+<verse osisID="Judg.2.2">ואתם לא תכרתו <milestone type="line" n="5"/>ברית ליושבי הארץ הזאת <milestone type="line" n="6"/>מזבחותיהם תתצון ולא <milestone type="line" n="7"/>שמעתם <seg type="x-duvidosa">בקלי</seg> מה זאת <milestone type="line" n="8"/>עשיתם</verse>
+<verse osisID="Judg.2.3">וגם אמרתי לא <milestone type="line" n="9"/>אגרש אותם <seg type="x-duvidosa">מפניכם</seg> והיו <milestone type="line" n="10"/>לכם לצדים ואלהיהם יהיו <milestone type="line" n="11"/>לכם למוקש</verse>
+<verse osisID="Judg.2.4">ויהי כדבר <milestone type="line" n="12"/>מלאך יהוה את הדברים <milestone type="line" n="13"/>האלה אל כל בני ישראל <milestone type="line" n="14"/>וישאו העם את קולם ויבכו</verse>
+<verse osisID="Judg.2.5"><milestone type="line" n="15"/>ויקראו שם המקום ההוא <milestone type="line" n="16"/>בכים ויזבחו שם ליהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

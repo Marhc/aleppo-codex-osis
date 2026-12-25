@@ -1,0 +1,42 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d899025fe8,conferir,,2,[אֲ]ר֨וֹן,אֲ,אֲ,אֲ,,certeza
+7680d7ead0,conferir,,3,[אֱ]לֹהֵ֤י,אֱ,אֱ,אֱ,,certeza
+348bef289b,variante?,vogais,4,לִמְ[ק]וֹמ֔וֹ,ק,ק,קֹ,,certeza
+1c38c81a86,variante?,consoantes,4,לִמְק[וֹ]מ֔וֹ,וֹ,וֹ,,,certeza
+9b06c81f69,leitura,acentos,4,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+55ba21ac7e,leitura,consoantes,6,מָ֨[וֶ]ת֨,וֶ,יֶ,וֶ,,certeza
+659d26153c,conferir,,7,הָ[אֱ]לֹהִ֖ים,אֱ,אֱ,אֱ,,certeza
+fc1fa8d0ad,conferir,,7,וְהָ֥[אֲ]נָשִׁים֨,אֲ,אֲ,אֲ,,certeza
+8e88f4eadb,conferir,,8,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+b6c0de9ba0,variante?,vogais,8,בַּ[עְ]פֹלִ֑ים,עְ,עְ,ע,,certeza
+521590eb00,variante?,vogais,8,בַּעְ[פֹ]לִ֑ים,פֹ,פֹ,פ,,certeza
+19f8d3e601,variante?,vogais acentos,8,בַּעְפֹ[לִ֑]ים,לִ֑,לִ֑,ל,,certeza
+e98740ba12,leitura,acentos,9,וַ[תַּ֛]עַל,תַּ֛,תַּ֥,תַּ֛,,certeza
+f5c4b14d04,leitura,acentos,9,[שַׁ֥]וְעַ֥ת,שַׁ֥,שַׁ,שַֽׁ,,certeza
+7b33978d5c,conferir,,10,[אֲ]רוֹן־,אֲ,אֲ,אֲ,,certeza
+47bdca64eb,conferir,,11,[חֳ]דָשִׁ֥ים,חֳ,חֳ,חֳ,,certeza
+82f5101b19,leitura,vogais,12,וַיִּ[קְ]רְא֣וּ,קְ,קִ,קְ,,certeza
+2fe9e5d0d4,conferir,,12,לַכֹּ[הֲ]נִ֤ים,הֲ,הֲ,הֲ,,certeza
+708ad606f0,conferir,,13,נַּ[עֲ]שֶׂ֖ה,עֲ,עֲ,עֲ,,certeza
+e453e92286,conferir,,14,לַ[אֲ]ר֣וֹן,אֲ,אֲ,אֲ,,certeza
+28a1907f58,leitura,vogais,14,לַאֲ[ר֣]וֹן,ר֣,רּ֣,ר֣,,certeza
+967c82fd28,leitura,acentos,14,הוֹדִ[עֻ֗]נוּ,עֻ֗,עֻ,עֻ֕,,certeza
+c7dd52ce8c,conferir,,17,[אֲ]ר֨וֹן,אֲ,אֲ,אֲ,,certeza
+5fa6bc223c,conferir,,17,[אֱ]לֹהֵ֤י,אֱ,אֱ,אֱ,,certeza
+5e9c0d2f7a,variante?,acentos,18,[כִּ]י־,כִּ,כִּ,כִּֽ,,certeza
+d6734ebfb3,leitura,acentos,20,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+11dcabaca3,leitura,acentos,22,הָאָשָׁ[ם֘],ם֘,ם֩,ם֮,,certeza
+fca1d8125b,conferir,,22,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+fe30cbebb1,conferir,,24,[חֲ]מִשָּׁה֨,חֲ,חֲ,חֲ,,certeza
+1e0b86d690,variante?,vogais,24,[עְ]פֹלֵ֣י,עְ,עְ,ע,,certeza
+d0d82b2280,variante?,vogais,24,עְ[פֹ]לֵ֣י,פֹ,פֹ,פ,,certeza
+0d7bd131ba,variante?,vogais acentos,24,עְפֹ[לֵ֣]י,לֵ֣,לֵ֣,ל,,certeza
+870ae94425,conferir,,24,וַ[חֲ]מִשָּׁ֖ה,חֲ,חֲ,חֲ,,certeza
+f604b459fa,leitura,acentos,25,זָ[הָ֑]ב,הָ֑,הָ,הָ֑,,certeza
+77ae456f35,conferir,,26,וַ[עֲ]שִׂיתֶם֩,עֲ,עֲ,עֲ,,certeza
+b84572b449,variante?,vogais,27,[עְ]פֹלֵיכֶ֜ם,עְ,עְ,ע,,certeza
+ca37e5f3ec,variante?,vogais,27,עְ[פֹ]לֵיכֶ֜ם,פֹ,פֹ,פ,,certeza
+712ba10764,variante?,vogais,27,עְפֹ[לֵ]יכֶ֜ם,לֵ,לֵ,ל,,certeza
+8fc0cac1b4,qere esperado,qere,8,בַּעְפֹלִ֑ים,sem nota,sem nota,בטחרים,,revisar
+69d2375aaa,qere esperado,qere,24,עְפֹלֵ֣י,sem nota,sem nota,טחרי,,revisar
+c16c2057ad,qere esperado,qere,27,עְפֹלֵיכֶ֜ם,sem nota,sem nota,טחריכם,,revisar

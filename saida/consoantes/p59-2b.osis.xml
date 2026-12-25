@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p59-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.12">
+<verse osisID="Judg.12.11"><milestone type="line" n="4"/>וישפט אחריו את ישראל <milestone type="line" n="5"/>אילון הזבולני וישפט את <milestone type="line" n="6"/>ישראל עשר שנים</verse>
+<verse osisID="Judg.12.12">וימת <milestone type="line" n="7"/>אלון הזבולני ויקבר <milestone type="line" n="8"/>באילון בארץ זבולן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9df8760f12,variante?,vogais,1,[שָׁ]אַ֖ל,שָׁ,שָׁ,שְׂ,,certeza
+ec0c972034,variante?,consoantes,1,שָׁ[]אַ֖ל,,,רָ,,certeza
+7a0e627f5b,variante?,vogais acentos,1,שָׁ[אַ֖]ל,אַ֖,אַ֖,אֵ֑,,certeza
+ac1d926e9a,leitura,consoantes,1,[חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָ֧]לְהַלְ,חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָ֧,חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָה,וְעָ,,certeza
+fafc2e5a5b,variante?,vogais acentos,3,חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָ֧[לְ]הַלְ,לְ,לְ,לָ֨,,certeza
+46c8ff9f51,variante?,vogais,3,חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָ֧לְ[הַ]לְ,הַ,הַ,ה,,certeza
+9b95ad482c,variante?,consoantes,3,חָלָ֣בנָתָ֑נָהחֶמְאָ֥היָדָ֧לְהַ[לְ],לְ,לְ,,,certeza
+d69dc59990,variante?,vogais acentos,3,[מ֖],מ֖,מ֖,מִ,,certeza
+63419ab4a5,variante?,consoantes,3,[]וּתעֲמֵלִ֑,,,דְיָ֧ן,,certeza
+210eda3e29,variante?,vogais acentos,3,[וּ]תעֲמֵלִ֑,וּ,וּ,וַֽ,,certeza
+7da1262533,variante?,consoantes,3,וּ[ת]עֲמֵלִ֑,ת,ת,,,certeza
+b5b7bd9928,conferir,,3,וּת[עֲ]מֵלִ֑,עֲ,עֲ,עֲ,,certeza
+6be039cf10,variante?,vogais,3,וּתעֲ[מֵ]לִ֑,מֵ,מֵ,מָ,,certeza
+61b6c1eac7,variante?,vogais acentos,3,וּתעֲמֵ[לִ֑],לִ֑,לִ֑,לֵ֛,,certeza
+40f0d4d163,variante?,consoantes,3,[]י־,,,קוּבְנֵ,,certeza
+96dbbb949f,variante?,consoantes,3,[]םרֹאשׁ֔,,,קֶ֖דֶ,,certeza
+373194f5fd,variante?,consoantes,4,ם[רֹאשׁ֔],רֹאשׁ֔,רֹאשׁ֔,,,certeza
+d5adbb9ed7,variante?,vogais,4,[וֹ]סָ֡רַ,וֹ,וֹ,וְ,,certeza
+37b35b687e,leitura,consoantes,4,וֹ[סָ֡רַגְ]לֶ֔יהָ,סָ֡רַגְ,כָ֨רַגְ,עָל֥וּעָלָֽיווַיַּחֲנ֣וּעֲ,,certeza
+4163bb515b,variante?,vogais acentos,5,גְ[לֶ֔]יהָ,לֶ֔,לֶ֔,לֵ,,certeza
+a33b0729ba,variante?,vogais acentos,5,גְלֶ֔י[הָ],הָ,הָ,הֶ֗,,certeza
+b39cc49437,variante?,consoantes,5,[כָּ־]רַ֥,כָּ־,כָּ־,םוַיַּשְׁחִ֨יתוּ֙אֶת־יְב֣וּלהָאָ֔,,certeza
+62472f6a34,variante?,vogais acentos,5,כָּ־[רַ֥],רַ֥,רַ֥,רֶ,,certeza
+a9c80692df,variante?,consoantes,5,[]ענָ־,,,ץ,,certeza
+aadcb2d32d,variante?,vogais,5,[ע]נָ־,ע,ע,עַ,,certeza
+34840aa4cc,variante?,consoantes,5,ע[נָ־פַ֖]ל,נָ־פַ֖,נָ־פַ֖,ד־בּוֹאֲךָ֖עַזָּ֑הוְ,,certeza
+a88aa4ef9c,variante?,vogais acentos,5,פַ֖[ל],ל,ל,לֹֽ,,certeza
+5276c5b9e9,variante?,consoantes,5,[]שָׁ־,,,א־יַ,,certeza
+01a4099df9,variante?,vogais acentos,5,[שָׁ־],שָׁ־,שָׁ־,שְׁ,,certeza
+2330001c49,variante?,consoantes,5,[כָ֑],כָ֑,כָ֑,אִ֤ירוּמִֽחְיָה֙,,certeza
+423e4e2b60,variante?,vogais,5,[ב],ב,ב,בְּ,,certeza

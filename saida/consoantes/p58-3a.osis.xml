@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p58-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.11">
+<verse osisID="Judg.11.36"><milestone type="line" n="1"/>אשר עשה לך יהוה נקמות <milestone type="line" n="2"/><seg type="x-duvidosa">מאיביך</seg> מבני עמון</verse>
+<verse osisID="Judg.11.37">ותאמר <milestone type="line" n="3"/>אל אביה יעשה לי הדבר <milestone type="line" n="4"/>הזה הרפה ממני שנים <milestone type="line" n="5"/>חדשים ואלכה וירדתי על <milestone type="line" n="6"/>ההרים ואבכה על בתולי <milestone type="line" n="7"/>אנכי <seg type="x-ketiv"><seg type="x-duvidosa">ורעיתי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ורעיתי</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Judg.11.38">ויאמר לכי <milestone type="line" n="8"/>וישלח אותה שני חדשים <milestone type="line" n="9"/>ותלך היא ורעותיה <seg type="x-duvidosa">ותבך</seg> <milestone type="line" n="10"/>על בתוליה על ההרים</verse>
+<verse osisID="Judg.11.39"><milestone type="line" n="11"/>ויהי מקץ שנים חדשים <milestone type="line" n="12"/>ותשב אל אביה ויעש לה <milestone type="line" n="13"/>את נדרו אשר נדר והיא <milestone type="line" n="14"/>לא ידעה איש ותהי חק <milestone type="line" n="15"/>בישראל</verse>
+<verse osisID="Judg.11.40">מימים ימימה <milestone type="line" n="16"/>תלכנה בנות ישראל לתנות <milestone type="line" n="17"/>לבת יפתח הגלעדי ארבעת <milestone type="line" n="18"/>ימים בשנה</verse>
+</chapter>
+<chapter osisID="Judg.12">
+<verse osisID="Judg.12.1"><milestone type="line" n="19"/>ויצעק איש אפרים ויעבר <milestone type="line" n="20"/>צפונה ויאמרו ליפתח <milestone type="line" n="21"/>מדוע עברת להלחם בבני <milestone type="line" n="22"/>עמון <seg type="x-duvidosa">ולנו</seg> לא קראת ללכת <milestone type="line" n="23"/>עמך <seg type="x-duvidosa">ביתך</seg> נשרף עליך <milestone type="line" n="24"/>באש</verse>
+<verse osisID="Judg.12.2">ויאמר יפתח אליהם <milestone type="line" n="25"/>איש ריב הייתי אני ועמי <milestone type="line" n="26"/>ובני עמון מאד ואזעק <milestone type="line" n="27"/>אתכם ולא <seg type="x-duvidosa">הושעתם</seg> אותי <milestone type="line" n="28"/>מידם</verse>
+<verse osisID="Judg.12.3">ואראה כי אינך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

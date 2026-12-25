@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p68-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.1"><milestone type="line" n="4"/>ויצאו כל בני ישראל ותקהל <milestone type="line" n="5"/>העדה כאיש אחד למדן <milestone type="line" n="6"/>ועד באר שבע וארץ הגלעד <milestone type="line" n="7"/>אל יהוה המצפה</verse>
+<verse osisID="Judg.20.2">ויתיצבו <milestone type="line" n="8"/>פנות כל העם כל שבטי <milestone type="line" n="9"/>ישראל בקהל עם האלהים <milestone type="line" n="10"/>ארבע מאות אלף איש <milestone type="line" n="11"/>רגלי שלף חרב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

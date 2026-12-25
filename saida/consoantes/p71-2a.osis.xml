@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p71-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.21">
+<verse osisID="Judg.21.23"><milestone type="line" n="1"/>בנימן וישאו נשים למספרם <milestone type="line" n="2"/>מן <seg type="x-duvidosa">המחללות</seg> אשר גזלו <milestone type="line" n="3"/>וילכו וישובו אל נחלתם <milestone type="line" n="4"/>ויבנו את הערים וישבו <milestone type="line" n="5"/>בהם</verse>
+<verse osisID="Judg.21.24">ויתהלכו משם בני <milestone type="line" n="6"/>ישראל בעת ההיא איש <milestone type="line" n="7"/>לשבטו ולמשפחתו ויצאו <milestone type="line" n="8"/>משם איש לנחלתו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

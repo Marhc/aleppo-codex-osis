@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p65-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.18">
+<verse osisID="Judg.18.7"><milestone type="line" n="1"/>צדנים שקט ובטח ואין <milestone type="line" n="2"/>מכלים דבר בארץ יורש <milestone type="line" n="3"/>עצר <seg type="x-duvidosa">ורחקים</seg> המה <seg type="x-duvidosa">מצדנים</seg> <milestone type="line" n="4"/>ודבר אין להם עם אדם</verse>
+<verse osisID="Judg.18.8"><milestone type="line" n="5"/>ויבאו אל אחיהם צרעה <milestone type="line" n="6"/>ואשתאל ויאמרו להם <milestone type="line" n="7"/>אחיהם מה אתם</verse>
+<verse osisID="Judg.18.9">ויאמרו <milestone type="line" n="8"/>קומה ונעלה עליהם כי <milestone type="line" n="9"/>ראינו את הארץ והנה <milestone type="line" n="10"/>טובה מאד ואתם מחשים <milestone type="line" n="11"/>אל תעצלו ללכת לבא <milestone type="line" n="12"/>לרשת את הארץ</verse>
+<verse osisID="Judg.18.10">כבאכם <milestone type="line" n="13"/>תבאו אל עם בטח והארץ <milestone type="line" n="14"/>רחבת ידים כי נתנה אלהים <milestone type="line" n="15"/>בידכם מקום אשר אין <milestone type="line" n="16"/>שם מחסור כל דבר אשר <milestone type="line" n="17"/>בארץ</verse>
+<verse osisID="Judg.18.11">ויסעו משם ממשפחת <milestone type="line" n="18"/>הדני מצרעה ומאשתאל <milestone type="line" n="19"/>שש מאות איש חגור כלי <milestone type="line" n="20"/>מלחמה</verse>
+<verse osisID="Judg.18.12">ויעלו ויחנו בקרית <milestone type="line" n="21"/>יערים ביהודה על כן קראו <milestone type="line" n="22"/>למקום ההוא מחנה דן <milestone type="line" n="23"/>עד היום הזה הנה אחרי <milestone type="line" n="24"/>קרית יערים</verse>
+<verse osisID="Judg.18.13">ויעברו משם <milestone type="line" n="25"/>הר אפרים ויבאו עד בית <milestone type="line" n="26"/>מיכה</verse>
+<verse osisID="Judg.18.14">ויענו חמשת האנשים <milestone type="line" n="27"/>ההלכים <seg type="x-duvidosa">לרגל</seg> את הארץ <milestone type="line" n="28"/>ליש ויאמרו אל אחיהם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

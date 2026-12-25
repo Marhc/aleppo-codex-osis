@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p57-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.11">
+<verse osisID="Judg.11.2"><milestone type="line" n="1"/>אשה אחרת אתה</verse>
+<verse osisID="Judg.11.3">ויברח <milestone type="line" n="2"/>יפתח מפני אחיו וישב <milestone type="line" n="3"/>בארץ טוב ויתלקטו אל <milestone type="line" n="4"/>יפתח אנשים ריקים <seg type="x-duvidosa">ויצאועמו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

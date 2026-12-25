@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a28a52baa0,conferir,,20,[אֲ]נָשִׁ֔ים,אֲ,אֲ,אֲ,,certeza
+1b51b1b535,variante?,vogais,20,בִנְיָ[מֶ֖]ן,מֶ֖,מֶ֖,מִ֖,,certeza
+11c6eb6f58,conferir,,22,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+3aef2fea55,conferir,,22,נִ[הְ]יְתָ֖ה,הְ,הְ,הְ,,certeza
+bd91e693e5,conferir,,23,הָ[אֲ]נָשִׁ֨ים,אֲ,אֲ,אֲ,,certeza
+e83dcad066,variante?,acentos,23,בְּ[נֵ]י־,נֵ,נֵ,נֵֽ,,certeza
+fc2afe6125,leitura,acentos,24,בְלִ[יַּ֜]עַל,יַּ֜,יַּ֞,יַּ֜,,certeza
+ef2cf9e989,conferir,,24,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+bb2fdd375d,leitura,consoantes,24,בַּגִּ[בְ]עָה֨,בְ,כְ,בְ,,certeza
+54f258c075,conferir,,25,וּנְבַ[עֲ]רָ֥ה,עֲ,עֲ,עֲ,,certeza
+799267291f,variante?,vogais,27,[בִ]נְיָמִ֔ן,בִ,בִ,בִּ,,certeza
+6f17dcd600,qere esperado,qere,26,אָבוּ֨ [+],sem nota,sem nota,בני,,revisar

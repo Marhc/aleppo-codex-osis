@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p54-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.19"><milestone type="line" n="1"/>ירבעל ועם ביתו היום <milestone type="line" n="2"/>הזה שמחו באבימלך <milestone type="line" n="3"/>וישמח גם הוא בכם</verse>
+<verse osisID="Judg.9.20">ואם <milestone type="line" n="4"/>אין תצא אש מאבימלך <milestone type="line" n="5"/>ותאכל את בעלי שכם <milestone type="line" n="6"/>ואת בית מלוא ותצא אש <milestone type="line" n="7"/>מבעלי שכם ומבית מלוא <milestone type="line" n="8"/>ותאכל את אבימלך</verse>
+<verse osisID="Judg.9.21">וינס <milestone type="line" n="9"/>יותם ויברח וילך בארה <milestone type="line" n="10"/>וישב שם מפני אבימלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

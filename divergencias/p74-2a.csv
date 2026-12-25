@@ -1,0 +1,17 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d41a37296d,leitura,acentos,1,קָ[רָ֖]אתִי,רָ֖,רָ֥,רָ֖,,certeza
+c06e4e2b91,leitura,consoantes,2,שְׁ[כָ֑]ב,כָ֑,בָ֑,כָ֑,,certeza
+0c0d28be67,leitura,acentos,3,עוֹ[ד],ד,ד֘,ד֮,,certeza
+eff03553ad,leitura,acentos,4,שְׁמוּ[אֵ]ל,אֵ,אֵ֥,אֵ,,certeza
+d738344f2e,variante?,acentos,4,שְׁמוּאֵ[ל],ל,ל,ל֒,,certeza
+d36267933f,leitura,vogais,4,[וַ]יָּ֤קָם,וַ,וַֹ,וַ,,certeza
+390da7a665,leitura,acentos,6,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+d30deafdf6,variante?,acentos,6,קָרָ֥א[תִ֥]י,תִ֥,תִ֥,תִ,,certeza
+099b21d003,leitura,consoantes,9,אֵלָ֖[ה],ה,יו,יו,,certeza
+09057bf315,leitura,acentos,10,קְ[רֹ֥]א־,רֹ֥,רֹ֖,רֹ,,certeza
+b39e3b1a5c,leitura,acentos,10,שְׁמוּאֵ[ל֘],ל֘,ל֩,ל֮,,certeza
+01a1c0fc53,variante?,consoantes,11,בַּשְּׁלִ[]ישִׁת֒,,,שִׁ,,certeza
+882163e189,variante?,consoantes,11,בַּשְּׁלִי[שִׁ]ת֒,שִׁ,שִׁ,,,certeza
+f18f3ec865,leitura,acentos,14,לִשְׁמוּאֵ[ל֘],ל֘,ל֨,ל֮,,certeza
+b3a4b03290,leitura,acentos,19,וַיִּקְ[רָ֥]א,רָ֥,רָ֖,רָ֥,,certeza
+2c47b5a834,variante?,consoantes,20,[בְ]פַ֥עַם־,בְ,בְ,כְ,,certeza

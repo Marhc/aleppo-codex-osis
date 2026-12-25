@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p78-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.7">
+<verse osisID="1Sam.7.6"><milestone type="line" n="1"/>שמואל את בני ישראל <milestone type="line" n="2"/>במצפה</verse>
+<verse osisID="1Sam.7.7">וישמעו פלשתים <milestone type="line" n="3"/>כי התקבצו בני ישראל <milestone type="line" n="4"/>המצפתה ויעלו סרני <milestone type="line" n="5"/>פלשתים אל ישראל <milestone type="line" n="6"/>וישמעו בני ישראל <milestone type="line" n="7"/>ויראו מפני פלשתים</verse>
+<verse osisID="1Sam.7.8"><milestone type="line" n="8"/>ויאמרו בני ישראל אל <milestone type="line" n="9"/>שמואל אל תחרש ממנו <milestone type="line" n="10"/>מזעק אל יהוה אלהינו <milestone type="line" n="11"/>וישענו מיד פלשתים</verse>
+<verse osisID="1Sam.7.9"><milestone type="line" n="12"/>ויקח שמואל טלה חלב <milestone type="line" n="13"/>אחד <seg type="x-ketiv">ויעלה</seg><note type="variant" subType="x-incerta"><catchWord>ויעלה</catchWord><rdg type="x-qere-sem-nota"/></note> עולה כליל <milestone type="line" n="14"/><seg type="x-duvidosa">ליהוה</seg> ויזעק שמואל <milestone type="line" n="15"/>אל יהוה בעד ישראל <milestone type="line" n="16"/><seg type="x-duvidosa">ויענהו</seg> יהוה</verse>
+<verse osisID="1Sam.7.10">ויהי שמואל <milestone type="line" n="17"/>מעלה העולה ופלשתים <milestone type="line" n="18"/>נגשו למלחמה בישראל <milestone type="line" n="19"/>וירעם יהוה בקול גדול <milestone type="line" n="20"/>ביום ההוא על פלשתים <milestone type="line" n="21"/>ויהמם וינגפו לפני ישראל</verse>
+<verse osisID="1Sam.7.11"><milestone type="line" n="22"/>ויצאו <seg type="x-duvidosa">אנשי</seg> ישראל מן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

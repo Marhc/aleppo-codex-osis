@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p46-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.5">
+<verse osisID="Judg.5.1"><milestone type="line" n="12"/>ותשר דבורה וברק בן <seg type="x-duvidosa">אבינעםביוםההוא</seg> <milestone type="line" n="13"/>לאמר</verse>
+<verse osisID="Judg.5.2">בפרע <seg type="x-duvidosa">פר<milestone type="line" n="14"/>עותבישראלבהתנדבע</seg> ם ברכו יהוה</verse>
+<verse osisID="Judg.5.3"><milestone type="line" n="15"/><seg type="x-duvidosa">שמעומלכיםהאזינו</seg> <seg type="x-duvidosa">רזנים</seg> אנכי <seg type="x-duvidosa">ליהוה<milestone type="line" n="16"/>אנכיאשירהאזמר</seg> ליהוה אלהי ישראל</verse>
+<verse osisID="Judg.5.4"><milestone type="line" n="17"/><seg type="x-duvidosa">יהוהבצאתך</seg> משעיר בצעדך <seg type="x-duvidosa">משדהאדוםארץ</seg> <milestone type="line" n="18"/>רעשה גם שמים <seg type="x-duvidosa">נטפו<milestone type="line" n="19"/>גםעביםנטפו</seg> <seg type="x-duvidosa">מיםהריםנזלו<milestone type="line" n="20"/>סינימפנייהוהאלהיישראל<milestone type="line" n="21"/>ענתבימייעלחז<milestone type="line" n="22"/>נתיבותילכוארחותעקלקלו<milestone type="line" n="23"/>חדלועדשקמתידבורה<milestone type="line" n="24"/>אלהיםחדשיםאזלחםשערי<milestone type="line" n="25"/>ורמחבארבעיםאל<milestone type="line" n="26"/>לחוקקיישראל<milestone type="line" n="27"/>יהוהרכביאתנות</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

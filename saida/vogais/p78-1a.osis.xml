@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p78-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.7">
+<verse osisID="1Sam.7.1"><milestone type="line" n="1"/>קִרְיַת יְעָרִים וַיַּעֲלוּ אֶת אֲרוֹן <milestone type="line" n="2"/>יְהוָה וַיָּבִאוּ אֹתוֹ אֶל בֵּית <milestone type="line" n="3"/>אֲבִינָדָב בַּגִּבְעָה וְאֶת אֶלְעָזָר <milestone type="line" n="4"/>בְּנוֹ קִדְּשׁוּ לִשְׁמֹר אֶת אֲרוֹן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

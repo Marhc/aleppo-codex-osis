@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p77-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.6">
+<verse osisID="1Sam.6.17"><milestone type="line" n="1"/>אֲשֶׁר הֵשִׁיבוּ פְלִשְׁתִּים <milestone type="line" n="2"/>אָשָׁם לַיהוָה לְאַשְׁדּוֹד <milestone type="line" n="3"/>אֶחָד לְעַזָּה <milestone type="line" n="4"/>אֶחָד לְאַשְׁקְלוֹן <milestone type="line" n="5"/>אֶחָד לְגַת <milestone type="line" n="6"/>אֶחָד לְעֶקְרוֹן <milestone type="line" n="7"/>אֶחָד</verse>
+<verse osisID="1Sam.6.18">וְעַכְבְּרֵי הַזָּהָב <milestone type="line" n="8"/>מִסְפַּר כָּל עָרֵי פְלִשְׁתִּים <milestone type="line" n="9"/>לַחֲמֵשֶׁת הַסְּרָנִים מֵעִיר <milestone type="line" n="10"/>מִבְצָר וְעַד כֹּפֶר הַפְּרָזִי <milestone type="line" n="11"/>וְעַד אָבֵל הַגְּדוֹלָה אֲשֶׁר <milestone type="line" n="12"/>הִנִּיחוּ עָלֶיהָ אֵת אֲרוֹן <milestone type="line" n="13"/>יְהוָה עַד הַיּוֹם הַזֶּה בִּשְׂדֵה <milestone type="line" n="14"/>יְהוֹשֻׁעַ בֵּית הַשִּׁמְשִׁי</verse>
+<verse osisID="1Sam.6.19">וַיַּךְ <milestone type="line" n="15"/>בְּאַנְשֵׁי בֵית שֶׁמֶשׁ כִּי רָאוּ <milestone type="line" n="16"/>בַּאֲרוֹן יְהוָה וַיַּךְ בָּעָם <milestone type="line" n="17"/>שִׁבְעִים אִישׁ חֲמִשִּׁים <milestone type="line" n="18"/>אֶלֶף אִישׁ וַיִּתְאַבְּלוּ הָעָם <milestone type="line" n="19"/>כִּי הִכָּה יְהוָה בָּעָם מַכָּה <milestone type="line" n="20"/>גְדוֹלָה</verse>
+<verse osisID="1Sam.6.20">וַיֹּאמְרוּ אַנְשֵׁי בֵית <milestone type="line" n="21"/>שֶׁמֶשׁ מִי יוּכַל לַעֲמֹד לִפְנֵי <milestone type="line" n="22"/>יְהוָה הָאֱלֹהִים הַקָּדוֹשׁ <milestone type="line" n="23"/>הַזֶּה וְאֶל מִי יַעֲלֶה מֵעָלֵינוּ</verse>
+<verse osisID="1Sam.6.21"><milestone type="line" n="24"/>וַיִּשְׁלְחוּ מַלְאָכִים אֶל <milestone type="line" n="25"/>יוֹשְׁבֵי קִרְיַת יְעָרִים לֵאמֹר <milestone type="line" n="26"/>הֵשִׁבוּ פְלִשְׁתִּים אֶת אֲרוֹן <milestone type="line" n="27"/>יְהוָה רְדוּ הַעֲלוּ אֹתוֹ <milestone type="line" n="28"/>אֲלֵיכֶם</verse>
+</chapter>
+<chapter osisID="1Sam.7">
+<verse osisID="1Sam.7.1">וַיָּבֹאוּ <seg type="x-duvidosa">אַנְשֵׁיקִרְ</seg> <seg type="x-duvidosa">ית</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

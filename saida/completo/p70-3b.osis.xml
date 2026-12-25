@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p70-3b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.21">
+<verse osisID="Judg.21.13"><milestone type="line" n="21"/>וַֽיִּשְׁלְחוּ֙ כָּל־הָ֣עֵדָ֔ה וַֽיְדַבְּרוּ֙ <milestone type="line" n="22"/>אֶל־בְּנֵ֣י בִנְיָמִ֔ן אֲשֶׁ֖ר בְּסֶ֣לַע <milestone type="line" n="23"/>רִמּ֑וֹן וַיִּקְרְא֥וּ לָהֶ֖ם שָׁלֽוֹם</verse>
+<verse osisID="Judg.21.14"><milestone type="line" n="24"/>וַיָּ֤שָׁב בִּנְיָמִן֙ בָּעֵ֣ת הַהִ֔יא <milestone type="line" n="25"/>וַיִּתְּנ֤וּ לָהֶם֙ הַנָּשִׁ֔ים אֲשֶׁ֣ר <milestone type="line" n="26"/>חִיּ֔וּ מִנְּשֵׁ֖י יָבֵ֣שׁ גִּלְעָ֑ד וְלֹא־<milestone type="line" n="27"/>מָצְא֥וּ לָהֶ֖ם כֵּֽן</verse>
+<verse osisID="Judg.21.15">וְהָעָ֥ם נִחָ֖ם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

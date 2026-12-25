@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p42-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.1">
+<verse osisID="Judg.1.27"><milestone type="line" n="14"/><seg type="x-duvidosa">וְלֹ֥א־</seg>הוֹרִ֣ישׁ מְנַשֶּׁ֗ה אֶת־<milestone type="line" n="15"/>בֵּית־שְׁאָ֣ן וְאֶת־בְּנוֹתֶיהָ֮ <milestone type="line" n="16"/>וְאֶת־תַּעְנַ֣ךְ וְאֶת־בְּנֹתֶיהָ֒ <milestone type="line" n="17"/>וְאֶת־<seg type="x-ketiv"><seg type="x-duvidosa">יֹשְׁבֵ֨</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישב</catchWord><rdg type="x-qere-sem-nota"/></note> ד֜וֹר וְאֶת־בְּנוֹתֶ֗יהָ <milestone type="line" n="18"/>וְאֶת־יוֹשְׁבֵ֤י יִבְלְעָם֙ וְאֶת־<milestone type="line" n="19"/>בְּנֹתֶ֔יהָ וְאֶת־יוֹשְׁבֵ֥י מְגִדּ֖וֹ <milestone type="line" n="20"/>וְאֶת־בְּנוֹתֶ֑יהָ וַיּ֨וֹאֶל֙ הַֽכְּנַעֲנִ֔י <milestone type="line" n="21"/>לָשֶׁ֖בֶת בָּאָ֥רֶץ הַזֹּֽאת</verse>
+<verse osisID="Judg.1.28">וַֽיְהִי֙ <milestone type="line" n="22"/>כִּֽי־חָזַ֣ק יִשְׂרָאֵ֔ל וַיָּ֥שֶׂם אֶת־<milestone type="line" n="23"/>הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖ישׁ <milestone type="line" n="24"/>לֹ֥א הוֹרִישֽׁוֹ</verse>
+<verse osisID="Judg.1.29"><milestone type="line" n="25"/>וְאֶפְרַ֨יִם֙ לֹ֣א הוֹרִ֔ישׁ <milestone type="line" n="26"/>אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר <milestone type="line" n="27"/>וַיֵּ֧שֶׁב <seg type="x-duvidosa">הַֽכְּנַעֲנִ֛י</seg> בְּקִרְבּ֖וֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p75-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.4">
+<verse osisID="1Sam.4.1"><milestone type="line" n="3"/>וַיְהִ֥י דְבַר־שְׁמוּאֵ֖ל לְכָל־<seg type="x-duvidosa">יִשְׂרָאֵ֑ל</seg> <milestone type="line" n="4"/>וַיֵּצֵ֣א יִשְׂרָאֵל֩ לִקְרַ֨את פְּלִשְׁתִּ֜ים <milestone type="line" n="5"/>לַמִּלְחָמָ֗ה <seg type="x-duvidosa">וַֽיַּחֲנוּ֙</seg> עַל־הָאֶ֣בֶן <milestone type="line" n="6"/>הָעֵ֔זֶר וּפְלִשְׁתִּ֖ים חָנ֥וּ בַאֲפֵֽק</verse>
+<verse osisID="1Sam.4.2"><milestone type="line" n="7"/>וַיַּעַרְכ֨וּ פְלִשְׁתִּ֜ים לִקְרַ֣את <milestone type="line" n="8"/>יִשְׂרָאֵ֗ל וַתִּטֹּשׁ֙ הַמִּלְחָמָ֔ה <milestone type="line" n="9"/>וַיִּנָּ֥גֶף יִשְׂרָאֵ֖ל לִפְנֵ֣י פְלִשְׁתִּ֑ים <milestone type="line" n="10"/>וַיַּכּ֤וּ <seg type="x-duvidosa">בַמַּעֲרָכָה֙</seg> בַּשָּׂדֶ֔ה כְּאַרְבַּ֥עַת <milestone type="line" n="11"/>אֲלָפִ֖ים אִֽישׁ</verse>
+<verse osisID="1Sam.4.3">וַיָּבֹ֣א הָעָם֮ אֶל־<milestone type="line" n="12"/>הַֽמַּחֲנֶה֒ וַיֹּֽאמְרוּ֙ זִקְנֵ֣י יִשְׂרָאֵ֔ל <milestone type="line" n="13"/>לָ֣מָּה נְגָפָ֧נוּ יְהוָ֛ה הַיּ֖וֹם לִפְנֵ֣י <milestone type="line" n="14"/>פְלִשְׁתִּ֑ים נִקְחָ֧ה אֵלֵ֣ינוּ <milestone type="line" n="15"/>מִשִּׁלֹ֗ה אֶת־אֲרוֹן֙ בְּרִ֣ית יְהוָ֔ה <milestone type="line" n="16"/>וְיָבֹ֣א בְקִרְבֵּ֔נוּ וְיֹשִׁעֵ֖נוּ מִכַּ֥ף <milestone type="line" n="17"/>אֹיְבֵֽינוּ</verse>
+<verse osisID="1Sam.4.4">וַיִּשְׁלַ֤ח הָעָם֙ <seg type="x-duvidosa">שִׁלֹ֔ה</seg> <milestone type="line" n="18"/>וַיִּשְׂא֣וּ מִשָּׁ֗ם אֵ֣ת אֲר֧וֹן בְּרִית־<milestone type="line" n="19"/>יְהוָ֛ה צְבָא֖וֹת יֹשֵׁ֣ב הַכְּרֻבִ֑ים <milestone type="line" n="20"/>וְשָׁ֞ם שְׁנֵ֣י <seg type="x-duvidosa">בְנֵֽי־</seg><seg type="x-duvidosa">עֵלִ֗י</seg> עִם־אֲרוֹן֙ <milestone type="line" n="21"/>בְּרִ֣ית הָאֱלֹהִ֔ים חָפְנִ֖י <seg type="x-duvidosa">וּפִֽינְחָֽס</seg></verse>
+<verse osisID="1Sam.4.5"><milestone type="line" n="22"/>וַיְהִ֗י כְּב֨וֹא אֲר֤וֹן בְּרִית־יְהוָה֙ <milestone type="line" n="23"/>אֶל־הַֽמַּחֲנֶ֔ה וַיָּרִ֥עוּ כָל־יִשְׂרָאֵ֖ל <milestone type="line" n="24"/>תְּרוּעָ֣ה גְדוֹלָ֑ה וַתֵּהֹ֖ם הָאָֽרֶץ</verse>
+<verse osisID="1Sam.4.6"><milestone type="line" n="25"/>וַיִּשְׁמְע֤וּ פְלִשְׁתִּים֙ אֶת־ק֣וֹל <milestone type="line" n="26"/>הַתְּרוּעָ֔ה וַיֹּ֣אמְר֔וּ <seg type="x-duvidosa">מֶ֠ה</seg> ק֣וֹל <milestone type="line" n="27"/>הַתְּרוּעָ֧ה הַגְּדוֹלָ֛ה הַזֹּ֖את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

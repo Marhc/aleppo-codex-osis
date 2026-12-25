@@ -1,0 +1,39 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+d775823227,variante?,acentos,12,בַּ[יּ֥]וֹם,יּ֥,יּ֥,יּ֣,,certeza
+4e30e5ee5f,variante?,acentos,12,הַ[ה֖]וּא,ה֖,ה֖,ה֔,,certeza
+93da71e202,variante?,consoantes,13,[]רָ־אֵ֔ל,,,אֵ֖תיָבִ֣יןמֶֽלֶךְ־כְּנָ֑עַןלִפְנֵ֖יבְּנֵ֥ייִשְׂ,,certeza
+7200053937,variante?,acentos,13,[רָ־]אֵ֔ל,רָ־,רָ־,רָ,,certeza
+f3879eb87f,variante?,acentos,13,רָ־[אֵ֔]ל,אֵ֔,אֵ֔,אֵֽ,,certeza
+2da96d897b,variante?,consoantes,13,[בְּהִ]תְ,בְּהִ,בְּהִ,וַ,,certeza
+a401f5baf5,variante?,vogais acentos,13,בְּהִ[תְ],תְ,תְ,תֵּ֜,,certeza
+3a69294800,variante?,consoantes,13,[נַ]דֵּ֖,נַ,נַ,לֶךְיַ֤,,certeza
+bbf8e9e9eb,variante?,vogais acentos,13,נַ[דֵּ֖],דֵּ֖,דֵּ֖,ד,,certeza
+eda0419851,variante?,vogais,13,[ב],ב,ב,בְּ,,certeza
+25d027a696,variante?,consoantes,14,[]שִׁ־,,,נֵֽי־יִ,,certeza
+0b0eeac26c,variante?,vogais acentos,14,[שִׁ־],שִׁ־,שִׁ־,שְׂ,,certeza
+66fd76930e,variante?,consoantes,14,[מְ],מְ,מְ,רָאֵל֙הָל֣וֹךְוְקָשָׁ֔ה,,certeza
+2937afe5ac,variante?,vogais acentos,14,[ע֣],ע֣,ע֣,עַ֖,,certeza
+7165dc6819,variante?,consoantes,14,[וּ],וּ,וּ,ליָבִ֣ין,,certeza
+b669ba6d00,variante?,vogais acentos,14,[מְ]לָ,מְ,מְ,מֶֽ,,certeza
+1b6d618f39,variante?,vogais,14,מְ[לָ],לָ,לָ,לֶ,,certeza
+9750782902,variante?,consoantes,14,[]כִ֔־ים,,,ךְ־,,certeza
+52b1285a43,variante?,vogais acentos,14,[כִ֔־]ים,כִ֔־,כִ֔־,כְּ,,certeza
+297f92cf3f,variante?,consoantes,14,כִ֔־[יםהַ],יםהַ,יםהַ,נָ֑עַןעַ֚ד,,certeza
+a106b49b07,conferir,,14,[אֲ]זִ֖ינוּשִׁ֔ירָ,אֲ,אֲ,אֲ,,certeza
+cd10eea66d,variante?,consoantes,14,אֲ[זִ֖ינוּ]שִׁ֔ירָ,זִ֖ינוּ,זִ֖ינוּ,,,certeza
+73a004a7e8,leitura,vogais acentos,15,אֲזִ֖ינוּ[שִׁ֔]ירָ,שִׁ֔,שִׁ,שֶׁ֣,,certeza
+8ccef8be99,variante?,consoantes,15,אֲזִ֖ינוּשִׁ֔[י]רָ,י,י,,,certeza
+8e3157c2fd,variante?,vogais,15,אֲזִ֖ינוּשִׁ֔י[רָ],רָ,רָ,ר,,certeza
+821128fd86,variante?,vogais,15,[ה]אֲזַמֵּ֕ריְהוָ֗הבְּצֵ,ה,ה,הִ,,certeza
+8a8e772dac,variante?,consoantes,15,ה[אֲזַמֵּ֕]ריְהוָ֗הבְּצֵ,אֲזַמֵּ֕,אֲזַמֵּ֕,כְ,,certeza
+98a5814b5d,variante?,vogais acentos,15,האֲזַמֵּ֕[ר]יְהוָ֗הבְּצֵ,ר,ר,רִ֔,,certeza
+2c2cf1ede3,variante?,vogais,16,האֲזַמֵּ֕ר[יְ]הוָ֗הבְּצֵ,יְ,יְ,י,,certeza
+57e24f8d5b,variante?,consoantes,16,האֲזַמֵּ֕ריְ[ה]וָ֗הבְּצֵ,ה,ה,ת,,certeza
+e88f0807e9,variante?,vogais acentos,16,האֲזַמֵּ֕ריְה[וָ֗]הבְּצֵ,וָ֗,וָ֗,וּ,,certeza
+8cb3df77af,variante?,consoantes,16,האֲזַמֵּ֕ריְהוָ֗[הבְּצֵ],הבְּצֵ,הבְּצֵ,,,certeza
+47cf4be31c,variante?,vogais acentos,16,[א]תְךָ֣,א,א,אֵ֖,,certeza
+0a2bae82e6,variante?,vogais,16,א[תְ]ךָ֣,תְ,תְ,ת,,certeza
+15a5c4a741,leitura,consoantes,16,אתְ[ךָ֣יוֹםאֶ֣רֶץגַּםעָ]בִ֖י,ךָ֣יוֹםאֶ֣רֶץגַּםעָ,ךָ֤וֹםאֶ֣רֶץגַּםעָ,יָ,,certeza
+85a82dd8c0,variante?,acentos,18,יוֹםאֶ֣רֶץגַּםעָ[בִ֖]י,בִ֖,בִ֖,בִ֥,,certeza
+98a62ed0bc,variante?,consoantes,18,[ם־]נָ֥טְפוּ,ם־,ם־,ןמֶֽלֶךְ־כְּ,,certeza
+5b7244a464,variante?,consoantes,18,ם־נָ֥[טְפוּ],טְפוּ,טְפוּ,עַן,,certeza

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p77-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.6">
+<verse osisID="1Sam.6.5"><milestone type="line" n="1"/>הארץ ונתתם לאלהי ישראל <milestone type="line" n="2"/>כבוד אולי יקל את ידו <milestone type="line" n="3"/>מעליכם ומעל אלהיכם ומעל <milestone type="line" n="4"/>ארצכם</verse>
+<verse osisID="1Sam.6.6">ולמה תכבדו את <milestone type="line" n="5"/>לבבכם כאשר כבדו מצרים <milestone type="line" n="6"/>ופרעה את לבם הלוא <milestone type="line" n="7"/>כאשר התעלל בהם <milestone type="line" n="8"/>וישלחום וילכו</verse>
+<verse osisID="1Sam.6.7">ועתה קחו <milestone type="line" n="9"/>ועשו עגלה חדשה אחת <milestone type="line" n="10"/>ושתי פרות עלות אשר לא <milestone type="line" n="11"/>עלה עליהם על ואסרתם <milestone type="line" n="12"/>את הפרות בעגלה <seg type="x-duvidosa">והשיבתם</seg> <milestone type="line" n="13"/>בניהם מאחריהם הביתה</verse>
+<verse osisID="1Sam.6.8"><milestone type="line" n="14"/>ולקחתם את ארון יהוה <milestone type="line" n="15"/>ונתתם אתו אל העגלה <milestone type="line" n="16"/>ואת כלי הזהב אשר השבתם <milestone type="line" n="17"/>לו אשם תשימו בארגז <milestone type="line" n="18"/>מצדו ושלחתם אתו <seg type="x-duvidosa">והלך</seg></verse>
+<verse osisID="1Sam.6.9"><milestone type="line" n="19"/>וראיתם אם דרך גבולו <milestone type="line" n="20"/>יעלה בית שמש הוא <milestone type="line" n="21"/>עשה לנו את הרעה הגדולה <milestone type="line" n="22"/>הזאת ואם לא וידענו כי <milestone type="line" n="23"/>לא ידו נגעה בנו מקרה <milestone type="line" n="24"/>הוא היה לנו</verse>
+<verse osisID="1Sam.6.10">ויעשו <milestone type="line" n="25"/>האנשים כן ויקחו שתי <milestone type="line" n="26"/>פרות עלות ויאסרום <milestone type="line" n="27"/>בעגלה ואת בניהם כלו <milestone type="line" n="28"/>בבית</verse>
+<verse osisID="1Sam.6.11">וישמו את ארון יהוה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

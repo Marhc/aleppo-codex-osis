@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p66-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.19">
+<verse osisID="Judg.19.1"><milestone type="line" n="18"/><seg type="x-duvidosa">ויהי</seg> בימים ההם ומלך אין <milestone type="line" n="19"/>בישראל ויהי איש לוי <milestone type="line" n="20"/><seg type="x-duvidosa">גר</seg> בירכתי הר אפרים <milestone type="line" n="21"/><seg type="x-duvidosa">ויקח</seg> לו אשה פילגש <milestone type="line" n="22"/>מבית לחם יהודה</verse>
+<verse osisID="Judg.19.2">ותזנה <milestone type="line" n="23"/>עליו פילגשו ותלך מאתו <milestone type="line" n="24"/>אל בית אביה אל בית <milestone type="line" n="25"/>לחם יהודה ותהי שם ימים <milestone type="line" n="26"/>ארבעה חדשים</verse>
+<verse osisID="Judg.19.3">ויקם <milestone type="line" n="27"/>אישה וילך אחריה לדבר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

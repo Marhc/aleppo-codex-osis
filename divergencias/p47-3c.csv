@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+61534835a4,leitura,consoantes,13,[אָשֵׁ֔ר],אָשֵׁ֔ר,אָשֶׁ֗ר,לָ֣מָּה,,certeza
+5a5094114e,variante?,acentos,13,יָ[שַׁ]ב֨לְח֣וֹףזְ,שַׁ,שַׁ,שַׁ֗,,certeza
+40a6bc5b8b,variante?,vogais acentos,13,יָשַׁ[ב֨]לְח֣וֹףזְ,ב֨,ב֨,בְ,,certeza
+ea30a5ea51,variante?,consoantes,13,יָשַׁב֨[לְח֣וֹףזְ],לְח֣וֹףזְ,לְח֣וֹףזְ,תָּ,,certeza
+ad427691c0,variante?,vogais acentos,14,[בֻ]ל֗וּן,בֻ,בֻ,בֵּ֚,,certeza
+111cec101c,variante?,consoantes,14,בֻ[ל֗וּ]ן,ל֗וּ,ל֗וּ,י,,certeza
+2a3ec18f89,variante?,consoantes,15,[וְנַ]פְתָּ,וְנַ,וְנַ,הַֽמִּשְׁ,,certeza
+3c74d53cce,variante?,vogais,15,וְנַ[פְ]תָּ,פְ,פְ,פְּ,,certeza
+59b965218b,variante?,vogais acentos,15,וְנַפְ[תָּ],תָּ,תָּ,תַ֔,,certeza
+40770f7e50,variante?,consoantes,15,[]לִ֑י,,,יִםלִשְׁמֹ֖עַשְׁרִק֣וֹתעֲדָרִ֑יםלִפְלַגּ֣וֹתרְאוּבֵ֔ןגְּדוֹ,,certeza
+0a0dfc6286,variante?,acentos,15,[לִ֑]י,לִ֑,לִ֑,לִ֖,,certeza
+e2d2aa24ca,variante?,consoantes,15,[עַ֖־],עַ֖־,עַ֖־,םחִקְרֵי־,,certeza
+cf8e2958e2,variante?,vogais acentos,15,[ל]מְרוֹמֵ֥י,ל,ל,לֵֽ,,certeza
+1f9ecec92f,variante?,consoantes,15,ל[מְרוֹמֵ֥י],מְרוֹמֵ֥י,מְרוֹמֵ֥י,ב,,certeza

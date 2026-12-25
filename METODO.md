@@ -58,6 +58,8 @@ O texto é diplomático: traz o que se vê no manuscrito, não o que se esperava
 
 - Se a foto é clara, vale a foto, por estranha que seja a palavra.
 - Se a foto admite duas letras ou dois sinais, fica o que o revisor acha mais parecido com o traço, marcado como incerto.
+- Um sinal só entra no texto se algo se vê no lugar dele. Se a forma é difícil de distinguir, mas combina com um sinal conhecido, entra marcado como incerto; se nem isso se vê, fica fora, e a nota avisa.
+- A nota precisa fazer sentido para quem não conhece o caso: diz o que está errado na letra ou na foto. Ponto sem problema não leva nota.
 - O sentido, o uso no próprio livro e outros códices não mudam o texto. Aparecem em nota (`notas.csv`: o ponto e a explicação em português e inglês), que descreve o que se vê, sem afirmar que o copista errou. O programa acrescenta a cada nota a palavra do controle naquele lugar. As notas saem no OSIS (`<note type="x-leitura">`) e no fim do `.txt`.
 - O que um arranjo toma do controle, como a divisão de palavras e o maqqef, precisa estar dito no próprio arquivo.
 

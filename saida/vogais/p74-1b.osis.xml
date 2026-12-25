@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p74-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.3">
+<verse osisID="1Sam.3.1"><milestone type="line" n="15"/>וְהַנַּעַר שְׁמוּאֵל מְשָׁרֵת אֶת <milestone type="line" n="16"/>יְהוָה לִפְנֵי עֵלִי וּדְבַר יְהוָה <milestone type="line" n="17"/>הָיָה יָקָר בַּיָּמִים הָהֵם אֵין <milestone type="line" n="18"/>חָזוֹן נִפְרָץ</verse>
+<verse osisID="1Sam.3.2">וַיְהִי <milestone type="line" n="19"/>בַּיּוֹם הַהוּא וְעֵלִי שֹׁכֵב <milestone type="line" n="20"/><seg type="x-duvidosa">בִּמְקמוֹ</seg> <seg type="x-ketiv">וְעֵינָו</seg><note type="variant" subType="x-incerta"><catchWord>ועינו</catchWord><rdg type="x-qere-sem-nota"/></note> הֵחֵלּוּ כֵהוֹת <milestone type="line" n="21"/>לֹא יוּכַל לִרְאוֹת</verse>
+<verse osisID="1Sam.3.3">וְנֵר אֱלֹהִים <milestone type="line" n="22"/>טֶרֶם יִכְבֶּה וּשְׁמוּאֵל שֹׁכֵב <milestone type="line" n="23"/>בְּהֵיכַל יְהוָה אֲשֶׁר שָׁם אֲרוֹן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

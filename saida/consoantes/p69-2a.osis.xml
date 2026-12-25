@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p69-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.28"><milestone type="line" n="1"/>אלעזר בן אהרן עמד לפניו <milestone type="line" n="2"/>בימים ההם לאמר האוסף <milestone type="line" n="3"/>עוד לצאת למלחמה עם <milestone type="line" n="4"/>בני בנימן אחי אם אחדל <milestone type="line" n="5"/>ויאמר יהוה עלו כי מחר <milestone type="line" n="6"/>אתננו בידך</verse>
+<verse osisID="Judg.20.29">וישם ישראל <milestone type="line" n="7"/>ארבים אל הגבעה סביב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

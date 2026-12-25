@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0db11ece1d,leitura,consoantes,4,וַיִּ[כְ]כּ֥וּ,כְ,בְ,בְ,,certeza
+53f37dd6b2,conferir,,5,אַ[חֲ]רֵ֤י,חֲ,חֲ,חֲ,,certeza
+76b49236f9,leitura,acentos,5,הַבָּקָ[ר֨],ר֨,ר,ר֙,,certeza
+c4f5c66003,variante?,acentos,7,[וַ֨]יְסַפְּרוּ־,וַ֨,וַ֨,וַ,,certeza
+bf58e2a8a3,variante?,acentos,7,וַ֨יְ[סַ]פְּרוּ־,סַ,סַ,סַ֨,,certeza
+086d5d1da1,leitura,consoantes,7,דִּ[כְ]רֵ֖י,כְ,בְ,בְ,,certeza
+fe7a2f68a2,leitura,vogais acentos,8,[ר֥]וּחַ־,ר֥,רְ,רֽ,,certeza
+348143c5ae,leitura,vogais acentos,8,ר֥[וּ]חַ־,וּ,וַּ֣,וּ,,certeza
+f47d038f53,leitura,vogais,8,ר֥וּ[חַ־],חַ־,ח־,חַ־,,certeza
+103f24b110,conferir,,9,[אֱ]לֹהִים֨,אֱ,אֱ,אֱ,,certeza
+e0e2336330,variante?,consoantes,9,[כְּ]שָׁמְע֖וֹ,כְּ,כְּ,ב,,certeza
+16f8977120,leitura,vogais,11,וַיִּ[קַּ]ח֩,קַּ,קּ,קַּ,,certeza
+40ea20012f,leitura,consoantes,11,וַיִּקַּ[ח֩],ח֩,ד֩,ח֩,,certeza
+db86eabe04,variante?,acentos,13,יִשְׂרָאֵ[ל֨],ל֨,ל֨,ל֮,,certeza
+ff4b000919,conferir,,14,[אֲ]שֶׁר֩,אֲ,אֲ,אֲ,,certeza
+bbdcd5cdfc,leitura,acentos,14,יֹ[צֵ֗]א,צֵ֗,צֵ֜,צֵ֜,,certeza
+104e0ee1f2,conferir,,14,אַ[חֲ]רֵ֤י,חֲ,חֲ,חֲ,,certeza
+2927eb07bd,variante?,consoantes,18,וַ֥יִּפְקְ[הֵ֖]ם,הֵ֖,הֵ֖,דֵ֖,,certeza
+f1aba185e3,leitura,consoantes,18,בְּ[כָ֑זֶ]ק,כָ֑זֶ,בָ֑נֶ,בָ֑זֶ,,certeza
+00132e52f0,conferir,,18,וַיִּ[הְ]י֤וּ,הְ,הְ,הְ,,certeza
+7d455fc663,leitura,consoantes,19,יִשְׂרָאֵ[ל֨],ל֨,ק֨,ל֙,,certeza
+260cca7c52,variante?,vogais,22,[כָּ֤]ה,כָּ֤,כָּ֤,כֹּ֤,,certeza
+600c58deb6,leitura,acentos,23,[תִּ֥]הְיֶ֥ה־,תִּ֥,תִּ,תִּ,,certeza
+6e614f7951,conferir,,23,תִּ֥[הְ]יֶ֥ה־,הְ,הְ,הְ,,certeza
+876aea8948,variante?,vogais,24,[בְּ]חֹ֣ם,בְּ,בְּ,ב,,certeza
+0843071353,leitura,acentos,25,וַיַּ[גִּ֛]ידוּ,גִּ֛,גִּ,גִּ֛,,certeza
+0a6ad85133,variante?,acentos,26,[וַ]יֹּ֥אמְרוּ֨,וַ,וַ,וַֽ,,certeza
+66f9ce709c,variante?,acentos,26,וַ[יֹּ֥]אמְרוּ֨,יֹּ֥,יֹּ֥,יֹּ,,certeza
+23fccb7f4c,conferir,,27,[אֲ]לֵיכֶ֑ם,אֲ,אֲ,אֲ,,certeza
+5a742f8b4c,conferir,,28,וַ[עֲ]שִׂיתֶ֣ם,עֲ,עֲ,עֲ,,certeza
+3992a6649d,variante?,vogais,28,[לָ֔]נוּ,לָ֔,לָ֔,לָּ֔,,certeza
+ca7bf4f872,leitura,consoantes,28,בְּעֵינֵ[י]כֶ֥ם,י,,י,,certeza
+ce91cff672,qere esperado,qere,9,כְּשָׁמְע֖וֹ,sem nota,sem nota,כשמעו,,revisar
+0af56d028d,qere esperado,qere,24,בְּחֹ֣ם,sem nota,sem nota,כחם,,revisar

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p54-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.12"><milestone type="line" n="1"/>העצים לגפן לכי את <seg type="x-ketiv">מלוכי</seg><note type="variant" subType="x-incerta"><catchWord>מלוכי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="2"/>עלינו</verse>
+<verse osisID="Judg.9.13">ותאמר להם הגפן <milestone type="line" n="3"/>החדלתי את תירושי <milestone type="line" n="4"/><seg type="x-duvidosa">המשמח</seg> אלהים ואנשים <milestone type="line" n="5"/>והלכתי לנוע על העצים</verse>
+<verse osisID="Judg.9.14"><milestone type="line" n="6"/>ויאמרו כל העצים אל <milestone type="line" n="7"/>האטד לך אתה מלך עלינו</verse>
+<verse osisID="Judg.9.15"><milestone type="line" n="8"/>ויאמר האטד אל העצים <milestone type="line" n="9"/>אם באמת אתם משחים <milestone type="line" n="10"/>אתי למלך עליכם באו <milestone type="line" n="11"/>חסו בצלי ואם אין תצא <milestone type="line" n="12"/>אש מן האטד ותאכל <milestone type="line" n="13"/>את ארזי הלבנון</verse>
+<verse osisID="Judg.9.16">ועתה <milestone type="line" n="14"/>אם באמת ובתמים עשיתם <milestone type="line" n="15"/>ותמליכו את אבימלך <milestone type="line" n="16"/>ואם טובה עשיתם עם <milestone type="line" n="17"/>ירבעל ועם ביתו ואם <milestone type="line" n="18"/>כגמול ידיו עשיתם לו</verse>
+<verse osisID="Judg.9.17"><milestone type="line" n="19"/>אשר נלחם אבי עליכם <milestone type="line" n="20"/>וישלך את נפשו מנגד <milestone type="line" n="21"/>ויצל אתכם מיד מדין</verse>
+<verse osisID="Judg.9.18"><milestone type="line" n="22"/>ואתם קמתם על בית אבי <milestone type="line" n="23"/>היום ותהרגו את בניו <milestone type="line" n="24"/>שבעים איש על אבן <milestone type="line" n="25"/>אחת ותמליכו את אבימלך <milestone type="line" n="26"/>בן אמתו על בעלי שכם <milestone type="line" n="27"/>כי אחיכם הוא</verse>
+<verse osisID="Judg.9.19">ואם באמת <milestone type="line" n="28"/>ובתמים עשיתם עם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

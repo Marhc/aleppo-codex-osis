@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p67-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.19">
+<verse osisID="Judg.19.24"><milestone type="line" n="1"/>הבתולה ופילגשהו <seg type="x-duvidosa">אוציאה</seg> <milestone type="line" n="2"/>נא אותם וענו אותם ועשו <milestone type="line" n="3"/>להם הטוב בעיניכם ולאיש <milestone type="line" n="4"/>הזה לא <seg type="x-duvidosa">תעשו</seg> דבר הנבלה <milestone type="line" n="5"/>הזאת</verse>
+<verse osisID="Judg.19.25">ולא אבו <seg type="x-duvidosa">האנשים</seg> <milestone type="line" n="6"/><seg type="x-duvidosa">לשמע</seg> לו ויחזק האיש <milestone type="line" n="7"/>בפילגשו ויצא אליהם <milestone type="line" n="8"/>החוץ וידעו אותה <milestone type="line" n="9"/>ויתעללו בה כל הלילה <milestone type="line" n="10"/>עד הבקר <seg type="x-duvidosa">וישלחוה</seg> <milestone type="line" n="11"/><seg type="x-ketiv"><seg type="x-duvidosa">בעלות</seg></seg><note type="variant" subType="x-incerta"><catchWord>בעלות</catchWord><rdg type="x-qere-sem-nota"/></note> השחר</verse>
+<verse osisID="Judg.19.26">ותבא <milestone type="line" n="12"/>האשה לפנות הבקר <milestone type="line" n="13"/>ותפל פתח בית האיש אשר <milestone type="line" n="14"/>אדוניה שם עד האור</verse>
+<verse osisID="Judg.19.27">ויקם <milestone type="line" n="15"/>אדניה בבקר ויפתח דלתות <milestone type="line" n="16"/>הבית ויצא ללכת לדרכו <milestone type="line" n="17"/>והנה האשה פילגשו נפלת <milestone type="line" n="18"/>פתח הבית וידיה על הסף</verse>
+<verse osisID="Judg.19.28"><milestone type="line" n="19"/>ויאמר אליה קומי ונלכה <milestone type="line" n="20"/>ואין ענה <seg type="x-duvidosa">ויקחה</seg> על <seg type="x-duvidosa">החמור</seg> <milestone type="line" n="21"/>ויקם האיש וילך למקמו</verse>
+<verse osisID="Judg.19.29"><milestone type="line" n="22"/>ויבא אל ביתו ויקח את <milestone type="line" n="23"/>המאכלת ויחזק בפילגשו <milestone type="line" n="24"/><seg type="x-duvidosa">וינתחה</seg> לעצמיה לשנים <milestone type="line" n="25"/>עשר נתחים וישלחה בכל <milestone type="line" n="26"/>גבול ישראל</verse>
+<verse osisID="Judg.19.30">והיה כל <milestone type="line" n="27"/>הראה ואמר לא נהיתה <milestone type="line" n="28"/>ולא נראתה כזאת למיום</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

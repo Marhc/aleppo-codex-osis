@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.1">
-<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יוֹם עָנָן <seg type="x-duvidosa">וַעֲרָפֶל</seg><note type="x-leitura" xml:lang="pt">Não é certo se o traço sob o pe é vertical ou inclinado. Leningrado: וַעֲרָפֶֽל.</note><note type="x-leitura" xml:lang="en">It is uncertain whether the stroke under the pe is vertical or slanted. Leningrad: וַעֲרָפֶֽל.</note></verse>
+<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יוֹם עָנָן וַעֲרָפֶל</verse>
 <verse osisID="Zeph.1.16">יוֹם שׁוֹפָר <milestone type="line" n="2"/>וּתְרוּעָה עַל הֶעָרִים הַבְּצֻרוֹת <milestone type="line" n="3"/>וְעַל הַפִּנּוֹת הַגְּבֹהוֹת</verse>
 <verse osisID="Zeph.1.17">וַהֲצֵרֹתִי <milestone type="line" n="4"/>לָאָדָם וְהָלְכוּ כַּעִוְרִים כִּי <milestone type="line" n="5"/>לַיהוָה חָטָאוּ וְשֻׁפַּךְ דָּמָם <milestone type="line" n="6"/>כֶּעָפָר וּלְחֻמָם כַּגְּלָלִים</verse>
 <verse osisID="Zeph.1.18"><milestone type="line" n="7"/>גַּם כַּסְפָּם גַּם זְהָבָם לֹא <milestone type="line" n="8"/>יוּכַל לְהַצִּילָם בְּיוֹם <milestone type="line" n="9"/>עֶבְרַת יְהוָה וּבְאֵשׁ קִנְאָתוֹ <milestone type="line" n="10"/>תֵּאָכֵל כָּל הָאָרֶץ כִּי כָלָה <milestone type="line" n="11"/>אַךְ נִבְהָלָה יַעֲשֶׂה אֵת <milestone type="line" n="12"/>כָּל יֹשְׁבֵי הָאָרֶץ</verse>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p54-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.19"><milestone type="line" n="1"/>יְרֻבַּעַל וְעִם בֵּיתוֹ הַיּוֹם <milestone type="line" n="2"/>הַזֶּה שִׂמְחוּ בַּאֲבִימֶלֶךְ <milestone type="line" n="3"/>וְיִשְׂמַח גַּם הוּא בָּכֶם</verse>
+<verse osisID="Judg.9.20">וְאִם <milestone type="line" n="4"/>אַיִן תֵּצֵא אֵשׁ מֵאֲבִימֶלֶךְ <milestone type="line" n="5"/>וְתֹאכַל אֶת בַּעֲלֵי שְׁכֶם <milestone type="line" n="6"/>וְאֶת בֵּית מִלּוֹא וְתֵצֵא אֵשׁ <milestone type="line" n="7"/>מִבַּעֲלֵי שְׁכֶם וּמִבֵּית מִלּוֹא <milestone type="line" n="8"/>וְתֹאכַל אֶת אֲבִימֶלֶךְ</verse>
+<verse osisID="Judg.9.21">וַיָּנָס <milestone type="line" n="9"/>יוֹתָם וַיִּבְרַח וַיֵּלֶךְ בְּאֵרָה <milestone type="line" n="10"/>וַיֵּשֶׁב שָׁם מִפְּנֵי אֲבִימֶלֶךְ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

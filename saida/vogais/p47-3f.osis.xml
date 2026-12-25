@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p47-3f (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.5">
+<verse osisID="Judg.5.16"><milestone type="line" n="18"/><seg type="x-duvidosa">תִבֵּיןהַמִּשְׁפְּתַיִםלִשְׁמֹעַשְׁרִקוֹתעֲ</seg> <seg type="x-duvidosa">דְרְי</seg> <seg type="x-duvidosa">םלִפְשִׁי<milestone type="line" n="19"/>מִדַּהֲרוֹת</seg> <milestone type="line" n="20"/><seg type="x-duvidosa">ר</seg> <seg type="x-duvidosa">אוּבֵןגְּדוֹלְאַךְיְהוָהאֹרוּאָרוֹר<milestone type="line" n="21"/>לְעֶזְרַת<milestone type="line" n="22"/>שִׁיםחִקְרֵ</seg> <seg type="x-duvidosa">יָעֵ</seg> <seg type="x-duvidosa">לבֶ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

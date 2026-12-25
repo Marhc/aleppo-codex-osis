@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p65-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.18">
+<verse osisID="Judg.18.7"><milestone type="line" n="1"/>צִדֹנִים שֹׁקֵט וּבֹטֵחַ וְאֵין <milestone type="line" n="2"/>מַכְלִים דָּבָר בָּאָרֶץ יוֹרֵשׁ <milestone type="line" n="3"/>עֶצֶר <seg type="x-duvidosa">וּרְחֹקִים</seg> הֵמָּה <seg type="x-duvidosa">מִצִּדֹנִים</seg> <milestone type="line" n="4"/>וְדָבָר אֵין לָהֶם עִם אָדָם</verse>
+<verse osisID="Judg.18.8"><milestone type="line" n="5"/>וַיָּבֹאוּ אֶל אֲחֵיהֶם צָרְעָה <milestone type="line" n="6"/>וְאֶשְׁתָּאֹל וַיֹּאמְרוּ לָהֶם <milestone type="line" n="7"/>אֲחֵיהֶם מָה אַתֶּם</verse>
+<verse osisID="Judg.18.9">וַיֹּאמְרוּ <milestone type="line" n="8"/>קוּמָה וְנַעֲלֶה עֲלֵיהֶם כִּי <milestone type="line" n="9"/>רָאִינוּ אֶת הָאָרֶץ וְהִנֵּה <milestone type="line" n="10"/>טוֹבָה מְאֹד וְאַתֶּם מַחְשִׁים <milestone type="line" n="11"/>אַל תֵּעָצְלוּ לָלֶכֶת לָבֹא <milestone type="line" n="12"/>לָרֶשֶׁת אֶת הָאָרֶץ</verse>
+<verse osisID="Judg.18.10">כְּבֹאֲכֶם <milestone type="line" n="13"/>תָּבֹאוּ אֶל עַם בֹּטֵחַ וְהָאָרֶץ <milestone type="line" n="14"/>רַחֲבַת יָדַיִם כִּי נְתָנָהּ אֱלֹהִים <milestone type="line" n="15"/>בְּיֶדְכֶם מָקוֹם אֲשֶׁר אֵין <milestone type="line" n="16"/>שָׁם מַחְסוֹר כָּל דָּבָר אֲשֶׁר <milestone type="line" n="17"/>בָּאָרֶץ</verse>
+<verse osisID="Judg.18.11">וַיִּסְעוּ מִשָּׁם מִמִּשְׁפַּחַת <milestone type="line" n="18"/>הַדָּנִי מִצָּרְעָה וּמֵאֶשְׁתָּאֹל <milestone type="line" n="19"/>שֵׁשׁ מֵאוֹת אִישׁ חָגוּר כְּלֵי <milestone type="line" n="20"/>מִלְחָמָה</verse>
+<verse osisID="Judg.18.12">וַיַּעֲלוּ וַיַּחֲנוּ בְּקִרְיַת <milestone type="line" n="21"/>יְעָרִים בִּיהוּדָה עַל כֵּן קָרְאוּ <milestone type="line" n="22"/>לַמָּקוֹם הַהוּא מַחֲנֵה דָן <milestone type="line" n="23"/>עַד הַיּוֹם הַזֶּה הִנֵּה אַחֲרֵי <milestone type="line" n="24"/>קִרְיַת יְעָרִים</verse>
+<verse osisID="Judg.18.13">וַיַּעַבְרוּ מִשָּׁם <milestone type="line" n="25"/>הַר אֶפְרָיִם וַיָּבֹאוּ עַד בֵּית <milestone type="line" n="26"/>מִיכָה</verse>
+<verse osisID="Judg.18.14">וַיַּעֲנוּ חֲמֵשֶׁת הָאֲנָשִׁים <milestone type="line" n="27"/>הַהֹלְכִים <seg type="x-duvidosa">לְרַגֵּל</seg> אֶת הָאָרֶץ <milestone type="line" n="28"/>לַיִשׁ וַיֹּאמְרוּ אֶל אֲחֵיהֶם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

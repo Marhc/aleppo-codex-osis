@@ -8,7 +8,7 @@
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
 <verse osisID="Zeph.3.14"><milestone type="line" n="4"/>רָנִּי֙ בַּת־צִיּ֔וֹן הָרִ֖יעוּ יִשְׂרָאֵ֑ל <milestone type="line" n="5"/>שִׂמְחִ֤י וְעָלְזִי֙ בְּכָל־לֵ֔ב בַּ֖ת <milestone type="line" n="6"/>יְרוּשָׁלִָֽם׃</verse>
-<verse osisID="Zeph.3.15">הֵסִ֤יר יְהוָה֙ <milestone type="line" n="7"/>מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה <seg type="x-duvidosa">אֹֽיְבֵ֑ךְ</seg><note type="x-leitura" xml:lang="pt">Sob o alef vê-se só um traço vertical; o acento é incerto. Leningrado: אֹֽיְבֵ֑ךְ.</note><note type="x-leitura" xml:lang="en">Only a vertical stroke is visible under the alef; the accent is uncertain. Leningrad: אֹֽיְבֵ֑ךְ.</note> מֶ֣לֶךְ <milestone type="line" n="8"/>יִשְׂרָאֵ֤ל׀ יְהוָה֙ בְּקִרְבֵּ֔ךְ <milestone type="line" n="9"/>לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד׃</verse>
+<verse osisID="Zeph.3.15">הֵסִ֤יר יְהוָה֙ <milestone type="line" n="7"/>מִשְׁפָּטַ֔יִךְ פִּנָּ֖ה אֹֽיְבֵ֑ךְ מֶ֣לֶךְ <milestone type="line" n="8"/>יִשְׂרָאֵ֤ל׀ יְהוָה֙ בְּקִרְבֵּ֔ךְ <milestone type="line" n="9"/>לֹא־תִֽירְאִ֥י רָ֖ע עֽוֹד׃</verse>
 </chapter>
 </div>
 </osisText>

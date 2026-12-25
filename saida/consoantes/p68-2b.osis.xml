@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p68-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.12"><milestone type="line" n="19"/>וישלחו שבטי ישראל <milestone type="line" n="20"/>אנשים בכל שבטי <seg type="x-duvidosa">בנימן</seg> <milestone type="line" n="21"/>לאמר מה הרעה הזאת <milestone type="line" n="22"/>אשר נהיתה בכם</verse>
+<verse osisID="Judg.20.13">ועתה <milestone type="line" n="23"/>תנו את האנשים בני <milestone type="line" n="24"/>בליעל אשר בגבעה <milestone type="line" n="25"/>ונמיתם ונבערה רעה <milestone type="line" n="26"/>מישראל ולא אבו<note type="variant" subType="x-incerta"><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="27"/><seg type="x-duvidosa">בנימן</seg> לשמע בקול</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

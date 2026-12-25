@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.3">
-<verse osisID="Zeph.3.13"><milestone type="line" n="1"/>כָזָב וְלֹא יִמָּצֵא בְּפִיהֶם <milestone type="line" n="2"/>לְשׁוֹן תַּרְמִית כִּי הֵמָּה יִרְעוּ <milestone type="line" n="3"/>וְרָבְצוּ <seg type="x-duvidosa">וְאֵין</seg><note type="x-leitura" xml:lang="pt">A última letra, transcrita como nun final, também poderia ser um zayin. Leningrado: וְאֵ֥ין.</note><note type="x-leitura" xml:lang="en">The last letter, transcribed as final nun, could also be a zayin. Leningrad: וְאֵ֥ין.</note> מַחֲרִיד</verse>
+<verse osisID="Zeph.3.13"><milestone type="line" n="1"/>כָזָב וְלֹא יִמָּצֵא בְּפִיהֶם <milestone type="line" n="2"/>לְשׁוֹן תַּרְמִית כִּי הֵמָּה יִרְעוּ <milestone type="line" n="3"/>וְרָבְצוּ <seg type="x-duvidosa">וְאֵין</seg><note type="x-leitura" xml:lang="pt">A última letra está muito apagada; lida como nun final pelos restos de tinta. Leningrado: וְאֵ֥ין.</note><note type="x-leitura" xml:lang="en">The last letter is badly faded; read as final nun from the remains of ink. Leningrad: וְאֵ֥ין.</note> מַחֲרִיד</verse>
 </chapter>
 </div>
 </osisText>

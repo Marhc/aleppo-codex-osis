@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p55-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.49"><milestone type="line" n="1"/>ויכרתו גם כל העם איש <milestone type="line" n="2"/>שוכה וילכו אחרי אבימלך <milestone type="line" n="3"/>וישימו על הצריח ויציתו <milestone type="line" n="4"/>עליהם את הצריח באש <milestone type="line" n="5"/>וימתו גם כל אנשי מגדל <milestone type="line" n="6"/>שכם כאלף איש ואשה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

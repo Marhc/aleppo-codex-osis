@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p82-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.11">
+<verse osisID="1Sam.11.4"><milestone type="line" n="1"/>ויבאו המלאכים גבעת <milestone type="line" n="2"/>שאול וידברו הדברים באזני <milestone type="line" n="3"/>העם וישאו כל העם את <milestone type="line" n="4"/>קולם ויבכו</verse>
+<verse osisID="1Sam.11.5">והנה שאול <milestone type="line" n="5"/>בא אחרי הבקר מן השדה <milestone type="line" n="6"/>ויאמר שאול מה לעם כי <milestone type="line" n="7"/>יבכו <seg type="x-duvidosa">ויספרו</seg> לו את דברי <milestone type="line" n="8"/>אנשי יביש</verse>
+<verse osisID="1Sam.11.6">ותצלח רוח <milestone type="line" n="9"/>אלהים על שאול <seg type="x-ketiv"><seg type="x-duvidosa">בשמעו</seg></seg><note type="variant" subType="x-incerta"><catchWord>בשמעו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="10"/>את הדברים האלה ויחר <milestone type="line" n="11"/>אפו מאד</verse>
+<verse osisID="1Sam.11.7">ויקח צמד בקר <milestone type="line" n="12"/>וינתחהו וישלח בכל גבול <milestone type="line" n="13"/><seg type="x-duvidosa">ישראל</seg> ביד המלאכים <milestone type="line" n="14"/>לאמר אשר איננו יצא אחרי <milestone type="line" n="15"/>שאול ואחר שמואל כה <milestone type="line" n="16"/>יעשה לבקרו ויפל פחד <milestone type="line" n="17"/>יהוה על העם ויצאו כאיש <milestone type="line" n="18"/>אחד</verse>
+<verse osisID="1Sam.11.8">ויפקדם בבזק ויהיו <milestone type="line" n="19"/>בני ישראל שלש מאות <milestone type="line" n="20"/>אלף ואיש יהודה שלשים <milestone type="line" n="21"/>אלף</verse>
+<verse osisID="1Sam.11.9">ויאמרו למלאכים <milestone type="line" n="22"/>הבאים <seg type="x-duvidosa">כה</seg> תאמרון לאיש <milestone type="line" n="23"/>יביש גלעד מחר <seg type="x-duvidosa">תהיה</seg> <milestone type="line" n="24"/>לכם תשועה <seg type="x-ketiv"><seg type="x-duvidosa">בחם</seg></seg><note type="variant" subType="x-incerta"><catchWord>בחם</catchWord><rdg type="x-qere-sem-nota"/></note> השמש <milestone type="line" n="25"/>ויבאו המלאכים ויגידו <milestone type="line" n="26"/>לאנשי יביש וישמחו</verse>
+<verse osisID="1Sam.11.10"><seg type="x-duvidosa">ויאמרו</seg> <milestone type="line" n="27"/>אנשי יביש מחר נצא אליכם <milestone type="line" n="28"/>ועשיתם <seg type="x-duvidosa">לנו</seg> ככל הטוב בעיניכם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

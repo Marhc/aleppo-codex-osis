@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p43-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.2">
+<verse osisID="Judg.2.6"><milestone type="line" n="17"/><seg type="x-duvidosa">וישלח</seg> יהושע את העם <milestone type="line" n="18"/>וילכו <seg type="x-duvidosa">בני</seg> ישראל איש <milestone type="line" n="19"/>לנחלתו לרשת את הארץ</verse>
+<verse osisID="Judg.2.7"><milestone type="line" n="20"/>ויעבדו העם את יהוה כל <milestone type="line" n="21"/>ימי יהושע וכל ימי הזקנים <milestone type="line" n="22"/>אשר האריכו ימים אחרי <milestone type="line" n="23"/>יהושוע אשר ראו את כל <milestone type="line" n="24"/>מעשה יהוה הגדול אשר <milestone type="line" n="25"/>עשה לישראל</verse>
+<verse osisID="Judg.2.8">וימת יהושע <milestone type="line" n="26"/>בן נון עבד יהוה בן מאה <milestone type="line" n="27"/>ועשר שנים</verse>
+<verse osisID="Judg.2.9">ויקברו אותו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

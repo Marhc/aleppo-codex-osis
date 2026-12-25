@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p66-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.19">
+<verse osisID="Judg.19.1"><milestone type="line" n="18"/><seg type="x-duvidosa">וַיְהִי֙</seg> בַּיָּמִ֣ים הָהֵ֔ם וּמֶ֖לֶךְ אֵ֣ין <milestone type="line" n="19"/>בְּיִשְׂרָאֵ֑ל וַיְהִ֣י׀ אִ֣ישׁ לֵוִ֗י <milestone type="line" n="20"/><seg type="x-duvidosa">גָּ֚ר</seg> בְּיַרְכְּתֵ֣י הַר־אֶפְרַ֔יִם <milestone type="line" n="21"/><seg type="x-duvidosa">וַיִּֽקַּֽח־</seg>לוֹ֙ אִשָּׁ֣ה פִילֶ֔גֶשׁ <milestone type="line" n="22"/>מִבֵּ֥ית לֶ֖חֶם יְהוּדָֽה</verse>
+<verse osisID="Judg.19.2">וַתִּזְנֶ֤ה <milestone type="line" n="23"/>עָלָיו֙ פִּֽילַגְשׁ֔וֹ וַתֵּ֤לֶךְ מֵֽאִתּוֹ֙ <milestone type="line" n="24"/>אֶל־בֵּ֣ית אָבִ֔יהָ אֶל־בֵּ֥ית <milestone type="line" n="25"/>לֶ֖חֶם יְהוּדָ֑ה וַתְּהִי־שָׁ֕ם יָמִ֖ים <milestone type="line" n="26"/>אַרְבָּעָ֥ה חֳדָשִֽׁים</verse>
+<verse osisID="Judg.19.3">וַיָּ֨קָם <milestone type="line" n="27"/>אִישָׁ֜הּ וַיֵּ֣לֶךְ אַחֲרֶ֗יהָ לְדַבֵּ֤ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

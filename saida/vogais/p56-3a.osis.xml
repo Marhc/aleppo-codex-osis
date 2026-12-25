@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p56-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.10">
+<verse osisID="Judg.10.13"><milestone type="line" n="1"/>אֱלֹהִים אֲחֵרִים לָכֵן לֹא <milestone type="line" n="2"/>אוֹסִיף לְהוֹשִׁיעַ אֶתְכֶם</verse>
+<verse osisID="Judg.10.14"><milestone type="line" n="3"/>לְכוּ <seg type="x-duvidosa">וְזַעֲקוּ</seg> אֶל הָאֱלֹהִים <milestone type="line" n="4"/>אֲשֶׁר בְּחַרְתֶּם בָּם הֵמָּה <milestone type="line" n="5"/>יוֹשִׁיעוּ לָכֶם בְּעֵת צָרַתְכֶם</verse>
+<verse osisID="Judg.10.15"><milestone type="line" n="6"/>וַיֹּאמְרוּ בְנֵי יִשְׂרָאֵל אֶל <milestone type="line" n="7"/>יְהוָה חָטָאנוּ <seg type="x-duvidosa">עֲשֵׂה</seg> אַתָּה <milestone type="line" n="8"/>לָנוּ כְּכָל הַטּוֹב בְּעֵינֶיךָ <milestone type="line" n="9"/>אַךְ הַצִּילֵנוּ נָא הַיּוֹם הַזֶּה</verse>
+<verse osisID="Judg.10.16"><milestone type="line" n="10"/>וַיָּסִירוּ אֶת אֱלֹהֵי הַנֵּכָר <milestone type="line" n="11"/>מִקִּרְבָּם וַיַּעַבְדוּ אֶת יְהוָה <milestone type="line" n="12"/>וַתִּקְצַר נַפְשׁוֹ בַּעֲמַל <milestone type="line" n="13"/>יִשְׂרָאֵל</verse>
+<verse osisID="Judg.10.17"><milestone type="line" n="14"/>וַיִּצָּעֲקוּ בְּנֵי עַמּוֹן וַיַּחֲנוּ <milestone type="line" n="15"/><seg type="x-duvidosa">בַּגִּלְעָד</seg> וַיֵּאָסְפוּ בְּנֵי <milestone type="line" n="16"/>יִשְׂרָאֵל וַיַּחֲנוּ בַּמִּצְפָּה</verse>
+<verse osisID="Judg.10.18"><milestone type="line" n="17"/>וַיֹּאמְרוּ הָעָם שָׂרֵי גִלְעָד <milestone type="line" n="18"/>אִישׁ אֶל רֵעֵהוּ מִי הָאִישׁ <milestone type="line" n="19"/>אֲשֶׁר יָחֵל לְהִלָּחֵם בִּבְנֵי <milestone type="line" n="20"/>עַמּוֹן <seg type="x-duvidosa">יִהְיֶה</seg> לְרֹאשׁ לְכֹל <milestone type="line" n="21"/>יֹשְׁבֵי גִלְעָד</verse>
+</chapter>
+<chapter osisID="Judg.11">
+<verse osisID="Judg.11.1"><milestone type="line" n="22"/>וְיִפְתָּח הַגִּלְעָדִי הָיָה גִּבּוֹר <milestone type="line" n="23"/>חַיִל וְהוּא בֶּן אִשָּׁה זוֹנָה <milestone type="line" n="24"/>וַיּוֹלֶד גִּלְעָד אֶת יִפְתָּח</verse>
+<verse osisID="Judg.11.2"><milestone type="line" n="25"/>וַתֵּלֶד אֵשֶׁת גִּלְעָד לוֹ בָּנִים <milestone type="line" n="26"/>וַיִּגְדְּלוּ <seg type="x-duvidosa">בְנֵי</seg> הָאִשָּׁה וַיְגָרְשׁוּ <milestone type="line" n="27"/>אֶת יִפְתָּח וַיֹּאמְרוּ לוֹ <seg type="x-duvidosa">לֹא</seg> <milestone type="line" n="28"/>תִנְחַל בְּבֵית אָבִינוּ כִּי בֶּן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

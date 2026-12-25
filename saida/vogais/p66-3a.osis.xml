@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p66-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.19">
+<verse osisID="Judg.19.3"><milestone type="line" n="1"/>עַל לִבָּהּ <seg type="x-ketiv">לַהֲשִׁיבָו</seg><note type="variant" subType="x-incerta"><catchWord>להשיבו</catchWord><rdg type="x-qere-sem-nota"/></note> וְנַעֲרוֹ <milestone type="line" n="2"/>עִמּוֹ וְצֶמֶד חֲמֹרִים וַתְּבִיאֵהוּ <milestone type="line" n="3"/>בֵּית אָבִיהָ וַיִּרְאֵהוּ אֲבִי <milestone type="line" n="4"/>הַנַּעֲרָה וַיִּשְׂמַח לִקְרָאתוֹ</verse>
+<verse osisID="Judg.19.4"><milestone type="line" n="5"/><seg type="x-duvidosa">וַיַּחֲזֶק</seg> בּוֹ חֹתְנוֹ אֲבִי <seg type="x-duvidosa">הַנַּעֲרָה</seg> <milestone type="line" n="6"/>וַיֵּשֶׁב אִתּוֹ שְׁלֹשֶׁת יָמִים <milestone type="line" n="7"/><seg type="x-duvidosa">וַיֹּאכְלוּ</seg> וַיִּשְׁתּוּ וַיָּלִינוּ שָׁם</verse>
+<verse osisID="Judg.19.5"><milestone type="line" n="8"/><seg type="x-duvidosa">וַיְהִי</seg> בַּיּוֹם הָרְבִיעִי וַיַּשְׁכִּימוּ <milestone type="line" n="9"/>בַבֹּקֶר וַיָּקָם לָלֶכֶת וַיֹּאמֶר <milestone type="line" n="10"/>אֲבִי הַנַּעֲרָה אֶל חֲתָנוֹ <seg type="x-duvidosa">סְעָד</seg> <milestone type="line" n="11"/>לִבְּךָ פַּת לֶחֶם וְאַחַר תֵּלֵכוּ</verse>
+<verse osisID="Judg.19.6"><milestone type="line" n="12"/>וַיֵּשְׁבוּ וַיֹּאכְלוּ שְׁנֵיהֶם יַחְדָּו <milestone type="line" n="13"/>וַיִּשְׁתּוּ וַיֹּאמֶר אֲבִי הַנַּעֲרָה <milestone type="line" n="14"/>אֶל הָאִישׁ הוֹאֶל נָא וְלִין <milestone type="line" n="15"/>וְיִטַב לִבֶּךָ</verse>
+<verse osisID="Judg.19.7">וַיָּקָם הָאִישׁ <milestone type="line" n="16"/>לָלֶכֶת וַיִּפְצַר בּוֹ <seg type="x-duvidosa">חֹתְנוֹ</seg> וַיָּשָׁב <milestone type="line" n="17"/>וַיָּלֶן שָׁם</verse>
+<verse osisID="Judg.19.8">וַיַּשְׁכֵּם בַּבֹּקֶר בַּיּוֹם <milestone type="line" n="18"/>הַחֲמִישִׁי לָלֶכֶת וַיֹּאמֶר <milestone type="line" n="19"/>אֲבִי הַנַּעֲרָה סְעָד נָא לְבָבְךָ <milestone type="line" n="20"/>וְהִתְמַהְמְהוּ עַד נְטוֹת הַיּוֹם <milestone type="line" n="21"/>וַיֹּאכְלוּ שְׁנֵיהֶם</verse>
+<verse osisID="Judg.19.9">וַיָּקָם <milestone type="line" n="22"/>הָאִישׁ לָלֶכֶת הוּא וּפִילַגְשׁוֹ <milestone type="line" n="23"/>וְנַעֲרוֹ וַיֹּאמֶר לוֹ חֹתְנוֹ אֲבִי <milestone type="line" n="24"/><seg type="x-duvidosa">הַנַּעֲרָה</seg> הִנֵּה נָא <seg type="x-duvidosa">רָפָה</seg> הַיּוֹם <milestone type="line" n="25"/><seg type="x-duvidosa">לַעֲרב</seg> לִינוּ נָא הִנֵּה חֲנוֹת <milestone type="line" n="26"/>הַיּוֹם לִין פֹּה וְיִיטַב לְבָבֶךָ <milestone type="line" n="27"/><seg type="x-duvidosa">וְהִשְׁכַּמְתֶּם</seg> מָחָר לְדַרְכְּכֶם <milestone type="line" n="28"/>וְהָלַכְתָּ לְאֹהָלֶךָ</verse>
+<verse osisID="Judg.19.10">וְלֹא אָבָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

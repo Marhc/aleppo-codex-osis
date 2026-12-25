@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p62-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.16">
+<verse osisID="Judg.16.4"><milestone type="line" n="19"/>ויהי אחרי כן ויאהב אשה <milestone type="line" n="20"/>בנחל שרק ושמה דלילה</verse>
+<verse osisID="Judg.16.5"><milestone type="line" n="21"/>ויעלו אליה סרני פלשתים <milestone type="line" n="22"/>ויאמרו לה פתי אותו וראי <milestone type="line" n="23"/>במה כחו גדול ובמה נוכל <milestone type="line" n="24"/>לו <seg type="x-duvidosa">ואסרנהו</seg> <seg type="x-duvidosa">לענתו</seg> <milestone type="line" n="25"/>ואנחנו נתן לך איש אלף <milestone type="line" n="26"/>ומאה כסף</verse>
+<verse osisID="Judg.16.6">ותאמר <seg type="x-duvidosa">דלילה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

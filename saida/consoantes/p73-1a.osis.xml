@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p73-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.2">
+<verse osisID="1Sam.2.11"><milestone type="line" n="1"/>יהוה את פני עלי הכהן</verse>
+<verse osisID="1Sam.2.12">ובני <milestone type="line" n="2"/>עלי בני בליעל לא ידעו את <milestone type="line" n="3"/>יהוה</verse>
+<verse osisID="1Sam.2.13">ומשפט הכהנים את <milestone type="line" n="4"/>העם כל איש זבח זבח ובא <milestone type="line" n="5"/>נער הכהן כבשל הבשר <milestone type="line" n="6"/>והמזלג שלש השנים בידו</verse>
+<verse osisID="1Sam.2.14"><milestone type="line" n="7"/>והכה בכיור או בדוד או <milestone type="line" n="8"/>בקלחת או בפרור כל אשר <milestone type="line" n="9"/>יעלה המזלג יקח הכהן בו <milestone type="line" n="10"/>ככה יעשו לכל ישראל <milestone type="line" n="11"/>הבאים שם בשלה</verse>
+<verse osisID="1Sam.2.15">גם בטרם <milestone type="line" n="12"/>יקטרון את החלב ובא נער <milestone type="line" n="13"/>הכהן ואמר לאיש הזבח תנה <milestone type="line" n="14"/>בשר לצלות לכהן <seg type="x-duvidosa">ולא</seg> יקח <milestone type="line" n="15"/>ממך בשר מבשל כי אם חי</verse>
+<verse osisID="1Sam.2.16"><milestone type="line" n="16"/>ויאמר אליו האיש קטר <milestone type="line" n="17"/>יקטירון כיום החלב וקח <milestone type="line" n="18"/>לך כאשר תאוה נפשך <milestone type="line" n="19"/>ואמר <seg type="x-ketiv"><seg type="x-duvidosa">לו</seg></seg><note type="variant" subType="x-incerta"><catchWord>לו</catchWord><rdg type="x-qere-sem-nota"/></note> כי עתה תתן ואם <milestone type="line" n="20"/>לא לקחתי בחזקה</verse>
+<verse osisID="1Sam.2.17">ותהי <milestone type="line" n="21"/>חטאת הנערים גדולה מאד <milestone type="line" n="22"/>את פני יהוה כי נאצו <seg type="x-duvidosa">האנשים</seg> <milestone type="line" n="23"/>את מנחת יהוה</verse>
+<verse osisID="1Sam.2.18">ושמואל <milestone type="line" n="24"/>משרת את פני יהוה נער חגור <milestone type="line" n="25"/>אפוד בד</verse>
+<verse osisID="1Sam.2.19">ומעיל קטן תעשה <milestone type="line" n="26"/>לו אמו והעלתה לו מימים <milestone type="line" n="27"/>ימימה בעלותה את אישה <milestone type="line" n="28"/>לזבח את זבח הימים</verse>
+<verse osisID="1Sam.2.20">וברך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

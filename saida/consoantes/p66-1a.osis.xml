@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p66-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.18">
+<verse osisID="Judg.18.20"><milestone type="line" n="1"/>ויקח את האפוד ואת <milestone type="line" n="2"/>התרפים ואת הפסל ויבא <milestone type="line" n="3"/>בקרב העם</verse>
+<verse osisID="Judg.18.21">ויפנו וילכו <milestone type="line" n="4"/><seg type="x-duvidosa">וישימו</seg> את <seg type="x-duvidosa">הטף</seg> ואת <milestone type="line" n="5"/>המקנה ואת הכבודה <milestone type="line" n="6"/>לפניהם</verse>
+<verse osisID="Judg.18.22">המה הרחיקו מבית <milestone type="line" n="7"/>מיכה והאנשים אשר <seg type="x-duvidosa">בבתים</seg> <milestone type="line" n="8"/>אשר עם בית מיכה נזעקו <milestone type="line" n="9"/>וידביקו את בני דן</verse>
+<verse osisID="Judg.18.23">ויקראו <milestone type="line" n="10"/>אל בני דן ויסבו פניהם <milestone type="line" n="11"/>ויאמרו למיכה מה לך כי <milestone type="line" n="12"/>נזעקת</verse>
+<verse osisID="Judg.18.24">ויאמר את אלהי <milestone type="line" n="13"/>אשר עשיתי לקחתם <milestone type="line" n="14"/>ואת הכהן ותלכו ומה לי <milestone type="line" n="15"/>עוד ומה זה תאמרו אלי <milestone type="line" n="16"/>מה לך</verse>
+<verse osisID="Judg.18.25">ויאמרו אליו בני <milestone type="line" n="17"/>דן אל תשמע קולך עמנו <milestone type="line" n="18"/><seg type="x-duvidosa">פן</seg> יפגעו בכם אנשים <milestone type="line" n="19"/>מרי נפש ואספתה נפשך <milestone type="line" n="20"/>ונפש ביתך</verse>
+<verse osisID="Judg.18.26">וילכו בני דן <milestone type="line" n="21"/>לדרכם וירא מיכה <seg type="x-duvidosa">כי</seg> <milestone type="line" n="22"/>חזקים המה ממנו ויפן <milestone type="line" n="23"/>וישב אל ביתו</verse>
+<verse osisID="Judg.18.27">והמה לקחו <milestone type="line" n="24"/>את אשר עשה מיכה ואת <milestone type="line" n="25"/>הכהן אשר <seg type="x-duvidosa">היה</seg> לו ויבאו <milestone type="line" n="26"/>על ליש על עם שקט <milestone type="line" n="27"/>ובטח ויכו אותם לפי חרב <milestone type="line" n="28"/>ואת העיר <seg type="x-duvidosa">שרפו</seg> באש</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

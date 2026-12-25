@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p71-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.21">
+<verse osisID="Judg.21.15"><milestone type="line" n="1"/>לְבִנְיָמִן <seg type="x-duvidosa">כִּי</seg> עָשָׂה יְהוָה פֶּרֶץ <milestone type="line" n="2"/>בְּשִׁבְטֵי יִשְׂרָאֵל</verse>
+<verse osisID="Judg.21.16"><seg type="x-duvidosa">וַיֹּאמְרוּ</seg> זִקְנֵי <milestone type="line" n="3"/>הָעֵדָה מַה נַּעֲשֶׂה לַנּוֹתָרִים <milestone type="line" n="4"/>לְנָשִׁים כִּי נִשְׁמְדָה מִבִּנְיָמִן <milestone type="line" n="5"/>אִשָּׁה</verse>
+<verse osisID="Judg.21.17">וַיֹּאמְרוּ <seg type="x-duvidosa">יְרֻשַׁת</seg> פְּלֵיטָה <milestone type="line" n="6"/>לְבִנְיָמִן וְלֹא יִמָּחֶה שֵׁבֶט <milestone type="line" n="7"/>מִיִּשְׂרָאֵל</verse>
+<verse osisID="Judg.21.18">וַאֲנַחְנוּ לֹא נוּכַל <milestone type="line" n="8"/>לָתֵת לָהֶם נָשִׁים מִבְּנוֹתֵינוּ <milestone type="line" n="9"/>כִּי נִשְׁבְּעוּ בְנֵי יִשְׂרָאֵל לֵאמֹר <milestone type="line" n="10"/>אָרוּר נֹתֵן אִשָּׁה לְבִנְיָמִן</verse>
+<verse osisID="Judg.21.19"><milestone type="line" n="11"/>וַיֹּאמְרוּ הִנֵּה חַג יְהוָה <milestone type="line" n="12"/>בְּשִׁלוֹ מִיָּמִים יָמִימָה אֲשֶׁר <milestone type="line" n="13"/>מִצְּפוֹנָה לְבֵית אֵל <seg type="x-duvidosa">מִזְרְחָה</seg> <milestone type="line" n="14"/>הַשֶּׁמֶשׁ <seg type="x-duvidosa">לִמְסִלָּה</seg> הָעֹלָה <milestone type="line" n="15"/>מִבֵּית אֵל שְׁכֶמָה <seg type="x-duvidosa">וּמִנֶּגֶב</seg> <milestone type="line" n="16"/>לִלְבוֹנָה</verse>
+<verse osisID="Judg.21.20"><seg type="x-ketiv"><seg type="x-duvidosa">וַיְצַוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>ויצו</catchWord><rdg type="x-qere-sem-nota"/></note> אֶת בְּנֵי בִנְיָמִן <milestone type="line" n="17"/>לֵאמֹר לְכוּ וַאֲרַבְתֶּם בַּכְּרָמִים</verse>
+<verse osisID="Judg.21.21"><milestone type="line" n="18"/>וּרְאִיתֶם <seg type="x-duvidosa">וְהִנֵּה</seg> אִם יֵצְאוּ בְנוֹת <milestone type="line" n="19"/>שִׁילוֹ לָחוּל בַּמְּחֹלוֹת וִיצָאתֶם <milestone type="line" n="20"/>מִן הַכְּרָמִים <seg type="x-duvidosa">וַחֲטַפְתֶּם</seg> לָכֶם <milestone type="line" n="21"/>אִישׁ אִשְׁתּוֹ מִבְּנוֹת שִׁילוֹ <milestone type="line" n="22"/>וַהֲלַכְתֶּם אֶרֶץ בִּנְיָמִן</verse>
+<verse osisID="Judg.21.22">וְהָיָה <milestone type="line" n="23"/><seg type="x-duvidosa">כִּי</seg> יָבֹאוּ אֲבוֹתָם אוֹ אֲחֵיהֶם <milestone type="line" n="24"/><seg type="x-ketiv">לָרִוב</seg><note type="variant" subType="x-incerta"><catchWord>לרוב</catchWord><rdg type="x-qere-sem-nota"/></note> אֵלֵינוּ וְאָמַרְנוּ אֲלֵיהֶם <milestone type="line" n="25"/><seg type="x-duvidosa">חָנּוּנוּ</seg> אוֹתָם כִּי לֹא לָקַחְנוּ אִישׁ <milestone type="line" n="26"/>אִשְׁתּוֹ בַּמִּלְחָמָה כִּי לֹא אַתֶּם <milestone type="line" n="27"/>נְתַתֶּם לָהֶם כָּעֵת תֶּאְשָׁמוּ</verse>
+<verse osisID="Judg.21.23"><milestone type="line" n="28"/>וַיַּעֲשׂוּ כֵן בְּנֵי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

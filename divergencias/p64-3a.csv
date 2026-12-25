@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+50fb16f670,conferir,,1,יַ[עֲ]שֶׂ֥ה,עֲ,עֲ,עֲ,,certeza
+86272a5273,variante?,acentos,2,[וַ֥]יְהִי־,וַ֥,וַ֥,וַ,,certeza
+9d1bd7ec8c,leitura,acentos,2,וַ֥יְ[הִ]י־,הִ,הִ֕,הִ,,certeza
+f5eaa9f3c9,leitura,acentos,4,וְ[ה֡]וּא,ה֡,ה֛,ה֥,,certeza
+b3ebdfb71a,leitura,acentos,4,[גָ֥]ר־,גָ֥,גָ,גָֽ,,certeza
+fd02138baa,leitura,vogais acentos,5,הָאִ֜י[שׂ],שׂ,שׁ֩,שׁ,,certeza
+5e948a0ad5,conferir,,6,בַּ[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+8e2b9aecc8,leitura,acentos,6,בַּאֲ[שֶׁ֤]ר,שֶׁ֤,שֶׁ֧,שֶׁ֣,,certeza
+8964db62ff,conferir,,8,לַ[עֲ]שׂ֥וֹת,עֲ,עֲ,עֲ,,certeza
+d32dc40b79,leitura,consoantes,8,דַּרְכּ֥וֹ[],,וּיא,,,certeza
+85541a00e0,variante?,acentos,9,וַ[יֹּ֥]אמֶר־,יֹּ֥,יֹּ֥,יֹּ,,certeza
+1cceb3afad,leitura,vogais,9,מֵאַ֣[יִּ]ן,יִּ,יִ,יִ,,certeza
+dcebbfea3d,leitura,acentos,10,[לֵ]וִ֣י,לֵ,לֵ֣,לֵ,,certeza
+6a67ec4640,leitura,vogais acentos,10,לֵ[וִ֣]י,וִ֣,ו,וִ֣,,certeza
+d6e930cad3,leitura,acentos,11,אָ[נֹ֗]כִי,נֹ֗,נֹ֔,נֹ֗,,certeza
+25a272cdb5,leitura,acentos,11,[לֶ֨]חֶם֨,לֶ֨,לֶ,לֶ֨,,certeza
+8c11624197,conferir,,12,בַּ[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+4a43eb17b7,leitura,acentos,12,בַּאֲ[שֶׁ֥]ר,שֶׁ֥,שֶׁ֣,שֶׁ֥,,certeza
+927ad91792,leitura,acentos,14,שְׁ[בָ֣]ה,בָ֣,בָ֖,בָ֣,,certeza
+f82bea8d19,leitura,acentos,14,[וֶ֥]הְיֵה־,וֶ֥,וֶ,וֶֽ,,certeza
+f0a8190108,conferir,,14,וֶ֥[הְ]יֵה־,הְ,הְ,הְ,,certeza
+60f16e5937,variante?,acentos,14,לְ[אָ֖]ב,אָ֖,אָ֖,אָ֣,,certeza
+4cd6ecce9c,conferir,,16,[עֲ]שֶׂ֤רֶת,עֲ,עֲ,עֲ,,certeza
+f7299eaa9e,leitura,vogais,16,וְעֵ֥[רֶ]ךְ,רֶ,רֵ,רֶ,,certeza
+d9d5df54d0,conferir,,17,וּמִ[חְ]יָ֑תֶ֑ךָ,חְ,חְ,חְ,,certeza
+aa0c842a96,leitura,acentos,17,וּמִחְ[יָ֑]תֶ֑ךָ,יָ֑,יָ,יָ,,certeza
+ff16be4ee0,variante?,acentos,17,הַ[לֵּ֥]וִי,לֵּ֥,לֵּ֥,לֵּ,,certeza
+54029480f3,leitura,consoantes,17,הַלֵּ֥[וִ]י,וִ,,וִֽ,,certeza
+a8e1f2aece,variante?,consoantes,20,מִ[כָּ]נָ֥יו,כָּ,כָּ,בָּ,,certeza
+3301cc187b,conferir,,23,יָדַ֔[עְ]תִּי,עְ,עְ,עְ,,certeza
+b8f25e3fe9,leitura,acentos,24,[כִּ֧]י,כִּ֧,כִּ֤,כִּ֧,,certeza
+73e4779334,leitura,acentos,24,[הָ֥]יָה־,הָ֥,הָ,הָ,,certeza
+17e48811e9,variante?,vogais,25,[לִּ֛]י,לִּ֛,לִּ֛,לִ֛,,certeza
+9794446c82,leitura,acentos,27,הָ[הֵ]הֵ֗ם,הֵ,הֵ֗,הֵ֗,,certeza
+92df54237e,leitura,consoantes,27,הָהֵ[הֵ֗]ם,הֵ֗,,,,certeza

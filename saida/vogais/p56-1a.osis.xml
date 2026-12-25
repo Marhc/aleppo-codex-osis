@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p56-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.9">
+<verse osisID="Judg.9.56"><milestone type="line" n="1"/>אֶת שִׁבְעִים אֶחָיו</verse>
+<verse osisID="Judg.9.57">וְאֵת כָּל <milestone type="line" n="2"/>רָעַת אַנְשֵׁי שְׁכֶם הֵשִׁיב <milestone type="line" n="3"/>אֱלֹהִים בְּרֹאשָׁם וַתָּבֹא <milestone type="line" n="4"/>אֲלֵיהֶם <seg type="x-duvidosa">קִלֲלַת</seg> יוֹתָם בֶּן <milestone type="line" n="5"/>יְרֻבָּעַל</verse>
+</chapter>
+<chapter osisID="Judg.10">
+<verse osisID="Judg.10.1"><milestone type="line" n="6"/>וַיָּקָם אַחֲרֵי אֲבִימֶלֶךְ לְהוֹשִׁיעַ <milestone type="line" n="7"/>אֶת יִשְׂרָאֵל תּוֹלָע בֶּן <milestone type="line" n="8"/>פּוּאָה בֶּן דּוֹדוֹ אִישׁ <milestone type="line" n="9"/>יִשָּׂשכָר וְהוּא יֹשֵׁב בְּשָׁמִיר <milestone type="line" n="10"/>בְּהַר אֶפְרָיִם</verse>
+<verse osisID="Judg.10.2">וַיִּשְׁפֹּט אֶת <milestone type="line" n="11"/>יִשְׂרָאֵל עֶשְׂרִים וְשָׁלֹשׁ <milestone type="line" n="12"/>שָׁנָה וַיָּמָת וַיִּקָּבֵר בְּשָׁמִיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

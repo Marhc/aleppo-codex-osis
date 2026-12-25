@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p68-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.20">
+<verse osisID="Judg.20.3"><milestone type="line" n="12"/>וַיִּשְׁמְעוּ בְּנֵי בִנְיָמִן כִּי <milestone type="line" n="13"/>עָלוּ בְנֵי יִשְׂרָאֵל הַמִּצְפָּה <milestone type="line" n="14"/>וַיֹּאמְרוּ בְּנֵי יִשְׂרָאֵל דַּבְּרוּ <milestone type="line" n="15"/>אֵיכָה נִהְיְתָה הָרָעָה <milestone type="line" n="16"/>הַזֹּאת</verse>
+<verse osisID="Judg.20.4">וַיַּעַן הָאִישׁ הַלֵּוִי <milestone type="line" n="17"/>אִישׁ הָאִשָּׁה הַנִּרְצָחָה <milestone type="line" n="18"/>וַיֹּאמַר הַגִּבְעָתָה אֲשֶׁר <milestone type="line" n="19"/>לְבִנְיָמִן בָּאתִי אֲנִי וּפִילַגְשִׁי <milestone type="line" n="20"/>לָלוּן</verse>
+<verse osisID="Judg.20.5">וַיָּקֻמוּ עָלַי בַּעֲלֵי <milestone type="line" n="21"/>הַגִּבְעָה וַיָּסֹבּוּ עָלַי אֶת <milestone type="line" n="22"/>הַבַּיִת לָיְלָה אוֹתִי דִּמּוּ <milestone type="line" n="23"/>לַהֲרֹג וְאֶת פִּילַגְשִׁי עִנּוּ <milestone type="line" n="24"/>וַתָּמֹת</verse>
+<verse osisID="Judg.20.6">וָאֹחֵז בְּפִילַגְשִׁי <milestone type="line" n="25"/>וָאֲנַתְּחֶהָ וָאֲשַׁלְּחֶהָ בְּכָל <milestone type="line" n="26"/>שְׂדֵה נַחֲלַת יִשְׂרָאֵל כִּי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

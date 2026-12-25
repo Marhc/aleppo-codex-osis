@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p60-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.13">
+<verse osisID="Judg.13.16"><milestone type="line" n="1"/>ליהוה <seg type="x-duvidosa">תעלנה</seg> כי לא ידע <milestone type="line" n="2"/>מנוח כי מלאך יהוה הוא</verse>
+<verse osisID="Judg.13.17"><milestone type="line" n="3"/>ויאמר מנוח אל מלאך <milestone type="line" n="4"/>יהוה מי שמך כי יבא <seg type="x-ketiv"><seg type="x-duvidosa">דבריך</seg></seg><note type="variant" subType="x-incerta"><catchWord>דבריך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="5"/>וכבדנוך</verse>
+<verse osisID="Judg.13.18">ויאמר <seg type="x-duvidosa">לו</seg> מלאך <milestone type="line" n="6"/>יהוה למה זה תשאל <milestone type="line" n="7"/>לשמי והוא <seg type="x-duvidosa">פלאי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

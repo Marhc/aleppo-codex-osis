@@ -1,19 +1,15 @@
 coluna,id,nota,nota_en
 sofonias-01,72d86687e4,Uma mancha na foto cobre o lugar da vogal do shin; o texto não a supre.,A blemish in the photograph covers the place of the vowel under the shin; it is not supplied.
-sofonias-01,def98abdc4,Não é certo se há um sinal acima do shin final; o texto não traz nenhum.,It is uncertain whether there is a sign above the final shin; none is transcribed.
+sofonias-01,def98abdc4,"Há um sinal acima da haste esquerda do shin final, ao lado do remendo do pergaminho; não se identifica qual é, e o texto não o traz.","There is a sign above the left arm of the final shin, beside the patch in the parchment; it cannot be identified and is not transcribed."
 sofonias-01,a375d34e9e,Remendo do pergaminho: não é certo se o qof tem daguesh; o texto não o traz.,Patch in the parchment: it is uncertain whether the qof has a dagesh; none is transcribed.
 sofonias-02,ba27bcb60b,"Traço inclinado acima do lamed, a que parece faltar um pedaço; transcrito como geresh.","Slanted stroke above the lamed, apparently incomplete; transcribed as geresh."
-sofonias-03,3a9386921c,Não é certo se o traço sob o pe é vertical ou inclinado.,It is uncertain whether the stroke under the pe is vertical or slanted.
 sofonias-03,9e653f81f2,"He ou ḥet: o teto avança como o de um he, mas a perna esquerda é grossa como a de um ḥet. Pelo sentido, esperava-se חֶבֶל, como em 2:6.","He or ḥet: the roof overhangs as in a he, but the left leg is thick as in a ḥet. The sense would call for חֶבֶל, as in 2:6."
-sofonias-05,661cc5a073,"Do bet só se vê com clareza a letra, sem daguesh; o sheva é incerto.","Only the letter bet itself, without dagesh, is clearly visible; the sheva is uncertain."
+sofonias-05,661cc5a073,"O sinal sob o bet é incerto, e o texto não traz vogal.",The sign under the bet is uncertain; no vowel is transcribed.
 sofonias-06,2319aec0a0,"Só se vê o pataḥ sob o alef, deslocado para a esquerda; há espaço para outro sinal à direita, mas nada se vê.","Only a pataḥ is visible under the alef, set to the left; there is room for another sign on the right, but nothing is seen."
-sofonias-06,8388425c37,O tet e o segol são claros; o sinal acima do tet é incerto.,The tet and the segol are clear; the sign above the tet is uncertain.
-sofonias-06,aef25124b5,Do segundo bet só se vê com clareza a letra com daguesh; os outros sinais são incertos.,Of the second bet only the letter and its dagesh are clearly visible; the other signs are uncertain.
-sofonias-06,411d073073,"A primeira letra, transcrita como yod, também poderia ser um zayin.","The first letter, transcribed as yod, could also be a zayin."
-sofonias-07,3a2177f929,O traço vertical sob o pe é incerto.,The vertical stroke under the pe is uncertain.
-sofonias-07,7adb0ac921,O traço depois do zayin é incerto.,The stroke after the zayin is uncertain.
-sofonias-07,d935586b83,"A letra depois do alef, transcrita como resh, é incerta.","The letter after the alef, transcribed as resh, is uncertain."
-sofonias-08,66f0ad089d,"A última letra, transcrita como nun final, também poderia ser um zayin.","The last letter, transcribed as final nun, could also be a zayin."
-sofonias-09,b79d160b82,Sob o alef vê-se só um traço vertical; o acento é incerto.,Only a vertical stroke is visible under the alef; the accent is uncertain.
-sofonias-10,b015334798,Tsere ou segol sob o bet.,Tsere or segol under the bet.
+sofonias-06,8388425c37,"Há um sinal acima da haste esquerda do tet, de forma difícil de distinguir; transcrito como em Leningrado.","There is a sign above the left arm of the tet, its shape hard to make out; transcribed as in Leningrad."
+sofonias-06,aef25124b5,"No segundo bet, o ḥolam está borrado, e o alto da letra, um pouco apagado; os sinais se leem.",On the second bet the ḥolam is blurred and the top of the letter somewhat faded; the signs are legible.
+sofonias-06,411d073073,A primeira letra está muito apagada; lida como yod pelos restos de tinta.,The first letter is badly faded; read as yod from the remains of ink.
+sofonias-07,d935586b83,A letra depois do alef está quase toda apagada; os restos de tinta parecem os de um resh.,The letter after the alef is almost entirely faded; the remains of ink look like a resh.
+sofonias-08,66f0ad089d,A última letra está muito apagada; lida como nun final pelos restos de tinta.,The last letter is badly faded; read as final nun from the remains of ink.
+sofonias-10,b015334798,Sob o segundo bet há um tsere ou um segol; transcrito como tsere.,Under the second bet there is a tsere or a segol; transcribed as tsere.
 sofonias-10,a3f619e1e8,"Nenhum sinal legível sob o resh, só um sombreado, talvez de tinta descascada; a vogal não é suprida.","No legible sign under the resh, only a shadow, perhaps of flaked ink; the vowel is not supplied."

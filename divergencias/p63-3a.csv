@@ -1,0 +1,9 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f7698263a2,conferir,,3,מַ[חְ]לְפ֣וֹת,חְ,חְ,חְ,,certeza
+b4691b31a3,conferir,,9,וַיֹּא[חֲ]ז֣וּהוּ,חֲ,חֲ,חֲ,,certeza
+bddebb7fa8,leitura,acentos,10,[וַ֥]יְנַקְּר֖וּ,וַ֥,וַ,וַֽ,,certeza
+d3f8c9079b,leitura,consoantes,12,[בַּ֥]נְחֻשְׁתַּ֔יִם,בַּ֥,כַּ֥,בַּֽ,,certeza
+4f38f908b6,conferir,,13,הָ[אֲ]סוּרִ֥ים,אֲ,אֲ,אֲ,,certeza
+893a834d57,variante?,consoantes,13,הָאֲס[וּ]רִ֥ים,וּ,וּ,י,,certeza
+09df86dc95,conferir,,14,כַּ[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+3af8e6e511,qere esperado,qere,13,הָאֲסוּרִ֥ים,sem nota,sem nota,האסורים,,revisar

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p78-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.8">
+<verse osisID="1Sam.8.1"><milestone type="line" n="19"/>ויהי כאשר זקן שמואל <milestone type="line" n="20"/>וישם את בניו שפטים <milestone type="line" n="21"/>לישראל</verse>
+<verse osisID="1Sam.8.2">ויהי שם בנו <milestone type="line" n="22"/>הבכור יואל ושם <seg type="x-duvidosa">משנהו</seg> <milestone type="line" n="23"/>אביה שפטים בבאר <seg type="x-duvidosa">שבע</seg></verse>
+<verse osisID="1Sam.8.3"><milestone type="line" n="24"/>ולא הלכו בניו <seg type="x-ketiv"><seg type="x-duvidosa">בדרכו</seg></seg><note type="variant" subType="x-incerta"><catchWord>בדרכו</catchWord><rdg type="x-qere-sem-nota"/></note> ויטו <milestone type="line" n="25"/>אחרי הבצע ויקחו שחד <milestone type="line" n="26"/>ויטו משפט</verse>
+<verse osisID="1Sam.8.4"><milestone type="line" n="27"/>ויתקבצו כל זקני ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

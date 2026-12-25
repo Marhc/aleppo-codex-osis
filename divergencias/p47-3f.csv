@@ -1,0 +1,20 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+46894a7186,variante?,vogais,18,[תִ],תִ,תִ,תָּ,,certeza
+d56081d439,variante?,consoantes,18,[]דְרְכִ֥י,,,בֵּ֚יןהַֽמִּשְׁפְּתַ֔יִםלִשְׁמֹ֖עַשְׁרִק֣וֹתעֲ,,certeza
+e08609f5c7,variante?,vogais,18,[דְ]רְכִ֥י,דְ,דְ,דָ,,certeza
+d5000aa4c6,variante?,vogais acentos,18,דְ[רְ]כִ֥י,רְ,רְ,רִ֑,,certeza
+41ad607694,variante?,consoantes,18,דְרְ[כִ֥]י,כִ֥,כִ֥,,,certeza
+8e7147a796,variante?,consoantes,18,[נַ]פְשִׁ֖ימִ֥דַּהֲר֔וֹתמַ,נַ,נַ,םלִ,,certeza
+11b49c25ed,leitura,consoantes,18,נַפְ[שִׁ֖ימִ֥דַּהֲר֔]וֹתמַ,שִׁ֖ימִ֥דַּהֲר֔,שִׁ֖ימִ֥דַּהְר֔,לַגּ֣,,certeza
+36c0dbdba7,variante?,consoantes,20,נַפְשִׁ֖ימִ֥דַּהֲר֔וֹת[מַ],מַ,מַ,,,certeza
+5523084973,variante?,vogais acentos,20,[ר֨],ר֨,ר֨,רְ,,certeza
+a71ce912a9,variante?,consoantes,20,[מַ]לְאַ֣ךְיְהוָ֔האֹ֥רוּאָר֖וֹרלְעֶזְרַ֥תשִׁ֔ים,מַ,מַ,אוּבֵ֔ןגְּדוֹ,,certeza
+d85ed03c45,variante?,vogais acentos,20,מַ[לְ]אַ֣ךְיְהוָ֔האֹ֥רוּאָר֖וֹרלְעֶזְרַ֥תשִׁ֔ים,לְ,לְ,לִ֖,,certeza
+04cea4c16c,leitura,consoantes,20,מַלְ[אַ֣ךְיְהוָ֔האֹ֥רוּאָר֖וֹרלְעֶזְרַ֥תשִׁ֔]ים,אַ֣ךְיְהוָ֔האֹ֥רוּאָר֖וֹרלְעֶזְרַ֥תשִׁ֔,אַ֣ךְיְהוָ֔האֹרוּאָר֖וֹרלְעֶזְרַ֥תשִׁ֔,,,certeza
+cb3c05f03d,variante?,consoantes,22,[]יָ־עֵ֡,,,חִקְרֵ,,certeza
+cb4b9a4408,variante?,vogais,22,[יָ־]עֵ֡,יָ־,יָ־,י־,,certeza
+764bc88fc1,leitura,consoantes,22,יָ־[עֵ֡],עֵ֡,עֵ֞,,,certeza
+092da78686,variante?,vogais acentos,22,[ל]אֵ֖שֶׁתחֶ֣בֶר,ל,ל,לֵֽ,,certeza
+3377cc4a52,variante?,consoantes,22,ל[אֵ֖שֶׁתחֶ֣]בֶר,אֵ֖שֶׁתחֶ֣,אֵ֖שֶׁתחֶ֣,,,certeza
+a4b6211a78,variante?,vogais,22,לאֵ֖שֶׁתחֶ֣[בֶ]ר,בֶ,בֶ,ב,,certeza
+7955c0891a,variante?,consoantes,22,לאֵ֖שֶׁתחֶ֣בֶ[ר],ר,ר,,,certeza

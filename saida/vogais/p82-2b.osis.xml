@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p82-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.11">
+<verse osisID="1Sam.11.1"><milestone type="line" n="15"/>וַיַּעַל נָחָשׁ <seg type="x-duvidosa">הָעַמּוֹנִי</seg> וַיִּחַן עַל <milestone type="line" n="16"/>יָבֵשׁ גִּלְעָד וַיֹּאמְרוּ כָּל <milestone type="line" n="17"/>אַנְשֵׁי יָבֵישׁ אֶל נָחָשׁ כְּרָת <milestone type="line" n="18"/>לָנוּ בְרִית וְנַעַבְדֶךָּ</verse>
+<verse osisID="1Sam.11.2">וַיֹּאמֶר <milestone type="line" n="19"/>אֲלֵיהֶם נָחָשׁ הָעַמּוֹנִי <milestone type="line" n="20"/>בְּזֹאת אֶכְרֹת לָכֶם בִּנְקוֹר <milestone type="line" n="21"/>לָכֶם כָּל עֵין יָמִין וְשַׂמְתִּיהָ <milestone type="line" n="22"/>חֶרְפָּה עַל כָּל יִשְׂרָאֵל</verse>
+<verse osisID="1Sam.11.3"><milestone type="line" n="23"/>וַיֹּאמְרוּ אֵלָיו זִקְנֵי יָבֵישׁ <milestone type="line" n="24"/>הֶרֶף לָנוּ שִׁבְעַת <seg type="x-duvidosa">יָמִים</seg> <milestone type="line" n="25"/>וְנִשְׁלְחָה מַלְאָכִים בְּכֹל <milestone type="line" n="26"/>גְּבוּל יִשְׂרָאֵל וְאִם אֵין <milestone type="line" n="27"/>מוֹשִׁיעַ אֹתָנוּ וְיָצָאנוּ אֵלֶיךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

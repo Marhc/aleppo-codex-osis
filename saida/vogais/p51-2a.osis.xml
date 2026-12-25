@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p51-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.7">
+<verse osisID="Judg.7.16"><milestone type="line" n="1"/>וַיַּחַץ אֶת שְׁלֹשׁ מֵאוֹת הָאִישׁ <milestone type="line" n="2"/>שְׁלֹשָׁה רָאשִׁים וַיִּתֵּן <milestone type="line" n="3"/>שׁוֹפָרוֹת בְּיַד כֻּלָּם וְכַדִּים <milestone type="line" n="4"/>רֵקִים וְלַפִּדִים בְּתוֹךְ הַכַּדִּים</verse>
+<verse osisID="Judg.7.17"><milestone type="line" n="5"/>וַיֹּאמֶר אֲלֵיהֶם מִמֶּנִּי תִרְאוּ <milestone type="line" n="6"/>וְכֵן תַּעֲשׂוּ וְהִנֵּה אָנֹכִי בָא <milestone type="line" n="7"/>בִּקְצֵה הַמַּחֲנֶה וְהָיָה <seg type="x-duvidosa">כַאֲשֶׁר</seg> <milestone type="line" n="8"/>אֶעֱשֶׂה כֵּן תַּעֲשׂוּן</verse>
+<verse osisID="Judg.7.18"><seg type="x-duvidosa">וְתָקַעְתִּי</seg> <milestone type="line" n="9"/>בַּשּׁוֹפָר אָנֹכִי וְכָל אֲשֶׁר <milestone type="line" n="10"/>אִתִּי וּתְקַעְתֶּם בַּשּׁוֹפָרוֹת <milestone type="line" n="11"/>גַּם אַתֶּם סְבִיבוֹת כָּל הַמַּחֲנֶה <milestone type="line" n="12"/>וַאֲמַרְתֶּם לַיהוָה וּלְגִדְעוֹן</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

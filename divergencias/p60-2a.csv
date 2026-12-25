@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+077f0c9ccf,leitura,acentos,1,[לַ]יהוָ֖ה,לַ,לַ֥,לַ,,certeza
+da47b33f3a,conferir,,1,תַּ[עֲ]לֶ֑נֶּהָ,עֲ,עֲ,עֲ,,certeza
+be1e177b0c,leitura,acentos,1,תַּעֲ[לֶ֑]נֶּהָ,לֶ֑,לֶ,לֶ֑,,certeza
+7ce1d2a148,variante?,vogais,1,תַּעֲלֶ֑[נֶּ]הָ,נֶּ,נֶּ,נָּ,,certeza
+3409b7bd0d,leitura,vogais,1,תַּעֲלֶ֑נֶּ[הָ],הָ,ה,ה,,certeza
+b46742122b,leitura,acentos,1,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+39a04a3dab,leitura,vogais,4,דְבָ[ר]יְךָ֖,ר,רִ,רְ,,certeza
+2312b6f477,variante?,vogais,4,דְבָר[יְ]ךָ֖,יְ,יְ,י,,certeza
+d1376d7c11,leitura,vogais,5,וְכִבַּדְנ֥וּ[ךָ],ךָ,ךְ,ךָ,,certeza
+dc838bb76b,variante?,vogais,5,[ל]וֹ֨,ל,ל,לּ,,certeza
+3226f5614e,leitura,vogais,6,[זֶּ֖]ה,זֶּ֖,זֶ֖,זֶּ֖,,certeza
+671a858fc5,variante?,acentos,7,[פֶ֥]לִאי,פֶ֥,פֶ֥,פֶ֛,,certeza
+98d3784f0a,qere esperado,qere,4,דְבָריְךָ֖,sem nota,sem nota,דברך,,revisar

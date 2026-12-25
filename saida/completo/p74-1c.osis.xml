@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p74-1c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.3">
+<verse osisID="1Sam.3.4"><milestone type="line" n="24"/>וַיִּקְרָ֧א יְהוָ֛ה אֶל־שְׁמוּאֵ֖ל <milestone type="line" n="25"/>וַיֹּ֥אמֶר הִנֵּֽנִי</verse>
+<verse osisID="1Sam.3.5">וַיָּ֣רָץ אֶל־עֵלִ֗י <milestone type="line" n="26"/><seg type="x-duvidosa">וַיֹּ֤אמֶר</seg> הִנְנִי֙ כִּֽי־קָרָ֣אתָ לִּ֔י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p81-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.9">
+<verse osisID="1Sam.9.25"><milestone type="line" n="1"/>העיר וידבר עם שאול על <milestone type="line" n="2"/>הגג</verse>
+<verse osisID="1Sam.9.26">וישכמו ויהי כעלות <milestone type="line" n="3"/>השחר ויקרא שמואל <milestone type="line" n="4"/>אל שאול <seg type="x-ketiv">הגג</seg><note type="variant" subType="x-incerta"><catchWord>הגג</catchWord><rdg type="x-qere-sem-nota"/></note> לאמר <milestone type="line" n="5"/>קומה ואשלחך ויקם שאול <milestone type="line" n="6"/>ויצאו שניהם הוא ושמואל <milestone type="line" n="7"/>החוצה</verse>
+<verse osisID="1Sam.9.27">המה יורדים <milestone type="line" n="8"/>בקצה העיר ושמואל <milestone type="line" n="9"/>אמר אל שאול אמר <milestone type="line" n="10"/>לנער ויעבר לפנינו ויעבר <milestone type="line" n="11"/>ואתה עמד כיום ואשמיעך <milestone type="line" n="12"/>את דבר אלהים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

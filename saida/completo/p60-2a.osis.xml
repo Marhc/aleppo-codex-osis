@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p60-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.13">
+<verse osisID="Judg.13.16"><milestone type="line" n="1"/>לַיהוָ֖ה <seg type="x-duvidosa">תַּעֲלֶ֑נָּה</seg> כִּ֚י לֹא־יָדַ֣ע <milestone type="line" n="2"/>מָנ֔וֹחַ כִּֽי־מַלְאַ֥ךְ יְהוָ֖ה הֽוּא</verse>
+<verse osisID="Judg.13.17"><milestone type="line" n="3"/>וַיֹּ֧אמֶר מָנ֛וֹחַ אֶל־מַלְאַ֥ךְ <milestone type="line" n="4"/>יְהוָ֖ה מִ֣י שְׁמֶ֑ךָ כִּֽי־יָבֹ֥א <seg type="x-ketiv"><seg type="x-duvidosa">דְבָרְיךָ֖</seg></seg><note type="variant" subType="x-incerta"><catchWord>דבריך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="5"/>וְכִבַּדְנֽוּךָ</verse>
+<verse osisID="Judg.13.18">וַיֹּ֤אמֶר <seg type="x-duvidosa">לּוֹ֙</seg> מַלְאַ֣ךְ <milestone type="line" n="6"/>יְהוָ֔ה לָ֥מָּה זֶּ֖ה תִּשְׁאַ֣ל <milestone type="line" n="7"/>לִשְׁמִ֑י וְהוּא־<seg type="x-duvidosa">פֶ֛לִאי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

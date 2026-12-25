@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+fc58dc2522,leitura,consoantes,1,[הִ]לְ,הִ,וִ,הֲ,,certeza
+7287d295b8,variante?,vogais acentos,1,הִ[לְ],לְ,לְ,לֹ֨,,certeza
+db89289154,variante?,consoantes,1,[]מָ֤,,,איִ,,certeza
+cf21731a2e,variante?,vogais acentos,1,[מָ֤],מָ֤,מָ֤,מְ,,certeza
+fcec503c70,variante?,consoantes,1,[ה]סִ֥יסְרָא֨,ה,ה,צְא֜וּיְחַלְּק֣וּשָׁלָ֗לרַ֤חַםרַחֲמָתַ֨יִם֙לְרֹ֣אשׁגֶּ֔בֶרשְׁלַ֤לצְבָעִים֙לְ,,certeza
+9a206488fe,variante?,acentos,1,ה[סִ֥]יסְרָא֨,סִ֥,סִ֥,סִ֣,,certeza
+d8ff2bc3a3,variante?,acentos,1,הסִ֥יסְ[רָ]א֨,רָ,רָ,רָ֔,,certeza
+fc6b43a20a,variante?,acentos,1,הסִ֥יסְרָ[א֨],א֨,א֨,א,,certeza
+2950b62dc5,variante?,consoantes,1,[]מָ,,,שְׁלַ֥לצְבָעִ֖יםרִקְ,,certeza
+fce5476cd4,variante?,acentos,1,[מָ],מָ,מָ,מָ֑,,certeza
+8240728b25,variante?,consoantes,1,[חֲ]קָ֤,חֲ,חֲ,הצֶ֥בַערִ,,certeza
+6700061e87,leitura,vogais acentos,1,חֲ[קָ֤],קָ֤,קָ֜,קְ,,certeza
+fa9baca43c,variante?,consoantes,1,[ה],ה,ה,מָתַ֖יִםלְצַוְּארֵ֥ישָׁלָֽל,,certeza
