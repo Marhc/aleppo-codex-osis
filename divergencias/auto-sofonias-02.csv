@@ -1,27 +1,27 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-2c79a83a39,leitura,vogais,1,וּ[פֲ]קַרְתִּ֥י,פֲ,פָ,פָ,,revisar
+2c79a83a39,leitura,vogais,1,וּ[פֲ]קַרְתִּ֥י,פֲ,פָ,פָ,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 6f86ff2eb2,leitura,consoantes,1,וּפֲקַ[רְ]תִּ֥י,רְ,דְ,דְ,"A leu palavra que não existe, contra B e controle",revisar
-c49d3604b6,leitura,consoantes,2,[בָ]נִי,בָ,ורֹּ,בְּ,,revisar
-8ef43c24c1,leitura,vogais acentos,2,בָ[נִ]י,נִ,נִ֥,נֵ֣,,revisar
+c49d3604b6,leitura,consoantes,2,[בָ]נִי,בָ,ורֹּ,בְּ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+8ef43c24c1,leitura,vogais acentos,2,בָ[נִ]י,נִ,נִ֥,נֵ֣,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 78b7c14719,leitura,acentos,2,הַ[מֶּ֑]לֶךְ,מֶּ֑,מֶּ֖,מֶּ֑,"A e controle concordam, sinais",revisar
 b23602fd99,leitura,consoantes,3,[מַ]לְבּ֥וּשׁ,מַ,כַ,מַ,"A e controle concordam, letras",revisar
-0cb58b2f42,leitura,acentos,3,[עַ֤]ל,עַ֤,עַ֧,עַ֧,,revisar
+0cb58b2f42,leitura,acentos,3,[עַ֤]ל,עַ֤,עַ֧,עַ֧,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 d7d03f2690,leitura,consoantes,4,[פָּ]ל־,פָּ,כָּ,כָּ,"A leu palavra que não existe, contra B e controle",revisar
 330584ee8c,leitura,acentos,4,הַ[דּ]וֹלֵ֛ג,דּ,דּ֨,דּ,"A e controle concordam, sinais",revisar
 642a1137b3,leitura,vogais,5,הַ֥[מֲ]מַּלְאִ֛ים,מֲ,מַ,מְ,,revisar
-2f5b9b6898,variante?,vogais,5,הַ֥מֲ[מַּ]לְאִ֛ים,מַּ,מַּ,מַ,,revisar
+2f5b9b6898,variante?,vogais,5,הַ֥מֲ[מַּ]לְאִ֛ים,מַּ,מַּ,מַ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 6016cf1aa0,conferir,,6,[אֲ]דֹנֵיהֶ֖ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-1545fa777f,leitura,acentos,7,יְה[וָ]ה,וָ,וָ֔,וָ֗,,revisar
+1545fa777f,leitura,acentos,7,יְה[וָ]ה,וָ,וָ֔,וָ֗,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 51818bebf0,conferir,,15,[אֲ]חַפֵּ֥שׂ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 34d1d5b451,conferir,,16,הָ[אֲ]נָשִׁ֗ים,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 c96cf28dc0,leitura,acentos,18,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
-f4b21dcd8e,leitura,vogais,22,[יֵּ]נָ֥ם,יֵּ,יֵ,יֵ,,revisar
-52ad375e55,leitura,consoantes,22,יֵּ[]נָ֥ם,,י,י,,revisar
-1f4882e8c1,variante?,acentos,26,[י֤]וֹם,י֤,י֤,י֧,,revisar
+f4b21dcd8e,leitura,vogais,22,[יֵּ]נָ֥ם,יֵּ,יֵ,יֵ,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
+52ad375e55,leitura,consoantes,22,יֵּ[]נָ֥ם,,י,י,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
+1f4882e8c1,variante?,acentos,26,[י֤]וֹם,י֤,י֤,י֧,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 6741dfa353,leitura,consoantes,26,י֤וֹ[ם],ם,רַ,ם,"A e controle concordam, letras",revisar
-a7f5769765,variante?,acentos,27,וּמְצוּ[קָ֔]ה,קָ֔,קָ֔,קָ֗,,revisar
+a7f5769765,variante?,acentos,27,וּמְצוּ[קָ֔]ה,קָ֔,קָ֔,קָ֗,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 191c598f39,leitura,vogais,28,[וַ]אֲפַלַ֔,וַ,וְ,וַ,"A e controle concordam, sinais",revisar
 f7f9dadb99,conferir,,28,וַ[אֲ]פַלַ֔,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-50fbc3f4e8,leitura,vogais,28,וַאֲ[פַ]לַ֔,פַ,פָ,פֵ,,revisar
-7965034507,leitura,vogais,28,וַאֲפַ[לַ֔],לַ֔,לֵ֔,לָ֔,,revisar
+50fbc3f4e8,leitura,vogais,28,וַאֲ[פַ]לַ֔,פַ,פָ,פֵ,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
+7965034507,leitura,vogais,28,וַאֲפַ[לַ֔],לַ֔,לֵ֔,לָ֔,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 c1a1b56d86,leitura,consoantes,28,[ך],ך,ר,הי֥וֹםעָנָ֖ןוַעֲרָפֶֽל,,revisar

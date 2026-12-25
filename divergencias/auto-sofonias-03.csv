@@ -5,7 +5,7 @@ e237cca2ae,leitura,vogais,3,הַ[פִּ]נּ֥וֹת,פִּ,פְּ,פִּ,"A e c
 3ee052614f,conferir,,3,וַ[הֲ]צֵרֹ֣תִי,הֲ,הֲ,הֲ,"conferência, sinais",revisar
 ccc8f4348e,leitura,acentos,4,וְ[הָ֥]לְכוּ֨,הָ֥,הָ,הָֽ,"A e controle concordam, sinais",revisar
 db0f721817,leitura,acentos,5,[לַ֖]יהוָ֖ה,לַ֖,לַ֥,לַֽ,,revisar
-777faeb8c2,leitura,vogais,5,וְשֻׁ[פֹּ֤]ךְ,פֹּ֤,פַּ֤,פַּ֤,,revisar
+777faeb8c2,leitura,vogais,5,וְשֻׁ[פֹּ֤]ךְ,פֹּ֤,פַּ֤,פַּ֤,"exame e controle concordam, com um leitor (gemini-3.8-flash 3947f016186b)",revisar
 13a5672c71,leitura,vogais,5,וְשֻׁפֹּ֤[ךְ],ךְ,ך,ךְ,"A e controle concordam, sinais",revisar
 c8da439f2d,variante?,acentos,6,[כֶּ]עָפָ֔ר,כֶּ,כֶּ,כֶּֽ,,revisar
 1c041fc9a4,leitura,acentos,7,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
@@ -21,16 +21,16 @@ e597ff5609,leitura,acentos,16,[לֹ]א־,לֹ,לֹ֥,לֹ,"A e controle concorda
 1fa903bc07,leitura,acentos,17,[לֹ]א־,לֹ,לֹ֥,לֹ,"A e controle concordam, sinais",revisar
 bdea16ac69,conferir,,18,[עֲ]לֵיכֶ֔ם,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 741bcea8cc,leitura,vogais acentos,19,עַנְוֵ֣[יֵ֨],יֵ֨,יֵ,י,,revisar
-f6fa01c891,variante?,acentos,20,הָ[אָ֨]רֶץ,אָ֨,אָ֨,אָ֔,,revisar
+f6fa01c891,variante?,acentos,20,הָ[אָ֨]רֶץ,אָ֨,אָ֨,אָ֔,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 50cc4557ee,conferir,,20,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-452af990d3,variante?,acentos,20,פָּ[עָ]לוּ,עָ,עָ,עָ֑,,revisar
+452af990d3,variante?,acentos,20,פָּ[עָ]לוּ,עָ,עָ,עָ֑,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 5767628182,conferir,,21,[עֲ]נָוָ֔ה,עֲ,עֲ,עֲ,"conferência, sinais",revisar
-896622e130,variante?,consoantes,23,[בִּ֤]י,בִּ֤,בִּ֤,כִּ֤,,revisar
+896622e130,variante?,consoantes,23,[בִּ֤]י,בִּ֤,בִּ֤,כִּ֤,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 047476d246,conferir,,23,[עֲ]זוּבָ֣ה,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 23804bd102,conferir,,24,תִ֥[הְ]יֶ֔ה,הְ,הְ,הְ,"conferência, sinais",revisar
 542bcaba7e,leitura,consoantes,24,וְאַשְׁ[]קְל֖וֹן,,י,,"A e controle concordam, letras",revisar
 2ee5455ad6,conferir,,25,בַּ֥צָּ[הֳ]רַ֨יִם֨,הֳ,הֳ,הֳ,"conferência, sinais",revisar
-2db5c02c07,leitura,vogais acentos,25,יְ[גַ֣]רְשׁ֔וּהָ,גַ֣,גָ,גָ֣,,revisar
+2db5c02c07,leitura,vogais acentos,25,יְ[גַ֣]רְשׁ֔וּהָ,גַ֣,גָ,גָ֣,"exame e controle concordam, com nenhum leitor (gemini-3.8-flash 3947f016186b)",revisar
 3c2b0f5c73,variante?,consoantes,27,[הֶ֥]בֶל,הֶ֥,הֶ֥,חֶ֥,,revisar
 f1713c86df,leitura,acentos,28,[גּ]וֹי,גּ,גּ֖,גּ֣,,revisar
 c2fb2100c7,leitura,acentos,28,יְה[וָ֣]ה,וָ֣,וָ֖,וָ֣,"A e controle concordam, sinais",revisar
