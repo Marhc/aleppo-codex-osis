@@ -16,7 +16,7 @@ pagina,colunas,avisos
 4,p4-1a p4-2a p4-3a,
 10,p10-1a p10-1b p10-1c p10-2a p10-3a,
 9,p9-3b,"p9-1a: retirada (18 linha(s)), acerto de 37% com Deut.32.40-Deut.32.43; p9-1b: retirada (5 linha(s)), acerto de 30% com Deut.32.43-Deut.32.44; p9-1c: retirada (3 linha(s)), acerto de 28% com Deut.32.44-Deut.32.45; p9-2a: retirada (1 linha(s)), acerto de 40% com Deut.32.47-Deut.32.47; p9-2b: retirada (5 linha(s)), acerto de 35% com Deut.32.47-Deut.32.48; p9-2c: retirada (3 linha(s)), acerto de 67% com Deut.32.48-Deut.32.49; p9-3a: retirada (18 linha(s)), acerto de 30% com Deut.32.41-Deut.32.44; p9-3c: retirada (2 linha(s)), acerto de 21% com Deut.32.46-Deut.32.46"
-11,p11-1a p11-2a p11-2b p11-2c,"p11-3a: retirada (2 linha(s)), acerto de 57% com 1Kgs.18.19-1Kgs.18.19"
+11,p11-1a p11-2a p11-2b p11-2c p11-2d p11-2e,"p11-3a: retirada (2 linha(s)), acerto de 57% com 1Kgs.18.19-1Kgs.18.19"
 12,p12-1a p12-2a p12-2b p12-3a p12-3b,
 14,p14-1a p14-2a p14-3a,
 13,p13-1a p13-2a p13-3a,
@@ -160,7 +160,7 @@ pagina,colunas,avisos
 151,p151-1a p151-2a p151-3a,
 153,p153-1a p153-2a p153-2b p153-3a,
 155,p155-1a p155-2a p155-3a,
-157,p157-1a p157-2a p157-2b p157-3a,
+157,p157-1a p157-2a p157-2b p157-3a p157-2c,
 158,p158-1a p158-2a p158-3a,
 154,p154-1a p154-1b p154-2a p154-3a,
 160,p160-1a p160-1b p160-2a p160-3a p160-3b,
@@ -288,7 +288,7 @@ pagina,colunas,avisos
 279,p279-1a p279-2a p279-3a p279-3b,
 283,p283-1a p283-2a p283-3a p283-3b,
 282,p282-1a p282-1b p282-2a p282-3a p282-3b,
-285,p285-1a p285-2a p285-2b p285-3a,
+285,p285-1a p285-2a p285-2b p285-3a p285-2c,
 281,p281-1a p281-2a p281-2b p281-3a,
 287,p287-1a p287-1b p287-2a p287-3a,
 289,p289-1a p289-1b p289-2a p289-2b p289-3a p289-3b,
@@ -352,7 +352,7 @@ pagina,colunas,avisos
 343,p343-1a p343-1b p343-2a p343-3a,
 349,p349-1a p349-2a p349-3a,
 348,p348-1a p348-2a p348-3a p348-3b,
-345,p345-1a p345-2a p345-2b p345-3a p345-3b p345-3c,
+345,p345-1a p345-2a p345-2b p345-3a p345-3b p345-3c p345-3d,
 346,p346-1a p346-1b p346-2b p346-2c p346-3a p346-3b,"p346-2a: retirada (1 linha(s)), acerto de 17% com Ezek.21.28-Ezek.21.28"
 347,p347-1a p347-1b p347-2a p347-3a p347-3b,
 351,p351-1a p351-1b p351-2a p351-2b p351-3a,

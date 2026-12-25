@@ -1,0 +1,10 @@
+{
+ "leitor": "kraken-alepo",
+ "versao": "leitor-v2",
+ "data": "2026-12-25",
+ "instrucao": "leitor/modelo.json sha256:bc510b60b8082bfa72fe136db92a2fc73e0ee9f8f023ed565938e617921698cf",
+ "imagem_hash": "sha1:a905b0544b52531f9d018c78d3fc06f05dbd1038",
+ "sha256_leitura": "640cd9552e6c967e6f0094364e31da353e5309020eea49987614afa228fcebb6",
+ "escrita_continua": true,
+ "treinado_com": "leningrado"
+}
