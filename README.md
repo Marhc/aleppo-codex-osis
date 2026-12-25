@@ -23,7 +23,7 @@ The tool's commands, the review page and the detailed method ([METODO.md](METODO
 | `rascunho` (draft) | some item has no reviewer, or the margin has not been read |
 | `triado` (triaged) | like `provisorio`, except that some items were accepted by a rule this arrangement has already proved |
 | `provisorio` (provisional) | at least one human reviewer decided every item |
-| `revisto` (reviewed) | two independent reviewers agree on every item, or a third person settled it |
+| `revisto` (reviewed) | two independent reviewers agree on every item, a third person settled it, or the first reviewer re-examined the photo and joined the majority |
 
 Lost text stays marked as lost. The process from readings to OSIS can be repeated byte for byte. The reading of an image cannot, so it is made auditable instead.
 

@@ -17,7 +17,9 @@ Uso: python3 aleppo.py <comando> [argumentos]
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
-                      GitHub que publicou o comentário, e não algo que o texto diga; com a opção, só confere
+                      GitHub que publicou o comentário, e não algo que o texto diga; com --conferir, não grava;
+                      com --reexame, são as respostas do primeiro revisor aos pontos em que a maioria discorda dele
+  reexame LIVRO       lista esses pontos, no texto de uma issue
   livro LIVRO         refaz só os textos de um livro
   notas LIVRO         notas da publicação de um livro, em português e inglês
   situacao LIVRO      nível do livro, nas duas línguas
@@ -869,17 +871,36 @@ def decisoes(nome):
 DISCORDA = 'o segundo revisor discorda; vale o primeiro até haver desempate.csv'
 
 
+MAIORIA = 'dois ou mais revisores concordam contra o primeiro: falta o reexame dele'
+
+
 def primeiro(votos):
     """O revisor do projeto, se há um só: quem não veio pelas issues (gh-CONTA)."""
     da_casa = [r for r in votos if not r.startswith('gh-') and r != 'desempate']
     return da_casa[0] if len(da_casa) == 1 else None
 
 
+def maioria(votos, igual):
+    """(leitura, quantos) em que dois ou mais revisores concordam contra o primeiro, e são mais do que os que ficam com ele; ou None."""
+    um = primeiro(votos)
+    if not um:
+        return None
+    outros = [t for r, t in votos.items() if r not in (um, 'desempate')]
+    com = 1 + sum(igual(t, votos[um]) for t in outros)
+    n, t = max(((sum(igual(t, x) for x in outros), k) for k, t in enumerate(outros) if not igual(t, votos[um])), default=(0, 0))
+    return (outros[t], n) if n >= 2 and n > com else None
+
+
 def votar(d, dec, ler, igual, velho, incerto):
     """(nível, valor, pendência) de um item, conforme quantos revisores decidiram e se concordam. Um segundo revisor pode elevar o nível,
-    nunca baixá-lo: se discorda, vale o primeiro, com o nível que já tinha, e o ponto vai para revisao/discordancias.csv."""
+    nunca baixá-lo: se discorda, vale o primeiro, com o nível que já tinha, e o ponto vai para revisao/discordancias.csv. Se dois ou mais
+    concordam contra o primeiro, ele reexamina a foto (desempate.csv): se muda, o ponto está revisto; se mantém, o nível não sobe."""
     votos = {r: ler(t, f'decisão de {r} em {d["id"]}') for r, t in dec.get(d['id'], {}).items()}
-    desempate, um = votos.pop('desempate', None), primeiro(votos)
+    desempate, um, mais = votos.pop('desempate', None), primeiro(votos), maioria(votos, igual)
+    if mais and desempate is None:
+        return 3, votos[um], MAIORIA
+    if mais and not igual(desempate, mais[0]):              # o juiz é o próprio primeiro revisor: a leitura dele não vira revista
+        return 3, desempate, None
     v = sorted(votos, key=lambda r: r != um)
     v = [votos[r] for r in v]
     if desempate is not None and len(v) >= 2:
@@ -973,6 +994,11 @@ def _resolver(col, ev=None):
         for k, s in enumerate(novo):
             base = velho[k] if k < len(velho) else {'novo': k > 0 and s['novo'] or len(novo) == len(d.get('_novo', ())) and d['_novo'][k], 'linha': d['linha']}
             final.append(dict(s, linha=base['linha'], novo=base['novo'], qere=base.get('qere', [])))
+        mais = maioria({r: [] if t == '∅' else ler_sinais(t) for r, t in dec.get(d['id'], {}).items()}, igual)
+        if mais and final and not igual(novo, mais[0]):     # quem lê a edição sempre fica sabendo
+            t = ''.join(grupo(dict(s, s=s['s'] - set(FINAIS))) for s in mais[0])
+            aviso = (f'{mais[1]} revisores leram aqui {t}.', f'{mais[1]} reviewers read {t} here.') if t else (f'{mais[1]} revisores não leram letra nenhuma aqui.', f'{mais[1]} reviewers read no letter here.')
+            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(aviso, col, C, projetar(inverter(ac), i1))]
         if d['id'] in explica and final:
             final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1))]
         resto = [q for s in velho[len(novo):] for q in s.get('qere', [])]   # a letra que levava a nota caiu
@@ -1201,7 +1227,7 @@ def montar(livro, ev=None):
     final, donos, niveis, regra, dec, cert, disc, folha = [], [], [], 0, 0, 0, 0, '?'
     for c in partes:
         f, d, n, pend, r = resolver(c, ev)
-        disc += sum(p[1] == DISCORDA for p in pend)
+        disc += sum(p[1] in (DISCORDA, MAIORIA) for p in pend)
         if livro.get('sozinho') and f:
             f[0]['buraco'] = bool(donos) and not emenda(livro, anterior, c, partes)
             anterior = c
@@ -1473,6 +1499,7 @@ def duvidosos(col, dados, div, dec, v):
 
 
 ISSUES = 'https://github.com/Marhc/aleppo-codex-osis/issues?q='
+PAGINAS = 'https://marhc.github.io/aleppo-codex-osis/'
 
 
 def pagina_livro(livro, ev=None):
@@ -1527,13 +1554,49 @@ def pagina_livro(livro, ev=None):
     return t.replace('__TITULO__', html.escape(f'{livro["nome"]} / {livro["nome_en"]}')).replace('__DADOS__', json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 
 
-def importar(caminho, login, conferir=False):
+def reexames(livro):
+    """[(coluna:id, versículo, palavra, leitura do primeiro, leitura da maioria, quantos)] que esperam o reexame do primeiro revisor."""
+    cols, out = {c['coluna']: c for c in colunas()}, []
+    for n in livro['colunas'].split():
+        col, dec = cols[n], decisoes(n)
+        falta = {p[0] for p in resolver(col)[3] if p[1] == MAIORIA}
+        if not falta:
+            continue
+        dados = preparar(col)
+        for d in divergencias(col, dados) + divergencias_qere(col, dados)[1]:
+            if d['id'] in falta:
+                q = d['camadas'] == 'qere'
+                t = {r: x if q else [] if x == '∅' else ler_sinais(x) for r, x in dec[d['id']].items()}
+                ig = (lambda x, y: x.replace('?', '') == y.replace('?', '')) if q else (lambda x, y: [(s['c'], forma(s['s'] - set(FINAIS))) for s in x] == [(s['c'], forma(s['s'] - set(FINAIS))) for s in y])
+                m, k = maioria(t, ig)
+                i = d['_ch'][0] if q else min(d['_i'][0], len(dados[0]) - 1)
+                v = dados[3][min(projetar(inverter(dados[5]), i), len(dados[3]) - 1)].split('.', 1)[1].replace('.', ':')
+                out.append((f'{n}:{d["id"]}', v, d['contexto'], dec[d['id']][primeiro(t)], m if q else ''.join(map(grupo, m)) or '∅', k))
+    return out
+
+
+def reexaminar(livro):
+    """Texto da issue que chama o primeiro revisor a olhar de novo; nada, se não há o que reexaminar."""
+    r = reexames(livro)
+    if r:
+        print(f"""Em {len(r)} ponto(s) de {livro['nome']}, dois ou mais revisores concordam entre si contra a primeira leitura. Olhe a foto de novo na [página de reexame]({PAGINAS}{livro['livro']}.html?p={','.join(x[0].split(':')[1] for x in r)}) e cole o resultado aqui, num comentário. Mantenha a sua leitura, se continuar vendo o mesmo: ela vale, e a edição dirá em nota o que os outros leram. Se mudar para a deles, o ponto passa a revisto.
+
+| Versículo | Palavra | Primeira leitura | Os outros | Quantos |
+|---|---|---|---|---|""")
+        for _, v, c, a, b, k in r:
+            print(f'| {v} | {c} | {a} | {b} | {k} |')
+
+
+def importar(caminho, login, conferir=False, reexame=False):
     """Lê o resultado de uma página de segunda revisão e grava decisoes/COLUNA/gh-LOGIN.csv. 'Não dá para ver' não é decisão: só se avisa.
     O texto vem de qualquer pessoa: nada dele é usado sem conferir, e o revisor é a conta que o publicou, nunca um nome escrito nele."""
     login = login.lower()
     if not re.fullmatch(r'[a-z0-9](?:[a-z0-9-]{0,38})', login):
         raise SystemExit('conta do GitHub inválida')
-    if login == ISSUES.split('/')[3].lower():
+    dono = login == ISSUES.split('/')[3].lower()
+    if reexame and not dono:
+        raise SystemExit('só o primeiro revisor reexamina')
+    if dono and not reexame:
         raise SystemExit('o dono do projeto é o primeiro revisor; a segunda revisão tem de ser de outra pessoa')
     with open(caminho, encoding='utf-8') as f:
         m = re.search(r'ALEPPO-REVIEW ([A-Za-z0-9]+) ([0-9a-f]{12}) (\{.*\})', f.read(200000), re.S)
@@ -1547,6 +1610,8 @@ def importar(caminho, login, conferir=False):
         raise SystemExit('o texto está incompleto ou foi alterado; copie-o inteiro da página')
     d = json.loads(re.search(r'const D=(\{.*?\}),\$=', pagina_livro(livro), re.S)[1].replace('<\\/', '</'))
     ha, por, cegos, fora, ruins = {i['k']: i for i in d['itens']}, {}, [], 0, []
+    if reexame:
+        ha = {x[0]: ha[x[0]] for x in reexames(livro) if x[0] in ha}
     for k, v in resp.items():
         t = v[0].strip()
         if k not in ha:
@@ -1568,7 +1633,10 @@ def importar(caminho, login, conferir=False):
         w.writerow(['id', 'decisao', 'nota'])
         w.writerows(ls)
         os.makedirs(P('decisoes', c), exist_ok=True)
-        gravar(P('decisoes', c, f'gh-{login}.csv'), s.getvalue())
+        arq = P('decisoes', c, 'desempate.csv' if reexame else f'gh-{login}.csv')
+        if reexame and os.path.exists(arq):
+            w.writerows([x['id'], x['decisao'], x['nota']] for x in ler_csv(arq) if x['id'] not in {l[0] for l in ls})
+        gravar(arq, s.getvalue())
     lista = lambda x: ', '.join(x) or '0'
     print(f'{livro["nome"]}: {n} de {len(ha)} pontos decididos. Não deu para ver: {lista(cegos)}. Resposta que não é leitura em hebraico: {lista(ruins)}. Pontos que a página já não tem: {fora}.')
     print(f'{livro["nome_en"]}: {n} of {len(ha)} points decided. Could not tell: {lista(cegos)}. Answers that are not a Hebrew reading: {lista(ruins)}. Points no longer on the page: {fora}.')
@@ -1657,16 +1725,16 @@ def finais(ev=None):
     for livro in livros():
         for n in livro['colunas'].split():
             col = next(c for c in colunas() if c['coluna'] == n)
-            fora, dec, dados = {p[0] for p in resolver(col, ev)[3] if p[1] == DISCORDA}, decisoes(n), preparar(col)
+            fora, dec, dados = {p[0]: p[1] for p in resolver(col, ev)[3] if p[1] in (DISCORDA, MAIORIA)}, decisoes(n), preparar(col)
             for d in divergencias(col, dados) + divergencias_qere(col, dados)[1] if fora else ():
                 if d['id'] in fora:
                     um = primeiro(dec[d['id']])
-                    linhas.append([livro['livro'], n, d['linha'], d['id'], d['contexto'], dec[d['id']][um], ' | '.join(f'{r}: {t}' for r, t in dec[d['id']].items() if r != um)])
+                    linhas.append(['reexame' if fora[d['id']] == MAIORIA else 'desempate', livro['livro'], n, d['linha'], d['id'], d['contexto'], dec[d['id']][um], ' | '.join(f'{r}: {t}' for r, t in dec[d['id']].items() if r != um)])
     if linhas or os.path.exists(P('revisao', 'discordancias.csv')):
         s = io.StringIO()
         w = csv.writer(s, lineterminator='\n')
-        w.writerow(['livro', 'coluna', 'linha', 'id', 'contexto', 'primeiro', 'outros'])
-        w.writerows(linhas)
+        w.writerow(['falta', 'livro', 'coluna', 'linha', 'id', 'contexto', 'primeiro', 'outros'])
+        w.writerows(sorted(linhas, key=lambda x: x[0] != 'reexame'))
         yield P('revisao', 'discordancias.csv'), s.getvalue()
 
 
@@ -1867,8 +1935,10 @@ def main(a):
     elif cmd == 'prontos' and not r:
         for x in prontos():
             print(json.dumps(x, ensure_ascii=False), flush=True)
-    elif cmd == 'importar' and (len(r) == 2 or len(r) == 3 and r[2] == '--conferir'):
-        importar(r[0], r[1], len(r) == 3)
+    elif cmd == 'importar' and (len(r) == 2 or len(r) == 3 and r[2] in ('--conferir', '--reexame')):
+        importar(r[0], r[1], r[2:] == ['--conferir'], r[2:] == ['--reexame'])
+    elif cmd == 'reexame' and len(r) == 1:
+        reexaminar(next(x for x in livros() if x['livro'] == r[0]))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)

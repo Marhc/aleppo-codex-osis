@@ -26,9 +26,13 @@ O método é uma proposta deste projeto. Os critérios numéricos não são padr
 | `rascunho` | alguma divergência sem revisor, ou revisores em desacordo sem um primeiro revisor nem valor automático a que voltar | trabalho interno |
 | `triado` | um revisor humano em todas, menos nas que uma regra já provada aceitou ([triagem](ARRANJOS.md#triagem-cada-arranjo-prova-a-sua)) | leitura, com mais ressalva |
 | `provisorio` | um revisor humano em todas | leitura, com ressalva |
-| `revisto` | dois revisores independentes concordam, ou uma terceira pessoa desempatou | pesquisa, com a taxa de erro medida ao lado |
+| `revisto` | dois revisores independentes concordam, uma terceira pessoa desempatou, ou o primeiro revisor reexaminou a foto e aderiu à maioria | pesquisa, com a taxa de erro medida ao lado |
 
-O nível de uma coluna é o do seu pior ponto. Um segundo revisor pode elevar o nível, nunca baixá-lo: onde discorda, vale o primeiro, e o ponto fica em `revisao/discordancias.csv` até uma terceira pessoa desempatar. Uma pessoa sozinha já produz texto utilizável, sem que ele pareça mais seguro do que é.
+O nível de uma coluna é o do seu pior ponto. Um segundo revisor pode elevar o nível, nunca baixá-lo: onde discorda, vale o primeiro, e o ponto fica em `revisao/discordancias.csv` até uma terceira pessoa desempatar.
+
+Quando dois ou mais revisores concordam entre si contra o primeiro, e são mais do que os que ficam com ele, o texto não muda sozinho: uma issue "Reexame" chama o primeiro a olhar a foto de novo. Se ele adere, o ponto passa a revisto. Se mantém a sua leitura, ela vale, mas o ponto não sobe de nível. Enquanto as leituras divergirem, a nota do ponto diz quantos leram de outra forma, e o que leram.
+
+Uma pessoa sozinha já produz texto utilizável, sem que ele pareça mais seguro do que é.
 
 ## Etapas
 

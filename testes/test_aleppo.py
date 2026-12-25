@@ -82,6 +82,25 @@ class Testes(Base):
         self.assertEqual((nivel, pend[-1:] and [p for p in pend if p[1] == aleppo.DISCORDA]), ('provisorio', [(i, aleppo.DISCORDA)]))
         self.assertEqual([(s['c'], s['s']) for s in f], [(s['c'], s['s']) for s in so[0]])
 
+    def test_maioria_contra_o_primeiro_pede_reexame(self):
+        i = next(d['id'] for d in aleppo.divergencias(self.col) if d['tipo'] == 'variante?' and 'consoantes' in d['camadas'])
+        ve = lambda: (lambda r: (r[2], [p[1] for p in r[3] if p[0] == i], [(s['c'], s['s']) for s in r[0]], any('2 revisores leram' in n[0] for s in r[0] for n in s.get('notas', []))))(aleppo.resolver(self.col))
+        self.decide('ana')
+        texto = ve()[2]
+        self.decide('gh-bia', **{i: 'י'})
+        self.decide('gh-caio', **{i: 'י'})
+        self.assertEqual(ve(), ('provisorio', [aleppo.MAIORIA], texto, True))     # nada muda sozinho, mas a nota já diz
+        p = aleppo.P('decisoes', N, 'desempate.csv')
+        aleppo.gravar(p, f'id,decisao,nota\n{i},∅,\n')                            # o primeiro mantém a sua
+        self.assertEqual(ve(), ('provisorio', [], texto, True))
+        aleppo.gravar(p, f'id,decisao,nota\n{i},י,\n')                            # o primeiro muda
+        nivel, pend, novo, nota = ve()
+        self.assertEqual((nivel, pend, nota), ('revisto', [], False))
+        self.assertNotEqual(novo, texto)
+        os.remove(p)
+        self.decide('gh-davi')                                                    # dois a dois: não há maioria
+        self.assertEqual(ve(), ('provisorio', [aleppo.DISCORDA], texto, False))
+
     def test_decisao_orfa_e_recusada(self):
         aleppo.gravar(aleppo.P('decisoes', N, 'ana.csv'), 'id,decisao,nota\n0000000000,א,\n')
         with self.assertRaises(SystemExit):

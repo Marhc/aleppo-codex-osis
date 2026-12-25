@@ -1,6 +1,7 @@
 # Recebe a segunda revisão nas issues "Segunda revisão". Quem revisou cola o resultado da página num comentário: a conta do GitHub que
 # comentou é o revisor, e nenhum nome escrito no texto conta. O robô confere e responde. Nada entra no projeto até o dono comentar
-# "/aceitar LOGIN". O comentário vem de qualquer pessoa: seu texto só passa por arquivo, nunca por um comando.
+# "/aceitar LOGIN". Se dois ou mais revisores concordam contra o primeiro, abre-se uma issue "Reexame", onde o dono cola o resultado do
+# seu novo exame da foto. O comentário vem de qualquer pessoa: seu texto só passa por arquivo, nunca por um comando.
 name: segunda-revisao
 on:
   issue_comment:
@@ -74,4 +75,47 @@ jobs:
           for v in 1 2 3 4 5 6 7 8 9; do git pull -q --rebase && git push -q && break; sleep 7; done
           { cat /tmp/r; echo; echo "Aceito. Obrigado! / Accepted. Thank you!"; } > /tmp/c
           gh issue comment "$ISSUE" --body-file /tmp/c
+          livro=$(grep -om1 'ALEPPO-REVIEW [A-Za-z0-9]*' /tmp/texto | cut -d' ' -f2)
+          python aleppo.py reexame "$livro" > /tmp/reexame
+          if [ -s /tmp/reexame ]; then
+            t="Reexame / Re-examination: $livro"
+            n=$(gh issue list --state open --limit 200 --json number,title | jq -r --arg t "$t" 'map(select(.title == $t))[0].number // empty')
+            if [ -n "$n" ]; then gh issue comment "$n" --body-file /tmp/reexame
+            else gh issue create --title "$t" --body-file /tmp/reexame --assignee "$GITHUB_REPOSITORY_OWNER"; fi
+          fi
+          gh workflow run gerar.yml
+  reexaminar:
+    if: >-
+      !github.event.issue.pull_request && startsWith(github.event.issue.title, 'Reexame / ') &&
+      contains(github.event.comment.body, 'ALEPPO-REVIEW ') && github.event.comment.author_association == 'OWNER'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          jq -r .comment.body "$GITHUB_EVENT_PATH" > /tmp/texto
+          livro=$(grep -om1 'ALEPPO-REVIEW [A-Za-z0-9]*' /tmp/texto | cut -d' ' -f2)
+          if ! python aleppo.py importar /tmp/texto "$(jq -r .comment.user.login "$GITHUB_EVENT_PATH")" --reexame > /tmp/r 2>&1; then
+            { echo "Não consegui ler este resultado."; echo; tail -1 /tmp/r; } > /tmp/c
+            gh issue comment "$ISSUE" --body-file /tmp/c; exit 1
+          fi
+          python aleppo.py verificar --entradas
+          python aleppo.py reexame "$livro" > /tmp/falta
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decisoes; git diff --cached --quiet || git commit -qm "Reexame do primeiro revisor em $livro (issue $ISSUE)"
+          for v in 1 2 3 4 5 6 7 8 9; do git pull -q --rebase && git push -q && break; sleep 7; done
+          gh issue comment "$ISSUE" --body-file /tmp/r
+          if [ -s /tmp/falta ]; then gh issue comment "$ISSUE" --body-file /tmp/falta; else gh issue close "$ISSUE"; fi
           gh workflow run gerar.yml
