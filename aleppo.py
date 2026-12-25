@@ -127,16 +127,21 @@ def trava(texto=None):
 
 
 def abrir(pedido, limite):
-    """urlopen que insiste quando o servidor está ocupado, respeitando a espera que ele pedir."""
-    for vez in range(6):
+    """urlopen que insiste: a Wikimedia limita quem baixa muitas páginas seguidas, e às vezes um servidor falha por um instante."""
+    import random
+    for vez in range(9):
         try:
             return urllib.request.urlopen(pedido, timeout=limite)
-        except OSError as e:                                # HTTPError também é OSError
-            codigo = getattr(e, 'code', None)
-            if vez == 5 or codigo and codigo not in (408, 429, 500, 502, 503, 504):
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or vez == 8:
                 raise
-            pede = (getattr(e, 'headers', None) or {}).get('Retry-After') or ''
-            time.sleep(min(max(int(pede) if pede.isdigit() else 0, 5 * 2 ** vez), 300))
+            pede = (e.headers or {}).get('Retry-After') or ''
+            espera = int(pede) if pede.isdigit() else 0
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if vez == 8:
+                raise
+            espera = 0
+        time.sleep(min(600, max(espera, 5 * 2 ** vez)) * random.uniform(1, 1.4))
 
 
 def buscar(t, livro):

@@ -31,10 +31,10 @@ jobs:
     needs: fila
     if: needs.fila.outputs.paginas != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 4
       matrix:
         pagina: ${{ fromJSON(needs.fila.outputs.paginas) }}
     env:
