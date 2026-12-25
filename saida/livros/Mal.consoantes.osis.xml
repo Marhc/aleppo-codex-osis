@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: Malaquias / Aleppo Codex: Malachi (consoantes)</title>
+<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Mal">
+<chapter osisID="Mal.3">
+<verse osisID="Mal.3.24"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>  <milestone type="column" n="409.1"/><milestone type="line" n="1"/>בנים על אבותם פן אבוא <milestone type="line" n="2"/>והכיתי <milestone type="line" n="3"/>את <milestone type="line" n="4"/>הארץ <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
