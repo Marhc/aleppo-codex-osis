@@ -25,7 +25,7 @@ Zeph 2:1	הִֽתְקוֹשֲׁשׁ֖וּ וָק֑וֹשּׁוּ הַגּ֖וֹ�
 Zeph 2:2	בְּטֶ֨רֶם֙ לֶ֣דֶת חֹ֔ק כְּמֹ֖ץ עָ֣בַר י֑וֹם בְּטֶ֣רֶם׀ לֹא־יָב֣וֹא עֲלֵיכֶ֗ם חֲרוֹן֙ אַף־יְהוָ֔ה בְּטֶ֨רֶם֙ לֹא־יָב֣וֹא עֲלֵיכֶ֔ם י֖וֹם אַף־יְהוָֽה
 Zeph 2:3	בַּקְּשׁ֤וּ אֶת־יְהוָה֙ כָּל־עַנְוֵ֣י הָאָ֔רֶץ אֲשֶׁ֥ר מִשְׁפָּט֖וֹ פָּעָ֑לוּ בַּקְּשׁוּ־צֶ֨דֶק֙ בַּקְּשׁ֣וּ עֲנָוָ֔ה אוּלַי֙ תִּסָּ֣תְר֔וּ בְּי֖וֹם אַף־יְהוָֽה׃
 Zeph 2:4	כִּ֤י עַזָּה֙ עֲזוּבָ֣ה תִֽהְיֶ֔ה וְאַשְׁקְל֖וֹן לִשְׁמָמָ֑ה אַשְׁדּ֗וֹד בַּֽצָּהֳרַ֨יִם֙ יְגָ֣רְשׁ֔וּהָ וְעֶקְר֖וֹן תֵּעָקֵֽר׃
-Zeph 2:5	ה֗וֹי יֹֽשְׁבֵ֛י חֶ֥בֶל[?] הַיָּ֖ם גּ֣וֹי כְּרֵתִ֑ים דְּבַר־יְהוָ֣ה עֲלֵיכֶ֗ם כְּנַ֨עַן֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְהַאֲבַדְתִּ֖יךְ מֵאֵ֥ין יוֹשֵֽׁב
+Zeph 2:5	ה֗וֹי יֹֽשְׁבֵ֛י הֶ֥בֶל[?] הַיָּ֖ם גּ֣וֹי כְּרֵתִ֑ים דְּבַר־יְהוָ֣ה עֲלֵיכֶ֗ם כְּנַ֨עַן֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְהַאֲבַדְתִּ֖יךְ מֵאֵ֥ין יוֹשֵֽׁב
 Zeph 2:6	וְֽהָיְתָ֞ה חֶ֣בֶל הַיָּ֗ם נְוֺ֛ת כְּרֹ֥ת רֹעִ֖ים וְגִדְר֥וֹת צֹֽאן׃
 Zeph 2:7	וְהָ֣יָה חֶ֗בֶל לִשְׁאֵרִ֛ית בֵּ֥ית יְהוּדָ֖ה עֲלֵיהֶ֣ם יִרְע֑וּן בְּבָתֵּ֣י אַשְׁקְל֗וֹן בָּעֶ֨רֶב֙ יִרְבָּצ֔וּן כִּ֧י יִפְקְדֵ֛ם יְהוָ֥ה אֱלֹהֵיהֶ֖ם וְשָׁ֥ב שְׁבִותָֽם׃
 Zeph 2:8	שָׁמַ֨עְתִּי֙ חֶרְפַּ֣ת מוֹאָ֔ב וְגִדֻּפֵ֖י בְּנֵ֣י עַמּ֑וֹן אֲשֶׁ֤ר חֵֽרְפוּ֙ אֶת־עַמִּ֔י וַיַּגְדִּ֖ילוּ עַל־גְּבוּלָֽם
@@ -56,3 +56,23 @@ Zeph 3:17	יְהוָ֧ה אֱלֹהַ֛יִךְ בְּקִרְבֵּ֖ךְ[?] ג
 Zeph 3:18	נוּגֵ֧י מִמּוֹעֵ֛ד אָסַ֖פְתִּי מִמֵּ֣ךְ הָי֑וּ מַשְׂאֵ֥ת עָלֶ֖יהָ חֶרְפָּֽה׃
 Zeph 3:19	הִנְנִ֥י עֹשֶׂ֛ה אֶת־כָּל־מְעַנַּ֖יִךְ בָּעֵ֣ת הַהִ֑יא וְהוֹשַׁעְתִּ֣י אֶת־הַצֹּלֵעָ֗ה וְהַנִּדָּחָה֙ אֲקַבֵּ֔ץ וְשַׂמְתִּים֙ לִתְהִלָּ֣ה וּלְשֵׁ֔ם בְּכָל־הָאָ֖רץ[?] בָּשְׁתָּֽם
 Zeph 3:20	בָּעֵ֤ת הַהִיא֙ אָבִ֣יא אֶתְכֶ֔ם וּבָעֵ֖ת קַבְּצִ֣י אֶתְכֶ֑ם כִּֽי־אֶתֵּ֨ן אֶתְכֶ֜ם לְשֵׁ֣ם וְלִתְהִלָּ֗ה בְּכֹל֙ עַמֵּ֣י […]
+
+# Notas / Notes
+# Zeph 1:6 דְרָשֽׁהוּ: Uma mancha na foto cobre o lugar da vogal do shin; o texto não a supre. Leningrado: דְרָשֻֽׁהוּ. / A blemish in the photograph covers the place of the vowel under the shin; it is not supplied. Leningrad: דְרָשֻֽׁהוּ.
+# Zeph 1:7 הִקְדִּ֥ישׁ: Não é certo se há um sinal acima do shin final; o texto não traz nenhum. / It is uncertain whether there is a sign above the final shin; none is transcribed.
+# Zeph 1:7 קְרֻאָֽיו: Remendo do pergaminho: não é certo se o qof tem daguesh; o texto não o traz. / Patch in the parchment: it is uncertain whether the qof has a dagesh; none is transcribed.
+# Zeph 1:12 עַל֜־: Traço inclinado acima do lamed, a que parece faltar um pedaço; transcrito como geresh. Leningrado não tem sinal ali. / Slanted stroke above the lamed, apparently incomplete; transcribed as geresh. Leningrad has no sign there.
+# Zeph 1:15 וַעֲרָפֶֽל: Não é certo se o traço sob o pe é vertical ou inclinado. / It is uncertain whether the stroke under the pe is vertical or slanted.
+# Zeph 2:5 הֶ֥בֶל: He ou ḥet: o teto avança como o de um he, mas a perna esquerda é grossa como a de um ḥet. Pelo sentido, esperava-se חֶבֶל, como em 2:6; Leningrado: חֶ֥בֶל. / He or ḥet: the roof overhangs as in a he, but the left leg is thick as in a ḥet. The sense would call for חֶבֶל, as in 2:6; Leningrad: חֶ֥בֶל.
+# Zeph 2:14 וְרָבְצ֨וּ: Do bet só se vê com clareza a letra, sem daguesh; o sheva é incerto. / Only the letter bet itself, without dagesh, is clearly visible; the sheva is uncertain.
+# Zeph 3:3 אַרָי֖וֹת: Só se vê o pataḥ sob o alef, deslocado para a esquerda; há espaço para outro sinal à direita, mas nada se vê. Leningrado tem ḥaṭef pataḥ. / Only a pataḥ is visible under the alef, set to the left; there is room for another sign on the right, but nothing is seen. Leningrad has ḥaṭef pataḥ.
+# Zeph 3:3 שֹׁפְטֶ֨יהָ֙: O tet e o segol são claros; o sinal acima do tet é incerto. / The tet and the segol are clear; the sign above the tet is uncertain.
+# Zeph 3:5 בַּבֹּ֨קֶר: Do segundo bet só se vê com clareza a letra com daguesh; os outros sinais são incertos. / Of the second bet only the letter and its dagesh are clearly visible; the other signs are uncertain.
+# Zeph 3:5 יִתֵּ֤ן: A primeira letra, transcrita como yod, também poderia ser um zayin. / The first letter, transcribed as yod, could also be a zayin.
+# Zeph 3:9 אֶהְפֹּ֥ךְ: O traço vertical sob o pe é incerto. / The vertical stroke under the pe is uncertain.
+# Zeph 3:11 אָ֣ז׀: O traço depois do zayin é incerto. / The stroke after the zayin is uncertain.
+# Zeph 3:13 שְׁאֵרִ֨ית: A letra depois do alef, transcrita como resh, é incerta. / The letter after the alef, transcribed as resh, is uncertain.
+# Zeph 3:13 וְאֵ֥ין: A última letra, transcrita como nun final, também poderia ser um zayin. / The last letter, transcribed as final nun, could also be a zayin.
+# Zeph 3:15 אֹֽיְבֵ֑ךְ: Sob o alef vê-se só um traço vertical; o acento é incerto. / Only a vertical stroke is visible under the alef; the accent is uncertain.
+# Zeph 3:17 בְּקִרְבֵּ֖ךְ: Tsere ou segol sob o bet. / Tsere or segol under the bet.
+# Zeph 3:19 הָאָ֖רץ: Nenhum sinal legível sob o resh, só um sombreado, talvez de tinta descascada; a vogal não é suprida. Leningrado: הָאָ֖רֶץ. / No legible sign under the resh, only a shadow, perhaps of flaked ink; the vowel is not supplied. Leningrad: הָאָ֖רֶץ.

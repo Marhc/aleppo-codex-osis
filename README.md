@@ -92,6 +92,7 @@ The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/release
 |---|---|
 | `leituras/` | raw readings, sealed |
 | `decisoes/` | one CSV per reviewer; `desempate.csv` is for the third person |
+| `notas.csv` | notes that explain uncertain readings; they appear in the text files |
 | `leitor/` | the reader trained on Aleppo: training, measurement and use |
 | `leitores/`, `textos/`, `arranjos/` | description of each reader, text and arrangement |
 | `divergencias/`, `revisao/`, `saida/` | generated (disagreements, review pages, OSIS); do not edit |
@@ -102,7 +103,7 @@ Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to 
 
 ## Licenses
 
-© 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Trained model (in Releases): CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
+© 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Trained model (in Releases): CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`, `notas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.
 
 **Use of AI.** The code and documents were written with Claude (Anthropic), under the direction of Marcio Henrique Coutinho. Decisions about the text are made by human reviewers and recorded in `decisoes/`; each reading in `leituras/` names the person, model or service that made it. Commits up to 25 December 2026 carry Claude's name as author; later ones name Claude as co-author.
 

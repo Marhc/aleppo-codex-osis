@@ -46,6 +46,7 @@ python3 aleppo.py estado
 |---|---|
 | `leituras/` | leituras brutas, seladas |
 | `decisoes/` | um CSV por revisor; `desempate.csv` para a terceira pessoa |
+| `notas.csv` | notas que explicam as leituras incertas; saem junto do texto |
 | `leitores/`, `textos/`, `arranjos/` | fichas das ferramentas, dos textos e das combinações usadas |
 | `divergencias/`, `revisao/`, `saida/` | geradas; não edite |
 
@@ -53,4 +54,4 @@ python3 aleppo.py estado
 
 **Uso de IA.** O código e os documentos foram escritos com o Claude (Anthropic), sob a direção de Marcio Henrique Coutinho. As decisões sobre o texto são de revisores humanos e ficam em `decisoes/`; cada leitura em `leituras/` diz que pessoa, modelo ou serviço a fez. Os commits até 25 de dezembro de 2026 trazem o Claude como autor; os seguintes o citam como coautor.
 
-© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). O modelo treinado, em Releases, está em CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.
+© 2026 Marcio Henrique Coutinho. O código, os documentos e as instruções estão em MIT ([LICENSE](LICENSE)). O modelo treinado, em Releases, está em CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). A transcrição e as decisões (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`, `notas.csv`) estão em CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); quem envia leituras ou decisões aceita publicá-las assim. O controle (OSHB, CC BY 4.0) é baixado, não redistribuído, mas trechos curtos dele aparecem em `divergencias/` e `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. As imagens não fazem parte do repositório.

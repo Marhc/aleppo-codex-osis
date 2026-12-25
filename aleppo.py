@@ -778,6 +778,9 @@ def resolver(col, ev=None):
     orfas = set(dec) - {d['id'] for d in div + divq}
     if orfas:
         raise SystemExit(f'{col["coluna"]}: decisões sem divergência correspondente: {", ".join(sorted(orfas))}')
+    explica = {x['id']: (x['nota'], x['nota_en']) for x in ler_csv(P('notas.csv')) if x['coluna'] == col['coluna']}
+    if set(explica) - {d['id'] for d in div}:
+        raise SystemExit(f'notas.csv, {col["coluna"]}: nota sem ponto correspondente: {", ".join(sorted(set(explica) - {d["id"] for d in div}))}')
     igual = lambda x, y: [(s['c'], s['s'], s['duvida']) for s in x] == [(s['c'], s['s'], s['duvida']) for s in y]
     final, pos, nivel, pend = [], 0, 3 if div or divq else 0, []
     for d in divq:
@@ -807,6 +810,8 @@ def resolver(col, ev=None):
         for k, s in enumerate(novo):
             base = velho[k] if k < len(velho) else {'novo': False, 'linha': d['linha']}
             final.append(dict(s, linha=base['linha'], novo=base['novo'], qere=base.get('qere', [])))
+        if d['id'] in explica and final:
+            final[-1]['notas'] = final[-1].get('notas', []) + [explica[d['id']]]
         resto = [q for s in velho[len(novo):] for q in s.get('qere', [])]   # a letra que levava a nota caiu
         if resto and pos < len(A):
             A[pos] = dict(A[pos], qere=resto + A[pos].get('qere', []))
@@ -913,6 +918,7 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
             if not e[0]:
                 dentro += nota_osis(e[1], e[2])
         espera = [e for e in espera if e[0]]
+        dentro += ''.join(f'<note type="x-leitura" xml:lang="{l}">{escape(t)}</note>' for s in final[i:k] for par in s.get('notas', []) for l, t in zip(('pt', 'en'), par))
         if texto and not re.sub('<note.*?</note>|<[^>]*>', '', texto).endswith('\u05be'):
             texto += ' '
         texto += p + dentro
@@ -972,6 +978,7 @@ def saidas_livro(livro, ev=None):
     final, donos, nivel, q = m
     for cam in ('consoantes', 'vogais', 'completo'):
         desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
+                + ''.join(a for a, ha in ((AVISO_CONTINUA, any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'])
     L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf', '']
@@ -980,11 +987,14 @@ def saidas_livro(livro, ev=None):
         t = grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
         v = porv.setdefault(donos[a], '')
         porv[donos[a]] = v + ('' if not v or v.endswith('\u05be') else ' ') + t
+    rodape = [f'# {donos[a].replace(".", " ", 1).replace(".", ":")} {grupo_texto(final[a:b])}: {pt} / {en}' for a, b in palavras(final) for s in final[a:b] for pt, en in s.get('notas', [])]
     if q['corte'][0]:
         porv[donos[0]] = '[…] ' + porv[donos[0]]
     if q['corte'][1]:
         porv[donos[-1]] += ' […]'
     L += [f'{v.replace(".", " ", 1).replace(".", ":")}\t{t}' for v, t in porv.items()]
+    if rodape:
+        L += ['', '# Notas / Notes', *rodape]
     yield P('saida', 'livros', f'{livro["livro"]}.txt'), '\n'.join(L) + '\n'
 
 
@@ -1015,7 +1025,7 @@ def notas_livro(osisid):
 {livro['nome']}, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: {q['decididos']}. Aceitos por regra: {q['regra']}.
-- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto.
+- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -1025,7 +1035,7 @@ def notas_livro(osisid):
 All that survives of {livro['nome_en']}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: {q['decididos']}. Accepted by rule: {q['regra']}.
-- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text.
+- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
 - Letters lost in the surviving leaves: {q['lacunas']}.
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.

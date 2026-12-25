@@ -6,10 +6,10 @@
 Sofonias, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: 53 versículos, 760 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: 369. Aceitos por regra: 0.
-- Palavras de leitura incerta: 17 (1:6, 1:7, 1:12, 1:15, 2:5, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17, 3:19). Estão marcadas no texto.
+- Palavras de leitura incerta: 17 (1:6, 1:7, 1:12, 1:15, 2:5, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17, 3:19). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 0.
 - O códice perdeu a folha seguinte: 3:20 termina em עמי, e faltam as últimas sete palavras do livro. Leitura A de uma IA geral, que conhecia o texto; leitura B de um modelo treinado em Alepo.
-- O que mudou desde a edição anterior: em 2:5, `הבל` passou a `חבל` (ḥevel, "região"). A foto permite he e ḥet; desempatou o sentido, com o mesmo `חבל הים` em 2:6. A palavra continua marcada como incerta.
+- O que mudou desde a edição anterior: as palavras de leitura incerta, e אריות em 3:3, ganharam nota que diz o que se vê na foto. O texto segue o manuscrito mesmo onde a palavra parece estranha: o sentido e outros códices só aparecem nas notas. As letras e os sinais são os mesmos da v2.
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -17,10 +17,10 @@ Sofonias, em tudo o que resta dele, transcrito das fotografias do Códice de Ale
 All that survives of Zephaniah, transcribed from photographs of the Aleppo Codex: 53 verses, 760 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: 369. Accepted by rule: 0.
-- Words with an uncertain reading: 17 (1:6, 1:7, 1:12, 1:15, 2:5, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17, 3:19). They are marked in the text.
+- Words with an uncertain reading: 17 (1:6, 1:7, 1:12, 1:15, 2:5, 2:14, 3:3, 3:5, 3:9, 3:11, 3:13, 3:15, 3:17, 3:19). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 0.
 - The next leaf of the codex is lost: 3:20 breaks off at עמי, and the last seven words of the book are missing. Reading A by a general AI, which already knew the text; reading B by a model trained on Aleppo.
-- Changes since the previous edition: in 2:5, `הבל` became `חבל` (ḥevel, "region"). The photograph allows he or ḥet; the sense settled it, with the same `חבל הים` in 2:6. The word stays marked as uncertain.
+- Changes since the previous edition: words with an uncertain reading, and אריות in 3:3, now carry a note saying what the photograph shows. The text follows the manuscript even where a word looks odd: sense and other codices appear only in the notes. Letters and signs are the same as in v2.
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files

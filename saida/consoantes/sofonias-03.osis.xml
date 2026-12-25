@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zeph">
 <chapter osisID="Zeph.1">
-<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יום ענן <seg type="x-duvidosa">וערפל</seg></verse>
+<verse osisID="Zeph.1.15"><milestone type="line" n="1"/>יום ענן <seg type="x-duvidosa">וערפל</seg><note type="x-leitura" xml:lang="pt">Não é certo se o traço sob o pe é vertical ou inclinado.</note><note type="x-leitura" xml:lang="en">It is uncertain whether the stroke under the pe is vertical or slanted.</note></verse>
 <verse osisID="Zeph.1.16">יום שופר <milestone type="line" n="2"/>ותרועה על הערים הבצרות <milestone type="line" n="3"/>ועל הפנות הגבהות</verse>
 <verse osisID="Zeph.1.17">והצרתי <milestone type="line" n="4"/>לאדם והלכו כעורים כי <milestone type="line" n="5"/>ליהוה חטאו ושפך דמם <milestone type="line" n="6"/>כעפר ולחמם כגללים</verse>
 <verse osisID="Zeph.1.18"><milestone type="line" n="7"/>גם כספם גם זהבם לא <milestone type="line" n="8"/>יוכל להצילם ביום <milestone type="line" n="9"/>עברת יהוה ובאש קנאתו <milestone type="line" n="10"/>תאכל כל הארץ כי כלה <milestone type="line" n="11"/>אך נבהלה יעשה את <milestone type="line" n="12"/>כל ישבי הארץ</verse>
@@ -17,7 +17,7 @@
 <verse osisID="Zeph.2.2">בטרם <milestone type="line" n="15"/>לדת חק כמץ עבר יום <milestone type="line" n="16"/>בטרם לא יבוא עליכם <milestone type="line" n="17"/>חרון אף יהוה בטרם לא <milestone type="line" n="18"/>יבוא עליכם יום אף יהוה</verse>
 <verse osisID="Zeph.2.3"><milestone type="line" n="19"/>בקשו את יהוה כל ענוי <milestone type="line" n="20"/>הארץ אשר משפטו פעלו <milestone type="line" n="21"/>בקשו צדק בקשו ענוה <milestone type="line" n="22"/>אולי תסתרו ביום אף <milestone type="line" n="23"/>יהוה</verse>
 <verse osisID="Zeph.2.4">כי עזה עזובה <milestone type="line" n="24"/>תהיה ואשקלון לשממה <milestone type="line" n="25"/>אשדוד בצהרים יגרשוה <milestone type="line" n="26"/>ועקרון תעקר</verse>
-<verse osisID="Zeph.2.5"><milestone type="line" n="27"/>הוי ישבי <seg type="x-duvidosa">חבל</seg> הים <milestone type="line" n="28"/>גוי כרתים דבר יהוה עליכם</verse>
+<verse osisID="Zeph.2.5"><milestone type="line" n="27"/>הוי ישבי <seg type="x-duvidosa">הבל</seg><note type="x-leitura" xml:lang="pt">He ou ḥet: o teto avança como o de um he, mas a perna esquerda é grossa como a de um ḥet. Pelo sentido, esperava-se חֶבֶל, como em 2:6; Leningrado: חֶ֥בֶל.</note><note type="x-leitura" xml:lang="en">He or ḥet: the roof overhangs as in a he, but the left leg is thick as in a ḥet. The sense would call for חֶבֶל, as in 2:6; Leningrad: חֶ֥בֶל.</note> הים <milestone type="line" n="28"/>גוי כרתים דבר יהוה עליכם</verse>
 </chapter>
 </div>
 </osisText>

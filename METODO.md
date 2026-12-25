@@ -54,10 +54,12 @@ Os itens de qere trazem `qere` na coluna `camadas`.
 
 **4. Revisão humana** em `revisao/COLUNA.html`. A página mostra o recorte da linha e as opções sem dizer de quem são. Cada revisor grava seu arquivo sem ver o do outro.
 
-O sentido só entra quando a foto não decide:
+O texto é diplomático: traz o que se vê no manuscrito, não o que se esperava encontrar.
 
-- Se a foto é clara, vale a foto, por estranha que seja a palavra. Corrigi-la apagaria as leituras próprias de Alepo.
-- Se a foto permite duas letras ou dois sinais, desempatam o sentido e o uso no próprio livro. A leitura continua marcada como incerta, e a nota da decisão diz o motivo.
+- Se a foto é clara, vale a foto, por estranha que seja a palavra.
+- Se a foto admite duas letras ou dois sinais, fica o que o revisor acha mais parecido com o traço, marcado como incerto.
+- O sentido, o uso no próprio livro e outros códices não mudam o texto. Aparecem em nota (`notas.csv`: o ponto e a explicação em português e inglês), que descreve o que se vê, sem afirmar que o copista errou. As notas saem no OSIS (`<note type="x-leitura">`) e no fim do `.txt`.
+- O que um arranjo toma do controle, como a divisão de palavras e o maqqef, precisa estar dito no próprio arquivo.
 
 **5. Medição.** A comparação não vê um erro que A, B e controle repitam juntos. Por isso:
 
