@@ -1,6 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 2258800be2,leitura,vogais,7,[מַּ]לְאָבִ֥י,מַּ,מַ,מַ,,revisar
-e323a10a39,leitura,consoantes,7,מַּלְאָ[בִ֥]י,בִ֥,כִ֥,כִֽ,,revisar
+e323a10a39,leitura,consoantes,7,מַּלְאָ[בִ֥]י,בִ֥,כִ֥,כִֽ,"A leu palavra que não existe, contra B e controle",revisar
 66dce32f3b,leitura,acentos,7,אָהַ֤בְתִּ[י֨],י֨,י,י,,revisar
 c6171d8f0a,conferir,,8,וַ[אֲ]מַרְתֶּ֖ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 4eb367031d,conferir,,9,[אֲ]הַבְתָּ֑נוּ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
@@ -21,7 +21,7 @@ e6c51acefb,leitura,consoantes,11,שָׂנֵ֑[א]תִי,א,מֵ֑י,א,"A e cont
 b3627976d9,leitura,consoantes,12,הָ[מָּ]יו֨,מָּ,מָ,רָ,,revisar
 fb6167d824,leitura,consoantes,12,שְׁ[מָי]מָ֔ה,מָי,נָ,מָ,,revisar
 4f24a31391,conferir,,13,נַ[חֲ]לָת֖וֹ,חֲ,חֲ,חֲ,"conferência, sinais",revisar
-4467d22ab5,leitura,consoantes,13,לְתַ[גּ֥]וֹת,גּ֥,נּ֥,נּ֥,,revisar
+4467d22ab5,leitura,consoantes,13,לְתַ[גּ֥]וֹת,גּ֥,נּ֥,נּ֥,"A leu palavra que não existe, contra B e controle",revisar
 ab50d1cf20,variante?,acentos,14,[כִּ]י־,כִּ,כִּ,כִּֽ,,revisar
 cc626bd4d9,conferir,,14,[אֱ]ר֜וֹם,אֱ,אֱ,אֱ,"conferência, sinais",revisar
 9bf399160c,leitura,consoantes,14,אֱ[ר֜]וֹם,ר֜,ד֜,ד֜,,revisar
@@ -40,5 +40,5 @@ d837fe912a,leitura,acentos,18,גְּב֣[וּ֣]ל,וּ֣,וּ,וּ,,revisar
 5f83675d21,variante?,consoantes,19,יְה[נָ֖]ה,נָ֖,נָ֖,וָ֖,,revisar
 8ea7ab443f,leitura,vogais,20,וְעֵ[יּ]נֵיכֶ֖ם,יּ,י,י,,revisar
 9619050b6c,leitura,acentos,21,[תֹּ]אמְרוּ֨,תֹּ,תֹּ֥,תֹּֽ,,revisar
-627cbdd7cc,leitura,consoantes,21,יְ[ת]וָ֔ה,ת,ה,ה,,revisar
+627cbdd7cc,leitura,consoantes,21,יְ[ת]וָ֔ה,ת,ה,ה,"A leu palavra que não existe, contra B e controle",revisar
 5f3b06bd8c,leitura,consoantes,22,יְ[כַ]בֵּ֥ד,כַ,בַ,כַ,"A e controle concordam, letras",revisar

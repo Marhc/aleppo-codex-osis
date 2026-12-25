@@ -8,7 +8,7 @@ d09b00fd41,variante?,acentos,4,[גָּ֗]וּל,גָּ֗,גָּ֗,גָּ,,revisa
 aec73922c6,variante?,consoantes,4,גָּ֗[]וּל,,,ז֗,,revisar
 070ba1dd9a,conferir,,5,וַ[הֲ]בֵאתֶ֖ם,הֲ,הֲ,הֲ,"conferência, sinais",revisar
 834c76b6f2,leitura,consoantes,5,וַהֲבֵא[תֶ֖]ם,תֶ֖,הֶ֖,תֶ֖,"A e controle concordam, letras",revisar
-b45e73f267,leitura,consoantes,9,זָ[בָ֔]ר,בָ֔,כָ֔,כָ֔,,revisar
+b45e73f267,leitura,consoantes,9,זָ[בָ֔]ר,בָ֔,כָ֔,כָ֔,"A leu palavra que não existe, contra B e controle",revisar
 c8a3fce8bc,variante?,consoantes,9,וְנֹ[רֵ֛]ר,רֵ֛,רֵ֛,דֵ֛,,revisar
 b8a610be9f,leitura,consoantes,9,וְ[וֹ]בֵ֥ח,וֹ,יֹ,זֹ,,revisar
 3d9d4d11fe,variante?,vogais,9,וְוֹבֵ֥[ח],ח,ח,חַ,,revisar
@@ -22,7 +22,7 @@ fdb231ae1d,leitura,consoantes,11,וּשְׁמִ֖[ו],ו,וֹ,י,,revisar
 9d8d372b68,conferir,,12,[אֲ]לֵיכֶ֛ם,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 9394fea060,leitura,vogais,12,אֲ[לֵ]יכֶ֛ם,לֵ,לִ,לֵ,"A e controle concordam, sinais",revisar
 49051be3ab,conferir,,13,הַכֹּ[הֲ]נִ֥ים,הֲ,הֲ,הֲ,"conferência, sinais",revisar
-c7ea15639e,leitura,consoantes,14,תָשִׂ֨[וֹ]מוּ,וֹ,י,י,,revisar
+c7ea15639e,leitura,consoantes,14,תָשִׂ֨[וֹ]מוּ,וֹ,י,י,"A leu palavra que não existe, contra B e controle",revisar
 4e6b6847f1,leitura,vogais,15,[כָּ]ב֣וֹד,כָּ,כָ,כָּ,"A e controle concordam, sinais",revisar
 1c491f2bbc,conferir,,16,וְשִׁלַּ[חְ]תִּ֤י,חְ,חְ,חְ,"conferência, sinais",revisar
 b562fb22ba,variante?,consoantes,17,בָ[בֶ]ם֨,בֶ,בֶ,כֶ,,revisar
@@ -39,7 +39,7 @@ dcbc93bbd7,variante?,acentos,21,פֶ[רֶ֔]שׁ,רֶ֔,רֶ֔,רֶ,,revisar
 810b6c6a3f,leitura,acentos,21,[פֶּ֥]רֶשׁ,פֶּ֥,פֶּ֖,פֶּ֖,,revisar
 5963202a8e,leitura,consoantes,22,חַגֵּ[י]כֶ֑ט,י,,י,"A e controle concordam, letras",revisar
 a5bf3d486a,leitura,acentos,22,חַגֵּי[כֶ֑]ט,כֶ֑,כֶ֖,כֶ֑,"A e controle concordam, sinais",revisar
-128b994a42,leitura,consoantes,22,חַגֵּיכֶ֑[ט],ט,ם,ם,,revisar
+128b994a42,leitura,consoantes,22,חַגֵּיכֶ֑[ט],ט,ם,ם,"A leu palavra que não existe, contra B e controle",revisar
 33951fb512,leitura,consoantes,23,[זִ]יבַעְקֶ֕ם,זִ,,וִֽ,,revisar
 164c678bbf,leitura,vogais,23,זִ[י]בַעְקֶ֕ם,י,יִ,י,"A e controle concordam, sinais",revisar
 69398745ed,leitura,consoantes,23,זִי[בַ]עְקֶ֕ם,בַ,ידַ,דַ,,revisar

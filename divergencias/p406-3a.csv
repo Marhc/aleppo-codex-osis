@@ -14,7 +14,7 @@ c348c170f4,conferir,,7,וַ[אֲ]מַרְתֶּ֖ם,אֲ,אֲ,אֲ,"conferência
 d3f6585071,variante?,acentos,8,[גֵ]אַלְנ֑וּךָ,גֵ,גֵ,גֵֽ,,revisar
 aa6be5b832,leitura,vogais,8,[בֶּ]אֱמָרְכֶ֕ן,בֶּ,בֶ,בֶּ,"A e controle concordam, sinais",revisar
 52e89c3c70,conferir,,8,בֶּ[אֱ]מָרְכֶ֕ן,אֱ,אֱ,אֱ,"conferência, sinais",revisar
-8fa7a2208b,leitura,consoantes,8,בֶּאֱמָרְכֶ֕[ן],ן,ם,ם,,revisar
+8fa7a2208b,leitura,consoantes,8,בֶּאֱמָרְכֶ֕[ן],ן,ם,ם,"A leu palavra que não existe, contra B e controle",revisar
 3c8728ddaf,variante?,acentos,8,[שֻׁ֖]לַחַ֥ן,שֻׁ֖,שֻׁ֖,שֻׁ,,revisar
 8184862e15,leitura,vogais,8,שֻׁ֖[לַ]חַ֥ן,לַ,לְ,לְ,,revisar
 78fc9236a3,leitura,consoantes,9,נִבְ[זָ֥]ה,זָ֥,וֶ֥,זֶ֥,,revisar
@@ -50,7 +50,7 @@ b7a3bb3bd5,leitura,consoantes,15,וִ֥יחָ[פֵ֑]נוּ,פֵ֑,בֵ֖,נֵ֑
 1c02438ac2,leitura,acentos,18,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
 85cce0a539,leitura,vogais,19,מִזְ[בִּ]חִ֖י,בִּ,בְּ,בְּ,,revisar
 ddcf336bd7,variante?,vogais,19,[חִּ]גָּ֑ם,חִּ,חִּ,חִ,,revisar
-13ffa81ad5,leitura,consoantes,19,חִּ[גָּ֑]ם,גָּ֑,נָּ֑,נָּ֑,,revisar
+13ffa81ad5,leitura,consoantes,19,חִּ[גָּ֑]ם,גָּ֑,נָּ֑,נָּ֑,"A leu palavra que não existe, contra B e controle",revisar
 a9383e74f5,variante?,vogais,19,[לַ֨]י,לַ֨,לַ֨,לִ֨,,revisar
 2a38c01ae9,leitura,consoantes,19,[הֵ֞]פֶּץ,הֵ֞,חֵ֞,חֵ֜,,revisar
 6ac1490616,leitura,vogais,19,הֵ֞[פֶּ]ץ,פֶּ,פֶ,פֶ,,revisar
@@ -65,7 +65,7 @@ f32c52bad4,leitura,vogais,21,[מַ]יֶּדְכֶ֥ם,מַ,מִ,מִ,,revisar
 7a258f5034,leitura,consoantes,24,מֻ[גָּ֛]שׁ,גָּ֛,נָּ֛,גָּ֛,"A e controle concordam, letras",revisar
 daad177e86,leitura,vogais,25,[כֵּ֥]ר־,כֵּ֥,כִּ֥,כִּֽ,,revisar
 61f191b2b3,leitura,consoantes,25,כֵּ֥[ר־גָ]ד֤וֹל,ר־גָ,ינָ,י־גָ,,revisar
-68872dbc00,leitura,consoantes,26,יְה[חָ֥]ה,חָ֥,וָ֥,וָ֥,,revisar
+68872dbc00,leitura,consoantes,26,יְה[חָ֥]ה,חָ֥,וָ֥,וָ֥,"A leu palavra que não existe, contra B e controle",revisar
 06a0495a35,leitura,vogais,27,מְחַ[לְּ]לִ֣ים,לְּ,לְ,לְּ,"A e controle concordam, sinais",revisar
 a814085364,leitura,acentos,27,אוֹ[ת֑]וֹ,ת֑,ת֤,ת֑,"A e controle concordam, sinais",revisar
 dce984f389,leitura,consoantes,27,[בבֶּ]אֱמָרְכֶּ֗ם,בבֶּ,בֶ,בֶּ,,revisar

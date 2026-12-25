@@ -32,5 +32,21 @@ class Exame(unittest.TestCase):
         self.assertIsNone(A.classificar(d, COL, ({}, ''))[0])
 
 
+class TrocaDeLetra(unittest.TestCase):
+    def test_so_palavra_que_nao_existe(self):
+        self.assertTrue('ונגאלה' in A.formas('leningrado'))
+        self.assertFalse('וננאלה' in A.formas('leningrado'))
+        d = dict(ponto('נְ', 'גְ', 'גְ'), camadas='consoantes', _troca='וננאלה')
+        velho = A.selo
+        A.selo = lambda n, q: {'treinado_com': 'leningrado' if q == 'B' else 'near-aleppo'}
+        try:
+            self.assertEqual(A.pelas_leituras(d, COL)[1], 'גְ')
+            self.assertIsNone(A.pelas_leituras(dict(d, _troca='ונגאלה'), COL)[0])       # a palavra existe: pode ser de Alepo
+            self.assertIsNone(A.pelas_leituras(dict(d, _troca=''), COL)[0])            # letra a mais ou a menos: plena ou defectiva
+            self.assertIsNone(A.pelas_leituras(ponto('גֲ', 'גְ', 'גְ'), COL)[0])          # só sinais: hábito possível de Alepo
+        finally:
+            A.selo = velho
+
+
 if __name__ == '__main__':
     unittest.main()

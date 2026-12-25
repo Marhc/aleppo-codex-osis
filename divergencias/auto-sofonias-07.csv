@@ -1,7 +1,7 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 51cb739335,variante?,acentos,1,[ח]וּצוֹתָ֖ם,ח,ח,חֽ,,revisar
 a93504c9c2,leitura,consoantes,1,נִצְ[דּ֧]וּ,דּ֧,רּ֤,דּ֧,"A e controle concordam, letras",revisar
-431d38fd01,leitura,consoantes,2,עָרֵי[חֶ֛]ם,חֶ֛,הֶ֛,הֶ֛,,revisar
+431d38fd01,leitura,consoantes,2,עָרֵי[חֶ֛]ם,חֶ֛,הֶ֛,הֶ֛,"A leu palavra que não existe, contra B e controle",revisar
 b166167692,variante?,consoantes,2,מִ[כְּ]לִי־,כְּ,כְּ,בְּ,,revisar
 eb1a1aac58,leitura,vogais,3,י[וּ]שֵ֥יב,וּ,ו,וֹ,,revisar
 3f6f6424f8,leitura,consoantes,3,יוּ[שֵ֥י]ב,שֵ֥י,עֵ֥י,שֵֽׁ,,revisar
@@ -11,7 +11,7 @@ b41f61d63a,leitura,consoantes,5,מְעוֹ[נָ֔הּ],נָ֔הּ,תָ֔יָּ֔
 f7cd6899af,conferir,,5,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 846be233e4,leitura,acentos,5,אֲ[שֶׁ]ר־,שֶׁ,שֶׁ֨,שֶׁ,"A e controle concordam, sinais",revisar
 4e525291fc,leitura,consoantes,5,אֲשֶׁ[]ר־,,ו,,"A e controle concordam, letras",revisar
-c6e8fc69b5,leitura,consoantes,6,פָּקַ֖[רְ]תִּי,רְ,דְ,דְ,,revisar
+c6e8fc69b5,leitura,consoantes,6,פָּקַ֖[רְ]תִּי,רְ,דְ,דְ,"A leu palavra que não existe, contra B e controle",revisar
 2a48c6be0d,leitura,consoantes,7,הִשְׁכִּ֣[]ימוּ,,י,,"A e controle concordam, letras",revisar
 60cb3eebea,variante?,consoantes,7,הִשְׁ[קִ֔]יתוּ,קִ֔,קִ֔,חִ֔,,revisar
 1f405a776e,conferir,,8,[עֲ]לִילוֹתָ֥ם,עֲ,עֲ,עֲ,"conferência, sinais",revisar
@@ -63,7 +63,7 @@ b91fa99600,variante?,consoantes,19,מִנְ[זָ]תִ֥י,זָ,זָ,חָ,,revisa
 b4fff7aa52,leitura,acentos,22,עַלִּי[זֵ֨],זֵ֨,זֵ,זֵ,,revisar
 add66c1235,leitura,consoantes,23,[בַּ]אֲיָתֵ֔ךְ,בַּ,י֨גַּ,י֙גַּ,,revisar
 34bb3cb646,conferir,,23,בַּ[אֲ]יָתֵ֔ךְ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-d210cff253,leitura,consoantes,23,בַּאֲ[יָ]תֵ֔ךְ,יָ,וָ,וָ,,revisar
+d210cff253,leitura,consoantes,23,בַּאֲ[יָ]תֵ֔ךְ,יָ,וָ,וָ,"A leu palavra que não existe, contra B e controle",revisar
 3c21cfceea,leitura,acentos,23,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,revisar
 df37f51c1c,leitura,consoantes,23,[נֹסִ֧]פִי,נֹסִ֧,נוֹכִ֧,תוֹסִ֧,,revisar
 029eb5cc33,variante?,consoantes,23,לְ[נָ]בְדָ֛ד,נָ,נָ,גָ,,revisar
@@ -90,4 +90,4 @@ c1a2cc664d,conferir,,28,יַ[עֲ]שׂ֤וּ,עֲ,עֲ,עֲ,"conferência, sinai
 dd72fae496,leitura,acentos,28,יַעֲ[שׂ֤]וּ,שׂ֤,שׂ,שׂ֤,"A e controle concordam, sinais",revisar
 e4b5c5160b,leitura,vogais,28,עַ[וּ]לָה֨,וּ,ו,וְ,,revisar
 3f281f29f3,variante?,acentos,28,וְ[לֹ֥]א־,לֹ֥,לֹ֥,לֹ,,revisar
-681352f29d,leitura,consoantes,28,יְדַ[כְּ]ר֣וּ,כְּ,בְּ,בְּ,,revisar
+681352f29d,leitura,consoantes,28,יְדַ[כְּ]ר֣וּ,כְּ,בְּ,בְּ,"A leu palavra que não existe, contra B e controle",revisar

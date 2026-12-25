@@ -1,6 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-e1c99200dc,leitura,consoantes,13,וְנִ[נְ]אָלָ֑ה,נְ,גְ,גְ,,revisar
-eb9c9cac99,leitura,consoantes,14,שָׁ֥מְעָ[ח֨],ח֨,ה֨,ה֙,,revisar
+e1c99200dc,leitura,consoantes,13,וְנִ[נְ]אָלָ֑ה,נְ,גְ,גְ,"A leu palavra que não existe, contra B e controle",revisar
+eb9c9cac99,leitura,consoantes,14,שָׁ֥מְעָ[ח֨],ח֨,ה֨,ה֙,"A leu palavra que não existe, contra B e controle",revisar
 14b59186cd,leitura,consoantes,15,בַּ֥י[זוָ]ה֨,זוָ,זיָ,הוָ,,revisar
 2c20018141,conferir,,16,[אֱ]לֹהֶ֖יהָ,אֱ,אֱ,אֱ,"conferência, sinais",revisar
 a7b535a9d7,leitura,vogais,17,בְקִרְבָּ֔[הּ],הּ,ה,הּ,"A e controle concordam, sinais",revisar

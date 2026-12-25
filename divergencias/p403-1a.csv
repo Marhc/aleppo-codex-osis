@@ -1,9 +1,9 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 fc28ff54d3,leitura,acentos,1,[בַּ]חוּדִ֔ים,בַּ,בַּ֥,בַּֽ,,revisar
-0a294e39b1,leitura,consoantes,1,בַּחוּ[דִ֔]ים,דִ֔,רִ֔,רִ֔,,revisar
+0a294e39b1,leitura,consoantes,1,בַּחוּ[דִ֔]ים,דִ֔,רִ֔,רִ֔,"A leu palavra que não existe, contra B e controle",revisar
 f16a497764,conferir,,2,שַׁ[אֲ]ל֨וּ,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 b49b688480,conferir,,3,[חֲ]זִידִ֑ים,חֲ,חֲ,חֲ,"conferência, sinais",revisar
-a5c8b68134,leitura,consoantes,3,חֲזִי[דִ֑]ים,דִ֑,זִ֑,זִ֑,,revisar
+a5c8b68134,leitura,consoantes,3,חֲזִי[דִ֑]ים,דִ֑,זִ֑,זִ֑,"A leu palavra que não existe, contra B e controle",revisar
 d1302a771e,leitura,acentos,6,וְהַ[קּ֥]וֹסְמִים֨,קּ֥,קּ֖,קּֽ,"A e controle concordam, sinais",revisar
 0cd66d85e3,variante?,vogais,7,[שָׁ֔]קֶר,שָׁ֔,שָׁ֔,שֶׁ֔,,revisar
 716c9c3985,conferir,,7,וַ֥[חֲ]לֹמוֹת֨,חֲ,חֲ,חֲ,"conferência, sinais",revisar
@@ -17,7 +17,7 @@ d918d4bce9,leitura,vogais,10,[אֵ֥]ין,אֵ֥,אִ֥,אֵ֥,"A e controle con
 432a2ae68c,leitura,vogais,17,נוֹגֵ֖[שׂ],שׂ,שׁ,שׂ,"A e controle concordam, sinais",revisar
 c441c2fb9a,conferir,,18,יַ[חְ]דָ֥י,חְ,חְ,חְ,"conferência, sinais",revisar
 9621b4bc85,variante?,vogais,18,יַחְ[דָ֥]י,דָ֥,דָ֥,דָּֽ,,revisar
-f4f663373b,leitura,consoantes,18,יַחְדָ֥[י],י,ו,ו,,revisar
+f4f663373b,leitura,consoantes,18,יַחְדָ֥[י],י,ו,ו,"A leu palavra que não existe, contra B e controle",revisar
 c65d5bd880,leitura,acentos,18,וְהָי֨[וּ֨],וּ֨,וּ,וּ,,revisar
 945528bf24,leitura,consoantes,18,כְ[גִ]בִֹּ֜ים,גִ,נִ,גִ,"A e controle concordam, letras",revisar
 093b03709b,leitura,vogais acentos,18,כְגִ[בִֹּ֜]ים,בִֹּ֜,בֹּ,בֹּ,,revisar
@@ -35,7 +35,7 @@ ce4817f395,leitura,acentos,25,[כִּ֔]י,כִּ֔,כִּ֗,כִּ֗,,revisar
 010cfa568f,conferir,,26,[אֱ]לֹהֵיהֶ֖ם,אֱ,אֱ,אֱ,"conferência, sinais",revisar
 f19b7e62b5,conferir,,26,וְאֶ[עֱ]נֵ֥ם,עֱ,עֱ,עֱ,"conferência, sinais",revisar
 02aba9e009,leitura,consoantes,26,וְאֶעֱנֵ֥[ם],ם,ה,ם,"A e controle concordam, letras",revisar
-75604696fd,leitura,consoantes,26,כְ[פִ]בּוֹר֨,פִ,גִ,גִ,,revisar
+75604696fd,leitura,consoantes,26,כְ[פִ]בּוֹר֨,פִ,גִ,גִ,"A leu palavra que não existe, contra B e controle",revisar
 46f3500537,variante?,consoantes,27,אֶ[תְ]רַ֔יִם,תְ,תְ,פְ,,revisar
 b7b23c9495,leitura,consoantes,27,לִ[כָּ֖]ם,כָּ֖,בָּ֖,בָּ֖,,revisar
 27476b03ff,leitura,vogais,27,כְּ[מ]וֹ־,מ,מֹ,מ,"A e controle concordam, sinais",revisar

@@ -7,7 +7,7 @@ f8166dac42,variante?,consoantes,2,יִזָּ[בְ]ר֖וּ,בְ,בְ,כְ,,revis
 8b4b6c932b,variante?,acentos,5,[אֵ]לָיו,אֵ,אֵ,אֵ֠,,revisar
 10ca7f11f9,leitura,acentos,6,[תִ֥]חְיֶ֔ה,תִ֥,תִ,תִֽ,"A e controle concordam, sinais",revisar
 dac22a94db,conferir,,6,תִ֥[חְ]יֶ֔ה,חְ,חְ,חְ,"conferência, sinais",revisar
-12966280ff,leitura,consoantes,8,אָ[כִ֧]יהוּ,כִ֧,בִ֧,בִ֧,,revisar
+12966280ff,leitura,consoantes,8,אָ[כִ֧]יהוּ,כִ֧,בִ֧,בִ֧,"A leu palavra que não existe, contra B e controle",revisar
 24d2b8c4d7,variante?,consoantes,8,[וֹ]לְדָ֖יו,וֹ,וֹ,יֹ,,revisar
 3b1ac785da,leitura,consoantes,9,[]בְּהִנָּ֥בְא֥וֹ,,י,,"A e controle concordam, letras",revisar
 68c66a219c,leitura,acentos,9,בְּהִ[נָּ֥]בְא֥וֹ,נָּ֥,נָּ֖,נָּ,,revisar
@@ -18,14 +18,14 @@ ecf93911d5,variante?,vogais,10,[א֥]וּשׁ,א֥,א֥,אִ֥,,revisar
 ba0c3436f9,variante?,vogais,10,מֵחֶזְ[י]נ֖וֹ,י,י,יֹ,,revisar
 42a16ab7ce,leitura,consoantes,11,[וִ]לְבְּשׁ֛וּ,וִ,יִ,יִ,,revisar
 e0babef004,variante?,acentos,12,אַ[דֶּ֛]רֶת,דֶּ֛,דֶּ֛,דֶּ֥,,revisar
-37e630190c,leitura,consoantes,12,שֵׂעָ֖[ד],ד,ר,ר,,revisar
+37e630190c,leitura,consoantes,12,שֵׂעָ֖[ד],ד,ר,ר,"A leu palavra que não existe, contra B e controle",revisar
 24630c58c1,leitura,vogais acentos,13,[לֹּ֛]א,לֹּ֛,לֹּ֥,לֹ֥,,revisar
 0e3d72a0d2,leitura,consoantes,14,עֹ[דֵ֤]ד,דֵ֤,רֵ֤,בֵ֤,,revisar
 ec071cae12,conferir,,14,[אֲ]דָמָה֨,אֲ,אֲ,אֲ,"conferência, sinais",revisar
 7764c36de6,leitura,vogais,14,אָ[דָ֖]ם,דָ֖,דַ֖,דָ֖,"A e controle concordam, sinais",revisar
 3977befa81,variante?,vogais,15,הִקְ[נַּ֥]נִי,נַּ֥,נַּ֥,נַ֥,,revisar
 f2c72f74b7,conferir,,17,[אֲ]שֶׁ֥ח,אֲ,אֲ,אֲ,"conferência, sinais",revisar
-6b304c06a7,leitura,consoantes,17,אֲשֶׁ֥[ח],ח,ר,ר,,revisar
+6b304c06a7,leitura,consoantes,17,אֲשֶׁ֥[ח],ח,ר,ר,"A leu palavra que não existe, contra B e controle",revisar
 0da11528d6,conferir,,18,מְאַ[הֲ]בָ֥י,הֲ,הֲ,הֲ,"conferência, sinais",revisar
 bb5db1446a,leitura,acentos,19,[חֶ]רֶבֶ,חֶ,חֶ֗,חֶ֗,,revisar
 58f573ba36,leitura,vogais,19,חֶרֶ[בֶ],בֶ,ב,ב,,revisar
@@ -42,7 +42,7 @@ d1f1b1b4c3,variante?,vogais,21,וּתְפוּצֶ֣יָ[ן],ן,ן,ןָ,,revisar
 c6d726b2cc,conferir,,22,וַ[הֲ]שִׁבֹתִ֥י,הֲ,הֲ,הֲ,"conferência, sinais",revisar
 4970ecba81,conferir,,23,הַצֹּ[עֲ]רִ֥ים,עֲ,עֲ,עֲ,"conferência, sinais",revisar
 1b01314313,variante?,vogais,26,[יָ]זָּ֥תֶר,יָ,יָ,יִ,,revisar
-1d223369a3,leitura,consoantes,26,יָ[זָּ֥]תֶר,זָּ֥,וָּ֥,וָּ֥,,revisar
+1d223369a3,leitura,consoantes,26,יָ[זָּ֥]תֶר,זָּ֥,וָּ֥,וָּ֥,"A leu palavra que não existe, contra B e controle",revisar
 51f92e4d1b,variante?,vogais,26,בָּ֥[ה],ה,ה,הּ,,revisar
 fda0f4c7dd,leitura,vogais,27,הַשְּׁ[לֵ]שִׁית֨,לֵ,לִ,לִ,,revisar
 2bfde70a83,variante?,consoantes,28,[בִּ]צְרֹ֣ף,בִּ,בִּ,כִּ,,revisar

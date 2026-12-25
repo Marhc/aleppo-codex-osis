@@ -1,12 +1,12 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 2c79a83a39,leitura,vogais,1,וּ[פֲ]קַרְתִּ֥י,פֲ,פָ,פָ,,revisar
-6f86ff2eb2,leitura,consoantes,1,וּפֲקַ[רְ]תִּ֥י,רְ,דְ,דְ,,revisar
+6f86ff2eb2,leitura,consoantes,1,וּפֲקַ[רְ]תִּ֥י,רְ,דְ,דְ,"A leu palavra que não existe, contra B e controle",revisar
 c49d3604b6,leitura,consoantes,2,[בָ]נִי,בָ,ורֹּ,בְּ,,revisar
 8ef43c24c1,leitura,vogais acentos,2,בָ[נִ]י,נִ,נִ֥,נֵ֣,,revisar
 78b7c14719,leitura,acentos,2,הַ[מֶּ֑]לֶךְ,מֶּ֑,מֶּ֖,מֶּ֑,"A e controle concordam, sinais",revisar
 b23602fd99,leitura,consoantes,3,[מַ]לְבּ֥וּשׁ,מַ,כַ,מַ,"A e controle concordam, letras",revisar
 0cb58b2f42,leitura,acentos,3,[עַ֤]ל,עַ֤,עַ֧,עַ֧,,revisar
-d7d03f2690,leitura,consoantes,4,[פָּ]ל־,פָּ,כָּ,כָּ,,revisar
+d7d03f2690,leitura,consoantes,4,[פָּ]ל־,פָּ,כָּ,כָּ,"A leu palavra que não existe, contra B e controle",revisar
 330584ee8c,leitura,acentos,4,הַ[דּ]וֹלֵ֛ג,דּ,דּ֨,דּ,"A e controle concordam, sinais",revisar
 642a1137b3,leitura,vogais,5,הַ֥[מֲ]מַּלְאִ֛ים,מֲ,מַ,מְ,,revisar
 2f5b9b6898,variante?,vogais,5,הַ֥מֲ[מַּ]לְאִ֛ים,מַּ,מַּ,מַ,,revisar

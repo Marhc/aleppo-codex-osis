@@ -2,14 +2,14 @@ id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 8fa8e1c5cc,leitura,consoantes,4,[וָעִּ]י֨,וָעִּ,רָעִּ,רָנִּ,,revisar
 d7e092780b,leitura,consoantes,4,[צִ]יּ֔וֹו,צִ,אִ,צִ,"A e controle concordam, letras",revisar
 581ad6ab8f,leitura,acentos,4,צִ[יּ֔]וֹו,יּ֔,יּ,יּ֔,"A e controle concordam, sinais",revisar
-276b22ced9,leitura,consoantes,4,צִיּ֔וֹ[ו],ו,ן,ן,,revisar
+276b22ced9,leitura,consoantes,4,צִיּ֔וֹ[ו],ו,ן,ן,"A leu palavra que não existe, contra B e controle",revisar
 31d536741e,leitura,vogais,4,הָרִ֖יע[וִּ],וִּ,וּ,וּ,,revisar
 7701260214,leitura,consoantes,4,[]שְֶׁ֣ראֵ֑ל,,ויִ,יִ,,revisar
 d9aa7e4009,leitura,vogais acentos,4,[שְֶׁ֣]ראֵ֑ל,שְֶׁ֣,שִׂ,שְׂ,,revisar
 e180afaed2,variante?,vogais,4,שְֶׁ֣[ר]אֵ֑ל,ר,ר,רָ,,revisar
 957d19bd3f,leitura,consoantes,5,שִׂמְ[חִ֤]י,חִ֤,רִ֤,חִ֤,"A e controle concordam, letras",revisar
 76ccbb49d9,leitura,consoantes,5,[וְגָ]לְוִי֨,וְגָ,ןְעָ,וְעָ,,revisar
-112ec6f988,leitura,consoantes,5,וְגָלְ[וִ]י֨,וִ,זִ,זִ,,revisar
+112ec6f988,leitura,consoantes,5,וְגָלְ[וִ]י֨,וִ,זִ,זִ,"A leu palavra que não existe, contra B e controle",revisar
 d3c076fe85,leitura,consoantes,5,[כָּ]כָל־,כָּ,בְּ,בְּ,,revisar
 39d24a7ea6,leitura,acentos,5,[לֵ֔]רבַּ֘,לֵ֔,לֵ,לֵ֔,"A e controle concordam, sinais",revisar
 a0a9f4f8d1,variante?,consoantes,5,לֵ֔[ר]בַּ֘,ר,ר,,,revisar

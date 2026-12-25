@@ -117,3 +117,14 @@ Voltam na segunda olhada os 8 pontos das quatro últimas linhas e 5 sorteados. N
 **Exame dos três pontos, 24/12/2026 (não cego):** 3:13 `ואין` fica incerto entre nun final e zayin; 3:17 `בקרבך`, incerto entre tsere e segol; 3:19 `הארץ`, o revisor mantém resh sem segol, contra a leitura A e o controle.
 
 Fecho do livro: 347 pontos e 1 qere decididos, dos quais 13 continuam incertos. Para um segundo revisor, são prioritários os incertos e as respostas contrárias às duas fontes principais: 2:5 `הבל`, 3:3 `אריות` e 3:19 `הארץ`.
+
+## Conferência dos pontos que o revisor não tinha visto, 25/12/2026
+
+Na revisão do livro, só foram perguntados os pontos em que a leitura A (IA geral), o `leitor-v2` e o controle não coincidiam. O leitor near-Aleppo levantou outros 61, em que ele discorda do `leitor-v2` e do controle. `revisor-1` respondeu a esses 61 e a 10 já decididos, misturados e sem aviso.
+
+- Os 10 repetidos tiveram a mesma resposta.
+- Dos 61 novos, 58 confirmam o texto. Em três (3:9 `עמים`, 3:10 `מעבר` e 1:17 `ליהוה`) a primeira resposta foi outra; numa segunda olhada, não cega, com foto maior e as linhas vizinhas à vista, o revisor ficou com o texto. No primeiro, o recorte escondia que um dos traços é o lamed da linha de baixo.
+- **O texto de Sofonias não mudou.**
+- Nas 32 trocas de letra, o leitor near-Aleppo estava sempre errado. Nas diferenças só de sinais, o controle estava errado em 9 de 39.
+
+As respostas estão em `decisoes/auto-sofonias-*`.

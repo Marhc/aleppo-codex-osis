@@ -64,6 +64,8 @@ O exame **não é uma decisão**. A ideia é evitar que leituras duvidosas de Le
 
 Limites próprios: a divisão de palavras, o maqqef e o paseq vêm do controle, porque os leitores não os leem. Em Sofonias, revisto por inteiro, isso coincidiu com Alepo em todas as 706 palavras, nos 99 maqqefs e nos 5 paseqs. O sof pasuq não é transcrito: em 17 de 48 casos, Alepo não o traz onde o Leningrado o tem; da margem, só se conferem os lugares em que o controle tem qere. O OSIS avisa disso. Para comparar outro examinador, rode a automação **examinador** com o nome da ficha.
 
+**Quando o leitor B e o controle concordam contra o leitor A**, o acordo vale pouco, porque o B aprendeu com o texto do controle. Esses pontos vão para revisão, com uma exceção: se a leitura A troca letras, sem mudar o número delas, e forma uma palavra que não existe em nenhum lugar do controle, o erro é provavelmente dela. Esse tipo de ponto também precisa provar que é seguro, como os outros. Letras a mais ou a menos (escrita plena ou defectiva) e diferenças só de sinais ficam sempre com a pessoa: é aí que Alepo tem hábitos próprios. A lista de palavras está em `textos/formas-leningrado.txt`.
+
 ## Triagem: cada arranjo prova a sua
 
 Rever todos os pontos é seguro e caro. A triagem permite rever só uma parte, mas **nenhum leitor é tido como confiável de antemão**.

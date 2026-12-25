@@ -15,6 +15,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
                       ENDERECO é uma URL ou um caminho no repositório, com {livro} no lugar do nome
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
+  formas TEXTO        refaz a lista de palavras de um texto de controle, usada na triagem
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
   medir GABARITO RESPOSTAS   detecção no teste cego, com limite de 95%
   limite ERROS TOTAL  limite superior de 95% para uma taxa de erro
@@ -486,10 +487,17 @@ def divergencias(col, dados=None):
             juntos.append([i1, i2])
     dentro = {i for i1, i2 in juntos for i in range(i1, i2)}
     pb, pc = pares(ab), pares(ac)
-    itens = []
+    itens, troca = [], {}
     for i1, i2 in juntos:
         (j1, j2), (k1, k2) = recorte(ab, i1, i2), recorte(ac, i1, i2)
         itens.append((i1, i2, A[i1:i2], B[j1:j2], C[k1:k2], ['consoantes']))
+        if 0 < i2 - i1 == k2 - k1:                          # a palavra do controle com as letras que A leu
+            a, b = k1, k2
+            while a > 0 and not C[a]['novo']:
+                a -= 1
+            while b < len(C) and not C[b]['novo']:
+                b += 1
+            troca[i1, i2] = ''.join(s['c'] for s in C[a:k1] + A[i1:i2] + C[k2:b]) if not any(s['novo'] for s in C[k1 + 1:k2]) else ''
     for i, s in enumerate(A):
         if i in dentro:
             continue
@@ -524,7 +532,7 @@ def divergencias(col, dados=None):
         lin = A[i1 - 1 if no_fim else min(i1, len(A) - 1)]['linha']
         chave = '|'.join([col['coluna'], lin, str(i1), g(a), g(b), g(c), tipo])
         out.append({'id': sha256(chave.encode())[:10], 'tipo': tipo, 'camadas': ' '.join(cam), 'linha': lin, 'contexto': ctx,
-                    'A': g(a), 'B': g(b), 'controle': g(c), '_i': (i1, i2)})
+                    'A': g(a), 'B': g(b), 'controle': g(c), '_i': (i1, i2), '_troca': troca.get((i1, i2), '')})
     return out
 
 
@@ -585,13 +593,52 @@ def classificar(d, col, ex=None):
     return f'exame e controle concordam, com {com} ({quem})', e
 
 
+_FORMAS = {}
+
+
+def formas(texto):
+    """Todas as palavras do controle, só consoantes (textos/formas-TEXTO.txt; refaz-se com aleppo.py formas TEXTO)."""
+    if texto not in _FORMAS:
+        p = P('textos', f'formas-{texto}.txt')
+        if os.path.exists(p):
+            with open(p, encoding='utf-8') as f:
+                _FORMAS[texto] = set(f.read().split())
+        else:
+            _FORMAS[texto] = None
+    return _FORMAS[texto] or _Todas()
+
+
+class _Todas:
+    """Sem a lista não se pode dizer que uma palavra não existe."""
+    def __contains__(self, _):
+        return True
+
+
+def gravar_formas(texto):
+    out = set()
+    for livro in trava(texto)['sha256']:
+        ids = [v.get('osisID') for v in ET.fromstring(livro_controle(livro, texto)).iter(NS + 'verse')]
+        S = [s for _, x in controle(ids[0], ids[-1], None, texto) for s in x]
+        out |= {''.join(s['c'] for s in S[a:b]) for a, b in palavras(S)}
+    gravar(P('textos', f'formas-{texto}.txt'), '\n'.join(sorted(out)) + '\n')
+    print(len(out), 'formas')
+
+
 def pelas_leituras(d, col):
     if d['camadas'] == 'qere' or d['tipo'] not in ('leitura', 'conferir'):
         return None, None                                  # dúvidas, lacunas, qere e tudo em que Alepo parece diferir do controle
     v = {k: [(s['c'], forma(s['s'])) for s in ler_sinais(d[k])] for k in ('A', 'B', 'controle')}
     quem = 'todos' if d['tipo'] == 'conferir' else 'A' if v['A'] == v['controle'] else 'B' if v['B'] == v['controle'] else None
-    if not quem or quem != 'todos' and selo(col['coluna'], quem).get('treinado_com') == arranjo(col)['controle']:
-        return None, None                                  # quem aprendeu com o controle não é outra testemunha
+    if not quem:
+        return None, None
+    if quem != 'todos' and selo(col['coluna'], quem).get('treinado_com') == arranjo(col)['controle']:
+        # Quem aprendeu com o controle não é outra testemunha. Só há um caso com regra: a outra leitura traz letras diferentes, em
+        # mesmo número, e com elas a palavra não existe em nenhum lugar do controle. Aí o erro deve ser dela. Diferenças só de
+        # sinais ficam de fora: é nelas que Alepo tem hábitos próprios.
+        outra = 'A' if quem == 'B' else 'B'
+        if outra == 'A' and d.get('_troca') and [c for c, _ in v['A']] != [c for c, _ in v['B']] and d['_troca'] not in formas(arranjo(col)['controle']):
+            return 'A leu palavra que não existe, contra B e controle', d['controle']
+        return None, None
     onde = 'letras' if 'consoantes' in d['camadas'] else 'sinais'
     return ('conferência' if quem == 'todos' else f'{quem} e controle concordam') + f', {onde}', d['B' if quem == 'B' else 'A'] or '∅'
 
@@ -1084,6 +1131,8 @@ def main(a):
         sys.path.insert(0, P('leitores'))
         import examinar
         examinar.main(*r)
+    elif cmd == 'formas' and len(r) == 1:
+        gravar_formas(*r)
     elif cmd == 'fila' and r == ['exame']:
         for c in filter(pronta, colunas()):
             nome = arranjo(c).get('examinador')
