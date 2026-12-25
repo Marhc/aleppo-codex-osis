@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.44"><milestone type="line" n="19"/>הוא והושע בן נון</verse>
+<verse osisID="Deut.32.45">ויכל <seg type="x-duvidosa">משה<milestone type="line" n="20"/>לדבראתכלהדבריםהאלהאלכלישראל</seg></verse>
+<verse osisID="Deut.32.46"><seg type="x-duvidosa">ויאמראלה</seg> ם שימו לבבכם <seg type="x-duvidosa">לכל</seg> <seg type="x-duvidosa">הדברים<milestone type="line" n="21"/>אשראנכימעידבכםהיוםאשרתצוםאתבניכםלשמרלע</seg> שות את כל דברי התורה <milestone type="line" n="22"/><seg type="x-duvidosa">הזאת</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

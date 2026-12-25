@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p15-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.5">
+<verse osisID="Josh.5.1"><milestone type="line" n="14"/>וַיְהִי כִשְׁמֹעַ כָּל מַלְכֵי הָאֱמֹרִי <milestone type="line" n="15"/>אֲשֶׁר בְּעֵבֶר <seg type="x-duvidosa">הַיַּרְדֵּן</seg> <seg type="x-duvidosa">יָמָּה</seg> וְכָל <milestone type="line" n="16"/>מַלְכֵי הַכְּנַעֲנִי אֲשֶׁר עַל הַיָּם <milestone type="line" n="17"/>אֵת אֲשֶׁר הוֹבִישׁ יְהוָה אֶת <milestone type="line" n="18"/>מֵי הַיַּרְדֵּן מִפְּנֵי <seg type="x-duvidosa">בְנֵי</seg> יִשְׂרָאֵל <milestone type="line" n="19"/>עַד <seg type="x-ketiv">עָבְרָנו</seg><note type="variant" subType="x-incerta"><catchWord>עברנו</catchWord><rdg type="x-qere-sem-nota"/></note> וַיִּמַּס לְבָבָם וְלֹא <milestone type="line" n="20"/>הָיָה בָם עוֹד רוּחַ מִפְּנֵי בְּנֵי <milestone type="line" n="21"/>יִשְׂרָאֵל</verse>
+<verse osisID="Josh.5.2"><milestone type="line" n="22"/>בָּעֵת הַהִיא אָמַר יְהוָה אֶל <milestone type="line" n="23"/>יְהוֹשֻׁעַ עֲשֵׂה לְךָ <seg type="x-duvidosa">חַרְבוֹת</seg> <milestone type="line" n="24"/>צֻרִים וְשׁוּב מֹל אֶת בְּנֵי <milestone type="line" n="25"/>יִשְׂרָאֵל שֵׁנִית</verse>
+<verse osisID="Josh.5.3">וַיַּעַשׂ לוֹ <milestone type="line" n="26"/>יְהוֹשֻׁעַ <seg type="x-duvidosa">חַרְבוֹת</seg> צֻרִים וַיָּמָל <milestone type="line" n="27"/>אֶת בְּנֵי יִשְׂרָאֵל אֶל גִּבְעַת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

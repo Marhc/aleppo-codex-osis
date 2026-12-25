@@ -1,0 +1,11 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+b28fc845e1,leitura,acentos,19,[ה֖]וּא,ה֖,ה֥,ה֖,,certeza
+cc6aaf6038,leitura,acentos,19,מֹ[שֶׁ֗]ה,שֶׁ֗,שֶׁ֔,שֶׁ֗,,certeza
+67322d5aad,variante?,consoantes,20,[]םֹ֨־,,,לְדַבֵּ֛ראֶת־כָּל־הַדְּבָרִ֥יםהָאֵ֖לֶּהאֶל־כָּל־יִשְׂרָאֵֽלוַיֹּ֤אמֶראֲלֵהֶ,,certeza
+38f1d368a6,leitura,vogais acentos,20,[םֹ֨־],םֹ֨־,ם֨־,ם֙,,certeza
+b5b126de10,leitura,acentos,20,לְ[כָ֨]ל־,כָ֨,כָ,כָ,,certeza
+70babbc6a4,variante?,consoantes,21,[]שׂ֔־וֹת,,,אֲשֶׁ֧ראָנֹכִ֛ימֵעִ֥ידבָּכֶ֖םהַיּ֑וֹםאֲשֶׁ֤רתְּצַוֻּם֙אֶת־בְּנֵיכֶ֔םלִשְׁמֹ֣רלַעֲ,,certeza
+737fcc945a,variante?,acentos,21,[שׂ֔־]וֹת,שׂ֔־,שׂ֔־,שׂ֔,,certeza
+f3a0548766,leitura,consoantes,22,[ה]תַּאֲרִ֤יכוּיָמִים֨עַלהָ֣אֲדָמָ֔ה,ה,ו,הַזֹּֽא,,certeza
+69f30026c5,variante?,vogais,22,ה[תַּ]אֲרִ֤יכוּיָמִים֨עַלהָ֣אֲדָמָ֔ה,תַּ,תַּ,ת,,certeza
+f3e368c4f1,variante?,consoantes,22,התַּ[אֲרִ֤יכוּיָמִים֨עַלהָ֣אֲדָמָ֔ה],אֲרִ֤יכוּיָמִים֨עַלהָ֣אֲדָמָ֔ה,אֲרִ֤יכוּיָמִים֨עַלהָ֣אֲדָמָ֔ה,,,certeza

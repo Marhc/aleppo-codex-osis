@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.44"><milestone type="line" n="19"/>הוּא וְהוֹשֵׁעַ בִּן נוּן</verse>
+<verse osisID="Deut.32.45">וַיְכַל <seg type="x-duvidosa">מֹשֶׁה<milestone type="line" n="20"/>לְדַבֵּראֶתכָּלהַדְּבָרִיםהָאֵלֶּהאֶלכָּליִשְׂרָאֵל</seg></verse>
+<verse osisID="Deut.32.46"><seg type="x-duvidosa">וַיֹּאמֶראֲלֵהֶ</seg> ם שִׂימוּ לְבַבְכֶם <seg type="x-duvidosa">לְכָל</seg> <seg type="x-duvidosa">הַדְּבָרִים<milestone type="line" n="21"/>אֲשֶׁראָנֹכִימֵעִידבָּכֶםהַיּוֹםאֲשֶׁרתְּצַוֻּםאֶתבְּנֵיכֶםלִשְׁמֹרלַעֲ</seg> שׂוֹת אֶת כָּל דִּבְרֵי הַתּוֹרָה <milestone type="line" n="22"/><seg type="x-duvidosa">הַזֹּאתַּ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

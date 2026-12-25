@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p12-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.1">
+<verse osisID="Josh.1.15"><milestone type="line" n="1"/>אשר נתן לכם משה עבד <milestone type="line" n="2"/>יהוה בעבר הירדן מזרח <milestone type="line" n="3"/>השמש</verse>
+<verse osisID="Josh.1.16">ויענו את יהושע <milestone type="line" n="4"/>לאמר כל אשר צויתנו נעשה <milestone type="line" n="5"/>ואל כל אשר תשלחנו <seg type="x-duvidosa">נלך</seg></verse>
+<verse osisID="Josh.1.17"><milestone type="line" n="6"/>ככל אשר שמענו אל משה <milestone type="line" n="7"/>כן נשמע אליך רק יהיה יהוה <milestone type="line" n="8"/>אלהיך עמך כאשר היה <milestone type="line" n="9"/>עם משה</verse>
+<verse osisID="Josh.1.18">כל איש אשר <milestone type="line" n="10"/>ימרה את פיך ולא ישמע <milestone type="line" n="11"/>את דבריך לכל אשר <seg type="x-duvidosa">תצונו</seg> <milestone type="line" n="12"/>יומת רק חזק ואמץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

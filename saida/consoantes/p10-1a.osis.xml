@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p10-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.50"><milestone type="line" n="1"/>אל עמיו</verse>
+<verse osisID="Deut.32.51"><seg type="x-duvidosa">על</seg> אשר <seg type="x-duvidosa">מעלתם</seg> בי <milestone type="line" n="2"/>בתוך בני ישראל במי <seg type="x-duvidosa">מריבת</seg> <milestone type="line" n="3"/>קדש מדבר צן על אשר לא <milestone type="line" n="4"/>קדשתם אותי בתוך בני ישראל</verse>
+<verse osisID="Deut.32.52"><milestone type="line" n="5"/>כי מנגד תראה את הארץ <milestone type="line" n="6"/>ושמה לא תבוא אל הארץ <milestone type="line" n="7"/>אשר אני נתן לבני ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+db8ff29c82,conferir,,7,[עֲ]לֵ֡ה,עֲ,עֲ,עֲ,,certeza
+bd8c26d787,leitura,acentos,7,עֲ[לֵ֡]ה,לֵ֡,לֵ֞,לֵ֡,,certeza
+90e6a82ba2,variante?,consoantes,7,[]זָ,,,הָעֲבָרִ֨יםהַ,,certeza
+d0176e47ba,leitura,vogais acentos,7,[זָ],זָ,ז,זֶּ֜,,certeza
+e52bc6e703,leitura,consoantes,8,[רְ־]אֵה֨,רְ־,יְ,ההַר־נְב֗וֹאֲשֶׁר֙בְּאֶ֣רֶץמוֹאָ֔באֲשֶׁ֖רעַל־פְּנֵ֣ייְרֵח֑וֹוּרְ,,certeza
+2e211bb5ef,conferir,,8,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+ecfd838514,conferir,,8,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+fc9703a9cd,variante?,vogais,8,[נ]וֹוְ,נ,נ,נֹ,,certeza
+3db77dd80c,leitura,consoantes,8,נ[וֹוְהֵאָסֵ֖ף]אֶל,וֹוְהֵאָסֵ֖ף,וֹגִוְהֵאָסֵ֖ף,תֵ֛ןלִבְנֵ֥ייִשְׂרָ,,certeza
+aa08022b95,variante?,vogais acentos,9,ף[אֶ]ל,אֶ,אֶ,אֵ֖,,certeza
+ab78ce5bf1,variante?,consoantes,9,[עַמֶּ֑יךָכַּ]אֲשֶׁרמֵ֞ת,עַמֶּ֑יךָכַּ,עַמֶּ֑יךָכַּ,לַ,,certeza
+3f505872b7,conferir,,9,עַמֶּ֑יךָכַּ[אֲ]שֶׁרמֵ֞ת,אֲ,אֲ,אֲ,,certeza
+18da9168a7,variante?,consoantes,9,עַמֶּ֑יךָכַּאֲ[שֶׁרמֵ֞ת],שֶׁרמֵ֞ת,שֶׁרמֵ֞ת,חֻזָּֽה,,certeza

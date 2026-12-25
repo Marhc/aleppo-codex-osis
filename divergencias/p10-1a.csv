@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+4042f77414,variante?,acentos,1,עַ[ל],ל,ל,ל֩,,certeza
+181f3203c9,conferir,,1,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+3f1c0d2f72,leitura,consoantes,1,מְעַלְ[תֶ֜]ם,תֶ֜,נֶ֜,תֶּ֜,,certeza
+f90973daa9,leitura,vogais,2,[יִ]שְׂרָאֵ֔ל,יִ,י,יִ,,certeza
+6b624e76c5,leitura,vogais,2,מְרִ[י]בַ֛ת,י,יּ,י,,certeza
+9a9280befa,leitura,acentos,2,מְרִי[בַ֛]ת,בַ֛,בַ,בַ֥,,certeza
+9227494668,conferir,,3,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+433e42bae2,leitura,consoantes,4,קִ[דַּ]שְׁתֶּם֨,דַּ,רַּ,דַּ,,certeza
+be8fa49b7f,leitura,vogais,4,בְּנֵ֥[י],י,יִ,י,,certeza
+50ba186f8a,leitura,consoantes,4,[יִ]שְׂרָאֵ֥ל,יִ,,יִ,,certeza
+e7a4890f03,leitura,consoantes,5,מִנֶּ֖[גֶד],גֶד,ןךְ,גֶד,,certeza
+eea8703ff5,conferir,,7,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+01a5496b23,conferir,,7,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza

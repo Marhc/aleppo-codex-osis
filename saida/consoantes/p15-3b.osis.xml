@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p15-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.5">
+<verse osisID="Josh.5.1"><milestone type="line" n="14"/>ויהי כשמע כל מלכי האמרי <milestone type="line" n="15"/>אשר בעבר <seg type="x-duvidosa">הירדן</seg> <seg type="x-duvidosa">ימה</seg> וכל <milestone type="line" n="16"/>מלכי הכנעני אשר על הים <milestone type="line" n="17"/>את אשר הוביש יהוה את <milestone type="line" n="18"/>מי הירדן מפני <seg type="x-duvidosa">בני</seg> ישראל <milestone type="line" n="19"/>עד <seg type="x-ketiv">עברנו</seg><note type="variant" subType="x-incerta"><catchWord>עברנו</catchWord><rdg type="x-qere-sem-nota"/></note> וימס לבבם ולא <milestone type="line" n="20"/>היה בם עוד רוח מפני בני <milestone type="line" n="21"/>ישראל</verse>
+<verse osisID="Josh.5.2"><milestone type="line" n="22"/>בעת ההיא אמר יהוה אל <milestone type="line" n="23"/>יהושע עשה לך <seg type="x-duvidosa">חרבות</seg> <milestone type="line" n="24"/>צרים ושוב מל את בני <milestone type="line" n="25"/>ישראל שנית</verse>
+<verse osisID="Josh.5.3">ויעש לו <milestone type="line" n="26"/>יהושע <seg type="x-duvidosa">חרבות</seg> צרים וימל <milestone type="line" n="27"/>את בני ישראל אל גבעת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

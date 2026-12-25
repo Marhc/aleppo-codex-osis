@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p11-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.33">
+<verse osisID="Deut.33.29"><milestone type="line" n="1"/><seg type="x-duvidosa">ישראל</seg> מי כמוך עם נושע <milestone type="line" n="2"/>ביהוה מגן עזרך ואשר חרב <milestone type="line" n="3"/>גאותך ויכחשו איביך לך <milestone type="line" n="4"/>ואתה על במותימו תדרך</verse>
+</chapter>
+<chapter osisID="Deut.34">
+<verse osisID="Deut.34.1"><milestone type="line" n="5"/>ויעל משה מערבת <milestone type="line" n="6"/>מואב אל הר נבו ראש הפסגה <milestone type="line" n="7"/>אשר על פני ירחו ויראהו <milestone type="line" n="8"/>יהוה את כל הארץ את הגלעד <milestone type="line" n="9"/>עד דן</verse>
+<verse osisID="Deut.34.2">ואת כל נפתלי ואת <milestone type="line" n="10"/>ארץ אפרים ומנשה ואת <milestone type="line" n="11"/>כל ארץ יהודה עד הים <milestone type="line" n="12"/>האחרון</verse>
+<verse osisID="Deut.34.3">ואת הנגב ואת <milestone type="line" n="13"/>הככר בקעת ירחו עיר <milestone type="line" n="14"/>התמרים עד צער</verse>
+<verse osisID="Deut.34.4">ויאמר <milestone type="line" n="15"/>יהוה <seg type="x-duvidosa">אליו</seg> זאת הארץ אשר <milestone type="line" n="16"/>נשבעתי לאברהם ליצחק <milestone type="line" n="17"/>וליעקב לאמר לזרעך <milestone type="line" n="18"/>אתננה הראיתיך בעיניך <milestone type="line" n="19"/>ושמה לא תעבר</verse>
+<verse osisID="Deut.34.5">וימת שם <milestone type="line" n="20"/>משה עבד יהוה בארץ מואב <milestone type="line" n="21"/>על פי יהוה</verse>
+<verse osisID="Deut.34.6">ויקבר אתו <seg type="x-duvidosa">בגי</seg> <milestone type="line" n="22"/>בארץ מואב מול בית פעור <milestone type="line" n="23"/>ולא ידע איש את קברתו <milestone type="line" n="24"/>עד היום הזה</verse>
+<verse osisID="Deut.34.7">ומשה בן מאה <milestone type="line" n="25"/>ועשרים שנה במתו לא <milestone type="line" n="26"/>כהתה <seg type="x-duvidosa">עינו</seg> ולא נס לחה</verse>
+<verse osisID="Deut.34.8"><milestone type="line" n="27"/>ויבכו <seg type="x-duvidosa">בני</seg> ישראל את משה <milestone type="line" n="28"/>בערבת מואב שלשים <seg type="x-duvidosa">יוםויתמוימיבכיאבלמש</seg> ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

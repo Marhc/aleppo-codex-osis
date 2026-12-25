@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p6-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.31">
+<verse osisID="Deut.31.12"><milestone type="line" n="1"/>וְיָֽרְאוּ֙ אֶת־יְהוָ֣ה אֱלֹהֵיכֶ֔ם <milestone type="line" n="2"/>וְשָׁמְר֣וּ לַעֲשׂ֔וֹת אֶת־כָּל־דִּבְרֵ֖י <milestone type="line" n="3"/>הַתּוֹרָ֥ה הַזֹּֽאת</verse>
+<verse osisID="Deut.31.13">וּבְנֵיהֶ֞ם אֲשֶׁ֣ר <milestone type="line" n="4"/><seg type="x-duvidosa">לֹא־</seg>יָדְע֗וּ יִשְׁמְעוּ֙ וְלָ֣מְד֔וּ <milestone type="line" n="5"/>לְיִרְאָ֖ה אֶת־יְהוָ֣ה אֱלֹהֵיכֶ֑ם <milestone type="line" n="6"/>כָּל־הַיָּמִ֗ים אֲשֶׁ֨ר אַתֶּ֤ם חַיִּים֙ <milestone type="line" n="7"/>עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים <milestone type="line" n="8"/>אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

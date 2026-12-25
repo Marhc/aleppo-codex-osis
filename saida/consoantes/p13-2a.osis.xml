@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p13-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.2">
+<verse osisID="Josh.2.12"><milestone type="line" n="1"/>נא לי ביהוה <seg type="x-duvidosa">כי</seg> עשיתי <milestone type="line" n="2"/>עמכם חסד ועשיתם גם <milestone type="line" n="3"/><seg type="x-duvidosa">אתם</seg> עם בית אבי חסד ונתתם <milestone type="line" n="4"/>לי אות אמת</verse>
+<verse osisID="Josh.2.13">והחיתם את <milestone type="line" n="5"/>אבי ואת אמי ואת אחי ואת <milestone type="line" n="6"/><seg type="x-ketiv">אחותי</seg><note type="variant" subType="x-incerta"><catchWord>אחותי</catchWord><rdg type="x-qere-sem-nota"/></note> ואת כל אשר להם <milestone type="line" n="7"/>והצלתם את נפשתינו ממות</verse>
+<verse osisID="Josh.2.14"><milestone type="line" n="8"/>ויאמרו לה האנשים נפשנו <milestone type="line" n="9"/>תחתיכם למות אם לא תגידו <milestone type="line" n="10"/>את דברנו זה והיה בתת יהוה <milestone type="line" n="11"/>לנו את הארץ ועשינו עמך <milestone type="line" n="12"/>חסד ואמת</verse>
+<verse osisID="Josh.2.15">ותורדם בחבל <milestone type="line" n="13"/>בעד החלון כי ביתה בקיר <milestone type="line" n="14"/>החומה ובחומה היא יושבת</verse>
+<verse osisID="Josh.2.16"><milestone type="line" n="15"/>ותאמר להם ההרה לכו <milestone type="line" n="16"/>פן יפגעו בכם <seg type="x-duvidosa">הרדפים</seg> <milestone type="line" n="17"/>ונחבתם שמה שלשת ימים <milestone type="line" n="18"/>עד שוב הרדפים ואחר <milestone type="line" n="19"/>תלכו לדרככם</verse>
+<verse osisID="Josh.2.17">ויאמרו <milestone type="line" n="20"/>אליה האנשים נקים אנחנו <milestone type="line" n="21"/>משבעתך הזה אשר <milestone type="line" n="22"/>השבעתנו</verse>
+<verse osisID="Josh.2.18">הנה אנחנו באים <milestone type="line" n="23"/>בארץ את תקות חוט השני <milestone type="line" n="24"/>הזה תקשרי בחלון אשר <milestone type="line" n="25"/>הורדתנו בו ואת אביך ואת <milestone type="line" n="26"/>אמך ואת אחיך ואת כל <milestone type="line" n="27"/>בית אביך <seg type="x-duvidosa">תאספי</seg> אליך <milestone type="line" n="28"/>הביתה</verse>
+<verse osisID="Josh.2.19">והיה כל אשר יצא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
