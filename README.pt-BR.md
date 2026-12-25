@@ -6,7 +6,7 @@ Transcrição aberta e auditável, em OSIS, em três camadas: consoantes, vogais
 
 O projeto quer oferecer duas coisas: um **método aberto** para chegar a um texto confiável, e um texto feito com ele. O método aceita qualquer leitor (pessoa, Claude, ChatGPT, Gemini, modelo local, programa próprio) e qualquer texto de controle ou de treino. O arranjo que usamos hoje é só uma escolha: veja [ARRANJOS.md](ARRANJOS.md).
 
-**Estado:** o primeiro livro, Sofonias (1:1 a 3:20, onde o códice se interrompe), está em nível `provisorio`: duas leituras, e um revisor humano decidiu todos os pontos apontados. Os textos prontos saem em [Releases](https://github.com/Marhc/aleppo-codex-osis/releases), com a situação no título. Dois trechos curtos, Jr 1:3–7 e 1Rs 11:23–26, também são provisórios. Nada está em nível `revisto`, que pede um segundo revisor. Os dois exemplos de Dt 33 só demonstram o fluxo; uma das leituras deles é sintética.
+**Estado:** o primeiro livro, Sofonias (1:1 a 3:20, onde o códice se interrompe), está em nível `provisorio`: duas leituras, e um revisor humano decidiu todos os pontos apontados. Malaquias e Zacarias (9:17 a 14:21, o que resta) estão em nível `triado`: uma pessoa decidiu os pontos menos certos. Outros livros foram lidos só por programas e estão em nível `automatico`. Os textos prontos saem em [Releases](https://github.com/Marhc/aleppo-codex-osis/releases), com a situação no título. Dois trechos curtos, Jr 1:3–7 e 1Rs 11:23–26, também são provisórios. Nada está em nível `revisto`, que pede um segundo revisor. Os dois exemplos de Dt 33 só demonstram o fluxo; uma das leituras deles é sintética.
 
 ## Quero só ajudar a revisar
 

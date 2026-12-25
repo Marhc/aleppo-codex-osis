@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p405-2a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zech">
 <chapter osisID="Zech.13">
-<verse osisID="Zech.13.9"><milestone type="line" n="1"/>כִּבְחֹן אֶת הַזָּהָב הוּא <milestone type="line" n="2"/>יִקְרָא בִשְׁמִי <seg type="x-duvidosa">וַאֲנִי</seg> אֶעֱנֶה <milestone type="line" n="3"/>אֹתוֹ אָמַרְתִּי עַמִּי הוּא <milestone type="line" n="4"/>וְהוּא יֹאמַר יְהוָה אֱלֹהָי</verse>
+<verse osisID="Zech.13.9"><milestone type="line" n="1"/>כִּבְחֹן אֶת הַזָּהָב הוּא <milestone type="line" n="2"/>יִקְרָא בִשְׁמִי וַאֲנִי אֶעֱנֶה <milestone type="line" n="3"/>אֹתוֹ אָמַרְתִּי עַמִּי הוּא <milestone type="line" n="4"/>וְהוּא יֹאמַר יְהוָה אֱלֹהָי</verse>
 </chapter>
 </div>
 </osisText>

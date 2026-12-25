@@ -3,15 +3,15 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p404-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zech">
 <chapter osisID="Zech.11">
 <verse osisID="Zech.11.13"><milestone type="line" n="1"/>אלי השליכהו אל היוצר אדר <milestone type="line" n="2"/>היקר אשר יקרתי מעליהם <milestone type="line" n="3"/>ואקחה שלשים הכסף <milestone type="line" n="4"/>ואשליך אתו בית יהוה <milestone type="line" n="5"/>אל היוצר</verse>
-<verse osisID="Zech.11.14">ואגדע את מקלי <milestone type="line" n="6"/>השני את החבלים להפר <milestone type="line" n="7"/>את <seg type="x-duvidosa">האחוה</seg> בין יהודה ובין <milestone type="line" n="8"/>ישראל</verse>
+<verse osisID="Zech.11.14">ואגדע את מקלי <milestone type="line" n="6"/>השני את החבלים להפר <milestone type="line" n="7"/>את האחוה בין יהודה ובין <milestone type="line" n="8"/>ישראל</verse>
 <verse osisID="Zech.11.15"><milestone type="line" n="9"/>ויאמר יהוה אלי עוד קח <milestone type="line" n="10"/>לך כלי רעה אולי</verse>
 <verse osisID="Zech.11.16">כי הנה <milestone type="line" n="11"/>אנכי מקים רעה בארץ <milestone type="line" n="12"/>הנכחדות לא יפקד הנער <milestone type="line" n="13"/>לא יבקש והנשברת לא <milestone type="line" n="14"/>ירפא הנצבה לא יכלכל <milestone type="line" n="15"/>ובשר הבריאה יאכל <milestone type="line" n="16"/>ופרסיהן יפרק</verse>
-<verse osisID="Zech.11.17">הוי רעי <milestone type="line" n="17"/><seg type="x-duvidosa">האליל</seg> עזבי הצאן חרב <milestone type="line" n="18"/>על זרועו ועל עין ימינו <milestone type="line" n="19"/>זרעו יבוש תיבש ועין <milestone type="line" n="20"/>ימינו כהה תכהה</verse>
+<verse osisID="Zech.11.17">הוי רעי <milestone type="line" n="17"/>האליל עזבי הצאן חרב <milestone type="line" n="18"/>על זרועו ועל עין ימינו <milestone type="line" n="19"/>זרעו יבוש תיבש ועין <milestone type="line" n="20"/>ימינו כהה תכהה</verse>
 </chapter>
 </div>
 </osisText>

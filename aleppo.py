@@ -1202,12 +1202,13 @@ def montar(livro, ev=None):
     vistos = [v for i, v in enumerate(donos) if not i or donos[i - 1] != v]
     inteiro = lambda k, c, v: '1' if c['parcial_' + k] or c[k] != v else ''
     todos = [v.get('osisID') for v in ET.fromstring(livro_controle(livro['livro'], arranjo(partes[0])['controle'])).iter(NS + 'verse')]
-    if vistos != todos and not livro.get('sozinho'):
+    i = todos.index(vistos[0]) if vistos and vistos[0] in todos else 0
+    if not livro.get('sozinho') and (vistos != todos[i:i + len(vistos)] or i + len(vistos) != len(todos) and not livro.get('perdido') or i and not livro.get('perdido')):
         raise SystemExit(f'livros.csv, {livro["livro"]}: faltam ou sobram versículos: {sorted(set(vistos) ^ set(todos)) or "fora de ordem"}')
     nivel = min(niveis, key=list(SITUACAO).index)
     duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
     lac = sum(s['c'] == LACUNA for s in final)
-    return final, donos, nivel, {'versiculos': len(todos) if not livro.get('sozinho') else len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
+    return final, donos, nivel, {'versiculos': len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
 
 
 def emenda(livro, a, b, partes):
@@ -1329,7 +1330,7 @@ def notas_livro(osisid):
 
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
 - Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
-- Letras perdidas nas folhas que restam: {q['lacunas']}.
+- Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
@@ -1339,7 +1340,7 @@ def notas_livro(osisid):
 
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
 - Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
-- Letters lost in the surviving leaves: {q['lacunas']}.
+- Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
