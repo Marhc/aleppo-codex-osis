@@ -1,0 +1,26 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+2e8e623a41,conferir,,1,[אֲ]בֹתָ֔יו,אֲ,אֲ,אֲ,,certeza
+5a42dedd0f,leitura,acentos,1,וַ[יִּ֨]קָּבֵ֔ר,יִּ֨,יִּ,יִּ֨,,certeza
+0c6add3f68,conferir,,3,תַּ[חְ]תָּ֥יו,חְ,חְ,חְ,,certeza
+5e8e505aa7,conferir,,7,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+6d0bb28626,leitura,vogais,9,בְּמִצְרָ֥[יִ]ם,יִ,י,יִ,,certeza
+47b6a16f65,variante?,acentos,10,[וַ]יִּשְׁלְחוּ֨,וַ,וַ,וַֽ,,certeza
+47d4efd706,conferir,,14,מֵ[עֲ]בֹדַ֨ת,עֲ,עֲ,עֲ,,certeza
+e2308d8955,conferir,,16,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+3301a681bf,conferir,,17,[אֲ]לֵיהֶ֗ם,אֲ,אֲ,אֲ,,certeza
+bdc7df331b,leitura,acentos,17,לְ[כ]וּ,כ,כ֥,כ֥,,certeza
+5a8749e1d6,conferir,,20,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+1e088b3148,leitura,consoantes,21,עֹמְ[רִ֗]ים,רִ֗,דִ֗,דִ֗,,certeza
+7ae509d323,conferir,,22,בִּ֥[הְ]יֹת֥וֹ,הְ,הְ,הְ,,certeza
+4898f38463,variante?,consoantes,22,לֵאמֹ֑[ד],ד,ד,ר,,certeza
+98fe52840a,leitura,acentos,23,[נ]וֹעָצִ֔ים,נ,נ֥,נֽ,,certeza
+64ff48cf64,variante?,acentos,24,[הָ]עָם־,הָ,הָ,הָֽ,,certeza
+4a2345cff5,leitura,vogais,24,וַיְדַבְּ[רֻ֨],רֻ֨,רֶ֨,ר֨,,certeza
+9501d8967c,conferir,,25,תִּ֥[הְ]יֶה־,הְ,הְ,הְ,,certeza
+53f99fdea9,leitura,acentos,26,[וַ]עֲבַדְתָּ֔ם,וַ,וַ֥,וַֽ,,certeza
+6ea0e8a548,conferir,,26,וַ[עֲ]בַדְתָּ֔ם,עֲ,עֲ,עֲ,,certeza
+02d48725dd,conferir,,26,וַ[עֲ]נִיתָ֕ם,עֲ,עֲ,עֲ,,certeza
+a058c14428,conferir,,27,[אֲ]לֵיהֶ֖ם,אֲ,אֲ,אֲ,,certeza
+ec06f9eb7e,conferir,,28,[עֲ]בָדִ֖ים,עֲ,עֲ,עֲ,,certeza
+cf88a1f513,qere esperado,qere,10,וַיָּבֹ֥או,sem nota,sem nota,ויבא,,revisar
+d1d0624a15,qere esperado,qere,24,וַיְדַבְּרֻ֨,sem nota,sem nota,וידברו,,revisar

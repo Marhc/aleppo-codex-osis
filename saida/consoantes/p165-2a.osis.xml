@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p165-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.14">
+<verse osisID="1Kgs.14.6"><milestone type="line" n="1"/>ויאמר באי אשת ירבעם למה <milestone type="line" n="2"/>זה את מתנכרה ואנכי שלוח <milestone type="line" n="3"/>אליך קשה</verse>
+<verse osisID="1Kgs.14.7">לכי <seg type="x-duvidosa">אמרי</seg> <milestone type="line" n="4"/>לירבעם כה אמר יהוה אלהי <milestone type="line" n="5"/>ישראל יען אשר <seg type="x-duvidosa">הרימתיך</seg> <milestone type="line" n="6"/>מתוך העם ואתנך נגיד על <milestone type="line" n="7"/>עמי ישראל</verse>
+<verse osisID="1Kgs.14.8">ואקרע את <milestone type="line" n="8"/>הממלכה מבית דוד ואתנה <milestone type="line" n="9"/>לך ולא היית כעבדי דוד <milestone type="line" n="10"/>אשר שמר מצותי <seg type="x-duvidosa">ואשר</seg> <milestone type="line" n="11"/>הלך <seg type="x-duvidosa">אחרי</seg> בכל לבבו לעשות <milestone type="line" n="12"/>רק הישר בעיני</verse>
+<verse osisID="1Kgs.14.9">ותרע <milestone type="line" n="13"/>לעשות מכל אשר היו <milestone type="line" n="14"/><seg type="x-duvidosa">לפניך</seg> ותלך <seg type="x-duvidosa">ותעשה</seg> לך <milestone type="line" n="15"/>אלהים אחרים ומסכות <milestone type="line" n="16"/>להכעיסני ואתי השלכת <milestone type="line" n="17"/>אחרי <seg type="x-duvidosa">גוך</seg></verse>
+<verse osisID="1Kgs.14.10">לכן הנני מביא <milestone type="line" n="18"/>רעה אל בית ירבעם והכרתי <milestone type="line" n="19"/>לירבעם משתין בקיר <milestone type="line" n="20"/>עצור ועזוב בישראל <milestone type="line" n="21"/>ובערתי אחרי בית ירבעם <milestone type="line" n="22"/>כאשר יבער הגלל עד <milestone type="line" n="23"/><seg type="x-duvidosa">תמו</seg></verse>
+<verse osisID="1Kgs.14.11">המת <seg type="x-duvidosa">לירבעם</seg> בעיר <milestone type="line" n="24"/>יאכלו הכלבים והמת <milestone type="line" n="25"/>בשדה יאכלו עוף השמים <milestone type="line" n="26"/>כי יהוה דבר</verse>
+<verse osisID="1Kgs.14.12">ואת קומי <milestone type="line" n="27"/>לכי לביתך בבאה רגליך <milestone type="line" n="28"/>העירה ומת הילד</verse>
+<verse osisID="1Kgs.14.13">וספדו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

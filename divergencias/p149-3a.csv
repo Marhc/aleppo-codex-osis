@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+5ffdc69e91,leitura,consoantes,5,זִ֗ו[י],י,,,,certeza
+49c4c26133,conferir,,8,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+654122efe9,leitura,acentos,9,[לַ]יהוָ֔ה,לַ,לַ֥,לַֽ,,certeza
+27ecf3fafc,leitura,acentos,9,שִׁ[שִּׁ]ים־,שִּׁ,שִּׁ֥,שִּֽׁ,,certeza
+7d6edbe29c,leitura,vogais acentos,10,וְעֶשְׂ[רֵ֣]ים,רֵ֣,רִ֣,רִ֤,,certeza
+9c93312fc6,leitura,consoantes,10,רָ[הְ]בּ֑וֹ,הְ,חְ,חְ,,certeza
+625929c92c,variante?,acentos,12,עֶשְׂ[רִ֤]ים,רִ֤,רִ֤,רִ֣,,certeza
+9d07388550,conferir,,14,רָ[חְ]בּ֖וֹ,חְ,חְ,חְ,,certeza
+5edc35d435,conferir,,16,[אֲ]טוּמִ֥ים,אֲ,אֲ,אֲ,,certeza
+bcf07317cc,leitura,vogais,16,אֲ[ט]וּמִ֥ים,ט,טֻּ,טֻ,,certeza
+f97bf74058,leitura,consoantes,16,אֲט[וּ]מִ֥ים,וּ,,,,certeza
+fd625d0292,variante?,vogais,17,יָ[צ֨]וֹעַ֨,צ֨,צ֨,צִ֨,,certeza
+6891b2b8f9,variante?,vogais,17,יָצ֨[וֹ]עַ֨,וֹ,וֹ,ו,,certeza
+571c8a9ebe,leitura,acentos,19,[לַ]הֵיכָ֖ל,לַ,לַ֥,לַֽ,,certeza
+904f09a10a,leitura,vogais,21,הַיָּ[צִ֨]ועַ,צִ֨,צְ֨,צִ֨,,certeza
+4e5b63162c,leitura,vogais,21,הַיָּצִ֨[ו]עַ,ו,וֹ,ו,,certeza
+8d1cbbbb44,conferir,,21,הַתַּ[חְ]רְּנֹנָ֜ה,חְ,חְ,חְ,,certeza
+2f97876138,leitura,consoantes,21,הַתַּחְ[רְּנֹ]נָ֜ה,רְּנֹ,דֹּבֹ,תֹּ,,certeza
+6894d1ff16,leitura,acentos,21,הַתַּחְרְּנֹ[נָ֜]ה,נָ֜,נָ֞,נָ֜,,certeza
+3f4d269d8f,leitura,acentos,22,[בָּ]אַמָּ֣ה,בָּ,בָּ֥,בָּ,,certeza
+5aa4a32a24,conferir,,22,רָ[חְ]כָּ֗הּ,חְ,חְ,חְ,,certeza
+41fec967ca,leitura,consoantes,22,רָחְ[כָּ֗]הּ,כָּ֗,בָּ֗,בָּ֗,,certeza
+bc6ad99638,leitura,acentos,22,וְהַ[תִּ֥]יכֹנָה֨,תִּ֥,תִּ֖,תִּֽ,,certeza
+b3530bec53,leitura,acentos,23,[בָּ]אַמָּה֨,בָּ,בָּ֥,בָּֽ,,certeza
+97fe58f47c,conferir,,23,רָ[חְ]בָּ֔הּ,חְ,חְ,חְ,,certeza
+e756bd2fdd,leitura,acentos,24,וְ[הַ]שְּׁלִישִׁ֔ית,הַ,הַ֨,הַ֨,,certeza
+e9c24bc0d7,conferir,,25,רָ[חְ]בָּ֑הּ,חְ,חְ,חְ,,certeza
+7bf5833733,conferir,,27,[אֲ]חֹ֥ז,אֲ,אֲ,אֲ,,certeza
+c5ce88ebe8,leitura,acentos,27,בְּ[קִ]ירוֹת־,קִ,קִ֥,קִֽ,,certeza
+e1c3012d95,leitura,acentos,28,[אֶ]בֶן־,אֶ,אֶ֥,אֶֽ,,certeza
+ce7b8cc634,qere esperado,qere,17,יָצ֨וֹעַ֨,sem nota,sem nota,יציע,,revisar
+0a02325763,qere esperado,qere,21,הַיָּצִ֨ועַ,sem nota,sem nota,היציע,,revisar

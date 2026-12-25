@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p160-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.22"><milestone type="line" n="1"/><seg type="x-duvidosa">ויאמר</seg> לא כי שלח תשלחני</verse>
+<verse osisID="1Kgs.11.23"><milestone type="line" n="2"/>ויקם אלהים לו שטן את <milestone type="line" n="3"/>רזון בן אלידע אשר ברח <milestone type="line" n="4"/>מאת הדדעזר <seg type="x-duvidosa">מלך</seg> צובה <milestone type="line" n="5"/>אדניו</verse>
+<verse osisID="1Kgs.11.24">ויקבץ עליו אנשים <milestone type="line" n="6"/>ויהי שר גדוד <seg type="x-duvidosa">בהרג</seg> דוד אתם וילכו <milestone type="line" n="7"/>דמשק וישבו בה וימלכו <milestone type="line" n="8"/>בדמשק</verse>
+<verse osisID="1Kgs.11.25">ויהי שטן לישראל <milestone type="line" n="9"/>כל ימי שלמה ואת הרעה <milestone type="line" n="10"/>אשר הדד ויקץ בישראל <milestone type="line" n="11"/>וימלך על ארם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

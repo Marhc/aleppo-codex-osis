@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p159-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.10">
+<verse osisID="1Kgs.10.22"><milestone type="line" n="1"/>נֹשְׂאֵת זָהָב וָכֶסֶף שֶׁנְהַבִּים <milestone type="line" n="2"/>וְקֹפִים וְתֻכִּיִּים</verse>
+<verse osisID="1Kgs.10.23">וַיִּגְדַּל הַמֶּלֶךְ <milestone type="line" n="3"/>שְׁלֹמֹה מִכֹּל מַלְכֵי הָאָרֶץ <milestone type="line" n="4"/>לְעֹשֶׁר וּלְחָכְמָה</verse>
+<verse osisID="1Kgs.10.24"><seg type="x-duvidosa">וְכָל</seg> <milestone type="line" n="5"/>הָאָרֶץ מְבַקְשִׁים אֶת פְּנֵי <milestone type="line" n="6"/>שְׁלֹמֹה <seg type="x-duvidosa">לִשְׁמֹעַ</seg> אֶת חָכְמָתוֹ <milestone type="line" n="7"/>אֲשֶׁר נָתַן אֱלֹהִים בְּלִבּוֹ</verse>
+<verse osisID="1Kgs.10.25"><milestone type="line" n="8"/>וְהֵמָּה מְבִאִים אִישׁ מִנְחָתוֹ <milestone type="line" n="9"/>כְּלֵי כֶסֶף וּכְלֵי זָהָב וּשְׂלָמוֹת <milestone type="line" n="10"/>וְנֵשֶׁק וּבְשָׂמִים סוּסִים <milestone type="line" n="11"/>וּפְרָדִים דְּבַר <seg type="x-duvidosa">שָׁנָה</seg> בְּשָׁנָה</verse>
+<verse osisID="1Kgs.10.26"><milestone type="line" n="12"/>וַיֶּאֱסֹף שְׁלֹמֹה רֶכֶב <milestone type="line" n="13"/>וּפָרָשִׁים <seg type="x-duvidosa">וַיְהִי</seg> לוֹ אֶלֶף <milestone type="line" n="14"/>וְאַרְבַּע מֵאוֹת רֶכֶב וּשְׁנֵים <milestone type="line" n="15"/>עָשָׂר אֶלֶף פָּרָשִׁים וַיַּנְחֵם <milestone type="line" n="16"/>בְּעָרֵי הָרֶכֶב וְעִם הַמֶּלֶךְ <milestone type="line" n="17"/>בִּירוּשָׁלִָם</verse>
+<verse osisID="1Kgs.10.27">וַיִּתֵּן הַמֶּלֶךְ אֶת <milestone type="line" n="18"/>הַכֶּסֶף בִּירוּשָׁלִַם כָּאֲבָנִים <milestone type="line" n="19"/>וְאֵת הָאֲרָזִים נָתַן כַּשִּׁקְמִים <milestone type="line" n="20"/>אֲשֶׁר בַּשְּׁפֵלָה לָרֹב</verse>
+<verse osisID="1Kgs.10.28">וּמוֹצָא <milestone type="line" n="21"/>הַסּוּסִים אֲשֶׁר לִשְׁלֹמֹה <milestone type="line" n="22"/>מִמִּצְרָיִם וּמִקְוֵה סֹחֲרֵי <milestone type="line" n="23"/>הַמֶּלֶךְ יִקְחוּ מִקְוֵה בִּמְחִיר</verse>
+<verse osisID="1Kgs.10.29"><milestone type="line" n="24"/>וַתַּעֲלֶה וַתֵּצֵא מֶרְכָּבָה <milestone type="line" n="25"/>מִמִּצְרַיִם בְּשֵׁשׁ מֵאוֹת <milestone type="line" n="26"/>כֶּסֶף וְסוּס בַּחֲמִשִּׁים וּמֵאָה <milestone type="line" n="27"/>וְכֵן לְכָל מַלְכֵי <seg type="x-duvidosa">הַחִתִּים</seg> <milestone type="line" n="28"/>וּלְמַלְכֵי אֲרָם בְּיָדָם יֹצִאוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

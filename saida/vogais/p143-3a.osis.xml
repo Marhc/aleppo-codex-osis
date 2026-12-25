@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p143-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.1">
+<verse osisID="1Kgs.1.48"><milestone type="line" n="1"/>הַמֶּלֶךְ בָּרוּךְ יְהוָה אֱלֹהֵי <milestone type="line" n="2"/>יִשְׂרָאֵל אֲשֶׁר נָתַן הַיּוֹם <milestone type="line" n="3"/>יֹשֵׁב עַל כִּסְאִי וְעֵינַי רֹאוֹת</verse>
+<verse osisID="1Kgs.1.49"><milestone type="line" n="4"/>וַיֶּחֶרְדוּ וַיָּקֻמוּ <seg type="x-duvidosa">כָּל</seg> <seg type="x-duvidosa">הַקְּרֻאִים</seg> <milestone type="line" n="5"/>אֲשֶׁר <seg type="x-duvidosa">לַאֲדֹנִיָּהוּ</seg> וַיֵּלְכוּ אִישׁ <milestone type="line" n="6"/>לְדַרְכּוֹ</verse>
+<verse osisID="1Kgs.1.50">וַאֲדֹנִיָּהוּ יָרֵא מִפְּנֵי <milestone type="line" n="7"/>שְׁלֹמֹה וַיָּקָם וַיֵּלֶךְ וַיַּחֲזֵק <milestone type="line" n="8"/>בְּקַרְנוֹת הַמִּזְבֵּחַ</verse>
+<verse osisID="1Kgs.1.51">וַיֻּגַּד <milestone type="line" n="9"/>לִשְׁלֹמֹה לֵאמֹר הִנֵּה אֲדֹנִיָּהוּ <milestone type="line" n="10"/>יָרֵא אֶת הַמֶּלֶךְ שְׁלֹמֹה <milestone type="line" n="11"/>וְהִנֵּה אָחַז בְּקַרְנוֹת <seg type="x-duvidosa">הַמִּזְבֵּחַ</seg> <milestone type="line" n="12"/>לֵאמֹר יִשָּׁבַע לִי כַיּוֹם <milestone type="line" n="13"/>הַמֶּלֶךְ שְׁלֹמֹה אִם יָמִית אֶת <milestone type="line" n="14"/>עַבְדּוֹ בֶּחָרֶב</verse>
+<verse osisID="1Kgs.1.52">וַיֹּאמֶר שְׁלֹמֹה <milestone type="line" n="15"/>אִם יִהְיֶה לְבֶן חַיִל <seg type="x-duvidosa">לֹא</seg> יִפֹּל <milestone type="line" n="16"/>מִשַּׂעֲרָתוֹ אָרְצָה וְאִם רָעָה <milestone type="line" n="17"/><seg type="x-duvidosa">תִמָּצֵא</seg> בוֹ וָמֵת</verse>
+<verse osisID="1Kgs.1.53">וַיִּשְׁלַח <milestone type="line" n="18"/>הַמֶּלֶךְ שְׁלֹמֹה <seg type="x-duvidosa">וַיּרִדֻהוּ</seg> מֵעַל <milestone type="line" n="19"/>הַמִּזְבֵּחַ וַיָּבֹא וַיִּשְׁתַּחוּ לַמֶּלֶךְ <milestone type="line" n="20"/>שְׁלֹמֹה <seg type="x-duvidosa">וַיֹּאמֶר</seg> לוֹ שְׁלֹמֹה לֵךְ <milestone type="line" n="21"/>לְבֵיתֶךָ</verse>
+</chapter>
+<chapter osisID="1Kgs.2">
+<verse osisID="1Kgs.2.1"><milestone type="line" n="22"/><seg type="x-duvidosa">וַיִּקְרְבוּ</seg> יְמֵי דָוִד לָמוּת וַיְצַו <milestone type="line" n="23"/>אֶת שְׁלֹמֹה בְנוֹ לֵאמֹר</verse>
+<verse osisID="1Kgs.2.2">אָנֹכִי <milestone type="line" n="24"/>הֹלֵךְ בְּדֶרֶךְ כָּל הָאָרֶץ <milestone type="line" n="25"/>וְחָזַקְתָּ <seg type="x-duvidosa">וְהָיִיתָ</seg> לְאִישׁ</verse>
+<verse osisID="1Kgs.2.3">וְשָׁמַרְתָּ <milestone type="line" n="26"/>אֶת מִשְׁמֶרֶת יְהוָה אֱלֹהֶיךָ <milestone type="line" n="27"/>לָלֶכֶת בִּדְרָכָיו לִשְׁמֹר <seg type="x-duvidosa">חֻקֹּתָיו</seg> <milestone type="line" n="28"/>מִצְוֺתָיו וּמִשְׁפָּטָיו וְעֵדְוֺתָיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

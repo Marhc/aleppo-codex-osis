@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p180-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.1">
+<verse osisID="2Kgs.1.9"><milestone type="line" n="1"/>אליו שר חמשים וחמשיו <milestone type="line" n="2"/>ויעל אליו והנה ישב על <milestone type="line" n="3"/>ראש ההר וידבר אליו <milestone type="line" n="4"/>איש האלהים המלך דבר <milestone type="line" n="5"/>רדה</verse>
+<verse osisID="2Kgs.1.10">ויענה אליהו וידבר <milestone type="line" n="6"/>אל שר החמשים ואם <milestone type="line" n="7"/>איש אלהים אני תרד <milestone type="line" n="8"/>אש מן השמים ותאכל <milestone type="line" n="9"/>אתך ואת חמשיך ותרד <milestone type="line" n="10"/>אש מן השמים ותאכל <milestone type="line" n="11"/>אתו ואת חמשיו</verse>
+<verse osisID="2Kgs.1.11">וישב <milestone type="line" n="12"/>וישלח אליו שר חמשים <milestone type="line" n="13"/>אחר וחמשיו ויען וידבר <milestone type="line" n="14"/>אליו איש האלהים <seg type="x-duvidosa">כה</seg> <milestone type="line" n="15"/>אמר המלך מהרה רדה</verse>
+<verse osisID="2Kgs.1.12"><milestone type="line" n="16"/>ויען אליה וידבר אליהם <milestone type="line" n="17"/>אם איש האלהים אני <milestone type="line" n="18"/>תרד אש מן השמים <milestone type="line" n="19"/>ותאכל אתך ואת חמשיך <milestone type="line" n="20"/>ותרד אש אלהים מן <milestone type="line" n="21"/>השמים ותאכל אתו <milestone type="line" n="22"/>ואת חמשיו</verse>
+<verse osisID="2Kgs.1.13">וישב וישלח <milestone type="line" n="23"/>שר חמשים שלשים <milestone type="line" n="24"/>וחמשיו ויעל ויבא שר <milestone type="line" n="25"/>החמשים השלישי ויכרע <milestone type="line" n="26"/>על ברכיו לנגד אליהו <milestone type="line" n="27"/>ויתחנן אליו וידבר אליו <milestone type="line" n="28"/>איש <seg type="x-duvidosa">האלהים</seg> תיקר נא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p144-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.2">
+<verse osisID="1Kgs.2.16"><milestone type="line" n="1"/>דבר</verse>
+<verse osisID="1Kgs.2.17">ויאמר אמרי נא לשלמה <milestone type="line" n="2"/>המלך כי לא ישיב את פניך <milestone type="line" n="3"/>ויתן לי את אבישג <milestone type="line" n="4"/>השונמית לאשה</verse>
+<verse osisID="1Kgs.2.18">ותאמר <milestone type="line" n="5"/>בת שבע טוב אנכי אדבר <milestone type="line" n="6"/>עליך אל המלך</verse>
+<verse osisID="1Kgs.2.19">ותבא בת <milestone type="line" n="7"/>שבע אל המלך שלמה <milestone type="line" n="8"/>לדבר לו על אדניהו ויקם <milestone type="line" n="9"/>המלך לקראתה וישתחו <milestone type="line" n="10"/>לה וישב על כסאו וישם <milestone type="line" n="11"/>כסא לאם המלך ותשב <milestone type="line" n="12"/>לימינו</verse>
+<verse osisID="1Kgs.2.20">ותאמר שאלה <milestone type="line" n="13"/>אחת קטנה אנכי שאלת <milestone type="line" n="14"/>מאתך אל תשב את פני <milestone type="line" n="15"/>ויאמר לה המלך שאלי <milestone type="line" n="16"/>אמי כי <seg type="x-duvidosa">לא</seg> אשיב את <seg type="x-duvidosa">פניך</seg></verse>
+<verse osisID="1Kgs.2.21"><milestone type="line" n="17"/>ותאמר יתן את אבישג <milestone type="line" n="18"/>השנמית <seg type="x-duvidosa">לאדניהו</seg> אחיך <milestone type="line" n="19"/>לאשה</verse>
+<verse osisID="1Kgs.2.22">ויען המלך שלמה <milestone type="line" n="20"/>ויאמר לאמו ולמה את <milestone type="line" n="21"/>שאלת את אבישג <seg type="x-duvidosa">השנמית</seg> <milestone type="line" n="22"/>לאדניהו ושאלי לו את <milestone type="line" n="23"/>המלוכה כי <seg type="x-duvidosa">הוא</seg> אחי הגדול <milestone type="line" n="24"/>ממני ולו ולאביתר הכהן <milestone type="line" n="25"/>וליואב בן צרויה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

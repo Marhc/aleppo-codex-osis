@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p167-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.15">
+<verse osisID="1Kgs.15.20"><milestone type="line" n="1"/>החילים אשר לו על ערי <milestone type="line" n="2"/>ישראל ויך את עיון ואת <milestone type="line" n="3"/>דן ואת אבל בית מעכה <milestone type="line" n="4"/>ואת כל כנרות על כל ארץ <milestone type="line" n="5"/>נפתלי</verse>
+<verse osisID="1Kgs.15.21"><seg type="x-duvidosa">ויהי</seg> כשמע בעשא <milestone type="line" n="6"/>ויחדל מבנות את הרמה <milestone type="line" n="7"/>וישב בתרצה</verse>
+<verse osisID="1Kgs.15.22">והמלך אסא <milestone type="line" n="8"/>השמיע את כל יהודה <milestone type="line" n="9"/>אין נקי וישאו את אבני <milestone type="line" n="10"/>הרמה ואת עציה אשר <milestone type="line" n="11"/>בנה בעשא ויבן בם המלך <milestone type="line" n="12"/>אסא את גבע בנימן ואת <milestone type="line" n="13"/>המצפה</verse>
+<verse osisID="1Kgs.15.23"><seg type="x-duvidosa">ויתר</seg> כל דברי <milestone type="line" n="14"/>אסא וכל גבורתו וכל אשר <milestone type="line" n="15"/>עשה והערים אשר בנה <milestone type="line" n="16"/>הלא המה כתובים על <milestone type="line" n="17"/>ספר דברי הימים למלכי <milestone type="line" n="18"/>יהודה רק לעת זקנתו חלה <milestone type="line" n="19"/>את רגליו</verse>
+<verse osisID="1Kgs.15.24">וישכב אסא עם <milestone type="line" n="20"/>אבתיו ויקבר עם אבתיו <milestone type="line" n="21"/>בעיר דוד אביו וימלך <milestone type="line" n="22"/>יהושפט בנו תחתיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

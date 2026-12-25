@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p163-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.12">
+<verse osisID="1Kgs.12.33"><milestone type="line" n="1"/>השמיני בחדש אשר בדא <milestone type="line" n="2"/><seg type="x-ketiv"><seg type="x-duvidosa">מלבד</seg></seg><note type="variant" subType="x-incerta"><catchWord>מלבד</catchWord><rdg type="x-qere-sem-nota"/></note> ויעש חג לבני ישראל <milestone type="line" n="3"/>ויעל על המזבח להקטיר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

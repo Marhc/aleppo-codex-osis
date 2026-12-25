@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p174-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.20">
+<verse osisID="1Kgs.20.23"><milestone type="line" n="24"/>וְעַבְדֵי <seg type="x-duvidosa">מֶלֶךְ</seg> <seg type="x-duvidosa">אֲרָם</seg> אָמְרוּ <milestone type="line" n="25"/>אֵלָיו אֱלֹהֵי הָרִים אֱלֹהֵיהֶם <milestone type="line" n="26"/>עַל כֵּן חָזְקוּ <seg type="x-duvidosa">מִמֶּנּוּ</seg> וְאוּלָם <milestone type="line" n="27"/>נִלָּחֵם אִתָּם בַּמִּישׁוֹר אִם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

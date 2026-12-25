@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p146-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.3">
+<verse osisID="1Kgs.3.16"><milestone type="line" n="20"/>אָז תָּבֹאנָה שְׁתַּיִם נָשִׁים <milestone type="line" n="21"/>זֹנוֹת אֶל הַמֶּלֶךְ וַתַּעֲמֹדְנָה <milestone type="line" n="22"/>לְפָנָיו</verse>
+<verse osisID="1Kgs.3.17">וַתֹּאמֶר הָאִשָּׁה <milestone type="line" n="23"/><seg type="x-duvidosa">הָאַחַת</seg> בִּי אֲדֹנִי אֲנִי <seg type="x-duvidosa">וְהָאִשָּׁה</seg> <milestone type="line" n="24"/>הַזֹּאת יֹשְׁבֹת בְּבַיִת אֶחָד <milestone type="line" n="25"/>וָאֵלֵד עִמָּהּ בַּבָּיִת</verse>
+<verse osisID="1Kgs.3.18"><seg type="x-duvidosa">וַיְהִי</seg> <seg type="x-duvidosa">בַּיוֹם</seg> <milestone type="line" n="26"/>הַשְּׁלִישִׁי <seg type="x-duvidosa">לְלִדְתִּי</seg> וַתֵּלֶד גַּם <milestone type="line" n="27"/>הָאִשָּׁה הַזֹּאת וַאֲנַחְנוּ <seg type="x-duvidosa">יַחְדָּו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

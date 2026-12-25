@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0a401c6129,leitura,acentos,14,[וַ֥]יְהִי֨,וַ֥,וַ,וַֽ,,certeza
+7e38051abe,variante?,acentos,14,[אַ֥]חֲרֵי־,אַ֥,אַ֥,אַ,,certeza
+5b65bda4d4,conferir,,14,אַ֥[חֲ]רֵי־,חֲ,חֲ,חֲ,,certeza
+ca06587082,leitura,acentos,14,וַיִּקְ[בֹּ֛]ץ,בֹּ֛,בֹּ֥,בֹּ֛,,certeza
+d1829dfa9a,conferir,,14,[הֲ]דַ֥ד,הֲ,הֲ,הֲ,,certeza
+fd1361b3aa,leitura,acentos,15,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+e0688d00e3,conferir,,15,[אֲ]רָ֖ם,אֲ,אֲ,אֲ,,certeza
+c6b524020d,conferir,,15,מַ[חֲ]נֵ֑הוּ,חֲ,חֲ,חֲ,,certeza
+93b028688b,leitura,vogais,17,בְּשֹׁ֣מְ[רֹ֔]ה,רֹ֔,ר֔,ר֔,,certeza
+45f39b72b5,leitura,consoantes,17,בְּשֹׁ֣מְרֹ֔[ה],ה,וֹן,וֹן,,certeza
+394c13b5bf,conferir,,18,[הֱ]י֤וֹת,הֱ,הֱ,הֱ,,certeza
+b7a99400f4,leitura,vogais,19,[חֲ]מוֹר֨,חֲ,חַ,חֲ,,certeza
+2a36fe8e78,leitura,vogais,19,[כֶּ֔]סֶף,כֶּ֔,כֶֹּ֔,כֶּ֔,,certeza
+842ac6c0bb,leitura,consoantes,19,כֶּ֔[סֶףוְרֹ֧כַע],סֶףוְרֹ֧כַע,,סֶףוְרֹ֛בַע,,certeza
+2bebd4e7e3,variante?,vogais,20,[חִ]רִי,חִ,חִ,ח,,certeza
+81b6b0fd79,leitura,vogais,20,חִ[רִ]י,רִ,ר,ר,,certeza
+e62d9c59d6,conferir,,20,בַּ[חֲ]מִשָּׁה־,חֲ,חֲ,חֲ,,certeza
+1388bf42ae,leitura,consoantes,21,[כֶ֥]סֶף,כֶ֥,בֶ֥,כָֽ,,certeza
+fda846d251,conferir,,22,צָ[עֲ]קָ֤ה,עֲ,עֲ,עֲ,,certeza
+e4d851c0d4,leitura,vogais,22,צָעֲ[קָ֤]ה,קָ֤,קֹ֤,קָ֤,,certeza
+a810fc126b,leitura,consoantes,23,[ה]וֹשִׁ֖יעָה,ה,ח,ה,,certeza
+f8cbefac29,conferir,,23,[אֲ]דֹנִ֥י,אֲ,אֲ,אֲ,,certeza
+80bb74cb5d,variante?,consoantes,25,[]הוָ֔ה,,,יְ,,certeza
+b7fd6c0de1,variante?,acentos,25,[א]וֹשִׁיעֵ֑ךְ,א,א,אֽ,,certeza
+1ba9df0079,conferir,,25,[הֲ]מַן־,הֲ,הֲ,הֲ,,certeza
+76e9c92840,leitura,vogais,25,הֲ[מַ]ן־,מַ,מִ,מִ,,certeza
+60d94a01f5,leitura,consoantes,26,הַ[יָּ֥קֶ]ב,יָּ֥קֶ,מָּ֛ה,יָּֽקֶ,,certeza
+415633019c,leitura,acentos,26,וַ[יֹּ]אכֶר־,יֹּ,יֹּ֥,יֹּֽ,,certeza
+e23b5bc030,leitura,consoantes,26,וַיֹּא[כֶר־],כֶר־,כֶי,מֶר־,,certeza
+27d8216128,leitura,vogais,26,לָ֥[הּ],הּ,הָ,הּ,,certeza
+2170b723f5,leitura,consoantes,27,[הַ]מֶּ֖לֶךְ,הַ,וַ,הַ,,certeza
+623e676979,leitura,acentos,27,הַ[מֶּ֖]לֶךְ,מֶּ֖,מֶּ֥,מֶּ֖,,certeza
+b3d966392a,leitura,consoantes,27,[וַ]תֹּ֗אמֶר,וַ,נַ,וַ,,certeza
+bbd5470df7,leitura,vogais acentos,27,הָ[אִ]שָּ֨ה,אִ,אִָ֨,אִ,,certeza
+6680f21cf7,leitura,consoantes,27,הָאִ[שָּ֨]ה,שָּ֨,,שָּׁ֨,,certeza
+7f28385110,qere esperado,qere,20,חִרִי יוֹנִ֖ים,sem nota,sem nota,דביונים,,revisar

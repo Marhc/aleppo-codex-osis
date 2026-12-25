@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p161-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.43"><milestone type="line" n="1"/>אבתיו ויקבר בעיר דוד <milestone type="line" n="2"/>אביו וימלך רחבעם בנו <milestone type="line" n="3"/>תחתיו</verse>
+</chapter>
+<chapter osisID="1Kgs.12">
+<verse osisID="1Kgs.12.1">וילך <milestone type="line" n="4"/>רחבעם שכם כי שכם בא <milestone type="line" n="5"/>כל ישראל להמליך אתו</verse>
+<verse osisID="1Kgs.12.2"><milestone type="line" n="6"/>ויהי כשמע ירבעם בן נבט <milestone type="line" n="7"/>והוא עודנו במצרים אשר <milestone type="line" n="8"/>ברח מפני המלך שלמה <milestone type="line" n="9"/>וישב ירבעם במצרים</verse>
+<verse osisID="1Kgs.12.3"><milestone type="line" n="10"/><seg type="x-duvidosa">וישלחו</seg> ויקראו לו <seg type="x-ketiv">ויבאו</seg><note type="variant" subType="x-incerta"><catchWord>ויבאו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/>ירבעם וכל קהל ישראל <milestone type="line" n="12"/>וידברו אל רחבעם לאמר</verse>
+<verse osisID="1Kgs.12.4"><milestone type="line" n="13"/>אביך הקשה את עלנו <milestone type="line" n="14"/>ואתה עתה הקל מעבדת <milestone type="line" n="15"/>אביך הקשה ומעלו הכבד <milestone type="line" n="16"/>אשר נתן עלינו ונעבדך</verse>
+<verse osisID="1Kgs.12.5"><milestone type="line" n="17"/>ויאמר אליהם <seg type="x-duvidosa">לכו</seg> עד <milestone type="line" n="18"/>שלשה ימים ושובו אלי <milestone type="line" n="19"/>וילכו העם</verse>
+<verse osisID="1Kgs.12.6">ויועץ המלך <milestone type="line" n="20"/>רחבעם את הזקנים אשר <milestone type="line" n="21"/>היו עמדים את פני שלמה <milestone type="line" n="22"/>אביו בהיתו חי לאמר איך <milestone type="line" n="23"/>אתם נועצים להשיב את <milestone type="line" n="24"/><seg type="x-duvidosa">העם</seg> הזה דבר</verse>
+<verse osisID="1Kgs.12.7"><seg type="x-ketiv"><seg type="x-duvidosa">וידבר</seg></seg><note type="variant" subType="x-incerta"><catchWord>וידבר</catchWord><rdg type="x-qere-sem-nota"/></note> אליו <milestone type="line" n="25"/>לאמר אם היום תהיה עבד <milestone type="line" n="26"/>לעם הזה ועבדתם ועניתם <milestone type="line" n="27"/>ודברת אליהם דברים טובים <milestone type="line" n="28"/>והיו לך עבדים כל הימים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

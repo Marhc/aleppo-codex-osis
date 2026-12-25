@@ -1,0 +1,20 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c1e9a7ef2e,variante?,vogais acentos,26,[שִׁ֨],שִׁ֨,שִׁ֨,שַׁ,,certeza
+225d1fb0a0,variante?,consoantes,26,[]י,,,וֶּ֥הרַגְלַ֖,,certeza
+07629d4004,variante?,consoantes,26,[חַ֨]אֱלֹ,חַ֨,חַ֨,וכָּ,,certeza
+14cf9602da,variante?,vogais,26,חַ֨[אֱ]לֹ,אֱ,אֱ,אַ,,certeza
+98956a60af,variante?,consoantes,26,חַ֨אֱ[]לֹ,,,יָּ,,certeza
+004f8d0e40,variante?,vogais acentos,26,חַ֨אֱ[לֹ],לֹ,לֹ,ל֑,,certeza
+4c33892206,variante?,consoantes,26,[הֵ֣]י,הֵ֣,הֵ֣,וֹתוְעַ֥לבָּמוֹתַ֖,,certeza
+cca7165759,conferir,,26,יַ[עֲ]קֹ֔,עֲ,עֲ,עֲ,,certeza
+1d02f5847c,variante?,consoantes,26,יַעֲ[קֹ֔ב],קֹ֔ב,קֹ֔ב,מִדֵֽנִימְלַמֵּ֥דיָדַ֖ילַמִּלְחָמָ֑ה,,certeza
+b300658384,variante?,vogais,26,[וּ]נְעִ֖יםזְמִר֥וֹת,וּ,וּ,וְ,,certeza
+59a857aa7e,variante?,vogais,26,וּ[נְ]עִ֖יםזְמִר֥וֹת,נְ,נְ,נִ,,certeza
+6e6c737625,leitura,consoantes,26,וּנְ[עִ֖יםזְמִר֥וֹ]ת,עִ֖יםזְמִר֥וֹ,עִ֖יםזְמִד֥וֹ,חַ֥,,certeza
+bb47310056,variante?,consoantes,27,[לִ֥ידִבֶּ֖רצ֣וּריִ]שְׂרָ־,לִ֥ידִבֶּ֖רצ֣וּריִ,לִ֥ידִבֶּ֖רצ֣וּריִ,קֶֽ,,certeza
+3058c6ac8f,variante?,vogais,27,לִ֥ידִבֶּ֖רצ֣וּריִ[שְׂ]רָ־,שְׂ,שְׂ,שֶׁ,,certeza
+e234c4e309,variante?,consoantes,27,לִ֥ידִבֶּ֖רצ֣וּריִשְׂ[רָ־אֵ֑למ]וֹשֵׁ,רָ־אֵ֑למ,רָ־אֵ֑למ,ת־נְח,,certeza
+7db85e6cd1,variante?,vogais,27,אֵ֑למ[וֹ]שֵׁ,וֹ,וֹ,וּ,,certeza
+c2fc2fac32,leitura,vogais acentos,27,אֵ֑למוֹ[שֵׁ],שֵׁ,שֵ,שָׁ֖,,certeza
+a274a971c1,variante?,consoantes,27,[ל֨],ל֨,ל֨,הזְרֹעֹתָֽי,,certeza
+da9d37ba5b,qere esperado,qere,26,י,sem nota,sem nota,רגלי,,revisar

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p155-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.8">
+<verse osisID="1Kgs.8.42"><milestone type="line" n="1"/>והתפלל אל הבית הזה</verse>
+<verse osisID="1Kgs.8.43"><milestone type="line" n="2"/>אתה תשמע השמים <milestone type="line" n="3"/>מכון שבתך ועשית ככל <milestone type="line" n="4"/>אשר יקרא אליך הנכרי <milestone type="line" n="5"/>למען ידעון כל עמי הארץ <milestone type="line" n="6"/>את שמך <seg type="x-duvidosa">ליראה</seg> אתך <milestone type="line" n="7"/>כעמך ישראל ולדעת <seg type="x-duvidosa">כי</seg> <milestone type="line" n="8"/>שמך נקרא על הבית <milestone type="line" n="9"/>הזה אשר בניתי</verse>
+<verse osisID="1Kgs.8.44"><seg type="x-duvidosa">כי</seg> יצא <milestone type="line" n="10"/>עמך למלחמה על איבו <milestone type="line" n="11"/>בדרך אשר תשלחם <milestone type="line" n="12"/><seg type="x-duvidosa">והתפללו</seg> אל יהוה דרך <milestone type="line" n="13"/>העיר אשר בחרת בה <milestone type="line" n="14"/>והבית אשר בנתי לשמך</verse>
+<verse osisID="1Kgs.8.45"><milestone type="line" n="15"/><seg type="x-duvidosa">ושמעת</seg> השמים את <milestone type="line" n="16"/>תפלתם ואת תחנתם ועשית <milestone type="line" n="17"/>משפטם</verse>
+<verse osisID="1Kgs.8.46">כי יחטאו לך כי <milestone type="line" n="18"/>אין אדם אשר <seg type="x-duvidosa">לא</seg> יחטא <milestone type="line" n="19"/>ואנפת בם ונתתם לפני אויב <milestone type="line" n="20"/>ושבום <seg type="x-duvidosa">שביהם</seg> אל ארץ <milestone type="line" n="21"/>האויב רחוקה או קרובה</verse>
+<verse osisID="1Kgs.8.47"><milestone type="line" n="22"/>והשיבו אל לבם בארץ <milestone type="line" n="23"/>אשר נשבו שם ושבו <milestone type="line" n="24"/>והתחננו אליך בארץ <milestone type="line" n="25"/>שביהם לאמר חטאנו <milestone type="line" n="26"/><seg type="x-duvidosa">והעוינו</seg> רשענו</verse>
+<verse osisID="1Kgs.8.48">ושבו אליך <milestone type="line" n="27"/>בכל לבבם ובכל נפשם <milestone type="line" n="28"/>בארץ איביהם אשר שבו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

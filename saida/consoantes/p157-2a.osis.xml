@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p157-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.9">
+<verse osisID="1Kgs.9.7"><milestone type="line" n="1"/>ולשנינה בכל העמים</verse>
+<verse osisID="1Kgs.9.8">והבית <milestone type="line" n="2"/>הזה יהיה עליון כל עבר <milestone type="line" n="3"/>עליו ישם ושרק ואמרו על <milestone type="line" n="4"/>מה עשה יהוה ככה לארץ <milestone type="line" n="5"/>הזאת ולבית הזה</verse>
+<verse osisID="1Kgs.9.9">ואמרו <milestone type="line" n="6"/><seg type="x-duvidosa">על</seg> אשר עזבו את יהוה <milestone type="line" n="7"/>אלהיהם אשר הוציא את <milestone type="line" n="8"/>אבתם מארץ מצרים ויחזקו <milestone type="line" n="9"/>באלהים אחרים <seg type="x-ketiv"><seg type="x-duvidosa">וישתחו</seg></seg><note type="variant" subType="x-incerta"><catchWord>וישתחו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="10"/>להם ויעבדם על כן הביא <milestone type="line" n="11"/>יהוה עליהם את כל הרעה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

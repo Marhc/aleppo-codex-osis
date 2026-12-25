@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p141-2c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.1">
+<verse osisID="1Kgs.1.1"><milestone type="line" n="25"/>וְהַמֶּלֶךְ דָּוִד זָקֵן בָּא בַּיָּמִים <milestone type="line" n="26"/>וַיְכַסֻּהוּ בַּבְּגָדִים וְלֹא יִחַם לוֹ</verse>
+<verse osisID="1Kgs.1.2"><milestone type="line" n="27"/>וַיֹּאמְרוּ לוֹ עֲבָדָיו יְבַקְשׁוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

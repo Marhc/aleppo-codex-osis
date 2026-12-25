@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p156-1b (completo)</title>
+<description>Nível: rascunho. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.8">
+<verse osisID="1Kgs.8.54"><milestone type="line" n="23"/>וַיְהִ֣י׀ כְּכַלּ֣וֹת שְׁלֹמֹ֗ה לְהִתְפַּלֵּל֙ <milestone type="line" n="24"/>אֶל־יְהוָ֔ה אֵ֛ת כָּל־הַתְּפִלָּ֥ה <milestone type="line" n="25"/>וְהַתְּחִנָּ֖ה הַזֹּ֑את קָ֞ם מִלִּפְנֵ֨י <milestone type="line" n="26"/>מִזְבַּ֤ח יְהוָה֙ מִכְּרֹ֣עַ עַל־<milestone type="line" n="27"/>בִּרְכָּ֔יו וְכַפָּ֖יו פְּרֻשׂ֥וֹת הַשָּׁמָֽיִם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p158-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.9">
+<verse osisID="1Kgs.9.22"><milestone type="line" n="1"/><seg type="x-duvidosa">לא</seg> נתן שלמה עבד כי הם אנשי <milestone type="line" n="2"/>המלחמה ועבדיו ושריו <milestone type="line" n="3"/>ושלשיו ושרי רכבו ופרשיו</verse>
+<verse osisID="1Kgs.9.23"><milestone type="line" n="4"/>אלה שרי הנצבים <milestone type="line" n="5"/>אשר על המלאכה לשלמה <milestone type="line" n="6"/>חמשים וחמש מאות הרדים <milestone type="line" n="7"/>בעם העשים במלאכה</verse>
+<verse osisID="1Kgs.9.24">אך <milestone type="line" n="8"/>בת פרעה עלתה מעיר דוד <milestone type="line" n="9"/>אל ביתה אשר בנה לה אז <milestone type="line" n="10"/>בנה את המלוא</verse>
+<verse osisID="1Kgs.9.25">והעלה <milestone type="line" n="11"/>שלמה שלש פעמים בשנה <milestone type="line" n="12"/>עלות ושלמים על <seg type="x-duvidosa">המזבח</seg> <milestone type="line" n="13"/>אשר בנה <seg type="x-duvidosa">ליהוה</seg> והקטיר <milestone type="line" n="14"/>אתו אשר לפני יהוה ושלם <milestone type="line" n="15"/>את הבית</verse>
+<verse osisID="1Kgs.9.26">ואני עשה המלך <milestone type="line" n="16"/>שלמה בעציון גבר אשר <milestone type="line" n="17"/>את אלות על שפת ים סוף <milestone type="line" n="18"/>בארץ אדום</verse>
+<verse osisID="1Kgs.9.27">וישלח חירם <milestone type="line" n="19"/>באני את עבדיו אנשי <seg type="x-duvidosa">אניות</seg> <milestone type="line" n="20"/>ידעי הים עם עבדי שלמה</verse>
+<verse osisID="1Kgs.9.28"><milestone type="line" n="21"/>ויבאו אופירה ויקחו משם <milestone type="line" n="22"/>זהב ארבע מאות ועשרים <milestone type="line" n="23"/>ככר ויבאו אל המלך <milestone type="line" n="24"/>שלמה</verse>
+</chapter>
+<chapter osisID="1Kgs.10">
+<verse osisID="1Kgs.10.1"><milestone type="line" n="25"/>ומלכת שבא שמעת את <milestone type="line" n="26"/>שמע שלמה לשם יהוה <milestone type="line" n="27"/>ותבא לנסתו בחידות</verse>
+<verse osisID="1Kgs.10.2">ותבא <milestone type="line" n="28"/><seg type="x-duvidosa">ירושלמה</seg> בחיל כבד מא <seg type="x-duvidosa">ד</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,18 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1ae615ea14,leitura,acentos,3,[כִּ֥]י־,כִּ֥,כִּ,כִּֽ,,certeza
+861c571f31,variante?,acentos,3,[רַ]חֲמָ֔י,רַ,רַ,רַֽ,,certeza
+8340c72f11,conferir,,3,רַ[חֲ]מָ֔י,חֲ,חֲ,חֲ,,certeza
+ed78e7a7e2,variante?,consoantes,3,רַחֲמָ֔[י],י,י,ו,,certeza
+0f0e28838d,leitura,acentos,9,[יְ֥]רוּשָׁלִַם֘,יְ֥,יְ,יְ,,certeza
+78b24fc4eb,variante?,acentos,9,יְ֥[ר]וּשָׁלִַם֘,ר,ר,רֽ,,certeza
+fdb9617db8,conferir,,9,לְשַׁ[חֲ]תָהּ֒,חֲ,חֲ,חֲ,,certeza
+cc6454c089,leitura,acentos,10,וַיִּנָּ֤[חֶ]ם,חֶ,חֶ֤,חֶ,,certeza
+9998759f68,leitura,acentos,11,[רַ֔]ב,רַ֔,רַ,רַ֔,,certeza
+968d5e5e84,conferir,,13,הָ[אֲ]וְרָ֥נָה,אֲ,אֲ,אֲ,,certeza
+9f6f869681,leitura,vogais acentos,13,הָאֲוְ[רָ֥]נָה,רָ֥,רַ֥,ר,,certeza
+652ec05f56,conferir,,17,הֶ[עֱ]וֵ֔יתִי,עֱ,עֱ,עֱ,,certeza
+16b216919d,leitura,vogais acentos,17,הֶעֱ[וֵ֔]יתִי,וֵ֔,וִ,וֵ֔,,certeza
+af31725755,leitura,consoantes,19,[בִּ֖]י,בִּ֖,כִּ֖,בִּ֖,,certeza
+c1a27a47e0,leitura,vogais,19,[וּ]בְבֵ֥ית,וּ,ו,וּ,,certeza
+516fc4fa0d,qere esperado,qere,3,רַחֲמָ֔י,sem nota,sem nota,רחמיו,,revisar
+5f1cfde682,qere esperado,qere,13,הָאֲוְרָ֥נָה,sem nota,sem nota,הארונה,,revisar

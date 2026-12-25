@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p166-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.14">
+<verse osisID="1Kgs.14.20"><milestone type="line" n="1"/>והימים אשר מלך ירבעם <milestone type="line" n="2"/>עשרים ושתים שנה וישכב <milestone type="line" n="3"/>עם אבתיו וימלך נדב בנו <milestone type="line" n="4"/>תחתיו</verse>
+<verse osisID="1Kgs.14.21"><milestone type="line" n="5"/>ורחבעם בן שלמה מלך <milestone type="line" n="6"/><seg type="x-duvidosa">ביהודה</seg> בן ארבעים ואחת <milestone type="line" n="7"/>שנה רחבעם במלכו <seg type="x-duvidosa">ושבע</seg> <milestone type="line" n="8"/>עשרה שנה מלך בירושלם <milestone type="line" n="9"/>העיר אשר בחר יהוה לשום <milestone type="line" n="10"/>את שמו שם מכל שבטי <milestone type="line" n="11"/>ישראל ושם אמו נעמה <milestone type="line" n="12"/>העמנית</verse>
+<verse osisID="1Kgs.14.22">ויעש יהודה הרע <milestone type="line" n="13"/>בעיני יהוה ויקנאו אתו <milestone type="line" n="14"/>מכל אשר עשו אבתם <milestone type="line" n="15"/>בחטאתם אשר חטאו</verse>
+<verse osisID="1Kgs.14.23">ויבנו <milestone type="line" n="16"/>גם המה להם במות ומצבות <milestone type="line" n="17"/>ואשרים על כל גבעה גבהה <milestone type="line" n="18"/>ותחת כל עץ רענן</verse>
+<verse osisID="1Kgs.14.24">וגם <milestone type="line" n="19"/>קדש היה בארץ עשו ככל <milestone type="line" n="20"/>התועבת הגוים אשר <milestone type="line" n="21"/>הוריש יהוה מפני בני <milestone type="line" n="22"/>ישראל</verse>
+<verse osisID="1Kgs.14.25"><milestone type="line" n="23"/>ויהי בשנה החמישית <milestone type="line" n="24"/>למלך רחבעם עלה <milestone type="line" n="25"/><seg type="x-ketiv">שושק</seg><note type="variant" subType="x-incerta"><catchWord>שושק</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">מלך</seg> מצרים על <milestone type="line" n="26"/>ירושלם</verse>
+<verse osisID="1Kgs.14.26">ויקח את אצרות <milestone type="line" n="27"/>בית יהוה ואת אוצרות בית <milestone type="line" n="28"/>המלך ואת הכל לקח ויקח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

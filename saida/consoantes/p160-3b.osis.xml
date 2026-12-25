@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p160-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.26"><milestone type="line" n="12"/>וירבעם בן נבט אפרתי מן <milestone type="line" n="13"/><seg type="x-duvidosa">הצרדה</seg> ושם אמו צרועה אשה <milestone type="line" n="14"/>אלמנה עבד <seg type="x-duvidosa">לשלמה</seg> וירם <milestone type="line" n="15"/>יד במלך</verse>
+<verse osisID="1Kgs.11.27">וזה הדבר אשר <milestone type="line" n="16"/>הרים יד במלך שלמה בנה <milestone type="line" n="17"/>את המלוא סגר את פרץ <milestone type="line" n="18"/>עיר דוד אביו</verse>
+<verse osisID="1Kgs.11.28">והאיש <milestone type="line" n="19"/>ירבעם גבור חיל וירא <milestone type="line" n="20"/>שלמה את הנער <seg type="x-duvidosa">כי</seg> <milestone type="line" n="21"/>עשה מלאכה הוא ויפקד <milestone type="line" n="22"/>אתו לכל סבל בית יוסף</verse>
+<verse osisID="1Kgs.11.29"><milestone type="line" n="23"/>ויהי בעת ההיא <milestone type="line" n="24"/><seg type="x-duvidosa">וירבעם</seg> יצא מירושלם <milestone type="line" n="25"/>וימצא אתו אחיה השילני <milestone type="line" n="26"/>הנביא בדרך והוא מתכסה <milestone type="line" n="27"/><seg type="x-duvidosa">בשלמה</seg> חדשה ושניהם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

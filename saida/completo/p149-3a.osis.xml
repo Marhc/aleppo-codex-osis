@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p149-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.6">
+<verse osisID="1Kgs.6.1"><milestone type="line" n="1"/>וַיְהִ֣י בִשְׁמוֹנִ֣ים שָׁנָ֣ה וְאַרְבַּ֣ע <milestone type="line" n="2"/>מֵא֣וֹת שָׁנָ֡ה לְצֵ֣את בְּנֵֽי־<milestone type="line" n="3"/>יִשְׂרָאֵ֣ל מֵאֶֽרֶץ־מִצְרַיִם֩ <milestone type="line" n="4"/>בַּשָּׁנָ֨ה הָרְבִיעִ֜ית בְּחֹ֣דֶשׁ <milestone type="line" n="5"/>זִ֗ו ה֚וּא הַחֹ֣דֶשׁ הַשֵּׁנִ֔י <milestone type="line" n="6"/>לִמְלֹ֥ךְ שְׁלֹמֹ֖ה עַל־יִשְׂרָאֵ֑ל <milestone type="line" n="7"/>וַיִּ֥בֶן הַבַּ֖יִת לַיהוָֽה</verse>
+<verse osisID="1Kgs.6.2">וְהַבַּ֗יִת <milestone type="line" n="8"/>אֲשֶׁ֨ר בָּנָ֜ה הַמֶּ֤לֶךְ שְׁלֹמֹה֙ <milestone type="line" n="9"/><seg type="x-duvidosa">לַיהוָ֔ה</seg> <seg type="x-duvidosa">שִׁשִּׁים־</seg>אַמָּ֥ה אָרְכּ֖וֹ <milestone type="line" n="10"/>וְעֶשְׂרִ֣ים רָחְבּ֑וֹ וּשְׁלֹשִׁ֥ים <milestone type="line" n="11"/>אַמָּ֖ה קוֹמָתֽוֹ</verse>
+<verse osisID="1Kgs.6.3">וְהָאוּלָ֗ם עַל־<milestone type="line" n="12"/>פְּנֵי֙ הֵיכַ֣ל הַבַּ֔יִת <seg type="x-duvidosa">עֶשְׂרִ֣ים</seg> <milestone type="line" n="13"/>אַמָּה֙ אָרְכּ֔וֹ עַל־פְּנֵ֖י רֹ֣חַב <milestone type="line" n="14"/>הַבָּ֑יִת עֶ֧שֶׂר בָּאַמָּ֛ה רָחְבּ֖וֹ <milestone type="line" n="15"/>עַל־פְּנֵ֥י הַבָּֽיִת</verse>
+<verse osisID="1Kgs.6.4">וַיַּ֣עַשׂ לַבָּ֔יִת <milestone type="line" n="16"/>חַלּוֹנֵ֖י שְׁקֻפִ֥ים <seg type="x-duvidosa">אֲטמִֽים</seg></verse>
+<verse osisID="1Kgs.6.5"><milestone type="line" n="17"/>וַיִּבֶן֩ עַל־קִ֨יר הַבַּ֤יִת <seg type="x-ketiv"><seg type="x-duvidosa">יָצִ֨ועַ֙</seg></seg><note type="variant" subType="x-incerta"><catchWord>יצוע</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/>סָבִ֔יב אֶת־קִיר֤וֹת הַבַּ֨יִת֙ <milestone type="line" n="19"/>סָבִ֔יב <seg type="x-duvidosa">לַהֵיכָ֖ל</seg> וְלַדְּבִ֑יר <milestone type="line" n="20"/>וַיַּ֥עַשׂ צְלָע֖וֹת סָבִֽיב</verse>
+<verse osisID="1Kgs.6.6"><milestone type="line" n="21"/><seg type="x-ketiv">הַיָּצִ֨ועַ</seg><note type="variant" subType="x-incerta"><catchWord>היצוע</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">הַתַּחְתֹּנָ֜ה</seg> חָמֵ֧שׁ <milestone type="line" n="22"/>בָּאַמָּ֣ה רָחְבָּ֗הּ וְהַתִּֽיכֹנָה֙ <milestone type="line" n="23"/>שֵׁ֤שׁ <seg type="x-duvidosa">בָּאַמָּה֙</seg> רָחְבָּ֔הּ <milestone type="line" n="24"/>וְהַ֨שְּׁלִישִׁ֔ית שֶׁ֥בַע בָּאַמָּ֖ה <milestone type="line" n="25"/>רָחְבָּ֑הּ כִּ֡י מִגְרָעוֹת֩ נָתַ֨ן <milestone type="line" n="26"/>לַבַּ֤יִת סָבִיב֙ ח֔וּצָה לְבִלְתִּ֖י <milestone type="line" n="27"/>אֲחֹ֥ז <seg type="x-duvidosa">בְּקִירוֹת־</seg>הַבָּֽיִת</verse>
+<verse osisID="1Kgs.6.7">וְהַבַּ֨יִת֙ <milestone type="line" n="28"/>בְּהִבָּ֣נֹת֔וֹ אֶבֶן־שְׁלֵמָ֥ה מַסָּ֖ע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

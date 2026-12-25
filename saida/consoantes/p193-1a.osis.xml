@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p193-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.10">
+<verse osisID="2Kgs.10.5"><milestone type="line" n="1"/>איש הטוב בעיניך עשה</verse>
+<verse osisID="2Kgs.10.6"><milestone type="line" n="2"/>ויכתב אליהם ספר שנית <milestone type="line" n="3"/>לאמר אם לי אתם ולקלי <milestone type="line" n="4"/>אתם שמעים קחו את <milestone type="line" n="5"/>ראשי אנשי בני אדניכם <milestone type="line" n="6"/>ובאו אלי כעת מחר <milestone type="line" n="7"/>יזרעאלה ובני המלך <milestone type="line" n="8"/>שבעים איש את גדלי <milestone type="line" n="9"/>העיר מגדלים אותם</verse>
+<verse osisID="2Kgs.10.7">ויהי <milestone type="line" n="10"/>כבא הספר אליהם ויקחו <milestone type="line" n="11"/>את בני המלך וישחטו <milestone type="line" n="12"/>שבעים איש וישימו את <milestone type="line" n="13"/>ראשיהם בדודים וישלחו <milestone type="line" n="14"/>אליו יזרעאלה</verse>
+<verse osisID="2Kgs.10.8">ויבא <milestone type="line" n="15"/>המלאך ויגד לו לאמר <milestone type="line" n="16"/>הביאו ראשי בני המלך <milestone type="line" n="17"/>ויאמר שימו אתם שני <milestone type="line" n="18"/>צברים פתח השער עד <milestone type="line" n="19"/>הבקר</verse>
+<verse osisID="2Kgs.10.9">ויהי בבקר ויצא <milestone type="line" n="20"/>ויעמד ויאמר אל כל העם <milestone type="line" n="21"/>צדקים אתם הנה אני <milestone type="line" n="22"/>קשרתי על אדני ואהרגהו <milestone type="line" n="23"/>ומי הכה את כל אלה</verse>
+<verse osisID="2Kgs.10.10">דעו <milestone type="line" n="24"/>אפוא כי לא יפל מדבר <milestone type="line" n="25"/>יהוה ארצה אשר דבר <milestone type="line" n="26"/>יהוה על בית אחאב <seg type="x-duvidosa">ויהוה</seg> <milestone type="line" n="27"/>עשה את אשר דבר ביד <milestone type="line" n="28"/>עבדו <seg type="x-duvidosa">אליהו</seg></verse>
+<verse osisID="2Kgs.10.11">ויך יהוא את</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

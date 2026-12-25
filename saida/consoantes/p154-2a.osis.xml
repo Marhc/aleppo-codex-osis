@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p154-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.8">
+<verse osisID="1Kgs.8.16"><milestone type="line" n="1"/>ישראל לבנות בית להיות <milestone type="line" n="2"/>שמי שם ואבחר בדוד <seg type="x-duvidosa">להיות</seg> <milestone type="line" n="3"/>על עמי ישראל</verse>
+<verse osisID="1Kgs.8.17">ויהי עם <milestone type="line" n="4"/><seg type="x-duvidosa">לבב</seg> <seg type="x-duvidosa">דוד</seg> אבי לבנות בית <milestone type="line" n="5"/>לשם יהוה אלהי ישראל</verse>
+<verse osisID="1Kgs.8.18"><milestone type="line" n="6"/>ויאמר יהוה אל דוד אבי <milestone type="line" n="7"/>יען אשר היה עם לבבך <milestone type="line" n="8"/>לבנות בית לשמי <seg type="x-duvidosa">הטיבת</seg> <milestone type="line" n="9"/>כי היה עם לבבך</verse>
+<verse osisID="1Kgs.8.19">רק <milestone type="line" n="10"/>אתה לא תבנה הבית כי <milestone type="line" n="11"/>אם בנך היצא מחלציך <milestone type="line" n="12"/>הוא יבנה הבית לשמי</verse>
+<verse osisID="1Kgs.8.20">ויקם <milestone type="line" n="13"/>יהוה את דברו אשר דבר <milestone type="line" n="14"/><seg type="x-duvidosa">ואקם</seg> תחת דוד אבי ואשב <milestone type="line" n="15"/>על כסא ישראל כאשר <milestone type="line" n="16"/>דבר יהוה ואבנה הבית <milestone type="line" n="17"/>לשם יהוה אלהי ישראל</verse>
+<verse osisID="1Kgs.8.21"><milestone type="line" n="18"/>ואשם שם מקום לארון <milestone type="line" n="19"/>אשר שם ברית יהוה אשר <milestone type="line" n="20"/>כרת עם אבתינו בהוציאו <milestone type="line" n="21"/>אתם מארץ מצרים</verse>
+<verse osisID="1Kgs.8.22"><milestone type="line" n="22"/>ויעמד שלמה לפני <milestone type="line" n="23"/>מזבח יהוה נגד כל קהל <milestone type="line" n="24"/>ישראל ויפרש כפיו <milestone type="line" n="25"/>השמים</verse>
+<verse osisID="1Kgs.8.23">ויאמר יהוה <milestone type="line" n="26"/>אלהי ישראל אין כמוך <milestone type="line" n="27"/>אלהים בשמים ממעל <milestone type="line" n="28"/>ועל הארץ מתחת שמר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

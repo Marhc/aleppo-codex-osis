@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p163-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.13">
+<verse osisID="1Kgs.13.1"><milestone type="line" n="4"/>והנה איש אלהים בא מיהודה <milestone type="line" n="5"/>בדבר יהוה אל בית אל <milestone type="line" n="6"/>וירבעם עמד על המזבח <milestone type="line" n="7"/>להקטיר</verse>
+<verse osisID="1Kgs.13.2">ויקרא על <seg type="x-duvidosa">המזבח</seg> <milestone type="line" n="8"/>בדבר יהוה ויאמר מזבח <milestone type="line" n="9"/>מזבח כה אמר יהוה <seg type="x-duvidosa">הנה</seg> <milestone type="line" n="10"/>בן נולד לבית דוד יאשיהו <milestone type="line" n="11"/>שמו וזבח עליך את כהני <milestone type="line" n="12"/>הבמות המקטרים עליך <milestone type="line" n="13"/>ועצמות אדם ישרפו עליך</verse>
+<verse osisID="1Kgs.13.3"><milestone type="line" n="14"/>ונתן ביום ההוא מופת <milestone type="line" n="15"/>לאמר זה המופת אשר <milestone type="line" n="16"/>דבר יהוה הנה <seg type="x-duvidosa">המזבח</seg> <milestone type="line" n="17"/>נקרע ונשפך הדשן אשר <milestone type="line" n="18"/>עליו</verse>
+<verse osisID="1Kgs.13.4">ויהי כשמע המלך <milestone type="line" n="19"/>את דבר איש האלהים <milestone type="line" n="20"/>אשר קרא על <seg type="x-duvidosa">המזבח</seg> בבית <milestone type="line" n="21"/>אל וישלח ירבעם את ידו <milestone type="line" n="22"/>מעל המזבח לאמר תפשהו <milestone type="line" n="23"/>ותיבש ידו אשר שלח עליו<milestone type="line" n="24"/>ו לא יכל להשיבה אליו</verse>
+<verse osisID="1Kgs.13.5"><milestone type="line" n="25"/>והמזבח נקרע וישפך הדשן <milestone type="line" n="26"/>מן המזבח כמופת אשר <milestone type="line" n="27"/>נתן איש האלהים בדבר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

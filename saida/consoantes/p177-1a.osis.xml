@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p177-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.21">
+<verse osisID="1Kgs.21.18"><milestone type="line" n="1"/><seg type="x-duvidosa">ירד</seg> שם לרשתו</verse>
+<verse osisID="1Kgs.21.19">ודברת אליו <milestone type="line" n="2"/>לאמר כה אמר יהוה <milestone type="line" n="3"/>הרצחת וגם ירשת ודברת <milestone type="line" n="4"/>אליו לאמר כה אמר יהוה <milestone type="line" n="5"/>במקום אשר <seg type="x-duvidosa">לקקו</seg> <milestone type="line" n="6"/>הכלבים את דם נבות ילקו <milestone type="line" n="7"/>הכלבים את דמך גם אתה</verse>
+<verse osisID="1Kgs.21.20"><milestone type="line" n="8"/>ויאמר אחאב אל אליהו <milestone type="line" n="9"/><seg type="x-duvidosa">המצאתני</seg> <seg type="x-duvidosa">איבי</seg> ויאמר <milestone type="line" n="10"/>מצאתי יען התמכרך <milestone type="line" n="11"/>לעשות הרע בעיני יהוה</verse>
+<verse osisID="1Kgs.21.21"><milestone type="line" n="12"/>הנני <seg type="x-ketiv">מבי</seg><note type="variant" subType="x-incerta"><catchWord>מבי</catchWord><rdg type="x-qere-sem-nota"/></note> אליך רעה ובערתי <milestone type="line" n="13"/>אחריך והכרתי לאחאב <milestone type="line" n="14"/><seg type="x-duvidosa">משתין</seg> בקיר ועצור ועזוב <milestone type="line" n="15"/>בישראל</verse>
+<verse osisID="1Kgs.21.22">ונתתי את ביתך <milestone type="line" n="16"/>כבית ירבעם בן נבט וכבית <milestone type="line" n="17"/>בעשא בן אחיה אל הכעס <milestone type="line" n="18"/>אשר הכעסת ותחטא <milestone type="line" n="19"/>את ישראל</verse>
+<verse osisID="1Kgs.21.23">וגם לאיזבל <milestone type="line" n="20"/>דבר יהוה לאמר הכלבים <milestone type="line" n="21"/>יאכלו את איזבל בחל <milestone type="line" n="22"/>יזרעאל</verse>
+<verse osisID="1Kgs.21.24">המת לאחאב <milestone type="line" n="23"/>בעיר יאכלו הכלבים <milestone type="line" n="24"/>והמת בשדה יאכלו עוף <milestone type="line" n="25"/><seg type="x-duvidosa">השמים</seg></verse>
+<verse osisID="1Kgs.21.25">רק <seg type="x-duvidosa">לא</seg> היה <milestone type="line" n="26"/>כאחאב אשר התמכר <milestone type="line" n="27"/>לעשות הרע בעיני יהוה <milestone type="line" n="28"/>אשר הסתה אתו איזבל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

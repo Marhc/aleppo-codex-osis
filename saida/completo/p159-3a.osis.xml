@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p159-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.1"><milestone type="line" n="1"/>וְהַמֶּ֣לֶךְ שְׁלֹמֹ֗ה אָהַ֞ב נָשִׁ֧ים <milestone type="line" n="2"/>נָכְרִיּ֛וֹת רַבּ֖וֹת וְאֶת־בַּת־פַּרְעֹ֑ה <milestone type="line" n="3"/>מוֹאֲבִיּ֤וֹת עַמֳּנִיּוֹת֙ אֲדֹ֣מִיֹּ֔ת <milestone type="line" n="4"/>צֵדְנִיֹּ֖ת חִתִּיֹּֽת</verse>
+<verse osisID="1Kgs.11.2">מִן־הַגּוֹיִ֗ם אֲשֶׁ֣ר <milestone type="line" n="5"/>אָֽמַר־יְהוָה֩ אֶל־בְּנֵ֨י יִשְׂרָאֵ֜ל <milestone type="line" n="6"/><seg type="x-duvidosa">לֹא־</seg>תָבֹ֣אוּ בָהֶ֗ם וְהֵם֙ לֹא־<milestone type="line" n="7"/>יָבֹ֣אוּ בָכֶ֔ם אָכֵן֙ יַטּ֣וּ אֶת־<milestone type="line" n="8"/>לְבַבְכֶ֔ם אַחֲרֵ֖י אֱלֹהֵיהֶ֑ם בָּהֶ֛ם <milestone type="line" n="9"/>דָּבַ֥ק שְׁלֹמֹ֖ה לְאַהֲבָֽה</verse>
+<verse osisID="1Kgs.11.3">וַיְהִי־<milestone type="line" n="10"/>ל֣וֹ נָשִׁ֗ים שָׂרוֹת֙ שְׁבַ֣ע מֵא֔וֹת <milestone type="line" n="11"/><seg type="x-duvidosa">וּפִלַגְשִׁ֖ים</seg> שְׁלֹ֣שׁ מֵא֑וֹת <milestone type="line" n="12"/>וַיַּטּ֥וּ נָשָׁ֖יו אֶת־לִבּֽוֹ</verse>
+<verse osisID="1Kgs.11.4">וַיְהִ֗י <milestone type="line" n="13"/>לְעֵת֙ זִקְנַ֣ת שְׁלֹמֹ֔ה נָשָׁיו֙ <milestone type="line" n="14"/>הִטּ֣וּ אֶת־לְבָב֔וֹ אַחֲרֵ֖י אֱלֹהִ֣ים <milestone type="line" n="15"/>אֲחֵרִ֑ים וְלֹא־הָיָ֨ה לְבָב֤וֹ <milestone type="line" n="16"/>שָׁלֵם֙ עִם־יְהוָ֣ה אֱלֹהָ֔יו כִּלְבַ֖ב <milestone type="line" n="17"/>דָּוִ֥יד אָבִֽיו</verse>
+<verse osisID="1Kgs.11.5">וַיֵּ֣לֶךְ שְׁלֹמֹ֔ה <milestone type="line" n="18"/>אַחֲרֵ֣י עַשְׁתֹּ֔רֶת אֱלֹהֵ֖י צִדֹנִ֑ים <milestone type="line" n="19"/>וְאַחֲרֵ֣י מִלְכֹּ֔ם שִׁקֻּ֖ץ עַמֹּנִֽים</verse>
+<verse osisID="1Kgs.11.6"><milestone type="line" n="20"/>וַיַּ֧עַשׂ שְׁלֹמֹ֛ה הָרַ֖ע בְּעֵינֵ֣י <milestone type="line" n="21"/>יְהוָ֑ה וְלֹ֥א מִלֵּ֛א אַחֲרֵ֥י יְהוָ֖ה <milestone type="line" n="22"/>כְּדָוִ֥ד אָבִֽיו</verse>
+<verse osisID="1Kgs.11.7"><milestone type="line" n="23"/>אָז֩ יִבְנֶ֨ה שְׁלֹמֹ֜ה בָּמָ֗ה <milestone type="line" n="24"/>לִכְמוֹשׁ֙ שִׁקֻּ֣ץ מוֹאָ֔ב בָּהָ֕ר <milestone type="line" n="25"/>אֲשֶׁ֖ר עַל־פְּנֵ֣י יְרוּשָׁלִָ֑ם <milestone type="line" n="26"/>וּלְמֹ֕לֶךְ שִׁקֻּ֖ץ בְּנֵ֥י עַמּֽוֹן</verse>
+<verse osisID="1Kgs.11.8">וְכֵ֣ן <milestone type="line" n="27"/>עָשָׂ֔ה <seg type="x-duvidosa">לְכָל־</seg>נָשָׁ֖יו הַנָּכְרִיּ֑וֹת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

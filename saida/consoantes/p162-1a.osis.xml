@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p162-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.12">
+<verse osisID="1Kgs.12.8"><milestone type="line" n="1"/><seg type="x-duvidosa">ויעזב</seg> את עצת הזקנים אשר <milestone type="line" n="2"/>יעצהו <seg type="x-duvidosa">ויועץ</seg> את הילדים <milestone type="line" n="3"/>אשר גדלו אתו אשר העמדים <milestone type="line" n="4"/>לפניו</verse>
+<verse osisID="1Kgs.12.9">ויאמר אליהם מה <milestone type="line" n="5"/>אתם נועצים ונשיב דבר את <milestone type="line" n="6"/>העם הזה אשר דברו אלי <milestone type="line" n="7"/>לאמר הקל מן העל אשר <milestone type="line" n="8"/>נתן אביך עלינו</verse>
+<verse osisID="1Kgs.12.10">וידברו אליו <milestone type="line" n="9"/>הילדים אשר גדלו אתו <milestone type="line" n="10"/>לאמר <seg type="x-duvidosa">כה</seg> תאמר לעם הזה <milestone type="line" n="11"/>אשר <seg type="x-duvidosa">דברו</seg> אליך לאמר <milestone type="line" n="12"/>אביך הכביד את עלנו ואתה <milestone type="line" n="13"/>הקל מעלינו כה <seg type="x-duvidosa">תדבר</seg> <milestone type="line" n="14"/>אליהם קטני עבה ממתני <milestone type="line" n="15"/>אבי</verse>
+<verse osisID="1Kgs.12.11">ועתה אבי העמיס <milestone type="line" n="16"/>עליכם על כבד ואני אוסיף <milestone type="line" n="17"/>על עלכם אבי יסר אתכם <milestone type="line" n="18"/>בשוטים ואני <seg type="x-duvidosa">איסר</seg> אתכם <milestone type="line" n="19"/>בעקרבים</verse>
+<verse osisID="1Kgs.12.12"><seg type="x-ketiv">ויבו</seg><note type="variant" subType="x-incerta"><catchWord>ויבו</catchWord><rdg type="x-qere-sem-nota"/></note> ירבעם וכל <milestone type="line" n="20"/>העם אל רחבעם ביום <milestone type="line" n="21"/>השלישי כאשר דבר המלך <milestone type="line" n="22"/>לאמר שובו אלי ביום <milestone type="line" n="23"/>השלישי</verse>
+<verse osisID="1Kgs.12.13">ויען המלך את <milestone type="line" n="24"/>העם קשה ויעזב את עצת <milestone type="line" n="25"/>הזקנים אשר יעצהו</verse>
+<verse osisID="1Kgs.12.14">וידבר <milestone type="line" n="26"/><seg type="x-duvidosa">אליהם</seg> כעצת הילדים <milestone type="line" n="27"/>לאמר אבי הכביד את עלכם <milestone type="line" n="28"/>ואני אסיף <seg type="x-duvidosa">על</seg> עלכם אבי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

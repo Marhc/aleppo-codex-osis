@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p169-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.16">
+<verse osisID="1Kgs.16.21"><milestone type="line" n="3"/>אָ֧ז יֵחָלֵ֛ק הָעָ֥ם יִשְׂרָאֵ֖ל לַחֵ֑צִי <milestone type="line" n="4"/>חֲצִ֨י הָעָ֜ם הָ֠יָה אַחֲרֵ֨י תִבְנִ֤י <milestone type="line" n="5"/>בֶן־גִּינַת֙ לְהַמְלִיכ֔וֹ וְהַחֲצִ֖י <milestone type="line" n="6"/>אַחֲרֵ֥י עָמְרִֽי</verse>
+<verse osisID="1Kgs.16.22">וַיֶּחֱזַ֤ק הָעָם֙ <milestone type="line" n="7"/>אֲשֶׁ֣ר אַחֲרֵ֣י עָמְרִ֔י אֶת־הָעָ֕ם <milestone type="line" n="8"/>אֲשֶׁ֥ר אַחֲרֵ֖י תִּבְנִ֣י בֶן־גִּינַ֑ת <milestone type="line" n="9"/>וַיָּ֣מָת תִּבְנִ֔י וַיִּמְלֹ֖ךְ עָמְרִֽי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

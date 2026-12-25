@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p149-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.5">
+<verse osisID="1Kgs.5.19"><milestone type="line" n="1"/>יבנה הבית לשמי</verse>
+<verse osisID="1Kgs.5.20">ועתה <milestone type="line" n="2"/>צוה ויכרתו לי ארזים מן <milestone type="line" n="3"/>הלבנון <seg type="x-duvidosa">ועבדי</seg> יהיו עם <milestone type="line" n="4"/>עבדיך ושכר עבדיך אתן <milestone type="line" n="5"/>לך ככל אשר תאמר כי <milestone type="line" n="6"/>אתה ידעת כי אין בנו <milestone type="line" n="7"/>איש ידע לכרת עצים <milestone type="line" n="8"/>כצדנים</verse>
+<verse osisID="1Kgs.5.21">ויהי כשמע חירם <milestone type="line" n="9"/>את דברי שלמה וישמח <milestone type="line" n="10"/>מאד ויאמר ברוך יהוה <milestone type="line" n="11"/>היום אשר נתן לדוד בן <milestone type="line" n="12"/>חכם על העם הרב הזה</verse>
+<verse osisID="1Kgs.5.22"><milestone type="line" n="13"/>וישלח חירם אל שלמה <milestone type="line" n="14"/>לאמר שמעתי את אשר <milestone type="line" n="15"/>שלחת אלי אני אעשה <milestone type="line" n="16"/>את כל חפצך בעצי <milestone type="line" n="17"/>ארזים ובעצי ברושים</verse>
+<verse osisID="1Kgs.5.23"><milestone type="line" n="18"/>עבדי ירדו מן הלבנון <milestone type="line" n="19"/>ימה ואני אשימם דברות <milestone type="line" n="20"/>בים עד המקום אשר <milestone type="line" n="21"/>תשלח אלי ונפצתים שם <milestone type="line" n="22"/>ואתה תשא ואתה תעשה <milestone type="line" n="23"/>את חפצי לתת לחם ביתי</verse>
+<verse osisID="1Kgs.5.24"><milestone type="line" n="24"/>ויהי חירום נתן לשלמה <milestone type="line" n="25"/>עצי ארזים ועצי ברושים <milestone type="line" n="26"/>כל חפצו</verse>
+<verse osisID="1Kgs.5.25">ושלמה נתן <milestone type="line" n="27"/>לחירם עשרים אלף כר <milestone type="line" n="28"/>חטים מכלת לביתו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

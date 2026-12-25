@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0fedc94c7b,leitura,acentos,2,[צָ֥]רְפַ֗תָה,צָ֥,צָ,צָ,,certeza
+73028f11d5,leitura,acentos,3,וְהִ[נֵּ]ה־,נֵּ,נֵּ֥,נֵּֽ,,certeza
+c59b6e2427,leitura,consoantes,6,[בַּ]כְּלִ֖י,בַּ,כַּ,בַּ,,certeza
+034e781a97,conferir,,10,[אֱ]לֹהֶ֨יךָ֨,אֱ,אֱ,אֱ,,certeza
+1c247aac49,variante?,vogais,10,[לִּ֣]י,לִּ֣,לִּ֣,לִ֣,,certeza
+bb7a9e0f45,leitura,consoantes,10,מָע֔וֹ[ג],ג,ן,ג,,certeza
+95d87b1f25,leitura,consoantes,11,[כַּ]כַּ֔ד,כַּ,בַּ,בַּ,,certeza
+5cecb950cd,conferir,,14,וַ[עֲ]שִׂיתִ֨יהוּ֨,עֲ,עֲ,עֲ,,certeza
+7e30662e48,conferir,,15,וַ[אֲ]כַלְנֻ֖הוּ,אֲ,אֲ,אֲ,,certeza
+b063c53b1a,conferir,,17,[עֲ]שִׂ֣י,עֲ,עֲ,עֲ,,certeza
+7b35932df3,conferir,,17,[עֲ]שִׂי־,עֲ,עֲ,עֲ,,certeza
+fb54046580,leitura,acentos,18,[לִ֖]י,לִ֖,לִ֥,לִ֣,,certeza
+8821b9f77b,leitura,vogais,18,עֻ[גָ֨]ה,גָ֨,גָּ֨,גָ֨,,certeza
+a086872aac,leitura,acentos,19,בָ[רִ֥]אשֹׁנָה֨,רִ֥,רִ,רִ,,certeza
+b789762bcb,leitura,consoantes,19,וְהוֹ[פֵ֣]את,פֵ֣,צֵ֣,צֵ֣,,certeza
+348375935a,leitura,vogais,19,וְהוֹפֵ֣א[ת],ת,תְ,תְ,,certeza
+f949119ded,conferir,,20,תַּ[עֲ]שִׂ֖י,עֲ,עֲ,עֲ,,certeza
+8763b32225,conferir,,20,בָּאַ[חֲ]רֹנָ֥ה,חֲ,חֲ,חֲ,,certeza
+3a6c4a41e9,leitura,vogais,21,[יְ]הוָ֜ה,יְ,יִ,יְ,,certeza
+eb359ed51e,conferir,,21,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+b0561169ed,conferir,,24,תֶ[חְ]סָ֑ר,חְ,חְ,חְ,,certeza
+426cd70038,conferir,,25,הָ[אֲ]דָמָ֥ה,אֲ,אֲ,אֲ,,certeza
+6886fee878,leitura,acentos,25,וַ[תֵּ֛]לֶךְ,תֵּ֛,תֵּ֥,תֵּ֥,,certeza
+454104babf,variante?,acentos,26,[וַ֥]תַּעֲשֶׂ֖ה,וַ֥,וַ֥,וַ,,certeza
+574897ea41,conferir,,26,וַ֥תַּ[עֲ]שֶׂ֖ה,עֲ,עֲ,עֲ,,certeza
+0c5ed16de4,variante?,consoantes,26,אֵלִיָּ֑הוּ[ת],ת,ת,,,certeza
+4090dd77eb,leitura,vogais acentos,27,[הִ֥]יא־,הִ֥,ה֥,ה֛,,certeza
+9e9a1076e5,leitura,consoantes,27,הִ֥[י]א־,י,ו,וּ,,certeza
+7400846abb,variante?,vogais,27,[וָ]ה֛א,וָ,וָ,ו,,certeza
+3776c9a8c7,variante?,acentos,27,וָ[ה֛]א,ה֛,ה֛,ה,,certeza
+a079c36287,variante?,consoantes,27,וָה֛[]א,,,י,,certeza
+40c1de7a4f,qere esperado,qere,24,תֵּתן־,sem nota,sem nota,תת,,revisar
+a05db85128,qere esperado,qere,27,הִ֥יא־וָה֛א,sem nota,sem nota,היא והוא,,revisar

@@ -1,0 +1,18 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+560bd6b049,variante?,vogais acentos,1,[נְ]מִיתֵ֥ם,נְ,נְ,נִ֑,,certeza
+3f77df45c7,variante?,consoantes,1,נְ[מִ]יתֵ֥ם,מִ,מִ,,,certeza
+1d66f847b9,variante?,consoantes,1,נְמִי[תֵ֥]ם,תֵ֥,תֵ֥,,,certeza
+1c98572fd0,variante?,consoantes,1,[]יִ־שְׁ,,,נְאֻ֧םדָּוִ֣דבֶּן־,,certeza
+ba44d30d56,variante?,acentos,1,[יִ־]שְׁ,יִ־,יִ־,יִ,,certeza
+12e2157085,variante?,vogais acentos,1,יִ־[שְׁ],שְׁ,שְׁ,שַׁ֗,,certeza
+1e0bc137fd,variante?,consoantes,1,[]ע֖,,,יוּנְאֻ֤םהַגֶּ֨בֶר֙הֻ֣קַם,,certeza
+cc7e8203d5,variante?,vogais acentos,1,[ע֖],ע֖,ע֖,עָ֔,,certeza
+1df0689a8d,variante?,consoantes,1,[]וּ,,,למְשִׁ֨יחַ֙אֱלֹהֵ֣ייַֽעֲקֹ֔ב,,certeza
+1ab08f18db,variante?,consoantes,1,[]וְ,,,נְעִ֖יםזְמִר֥,,certeza
+a219f193ef,variante?,vogais,1,[וְ],וְ,וְ,וֹ,,certeza
+698b71873e,leitura,consoantes,1,[זִ]רֹ֣אשׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּלִ֥יבְּנֵ֥י,זִ,זֵא,תיִשְׂ,,certeza
+0a6de6b916,variante?,vogais acentos,2,זִ[רֹ֣]אשׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּלִ֥יבְּנֵ֥י,רֹ֣,רֹ֣,רָ,,certeza
+0d49a94a1d,variante?,vogais acentos,2,זִרֹ֣[א]שׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּלִ֥יבְּנֵ֥י,א,א,אֵֽ,,certeza
+8fcde207e1,leitura,consoantes,2,זִרֹ֣א[שׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּ]לִ֥יבְּנֵ֥י,שׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּ,שׁגּוֹיִ֔םוְוִיִשָּׁ֥מְעוּ,,,certeza
+bfc1454b04,variante?,vogais acentos,3,זִרֹ֣אשׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּ[לִ֥]יבְּנֵ֥י,לִ֥,לִ֥,ל,,certeza
+9737667817,variante?,consoantes,3,זִרֹ֣אשׁגּוֹיִ֔םוֶויִשָּׁ֥מְעוּלִ֥[יבְּנֵ֥י],יבְּנֵ֥י,יבְּנֵ֥י,,,certeza

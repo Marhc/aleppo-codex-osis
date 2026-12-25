@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9fe1bcfdef,leitura,acentos,1,הַ[מֶּ֨]לֶךְ֨,מֶּ֨,מֶּ֔,מֶּ֨,,certeza
+be027b79c3,leitura,vogais,1,הַ[מֻּ֣]מָוּתִ֔תום,מֻּ֣,מֶּ֣,מּ֣,,certeza
+d9cd8455c3,leitura,vogais,1,הַמֻּ֣[מָ]וּתִ֔תום,מָ,מ,מָ,,certeza
+29257cd3f2,variante?,vogais,1,הַמֻּ֣מָ[וּ]תִ֔תום,וּ,וּ,ו,,certeza
+f5a0439e11,variante?,vogais acentos,1,הַמֻּ֣מָוּ[תִ֔]תום,תִ֔,תִ֔,ת,,certeza
+bca61ffe1f,leitura,vogais acentos,1,הַמֻּ֣מָוּתִ֔[ת]ום,ת,תִּ,תִ֔,,certeza
+3149687754,leitura,consoantes,1,הַמֻּ֣מָוּתִ֔ת[ו]ם,ו,י,י,,certeza
+2f53afba11,conferir,,2,בַּ[חֲ]דַ֣ר,חֲ,חֲ,חֲ,,certeza
+0d5d20ea6f,conferir,,3,[עֲ]תַלְיָ֖הוּ,עֲ,עֲ,עֲ,,certeza
+1afe7a70c9,leitura,vogais,5,[שָּׁ]נִ֑ים,שָּׁ,שָׁ,שָׁ,,certeza
+db1ef1aaa9,conferir,,6,וַ[עֲ]תַלְיָ֖ה,עֲ,עֲ,עֲ,,certeza
+f0e916b52b,leitura,consoantes,6,הָאָ֥רֶ[ק],ק,ץ,ץ,,certeza
+88d55264bf,qere esperado,qere,1,הַמֻּ֣מָוּתִ֔תום,sem nota,sem nota,המומתים,,revisar

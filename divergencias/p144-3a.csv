@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+ec15fc4511,leitura,vogais,1,[לִֹ]שְׁלֹמֹ֣ה,לִֹ,לִ,לִ,,certeza
+d585378fda,conferir,,3,[אֲ]בִישַׁ֥ג,אֲ,אֲ,אֲ,,certeza
+038f89fb7b,conferir,,5,[אֲ]דַבֵּ֥ר,אֲ,אֲ,אֲ,,certeza
+549bbb77f8,leitura,vogais,5,אֲדַ[בֵּ֥]ר,בֵּ֥,בֵ֥,בֵּ֥,,certeza
+d745fe3dbb,conferir,,8,[אֲ]דֹנִיָּ֑הוּ,אֲ,אֲ,אֲ,,certeza
+f939ed8386,leitura,acentos,9,לִקְרָא[תָ֔]הּ,תָ֔,תָ֜,תָ֜,,certeza
+5c9b34f270,leitura,acentos,12,[לִ]ימִינ֥וֹ,לִ,לִ֥,לִֽ,,certeza
+a144e3f560,conferir,,15,שַׁ[אֲ]לִ֣י,אֲ,אֲ,אֲ,,certeza
+79401980df,leitura,acentos,16,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+b345100052,leitura,vogais,16,אָ[שִׁ֖]יב,שִׁ֖,שׁ֖,שִׁ֖,,certeza
+22a2b75a3b,leitura,consoantes,16,אָשִׁ֖[י]ב,י,ו,י,,certeza
+5583b227a5,leitura,vogais,16,[פָּ]נִ֑יךְ,פָּ,פָ,פָּ,,certeza
+fe9eab3395,variante?,vogais acentos,16,פָּ[נִ֑]יךְ,נִ֑,נִ֑,נָֽ,,certeza
+c61182e18a,leitura,vogais,16,פָּנִ֑[י]ךְ,י,יִ,יִ,,certeza
+c478ef8b29,leitura,vogais,17,[יֻ]תַּ֖ן,יֻ,יִ,יֻ,,certeza
+712a27d1b7,conferir,,17,[אֲ]בִישַׁ֣ג,אֲ,אֲ,אֲ,,certeza
+1a491ed07b,leitura,vogais,18,הַ[שֻּׁ]נַמִּ֑ית,שֻּׁ,שְּׁ,שֻּׁ,,certeza
+7604865524,conferir,,18,לַ[אֲ]רֹנְיָ֥הוּ,אֲ,אֲ,אֲ,,certeza
+a2bc4743a5,leitura,consoantes,18,לַאֲ[רֹ]נְיָ֥הוּ,רֹ,דֹ,דֹ,,certeza
+8335fbe008,variante?,vogais,18,לַאֲרֹ[נְ]יָ֥הוּ,נְ,נְ,נִ,,certeza
+bef84f6c78,variante?,vogais,18,לַאֲרֹנְ[יָ֥]הוּ,יָ֥,יָ֥,יָּ֥,,certeza
+f31b450f8a,leitura,vogais,18,לַאֲרֹנְיָ֥ה[וּ],וּ,וֹ,וּ,,certeza
+2d330931dc,conferir,,21,[אֲ]בִישַׁ֤ג,אֲ,אֲ,אֲ,,certeza
+d3b297edfb,leitura,vogais acentos,21,הַ[שְׁ֥]נֹמות֨,שְׁ֥,שֻּׁ,שֻּׁ,,certeza
+89c221b7a4,leitura,vogais,21,הַשְׁ֥[נֹ]מות֨,נֹ,נ,נַ,,certeza
+e83e8d25fa,leitura,vogais,21,הַשְׁ֥נֹ[מ]ות֨,מ,מִּ,מִּ,,certeza
+6a48adda9e,leitura,consoantes,21,הַשְׁ֥נֹמ[ו]ת֨,ו,י,י,,certeza
+ad2a4e7840,leitura,acentos,21,הַשְׁ֥נֹמו[ת֨],ת֨,ת,ת֙,,certeza
+fb7acf70a8,conferir,,22,לַ[אֲ]ד֣נִיָּ֔הוּ,אֲ,אֲ,אֲ,,certeza
+0fa72aa87e,leitura,vogais,22,לַאֲ[ד֣]נִיָּ֔הוּ,ד֣,דֹ֣,דֹ֣,,certeza
+e908565a5d,conferir,,22,וְשַׁ֥[אֲ]לִי־,אֲ,אֲ,אֲ,,certeza
+e2442f92c1,variante?,vogais,23,[כִ֛]י,כִ֛,כִ֛,כִּ֛,,certeza
+1a3df5ba5d,leitura,acentos,23,[ה]וּא,ה,ה֥,ה֥,,certeza

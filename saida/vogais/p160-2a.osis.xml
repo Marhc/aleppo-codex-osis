@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p160-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.15"><milestone type="line" n="1"/>זָכָר בֶּאֱדוֹם</verse>
+<verse osisID="1Kgs.11.16">כִּי שֵׁשֶׁת <milestone type="line" n="2"/>חֳדָשִׁים יָשַׁב שָׁם יוֹאָב <milestone type="line" n="3"/>וְכָל יִשְׂרָאֵל עַד הִכְרִית <milestone type="line" n="4"/>כָּל זָכָר בֶּאֱדוֹם</verse>
+<verse osisID="1Kgs.11.17">וַיִּבְרַח <milestone type="line" n="5"/>אֲדַד הוּא וַאֲנָשִׁים אֲדֹמִיִּים <milestone type="line" n="6"/>מֵעַבְדֵי אָבִיו אִתּוֹ לָבוֹא <milestone type="line" n="7"/>מִצְרָיִם וַהֲדַד נַעַר קָטָן</verse>
+<verse osisID="1Kgs.11.18"><milestone type="line" n="8"/>וַיָּקֻמוּ מִמִּדְיָן וַיָּבֹאוּ פָּארָן <milestone type="line" n="9"/>וַיִּקְחוּ אֲנָשִׁים עִמָּם מִפָּארָן <milestone type="line" n="10"/>וַיָּבֹאוּ מִצְרַיִם אֶל פַּרְעֹה <milestone type="line" n="11"/><seg type="x-duvidosa">מֶלֶךְ</seg> מִצְרַיִם וַיִּתֶּן לוֹ בַיִת <milestone type="line" n="12"/>וְלֶחֶם אָמַר לוֹ וְאֶרֶץ נָתַן <milestone type="line" n="13"/>לוֹ</verse>
+<verse osisID="1Kgs.11.19"><seg type="x-duvidosa">וַיִּמְצָא</seg> הֲדַד חֵן בְּעֵינֵי <milestone type="line" n="14"/>פַרְעֹה מְאֹד וַיִּתֶּן לוֹ אִשָּׁה <milestone type="line" n="15"/>אֶת אֲחוֹת אִשְׁתּוֹ אֲחוֹת <milestone type="line" n="16"/>תַּחְפְּנֵיס הַגְּבִירָה</verse>
+<verse osisID="1Kgs.11.20">וַתֵּלֶד לוֹ <milestone type="line" n="17"/>אֲחוֹת תַּחְפְּנֵיס אֵת גְּנֻבַת <milestone type="line" n="18"/>בְּנוֹ וַתִּגְמְלֵהוּ תַחְפְּנֵס בְּתוֹךְ <milestone type="line" n="19"/>בֵּית פַּרְעֹה וַיְהִי גְנֻבַת בֵּית <milestone type="line" n="20"/>פַּרְעֹה בְּתוֹךְ בְּנֵי פַרְעֹה</verse>
+<verse osisID="1Kgs.11.21"><milestone type="line" n="21"/>וַהֲדַד שָׁמַע בְּמִצְרַיִם כִּי <milestone type="line" n="22"/>שָׁכַב דָּוִד עִם אֲבֹתָיו וְכִי <milestone type="line" n="23"/>מֵת יוֹאָב שַׂר הַצָּבָא <milestone type="line" n="24"/>וַיֹּאמֶר הֲדַד אֶל פַּרְעֹה <milestone type="line" n="25"/>שַׁלְּחֵנִי וְאֵלֵךְ אֶל אַרְצִי</verse>
+<verse osisID="1Kgs.11.22"><milestone type="line" n="26"/>וַיֹּאמֶר לוֹ פַרְעֹה כִּי <seg type="x-duvidosa">מָה</seg> <milestone type="line" n="27"/>אַתָּה חָסֵר עִמִּי וְהִנְּךָ <milestone type="line" n="28"/>מְבַקֵּשׁ לָלֶכֶת אֶל אַרְצֶךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p140-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.24">
+<verse osisID="2Sam.24.1"><milestone type="line" n="1"/>בהם לאמר לך מנה את <milestone type="line" n="2"/>ישראל ואת יהודה</verse>
+<verse osisID="2Sam.24.2">ויאמר <milestone type="line" n="3"/>המלך אל יואב שר החיל <milestone type="line" n="4"/><seg type="x-duvidosa">אשר</seg> אתו שוט נא בכל <milestone type="line" n="5"/>שבטי ישראל מדן ועד <milestone type="line" n="6"/>באר שבע ופקדו את <milestone type="line" n="7"/>העם וידעתי את מספר <milestone type="line" n="8"/>העם</verse>
+<verse osisID="2Sam.24.3">ויאמר <milestone type="line" n="9"/>יואב אל המלך ויוסף <milestone type="line" n="10"/>יהוה אלהיך אל העם <milestone type="line" n="11"/>כהם וכהם מאה פעמים <milestone type="line" n="12"/>ועיני אדני המלך ראות <milestone type="line" n="13"/>ואדני המלך למה חפץ <milestone type="line" n="14"/>בדבר הזה</verse>
+<verse osisID="2Sam.24.4">ויחזק דבר <milestone type="line" n="15"/>המלך אל יואב ועל שרי <milestone type="line" n="16"/>החיל ויצא יואב ושרי <milestone type="line" n="17"/>החיל לפני המלך לפקד <milestone type="line" n="18"/>את העם את ישראל</verse>
+<verse osisID="2Sam.24.5"><milestone type="line" n="19"/>ויעברו את הירדן ויחנו <milestone type="line" n="20"/>בערוער ימין העיר אשר <milestone type="line" n="21"/>בתוך הנחל הגד ואל <milestone type="line" n="22"/>יעזר</verse>
+<verse osisID="2Sam.24.6">ויבאו הגלעדה ואל <milestone type="line" n="23"/>ארץ תחתים חדשי ויבאו <milestone type="line" n="24"/>דנה יען וסביב אל צידון</verse>
+<verse osisID="2Sam.24.7"><milestone type="line" n="25"/>ויבאו מבצר צר וכל ערי <milestone type="line" n="26"/>החוי <seg type="x-duvidosa">והכנעני</seg> ויצאו אל <milestone type="line" n="27"/>נגב יהודה באר שבע</verse>
+<verse osisID="2Sam.24.8"><milestone type="line" n="28"/>וישטו בכל הארץ ויבאו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

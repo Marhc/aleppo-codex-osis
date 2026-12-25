@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p157-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.9">
+<verse osisID="1Kgs.9.2"><milestone type="line" n="1"/>וירא יהוה אל שלמה שנית <milestone type="line" n="2"/>כאשר נראה אליו בגבעון</verse>
+<verse osisID="1Kgs.9.3"><milestone type="line" n="3"/>ויאמר יהוה אליו שמעתי <milestone type="line" n="4"/>את תפלתך ואת תחנתך <milestone type="line" n="5"/>אשר התחננתה לפני <milestone type="line" n="6"/>הקדשתי את הבית הזה <milestone type="line" n="7"/>אשר בנתה <seg type="x-duvidosa">לשום</seg> שמי <milestone type="line" n="8"/>שם עד עולם והיו עיני <milestone type="line" n="9"/>ולבי שם כל הימים</verse>
+<verse osisID="1Kgs.9.4">ואתה <milestone type="line" n="10"/>אם תלך לפני כאשר הלך <milestone type="line" n="11"/>דוד אביך בתם לבב ובישר <milestone type="line" n="12"/>לעשות ככל אשר צויתיך <milestone type="line" n="13"/>חקי ומשפטי תשמר</verse>
+<verse osisID="1Kgs.9.5"><milestone type="line" n="14"/>והקמתי את כסא ממלכתך <milestone type="line" n="15"/>על ישראל לעלם כאשר <milestone type="line" n="16"/>דברתי על דוד אביך לאמר <milestone type="line" n="17"/>לא יכרת לך איש מעל <milestone type="line" n="18"/>כסא ישראל</verse>
+<verse osisID="1Kgs.9.6">אם שוב <milestone type="line" n="19"/>תשבון אתם ובניכם מאחרי <milestone type="line" n="20"/>ולא תשמרו מצותי חקתי <milestone type="line" n="21"/>אשר נתתי לפניכם והלכתם <milestone type="line" n="22"/><seg type="x-duvidosa">ועבדתם</seg> אלהים אחרים <milestone type="line" n="23"/>והשתחויתם להם</verse>
+<verse osisID="1Kgs.9.7">והכרתי <milestone type="line" n="24"/>את ישראל מעל פני <milestone type="line" n="25"/>האדמה אשר נתתי להם <milestone type="line" n="26"/>ואת הבית אשר הקדשתי <milestone type="line" n="27"/>לשמי אשלח מעל פני <milestone type="line" n="28"/>והיה ישראל למשל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

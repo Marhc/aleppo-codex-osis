@@ -1,0 +1,37 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a752dfbaed,leitura,vogais,1,[וְ]יֵּלְכ֣וּ,וְ,וַ,וַ,,certeza
+823430b967,leitura,consoantes,2,[]גָ֣ם,,וְ,וְ,,certeza
+a93ef208e0,leitura,vogais acentos,2,[גָ֣]ם,גָ֣,גָ֥,גַ֥,,certeza
+adb2328e4a,leitura,consoantes,3,[כַּ]עֲל֣וֹת,כַּ,בַּ,בַּ,,certeza
+9c7dfb3f6c,conferir,,3,כַּ[עֲ]ל֣וֹת,עֲ,עֲ,עֲ,,certeza
+312db68440,leitura,acentos,4,וַיֹּאמַ[ר֩],ר֩,ר,ר֒,,certeza
+ab55687bd4,variante?,acentos,4,יְה[וָ֔]ה,וָ֔,וָ֔,וָ֗,,certeza
+badb532722,conferir,,5,[אֱ]לֹהֵי֨,אֱ,אֱ,אֱ,,certeza
+8d255b000f,conferir,,7,[אֱ]לֹהִ֛ים,אֱ,אֱ,אֱ,,certeza
+0f7d94d48e,variante?,vogais,8,[וִ]אֲנִ֣י,וִ,וִ,וַ,,certeza
+ae07f26c63,conferir,,8,וִ[אֲ]נִ֣י,אֲ,אֲ,אֲ,,certeza
+7492bb07c1,conferir,,10,[עֲ]נֵ֤נִי,עֲ,עֲ,עֲ,,certeza
+b382c94cb5,conferir,,10,[עֲ]נֵ֔נִי,עֲ,עֲ,עֲ,,certeza
+d7de7b318c,conferir,,12,הָ[אֱ]לֹהִ֑ים,אֱ,אֱ,אֱ,,certeza
+bfa49b67f0,conferir,,12,[הֲ]סִבֹּ֥תָ,הֲ,הֲ,הֲ,,certeza
+a66d19ec25,conferir,,13,[אֲ]חֹרַנִּ֥ית,אֲ,אֲ,אֲ,,certeza
+53c5e01d2f,variante?,acentos,14,יְה[וָ֔]ה,וָ֔,וָ֔,וָ֗,,certeza
+fcf10a65d4,leitura,acentos,14,[הָ]עֹלָה֨,הָ,הָ֥,הָֽ,,certeza
+6a9e730830,leitura,acentos,15,[הָ֥]עֵצִ֔ים,הָ֥,הָ֣,הָ֣,,certeza
+8a1f614fa6,conferir,,15,הָ[אֲ]בָנִ֖ים,אֲ,אֲ,אֲ,,certeza
+708ef008a6,leitura,acentos,16,[הֶ֥]עָפָ֑ר,הֶ֥,הֶ,הֶ,,certeza
+f1bccdc0a1,conferir,,17,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+9ba01d4d84,conferir,,19,הָ[אֱ]לֹהִ֔ים,אֱ,אֱ,אֱ,,certeza
+177a45e34a,conferir,,20,הָ[אֱ]לֹהִ֥ים,אֱ,אֱ,אֱ,,certeza
+13fa9cda23,leitura,vogais,21,[אֶ]לִיָּ֨הוּ,אֶ,אֵ,אֵ,,certeza
+dc531018d1,leitura,acentos,25,קִי[שׁ֔]וֹן,שׁ֔,שׁ֗,שׁ֔,,certeza
+6433ed7dbe,leitura,consoantes,25,שָׁ֥[ם],ם,מוּי,ם,,certeza
+d6fd1e59dc,leitura,vogais,26,[וִ]יֹּ֤אמֶר,וִ,וַ,וַ,,certeza
+0c9ef19e3d,leitura,vogais,26,אֵ[לָ]יָּ֨הוּ֨,לָ,לִ,לִ,,certeza
+daafc64b9a,conferir,,26,לְאַ[חְ]אָ֔ב,חְ,חְ,חְ,,certeza
+ac59b6729b,conferir,,27,[עֲ]לֵ֖ה,עֲ,עֲ,עֲ,,certeza
+771f8fe8fe,conferir,,27,[אֱ]כֹ֣ל,אֱ,אֱ,אֱ,,certeza
+b34a931c38,conferir,,28,[הֲ]מ֥וֹן,הֲ,הֲ,הֲ,,certeza
+650b58e1c0,conferir,,28,וַיַּ[עֲ]לֶ֥ה,עֲ,עֲ,עֲ,,certeza
+7aae726097,conferir,,28,אַ[חְ]אָ֖ב,חְ,חְ,חְ,,certeza
+6bdde93f34,qere esperado,qere,8,וּבִדְבָרְיךָ֣,sem nota,sem nota,ובדברך,,revisar

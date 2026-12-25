@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p172-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.18">
+<verse osisID="1Kgs.18.42"><milestone type="line" n="1"/>לֶאֱכֹל וְלִשְׁתּוֹת <seg type="x-duvidosa">וְאֵלִיָּהוּ</seg> <milestone type="line" n="2"/>עָלָה אֶל רֹאשׁ הַכַּרְמֶל <milestone type="line" n="3"/>וַיִּגְהַר אַרְצָה וַיָּשֶׂם <seg type="x-duvidosa">פָּנָיו</seg> <milestone type="line" n="4"/>בֵּין <seg type="x-ketiv">בִּרְכָּו</seg><note type="variant" subType="x-incerta"><catchWord>ברכו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="1Kgs.18.43">וַיֹּאמֶר <seg type="x-duvidosa">אֶל</seg> נַעֲרוֹ <milestone type="line" n="5"/><seg type="x-duvidosa">עֲלֵה</seg> נָא הַבֵּט דֶּרֶךְ יָם וַיַּעַל <milestone type="line" n="6"/>וַיַּבֵּט וַיֹּאמֶר אֵין מְאוּמָה <milestone type="line" n="7"/>וַיֹּאמֶר שֻׁב שֶׁבַע פְּעָמִים</verse>
+<verse osisID="1Kgs.18.44"><milestone type="line" n="8"/>וַיְהִי בַּשְּׁבִעִית וַיֹּאמֶר הִנֵּה <milestone type="line" n="9"/>עָב קְטַנָּה כְּכַף אִישׁ עֹלָה <milestone type="line" n="10"/>מִיָּם וַיֹּאמֶר עֲלֵה אֱמֹר <milestone type="line" n="11"/>אֶל אַחְאָב אֱסֹר וָרֵד וְלֹא <milestone type="line" n="12"/><seg type="x-duvidosa">יַעַצָרְכָה</seg> הַגָּשֶׁם</verse>
+<verse osisID="1Kgs.18.45">וַיְהִי עַד <milestone type="line" n="13"/>כֹּה וְעַד כֹּה וְהַשָּׁמַיִם <milestone type="line" n="14"/>הִתְקַדְּרוּ עָבִים וְרוּחַ וַיְהִי <milestone type="line" n="15"/>גֶּשֶׁם גָּדוֹל וַיִּרְכַּב אַחְאָב <milestone type="line" n="16"/>וַיֵּלֶךְ יִזְרְעֶאלָה</verse>
+<verse osisID="1Kgs.18.46">וְיַד יְהוָה <milestone type="line" n="17"/>הָיְתָה אֶל אֵלִיָּהוּ <seg type="x-duvidosa">וַיְשַׁנֵּס</seg> <milestone type="line" n="18"/>מָתְנָיו וַיָּרָץ לִפְנֵי אַחְאָב <milestone type="line" n="19"/>עַד בֹּאֲכָה יִזְרְעֶאלָה</verse>
+</chapter>
+<chapter osisID="1Kgs.19">
+<verse osisID="1Kgs.19.1"><seg type="x-duvidosa">וַיַּגֵּד</seg> <milestone type="line" n="20"/>אַחְאָב לְאִיזֶבֶל אֵת כָּל <milestone type="line" n="21"/>אֲשֶׁר עָשָׂה אֵלִיָּהוּ וְאֵת <milestone type="line" n="22"/>כָּל אֲשֶׁר הָרַג אֶת כָּל <milestone type="line" n="23"/>הַנְּבִיאִים בֶּחָרֶב</verse>
+<verse osisID="1Kgs.19.2">וַתִּשְׁלַח <milestone type="line" n="24"/>אִיזֶבֶל מַלְאָךְ אֶל אֵלִיָּהוּ <milestone type="line" n="25"/>לֵאמֹר כֹּה יַעֲשׂוּן אֱלֹהִים <milestone type="line" n="26"/>וְכֹה <seg type="x-duvidosa">יוֹסִפוּן</seg> כִּי כָעֵת מָחָר <milestone type="line" n="27"/>אָשִׂים אֶת נַפְשְׁךָ כְּנֶפֶשׁ <milestone type="line" n="28"/>אַחַד מֵהֶם</verse>
+<verse osisID="1Kgs.19.3">וַיַּרְא וַיָּקָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

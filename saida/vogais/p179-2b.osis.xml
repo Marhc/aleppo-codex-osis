@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p179-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.22">
+<verse osisID="1Kgs.22.41"><milestone type="line" n="2"/>וִיהוֹשָׁפָט בֶּן אָסָא מָלַךְ <milestone type="line" n="3"/>עַל יְהוּדָה בִּשְׁנַת אַרְבַּע <milestone type="line" n="4"/>לְאַחְאָב מֶלֶךְ יִשְׂרָאֵל</verse>
+<verse osisID="1Kgs.22.42"><milestone type="line" n="5"/>יְהוֹשָׁפָט בֶּן שְׁלֹשִׁים וְחָמֵשׁ <milestone type="line" n="6"/>שָׁנָה בְּמָלְכוֹ וְעֶשְׂרִים <milestone type="line" n="7"/>וְחָמֵשׁ שָׁנָה מָלַךְ בִּירוּשָׁלִָם <milestone type="line" n="8"/>וְשֵׁם אִמּוֹ עֲזוּבָה בַּת שִׁלְחִי</verse>
+<verse osisID="1Kgs.22.43"><milestone type="line" n="9"/>וַיֵּלֶךְ בְּכָל דֶּרֶךְ אָסָא אָבִיו <milestone type="line" n="10"/>לֹא סָר מִמֶּנּוּ לַעֲשׂוֹת הַיָּשָׁר <milestone type="line" n="11"/>בְּעֵינֵי יְהוָה</verse>
+<verse osisID="1Kgs.22.44">אַךְ הַבָּמוֹת <milestone type="line" n="12"/>לֹא סָרוּ עוֹד הָעָם מְזַבְּחִים <milestone type="line" n="13"/><seg type="x-duvidosa">וּמְקַטְּרִים</seg> בַּבָּמוֹת</verse>
+<verse osisID="1Kgs.22.45">וַיַּשְׁלֵם <milestone type="line" n="14"/>יְהוֹשָׁפָט עִם מֶלֶךְ יִשְׂרָאֵל</verse>
+<verse osisID="1Kgs.22.46"><milestone type="line" n="15"/>וְיֶתֶר דִּבְרֵי יְהוֹשָׁפָט <milestone type="line" n="16"/>וּגְבוּרָתוֹ אֲשֶׁר עָשָׂה וַאֲשֶׁר <milestone type="line" n="17"/>נִלְחָם הֲלֹא הֵם כְּתוּבִים <milestone type="line" n="18"/>עַל סֵפֶר דִּבְרֵי הַיָּמִים <milestone type="line" n="19"/>לְמַלְכֵי יְהוּדָה</verse>
+<verse osisID="1Kgs.22.47">וְיֶתֶר הַקָּדֵשׁ <milestone type="line" n="20"/>אֲשֶׁר נִשְׁאַר בִּימֵי <seg type="x-duvidosa">אָסָא</seg> <milestone type="line" n="21"/>אָבִיו בִּעֵר מִן הָאָרֶץ</verse>
+<verse osisID="1Kgs.22.48"><milestone type="line" n="22"/>וּמֶלֶךְ אֵין בֶּאֱדוֹם נִצָּב <milestone type="line" n="23"/>מֶלֶךְ</verse>
+<verse osisID="1Kgs.22.49">יְהוֹשָׁפָט <seg type="x-ketiv"><seg type="x-duvidosa">עָשָׂר</seg></seg><note type="variant" subType="x-incerta"><catchWord>עשר</catchWord><rdg type="x-qere-sem-nota"/></note> אֳנִיּוֹת <milestone type="line" n="24"/>תַּרְשִׁישׁ לָלֶכֶת <seg type="x-duvidosa">אוֹפִירָה</seg> <milestone type="line" n="25"/>לַזָּהָב וְלֹא הָלָךְ כִּי <seg type="x-ketiv"><seg type="x-duvidosa">נִשְׁבְּרֻה</seg></seg><note type="variant" subType="x-incerta"><catchWord>נשברה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="26"/>אֳנִיּוֹת בְּעֶצְיוֹן <seg type="x-duvidosa">גָּבֶר</seg></verse>
+<verse osisID="1Kgs.22.50">אָז <milestone type="line" n="27"/>אָמַר אֲחַזְיָהוּ בֶן אַחְאָ <seg type="x-duvidosa">ב</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

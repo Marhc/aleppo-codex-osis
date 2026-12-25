@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p165-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.14">
+<verse osisID="1Kgs.14.1"><milestone type="line" n="6"/>בָּעֵת הַהִיא חָלָה אֲבִיָּה בֶן <milestone type="line" n="7"/>יָרָבְעָם</verse>
+<verse osisID="1Kgs.14.2">וַיֹּאמֶר יָרָבְעָם <milestone type="line" n="8"/>לְאִשְׁתּוֹ קוּמִי נָא וְהִשְׁתַּנִּית <milestone type="line" n="9"/>וְלֹא <seg type="x-duvidosa">יֵדְעוּ</seg> כִּי <seg type="x-ketiv"><seg type="x-duvidosa">אַתְּי</seg></seg><note type="variant" subType="x-incerta"><catchWord>אתי</catchWord><rdg type="x-qere-sem-nota"/></note> אֵשֶׁת <milestone type="line" n="10"/>יָרָבְעָם וְהָלַכְתְּ שִׁלֹה הִנֵּה <milestone type="line" n="11"/>שָׁם אֲחִיָּה הַנָּבִיא <seg type="x-duvidosa">הוּא</seg> דִבֶּר <milestone type="line" n="12"/>עָלַי לְמֶלֶךְ עַל הָעָם הַזֶּה</verse>
+<verse osisID="1Kgs.14.3"><milestone type="line" n="13"/>וְלָקַחַתְּ בְּיָדֵךְ <seg type="x-duvidosa">עֲשָׁרָה</seg> לֶחֶם <milestone type="line" n="14"/>וְנִקֻּדִים וּבַקְבֻּק דְּבַשׁ וּבָאת <milestone type="line" n="15"/>אֵלָיו הוּא יַגִּיד לָךְ מַה <seg type="x-duvidosa">יִּהְיֶה</seg> <milestone type="line" n="16"/>לַנָּעַר</verse>
+<verse osisID="1Kgs.14.4">וַתַּעַשׂ כֵּן אֵשֶׁת <milestone type="line" n="17"/>יָרָבְעָם וַתָּקָם וַתֵּלֶךְ שִׁלֹה <milestone type="line" n="18"/>וַתָּבֹא בֵּית אֲחִיָּה וַאֲחִיָּהוּ <milestone type="line" n="19"/><seg type="x-duvidosa">לֹא</seg> יָכֹל לִרְאוֹת כִּי קָמוּ עֵינָיו <milestone type="line" n="20"/>מִשֵּׂיבוֹ</verse>
+<verse osisID="1Kgs.14.5"><milestone type="line" n="21"/>וַיהוָה אָמַר אֶל אֲחִיָּהוּ הִנֵּה <milestone type="line" n="22"/>אֵשֶׁת יָרָבְעָם בָּאָה לִדְרֹשׁ <milestone type="line" n="23"/>דָּבָר מֵעִמְּךָ אֶל בְּנָהּ כִּי חֹלֶה <milestone type="line" n="24"/>הוּא כָּזֹה וְכָזֶה תְּדַבֵּר אֵלֶיהָ <milestone type="line" n="25"/>וִיהִי כְבֹאָהּ וְהִיא מִתְנַכֵּרָה</verse>
+<verse osisID="1Kgs.14.6"><milestone type="line" n="26"/>וַיְהִי כִשְׁמֹעַ אֲחִיָּהוּ אֶת <milestone type="line" n="27"/>קוֹל רַגְלֶיהָ בָּאָה בַפֶּתַח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p192-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Kgs">
+<chapter osisID="2Kgs.9">
+<verse osisID="2Kgs.9.27"><milestone type="line" n="1"/>אשר את יבלעם וינס מגדו <milestone type="line" n="2"/>וימת שם</verse>
+<verse osisID="2Kgs.9.28">וירכבו אתו <milestone type="line" n="3"/>עבדיו <seg type="x-duvidosa">ירושלמה</seg> ויקברו <milestone type="line" n="4"/>אתו בקברתו עם אבתיו <milestone type="line" n="5"/>בעיר דוד</verse>
+<verse osisID="2Kgs.9.29"><milestone type="line" n="6"/>ובשנת אחת עשרה שנה <milestone type="line" n="7"/>ליורם בן אחאב מלך אחזיה <milestone type="line" n="8"/>על יהודה</verse>
+<verse osisID="2Kgs.9.30">ויבוא יהוא <milestone type="line" n="9"/>יזרעאלה ואיזבל <seg type="x-duvidosa">שמעה</seg> <milestone type="line" n="10"/>ותשם בפוך עיניה ותיטב <milestone type="line" n="11"/>את ראשה ותשקף בעד <milestone type="line" n="12"/>החלון</verse>
+<verse osisID="2Kgs.9.31">ויהוא בא בשער <milestone type="line" n="13"/>ותאמר השלום זמרי הרג <milestone type="line" n="14"/>אדניו</verse>
+<verse osisID="2Kgs.9.32">וישא פניו אל החלון <milestone type="line" n="15"/>ויאמר מי אתי מי וישקיפו <milestone type="line" n="16"/>אליו שנים שלשה <milestone type="line" n="17"/>סריסים</verse>
+<verse osisID="2Kgs.9.33">ויאמר <seg type="x-ketiv"><seg type="x-duvidosa">שמטהו</seg></seg><note type="variant" subType="x-incerta"><catchWord>שמטהו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/>וישמטוה ויז מדמה אל <milestone type="line" n="19"/>הקיר ואל הסוסים <milestone type="line" n="20"/>וירמסנה</verse>
+<verse osisID="2Kgs.9.34">ויבא ויאכל <milestone type="line" n="21"/>וישת ויאמר פקדו נא את <milestone type="line" n="22"/>הארורה הזאת וקברוה <milestone type="line" n="23"/>כי בת מלך היא</verse>
+<verse osisID="2Kgs.9.35">וילכו <milestone type="line" n="24"/>לקברה ולא מצאו בה <milestone type="line" n="25"/>כי אם הגלגלת והרגלים <milestone type="line" n="26"/>וכפות הידים</verse>
+<verse osisID="2Kgs.9.36">וישבו ויגידו <milestone type="line" n="27"/>לו ויאמר דבר יהוה הוא <milestone type="line" n="28"/>אשר דבר ביד עבדו אליהו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

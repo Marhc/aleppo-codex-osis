@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p143-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.1">
+<verse osisID="1Kgs.1.40"><milestone type="line" n="1"/>ותבקע הארץ בקולם</verse>
+<verse osisID="1Kgs.1.41"><milestone type="line" n="2"/>וישמע אדניהו וכל הקראים <milestone type="line" n="3"/>אשר אתו והם כלו לאכל <milestone type="line" n="4"/>וישמע יואב את קול <milestone type="line" n="5"/>השופר ויאמר מדוע קול <milestone type="line" n="6"/>הקריה הומה</verse>
+<verse osisID="1Kgs.1.42">עודנו מדבר <milestone type="line" n="7"/>והנה יונתן בן אביתר הכהן <milestone type="line" n="8"/>בא ויאמר אדניהו בא כי <milestone type="line" n="9"/>איש חיל <seg type="x-duvidosa">אתה</seg> וטוב תבשר</verse>
+<verse osisID="1Kgs.1.43"><milestone type="line" n="10"/>ויען יונתן ויאמר לאדניהו <milestone type="line" n="11"/>אבל אדנינו <seg type="x-duvidosa">המלך</seg> דוד <milestone type="line" n="12"/>המליך את שלמה</verse>
+<verse osisID="1Kgs.1.44">וישלח <milestone type="line" n="13"/>אתו המלך את צדוק הכהן <milestone type="line" n="14"/>ואת נתן הנביא ובניהו בן <milestone type="line" n="15"/>יהוידע והכרתי והפלתי <milestone type="line" n="16"/>וירכבו אתו על פרדת המלך</verse>
+<verse osisID="1Kgs.1.45"><milestone type="line" n="17"/>וימשחו אתו צדוק הכהן <milestone type="line" n="18"/>ונתן הנביא למלך בגחון <milestone type="line" n="19"/>ויעלו משם שמחים ותהם <milestone type="line" n="20"/>הקריה הוא הקול אשר <milestone type="line" n="21"/>שמעתם</verse>
+<verse osisID="1Kgs.1.46">וגם ישב שלמה <milestone type="line" n="22"/>על כסא המלוכה</verse>
+<verse osisID="1Kgs.1.47">וגם באו <milestone type="line" n="23"/>עבדי המלך לברך את <milestone type="line" n="24"/>אדנינו המלך דוד לאמר <milestone type="line" n="25"/><seg type="x-duvidosa">ייטב</seg> <seg type="x-ketiv">אלהיך</seg><note type="variant" subType="x-incerta"><catchWord>אלהיך</catchWord><rdg type="x-qere-sem-nota"/></note> את שם שלמה <milestone type="line" n="26"/>משמך ויגדל את כסאו <milestone type="line" n="27"/>מכסאך וישתחו המלך על <milestone type="line" n="28"/>המשכב</verse>
+<verse osisID="1Kgs.1.48">וגם <seg type="x-duvidosa">ככה</seg> אמר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

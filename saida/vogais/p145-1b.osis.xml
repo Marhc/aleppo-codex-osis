@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p145-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.2">
+<verse osisID="1Kgs.2.28"><milestone type="line" n="20"/>וְהַשְּׁמֻעָה בָּאָה עַד יוֹאָב כִּי <milestone type="line" n="21"/>יוֹאָב נָטָה אַחֲרֵי אֲדֹנִיָּה <milestone type="line" n="22"/>וְאַחֲרֵי אַבְשָׁלוֹם לֹא נָטָה <milestone type="line" n="23"/><seg type="x-duvidosa">וַיִנָס</seg> יוֹאָב אֶל אֹהֶל יְהוָה <milestone type="line" n="24"/><seg type="x-duvidosa">וַיַּחֲזֵק</seg> בְּקַרְנוֹת הַמִּזְבֵּחַ</verse>
+<verse osisID="1Kgs.2.29">וַיֻּגַּד <milestone type="line" n="25"/>לַמֶּלֶךְ <seg type="x-duvidosa">שְׁלֹמֹה</seg> כִּי נָס יוֹאָב <milestone type="line" n="26"/>אֶל <seg type="x-duvidosa">אֹהל</seg> <seg type="x-duvidosa">יְהוָה</seg> וְהִנֵּה אֵצֶל <milestone type="line" n="27"/><seg type="x-duvidosa">הַמִּזְבֵחַ</seg> <seg type="x-duvidosa">וַיִּשְׁלַח</seg> שְׁלֹמֹה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

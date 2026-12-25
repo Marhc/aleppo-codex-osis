@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p139-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.23">
+<verse osisID="2Sam.23.3"><milestone type="line" n="1"/>באדם צדיק מושל יראת אלהים</verse>
+<verse osisID="2Sam.23.4"><milestone type="line" n="2"/>וכאור בקר יזרח שמש בקר <milestone type="line" n="3"/>לא עבות מנגה ממטר דשא <milestone type="line" n="4"/>מארץ</verse>
+<verse osisID="2Sam.23.5"><seg type="x-duvidosa">כי</seg> לא כן ביתי עם אל <milestone type="line" n="5"/>כי ברית עולם שם לי ערוכה <milestone type="line" n="6"/>בכל ושמרה כי כל ישעי וכל <milestone type="line" n="7"/>חפץ <seg type="x-duvidosa">כי</seg> לא יצמיח</verse>
+<verse osisID="2Sam.23.6">ובליעל <milestone type="line" n="8"/>כקוץ מנד כלהם כי לא ביד <milestone type="line" n="9"/>יקחו</verse>
+<verse osisID="2Sam.23.7">ואיש יגע בהם ימלא <milestone type="line" n="10"/>ברזל ועץ חנית ובאש שרוף <milestone type="line" n="11"/>ישרפו בשבת</verse>
+<verse osisID="2Sam.23.8"><milestone type="line" n="12"/>אלה שמות הגברים אשר <milestone type="line" n="13"/>לדוד ישב בשבת תחכמני <milestone type="line" n="14"/>ראש השלשי הוא עדינו <milestone type="line" n="15"/><seg type="x-ketiv">העצנו</seg><note type="variant" subType="x-incerta"><catchWord>העצנו</catchWord><rdg type="x-qere-sem-nota"/></note> על שמנה מאות <milestone type="line" n="16"/>חלל בפעם <seg type="x-ketiv">אחד</seg><note type="variant" subType="x-incerta"><catchWord>אחד</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="2Sam.23.9"><milestone type="line" n="17"/><seg type="x-ketiv">ואחרו</seg><note type="variant" subType="x-incerta"><catchWord>ואחרו</catchWord><rdg type="x-qere-sem-nota"/></note> אלעזר בן <milestone type="line" n="18"/><seg type="x-ketiv">דדי</seg><note type="variant" subType="x-incerta"><catchWord>דדי</catchWord><rdg type="x-qere-sem-nota"/></note> בן אחחי בשלשה <milestone type="line" n="19"/><seg type="x-ketiv">גברים</seg><note type="variant" subType="x-incerta"><catchWord>גברים</catchWord><rdg type="x-qere-sem-nota"/></note> עם דוד בחרפם <milestone type="line" n="20"/><seg type="x-duvidosa">בפלשתים</seg> נאספו שם <milestone type="line" n="21"/>למלחמה ויעלו איש ישראל</verse>
+<verse osisID="2Sam.23.10"><milestone type="line" n="22"/>הוא קם ויך בפלשתים עד <milestone type="line" n="23"/><seg type="x-duvidosa">כי</seg> יגעה ידו ותדבק ידו אל <milestone type="line" n="24"/>החרב ויעש יהוה תשועה <milestone type="line" n="25"/>גדולה ביום ההוא והעם <milestone type="line" n="26"/>ישבו אחריו אך לפשט</verse>
+<verse osisID="2Sam.23.11"><milestone type="line" n="27"/>ואחריו <seg type="x-duvidosa">שמא</seg> בן <milestone type="line" n="28"/>אגא הררי ויאספו פלשתים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

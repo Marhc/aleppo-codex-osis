@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p139-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.23">
+<verse osisID="2Sam.23.11"><milestone type="line" n="1"/>לחיה ותהי שם חלקת השדה <milestone type="line" n="2"/>מלאה עדשים והעם נס <milestone type="line" n="3"/>מפני פלשתים</verse>
+<verse osisID="2Sam.23.12">ויתיצב <milestone type="line" n="4"/>בתוך החלקה ויצילה ויך <milestone type="line" n="5"/>את פלשתים ויעש יהוה <milestone type="line" n="6"/>תשועה גדולה</verse>
+<verse osisID="2Sam.23.13"><milestone type="line" n="7"/>וירדו <seg type="x-ketiv">שלשים</seg><note type="variant" subType="x-incerta"><catchWord>שלשים</catchWord><rdg type="x-qere-sem-nota"/></note> מהשלשים <milestone type="line" n="8"/>ראש ויבאו אל קציר אל <milestone type="line" n="9"/>דוד אל מערת <seg type="x-duvidosa">עדלם</seg> וחית <milestone type="line" n="10"/>פלשתים חנה בעמק רפאים</verse>
+<verse osisID="2Sam.23.14"><milestone type="line" n="11"/><seg type="x-duvidosa">ודוד</seg> אז במצודה ומצב <milestone type="line" n="12"/>פלשתים אז בית לחם</verse>
+<verse osisID="2Sam.23.15"><milestone type="line" n="13"/>ויתאוה דוד ויאמר מי <milestone type="line" n="14"/>ישקני מים מבאר בית לחם <milestone type="line" n="15"/>אשר בשער</verse>
+<verse osisID="2Sam.23.16"><milestone type="line" n="16"/>ויבקעו שלשת הגברים <milestone type="line" n="17"/>במחנה פלשתים וישאבו <milestone type="line" n="18"/>מים מבאר בית לחם אשר <milestone type="line" n="19"/>בשער וישאו ויבאו אל <milestone type="line" n="20"/>דוד ולא אבה לשתותם <milestone type="line" n="21"/>ויסך אתם ליהוה</verse>
+<verse osisID="2Sam.23.17">ויאמר <milestone type="line" n="22"/>חלילה לי יהוה מעשתי <milestone type="line" n="23"/>זאת הדם <seg type="x-duvidosa">האנשים</seg> ההלכים <milestone type="line" n="24"/>בנפשותם ולא אבה לשתותם <milestone type="line" n="25"/>אלה עשו שלשת הגברים</verse>
+<verse osisID="2Sam.23.18"><milestone type="line" n="26"/>ואבישי אחי יואב <milestone type="line" n="27"/>בן צרויה הוא ראש <seg type="x-ketiv">השלשי</seg><note type="variant" subType="x-incerta"><catchWord>השלשי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="28"/>והוא עורר את חניתו על</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

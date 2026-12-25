@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p152-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.7">
+<verse osisID="1Kgs.7.25"><milestone type="line" n="1"/>עמד על שני עשר בקר <milestone type="line" n="2"/>שלשה פנים צפונה <seg type="x-duvidosa">ושלשה</seg> <milestone type="line" n="3"/>פנים ימה ושלשה פנים <milestone type="line" n="4"/>נגבה ושלשה פנים מזרחה <milestone type="line" n="5"/>והים עליהם מלמעלה <milestone type="line" n="6"/>וכל אחריהם ביתה</verse>
+<verse osisID="1Kgs.7.26">ועביו <milestone type="line" n="7"/>טפח ושפתו כמעשה שפת <milestone type="line" n="8"/>כוס פרח שושן אלפים <milestone type="line" n="9"/>בת יכיל</verse>
+<verse osisID="1Kgs.7.27"><milestone type="line" n="10"/>ויעש את המכנות עשר <milestone type="line" n="11"/>נחשת ארבע באמה ארך <milestone type="line" n="12"/>המכונה האחת וארבע <milestone type="line" n="13"/>באמה רחבה ושלש <milestone type="line" n="14"/>באמה קומתה</verse>
+<verse osisID="1Kgs.7.28">וזה <milestone type="line" n="15"/>מעשה המכונה מסגרת <milestone type="line" n="16"/>להם ומסגרת בין השלבים</verse>
+<verse osisID="1Kgs.7.29"><milestone type="line" n="17"/>ועל המסגרות אשר בין <milestone type="line" n="18"/>השלבים אריות בקר <milestone type="line" n="19"/>וכרובים ועל השלבים <milestone type="line" n="20"/>כן ממעל ומתחת לאריות <milestone type="line" n="21"/>ולבקר ליות מעשה <milestone type="line" n="22"/>מורד</verse>
+<verse osisID="1Kgs.7.30">וארבעה אופני <milestone type="line" n="23"/>נחשת למכונה <seg type="x-duvidosa">האחת</seg> <milestone type="line" n="24"/>וסרני נחשת וארבעה <milestone type="line" n="25"/>פעמתיו כתפת להם <milestone type="line" n="26"/>מתחת לכיר <seg type="x-duvidosa">הכתפת</seg> <milestone type="line" n="27"/>יצקות מעבר איש ליות</verse>
+<verse osisID="1Kgs.7.31"><milestone type="line" n="28"/>ופיהו מבית לכתרת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

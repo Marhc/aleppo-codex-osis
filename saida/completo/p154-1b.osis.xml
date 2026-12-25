@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p154-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.8">
+<verse osisID="1Kgs.8.12"><milestone type="line" n="15"/>אָ֖ז אָמַ֣ר שְׁלֹמֹ֑ה יְהוָ֣ה אָמַ֔ר <milestone type="line" n="16"/>לִשְׁכֹּ֖ן בָּעֲרָפֶֽל</verse>
+<verse osisID="1Kgs.8.13">בָּנֹ֥ה בָנִ֛יתִי <milestone type="line" n="17"/>בֵּ֥ית זְבֻ֖ל לָ֑ךְ מָכ֥וֹן לְשִׁבְתְּךָ֖ <milestone type="line" n="18"/>עוֹלָמִֽים</verse>
+<verse osisID="1Kgs.8.14">וַיַּסֵּ֤ב הַמֶּ֨לֶךְ֙ אֶת־<milestone type="line" n="19"/>פָּנָ֔יו וַיְבָ֕רֶךְ אֵ֖ת כָּל־קְהַ֣ל <milestone type="line" n="20"/>יִשְׂרָאֵ֑ל וְכָל־קְהַ֥ל יִשְׂרָאֵ֖ל <milestone type="line" n="21"/>עֹמֵֽד</verse>
+<verse osisID="1Kgs.8.15">וַיֹּ֗אמֶר בָּר֤וּךְ יְהוָה֙ <milestone type="line" n="22"/>אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר֙ דִּבֶּ֣ר <milestone type="line" n="23"/>בְּפִ֔יו אֵ֖ת דָּוִ֣ד אָבִ֑י וּבְיָד֥וֹ <milestone type="line" n="24"/>מִלֵּ֖א לֵאמֹֽר</verse>
+<verse osisID="1Kgs.8.16">מִן־הַיּ֗וֹם <milestone type="line" n="25"/>אֲשֶׁ֨ר הוֹצֵ֜אתִי אֶת־עַמִּ֣י <milestone type="line" n="26"/>אֶת־<seg type="x-duvidosa">יִשְׂרָאֵל֮</seg> מִמִּצְרַיִם֒ לֹֽא־<milestone type="line" n="27"/><seg type="x-duvidosa">בָחַ֣רְתִּי</seg> בְעִ֗יר מִכֹּל֙ שִׁבְטֵ֣י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

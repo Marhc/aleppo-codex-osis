@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+1ff02d21e5,variante?,vogais acentos,1,בְּ[גֹ֔],גֹ֔,גֹ֔,גָ,,certeza
+6b0113b6ec,leitura,consoantes,1,[חֶ],חֶ,רֶן,דִים֙בְּגֹ֔רֶן,,certeza
+0c8172cf71,leitura,consoantes,4,בֶ֥[ן־],ן־,ז,ן־,,certeza
+1fc49d7dbe,conferir,,4,כְּנַ[עֲ]נָ֖ה,עֲ,עֲ,עֲ,,certeza
+1e66823505,leitura,acentos,5,[כֹּ]ה־,כֹּ,כֹּ֥,כֹּֽ,,certeza
+0140486c0d,conferir,,6,[אֲ]רָ֖ם,אֲ,אֲ,אֲ,,certeza
+478be7c956,leitura,acentos,7,וְ[כָ֨]ל־,כָ֨,כָ,כָ,,certeza
+24229e879f,leitura,consoantes,7,נִ[בְּ]אִ֥ים,בְּ,כְּ,בְּ,,certeza
+6745fff963,conferir,,8,[עֲ]לֵ֞ה,עֲ,עֲ,עֲ,,certeza
+df08b116ac,leitura,vogais,8,עֲ[לֵ֞]ה,לֵ֞,ל֞,לֵ֞,,certeza
+5141ea6d2e,conferir,,11,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+9949f787a8,variante?,acentos,13,[פֶּ]ה־,פֶּ,פֶּ,פֶּֽ,,certeza
+9591966a85,variante?,acentos,14,יְ[הִ]י־,הִ,הִ,הִֽ,,certeza
+64d3c9e429,leitura,acentos,15,דְבָרְי[ךָ],ךָ,ךָ֗,ךָ֗,,certeza
+df6fae2430,leitura,acentos,17,יְה[וָ֔]ה,וָ֔,וָ֕,וָ֕,,certeza
+4077f178de,leitura,vogais acentos,17,[כִּ֠]י,כִּ֠,כִ֞,כִּ֠,,certeza
+8330d7dab0,conferir,,17,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+8f922035d5,leitura,acentos,17,יֹא[מַ֧]ר,מַ֧,מַ֤,מַ֧,,certeza
+dd60f4c0ff,leitura,acentos,18,אֵ[לַ֖]י,לַ֖,לַ֥,לַ֖,,certeza
+478411ea0f,conferir,,18,[אֲ]דַבֵּ֥ר,אֲ,אֲ,אֲ,,certeza
+b83dff3d1d,leitura,consoantes,19,וַיָּ[כ]וֹא֘,כ,ב,ב,,certeza
+cfcb5e7ddc,leitura,acentos,19,הַמֶּלֶ[ךְ֒],ךְ֒,ךְ֘,ךְ֒,,certeza
+4bbf417bda,variante?,acentos,20,מִיכָ֨יְה[וּ],וּ,וּ,וּ֙,,certeza
+36ba9f8ca3,conferir,,20,[הֲ]נֵלֵ֞ךְ,הֲ,הֲ,הֲ,,certeza
+d7954ecf24,conferir,,22,נֶ[חְ]דָּ֑ל,חְ,חְ,חְ,,certeza
+a4eb98ab76,conferir,,23,[עֲ]לֵ֣ה,עֲ,עֲ,עֲ,,certeza
+de22abdf27,leitura,acentos,25,עַ[ד־],ד־,ד֒־,ד־,,certeza
+a96cbae43c,conferir,,26,[אֲ]נִ֣י,אֲ,אֲ,אֲ,,certeza
+e4390ada67,variante?,consoantes,26,מַשְׁבִּ[י]עֶ֑ךָ,י,י,,,certeza
+264ea9cee6,variante?,acentos,26,[אֲ]שֶׁר,אֲ,אֲ,אֲ֠,,certeza
+057b16cb4b,conferir,,27,[אֱ]מֶ֖ת,אֱ,אֱ,אֱ,,certeza
+ab4b3ae6b9,leitura,consoantes,28,[בְּ]שֵׁ֥ם,בְּ,כְּ,בְּ,,certeza
+de9d36bd25,qere esperado,qere,15,דְבָרְיךָ,sem nota,sem nota,דברך,,revisar

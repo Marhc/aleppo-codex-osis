@@ -1,0 +1,6 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+13604a1e14,leitura,acentos,1,הַשְּׁמִי[נִ֔]י,נִ֔,נִ֗,נִ֔,,certeza
+b8cd1b39a0,variante?,consoantes,1,[כַּ]חֹ֖דֶשׁ,כַּ,כַּ,בַּ,,certeza
+08040ed726,conferir,,1,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+c601901c65,variante?,vogais,2,מִלִּ[בֹּ֑]ד,בֹּ֑,בֹּ֑,בּ֑,,certeza
+3c01a3711b,qere esperado,qere,2,מִלִּבֹּ֑ד,sem nota,sem nota,מלבו,,revisar

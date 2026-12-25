@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p147-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.3">
+<verse osisID="1Kgs.3.24"><milestone type="line" n="19"/>ויאמר המלך קחו לי חרב <milestone type="line" n="20"/>ויבאו החרב לפני המלך</verse>
+<verse osisID="1Kgs.3.25"><milestone type="line" n="21"/>ויאמר המלך גזרו את הילד <milestone type="line" n="22"/>החי לשנים ותנו את החצי <milestone type="line" n="23"/>לאחת <seg type="x-duvidosa">ואת</seg> החצי לאחת</verse>
+<verse osisID="1Kgs.3.26"><milestone type="line" n="24"/>ותאמר האשה אשר בנה <milestone type="line" n="25"/>החי אל <seg type="x-duvidosa">המלך</seg> כי נכמרו <milestone type="line" n="26"/>רחמיה על בנה ותאמר בי <milestone type="line" n="27"/>אדני תנו לה את הילוד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

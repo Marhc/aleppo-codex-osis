@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p175-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.20">
+<verse osisID="1Kgs.20.29"><milestone type="line" n="1"/>רגלי ביום אחד</verse>
+<verse osisID="1Kgs.20.30">וינסו הנותרים <milestone type="line" n="2"/>אפקה אל העיר ותפל <milestone type="line" n="3"/>החומה על עשרים ושבעה <milestone type="line" n="4"/>אלף איש הנותרים ובן הדד <milestone type="line" n="5"/>נס ויבא אל העיר חדר <milestone type="line" n="6"/>בחדר</verse>
+<verse osisID="1Kgs.20.31">ויאמרו אליו עבדיו <milestone type="line" n="7"/><seg type="x-duvidosa">הנה</seg> נא שמענו כי מלכי <milestone type="line" n="8"/>בית ישראל כי מלכי חסד <milestone type="line" n="9"/>הם נשימה נא שקים <milestone type="line" n="10"/>במתנינו וחבלים בראשנו <milestone type="line" n="11"/>ונצא אל מלך ישראל <milestone type="line" n="12"/>אולי יחיה את נפשך</verse>
+<verse osisID="1Kgs.20.32"><milestone type="line" n="13"/>ויחגרו שקים במתניהם <milestone type="line" n="14"/>וחבלים בראשיהם ויבאו <milestone type="line" n="15"/>אל מלך ישראל ויאמרו <milestone type="line" n="16"/>עבדך בן הדד אמר תחי <milestone type="line" n="17"/>נא נפשי ויאמר העודנו חי <milestone type="line" n="18"/>אחי הוא</verse>
+<verse osisID="1Kgs.20.33">והאנשים ינחשו <milestone type="line" n="19"/>וימהרו ויחלטו הממנו <milestone type="line" n="20"/><seg type="x-duvidosa">ויאמרו</seg> אחיך בן הדד <milestone type="line" n="21"/>ויאמר באו קחהו ויצא <milestone type="line" n="22"/>אליו בן הדד ויעלהו על <milestone type="line" n="23"/>המרכבה</verse>
+<verse osisID="1Kgs.20.34">ויאמר אליו <milestone type="line" n="24"/>הערים אשר לקח אבי <milestone type="line" n="25"/>מאת אביך אשיב <seg type="x-duvidosa">וחוצות</seg> <milestone type="line" n="26"/>תשים לך בדמשק <seg type="x-duvidosa">כאשר</seg> <milestone type="line" n="27"/>שם אבי בשמרון ואני <milestone type="line" n="28"/>בברית אשלחך ויכרת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

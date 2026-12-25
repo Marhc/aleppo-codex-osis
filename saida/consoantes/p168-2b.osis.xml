@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p168-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.16">
+<verse osisID="1Kgs.16.8"><milestone type="line" n="5"/>בשנת עשרים ושש שנה <milestone type="line" n="6"/>לאסא מלך יהודה מלך <milestone type="line" n="7"/>אלה בן בעשא על ישראל <milestone type="line" n="8"/>בתרצה שנתים</verse>
+<verse osisID="1Kgs.16.9">ויקשר <milestone type="line" n="9"/>עליו עבדו זמרי שר מחצית <milestone type="line" n="10"/>הרכב והוא בתרצה שתה <milestone type="line" n="11"/>שכור בית ארצא אשר <milestone type="line" n="12"/>על הבית בתרצה</verse>
+<verse osisID="1Kgs.16.10">ויבא <milestone type="line" n="13"/>זמרי ויכהו וימיתהו <milestone type="line" n="14"/>בשנת עשרים ושבע <milestone type="line" n="15"/>לאסא מלך יהודה וימלך <milestone type="line" n="16"/>תחתיו</verse>
+<verse osisID="1Kgs.16.11">ויהי במלכו כשבתו <milestone type="line" n="17"/>על כסאו הכה את כל בית <milestone type="line" n="18"/>בעשא <seg type="x-duvidosa">לא</seg> השאיר לו <milestone type="line" n="19"/>משתין בקיר וגאליו <milestone type="line" n="20"/>ורעהו</verse>
+<verse osisID="1Kgs.16.12">וישמד זמרי את <milestone type="line" n="21"/>כל בית בעשא כדבר יהוה <milestone type="line" n="22"/>אשר <seg type="x-duvidosa">דבר</seg> אל <seg type="x-duvidosa">בעשא</seg> ביד <milestone type="line" n="23"/>יהוא הנביא</verse>
+<verse osisID="1Kgs.16.13">אל כל חטאות <milestone type="line" n="24"/>בעשא וחטאות אלה בנו <milestone type="line" n="25"/>אשר חטאו ואשר <milestone type="line" n="26"/>החטיאו את ישראל <milestone type="line" n="27"/>להכעיס את יהוה אלהי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p140-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.23">
+<verse osisID="2Sam.23.34"><milestone type="line" n="14"/>הגלני</verse>
+<verse osisID="2Sam.23.35"><seg type="x-ketiv"><seg type="x-duvidosa">חצרו</seg></seg><note type="variant" subType="x-incerta"><catchWord>חצרו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="15"/>הכרמלי פערי <milestone type="line" n="16"/>הארבי</verse>
+<verse osisID="2Sam.23.36">יגאל <milestone type="line" n="17"/>בן נתן מצבה בני <milestone type="line" n="18"/>הגדי</verse>
+<verse osisID="2Sam.23.37">צלק <milestone type="line" n="19"/>העמני נחרי <milestone type="line" n="20"/>הבארתי <seg type="x-ketiv">נשאי</seg><note type="variant" subType="x-incerta"><catchWord>נשאי</catchWord><rdg type="x-qere-sem-nota"/></note> כלי יואב <milestone type="line" n="21"/>בן צריה</verse>
+<verse osisID="2Sam.23.38">עירא <milestone type="line" n="22"/>היתרי גרב <milestone type="line" n="23"/>היתרי</verse>
+<verse osisID="2Sam.23.39">אוריה <milestone type="line" n="24"/>החתי כל שלשים ושבעה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

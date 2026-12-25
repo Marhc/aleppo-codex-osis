@@ -1,0 +1,18 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+3d2e5f17fc,leitura,vogais,14,הַגִּ[לֹ]נִ֥י,לֹ,לְ,לֹ,,certeza
+fc1d293374,leitura,vogais,14,חֶצְ[רַ]וּ֨,רַ,ר,רַ,,certeza
+aecdc81992,leitura,vogais acentos,14,חֶצְרַ[וּ֨],וּ֨,ו֨,ו,,certeza
+1e8ef04dec,conferir,,15,פַּ[עֲ]רַ֖י,עֲ,עֲ,עֲ,,certeza
+76fa72792a,leitura,consoantes,16,הָאַרְבִּ֥י[ם],ם,אוּוְחיְא֥וּט,,,certeza
+7d472bb322,leitura,consoantes,18,הַגָּ[]דִ֥י,,רִ֥יאָ,,,certeza
+b8b4d6037a,leitura,vogais acentos,18,הַגָּ[דִ֥]י,דִ֥,ד,דִֽ,,certeza
+082c3855c0,leitura,consoantes,18,הַגָּדִ֥[]י,,י,,,certeza
+7b081dbcc8,leitura,consoantes,19,הָעַמֹּנִ֑י[ו],ו,אֶאא֤אן,,,certeza
+56e759ab91,conferir,,19,נַ[חְ]רַי֨,חְ,חְ,חְ,,certeza
+949c6a04d0,leitura,acentos,20,נֹ[שֵׂ֗]אי,שֵׂ֗,שֵׂ,שֵׂ֕,,certeza
+01270af644,leitura,consoantes,21,צְ[כֻ]יָ֥הסִ,כֻ,רָ,רֻ,,certeza
+07f3302f66,leitura,consoantes,21,צְכֻיָ֥ה[סִ],סִ,הִ,,,certeza
+41dec28f6c,leitura,consoantes,22,[]גָּרֵ֖ב,,ן,י,,certeza
+e8c3919294,variante?,acentos,24,[הַ]חִתִּ֔י,הַ,הַ,הַֽ,,certeza
+64450e9fcb,qere esperado,qere,14,חֶצְרַוּ֨,sem nota,sem nota,חצרי,,revisar
+26178e7401,qere esperado,qere,20,נֹשֵׂ֗אי,sem nota,sem nota,נשא,,revisar

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p161-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.11">
+<verse osisID="1Kgs.11.29"><milestone type="line" n="1"/><seg type="x-duvidosa">לְ</seg> <seg type="x-duvidosa">םוַיִּמְצָ֣אאֹת֡וֹאֲחִיָּה֩הַשִּׁילֹנִ֨יהַנָּבִ֜יאבַּדֶּ֗רֶךְוְה֤וּאמִתְכַּסֶּה֙בְּשַׂלְמָ֣החֲדָשָׁ֔הוּשְׁנֵיהֶ֥םלְבַ</seg> דָּ֖ם בַּשָּׂדֶֽה</verse>
+<verse osisID="1Kgs.11.30">וַיִּתְפֹּ֣שׂ אֲחִיָּ֔ה <milestone type="line" n="2"/>בַּשַּׂלְמָ֥ה הַחֲדָשָׁ֖ה אֲשֶׁ֣ר <milestone type="line" n="3"/>עָלָ֑יו וַיִּ֨קְרָעֶ֔הָ שְׁנֵ֥ים עָשָׂ֖ר <milestone type="line" n="4"/>קְרָעִֽים</verse>
+<verse osisID="1Kgs.11.31">וַיֹּ֨אמֶר֙ לְיָֽרָבְעָ֔ם קַח־<milestone type="line" n="5"/>לְךָ֖ עֲשָׂרָ֣ה קְרָעִ֑ים כִּ֣י כֹה֩ <milestone type="line" n="6"/>אָמַ֨ר יְהוָ֜ה אֱלֹהֵ֣י יִשְׂרָאֵ֗ל <milestone type="line" n="7"/>הִנְנִ֨י קֹרֵ֤עַ אֶת־הַמַּמְלָכָה֙ <milestone type="line" n="8"/>מִיַּ֣ד שְׁלֹמֹ֔ה וְנָתַתִּ֣י לְךָ֔ אֵ֖ת <milestone type="line" n="9"/>עֲשָׂרָ֥ה הַשְּׁבָטִֽים</verse>
+<verse osisID="1Kgs.11.32">וְהַשֵּׁ֥בֶט <milestone type="line" n="10"/>הָאֶחָ֖ד יִֽהְיֶה־לּ֑וֹ לְמַ֣עַן׀ עַבְדִּ֣י <milestone type="line" n="11"/>דָוִ֗ד וּלְמַ֨עַן֙ יְר֣וּשָׁלִַ֔ם הָעִיר֙ <milestone type="line" n="12"/>אֲשֶׁ֣ר בָּחַ֣רְתִּי בָ֔הּ מִכֹּ֖ל <milestone type="line" n="13"/>שִׁבְטֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="1Kgs.11.33">יַ֣עַן׀ אֲשֶׁ֣ר <milestone type="line" n="14"/>עֲזָב֗וּנִי וַיִּֽשְׁתַּחֲווּ֮ לְעַשְׁתֹּרֶת֮ <milestone type="line" n="15"/>אֱלֹהֵ֣י <seg type="x-duvidosa">צִדֹנִין֒</seg> לִכְמוֹשׁ֙ אֱלֹהֵ֣י <milestone type="line" n="16"/>מוֹאָ֔ב וּלְמִלְכֹּ֖ם אֱלֹהֵ֣י בְנֵֽי־<milestone type="line" n="17"/>עַמּ֑וֹן <seg type="x-duvidosa">וְלֹא־</seg>הָלְכ֣וּ בִדְרָכַ֗י <milestone type="line" n="18"/>לַעֲשׂ֨וֹת הַיָּשָׁ֧ר בְּעֵינַ֛י וְחֻקֹּתַ֥י <milestone type="line" n="19"/>וּמִשְׁפָּטַ֖י כְּדָוִ֥ד אָבִֽיו</verse>
+<verse osisID="1Kgs.11.34"><seg type="x-duvidosa">וְלֹא־</seg><milestone type="line" n="20"/>אֶקַּ֥ח אֶת־כָּל־הַמַּמְלָכָ֖ה <milestone type="line" n="21"/>מִיָּד֑וֹ כִּ֣י׀ נָשִׂ֣יא אֲשִׁתֶ֗נּוּ כֹּ֚ל <milestone type="line" n="22"/>יְמֵ֣י חַיָּ֔יו לְמַ֨עַן דָּוִ֤ד עַבְדִּי֙ <milestone type="line" n="23"/>אֲשֶׁ֣ר בָּחַ֣רְתִּי אֹת֔וֹ אֲשֶׁ֥ר <milestone type="line" n="24"/>שָׁמַ֖ר מִצְוֺתַ֥י וְחֻקֹּתָֽי</verse>
+<verse osisID="1Kgs.11.35">וְלָקַחְתִּ֥י <milestone type="line" n="25"/>הַמְּלוּכָ֖ה מִיַּ֣ד בְּנ֑וֹ וּנְתַתִּ֣יהָ <milestone type="line" n="26"/>לְּךָ֔ אֵ֖ת עֲשֶׂ֥רֶת הַשְּׁבָטִֽים</verse>
+<verse osisID="1Kgs.11.36"><milestone type="line" n="27"/>וְלִבְנ֖וֹ אֶתֵּ֣ן שֵֽׁבֶט־אֶחָ֑ד <milestone type="line" n="28"/>לְמַ֣עַן הֱיֽוֹת־נִ֣יר <seg type="x-duvidosa">לְדָֽוִיד־</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

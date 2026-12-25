@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p154-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.8">
+<verse osisID="1Kgs.8.12"><milestone type="line" n="15"/>אז אמר שלמה יהוה אמר <milestone type="line" n="16"/>לשכן בערפל</verse>
+<verse osisID="1Kgs.8.13">בנה בניתי <milestone type="line" n="17"/>בית זבל לך מכון לשבתך <milestone type="line" n="18"/>עולמים</verse>
+<verse osisID="1Kgs.8.14">ויסב המלך את <milestone type="line" n="19"/>פניו ויברך את כל קהל <milestone type="line" n="20"/>ישראל וכל קהל ישראל <milestone type="line" n="21"/>עמד</verse>
+<verse osisID="1Kgs.8.15">ויאמר ברוך יהוה <milestone type="line" n="22"/>אלהי ישראל אשר דבר <milestone type="line" n="23"/>בפיו את דוד אבי ובידו <milestone type="line" n="24"/>מלא לאמר</verse>
+<verse osisID="1Kgs.8.16">מן היום <milestone type="line" n="25"/>אשר הוצאתי את עמי <milestone type="line" n="26"/>את <seg type="x-duvidosa">ישראל</seg> ממצרים לא <milestone type="line" n="27"/><seg type="x-duvidosa">בחרתי</seg> בעיר מכל שבטי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

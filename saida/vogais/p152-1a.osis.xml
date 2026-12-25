@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p152-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.7">
+<verse osisID="1Kgs.7.18"><milestone type="line" n="1"/>וּשְׁנֵי טוּרִים סָבִיב עַל הַשְּׂבָכָה <milestone type="line" n="2"/>הָאֶחָת לְכַסּוֹת אֶת הַכֹּתָרֹת <milestone type="line" n="3"/>אֲשֶׁר עַל רֹאשׁ <seg type="x-duvidosa">הָרִמֹּנִים</seg> וְכֵן <milestone type="line" n="4"/>עָשָׂה לַכֹּתֶרֶת הַשֵּׁנִית</verse>
+<verse osisID="1Kgs.7.19"><seg type="x-duvidosa">וְכֹתָרֹת</seg> <milestone type="line" n="5"/>אֲשֶׁר עַל רֹאשׁ הָעַמּוּדִים <milestone type="line" n="6"/>מַעֲשֵׂה שׁוּשַׁן <seg type="x-duvidosa">בָּאוּלָם</seg> <milestone type="line" n="7"/>אַרְבַּע אַמּוֹת</verse>
+<verse osisID="1Kgs.7.20">וְכֹתָרֹת עַל <milestone type="line" n="8"/>שְׁנֵי הָעַמּוּדִים גַּם מִמַּעַל <milestone type="line" n="9"/>מִלְּעֻמַּת הַבֶּטֶן אֲשֶׁר לְעֵבֶר <milestone type="line" n="10"/><seg type="x-ketiv">שְּׂבָכָה</seg><note type="variant" subType="x-incerta"><catchWord>שבכה</catchWord><rdg type="x-qere-sem-nota"/></note> וְהָרִמּוֹנִים מָאתַיִם <milestone type="line" n="11"/>טֻרִים סָבִיב עַל הַכֹּתֶרֶת <milestone type="line" n="12"/>הַשֵּׁנִית</verse>
+<verse osisID="1Kgs.7.21">וַיָּקֶם אֶת הָעַמֻּדִים <milestone type="line" n="13"/>לְאֻלָם הַהֵיכָל וַיָּקֶם אֶת <milestone type="line" n="14"/>הָעַמּוּד הַיְמָנִי וַיִּקְרָא אֶת <milestone type="line" n="15"/>שְׁמוֹ יָכִין וַיָּקֶם אֶת הָעַמּוּד <milestone type="line" n="16"/>הַשְּׂמָאלִי וַיִּקְרָא אֶת שְׁמוֹ <milestone type="line" n="17"/>בֹּעַז</verse>
+<verse osisID="1Kgs.7.22">וְעַל רֹאשׁ הָעַמּוּדִים <milestone type="line" n="18"/>מַעֲשֵׂה שׁוֹשָׁן וַתִּתֹּם <milestone type="line" n="19"/>מְלֶאכֶת הָעַמּוּדִים</verse>
+<verse osisID="1Kgs.7.23">וַיַּעַשׂ <milestone type="line" n="20"/>אֶת הַיָּם מוּצָק עֶשֶׂר בָּאַמָּה <milestone type="line" n="21"/>מִשְּׂפָתוֹ עַד שְׂפָתוֹ עָגֹל <milestone type="line" n="22"/>סָבִיב וְחָמֵשׁ בָּאַמָּה קוֹמָתוֹ <milestone type="line" n="23"/><seg type="x-ketiv"><seg type="x-duvidosa">וְקָוה</seg></seg><note type="variant" subType="x-incerta"><catchWord>וקוה</catchWord><rdg type="x-qere-sem-nota"/></note> שְׁלֹשִׁים <seg type="x-duvidosa">בָּאַמָּה</seg> יָסֹב <milestone type="line" n="24"/>אֹתוֹ סָבִיב</verse>
+<verse osisID="1Kgs.7.24">וּפְקָעִים מִתַּחַת <milestone type="line" n="25"/>לִשְׂפָתוֹ סָבִיב <seg type="x-duvidosa">סֹבְבִים</seg> אֹתוֹ <milestone type="line" n="26"/>עֶשֶׂר <seg type="x-duvidosa">בָּאַמָּה</seg> מַקִּפִים אֶת <milestone type="line" n="27"/>הַיָּם סָבִיב שְׁנֵי טוּרִים <milestone type="line" n="28"/>הַפְּקָעִים <seg type="x-duvidosa">יְצֻקִים</seg> <seg type="x-duvidosa">בִּיצֻקָתוֹ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

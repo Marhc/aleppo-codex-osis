@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p145-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.2">
+<verse osisID="1Kgs.2.23"><milestone type="line" n="1"/>וכה יוסיף כי בנפשו דבר <milestone type="line" n="2"/><seg type="x-duvidosa">אדניהו</seg> את הדבר הזה</verse>
+<verse osisID="1Kgs.2.24">ועתה <milestone type="line" n="3"/>חי <seg type="x-duvidosa">יהוה</seg> אשר הכינני <milestone type="line" n="4"/><seg type="x-ketiv"><seg type="x-duvidosa">ויושיביני</seg></seg><note type="variant" subType="x-incerta"><catchWord>ויושיביני</catchWord><rdg type="x-qere-sem-nota"/></note> על כסא דוד אבי <milestone type="line" n="5"/>ואשר עשה לי בית כאשר <milestone type="line" n="6"/>דבר <seg type="x-duvidosa">כי</seg> היום יומת אדניהו</verse>
+<verse osisID="1Kgs.2.25"><milestone type="line" n="7"/>וישלח המלך שלמה ביד <milestone type="line" n="8"/>בניהו בן יהוידע ויפגע בו <milestone type="line" n="9"/>וימת</verse>
+<verse osisID="1Kgs.2.26">ולאביתר <milestone type="line" n="10"/>הכהן אמר המלך ענתת לך <milestone type="line" n="11"/>על שדיך כי איש מות אתה <milestone type="line" n="12"/>וביום <seg type="x-duvidosa">הזה</seg> לא אמיתך כי <milestone type="line" n="13"/>נשאת את ארון <seg type="x-duvidosa">אדני</seg> יהוה <milestone type="line" n="14"/><seg type="x-duvidosa">לפני</seg> דוד אבי וכי התענית <milestone type="line" n="15"/>בכל אשר התענה אבי</verse>
+<verse osisID="1Kgs.2.27"><milestone type="line" n="16"/>ויגרש שלמה את אביתר <milestone type="line" n="17"/><seg type="x-duvidosa">מהיות</seg> <seg type="x-duvidosa">כהן</seg> <seg type="x-duvidosa">ליהוה</seg> למלא <milestone type="line" n="18"/>את <seg type="x-duvidosa">דבר</seg> <seg type="x-duvidosa">יהוה</seg> אשר דבר <milestone type="line" n="19"/>על בית עלי בשלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

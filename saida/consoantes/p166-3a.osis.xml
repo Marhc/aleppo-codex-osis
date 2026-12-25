@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p166-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.15">
+<verse osisID="1Kgs.15.4"><milestone type="line" n="1"/>בירושלם להקים את <seg type="x-duvidosa">בנו</seg> <milestone type="line" n="2"/>אחריו ולהעמיד את <milestone type="line" n="3"/>ירושלם</verse>
+<verse osisID="1Kgs.15.5">אשר עשה <seg type="x-duvidosa">דוד</seg> <milestone type="line" n="4"/>את הישר בעיני יהוה <seg type="x-duvidosa">ולא</seg> <milestone type="line" n="5"/>סר מכל אשר צוהו כל ימי <milestone type="line" n="6"/>חייו רק בדבר אוריה <seg type="x-duvidosa">החתי</seg></verse>
+<verse osisID="1Kgs.15.6"><milestone type="line" n="7"/>ומלחמה היתה בין רחבעם <milestone type="line" n="8"/>ובין ירבעם כל ימי חייו</verse>
+<verse osisID="1Kgs.15.7"><seg type="x-duvidosa">ויתר</seg> <milestone type="line" n="9"/>דברי אבים וכל אשר עשה <milestone type="line" n="10"/><seg type="x-duvidosa">הלוא</seg> הם כתובים על ספר <milestone type="line" n="11"/>דברי הימים למלכי יהודה <milestone type="line" n="12"/>ומלחמה היתה בין אבים <milestone type="line" n="13"/>ובין ירבעם</verse>
+<verse osisID="1Kgs.15.8">וישכב אבים <milestone type="line" n="14"/>עם אבתיו ויקברו אתו <milestone type="line" n="15"/>בעיר דוד וימלך אסא בנו <milestone type="line" n="16"/>תחתיו</verse>
+<verse osisID="1Kgs.15.9"><milestone type="line" n="17"/>ובשנת עשרים לירבעם <milestone type="line" n="18"/>מלך ישראל מלך אסא <milestone type="line" n="19"/>מלך יהודה</verse>
+<verse osisID="1Kgs.15.10"><seg type="x-duvidosa">וארבעים</seg> <milestone type="line" n="20"/>ואחת שנה מלך בירושלם <milestone type="line" n="21"/>ושם אמו מעכה בת <milestone type="line" n="22"/>אבישלום</verse>
+<verse osisID="1Kgs.15.11">ויעש אסא <milestone type="line" n="23"/>הישר בעיני יהוה כדוד <milestone type="line" n="24"/>אביו</verse>
+<verse osisID="1Kgs.15.12">ויעבר הקדשים <milestone type="line" n="25"/>מן הארץ <seg type="x-duvidosa">ויסר</seg> את כל <milestone type="line" n="26"/>הגללים אשר עשו אבתיו</verse>
+<verse osisID="1Kgs.15.13"><milestone type="line" n="27"/><seg type="x-duvidosa">וגם</seg> את מעכה אמו <seg type="x-duvidosa">ויסרה</seg> <milestone type="line" n="28"/>מגבירה אשר עשתה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

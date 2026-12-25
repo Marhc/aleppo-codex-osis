@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p168-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.16">
+<verse osisID="1Kgs.16.13"><milestone type="line" n="1"/>ישראל בהבליהם</verse>
+<verse osisID="1Kgs.16.14">ויתר <milestone type="line" n="2"/>דברי אלה וכל אשר עשה <milestone type="line" n="3"/><seg type="x-duvidosa">הלוא</seg> הם כתובים על <milestone type="line" n="4"/>ספר דברי הימים למלכי <milestone type="line" n="5"/>ישראל</verse>
+<verse osisID="1Kgs.16.15"><milestone type="line" n="6"/>בשנת עשרים ושבע שנה <milestone type="line" n="7"/>לאסא מלך יהודה מלך <milestone type="line" n="8"/>זמרי שבעת ימים בתרצה <milestone type="line" n="9"/>והעם חנים על גבתון אשר <milestone type="line" n="10"/>לפלשתים</verse>
+<verse osisID="1Kgs.16.16">וישמע העם <milestone type="line" n="11"/>החנים לאמר קשר זמרי <milestone type="line" n="12"/>וגם הכה את המלך וימלכו <milestone type="line" n="13"/><seg type="x-duvidosa">כל</seg> ישראל את עמרי שר <milestone type="line" n="14"/>צבא על ישראל ביום <milestone type="line" n="15"/>ההוא במחנה</verse>
+<verse osisID="1Kgs.16.17">ויעלה <milestone type="line" n="16"/>עמרי וכל ישראל עמו <milestone type="line" n="17"/>מגבתון ויצרו על תרצה</verse>
+<verse osisID="1Kgs.16.18"><milestone type="line" n="18"/>ויהי כראות זמרי <seg type="x-duvidosa">כי</seg> נלכדה <milestone type="line" n="19"/>העיר ויבא אל ארמון בית <milestone type="line" n="20"/>המלך וישרף עליו את <milestone type="line" n="21"/>בית מלך באש וימת</verse>
+<verse osisID="1Kgs.16.19">על <milestone type="line" n="22"/><seg type="x-ketiv">חטאתו</seg><note type="variant" subType="x-incerta"><catchWord>חטאתו</catchWord><rdg type="x-qere-sem-nota"/></note> אשר <seg type="x-duvidosa">חטא</seg> <milestone type="line" n="23"/>לעשות הרע בעיני יהוה <milestone type="line" n="24"/>ללכת בדרך ירבעם <milestone type="line" n="25"/>ובחטאתו אשר עשה <milestone type="line" n="26"/>להחטיא את ישראל</verse>
+<verse osisID="1Kgs.16.20"><milestone type="line" n="27"/><seg type="x-duvidosa">ויתר</seg> דברי זמרי וקשרו <milestone type="line" n="28"/>אשר קשר <seg type="x-duvidosa">הל</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>
