@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p317-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.49">
+<verse osisID="Jer.49.25"><milestone type="line" n="1"/>איך לא עזבה עיר <seg type="x-ketiv">תהלה</seg><note type="variant" subType="x-incerta"><catchWord>תהלה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="2"/>קרית משושי</verse>
+<verse osisID="Jer.49.26">לכן יפלו <milestone type="line" n="3"/>בחוריה ברחבתיה וכל <milestone type="line" n="4"/>אנשי המלחמה ידמו <milestone type="line" n="5"/>ביום ההוא נאם יהוה <milestone type="line" n="6"/>צבאות</verse>
+<verse osisID="Jer.49.27">והצתי אש <milestone type="line" n="7"/>בחומת דמשק ואכלה <milestone type="line" n="8"/>ארמנות בן הדד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

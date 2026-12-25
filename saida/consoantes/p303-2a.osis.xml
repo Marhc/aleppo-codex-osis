@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p303-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.37">
+<verse osisID="Jer.37.9"><milestone type="line" n="1"/>לא ילכו</verse>
+<verse osisID="Jer.37.10">כי אם הכיתם <milestone type="line" n="2"/>כל חיל כשדים הנלחמים <milestone type="line" n="3"/>אתכם ונשארו בם אנשים <milestone type="line" n="4"/>מדקרים איש <seg type="x-duvidosa">באהלו</seg> <milestone type="line" n="5"/>יקומו ושרפו את העיר <milestone type="line" n="6"/>הזאת באש</verse>
+<verse osisID="Jer.37.11">והיה בהעלות <milestone type="line" n="7"/>חיל הכשדים מעל ירושלם <milestone type="line" n="8"/>מפני חיל פרעה</verse>
+<verse osisID="Jer.37.12"><milestone type="line" n="9"/>ויצא ירמיהו מירושלם <milestone type="line" n="10"/>ללכת ארץ בנימן לחלק <milestone type="line" n="11"/>משם בתוך העם</verse>
+<verse osisID="Jer.37.13"><seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="12"/>הוא בשער בנימן ושם <milestone type="line" n="13"/>בעל פקדת ושמו יראייה <milestone type="line" n="14"/>בן שלמיה בן חנניה <milestone type="line" n="15"/>ויתפש את ירמיהו הנביא <milestone type="line" n="16"/>לאמר אל הכשדים אתה <milestone type="line" n="17"/>נפל</verse>
+<verse osisID="Jer.37.14">ויאמר ירמיהו שקר <milestone type="line" n="18"/>אינני נפל על הכשדים <milestone type="line" n="19"/>ולא שמע אליו ויתפש <milestone type="line" n="20"/>יראייה בירמיהו ויבאהו <milestone type="line" n="21"/>אל השרים</verse>
+<verse osisID="Jer.37.15">ויקצפו <milestone type="line" n="22"/>השרים על ירמיהו והכו <milestone type="line" n="23"/>אתו ונתנו אותו בית <milestone type="line" n="24"/>האסור בית יהונתן הספר <milestone type="line" n="25"/>כי אתו עשו לבית הכלא</verse>
+<verse osisID="Jer.37.16"><milestone type="line" n="26"/>כי בא ירמיהו אל בית <milestone type="line" n="27"/>הבור ואל החניות וישב <milestone type="line" n="28"/>שם ירמיהו ימים רבים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

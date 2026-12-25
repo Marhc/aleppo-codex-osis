@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+a51c2b16a9,leitura,vogais acentos,1,פְ[קֻ֖]הוַג,קֻ֖,קֶ,קֻ,,certeza
+d6a57f7ec5,leitura,consoantes,1,פְקֻ֖[ה]וַג,ה,ח,ח֗,,certeza
+731489ad01,leitura,vogais,1,פְקֻ֖ה[וַ]ג,וַ,ו,וֹ,,certeza
+8b9afdbc69,leitura,consoantes,1,פְקֻ֖הוַ[ג],ג,נ,ת,,certeza
+0014cbdf04,leitura,consoantes,1,עַ[קלָּ֑־]ל־,קלָּ֑־,קָ,ל־כָּ,,certeza
+6705e03384,leitura,vogais acentos,1,דַּרְ[כִ֥]י,כִ֥,כֵ,כֵ,,certeza
+82055371ca,variante?,acentos,1,דַּרְכִ֥[י],י,י,י֙,,certeza
+e434f0e476,leitura,consoantes,2,[י],י,גָבָּ֖א,אָדָ֔ם,,certeza
+a47d4b2bb1,variante?,vogais,2,[לְ]תֵ֤ת,לְ,לְ,לָ,,certeza
+dcab6f8c41,leitura,vogais acentos,2,[כִּ]דְרָכָ֔יו,כִּ,כַּ֥,כִּ,,certeza
+3b77eff9b5,leitura,consoantes,3,[לֶתֵ֥]י,לֶתֵ֥,אְ֥,וְכִפְרִ֖,,certeza
+a936662280,conferir,,3,מַ[עֲ]לָלָ֥יו,עֲ,עֲ,עֲ,,certeza
+bc37907f39,variante?,vogais,3,[אְ]שֶׁר־,אְ,אְ,אֲ,,certeza
+2ff64fe524,leitura,vogais,4,[אִ]שּׁ֖ת,אִ,אֻ,אֹ,,certeza
+7ba1f53670,leitura,consoantes,4,אִ[שּׁ֖]ת,שּׁ֖,ת֖וֹ,ת֨וֹ,,certeza
+e7edf01c88,variante?,consoantes,4,וּמֹפְתִ֤ים[]אֵרֶץ־,,,בְּ,,certeza
+99022f1d6f,leitura,vogais acentos,4,וּמֹפְתִ֤ים[אֵ]רֶץ־,אֵ,א,אֶֽ,,certeza
+4a00d098e2,leitura,consoantes,4,וּמֹפְתִ֤יםאֵ[]רֶץ־,,מֶ֥,,,certeza
+74dd5ed3ee,leitura,consoantes,5,[כִםְרַ֨]יִם֨,כִםְרַ֨,מִלְ֨דַ֨,מִצְרַ֨,,certeza
+9099614b07,leitura,consoantes,5,הַ[לִּה],לִּה,ז,זֶּ֔ה,,certeza
+4c6ccc466b,variante?,vogais,6,[וֹ]בְיִשְׂרָאֵ֖ל,וֹ,וֹ,וּ,,certeza
+ed2d3d2e6b,leitura,consoantes,6,וֹ[בְ]יִשְׂרָאֵ֖ל,בְ,לְ,בְ,,certeza
+16e4692e3f,variante?,acentos,6,וּ[בָ]אָדָ֑ם,בָ,בָ,בָֽ,,certeza
+e11dcdabfe,leitura,acentos,6,וַ[תַּ֧]ןנַשֶׂה־,תַּ֧,תַּ,תַּ,,certeza
+0a3b89cf92,leitura,consoantes,6,וַתַּ֧[ןנַ]שֶׂה־,ןנַ,ייָ֤,עֲ,,certeza
+8282260a88,leitura,consoantes,7,[יֵה],יֵה,אה,לְּךָ֥,,certeza
+7f2bd71867,leitura,vogais,7,וַ[תֹּ]צֵ֛א,תֹּ,תּ,תֹּ,,certeza
+b2dc2838fd,leitura,vogais,8,[אֶ]ת־,אֶ,אֶּ,אֶ,,certeza
+0d8c16ec3f,leitura,acentos,8,עַמְּ[ךָ֥],ךָ֥,ךָ֖,ךָ֥,,certeza
+4da998796f,leitura,acentos,8,מֵ[אֶ֣]רֶץ,אֶ֣,אֶ֜,אֶ֣,,certeza
+fc149dd105,leitura,vogais,9,וּבְמוֹ[פ]תִ֗ים,פ,פֹ,פְ,,certeza
+ba5839e2d5,conferir,,10,[חֲ]זָקָה֨,חֲ,חֲ,חֲ,,certeza

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p290-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.17"><milestone type="line" n="1"/>מִיַּד יְהוָה וָאַשְׁקֶה אֶת כָּל <milestone type="line" n="2"/>הַגּוֹיִם אֲשֶׁר שְׁלָחַנִי יְהוָה <milestone type="line" n="3"/><seg type="x-duvidosa">אֲלֵיהֶם</seg></verse>
+<verse osisID="Jer.25.18">אֶת <seg type="x-duvidosa">יְרוּשָׁלִַם</seg> וְאֶת <milestone type="line" n="4"/>עָרֵי יְהוּדָה וְאֶת מְלָכֶיהָ <milestone type="line" n="5"/>אֶת שָׂרֶיהָ לָתֵת אֹתָם <milestone type="line" n="6"/>לְחָרְבָּה לְשַׁמָּה לִשְׁרֵקָה <milestone type="line" n="7"/>וְלִקְלָלָה כַּיּוֹם הַזֶּה</verse>
+<verse osisID="Jer.25.19">אֶת <milestone type="line" n="8"/>פַּרְעֹה מֶלֶךְ מִצְרַיִם וְאֶת <milestone type="line" n="9"/>עֲבָדָיו וְאֶת שָׂרָיו וְאֶת כָּל <milestone type="line" n="10"/>עַמּוֹ</verse>
+<verse osisID="Jer.25.20">וְאֵת כָּל הָעֶרֶב וְאֵת <milestone type="line" n="11"/>כָּל מַלְכֵי אֶרֶץ הָעוּץ וְאֵת <milestone type="line" n="12"/>כָּל מַלְכֵי אֶרֶץ פְּלִשְׁתִּים <milestone type="line" n="13"/>וְאֶת אַשְׁקְלוֹן וְאֶת עַזָּה <milestone type="line" n="14"/>וְאֶת עֶקְרוֹן וְאֵת שְׁאֵרִית <milestone type="line" n="15"/>אַשְׁדּוֹד</verse>
+<verse osisID="Jer.25.21">אֶת אֱדוֹם וְאֶת <milestone type="line" n="16"/>מוֹאָב וְאֶת בְּנֵי עַמּוֹן</verse>
+<verse osisID="Jer.25.22">וְאֵת <milestone type="line" n="17"/>כָּל מַלְכֵי צֹר וְאֵת כָּל מַלְכֵי <milestone type="line" n="18"/>צִידוֹן וְאֵת מַלְכֵי הָאִי <milestone type="line" n="19"/>אֲשֶׁר בְּעֵבֶר הַיָּם</verse>
+<verse osisID="Jer.25.23">וְאֶת <milestone type="line" n="20"/>דְּדָן וְאֶת תֵּימָא וְאֶת בּוּז <milestone type="line" n="21"/>וְאֵת כָּל קְצוּצֵי פֵאָה</verse>
+<verse osisID="Jer.25.24"><milestone type="line" n="22"/>וְאֵת כָּל מַלְכֵי עֲרָב וְאֵת <milestone type="line" n="23"/>כָּל מַלְכֵי הָעֶרֶב הַשֹּׁכְנִים <milestone type="line" n="24"/>בַּמִּדְבָּר</verse>
+<verse osisID="Jer.25.25">וְאֵת כָּל מַלְכֵי <milestone type="line" n="25"/>זִמְרִי וְאֵת כָּל מַלְכֵי עֵילָם <milestone type="line" n="26"/>וְאֵת כָּל מַלְכֵי מָדָי</verse>
+<verse osisID="Jer.25.26">וְאֵת <milestone type="line" n="27"/>כָּל מַלְכֵי הַצָּפוֹן הַקְּרֹבִים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

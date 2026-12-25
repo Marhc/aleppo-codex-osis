@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p293-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.27">
+<verse osisID="Jer.27.12"><milestone type="line" n="1"/>צואריכם בעל מלך בבל ועבדו <milestone type="line" n="2"/>אתו ועמו <seg type="x-duvidosa">וחיו</seg></verse>
+<verse osisID="Jer.27.13">למה תמותו <milestone type="line" n="3"/>אתה ועמך בחרב ברעב <milestone type="line" n="4"/><seg type="x-duvidosa">ובדבר</seg> כאשר דבר יהוה <milestone type="line" n="5"/>אל הגוי אשר לא יעבד <milestone type="line" n="6"/>את מלך בבל</verse>
+<verse osisID="Jer.27.14">ואל תשמעו <milestone type="line" n="7"/>אל דברי הנבאים האמרים <milestone type="line" n="8"/>אליכם לאמר לא תעבדו <milestone type="line" n="9"/>את מלך בבל כי שקר הם <milestone type="line" n="10"/>נבאים לכם</verse>
+<verse osisID="Jer.27.15">כי לא שלחתים <milestone type="line" n="11"/>נאם יהוה והם נבאים <milestone type="line" n="12"/>בשמי לשקר למען הדיחי <milestone type="line" n="13"/>אתכם ואבדתם אתם <milestone type="line" n="14"/><seg type="x-duvidosa">והנבאים</seg> הנבאים לכם</verse>
+<verse osisID="Jer.27.16">ואל <milestone type="line" n="15"/>הכהנים ואל כל העם הזה <milestone type="line" n="16"/>דברתי לאמר כה אמר יהוה <milestone type="line" n="17"/>אל תשמעו אל דברי <milestone type="line" n="18"/>נביאיכם הנבאים לכם <milestone type="line" n="19"/>לאמר הנה כלי בית יהוה <milestone type="line" n="20"/>מושבים מבבלה עתה <milestone type="line" n="21"/>מהרה כי שקר המה נבאים <milestone type="line" n="22"/>לכם</verse>
+<verse osisID="Jer.27.17">אל תשמעו אליהם <milestone type="line" n="23"/>עבדו את מלך בבל וחיו <milestone type="line" n="24"/>למה תהיה העיר הזאת <milestone type="line" n="25"/>חרבה</verse>
+<verse osisID="Jer.27.18">ואם נבאים הם ואם <milestone type="line" n="26"/>יש דבר יהוה אתם יפגעו <milestone type="line" n="27"/>נא ביהוה צבאות לבלתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p290-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.31"><milestone type="line" n="1"/><seg type="x-duvidosa">לַיהוָה</seg> בַּגּוֹיִם נִשְׁפָּט הוּא <milestone type="line" n="2"/>לְכָל בָּשָׂר הָרְשָׁעִים נְתָנָם <milestone type="line" n="3"/>לַחֶרֶב נְאֻם יְהוָה</verse>
+<verse osisID="Jer.25.32"><milestone type="line" n="4"/>כֹּה אָמַר יְהוָה צְבָאוֹת <milestone type="line" n="5"/>הִנֵּה רָעָה יֹצֵאת מִגּוֹי אֶל <milestone type="line" n="6"/>גּוֹי וְסַעַר גָּדוֹל יֵעוֹר מִיַּרְכְּתֵי <milestone type="line" n="7"/>אָרֶץ</verse>
+<verse osisID="Jer.25.33">וְהָיוּ <seg type="x-duvidosa">חַלְלֵי</seg> יְהוָה בַּיּוֹם <milestone type="line" n="8"/>הַהוּא מִקְצֵה הָאָרֶץ וְעַד <milestone type="line" n="9"/>קְצֵה הָאָרֶץ לֹא יִסָּפְדוּ <milestone type="line" n="10"/>וְלֹא יֵאָסְפוּ וְלֹא יִקָּבֵרוּ <milestone type="line" n="11"/>לְדֹמֶן עַל פְּנֵי הָאֲדָמָה <seg type="x-duvidosa">יִהְיוּ</seg></verse>
+<verse osisID="Jer.25.34"><milestone type="line" n="12"/>הֵילִילוּ הָרֹעִים וְזַעֲקוּ <milestone type="line" n="13"/>וְהִתְפַּלְּשׁוּ אַדִּירֵי הַצֹּאן <milestone type="line" n="14"/>כִּי מָלְאוּ יְמֵיכֶם לִטְבוֹחַ <milestone type="line" n="15"/>וּתְפוֹצוֹתִיכֶם וּנְפַלְתֶּם כִּכְלִי <milestone type="line" n="16"/>חֶמְדָּה</verse>
+<verse osisID="Jer.25.35">וְאָבַד מָנוֹס מִן <milestone type="line" n="17"/>הָרֹעִים וּפְלֵיטָה מֵאַדִּירֵי <milestone type="line" n="18"/>הַצֹּאן</verse>
+<verse osisID="Jer.25.36">קוֹל צַעֲקַת הָרֹעִים <milestone type="line" n="19"/><seg type="x-duvidosa">וִילְלַת</seg> אַדִּירֵי הַצֹּאן כִּי <milestone type="line" n="20"/>שֹׁדֵד יְהוָה אֶת מַרְעִיתָם</verse>
+<verse osisID="Jer.25.37"><milestone type="line" n="21"/>וְנָדַמּוּ נְאוֹת הַשָּׁלוֹם מִפְּנֵי <milestone type="line" n="22"/>חֲרוֹן אַף יְהוָה</verse>
+<verse osisID="Jer.25.38">עָזַב כַּכְּפִיר <milestone type="line" n="23"/>סֻכּוֹ כִּי הָיְתָה אַרְצָם לְשַׁמָּה <milestone type="line" n="24"/>מִפְּנֵי חֲרוֹן הַיּוֹנָה וּמִפְּנֵי <milestone type="line" n="25"/>חֲרוֹן אַפּוֹ</verse>
+</chapter>
+<chapter osisID="Jer.26">
+<verse osisID="Jer.26.1"><milestone type="line" n="26"/>בְּרֵאשִׁית מַמְלְכוּת יְהוֹיָקִים <milestone type="line" n="27"/>בֶּן יֹאשִׁיָּהוּ מֶלֶךְ יְהוּדָה הָיָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

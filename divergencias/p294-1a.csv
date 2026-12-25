@@ -1,0 +1,21 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+facc089854,conferir,,1,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+cca1295ad3,leitura,acentos,1,הָ[י֧]וּ,י֧,י֤,י֧,,certeza
+2e54596060,variante?,acentos,2,[הָ]עוֹלָ֑ם,הָ,הָ,הָֽ,,certeza
+e95d88fd0a,leitura,vogais acentos,3,וַיִּ[נָּ]בְא֜וּ,נָּ,נָ֨,נָּ֨,,certeza
+7bfc55c154,conferir,,3,[אֲ]רָצ֤וֹת,אֲ,אֲ,אֲ,,certeza
+0ecd43a721,conferir,,6,[אֲ]שֶׁ֥ר,אֲ,אֲ,אֲ,,certeza
+3b2b69a4e6,leitura,acentos,6,לְשָׁ[ל֑]וֹם,ל֑,ל֥,ל֑,,certeza
+6d0c73d1cc,variante?,acentos,7,הַנָּ[בִ֔]יא,בִ֔,בִ֔,בִ֗,,certeza
+96b7797eba,leitura,consoantes,7,יִ[יָּ]דַע֨,יָּ,וָּ,וָּ,,certeza
+f1b78cee67,conferir,,8,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+9710c81f01,conferir,,9,בֶּ[אֱ]מֶ֥ת,אֱ,אֱ,אֱ,,certeza
+03b954e318,conferir,,9,[חֲ]נַנְיָ֤ה,חֲ,חֲ,חֲ,,certeza
+9cb091a0d2,leitura,vogais,9,חֲ[נַ]נְיָ֤ה,נַ,נֵ,נַ,,certeza
+232c1604e0,conferir,,12,[חֲ]נַנְיָה֩,חֲ,חֲ,חֲ,,certeza
+4db739876b,variante?,acentos,15,נְ[בֻ]כַדְנֶאצַּ֣ר,בֻ,בֻ,בֻֽ,,certeza
+be7bfe7cad,leitura,vogais,15,נְבֻכַדְנֶא[צַּ֣]ר,צַּ֣,צַ֣,צַּ֣,,certeza
+4deee0debc,leitura,acentos,15,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+aaf186da8f,leitura,vogais,17,הַ[גֹּ]וִ֑ים,גֹּ,גּ,גּ,,certeza
+116724bf5d,variante?,vogais acentos,17,הַגֹּ[וִ֑]ים,וִ֑,וִ֑,וֹ,,certeza
+f76c478ee1,leitura,vogais acentos,17,הַגֹּוִ֑[י]ם,י,יִ,יִ֑,,certeza

@@ -12,7 +12,7 @@ Mal 1:6	בֵּ֛ן יְכַבֵּ֥ד אָ֖ב וְעֶ֣בֶד אֲדֹנָ֑י
 Mal 1:7	מַגִּישִׁ֤ים עַֽל־מִזְבְּחִי֙ לֶ֣חֶם מְגֹאָ֔ל וַאֲמַרְתֶּ֖ם בַּמֶּ֣ה גֵאַלְנ֑וּךָ בֶּאֱמָרְכֶ֕ם שֻׁלְחַ֥ן יְהוָ֖ה נִבְזֶ֥ה הֽוּא
 Mal 1:8	וְכִי־תַגִּישׁ֨וּן עִוֵּ֤ר לִזְבֹּחַ֙ אֵ֣ין רָ֔ע וְכִּ֥י תַגִּ֛ישׁוּ פִּסֵּ֥חַ וְחֹלֶ֖ה אֵ֣ין רָ֑ע הַקְרִיבֵ֨הוּ נָ֜א לְפֶחָתֶ֗ךָ הֲיִרְצְךָ֙ א֚וֹ הֲיִשָּׂ֣א פָנֶ֔יךָ אָמַ֖ר יְהוָ֥ה צְבָאֽות[?]
 Mal 1:9	וְעַתָּ֛ה חַלּוּ־נָ֥א פְנֵי־אֵ֖ל וִֽיחָנֵּ֑נוּ מִיֶּדְכֶם֙ הָ֣יְתָה זֹּ֔את הֲיִשָּׂ֤א מִכֶּם֙ פָּנִ֔ים אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת
-Mal 1:10	מִי גַם־בָּכֶם֙ וְיִסְגֹּ֣ר דְּלָתַ֔יִם וְלֹא־תָאִ֥ירוּ מִזְבְּחִ֖י חִנָּ֑ם אֵֽין־לִ֨י חֵ֜פֶץ בָּבֶ֗ם[?] אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וּמִנְחָ֖ה לֹא־אֶרְצֶ֥ה מִיֶּדְכֶֽם
+Mal 1:10	מִי גַם־בָּכֶם֙ וְיִסְגֹּ֣ר דְּלָתַ֔יִם וְלֹא־תָאִ֥ירוּ מִזְבְּחִ֖י חִנָּ֑ם אֵֽין־לִ֨י חֵ֜פֶץ בָּכֶ֗ם[?] אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וּמִנְחָ֖ה לֹא־אֶרְצֶ֥ה מִיֶּדְכֶֽם
 Mal 1:11	כִּ֣י מִמִּזְרַח־שֶׁ֜מֶשׁ וְעַד־מְבוֹא֗וֹ גָּד֤וֹל שְׁמִי֙ בַּגּוֹיִ֔ם וּבְכָל־מָק֗וֹם מֻקְטָ֥ר מֻגָּ֛שׁ לִשְׁמִ֖י וּמִנְחָ֣ה טְהוֹרָ֑ה כִּֽי־גָד֤וֹל שְׁמִי֙ בַּגּוֹיִ֔ם אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת
 Mal 1:12	וְאַתֶּ֖ם מְחַלְּלִ֣ים אוֹת֑וֹ בֶּאֱמָרְכֶ֗ם שֻׁלְחַ֤ן אֲדֹנָי֙[?] מְגֹאָ֣ל ה֔וּא וְנִיב֖וֹ נִבְזֶ֥ה אָכְלֽוֹ
 Mal 1:13	וַאֲמַרְתֶּם֩ הִנֵּ֨ה מַתְּלָאָ֜ה וְהִפַּחְתֶּ֣ם אוֹת֗וֹ אָמַר֙ יְהוָ֣ה צְבָא֔וֹת וַהֲבֵאתֶ֣ם גָּז֗וּל וְאֶת־הַפִּסֵּחַ֙[?] וְאֶת־הַ֣חוֹלֶ֔ה וַהֲבֵאתֶ֖ם אֶת־הַמִּנְחָ֑ה הַאֶרְצֶ֥ה אוֹתָ֛הּ מִיֶּדְכֶ֖ם אָמַ֥ר יְהוָֽה
@@ -62,8 +62,8 @@ Mal 3:24	וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים ו
 # Notas / Notes
 # Mal 1:4 יְהוָ֖ה: As letras estão muito borradas; a terceira foi lida como vav. Leningrado: יְהוָ֖ה. / The letters are badly blurred; the third is read as vav. Leningrad: יְהוָ֖ה.
 # Mal 1:8 צְבָאֽות: O vav está gasto, e não é certo se traz um ponto; ponto omitido nesta transcrição. Leningrado: צְבָאֽוֹת. / The vav is worn and it is uncertain whether it has a dot; the dot is omitted in this transcription. Leningrad: צְבָאֽוֹת.
-# Mal 1:10 בָּבֶ֗ם: A segunda letra está gasta e pode ser um bet ou um kaf; transcrita como bet. Pelo sentido, esperava-se um kaf. Leningrado: בָּכֶ֗ם. / The second letter is worn and may be a bet or a kaf; transcribed as bet. The sense would call for a kaf. Leningrad: בָּכֶ֗ם.
-# Mal 1:12 אֲדֹנָי֙: A área está muito escura, e o ḥolam e o acento mal se veem. Leningrado: אֲדֹנָי֙. / The area is very dark, and the ḥolam and the accent are barely visible. Leningrad: אֲדֹנָי֙.
+# Mal 1:10 בָּכֶ֗ם: A segunda letra está gasta e pode ser um bet ou um kaf; transcrita como kaf, pelo sentido. Leningrado: בָּכֶ֗ם. / The second letter is worn and may be a bet or a kaf; transcribed as kaf, following the sense. Leningrad: בָּכֶ֗ם.
+# Mal 1:12 אֲדֹנָי֙: A área está muito escura, e o ḥolam mal se vê. Leningrado: אֲדֹנָי֙. / The area is very dark, and the ḥolam is barely visible. Leningrad: אֲדֹנָי֙.
 # Mal 1:13 הַפִּסֵּחַ֙: A área sobre o sâmekh está muito borrada. Pode haver ali um segundo acento, omitido nesta transcrição. Leningrado: הַפִּסֵּ֨חַ֙. / The area above the samekh is badly blurred. There may be a second accent there, omitted in this transcription. Leningrad: הַפִּסֵּ֨חַ֙.
 # Mal 2:5 וְהַ֨שָּׁל֔וֹם: A forma do acento sobre o he é incerta; transcrito como qadma. Leningrado: וְהַ֨שָּׁל֔וֹם. / The shape of the accent above the he is uncertain; transcribed as qadma. Leningrad: וְהַ֨שָּׁל֔וֹם.
 # Mal 2:7 כֹחֵן֙: A segunda letra tem a forma de um ḥet. Pelo sentido, esperava-se um he. Leningrado: כֹהֵן֙. / The second letter has the shape of a ḥet. The sense would call for a he. Leningrad: כֹהֵן֙.

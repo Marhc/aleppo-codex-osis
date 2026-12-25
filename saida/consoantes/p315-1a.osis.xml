@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p315-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.48">
+<verse osisID="Jer.48.11"><milestone type="line" n="1"/>וריחו לא נמר</verse>
+<verse osisID="Jer.48.12"><milestone type="line" n="2"/>לכן <seg type="x-duvidosa">הנה</seg> ימים באים <milestone type="line" n="3"/>נאם יהוה ושלחתי לו <milestone type="line" n="4"/>צעים וצעהו וכליו יריקו <milestone type="line" n="5"/>ונבליהם ינפצו</verse>
+<verse osisID="Jer.48.13">ובש מואב <milestone type="line" n="6"/>מכמוש <seg type="x-duvidosa">כאשר</seg> בשו בית <milestone type="line" n="7"/>ישראל מבית אל מבטחם</verse>
+<verse osisID="Jer.48.14"><milestone type="line" n="8"/>איך תאמרו גבורים אנחנו <milestone type="line" n="9"/>ואנשי חיל למלחמה</verse>
+<verse osisID="Jer.48.15">שדד <milestone type="line" n="10"/>מואב ועריה עלה ומבחר <milestone type="line" n="11"/>בחוריו ירדו לטבח נאם <milestone type="line" n="12"/>המלך יהוה צבאות שמו</verse>
+<verse osisID="Jer.48.16"><milestone type="line" n="13"/>קרוב איד מואב לבוא <milestone type="line" n="14"/>ורעתו מהרה מאד</verse>
+<verse osisID="Jer.48.17">נדו לו <milestone type="line" n="15"/>כל סביביו וכל ידעי שמו <milestone type="line" n="16"/>אמרו איכה נשבר מטה עז <milestone type="line" n="17"/>מקל תפארה</verse>
+<verse osisID="Jer.48.18">רדי מכבוד <milestone type="line" n="18"/><seg type="x-ketiv"><seg type="x-duvidosa">ישבי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישבי</catchWord><rdg type="x-qere-sem-nota"/></note> בצמא ישבת בת <milestone type="line" n="19"/>דיבון כי שדד מואב עלה <milestone type="line" n="20"/>בך שחת מבצריך</verse>
+<verse osisID="Jer.48.19">אל <milestone type="line" n="21"/>דרך עמדי וצפי יושבת <milestone type="line" n="22"/>ערוער שאלי <seg type="x-duvidosa">נס</seg> ונמלטה <milestone type="line" n="23"/>אמרי מה נהיתה</verse>
+<verse osisID="Jer.48.20">הביש <milestone type="line" n="24"/>מואב כי חתה <seg type="x-ketiv"><seg type="x-duvidosa">הילילי</seg></seg><note type="variant" subType="x-incerta"><catchWord>הילילי</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="25"/><seg type="x-ketiv"><seg type="x-duvidosa">וזעקי</seg></seg><note type="variant" subType="x-incerta"><catchWord>וזעקי</catchWord><rdg type="x-qere-sem-nota"/></note> הגידו בארנון כי <milestone type="line" n="26"/>שדד מואב</verse>
+<verse osisID="Jer.48.21">ומשפט בא <milestone type="line" n="27"/>אל ארץ המישר אל חלון <milestone type="line" n="28"/>ואל יהצה ועל <seg type="x-ketiv">מופעת</seg><note type="variant" subType="x-incerta"><catchWord>מופעת</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.48.22">ועל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

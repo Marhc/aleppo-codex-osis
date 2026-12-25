@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p305-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.39">
+<verse osisID="Jer.39.3"><milestone type="line" n="1"/>וַיָּבֹ֗אוּ כֹּ֚ל שָׂרֵ֣י <seg type="x-duvidosa">מֶלֶךְ־</seg>בָּבֶ֔ל <milestone type="line" n="2"/>וַיֵּשְׁב֖וּ בְּשַׁ֣עַר הַתָּ֑וֶךְ נֵרְגַ֣ל <milestone type="line" n="3"/><seg type="x-duvidosa">שַׂרְ־</seg><seg type="x-duvidosa">אֶצֶר</seg> סַֽמְגַּר־נְב֞וּ שַׂר־<milestone type="line" n="4"/>סְכִ֣ים רַב־סָרִ֗יס נֵרְגַ֤ל <milestone type="line" n="5"/><seg type="x-duvidosa">שַׂר־</seg>אֶ֨צֶר֙ רַב־מָ֔ג <seg type="x-duvidosa">וְכָל־</seg>שְׁאֵרִ֔ית <milestone type="line" n="6"/>שָׂרֵ֖י מֶ֥לֶךְ בָּבֶֽל</verse>
+<verse osisID="Jer.39.4">וַיְהִ֡י כַּאֲשֶׁ֣ר <milestone type="line" n="7"/><seg type="x-duvidosa">רָ֠אָם</seg> צִדְקִיָּ֨הוּ <seg type="x-duvidosa">מֶלֶךְ־</seg>יְהוּדָ֜ה <milestone type="line" n="8"/>וְכֹ֣ל׀ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה <seg type="x-duvidosa">וַֽיִּבְרְחוּ</seg> <milestone type="line" n="9"/>וַיֵּצְא֨וּ לַ֤יְלָה מִן־הָעִיר֙ <milestone type="line" n="10"/>דֶּ֚רֶךְ גַּ֣ן הַמֶּ֔לֶךְ בְּשַׁ֖עַר בֵּ֣ין <milestone type="line" n="11"/>הַחֹמֹתָ֑יִם וַיֵּצֵ֖א דֶּ֥רֶךְ <milestone type="line" n="12"/>הָעֲרָבָֽה</verse>
+<verse osisID="Jer.39.5">וַיִּרְדְּפ֨וּ חֵיל־כַּשְׂדִּ֜ים <milestone type="line" n="13"/>אַחֲרֵיהֶ֗ם וַיַּשִּׂ֣גוּ אֶת־<milestone type="line" n="14"/>צִדְקִיָּהוּ֮ <seg type="x-duvidosa">בְּעַֽרְב֣וֹת</seg> יְרֵחוֹ֒ <milestone type="line" n="15"/>וַיִּקְח֣וּ <seg type="x-duvidosa">אֹת֗וֹ</seg> וַֽ֠יַּעֲלֻהוּ אֶל־<milestone type="line" n="16"/>נְבוּכַדְרֶאצַּ֧ר מֶלֶךְ־בָּבֶ֛ל <milestone type="line" n="17"/>רִבְלָ֖תָה בְּאֶ֣רֶץ חֲמָ֑ת וַיְדַבֵּ֥ר <milestone type="line" n="18"/>אִתּ֖וֹ מִשְׁפָּטִֽים</verse>
+<verse osisID="Jer.39.6">וַיִּשְׁחַט֩ <milestone type="line" n="19"/>מֶ֨לֶךְ בָּבֶ֜ל אֶת־בְּנֵ֧י צִדְקִיָּ֛הוּ <milestone type="line" n="20"/>בְּרִבְלָ֖ה לְעֵינָ֑יו וְאֵת֙ כָּל־<milestone type="line" n="21"/>חֹרֵ֣י יְהוּדָ֔ה שָׁחַ֖ט מֶ֥לֶךְ <milestone type="line" n="22"/>בָּבֶֽל</verse>
+<verse osisID="Jer.39.7">וְאֶת־עֵינֵ֥י צִדְקִיָּ֖הוּ <milestone type="line" n="23"/>עִוֵּ֑ר וַיַּאַסְרֵ֨הוּ֙ בַּֽנְחֻשְׁתַּ֔יִם <milestone type="line" n="24"/>לָבִ֥יא אֹת֖וֹ בָּבֶֽלָה</verse>
+<verse osisID="Jer.39.8">וְאֶת־<milestone type="line" n="25"/>בֵּ֤ית הַמֶּ֨לֶךְ֙ וְאֶת־בֵּ֣ית הָעָ֔ם <milestone type="line" n="26"/>שָׂרְפ֥וּ הַכַּשְׂדִּ֖ים בָּאֵ֑שׁ <milestone type="line" n="27"/>וְאֶת־חֹמ֥וֹת יְרוּשָׁלִַ֖ם נָתָֽצוּ</verse>
+<verse osisID="Jer.39.9"><milestone type="line" n="28"/>וְאֵת֩ יֶ֨תֶר הָעָ֜ם הַנִּשְׁאָרִ֣ים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p315-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.48">
+<verse osisID="Jer.48.32"><milestone type="line" n="1"/>ועל בצירך שדד נפל</verse>
+<verse osisID="Jer.48.33"><milestone type="line" n="2"/>ונאספה שמחה וגיל מכרמל <milestone type="line" n="3"/>ומארץ מואב ויין מיקבים <milestone type="line" n="4"/>השבתי לא ידרך הידד <milestone type="line" n="5"/>הידד לא הידד</verse>
+<verse osisID="Jer.48.34">מזעקת <milestone type="line" n="6"/>חשבון עד אלעלה עד <milestone type="line" n="7"/>יהץ נתנו קולם מצער <milestone type="line" n="8"/>עד חרנים עגלת <seg type="x-duvidosa">שלשיה</seg> <milestone type="line" n="9"/>כי גם מי נמרים למשמות <milestone type="line" n="10"/>יהיו</verse>
+<verse osisID="Jer.48.35">והשבתי למואב <milestone type="line" n="11"/>נאם יהוה מעלה במה <milestone type="line" n="12"/>ומקטיר לאלהיו</verse>
+<verse osisID="Jer.48.36">על כן <milestone type="line" n="13"/>לבי למואב כחללים יהמה <milestone type="line" n="14"/>ולבי אל אנשי קיר חרש <milestone type="line" n="15"/>כחלילים יהמה על כן <milestone type="line" n="16"/>יתרת עשה אבדו</verse>
+<verse osisID="Jer.48.37">כי כל <milestone type="line" n="17"/>ראש קרחה וכל זקן <seg type="x-duvidosa">גרעה</seg> <milestone type="line" n="18"/>על כל ידים גדדת ועל <milestone type="line" n="19"/>מתנים שק</verse>
+<verse osisID="Jer.48.38">על כל גגות <milestone type="line" n="20"/>מואב וברחבתיה כלה <milestone type="line" n="21"/>מספד כי שברתי את <milestone type="line" n="22"/>מואב ככלי אין חפץ בו <milestone type="line" n="23"/>נאם יהוה</verse>
+<verse osisID="Jer.48.39">איך חתה הילילו <milestone type="line" n="24"/>איך הפנה ערף מואב בוש <milestone type="line" n="25"/>והיה מואב לשחק ולמחתה <milestone type="line" n="26"/>לכל סביביו</verse>
+<verse osisID="Jer.48.40"><milestone type="line" n="27"/>כי כה אמר יהוה הנה <milestone type="line" n="28"/>כנשר ידאה ופרש כנפיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p295-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.32">
+<verse osisID="Jer.32.12"><milestone type="line" n="1"/>הַמִּקְנָ֑ה <seg type="x-duvidosa">לְעֵינֵי֙</seg> כָּל־הַיְּהוּדִ֔ים <milestone type="line" n="2"/>הַיֹּשְׁבִ֖ים בַּחֲצַ֥ר <seg type="x-duvidosa">הַמַּטָּרָֽה</seg></verse>
+<verse osisID="Jer.32.13"><milestone type="line" n="3"/><seg type="x-duvidosa">וָֽאֲצַוֶּה֙</seg> אֶת בָּר֔וּךְ <seg type="x-duvidosa">לְעֵינֵיהֶ֖ם</seg> <milestone type="line" n="4"/>לֵאמֹֽר</verse>
+<verse osisID="Jer.32.14">כֹּה־אָמַר֩ <seg type="x-duvidosa">יְהוָ֨ה</seg> <milestone type="line" n="5"/>צְבָא֜וֹת אֱלֹהֵ֣י <seg type="x-duvidosa">יִשְׂרָאֵ֗ל</seg> <milestone type="line" n="6"/>לָק֣וֹחַ אֶת־הַסְּפָרִ֣ים הָאֵ֡לֶּה <milestone type="line" n="7"/>אֵ֣ת סֵפֶר֩ הַמִּקְנָ֨ה הַזֶּ֜ה <milestone type="line" n="8"/>וְאֵ֣ת הֶחָת֗וּם וְאֵ֨ת סֵ֤פֶר <milestone type="line" n="9"/>הַגָּלוּי֙ הַזֶּ֔ה וּנְתַתָּ֖ם בִּכְלִי־<milestone type="line" n="10"/>חָ֑רֶשׂ לְמַ֥עַן יַעַמְד֖וּ יָמִ֥ים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

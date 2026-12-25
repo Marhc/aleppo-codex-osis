@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p304-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.38">
+<verse osisID="Jer.38.2"><milestone type="line" n="1"/><seg type="x-duvidosa">כה</seg> אמר יהוה הישב בעיר <milestone type="line" n="2"/>הזאת ימות בחרב ברעב <milestone type="line" n="3"/>ובדבר והיצא אל הכשדים <milestone type="line" n="4"/><seg type="x-ketiv"><seg type="x-duvidosa">יחיה</seg></seg><note type="variant" subType="x-incerta"><catchWord>יחיה</catchWord><rdg type="x-qere-sem-nota"/></note> והיתה לו נפשו לשלל <milestone type="line" n="5"/>וחי</verse>
+<verse osisID="Jer.38.3">כה אמר יהוה <milestone type="line" n="6"/>הנתן תנתן העיר הזאת <milestone type="line" n="7"/>ביד חיל מלך בבל ולכדה</verse>
+<verse osisID="Jer.38.4"><milestone type="line" n="8"/>ויאמרו השרים אל המלך <milestone type="line" n="9"/>יומת נא את האיש הזה <milestone type="line" n="10"/>כי על כן הוא מרפא את <milestone type="line" n="11"/>ידי אנשי המלחמה <milestone type="line" n="12"/><seg type="x-duvidosa">הנשארים</seg> בעיר הזאת <milestone type="line" n="13"/>ואת ידי כל העם לדבר <milestone type="line" n="14"/>אליהם כדברים האלה <milestone type="line" n="15"/>כי האיש הזה איננו דרש <milestone type="line" n="16"/>לשלום לעם הזה כי אם <milestone type="line" n="17"/>לרעה</verse>
+<verse osisID="Jer.38.5">ויאמר המלך <milestone type="line" n="18"/>צדקיהו הנה הוא בידכם <milestone type="line" n="19"/>כי אין המלך יוכל אתכם <milestone type="line" n="20"/>דבר</verse>
+<verse osisID="Jer.38.6">ויקחו את ירמיהו <milestone type="line" n="21"/>וישלכו אתו אל הבור <milestone type="line" n="22"/>מלכיהו בן המלך אשר <milestone type="line" n="23"/>בחצר המטרה וישלחו <milestone type="line" n="24"/>את ירמיהו בחבלים ובבור <milestone type="line" n="25"/>אין מים כי אם <seg type="x-duvidosa">טיט</seg> ויטבע <milestone type="line" n="26"/>ירמיהו בטיט</verse>
+<verse osisID="Jer.38.7"><milestone type="line" n="27"/>וישמע עבד מלך <milestone type="line" n="28"/>הכושי איש סריס והוא</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

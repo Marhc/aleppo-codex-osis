@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p314-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.46">
+<verse osisID="Jer.46.25"><milestone type="line" n="1"/>צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל הִנְנִי <milestone type="line" n="2"/>פוֹקֵד אֶל אָמוֹן מִנֹּא וְעַל <milestone type="line" n="3"/>פַּרְעֹה וְעַל מִצְרַיִם וְעַל <milestone type="line" n="4"/>אֱלֹהֶיהָ וְעַל מְלָכֶיהָ וְעַל <milestone type="line" n="5"/>פַּרְעֹה וְעַל הַבֹּטְחִים בּוֹ</verse>
+<verse osisID="Jer.46.26"><milestone type="line" n="6"/>וּנְתַתִּים בְּיַד מְבַקְשֵׁי נַפְשָׁם <milestone type="line" n="7"/>וּבְיַד נְבוּכַדְרֶאצַּר מֶלֶךְ בָּבֶל <milestone type="line" n="8"/>וּבְיַד עֲבָדָיו וְאַחֲרֵי כֵן תִּשְׁכֹּן <milestone type="line" n="9"/>כִּימֵי קֶדֶם נְאֻם יְהוָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

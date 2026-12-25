@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p306-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.40">
+<verse osisID="Jer.40.3"><milestone type="line" n="1"/>שְׁמַעְתֶּם בְּקוֹלוֹ וְהָיָה לָכֶם <milestone type="line" n="2"/><seg type="x-ketiv">דָּבָר</seg><note type="variant" subType="x-incerta"><catchWord>דבר</catchWord><rdg type="x-qere-sem-nota"/></note> הַזֶּה</verse>
+<verse osisID="Jer.40.4">וְעַתָּה הִנֵּה <milestone type="line" n="3"/>פִתַּחְתִּיךָ הַיּוֹם מִן הָאזִקִּים <milestone type="line" n="4"/>אֲשֶׁר עַל יָדֶךָ אִם טוֹב <milestone type="line" n="5"/>בְּעֵינֶיךָ לָבוֹא אִתִּי בָבֶל <milestone type="line" n="6"/>בֹּא וְאָשִׂים אֶת עֵינִי עָלֶיךָ <milestone type="line" n="7"/>וְאִם רַע בְּעֵינֶיךָ לָבוֹא <milestone type="line" n="8"/>אִתִּי בָבֶל חֲדָל רְאֵה כָּל <milestone type="line" n="9"/>הָאָרֶץ לְפָנֶיךָ אֶל טוֹב <milestone type="line" n="10"/>וְאֶל הַיָּשָׁר <seg type="x-duvidosa">בְּעֵינֶיךָ</seg> לָלֶכֶת <milestone type="line" n="11"/>שָׁמָּה לֵךְ</verse>
+<verse osisID="Jer.40.5">וְעוֹדֶנּוּ לֹא יָשׁוּב <milestone type="line" n="12"/><seg type="x-duvidosa">וְשֻׁבָה</seg> אֶל גְּדַלְיָה בֶן אֲחִיקָם <milestone type="line" n="13"/>בֶּן שָׁפָן אֲשֶׁר הִפְקִיד <seg type="x-duvidosa">מֶלֶךְ</seg> בָּבֶל <milestone type="line" n="14"/>בְּעָרֵי יְהוּדָה וְשֵׁב אִתּוֹ <milestone type="line" n="15"/>בְּתוֹךְ הָעָם אוֹ אֶל כָּל <milestone type="line" n="16"/>הַיָּשָׁר בְּעֵינֶיךָ לָלֶכֶת לֵךְ <milestone type="line" n="17"/>וַיִּתֶּן לוֹ רַב טַבָּחִים אֲרֻחָה <milestone type="line" n="18"/>וּמַשְׂאֵת <seg type="x-duvidosa">וַיְשַׁלְּחֵהוּ</seg></verse>
+<verse osisID="Jer.40.6">וַיָּבֹא <milestone type="line" n="19"/>יִרְמְיָהוּ אֶל גְּדַלְיָה בֶן <milestone type="line" n="20"/>אֲחִיקָם הַמִּצְפָּתָה וַיֵּשֶׁב <milestone type="line" n="21"/>אִתּוֹ בְּתוֹךְ הָעָם הַנִּשְׁאָרִים <milestone type="line" n="22"/>בָּאָרֶץ</verse>
+<verse osisID="Jer.40.7"><milestone type="line" n="23"/><seg type="x-duvidosa">וַיִּשְׁמְעוּ</seg> כָל שָׂרֵי הַחֲיָלִים <milestone type="line" n="24"/>אֲשֶׁר בַּשָּׂדֶה הֵמָּה <milestone type="line" n="25"/>וְאַנְשֵׁיהֶם כִּי הִפְקִיד מֶלֶךְ <milestone type="line" n="26"/>בָּבֶל אֶת גְּדַלְיָהוּ בֶן אֲחִיקָם <milestone type="line" n="27"/>בָּאָרֶץ וְכִי הִפְקִיד אִתּוֹ <milestone type="line" n="28"/>אֲנָשִׁים וְנָשִׁים וָטָף וּמִדַּלַּת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

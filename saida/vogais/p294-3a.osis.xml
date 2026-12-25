@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p294-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.29">
+<verse osisID="Jer.29.2"><milestone type="line" n="1"/>מִירוּשָׁלִָם</verse>
+<verse osisID="Jer.29.3">בְּיַד אֶלְעָשָׂה בֶן <milestone type="line" n="2"/>שָׁפָן וּגְמַרְיָה בֶּן חִלְקִיָּה <milestone type="line" n="3"/>אֲשֶׁר שָׁלַח צִדְקִיָּה מֶלֶךְ <milestone type="line" n="4"/>יְהוּדָה אֶל נְבוּכַדְנֶאצַּר <milestone type="line" n="5"/>מֶלֶךְ בָּבֶל בָּבֶלָה לֵאמֹר</verse>
+<verse osisID="Jer.29.4"><milestone type="line" n="6"/>כֹּה אָמַר יְהוָה צְבָאוֹת <milestone type="line" n="7"/>אֱלֹהֵי יִשְׂרָאֵל <seg type="x-duvidosa">לְכָל</seg> <seg type="x-duvidosa">הַגּוֹלָה</seg> <milestone type="line" n="8"/>אֲשֶׁר הִגְלֵיתִי מִירוּשָׁלִַם <milestone type="line" n="9"/>בָּבֶלָה</verse>
+<verse osisID="Jer.29.5">בְּנוּ בָתִּים וְשֵׁבוּ <milestone type="line" n="10"/>וְנִטְעוּ גַנּוֹת וְאִכְלוּ אֶת <milestone type="line" n="11"/>פִּרְיָן</verse>
+<verse osisID="Jer.29.6">קְחוּ נָשִׁים וְהוֹלִידוּ <milestone type="line" n="12"/>בָּנִים וּבָנוֹת וּקְחוּ לִבְנֵיכֶם <milestone type="line" n="13"/>נָשִׁים וְאֶת בְּנוֹתֵיכֶם תְּנוּ <milestone type="line" n="14"/>לַאֲנָשִׁים וְתֵלַדְנָה בָּנִים <milestone type="line" n="15"/>וּבָנוֹת וּרְבוּ שָׁם וְאַל תִּמְעָטוּ</verse>
+<verse osisID="Jer.29.7"><milestone type="line" n="16"/>וְדִרְשׁוּ אֶת שְׁלוֹם הָעִיר <milestone type="line" n="17"/>אֲשֶׁר <seg type="x-duvidosa">הִגְלֵיתִי</seg> אֶתְכֶם שָׁמָּה <milestone type="line" n="18"/>וְהִתְפַּלְלוּ בַעֲדָהּ אֶל יְהוָה <milestone type="line" n="19"/>כִּי בִשְׁלוֹמָהּ יִהְיֶה לָכֶם <milestone type="line" n="20"/>שָׁלוֹם</verse>
+<verse osisID="Jer.29.8">כִּי כֹה אָמַר יְהוָה <milestone type="line" n="21"/>צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל <milestone type="line" n="22"/>אַל יַשִּׁיאוּ לָכֶם נְבִיאֵיכֶם <milestone type="line" n="23"/>אֲשֶׁר בְּקִרְבְּכֶם וְקֹסְמֵיכֶם <milestone type="line" n="24"/>וְאַל תִּשְׁמְעוּ אֶל חֲלֹמֹתֵיכֶם <milestone type="line" n="25"/>אֲשֶׁר אַתֶּם מַחְלְמִים</verse>
+<verse osisID="Jer.29.9">כִּי <milestone type="line" n="26"/>בְשֶׁקֶר הֵם נִבְּאִים לָכֶם <milestone type="line" n="27"/>בִּשְׁמִי לֹא שְׁלַחְתִּים נְאֻם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

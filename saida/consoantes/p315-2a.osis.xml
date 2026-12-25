@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p315-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.48">
+<verse osisID="Jer.48.22"><milestone type="line" n="1"/>דיבון ועל נבו ועל בית <milestone type="line" n="2"/><seg type="x-duvidosa">דבלתים</seg></verse>
+<verse osisID="Jer.48.23">ועל קריתים <milestone type="line" n="3"/>ועל בית גמול ועל בית <milestone type="line" n="4"/>מעון</verse>
+<verse osisID="Jer.48.24">ועל קריות ועל <milestone type="line" n="5"/>בצרה ועל כל ערי ארץ <milestone type="line" n="6"/>מואב הרחקות והקרבות</verse>
+<verse osisID="Jer.48.25"><milestone type="line" n="7"/>נגדעה קרן מואב וזרעו <milestone type="line" n="8"/>נשברה נאם יהוה</verse>
+<verse osisID="Jer.48.26"><seg type="x-duvidosa">השכירהו</seg> <milestone type="line" n="9"/>כי על יהוה הגדיל וספק <milestone type="line" n="10"/>מואב בקיאו והיה לשחק <milestone type="line" n="11"/>גם הוא</verse>
+<verse osisID="Jer.48.27">ואם לוא השחק <milestone type="line" n="12"/>היה לך ישראל אם <milestone type="line" n="13"/>בגנבים <seg type="x-ketiv">נמצאה</seg><note type="variant" subType="x-incerta"><catchWord>נמצאה</catchWord><rdg type="x-qere-sem-nota"/></note> כי מדי <milestone type="line" n="14"/><seg type="x-duvidosa">דבריך</seg> בו תתנודד</verse>
+<verse osisID="Jer.48.28">עזבו <milestone type="line" n="15"/>ערים ושכנו <seg type="x-duvidosa">בסלע</seg> ישבי <milestone type="line" n="16"/>מואב <seg type="x-duvidosa">והיו</seg> כיונה תקנן <milestone type="line" n="17"/>בעברי פי פחת</verse>
+<verse osisID="Jer.48.29">שמענו <milestone type="line" n="18"/>גאון מואב גאה מאד <milestone type="line" n="19"/>גבהו וגאונו וגאותו ורם <milestone type="line" n="20"/>לבו</verse>
+<verse osisID="Jer.48.30">אני ידעתי נאם יהוה <milestone type="line" n="21"/>עברתו ולא כן בדיו לא <milestone type="line" n="22"/>כן עשו</verse>
+<verse osisID="Jer.48.31">על כן על מואב <milestone type="line" n="23"/>איליל ולמואב כלה <milestone type="line" n="24"/>אזעק אל אנשי קיר <milestone type="line" n="25"/>חרש יהגה</verse>
+<verse osisID="Jer.48.32">מבכי יעזר <milestone type="line" n="26"/>אבכה לך הגפן שבמה <milestone type="line" n="27"/>נטישתיך <seg type="x-duvidosa">עברו</seg> ים עד <milestone type="line" n="28"/>ים יעזר נגעו על קיצך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

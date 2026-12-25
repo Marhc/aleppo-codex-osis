@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p310-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.43">
+<verse osisID="Jer.43.12"><milestone type="line" n="1"/>הָרֹעֶה אֶת בִּגְדוֹ וְיָצָא <milestone type="line" n="2"/>מִשָּׁם בְּשָׁלוֹם</verse>
+<verse osisID="Jer.43.13">וְשִׁבַּר <seg type="x-duvidosa">אֶת</seg> <milestone type="line" n="3"/>מַצְּבוֹת בֵּית שֶׁמֶשׁ אֲשֶׁר <milestone type="line" n="4"/>בְּאֶרֶץ מִצְרָיִם וְאֶת בָּתֵּי <milestone type="line" n="5"/>אֱלֹהֵי מִצְרַיִם יִשְׂרֹף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

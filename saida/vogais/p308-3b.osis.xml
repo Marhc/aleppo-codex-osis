@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p308-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.42">
+<verse osisID="Jer.42.1"><milestone type="line" n="9"/>וַיִּגְּשׁוּ כָּל שָׂרֵי הַחֲיָלִים <milestone type="line" n="10"/>וְיוֹחָנָן בֶּן קָרֵחַ וִיזַנְיָה בֶּן <milestone type="line" n="11"/><seg type="x-duvidosa">הוֹשַׁעְיָה</seg> וְכָל הָעָם מִקָּטֹן <milestone type="line" n="12"/>וְעַד גָּדוֹל</verse>
+<verse osisID="Jer.42.2">וַיֹּאמְרוּ אֶל <milestone type="line" n="13"/>יִרְמְיָהוּ הַנָּבִיא תִּפָּל נָא <milestone type="line" n="14"/>תְחִנָּתֵנוּ לְפָנֶיךָ וְהִתְפַּלֵּל <milestone type="line" n="15"/>בַּעֲדֵנוּ אֶל יְהוָה אֱלֹהֶיךָ <milestone type="line" n="16"/>בְּעַד כָּל הַשְּׁאֵרִית הַזֹּאת <milestone type="line" n="17"/>כִּי <seg type="x-duvidosa">נִשְׁאַרְנוּ</seg> מְעַט מֵהַרְבֵּה <milestone type="line" n="18"/>כַּאֲשֶׁר עֵינֶיךָ רֹאוֹת אֹתָנוּ</verse>
+<verse osisID="Jer.42.3"><milestone type="line" n="19"/>וְיַגֶּד לָנוּ יְהוָה אֱלֹהֶיךָ <milestone type="line" n="20"/>אֶת הַדֶּרֶךְ אֲשֶׁר נֵלֶךְ בָּהּ <milestone type="line" n="21"/>וְאֶת הַדָּבָר אֲשֶׁר נַעֲשֶׂה</verse>
+<verse osisID="Jer.42.4"><milestone type="line" n="22"/>וַיֹּאמֶר אֲלֵיהֶם יִרְמְיָהוּ <milestone type="line" n="23"/>הַנָּבִיא שָׁמַעְתִּי הִנְנִי <milestone type="line" n="24"/>מִתְפַּלֵּל אֶל יְהוָה אֱלֹהֵיכֶם <milestone type="line" n="25"/>כְּדִבְרֵיכֶם <seg type="x-duvidosa">וְהָיָה</seg> כָּל הַדָּבָר <milestone type="line" n="26"/>אֲשֶׁר יַעֲנֶה יְהוָה אֶתְכֶם <milestone type="line" n="27"/>אַגִּיד לָכֶם לֹא אֶמְנַע מִכֶּם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

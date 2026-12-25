@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p293-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.28">
+<verse osisID="Jer.28.1"><milestone type="line" n="21"/>וַיְהִי בַּשָּׁנָה הַהִיא בְּרֵאשִׁית <milestone type="line" n="22"/>מַמְלֶכֶת צִדְקִיָּה מֶלֶךְ <milestone type="line" n="23"/>יְהוּדָה <seg type="x-ketiv"><seg type="x-duvidosa">בַּשָּׁנָת</seg></seg><note type="variant" subType="x-incerta"><catchWord>בשנת</catchWord><rdg type="x-qere-sem-nota"/></note> הָרְבִעִית <milestone type="line" n="24"/>בַּחֹדֶשׁ הַחֲמִישִׁי אָמַר אֵלַי <milestone type="line" n="25"/>חֲנַנְיָה בֶן עַזּוּר הַנָּבִיא אֲשֶׁר <milestone type="line" n="26"/>מִגִּבְעוֹן בְּבֵית יְהוָה לְעֵינֵי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

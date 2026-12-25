@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p311-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.44">
+<verse osisID="Jer.44.15"><milestone type="line" n="2"/>וַיַּעֲנוּ אֶת יִרְמְיָהוּ כָּל <milestone type="line" n="3"/>הָאֲנָשִׁים הַיֹּדְעִים כִּי <milestone type="line" n="4"/>מְקַטְּרוֹת נְשֵׁיהֶם לֵאלֹהִים <milestone type="line" n="5"/>אֲחֵרִים וְכָל הַנָּשִׁים <milestone type="line" n="6"/>הָעֹמְדוֹת קָהָל גָּדוֹל וְכָל <milestone type="line" n="7"/>הָעָם הַיֹּשְׁבִים בְּאֶרֶץ <milestone type="line" n="8"/>מִצְרַיִם בְּפַתְרוֹס לֵאמֹר</verse>
+<verse osisID="Jer.44.16"><milestone type="line" n="9"/>הַדָּבָר אֲשֶׁר דִּבַּרְתָּ אֵלֵינוּ <milestone type="line" n="10"/>בְּשֵׁם יְהוָה אֵינֶנּוּ שֹׁמְעִים <milestone type="line" n="11"/>אֵלֶיךָ</verse>
+<verse osisID="Jer.44.17"><seg type="x-duvidosa">כִּי</seg> עָשֹׂה נַעֲשֶׂה <milestone type="line" n="12"/>אֶת כָּל הַדָּבָר אֲשֶׁר יָצָא <milestone type="line" n="13"/>מִפִּינוּ לְקַטֵּר לִמְלֶכֶת <milestone type="line" n="14"/>הַשָּׁמַיִם וְהַסֵּיךְ לָהּ נְסָכִים <milestone type="line" n="15"/>כַּאֲשֶׁר עָשִׂינוּ אֲנַחְנוּ <milestone type="line" n="16"/>וַאֲבֹתֵינוּ מְלָכֵינוּ וְשָׂרֵינוּ <milestone type="line" n="17"/>בְּעָרֵי יְהוּדָה וּבְחֻצוֹת <milestone type="line" n="18"/>יְרוּשָׁלִָם וַנִּשְׂבַּע לֶחֶם <milestone type="line" n="19"/>וַנִּהְיֶה טוֹבִים וְרָעָה לֹא <milestone type="line" n="20"/>רָאִינוּ</verse>
+<verse osisID="Jer.44.18">וּמִן אָז חָדַלְנוּ <milestone type="line" n="21"/>לְקַטֵּר לִמְלֶכֶת הַשָּׁמַיִם <milestone type="line" n="22"/><seg type="x-duvidosa">וְהַסֵּךְ</seg> לָהּ נְסָכִים חָסַרְנוּ <milestone type="line" n="23"/>כֹל וּבַחֶרֶב וּבָרָעָב תָּמְנוּ</verse>
+<verse osisID="Jer.44.19"><milestone type="line" n="24"/>וְכִי אֲנַחְנוּ מְקַטְּרִים לִמְלֶכֶת <milestone type="line" n="25"/>הַשָּׁמַיִם וּלְהַסֵּךְ לָהּ נְסָכִים <milestone type="line" n="26"/>הֲמִבַּלְעֲדֵי אֲנָשֵׁינוּ עָשִׂינוּ <milestone type="line" n="27"/>לָהּ כַּוָּנִים לְהַעֲצִבָה וְהַסֵּךְ <milestone type="line" n="28"/>לָהּ נְסָכִים</verse>
+<verse osisID="Jer.44.20"><milestone type="line" n="29"/>וַיֹּאמֶר יִרְמְיָהוּ אֶל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p315-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.48">
+<verse osisID="Jer.48.32"><milestone type="line" n="1"/>וְעַל־בְּצִירֵ֖ךְ שֹׁדֵ֥ד נָפָֽל</verse>
+<verse osisID="Jer.48.33"><milestone type="line" n="2"/>וְנֶאֶסְפָ֨ה שִׂמְחָ֥ה וָגִ֛יל מִכַּרְמֶ֖ל <milestone type="line" n="3"/>וּמֵאֶ֣רֶץ מוֹאָ֑ב וְיַ֨יִן֙ מִיקָבִ֣ים <milestone type="line" n="4"/>הִשְׁבַּ֔תִּי לֹא־יִדְרֹ֣ךְ הֵידָ֔ד <milestone type="line" n="5"/>הֵידָ֖ד לֹ֥א הֵידָֽד</verse>
+<verse osisID="Jer.48.34">מִזַּעֲקַ֨ת <milestone type="line" n="6"/>חֶשְׁבּ֜וֹן עַד־אֶלְעָלֵ֗ה עַד־<milestone type="line" n="7"/>יַ֨הַץ֙ נָתְנ֣וּ קוֹלָ֔ם מִצֹּ֨עַר֙ <milestone type="line" n="8"/>עַד־חֹ֣רֹנַ֔יִם עֶגְלַ֖ת <seg type="x-duvidosa">שְׁלִֽשִׁיָּ֑ה</seg> <milestone type="line" n="9"/>כִּ֚י גַּם־מֵ֣י נִמְרִ֔ים לִמְשַׁמּ֖וֹת <milestone type="line" n="10"/>יִהְיֽוּ</verse>
+<verse osisID="Jer.48.35">וְהִשְׁבַּתִּ֥י לְמוֹאָ֖ב <milestone type="line" n="11"/>נְאֻם־יְהוָ֑ה מַעֲלֶ֣ה בָמָ֔ה <milestone type="line" n="12"/>וּמַקְטִ֖יר לֵאלֹהָֽיו</verse>
+<verse osisID="Jer.48.36">עַל־כֵּ֞ן <milestone type="line" n="13"/>לִבִּ֤י לְמוֹאָב֙ כַּחֲלִלִ֣ים יֶהֱמֶ֔ה <milestone type="line" n="14"/>וְלִבִּי֙ אֶל־אַנְשֵׁ֣י קִֽיר־חֶ֔רֶשׂ <milestone type="line" n="15"/>כַּחֲלִילִ֖ים יֶהֱמֶ֑ה עַל־כֵּ֛ן <milestone type="line" n="16"/>יִתְרַ֥ת עָשָׂ֖ה אָבָֽדוּ</verse>
+<verse osisID="Jer.48.37">כִּ֤י כָל־<milestone type="line" n="17"/>רֹאשׁ֙ קָרְחָ֔ה וְכָל־זָקָ֖ן <seg type="x-duvidosa">גְּרֻעָ֑ה</seg> <milestone type="line" n="18"/>עַ֤ל כָּל־יָדַ֨יִם֙ גְּדֻדֹ֔ת וְעַל־<milestone type="line" n="19"/>מָתְנַ֖יִם שָֽׂק</verse>
+<verse osisID="Jer.48.38">עַ֣ל כָּל־גַּגּ֥וֹת <milestone type="line" n="20"/>מוֹאָ֛ב וּבִרְחֹבֹתֶ֖יהָ כֻּלֹּ֣ה <milestone type="line" n="21"/>מִסְפֵּ֑ד כִּי־שָׁבַ֣רְתִּי אֶת־<milestone type="line" n="22"/>מוֹאָ֗ב כִּכְלִ֛י אֵֽין־חֵ֥פֶץ בּ֖וֹ <milestone type="line" n="23"/>נְאֻם־יְהוָֽה</verse>
+<verse osisID="Jer.48.39">אֵ֥יךְ חַ֨תָּה֙ הֵילִ֔ילוּ <milestone type="line" n="24"/>אֵ֛יךְ הִפְנָה־עֹ֥רֶף מוֹאָ֖ב בּ֑וֹשׁ <milestone type="line" n="25"/>וְהָיָ֥ה מוֹאָ֛ב לִשְׂחֹ֥ק וְלִמְחִתָּ֖ה <milestone type="line" n="26"/>לְכָל־סְבִיבָֽיו</verse>
+<verse osisID="Jer.48.40"><milestone type="line" n="27"/>כִּי־כֹה֙ אָמַ֣ר יְהוָ֔ה הִנֵּ֥ה <milestone type="line" n="28"/>כַנֶּ֖שֶׁר יִדְאֶ֑ה וּפָרַ֥שׂ כְּנָפָ֖יו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

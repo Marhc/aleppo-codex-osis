@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+6fdb8e8677,leitura,acentos,1,בְּ[גֵ֣]רוּת,גֵ֣,גֵ,גֵ,,certeza
+7174c5962e,leitura,acentos,1,בְּגֵ֣[ר]וּת,ר,ר֣,ר֣,,certeza
+0265ae5f03,variante?,vogais,2,כִּמְ[וְ]הָ֔ם,וְ,וְ,ו,,certeza
+b491c95167,conferir,,2,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+4dccf0e1bb,leitura,acentos,3,לָ[לֶ֖]כֶת,לֶ֖,לֶ֖֥,לֶ֖,,certeza
+ea0755188a,variante?,vogais,4,הַכַּשְׂ[דִ֔]ים,דִ֔,דִ֔,דִּ֔,,certeza
+4f93dae76f,variante?,acentos,4,[יָ֥]רְא֖וּ,יָ֥,יָ֥,יָ,,certeza
+abdc353ada,variante?,vogais,6,[בֶ]ן־,בֶ,בֶ,בֶּ,,certeza
+38aed1dc55,conferir,,7,[אֲ]חִיקָ֔ם,אֲ,אֲ,אֲ,,certeza
+ee4455f8d9,conferir,,7,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+d5dba97750,leitura,acentos,8,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+c1d050ab5a,qere esperado,qere,2,כִּמְוְהָ֔ם,sem nota,sem nota,כמהם,,revisar

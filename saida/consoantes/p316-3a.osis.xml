@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p316-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.49">
+<verse osisID="Jer.49.9"><milestone type="line" n="1"/>השחיתו דים</verse>
+<verse osisID="Jer.49.10">כי אני חשפתי <milestone type="line" n="2"/>את עשו גליתי את מסתריו <milestone type="line" n="3"/>ונחבה לא יוכל שדד זרעו <milestone type="line" n="4"/>ואחיו ושכניו ואיננו</verse>
+<verse osisID="Jer.49.11"><seg type="x-duvidosa">עזבה</seg> <milestone type="line" n="5"/>יתמיך אני אחיה <seg type="x-duvidosa">ואלמנתיך</seg> <milestone type="line" n="6"/>עלי תבטחו</verse>
+<verse osisID="Jer.49.12"><milestone type="line" n="7"/>כי כה אמר יהוה הנה <milestone type="line" n="8"/>אשר אין משפטם לשתות <milestone type="line" n="9"/>הכוס שתו ישתו ואתה <milestone type="line" n="10"/>הוא נקה <seg type="x-duvidosa">תנקה</seg> לא תנקה <milestone type="line" n="11"/>כי שתה תשתה</verse>
+<verse osisID="Jer.49.13">כי <seg type="x-duvidosa">בי</seg> <milestone type="line" n="12"/>נשבעתי נאם יהוה כי <milestone type="line" n="13"/>לשמה לחרפה לחרב <milestone type="line" n="14"/>ולקללה תהיה בצרה <milestone type="line" n="15"/>וכל עריה תהיינה לחרבות <milestone type="line" n="16"/>עולם</verse>
+<verse osisID="Jer.49.14">שמועה שמעתי <milestone type="line" n="17"/>מאת יהוה וציר בגוים <milestone type="line" n="18"/>שלוח התקבצו ובאו עליה <milestone type="line" n="19"/>וקומו למלחמה</verse>
+<verse osisID="Jer.49.15">כי הנה <milestone type="line" n="20"/>קטן נתתיך בגוים בזוי <milestone type="line" n="21"/>באדם</verse>
+<verse osisID="Jer.49.16">תפלצתך השיא <milestone type="line" n="22"/>אתך זדון לבך שכני <milestone type="line" n="23"/>בחגוי הסלע תפשי מרום <milestone type="line" n="24"/>גבעה כי <seg type="x-duvidosa">תגביה</seg> כנשר <milestone type="line" n="25"/>קנך משם <seg type="x-duvidosa">אורידך</seg> נאם <milestone type="line" n="26"/>יהוה</verse>
+<verse osisID="Jer.49.17">והיתה אדום לשמה <milestone type="line" n="27"/>כל עבר עליה ישם וישרק <milestone type="line" n="28"/>על כל מכותה</verse>
+<verse osisID="Jer.49.18">כמהפכת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

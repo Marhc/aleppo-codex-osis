@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9afa737838,leitura,acentos,1,קְצוּ[צֵ֖]י,צֵ֖,צֵ,צֵ֣,,certeza
+7c026f4a2f,conferir,,1,[עֲ]בָרָ֛יו,עֲ,עֲ,עֲ,,certeza
+c8ff8ea68c,leitura,consoantes,2,אֵי[דָ֖]ם,דָ֖,רָ֖,דָ֖,,certeza
+1bd74dca3f,leitura,acentos,4,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+c1700e1a2a,leitura,acentos,5,[אִ֔]ישׁ,אִ֔,אִ֨,אִ֔,,certeza
+c6deeb067d,leitura,acentos,5,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+0f962d929d,conferir,,6,[אֲ]שֶׁ֨ר,אֲ,אֲ,אֲ,,certeza
+4645f94360,leitura,acentos,7,דְ[בַ]ר־,בַ,בַ֥,בַ,,certeza
+6119a5a143,leitura,acentos,9,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+52c894cfb8,leitura,consoantes,12,רֵאשִׁ֖[י]ת,י,וֹ,י,,certeza
+9a434cefd7,leitura,vogais,15,וְזֵ֣[רְ]תִ֔ים,רְ,רִ,רִ,,certeza
+9a27d69531,leitura,acentos,16,וְ[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+8fa98b3cff,conferir,,16,יִ[הְ]יֶ֣ה,הְ,הְ,הְ,,certeza
+6947bd2127,conferir,,17,[אֲ]שֶׁ֛ר,אֲ,אֲ,אֲ,,certeza
+06c6421af9,leitura,acentos,17,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+36a1fd7c52,variante?,consoantes,18,עֵ[י]לָ֥ם,י,י,ו,,certeza
+d1d6af3733,conferir,,18,וְהַ[חְ]תַּתִּ֣י,חְ,חְ,חְ,,certeza
+2e59db3852,leitura,acentos,19,[עֵ֠]ילָם,עֵ֠,עֵ֗,עֵ֠,,certeza
+8a2b5d9a9f,leitura,acentos,19,וְלִפְ[נֵ֖]י׀,נֵ֖,נֵ֣,נֵ֣,,certeza
+8cedc43144,conferir,,21,[עֲ]לֵיהֶ֧ם׀,עֲ,עֲ,עֲ,,certeza
+ea109476e2,conferir,,21,[חֲ]ר֥וֹן,חֲ,חֲ,חֲ,,certeza
+be047cc868,conferir,,22,וְשִׁלַּ[חְ]תִּ֤יאי,חְ,חְ,חְ,,certeza
+f44ca9ce2c,leitura,consoantes,22,וְשִׁלַּחְתִּ֤[יא]י,יא,יאחֹר,,,certeza
+acac7bfce1,variante?,acentos,23,[אַ]חֲרֵיהֶם֨,אַ,אַ,אַֽ,,certeza
+4b4abe78d6,conferir,,23,אַ[חֲ]רֵיהֶם֨,חֲ,חֲ,חֲ,,certeza
+2c0719a7ed,conferir,,25,וְהַ[אֲ]בַדְתִּ֥י,אֲ,אֲ,אֲ,,certeza
+cd90c5b47c,conferir,,27,בְּאַ[חֲ]רִ֣ית,חֲ,חֲ,חֲ,,certeza
+498e807eb4,variante?,vogais,28,[אַ]שִׁ֛וב,אַ,אַ,אָ,,certeza
+f6a1f996a7,leitura,vogais,28,אַ[שִׁ֛]וב,שִׁ֛,שׁ֛,שִׁ֛,,certeza
+b9bf06dedd,leitura,consoantes,28,שְׁב֥י[]ת,,וּ,,,certeza
+994cab707c,qere esperado,qere,18,עֵילָ֥ם,sem nota,sem nota,עילם,,revisar
+995a6b8153,qere esperado,qere,28,אַשִׁ֛וב,sem nota,sem nota,אשיב,,revisar
+46b105ae77,qere esperado,qere,28,שְׁב֥ית,sem nota,sem nota,שבות,,revisar

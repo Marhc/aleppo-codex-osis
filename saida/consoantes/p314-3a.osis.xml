@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p314-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.48">
+<verse osisID="Jer.48.2"><milestone type="line" n="1"/>בחשבון חשבו עליה רעה <milestone type="line" n="2"/>לכו ונכריתנה מגוי גם <milestone type="line" n="3"/>מדמן תדמי <seg type="x-duvidosa">אחריך</seg> תלך <milestone type="line" n="4"/>חרב</verse>
+<verse osisID="Jer.48.3">קול צעקה מחרונים <milestone type="line" n="5"/>שד ושבר גדול</verse>
+<verse osisID="Jer.48.4">נשברה <milestone type="line" n="6"/>מואב השמיעו זעקה <milestone type="line" n="7"/><seg type="x-ketiv">צעוריה</seg><note type="variant" subType="x-incerta"><catchWord>צעוריה</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.48.5">כי מעלה <seg type="x-ketiv"><seg type="x-duvidosa">הלחות</seg></seg><note type="variant" subType="x-incerta"><catchWord>הלחות</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="8"/><seg type="x-duvidosa">בבכי</seg> יעלה בכי כי במורד <milestone type="line" n="9"/>חורנים צרי צעקת שבר <milestone type="line" n="10"/>שמעו</verse>
+<verse osisID="Jer.48.6">נסו מלטו נפשכם <milestone type="line" n="11"/><seg type="x-duvidosa">ותהיינה</seg> כערוער במדבר</verse>
+<verse osisID="Jer.48.7"><milestone type="line" n="12"/>כי יען בטחך במעשיך <milestone type="line" n="13"/>ובאוצרותיך גם את תלכדי <milestone type="line" n="14"/>ויצא <seg type="x-ketiv">כמיש</seg><note type="variant" subType="x-incerta"><catchWord>כמיש</catchWord><rdg type="x-qere-sem-nota"/></note> בגולה כהניו <milestone type="line" n="15"/>ושריו <seg type="x-ketiv">יחד</seg><note type="variant" subType="x-incerta"><catchWord>יחד</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Jer.48.8">ויבא שדד <milestone type="line" n="16"/>אל כל עיר ועיר לא <milestone type="line" n="17"/>תמלט ואבד העמק <milestone type="line" n="18"/>ונשמד המישר אשר <milestone type="line" n="19"/>אמר יהוה</verse>
+<verse osisID="Jer.48.9">תנו ציץ <milestone type="line" n="20"/>למואב כי נצא תצא ועריה <milestone type="line" n="21"/>לשמה תהיינה מאין יושב <milestone type="line" n="22"/>בהן</verse>
+<verse osisID="Jer.48.10">ארור עשה מלאכת <milestone type="line" n="23"/>יהוה רמיה וארור מנע <milestone type="line" n="24"/>חרבו מדם</verse>
+<verse osisID="Jer.48.11">שאנן מואב <milestone type="line" n="25"/>מנעוריו ושקט הוא אל <milestone type="line" n="26"/>שמריו ולא הורק מכלי <milestone type="line" n="27"/>אל כלי ובגולה לא הלך <milestone type="line" n="28"/>על כן עמד טעמו בו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

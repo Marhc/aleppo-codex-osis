@@ -1,0 +1,39 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e864bc3cb3,leitura,consoantes,1,[בְּ]חֶשְׁבּ֗וֹן,בְּ,כְּ,בְּ,,certeza
+51cf9383a8,leitura,consoantes,2,מִגּ֑וֹ[ו],ו,י,י,,certeza
+bc5583df0c,conferir,,3,אַ[חֲ]רָ֖יִךְ,חֲ,חֲ,חֲ,,certeza
+efe5470517,variante?,vogais,3,אַחֲ[רָ֖]יִךְ,רָ֖,רָ֖,רַ֖,,certeza
+b8ffe35912,variante?,acentos,4,מֵ[חֹ]רוֹנָ֑יִם,חֹ,חֹ,חֹֽ,,certeza
+164cf9cd9a,leitura,acentos,5,גָּ[ד֥]וֹל,ד֥,ד֖,דֽ,,certeza
+3cb0f4d192,leitura,consoantes,7,צְעִ[י]רֶ֥יהָ,י,ו,ו,,certeza
+d2cf585d71,leitura,vogais,7,צְעִירֶ֥י[הָ],הָ,הַ,הָ,,certeza
+c58787f276,leitura,vogais acentos,7,[כִּ֤]י,כִּ֤,כַּ֗,כִּ֚,,certeza
+4e0db1cca3,conferir,,7,מַ[עֲ]לֵ֣ה,עֲ,עֲ,עֲ,,certeza
+3676138c20,variante?,vogais,7,הַ[לֻּ]חִ֔ית,לֻּ,לֻּ,לּ,,certeza
+a68fb16e84,leitura,consoantes,7,הַלֻּחִ֔[י]ת,י,וֹ,ו,,certeza
+eadb808a94,variante?,consoantes,8,[כִּ]בְכִ֖י,כִּ,כִּ,בִּ,,certeza
+d781c6315f,variante?,acentos,8,[יַ]עֲלֶה־,יַ,יַ,יַֽ,,certeza
+3f259256c6,conferir,,8,יַ[עֲ]לֶה־,עֲ,עֲ,עֲ,,certeza
+dd925bc822,leitura,vogais,8,[כִּ֤]י,כִּ֤,כַּ֤,כִּ֚,,certeza
+e029df26d5,variante?,acentos,9,[צַ]עֲקַת־,צַ,צַ,צַֽ,,certeza
+fc8d2c9f33,conferir,,9,צַ[עֲ]קַת־,עֲ,עֲ,עֲ,,certeza
+6465154563,leitura,acentos,11,וְ[תִ֥]הְיֶ֔ינָה,תִ֥,תִ,תִֽ,,certeza
+795141cc74,conferir,,11,וְתִ֥[הְ]יֶ֔ינָה,הְ,הְ,הְ,,certeza
+ea7969c2c2,variante?,acentos,11,וְתִ֥הְ[יֶ֔]ינָה,יֶ֔,יֶ֔,יֶ֕,,certeza
+35fa4149d2,conferir,,11,כַּ[עֲ]רוֹעֵ֖ר,עֲ,עֲ,עֲ,,certeza
+d93aa81055,conferir,,12,בְּמַ[עֲ]שַׂ֨יִךְ֨,עֲ,עֲ,עֲ,,certeza
+eec943388e,leitura,vogais,14,כְמ[י]שׁ֨,י,יֹ,י,,certeza
+1f3a2c0318,conferir,,14,כֹּ[הֲ]נָ֥יו,הֲ,הֲ,הֲ,,certeza
+9e2671daeb,conferir,,15,יַ[חְ]דָּ֥,חְ,חְ,חְ,,certeza
+de6834d8d7,conferir,,18,[אֲ]שֶׁ֖ר,אֲ,אֲ,אֲ,,certeza
+594d5f90b3,leitura,vogais,18,אֲ[שֶׁ֖]ר,שֶׁ֖,שֶׂ֖,שֶׁ֖,,certeza
+ff01e5e174,leitura,acentos,19,אָ[מַ֥]ר,מַ֥,מַ֖,מַ֥,,certeza
+2e1a4b580d,conferir,,21,תִ֥[הְ]יֶ֔ינָה,הְ,הְ,הְ,,certeza
+ff9366ef63,conferir,,24,שַׁ[אֲ]נַ֨ן,אֲ,אֲ,אֲ,,certeza
+8a94035b8b,leitura,vogais,27,[כֶּ֔]לִי,כֶּ֔,כֻּ֔,כֶּ֔,,certeza
+c94fd8687b,leitura,vogais,27,הָ[לָ֑]ךְ,לָ֑,לֵ֑,לָ֑,,certeza
+96330ce222,conferir,,28,טַ[עְ]מוֹ֨,עְ,עְ,עְ,,certeza
+464d5d8dca,qere esperado,qere,7,צְעִירֶ֥יהָ,sem nota,sem nota,צעיריה,,revisar
+52a604e50a,qere esperado,qere,7,הַלֻּחִ֔ית,sem nota,sem nota,הלוחית,,revisar
+350355ed42,qere esperado,qere,14,כְמישׁ֨,sem nota,sem nota,כמוש,,revisar
+86ae17a9f5,qere esperado,qere,15,יַחְדָּ֥,sem nota,sem nota,יחדיו,,revisar

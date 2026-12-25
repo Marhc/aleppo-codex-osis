@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p300-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.35">
+<verse osisID="Jer.35.7"><milestone type="line" n="1"/>כָּל יְמֵיכֶם לְמַעַן <seg type="x-duvidosa">תִּחְיוּ</seg> יָמִים <milestone type="line" n="2"/>רַבִּים עַל פְּנֵי הָאֲדָמָה אֲשֶׁר <milestone type="line" n="3"/>אַתֶּם גָּרִים שָׁם</verse>
+<verse osisID="Jer.35.8">וַנִּשְׁמַע <milestone type="line" n="4"/>בְּקוֹל יְהוֹנָדָב בֶּן רֵכָב אָבִינוּ <milestone type="line" n="5"/>לְכֹל אֲשֶׁר צִוָּנוּ לְבִלְתִּי <milestone type="line" n="6"/>שְׁתוֹת יַיִן כָּל יָמֵינוּ <seg type="x-duvidosa">אֲנַחְנוּ</seg> <milestone type="line" n="7"/>נָשֵׁינוּ בָּנֵינוּ וּבְנֹתֵינוּ</verse>
+<verse osisID="Jer.35.9">וּלְבִלְתִּי <milestone type="line" n="8"/>בְּנוֹת בָּתִּים לְשִׁבְתֵּנוּ וְכֶרֶם <milestone type="line" n="9"/>וְשָׂדֶה <seg type="x-duvidosa">וָזֶרַעַ</seg> לֹא יִהְיֶה לָּנוּ</verse>
+<verse osisID="Jer.35.10"><milestone type="line" n="10"/>וַנֵּשֶׁב בָּאֳהָלִים וַנִּשְׁמַע <milestone type="line" n="11"/>וַנַּעַשׂ כְּכֹל אֲשֶׁר צִוָּנוּ <milestone type="line" n="12"/>יוֹנָדָב אָבִינוּ</verse>
+<verse osisID="Jer.35.11">וַיְהִי בַּעֲלוֹת <milestone type="line" n="13"/>נְבוּכַדְרֶאצַּר מֶלֶךְ בָּבֶל <milestone type="line" n="14"/>אֶל הָאָרֶץ וַנֹּאמֶר בֹּאוּ <milestone type="line" n="15"/>וְנָבוֹא יְרוּשָׁלִַם מִפְּנֵי חֵיל <milestone type="line" n="16"/>הַכַּשְׂדִּים וּמִפְּנֵי חֵיל <milestone type="line" n="17"/>אֲרָם וַנֵּשֶׁב בִּירוּשָׁלִָם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

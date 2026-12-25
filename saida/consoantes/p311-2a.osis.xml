@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p311-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.44">
+<verse osisID="Jer.44.10"><milestone type="line" n="1"/>היום הזה ולא יראו ולא <milestone type="line" n="2"/>הלכו בתורתי ובחקתי <milestone type="line" n="3"/>אשר נתתי לפניכם ולפני <milestone type="line" n="4"/>אבותיכם</verse>
+<verse osisID="Jer.44.11"><milestone type="line" n="5"/>לכן כה אמר יהוה <milestone type="line" n="6"/>צבאות אלהי ישראל <milestone type="line" n="7"/>הנני שם פני בכם לרעה <milestone type="line" n="8"/>ולהכרית את כל יהודה</verse>
+<verse osisID="Jer.44.12"><milestone type="line" n="9"/>ולקחתי את שארית <milestone type="line" n="10"/>יהודה אשר שמו פניהם <milestone type="line" n="11"/>לבוא ארץ מצרים לגור <milestone type="line" n="12"/>שם ותמו כל בארץ <milestone type="line" n="13"/>מצרים יפלו בחרב ברעב <milestone type="line" n="14"/>יתמו מקטן ועד גדול <milestone type="line" n="15"/>בחרב וברעב ימתו והיו <milestone type="line" n="16"/>לאלה לשמה ולקללה <milestone type="line" n="17"/>ולחרפה</verse>
+<verse osisID="Jer.44.13">ופקדתי על <milestone type="line" n="18"/>היושבים בארץ מצרים <milestone type="line" n="19"/>כאשר פקדתי על ירושלם <milestone type="line" n="20"/><seg type="x-duvidosa">בחרב</seg> <seg type="x-duvidosa">ברעב</seg> ובדבר</verse>
+<verse osisID="Jer.44.14">ולא <milestone type="line" n="21"/>יהיה פליט ושריד <milestone type="line" n="22"/>לשארית יהודה הבאים <milestone type="line" n="23"/><seg type="x-duvidosa">לגור</seg> שם בארץ מצרים <milestone type="line" n="24"/>ולשוב ארץ יהודה אשר <milestone type="line" n="25"/>המה מנשאים את נפשם <milestone type="line" n="26"/>לשוב לשבת שם כי <seg type="x-duvidosa">לא</seg> <milestone type="line" n="27"/>ישובו כי אם פלטים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

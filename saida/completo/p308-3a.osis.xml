@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p308-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.41">
+<verse osisID="Jer.41.16"><milestone type="line" n="1"/>מִגִּבְעֽוֹן</verse>
+<verse osisID="Jer.41.17">וַיֵּלְכ֗וּ וַיֵּֽשְׁבוּ֙ בְּגֵר֣וּת <milestone type="line" n="2"/><seg type="x-ketiv"><seg type="x-duvidosa">כִּמְוהָ֔ם</seg></seg><note type="variant" subType="x-incerta"><catchWord>כמוהם</catchWord><rdg type="x-qere-sem-nota"/></note> אֲשֶׁר־אֵ֖צֶל בֵּ֣ית לָ֑חֶם <milestone type="line" n="3"/>לָלֶ֖כֶת לָב֥וֹא מִצְרָֽיִם</verse>
+<verse osisID="Jer.41.18">מִפְּנֵי֙ <milestone type="line" n="4"/><seg type="x-duvidosa">הַכַּשְׂדִּ֔ים</seg> כִּ֥י <seg type="x-duvidosa">יָרְא֖וּ</seg> מִפְּנֵיהֶ֑ם <milestone type="line" n="5"/>כִּֽי־הִכָּ֞ה יִשְׁמָעֵ֣אל בֶּן־<milestone type="line" n="6"/>נְתַנְיָ֗ה אֶת־גְּדַלְיָ֨הוּ֙ <seg type="x-duvidosa">בֶּן־</seg><milestone type="line" n="7"/>אֲחִיקָ֔ם אֲשֶׁר־הִפְקִ֥יד <milestone type="line" n="8"/>מֶלֶךְ־בָּבֶ֖ל בָּאָֽרֶץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

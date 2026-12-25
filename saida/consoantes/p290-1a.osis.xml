@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p290-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.25">
+<verse osisID="Jer.25.17"><milestone type="line" n="1"/>מיד יהוה ואשקה את כל <milestone type="line" n="2"/>הגוים אשר שלחני יהוה <milestone type="line" n="3"/><seg type="x-duvidosa">אליהם</seg></verse>
+<verse osisID="Jer.25.18">את <seg type="x-duvidosa">ירושלם</seg> ואת <milestone type="line" n="4"/>ערי יהודה ואת מלכיה <milestone type="line" n="5"/>את שריה לתת אתם <milestone type="line" n="6"/>לחרבה לשמה לשרקה <milestone type="line" n="7"/>ולקללה כיום הזה</verse>
+<verse osisID="Jer.25.19">את <milestone type="line" n="8"/>פרעה מלך מצרים ואת <milestone type="line" n="9"/>עבדיו ואת שריו ואת כל <milestone type="line" n="10"/>עמו</verse>
+<verse osisID="Jer.25.20">ואת כל הערב ואת <milestone type="line" n="11"/>כל מלכי ארץ העוץ ואת <milestone type="line" n="12"/>כל מלכי ארץ פלשתים <milestone type="line" n="13"/>ואת אשקלון ואת עזה <milestone type="line" n="14"/>ואת עקרון ואת שארית <milestone type="line" n="15"/>אשדוד</verse>
+<verse osisID="Jer.25.21">את אדום ואת <milestone type="line" n="16"/>מואב ואת בני עמון</verse>
+<verse osisID="Jer.25.22">ואת <milestone type="line" n="17"/>כל מלכי צר ואת כל מלכי <milestone type="line" n="18"/>צידון ואת מלכי האי <milestone type="line" n="19"/>אשר בעבר הים</verse>
+<verse osisID="Jer.25.23">ואת <milestone type="line" n="20"/>דדן ואת תימא ואת בוז <milestone type="line" n="21"/>ואת כל קצוצי פאה</verse>
+<verse osisID="Jer.25.24"><milestone type="line" n="22"/>ואת כל מלכי ערב ואת <milestone type="line" n="23"/>כל מלכי הערב השכנים <milestone type="line" n="24"/>במדבר</verse>
+<verse osisID="Jer.25.25">ואת כל מלכי <milestone type="line" n="25"/>זמרי ואת כל מלכי עילם <milestone type="line" n="26"/>ואת כל מלכי מדי</verse>
+<verse osisID="Jer.25.26">ואת <milestone type="line" n="27"/>כל מלכי הצפון הקרבים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p317-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.49">
+<verse osisID="Jer.49.23"><milestone type="line" n="22"/>לדמשק בושה חמת <seg type="x-duvidosa">וארפד</seg> <milestone type="line" n="23"/><seg type="x-duvidosa">כי</seg> שמעה רעה שמעו <milestone type="line" n="24"/>נמגו בים דאגה השקט לא <milestone type="line" n="25"/>יוכל</verse>
+<verse osisID="Jer.49.24">רפתה דמשק הפנתה <milestone type="line" n="26"/>לנוס ורטט החזיקה <seg type="x-duvidosa">צרה</seg> <milestone type="line" n="27"/>וחבלים אחזתה כיולדה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

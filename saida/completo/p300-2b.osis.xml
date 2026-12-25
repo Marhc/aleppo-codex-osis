@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p300-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.35">
+<verse osisID="Jer.35.12"><milestone type="line" n="18"/><seg type="x-duvidosa">וַֽיְהִי֙</seg> דְּבַר־יְהוָ֔ה אֶֽל־יִרְמְיָ֖הוּ <milestone type="line" n="19"/>לֵאמֹֽר</verse>
+<verse osisID="Jer.35.13">כֹּה־אָמַ֞ר יְהוָ֤ה <milestone type="line" n="20"/>צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל <milestone type="line" n="21"/>הָלֹ֤ךְ וְאָֽמַרְתָּ֙ לְאִ֣ישׁ יְהוּדָ֔ה <milestone type="line" n="22"/>וּלְיוֹשְׁבֵ֖י יְרוּשָׁלִָ֑ם הֲל֨וֹא <milestone type="line" n="23"/>תִקְח֥וּ מוּסָ֛ר לִשְׁמֹ֥עַ אֶל־<milestone type="line" n="24"/>דְּבָרַ֖י נְאֻם־יְהוָֽה</verse>
+<verse osisID="Jer.35.14">הוּקַ֡ם <milestone type="line" n="25"/>אֶת־דִּבְרֵ֣י יְהוֹנָדָ֣ב בֶּן־רֵ֠כָב <milestone type="line" n="26"/>אֲשֶׁר־צִוָּ֨ה אֶת־בָּנָ֜יו לְבִלְתִּ֣י <milestone type="line" n="27"/>שְׁתֽוֹת־יַ֗יִן וְלֹ֤א שָׁתוּ֙ עַד־</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

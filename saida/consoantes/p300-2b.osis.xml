@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p300-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Jer">
+<chapter osisID="Jer.35">
+<verse osisID="Jer.35.12"><milestone type="line" n="18"/><seg type="x-duvidosa">ויהי</seg> דבר יהוה אל ירמיהו <milestone type="line" n="19"/>לאמר</verse>
+<verse osisID="Jer.35.13">כה אמר יהוה <milestone type="line" n="20"/>צבאות אלהי ישראל <milestone type="line" n="21"/>הלך ואמרת לאיש יהודה <milestone type="line" n="22"/>וליושבי ירושלם הלוא <milestone type="line" n="23"/>תקחו מוסר לשמע אל <milestone type="line" n="24"/>דברי נאם יהוה</verse>
+<verse osisID="Jer.35.14">הוקם <milestone type="line" n="25"/>את דברי יהונדב בן רכב <milestone type="line" n="26"/>אשר צוה את בניו לבלתי <milestone type="line" n="27"/>שתות יין ולא שתו עד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
