@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
-<verse osisID="Deut.32.10"><milestone type="line" n="1"/>כִּ֣ <seg type="x-duvidosa">ימְצָאֵ֨הוּ֙בְּאֶ֣רֶץמִדְבָּ֔רוּבְתֹ֖הוּ</seg> <seg type="x-duvidosa">יָדַ֗עְתִּ</seg> <seg type="x-duvidosa">י<milestone type="line" n="2"/>וְסַרְתֶּ֣םמִן</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">אֶתְכֶ֤םהָרָעָה֨<milestone type="line" n="4"/>בְּ</seg> <seg type="x-duvidosa">עֵינֵ֣וָ֔ה<milestone type="line" n="5"/>יהבְּאָזְנֵי֨כָּל</seg></verse>
+<verse osisID="Deut.32.10"><milestone type="line" n="1"/>כִּ֣ <seg type="x-duvidosa">ימְצָאֵ֨הוּ֙בְּאֶ֣רֶץמִדְבָּ֔רוּבְתֹ֖הוּ</seg> יָדַ֗עְתִּ <seg type="x-duvidosa">י<milestone type="line" n="2"/>וְסַרְתֶּ֣םמִן</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">אֶתְכֶ֤םהָרָעָה֨<milestone type="line" n="4"/>בְּ</seg> <seg type="x-duvidosa">עֵינֵ֣ייְהוָ֔ה<milestone type="line" n="5"/>יהבְּאָזְנֵי֨כָּל</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p29-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.15">
+<verse osisID="Josh.15.18"><milestone type="line" n="1"/>הַחֲמוֹר וַיֹּאמֶר לָהּ כָּלֵב מַה <milestone type="line" n="2"/>לָּךְ</verse>
+<verse osisID="Josh.15.19">וַתֹּאמֶר תְּנָה לִּי בְרָכָה <milestone type="line" n="3"/>כִּי אֶרֶץ הַנֶּגֶב נְתַתָּנִי וְנָתַתָּה <milestone type="line" n="4"/>לִי גֻּלֹּת מָיִם וַיִּתֶּן לָהּ אֵת <milestone type="line" n="5"/>גֻּלֹּת <seg type="x-duvidosa">עִלִּיּוֹת</seg> וְאֵת גֻּלֹּת תַּחְתִּיּוֹת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

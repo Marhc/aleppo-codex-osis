@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p29-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.15">
+<verse osisID="Josh.15.20"><milestone type="line" n="6"/>זאת נחלת מטה <seg type="x-duvidosa">בני</seg> יהודה <milestone type="line" n="7"/>למשפחתם</verse>
+<verse osisID="Josh.15.21"><seg type="x-duvidosa">ויהיו</seg> הערים <milestone type="line" n="8"/>מקצה למטה בני יהודה <milestone type="line" n="9"/>אל גבול אדום בנגבה <milestone type="line" n="10"/>קבצאל ועדר ויגור</verse>
+<verse osisID="Josh.15.22">וקינה <milestone type="line" n="11"/>ודימונה ועדעדה</verse>
+<verse osisID="Josh.15.23">וקדש <milestone type="line" n="12"/>וחצור ויתנן</verse>
+<verse osisID="Josh.15.24">זיף וטלם <milestone type="line" n="13"/>ובעלות</verse>
+<verse osisID="Josh.15.25">וחצור חדתה <milestone type="line" n="14"/><seg type="x-duvidosa">וקריות</seg> חצרון היא חצור</verse>
+<verse osisID="Josh.15.26"><milestone type="line" n="15"/>אמם ושמע ומולדה</verse>
+<verse osisID="Josh.15.27">וחצר <milestone type="line" n="16"/>גדה וחשמון ובית פלט</verse>
+<verse osisID="Josh.15.28"><milestone type="line" n="17"/>וחצר שועל ובאר שבע <milestone type="line" n="18"/>ובזיותיה</verse>
+<verse osisID="Josh.15.29">בעלה ועיים <milestone type="line" n="19"/>ועצם</verse>
+<verse osisID="Josh.15.30">ואלתולד וכסיל <milestone type="line" n="20"/>וחרמה</verse>
+<verse osisID="Josh.15.31"><seg type="x-duvidosa">וצקלג</seg> ומדמנה <milestone type="line" n="21"/>וסנסנה</verse>
+<verse osisID="Josh.15.32">ולבאות ושלחים <milestone type="line" n="22"/>ועין ורמון כל ערים עשרים <milestone type="line" n="23"/>ותשע וחצריהן</verse>
+<verse osisID="Josh.15.33"><milestone type="line" n="24"/>בשפלה אשתאול <milestone type="line" n="25"/>וצרעה ואשנה</verse>
+<verse osisID="Josh.15.34">וזנוח ועין <milestone type="line" n="26"/>גנים תפוח והעינם</verse>
+<verse osisID="Josh.15.35">ירמות <milestone type="line" n="27"/>ועדלם שוכה ועזקה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

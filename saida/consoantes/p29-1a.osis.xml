@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p29-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.15">
+<verse osisID="Josh.15.10"><milestone type="line" n="1"/>אל הר שעיר <seg type="x-duvidosa">ועבר</seg> אל כתף <milestone type="line" n="2"/>הר יערים מצפונה היא <milestone type="line" n="3"/>כסלון וירד בית שמש <milestone type="line" n="4"/>ועבר תמנה</verse>
+<verse osisID="Josh.15.11">ויצא הגבול <milestone type="line" n="5"/>אל כתף <seg type="x-duvidosa">עקרון</seg> צפונה <seg type="x-duvidosa">ותאר</seg> <milestone type="line" n="6"/>הגבול שכרונה ועבר הר <milestone type="line" n="7"/>הבעלה ויצא יבנאל <seg type="x-duvidosa">והיו</seg> <milestone type="line" n="8"/>תצאות הגבול ימה</verse>
+<verse osisID="Josh.15.12">וגבול <milestone type="line" n="9"/>ים הימה הגדול וגבול זה <milestone type="line" n="10"/>גבול בני יהודה סביב <milestone type="line" n="11"/>למשפחתם</verse>
+<verse osisID="Josh.15.13">ולכלב בן יפנה <milestone type="line" n="12"/>נתן חלק בתוך בני יהודה <milestone type="line" n="13"/>אל פי יהוה ליהושע את <milestone type="line" n="14"/>קרית ארבע אבי הענק <milestone type="line" n="15"/>היא חברון</verse>
+<verse osisID="Josh.15.14">וירש משם <milestone type="line" n="16"/>כלב את שלושה בני הענק <milestone type="line" n="17"/>את ששי ואת אחימן ואת <milestone type="line" n="18"/>תלמי ילידי הענק</verse>
+<verse osisID="Josh.15.15">ויעל <milestone type="line" n="19"/>משם אל ישבי דבר ושם <milestone type="line" n="20"/>דבר לפנים קרית ספר</verse>
+<verse osisID="Josh.15.16"><milestone type="line" n="21"/>ויאמר כלב אשר יכה את <milestone type="line" n="22"/>קרית ספר ולכדה ונתתי <milestone type="line" n="23"/><seg type="x-duvidosa">לו</seg> את עכסה בתי לאשה</verse>
+<verse osisID="Josh.15.17"><milestone type="line" n="24"/><seg type="x-duvidosa">וילכדה</seg> עתניאל בן <seg type="x-duvidosa">קנז</seg> <milestone type="line" n="25"/>אחי כלב ויתן לו את עכסה <milestone type="line" n="26"/>בתו לאשה</verse>
+<verse osisID="Josh.15.18">ויהי בבואה <milestone type="line" n="27"/>ותסיתהו לשאול מאת <milestone type="line" n="28"/>אביה שדה ותצנח מעל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p32-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.19">
+<verse osisID="Josh.19.1"><milestone type="line" n="14"/>ויצא הגורל השני <milestone type="line" n="15"/>לשמעון למטה בני <milestone type="line" n="16"/>שמעון למשפחותם <milestone type="line" n="17"/>ויהי נחלתם בתוך נחלת <milestone type="line" n="18"/><seg type="x-duvidosa">בני</seg> יהודה</verse>
+<verse osisID="Josh.19.2">ויהי להם <milestone type="line" n="19"/>בנחלתם באר שבע <milestone type="line" n="20"/>ושבע ומולדה</verse>
+<verse osisID="Josh.19.3">וחצר <milestone type="line" n="21"/>שועל ובלה ועצם</verse>
+<verse osisID="Josh.19.4"><milestone type="line" n="22"/>ואלתולד ובתול וחרמה</verse>
+<verse osisID="Josh.19.5"><milestone type="line" n="23"/><seg type="x-duvidosa">וצקלג</seg> ובית המרכבות <milestone type="line" n="24"/>וחצר סוסה</verse>
+<verse osisID="Josh.19.6">ובית לבאות <milestone type="line" n="25"/>ושרוחן ערים שלש <milestone type="line" n="26"/>עשרה וחצריהן</verse>
+<verse osisID="Josh.19.7">עין רמון <milestone type="line" n="27"/>ועתר ועשן ערים ארבע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p32-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.18">
+<verse osisID="Josh.18.11"><milestone type="line" n="9"/>ויעל גורל מטה בני בנימן <milestone type="line" n="10"/>למשפחתם ויצא גבול <milestone type="line" n="11"/>גורלם בין בני יהודה ובין <milestone type="line" n="12"/>בני יוסף</verse>
+<verse osisID="Josh.18.12">ויהי להם הגבול <milestone type="line" n="13"/>לפאת צפונה מן הירדן <milestone type="line" n="14"/>ועלה הגבול אל כתף <milestone type="line" n="15"/>יריחו מצפון ועלה בהר <milestone type="line" n="16"/>ימה <seg type="x-ketiv"><seg type="x-duvidosa">והיה</seg></seg><note type="variant" subType="x-incerta"><catchWord>והיה</catchWord><rdg type="x-qere-sem-nota"/></note> תצאתיו מדברה <milestone type="line" n="17"/>בית און</verse>
+<verse osisID="Josh.18.13">ועבר משם הגבול <milestone type="line" n="18"/>לוזה אל כתף <seg type="x-duvidosa">לוזה</seg> נגבה <milestone type="line" n="19"/>היא בית אל וירד הגבול <milestone type="line" n="20"/>עטרות אדר על ההר <milestone type="line" n="21"/>אשר מנגב לבית חרון <milestone type="line" n="22"/>תחתון</verse>
+<verse osisID="Josh.18.14">ותאר <seg type="x-duvidosa">הגבול</seg> ונסב <milestone type="line" n="23"/>לפאת ים נגבה מן ההר <milestone type="line" n="24"/>אשר על פני בית חרון <milestone type="line" n="25"/>נגבה <seg type="x-ketiv"><seg type="x-duvidosa">והיה</seg></seg><note type="variant" subType="x-incerta"><catchWord>והיה</catchWord><rdg type="x-qere-sem-nota"/></note> תצאתיו אל <milestone type="line" n="26"/>קרית בעל היא קרית <milestone type="line" n="27"/>יערים עיר בני יהודה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
