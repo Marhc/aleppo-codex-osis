@@ -31,7 +31,7 @@ Mic 6:11	הַאֶזְכֶּ֖ה בְּמֹ֣אזְנֵי רֶ֑שַׁע וּבְ
 Mic 6:12	אֲשֶׁ֤ר עֲשִׁירֶ֨יהָ֙ מָלְא֣וּ חָמָ֔ס וְיֹשְׁבֶ֖יהָ דִּבְּרוּ־שָׁ֑קֶר וּלְשׁוֹנָ֖ם רְמִיָּ֥ה בְּפִיהֶֽם
 Mic 6:13	וְגַם־אֲנִ֖י הֶחֱלֵ֣יתִי הַכּוֹתֶ֑ךָ הַשְׁמֵ֖ם עַל־חַטֹּאתֶֽךָ
 Mic 6:14	אַתָּ֤ה תֹאכַל֙ וְלֹ֣א תִשְׂבָּ֔ע וְיֶשְׁחֲךָ֖ בְּקִרְבֶּ֑ךָ וְתַסֵּג֙ וְלֹ֣א תַפְלִ֔יט וַאֲשֶׁ֥ר תְּפַלֵּ֖ט לַחֶ֥רֶב אֶתֵּֽן
-Mic 6:15	אַתָּ֥ה תִזְרַ֖ע וְלֹ֣א תִקְצ֑וֹר אַתָּ֤ה תִדְרֹֽךְ־זַ֨יִת֙ וְלֹא־תָס֣וּךְ שֶׁ֔מֶן וְתִיר֖וֹשׁ וְלֹ֥א תִשְׁתֶּה־יָּֽיִן
+Mic 6:15	אַתָּ֥ה תִזְרַ֖ע וְלֹ֣א תִקְצ֑וֹר אַתָּ֤ה תִדְרֹֽךְ־זַ֨יִת֙ וְלא־תָס֣וּךְ שֶׁ֔מֶן וְתִיר֖וֹשׁ וְלֹ֥א תִשְׁתֶּה־יָּֽיִן
 Mic 6:16	וְיִשְׁתַּמֵּ֞ר חֻקּ֣וֹת עָמְרִ֗י וְכֹל֙ מַעֲשֵׂ֣ה בֵית־אַחְאָ֔ב וַתֵּלְכ֖וּ בְּמֹעֲצוֹתָ֑ם לְמַעַן֩ תִּתִּ֨י אֹתְךָ֜ לְשַׁמָּ֗ה וְיֹשְׁבֶ֨יהָ֙ לִשְׁרֵקָ֔ה וְחֶרְפַּ֥ת עַמִּ֖י תִּשָּֽׂאוּ
 Mic 7:1	אַ֣לֲלַי לִ֗י כִּ֤י הָיִ֨יתִי֙ כְּאָסְפֵּי־קַ֔יִץ כְּעֹלֲלֹ֖ת בָּצִ֑יר אֵין־אֶשְׁכּ֣וֹל לֶאֱכ֔וֹל בִּכּוּרָ֖ה אִוְּתָ֥ה נַפְשִֽׁי
 Mic 7:2	אָבַ֤ד חָסִיד֙ מִן־הָאָ֔רֶץ וְיָשָׁ֥ר בָּאָדָ֖ם אָ֑יִן כֻּלָּם֙ לְדָמִ֣ים יֶאֱרֹ֔בוּ אִ֥ישׁ אֶת־אָחִ֖יהוּ יָצ֥וּדוּ חֵֽרֶם
@@ -58,3 +58,4 @@ Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְ�
 # Mic 5:3 וְישָׁ[..]: A linha está muito borrada, e as duas letras depois do shin não se leem. O yod está sem sinais legíveis. Leningrado: וְיָשָׁ֕בוּ. / The line is badly blurred, and the two letters after the shin cannot be read. No signs are legible on the yod. Leningrad: וְיָשָׁ֕בוּ.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
 # Mic 6:2 כֵּ֣י: O kaf traz tsere. Leningrado: כִּ֣י. / The kaf has a tsere. Leningrad: כִּ֣י.
+# Mic 6:15 וְלא־: Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא. / No ḥolam is visible in the word. Leningrad: וְלֹא.

@@ -8,7 +8,7 @@
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.6">
 <verse osisID="Mic.6.14"><milestone type="line" n="1"/>ואשר תפלט לחרב אתן</verse>
-<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אתה תזרע ולא תקצור <milestone type="line" n="3"/>אתה תדרך זית ולא תסוך <milestone type="line" n="4"/>שמן ותירוש ולא תשתה <milestone type="line" n="5"/>יין</verse>
+<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אתה תזרע ולא תקצור <milestone type="line" n="3"/>אתה תדרך זית ולא<note type="x-leitura" xml:lang="pt">Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא.</note><note type="x-leitura" xml:lang="en">No ḥolam is visible in the word. Leningrad: וְלֹא.</note> תסוך <milestone type="line" n="4"/>שמן ותירוש ולא תשתה <milestone type="line" n="5"/>יין</verse>
 <verse osisID="Mic.6.16">וישתמר חקות עמרי <milestone type="line" n="6"/>וכל מעשה בית אחאב <milestone type="line" n="7"/>ותלכו במעצותם למען <milestone type="line" n="8"/>תתי אתך לשמה וישביה <milestone type="line" n="9"/>לשרקה וחרפת עמי <milestone type="line" n="10"/>תשאו</verse>
 </chapter>
 <chapter osisID="Mic.7">

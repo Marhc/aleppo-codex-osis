@@ -37,7 +37,7 @@
 <verse osisID="Mic.6.12"><milestone type="line" n="22"/>אשר עשיריה מלאו חמס <milestone type="line" n="23"/>וישביה דברו שקר <milestone type="line" n="24"/>ולשונם רמיה בפיהם</verse>
 <verse osisID="Mic.6.13">וגם <milestone type="line" n="25"/>אני החליתי הכותך <milestone type="line" n="26"/>השמם על חטאתך</verse>
 <verse osisID="Mic.6.14">אתה <milestone type="line" n="27"/>תאכל ולא תשבע וישחך <milestone type="line" n="28"/>בקרבך ותסג ולא תפליט <milestone type="column" n="396.1"/><milestone type="line" n="1"/>ואשר תפלט לחרב אתן</verse>
-<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אתה תזרע ולא תקצור <milestone type="line" n="3"/>אתה תדרך זית ולא תסוך <milestone type="line" n="4"/>שמן ותירוש ולא תשתה <milestone type="line" n="5"/>יין</verse>
+<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אתה תזרע ולא תקצור <milestone type="line" n="3"/>אתה תדרך זית ולא<note type="x-leitura" xml:lang="pt">Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא.</note><note type="x-leitura" xml:lang="en">No ḥolam is visible in the word. Leningrad: וְלֹא.</note> תסוך <milestone type="line" n="4"/>שמן ותירוש ולא תשתה <milestone type="line" n="5"/>יין</verse>
 <verse osisID="Mic.6.16">וישתמר חקות עמרי <milestone type="line" n="6"/>וכל מעשה בית אחאב <milestone type="line" n="7"/>ותלכו במעצותם למען <milestone type="line" n="8"/>תתי אתך לשמה וישביה <milestone type="line" n="9"/>לשרקה וחרפת עמי <milestone type="line" n="10"/>תשאו</verse>
 </chapter>
 <chapter osisID="Mic.7">

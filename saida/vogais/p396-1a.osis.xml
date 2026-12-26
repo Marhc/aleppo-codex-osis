@@ -8,7 +8,7 @@
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.6">
 <verse osisID="Mic.6.14"><milestone type="line" n="1"/>וַאֲשֶׁר תְּפַלֵּט לַחֶרֶב אֶתֵּן</verse>
-<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת וְלֹא תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
+<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת וְלא<note type="x-leitura" xml:lang="pt">Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא.</note><note type="x-leitura" xml:lang="en">No ḥolam is visible in the word. Leningrad: וְלֹא.</note> תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
 <verse osisID="Mic.6.16">וְיִשְׁתַּמֵּר חֻקּוֹת עָמְרִי <milestone type="line" n="6"/>וְכֹל מַעֲשֵׂה בֵית אַחְאָב <milestone type="line" n="7"/>וַתֵּלְכוּ בְּמֹעֲצוֹתָם לְמַעַן <milestone type="line" n="8"/>תִּתִּי אֹתְךָ לְשַׁמָּה וְיֹשְׁבֶיהָ <milestone type="line" n="9"/>לִשְׁרֵקָה וְחֶרְפַּת עַמִּי <milestone type="line" n="10"/>תִּשָּׂאוּ</verse>
 </chapter>
 <chapter osisID="Mic.7">

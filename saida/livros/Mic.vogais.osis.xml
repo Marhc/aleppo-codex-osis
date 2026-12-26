@@ -37,7 +37,7 @@
 <verse osisID="Mic.6.12"><milestone type="line" n="22"/>אֲשֶׁר עֲשִׁירֶיהָ מָלְאוּ חָמָס <milestone type="line" n="23"/>וְיֹשְׁבֶיהָ דִּבְּרוּ שָׁקֶר <milestone type="line" n="24"/>וּלְשׁוֹנָם רְמִיָּה בְּפִיהֶם</verse>
 <verse osisID="Mic.6.13">וְגַם <milestone type="line" n="25"/>אֲנִי הֶחֱלֵיתִי הַכּוֹתֶךָ <milestone type="line" n="26"/>הַשְׁמֵם עַל חַטֹּאתֶךָ</verse>
 <verse osisID="Mic.6.14">אַתָּה <milestone type="line" n="27"/>תֹאכַל וְלֹא תִשְׂבָּע וְיֶשְׁחֲךָ <milestone type="line" n="28"/>בְּקִרְבֶּךָ וְתַסֵּג וְלֹא תַפְלִיט <milestone type="column" n="396.1"/><milestone type="line" n="1"/>וַאֲשֶׁר תְּפַלֵּט לַחֶרֶב אֶתֵּן</verse>
-<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת וְלֹא תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
+<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת וְלא<note type="x-leitura" xml:lang="pt">Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא.</note><note type="x-leitura" xml:lang="en">No ḥolam is visible in the word. Leningrad: וְלֹא.</note> תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
 <verse osisID="Mic.6.16">וְיִשְׁתַּמֵּר חֻקּוֹת עָמְרִי <milestone type="line" n="6"/>וְכֹל מַעֲשֵׂה בֵית אַחְאָב <milestone type="line" n="7"/>וַתֵּלְכוּ בְּמֹעֲצוֹתָם לְמַעַן <milestone type="line" n="8"/>תִּתִּי אֹתְךָ לְשַׁמָּה וְיֹשְׁבֶיהָ <milestone type="line" n="9"/>לִשְׁרֵקָה וְחֶרְפַּת עַמִּי <milestone type="line" n="10"/>תִּשָּׂאוּ</verse>
 </chapter>
 <chapter osisID="Mic.7">
