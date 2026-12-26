@@ -461,7 +461,12 @@ def refazer(quais):
         foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
         altura, larg = cv2.imread(foto).shape[:2]
         achadas = P.segmentar(cv2.imread(foto), True, True, n)
-        ini = min(onde[c['inicio']] for c in velhas)
+        prim = min(velhas, key=lambda c: onde[c['inicio']])
+        ini = onde[prim['inicio']]
+        if A.pronta(prim):                                  # a primeira linha já lida diz de que ponto do versículo se parte
+            t = ''.join(s['c'] for s in A.leitura(prim['coluna'], 'A'))[:45]
+            v, i, _ = parecida(t, texto[ini:ini + 320])
+            ini += i if v > .6 else 0
         fim = max(onde[c['fim']] for c in velhas) + 900
         print(qual, 'velhas', [c['coluna'] for c in velhas], flush=True)
         ls = procurar(foto, int(k), achadas, ini, fim, larg, altura, leitor, texto)
@@ -475,6 +480,8 @@ def refazer(quais):
         if not vale:
             continue
         ls = [x[:3] for x in ls]
+        while ls and ls[-1][2] - ls[-1][1] < 4:             # um cisco no fim da página
+            ls.pop()
         livro_de = lambda p, q: versiculos(p, q, versos, len(texto))[0].split('.')[0]
         grupos = []                                         # divide onde há linha em branco e onde começa outro livro
         for q, i, j in ls:
