@@ -323,7 +323,7 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
                            nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.' if len(boas) < 6 else 'Região e versículos achados por programa, na segunda busca.')
                 try:
                     achou = ler.escolher(achadas_e, {a_: str(b_) for a_, b_ in col.items()})
-                    serve = letra <= 'z' and ini.split('.')[0] == fim.split('.')[0] and len(achou) == len(boas) and all(abs(q['topo'] - x_[0]['topo']) <= 3 for q, x_ in zip(achou, boas))
+                    serve = letra <= 'z' and ini.split('.')[0] not in POETICOS and ini.split('.')[0] == fim.split('.')[0] and len(achou) == len(boas) and all(abs(q['topo'] - x_[0]['topo']) <= 3 for q, x_ in zip(achou, boas))
                 except SystemExit as e:
                     print(e)
                     serve = False
