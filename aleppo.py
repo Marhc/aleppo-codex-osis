@@ -47,7 +47,7 @@ FINAIS = '\u05be\u05c0\u05c3'                     # maqqef, paseq/legarmeh, sof 
 ATALHOS = {'-': '\u05be', '|': '\u05c0', ':': '\u05c3'}
 # Sinais de mesma forma, que o Unicode separa pela função. Comparam-se pela forma.
 FORMA = {'\u05bd': '\u05a5',           # gaʿya e silluq como merkha
-         '\u0599': '\u05a8', '\u059a': '\u05a4', '\u05ad': '\u0596', '\u05ae': '\u0598', '\u05ba': '\u05b9', '\u05c7': '\u05b8'}
+         '\u0599': '\u05a8', '\u059a': '\u05a4', '\u05ad': '\u0596', '\u05ae': '\u0598', '\u059d': '\u059c', '\u05a2': '\u05aa', '\u05ba': '\u05b9', '\u05c7': '\u05b8'}
 ORDEM = '\u05c1\u05c2\u05bc'
 GUTURAIS = 'אהחע'
 SEM_NOTA, ILEGIVEL, NAO_LIDO = 'sem nota', 'ilegível', 'não se lê'

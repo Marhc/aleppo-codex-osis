@@ -3,12 +3,18 @@
 
     codice.py obter                             baixa o PDF do códice
     codice.py achar PÁGINA-PÁGINA SAIDA.csv     lê as páginas e associa cada linha ao texto near-Aleppo
+    codice.py achar-poeticos PÁGINA-PÁGINA PREFIXO    o mesmo nos livros poéticos, com os dois textos: PREFIXO-TEXTO.csv
     codice.py juntar PASTA                      reúne as saídas em leitor/treinos/codice.csv
+    codice.py juntar-poeticos PASTA             o mesmo, em leitor/treinos/poeticos-TEXTO.csv
     codice.py treinar METADE PASTA [opções do ketos]
 
 O códice é dividido por livros em duas metades. O modelo que treina numa metade só serve para ler a outra: assim nenhum leitor lê
 uma página cujo texto já viu. Livros paralelos (Samuel, Reis e Crônicas) ficam na mesma metade. Sofonias, Ageu, Zacarias e
-Malaquias não entram em nenhuma: servem para medir. Só páginas de prosa, de três colunas.
+Malaquias não entram em nenhuma: servem para medir.
+
+Os livros poéticos (Salmos, Jó e Provérbios) têm outra página, de duas colunas com linhas partidas ao meio, e outros acentos. Neles, cada
+leitor de prosa continua o treino: ps lê Jó e Provérbios depois de treinar em Salmos, e jp faz o contrário. Para a leitura A o texto é o
+MAM, e para a B, Leningrado. As páginas com Salmos 1 a 15 não entram em treino nenhum: servem para calibrar.
 """
 import collections, csv, glob, hashlib, json, os, subprocess, sys, urllib.request
 
@@ -20,6 +26,13 @@ import alinhar as L
 
 TEXTO, LISTA = 'near-aleppo', os.path.join(AQUI, 'treinos', 'codice.csv')
 METADES = {'1': '1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr'.split(), '2': 'Deut Josh Judg Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab'.split()}
+POETICOS = {'ps': ['Ps'], 'jp': ['Job', 'Prov']}
+DE_FORA = {'485', '486', '487', '488'}                      # Salmos 1 a 15
+# {metade: (livros, texto, lista de linhas, modelo de partida)}. Cada um parte do leitor que não leu trechos paralelos: Sl 96 e 105 estão em 1 Crônicas
+TREINOS = {m: (v, TEXTO, LISTA, None) for m, v in METADES.items()}
+for _m, _v in POETICOS.items():
+    for _p, _t in (('a', 'mam'), ('b', 'leningrado')):
+        TREINOS[f'{_m}-{_p}'] = (_v, _t, os.path.join(AQUI, 'treinos', f'poeticos-{_t}.csv'), 'modelo.json' if _p == 'b' else 'modelo-codice-1.json' if _m == 'ps' else 'modelo-codice-2.json')
 URL = 'https://upload.wikimedia.org/wikipedia/commons/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf'
 PDF = os.path.join(RAIZ, 'fotos-do-codice', 'codice.pdf')
 CAMPOS = 'pagina livro coluna linha x0 x1 topo base g ini fim custo'.split()
@@ -139,6 +152,64 @@ def achar(faixa, saida):
         w.writerows(out)
 
 
+def achar_poeticos(faixa, prefixo):
+    """Cada metade de linha é um pedaço, lido na ordem do texto. A mesma leitura é associada aos dois textos de treino."""
+    import cv2
+    import pypdfium2
+    import pagina, testar as T, treinar as R
+    a, b = map(int, faixa.split('-'))
+    os.makedirs('trabalho', exist_ok=True)
+    with open(os.path.join(AQUI, 'modelo-codice-2.json'), encoding='utf-8') as f:
+        m = json.load(f)
+    ler = R.leitor(T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256']))
+    pdf, livros = pypdfium2.PdfDocument(PDF), sum(POETICOS.values(), [])
+    P = {(t, l): L.palavras([l], t) for t in ('mam', 'leningrado') for l in livros}
+    out = {'mam': [], 'leningrado': []}
+    for n in range(a, b + 1):
+        arq = os.path.join('trabalho', f'{n}.jpg')
+        foto(pdf, n, 2 * LARGURA).save(arq, quality=95)
+        achadas = pagina.segmentar(cv2.imread(arq), True, nome=n, duas=True)
+        por, pedacos = collections.Counter(), collections.Counter((q['coluna'], q.get('larga')) for q in achadas)
+        for c in sorted({q['coluna'] for q in achadas}):
+            ls = [q for q in achadas if q['coluna'] == c]
+            lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in ler(arq, ls, R.CIMA, R.BAIXO)]
+            for t in out:
+                melhor = {}                                 # uma página pode ter o fim de um livro e o começo de outro
+                for l in livros:
+                    for i, y in enumerate(L.alinhar(lidas, P[t, l])):
+                        if y and (i not in melhor or y[2] < melhor[i][1][2]):
+                            melhor[i] = l, y
+                for i, (l, y) in sorted(melhor.items()):
+                    if all(w[2] for w in P[t, l][y[0]:y[1]]):
+                        out[t].append(dict(ls[i], pagina=n, livro=l, ini=y[0], fim=y[1], custo=y[2]))
+                        por[f'{t} {l}'] += 1
+        os.remove(arq)
+        xs = {c: (min(q['x0'] for q in achadas if q['coluna'] == c), max(q['x1'] for q in achadas if q['coluna'] == c)) for c in {q['coluna'] for q in achadas}}
+        print(n, 'colunas', xs, 'linhas', len(pedacos), 'pedaços', len(achadas), dict(por), flush=True)
+    for t, ls in out.items():
+        with open(f'{prefixo}-{t}.csv', 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, CAMPOS, lineterminator='\n', extrasaction='ignore')
+            w.writeheader()
+            w.writerows(ls)
+
+
+def juntar_poeticos(pasta):
+    for t in ('mam', 'leningrado'):
+        ls = [x for arq in glob.glob(os.path.join(pasta, '**', f'*-{t}.csv'), recursive=True) for x in A.ler_csv(arq)]
+        ls.sort(key=lambda x: (int(x['pagina']), int(x['coluna']), int(x['linha'])))
+        destino = os.path.join(AQUI, 'treinos', f'poeticos-{t}.csv')
+        with open(destino, 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, CAMPOS, lineterminator='\n')
+            w.writeheader()
+            w.writerows(ls)
+        A.gravar(destino[:-3] + 'json', json.dumps({'url': URL, 'sha1': sha1(), 'texto': t}, indent=1) + '\n')
+        for l in sum(POETICOS.values(), []):
+            q = [x for x in ls if x['livro'] == l]
+            P = L.palavras([l], t)
+            lidas = {i for x in q for i in range(int(x['ini']), int(x['fim']))}
+            print(f'{t} {l}: {len({x["pagina"] for x in q})} páginas, {len(q)} pedaços, {100 * len(lidas) / len(P):.1f}% das palavras do texto')
+
+
 def juntar(pasta):
     ls = [x for arq in glob.glob(os.path.join(pasta, '**', '*.csv'), recursive=True) for x in A.ler_csv(arq)]
     ls.sort(key=lambda x: (int(x['pagina']), int(x['coluna']), int(x['linha'])))
@@ -155,14 +226,17 @@ def juntar(pasta):
 def preparar(metade, pasta):
     import pypdfium2
     import treinar as R
-    with open(LISTA[:-3] + 'json', encoding='utf-8') as f:
+    livros, texto, lista, _ = TREINOS[metade]
+    with open(lista[:-3] + 'json', encoding='utf-8') as f:
         if json.load(f)['sha1'] != sha1():
             raise SystemExit('o PDF do códice mudou')
     pdf = pypdfium2.PdfDocument(PDF)
     os.makedirs(pasta, exist_ok=True)
-    por, P = collections.defaultdict(list), {l: L.palavras([l], TEXTO) for l in METADES[metade]}
+    por, P = collections.defaultdict(list), {l: L.palavras([l], texto) for l in livros}
     outra = set()
-    for x in A.ler_csv(LISTA):
+    for x in A.ler_csv(lista):
+        if lista != LISTA and x['pagina'] in DE_FORA:
+            continue
         if x['livro'] in P:
             por[x['pagina']].append(x)
         else:
@@ -200,6 +274,11 @@ def treinar(metade, pasta, extras):
     if extras == ['--so-preparar']:
         return
     pronta = os.path.join(pasta, 'base.safetensors')
+    ficha = TREINOS[metade][3]
+    if not os.path.exists(pronta) and ficha:                # o leitor de prosa, que já conhece a letra do códice
+        with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
+            m = json.load(f)
+        T.baixar(m['url'], pronta, 'sha256', m['sha256'])
     if not os.path.exists(pronta):                          # do BiblIA, que nunca viu Alepo
         pronta = T.baixar(T.MODELO[0], os.path.join(pasta, 'BiblIA_01.mlmodel'), 'md5', T.MODELO[1])
     onde = os.environ.get('DISPOSITIVO', 'cpu')
@@ -214,9 +293,13 @@ if __name__ == '__main__':
         obter()
     elif a[:1] == ['achar'] and len(a) == 3:
         achar(*a[1:])
+    elif a[:1] == ['achar-poeticos'] and len(a) == 3:
+        achar_poeticos(*a[1:])
+    elif a[:1] == ['juntar-poeticos'] and len(a) == 2:
+        juntar_poeticos(a[1])
     elif a[:1] == ['juntar'] and len(a) == 2:
         juntar(a[1])
-    elif a[:1] == ['treinar'] and len(a) >= 3 and a[1] in METADES:
+    elif a[:1] == ['treinar'] and len(a) >= 3 and a[1] in TREINOS:
         treinar(a[1], a[2], a[3:])
     else:
         raise SystemExit(__doc__)

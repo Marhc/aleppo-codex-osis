@@ -30,28 +30,28 @@ def suave(v, n):
     return np.convolve(v, np.ones(n) / n, 'same')
 
 
-def colunas(t, w):
-    """[(x0, x1)] das três faixas de texto, da direita para a esquerda."""
+def colunas(t, w, n=3):
+    """[(x0, x1)] das n faixas de texto, da direita para a esquerda: três na prosa, duas nos livros poéticos."""
     h = t.shape[0]
     p = suave(t[int(h * .2):int(h * .8)].mean(0), w * .012)
     melhor = None
-    # três colunas de mesma largura e mesmo intervalo: procura a posição que mais separa tinta de vazio
+    # colunas de mesma largura e mesmo intervalo: procura a posição que mais separa tinta de vazio
     ac = np.concatenate([[0], np.cumsum(p)])
     soma = lambda a, b: ac[np.clip(b, 0, w)] - ac[np.clip(a, 0, w)]
-    for larg in range(int(w * .20), int(w * .29), 6):
+    for larg in range(int(w * (.20 if n == 3 else .31)), int(w * (.29 if n == 3 else .42)), 6):
         for passo in range(larg + int(w * .03), larg + int(w * .12), 6):
-            x = np.arange(0, w - 2 * passo - larg, 4)
+            x = np.arange(0, w - (n - 1) * passo - larg, 4)
             if not len(x):
                 continue
-            dentro = sum(soma(x + k * passo, x + k * passo + larg) for k in range(3)) / (3 * larg)
+            dentro = sum(soma(x + k * passo, x + k * passo + larg) for k in range(n)) / (n * larg)
             v = passo - larg
-            fora = sum(soma(x + k * passo + larg + v // 6, x + k * passo + larg + v - v // 6) for k in (-1, 0, 1, 2)) / (4 * v * .67)
+            fora = sum(soma(x + k * passo + larg + v // 6, x + k * passo + larg + v - v // 6) for k in range(-1, n)) / ((n + 1) * v * .67)
             nota = dentro - 1.2 * fora
             i = int(nota.argmax())
             if melhor is None or nota[i] > melhor[0]:
                 melhor = (nota[i], int(x[i]), larg, passo)
     _, x, larg, passo = melhor
-    return [(x + k * passo, x + k * passo + larg) for k in (2, 1, 0)]
+    return [(x + k * passo, x + k * passo + larg) for k in range(n - 1, -1, -1)]
 
 
 def linhas(t, x0, x1, tudo=False, fracas=None):
@@ -178,14 +178,17 @@ def pedacos(t, x0, x1, g, a, b):
     return res
 
 
-def segmentar(im, tudo=False, fracas=False, nome=None):
+def segmentar(im, tudo=False, fracas=False, nome=None, duas=False):
     """[{coluna, linha, x0, x1, topo, base, g}] na ordem de leitura. Com tudo, também o que está longe do bloco principal:
     a Massorá, mas também o começo de um livro depois de linhas em branco. Com fracas, também as linhas de pouca tinta ou de letras emendadas, marcadas com 'fraca'.
     nome (a página ou a coluna) serve para as páginas que não têm três colunas: nelas, cada pedaço de linha de um bloco largo é uma linha,
-    marcada com 'larga', o número da linha da página a que pertence."""
+    marcada com 'larga', o número da linha da página a que pertence. Com duas, a página é a dos livros poéticos: duas colunas largas,
+    em que cada linha tem duas metades com um vão entre elas."""
     t, t2 = tinta(im, True) if fracas else (tinta(im), None)
     h, w = t.shape
     out, bl = [], blocos(nome)
+    if duas and not bl:
+        bl = [(max(0, x0 - int(w * .015)), min(w - 1, x1 + int(w * .015)), True) for x0, x1 in colunas(t, w, 2)]
     for c, (x0, x1, largo) in enumerate(bl or [(*x, False) for x in colunas(t, w)], 1):
         if largo:
             g, ls = linhas(t, x0, x1, tudo)

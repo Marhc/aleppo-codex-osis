@@ -1,0 +1,102 @@
+# Lê Salmos, Jó e Provérbios com o leitor de prosa e associa cada metade de linha aos dois textos de treino. Grava
+# leitor/treinos/poeticos-*.csv (só posições e números de palavra). O treino se chama à parte, depois de conferir a cobertura. O PDF é baixado uma vez e fica no cache das automações, que não é público.
+name: preparar-poeticos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: preparar-poeticos
+jobs:
+  obter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs:
+      f: ${{ steps.f.outputs.f }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pypdfium2==5.16.0
+          python aleppo.py controle leningrado
+          python aleppo.py controle mam
+          df -h . | tail -1
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - id: pdf
+        uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+      - id: f
+        run: |
+          python leitor/codice.py obter
+          python -c "import json;print('f='+json.dumps([f'{a}-{min(591,a+13)}' for a in range(485,592,14)]))" | tee -a "$GITHUB_OUTPUT"
+      - if: steps.pdf.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+  achar:
+    needs: obter
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        faixa: ${{ fromJSON(needs.obter.outputs.f) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+          fail-on-cache-miss: true
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - run: python leitor/codice.py achar-poeticos "$F" "linhas-$F"
+        env:
+          F: ${{ matrix.faixa }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linhas-${{ matrix.faixa }}
+          path: linhas-${{ matrix.faixa }}-*.csv
+  juntar:
+    needs: achar
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+          fail-on-cache-miss: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: linhas-*
+          path: /tmp/linhas
+      - run: python3 leitor/codice.py juntar-poeticos /tmp/linhas | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leitor/treinos/poeticos-*
+          git diff --cached --quiet || (git commit -qm "Linhas dos livros poéticos para o treino" && git pull -q --rebase && git push -q)

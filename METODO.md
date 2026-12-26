@@ -106,7 +106,7 @@ No OSIS, o texto traz o ketiv com os sinais que o manuscrito lhe dá, em `<seg t
 
 ## Decisões de codificação
 
-- **Sinais de mesma forma** que o Unicode separa pela função (merkha e gaʿya ou silluq, pashta e qadma, yetiv e mahpakh, deḥi e tipeḥa, zarqa e tsinorit, qamats gadol e qatan) são comparados pela forma. O código final segue o controle, quando ele tem um sinal da mesma forma na mesma letra. Isso é convenção de codificação, não dado do manuscrito.
+- **Sinais de mesma forma** que o Unicode separa pela função (merkha e gaʿya ou silluq, pashta e qadma, yetiv e mahpakh, deḥi e tipeḥa, zarqa e tsinorit, geresh e geresh muqdam, galgal e atnaḥ hafukh, qamats gadol e qatan) são comparados pela forma. O código final segue o controle, quando ele tem um sinal da mesma forma na mesma letra. Isso é convenção de codificação, não dado do manuscrito.
 - **Gaʿya e silluq** usam o mesmo código.
 - **Merkha e gaʿya** são o mesmo traço quase vertical nas fotos examinadas; só a posição na frase os separa. A leitura registra que há um traço, e nenhum revisor tem de escolher entre os dois. A presença ou a falta do traço continua a ser comparada. Se o controle não tem traço naquela letra, fica o código da leitura A, e o ponto vai para revisão. Decidido em 23/12/2026, depois da [primeira revisão](piloto/revisao-3.md).
 - **Paseq e legarmeh** usam o mesmo código.

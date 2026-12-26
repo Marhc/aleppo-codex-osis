@@ -4,7 +4,7 @@ name: treinar-codice
 on:
   workflow_dispatch:
     inputs:
-      metade: {description: metade do códice, type: choice, options: ['1', '2'], required: true}
+      metade: {description: metade do códice, type: choice, options: ['1', '2', ps-a, jp-a, ps-b, jp-b], required: true}
       etapa: {description: número da etapa, default: '1'}
       anterior: {description: execução da etapa anterior (vazio na primeira)}
 permissions:
@@ -45,7 +45,7 @@ jobs:
       - id: t
         run: |
           export COLUMNS=200
-          passo=$([ "$ETAPA" = 1 ] && echo 0.0005 || echo 0.0002)
+          passo=$([ "$ETAPA" = 1 ] && [ "${METADE%-*}" = "$METADE" ] && echo 0.0005 || echo 0.0002)
           codigo=0
           timeout 280m python leitor/codice.py treinar "$METADE" trabalho -B 4 -r $passo -q early --lag 4 -N 80 > treino.log 2>&1 || codigo=$?
           tr '\r' '\n' < treino.log | grep -v '^\s*$' | tail -60
