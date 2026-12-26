@@ -1,0 +1,15 @@
+{
+ "examinador": "claude-sonnet-5-6",
+ "modelo": "claude-sonnet-5-6",
+ "data": "2026-12-26",
+ "instrucao": "5706759d4c8afac83887c64a74a842b83239822181303412ca9dc3f74b8ae1e1",
+ "parametros": {
+  "thinking": {
+   "type": "adaptive"
+  },
+  "output_config": {
+   "effort": "low"
+  }
+ },
+ "sha256": "94ca10c0911147e637e80e2d5ea4f8a504cde5c9722d7124d209371691a21c33"
+}
