@@ -8,8 +8,8 @@
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
 <verse osisID="Deut.32.1"><milestone type="line" n="7"/>הַאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָה <milestone type="line" n="8"/><seg type="x-duvidosa">וְתִשְׁמַ֥ע</seg> <seg type="x-duvidosa">הָאָ֖רֶץ</seg> <seg type="x-duvidosa">אִמְרֵי־</seg><seg type="x-duvidosa">פִֽי</seg></verse>
-<verse osisID="Deut.32.2">יַ־עֲרֹ֤ף כַּמָּטָר֙ <seg type="x-duvidosa">לִקְחִ֔י</seg> <seg type="x-duvidosa">תִּזַּ֥ל</seg> <seg type="x-duvidosa">כַּטַּ֖ל</seg> <seg type="x-duvidosa">אִמְרָתִ֑י</seg> <milestone type="line" n="9"/>כִּשְׂעִירִ֣ם עֲלֵי־<seg type="x-duvidosa">דֶ֔שֶׁא<milestone type="line" n="10"/>וְכִרְבִיבִ֖ים</seg> <seg type="x-duvidosa">עֲלֵי־</seg><seg type="x-duvidosa">עֵֽשֶׂב</seg></verse>
-<verse osisID="Deut.32.3"><seg type="x-duvidosa">כִּ֛י־</seg>שֵׁ֥ם יְהוָ֖ה אֶקְרָ֑א <milestone type="line" n="11"/><seg type="x-duvidosa">הַב֥וּ</seg> <seg type="x-duvidosa">גֹ֖דֶל</seg> <seg type="x-duvidosa">לֵאלֹהֵֽינוּ</seg></verse>
+<verse osisID="Deut.32.2">יַ־עֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔י <milestone type="line" n="9"/>כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁא</verse>
+<verse osisID="Deut.32.3"><milestone type="line" n="10"/>כִּ֛י־שֵׁ֥ם יְהוָ֖ה אֶקְרָ֑א <milestone type="line" n="11"/><seg type="x-duvidosa">הַב֥וּ</seg> <seg type="x-duvidosa">גֹ֖דֶל</seg> <seg type="x-duvidosa">לֵאלֹהֵֽינוּ</seg></verse>
 <verse osisID="Deut.32.4"><seg type="x-duvidosa">הַצּוּר֙</seg> <seg type="x-duvidosa">תָּמִ֣יםפָּ֥עֳל֔וֹ<milestone type="line" n="12"/>אֵ֤לאֱמוּנָה֨וְאֵ֣יןעָ֔וֶל<milestone type="line" n="13"/>שִׁחֵ֥תל֛וֹלֹ֖אבָּנָ֣יומוּמָ֑ם</seg></verse>
 </chapter>
 </div>

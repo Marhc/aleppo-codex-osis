@@ -8,8 +8,8 @@
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
 <verse osisID="Deut.32.1"><milestone type="line" n="7"/>האזינו השמים ואדברה <milestone type="line" n="8"/><seg type="x-duvidosa">ותשמע</seg> <seg type="x-duvidosa">הארץ</seg> <seg type="x-duvidosa">אמרי</seg> <seg type="x-duvidosa">פי</seg></verse>
-<verse osisID="Deut.32.2">יערף כמטר <seg type="x-duvidosa">לקחי</seg> <seg type="x-duvidosa">תזל</seg> <seg type="x-duvidosa">כטל</seg> <seg type="x-duvidosa">אמרתי</seg> <milestone type="line" n="9"/>כשעירם עלי <seg type="x-duvidosa">דשא<milestone type="line" n="10"/>וכרביבים</seg> <seg type="x-duvidosa">עלי</seg> <seg type="x-duvidosa">עשב</seg></verse>
-<verse osisID="Deut.32.3"><seg type="x-duvidosa">כי</seg> שם יהוה אקרא <milestone type="line" n="11"/><seg type="x-duvidosa">הבו</seg> <seg type="x-duvidosa">גדל</seg> <seg type="x-duvidosa">לאלהינו</seg></verse>
+<verse osisID="Deut.32.2">יערף כמטר לקחי <milestone type="line" n="9"/>כשעירם עלי דשא</verse>
+<verse osisID="Deut.32.3"><milestone type="line" n="10"/>כי שם יהוה אקרא <milestone type="line" n="11"/><seg type="x-duvidosa">הבו</seg> <seg type="x-duvidosa">גדל</seg> <seg type="x-duvidosa">לאלהינו</seg></verse>
 <verse osisID="Deut.32.4"><seg type="x-duvidosa">הצור</seg> <seg type="x-duvidosa">תמיםפעלו<milestone type="line" n="12"/>אלאמונהואיןעול<milestone type="line" n="13"/>שחתלולאבניומומם</seg></verse>
 </chapter>
 </div>
