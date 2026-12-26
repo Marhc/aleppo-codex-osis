@@ -21,6 +21,10 @@ import treinar as R
 
 def escolher(achadas, col):
     """As linhas achadas na página que correspondem à região registrada em colunas.csv."""
+    certas = [q for q in A.ler_csv(os.path.join(AQUI, 'lugares.csv')) if q['coluna'] == col['coluna']]
+    if certas:                                              # achadas uma a uma por registrar.py --refazer: vale o lugar gravado
+        k = int(col['coluna'].split('-')[1][0])
+        return [dict({c: int(q[c]) for c in ('x0', 'x1', 'topo', 'base')}, g=float(q['g']), coluna=k, linha=q['linha']) for q in certas]
     x, y, l, a, p, u = (int(col[k]) for k in ('x', 'y', 'l', 'a', 'linha_ini', 'linha_fim'))
     xm, passo, out = x + l / 2, a / (u - p + 1), []
     largas = [q for q in achadas if q.get('larga') and x <= (q['x0'] + q['x1']) / 2 <= x + l and y <= (q['topo'] + q['base']) / 2 <= y + a]

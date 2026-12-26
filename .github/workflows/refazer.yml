@@ -1,0 +1,71 @@
+# Registra de novo colunas em que a divisão por regiões falhou (linhas tortas, apagadas ou de espaçamento irregular), procurando cada
+# linha pela leitura, e as lê com os dois leitores. Só troca a coluna se ficou melhor. Não toca no que uma pessoa já decidiu.
+name: refazer
+on:
+  workflow_dispatch:
+    inputs:
+      colunas: {description: 'PÁGINA-COLUNA, em JSON, por exemplo ["438-2", "483-1"]', required: true}
+permissions:
+  contents: write
+  actions: write
+concurrency: completar
+jobs:
+  ler:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        coluna: ${{ fromJSON(inputs.colunas) }}
+    env:
+      COLUNA: ${{ matrix.coluna }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
+      - run: |
+          python leitor/registrar.py --refazer "$COLUNA"
+          j="trabalho/refeita-$COLUNA.json"
+          [ -e "$j" ] || exit 0
+          mkdir -p /tmp/e/leituras /tmp/e/pesos
+          cp "$j" /tmp/e/achado.json
+          for c in $(python -c 'import json,sys; print(*[c["coluna"] for c in json.load(open(sys.argv[1]))["novas"]])' "$j"); do
+            python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null
+            python aleppo.py ler "$c" B kraken-alepo > /dev/null
+            python leitor/pesar.py "$c"
+            cp -r "leituras/$c" /tmp/e/leituras/; cp "pesos/$c".* /tmp/e/pesos/
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for vez in $(seq 1 20); do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python leitor/registrar.py --aplicar /tmp/e/achado.json
+            cp -r /tmp/e/leituras/. leituras/; cp -r /tmp/e/pesos/. pesos/
+            git add -A colunas.csv paginas.csv leitor/lugares.csv leituras pesos exames divergencias revisao saida && git commit -qm "Coluna $COLUNA, linha por linha"
+            git push -q && break
+            [ "$vez" = 20 ] && exit 1
+            sleep $((RANDOM % 15 + 2))
+          done
+  saidas:
+    needs: ler
+    if: always()
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: gh workflow run gerar.yml; gh workflow run examinador.yml

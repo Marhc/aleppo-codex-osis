@@ -5,6 +5,8 @@ e descobre, comparando com o controle, que versículos estão ali.
     registrar.py PÁGINA [PÁGINA ...]        número da página no PDF do Commons (ver FOTO)
     registrar.py --pendentes                páginas de fila.txt que ainda não estão em paginas.csv
     registrar.py --vaos PÁGINA ...          acrescenta às páginas já registradas as linhas que ficaram de fora entre as partes
+    registrar.py --refazer PÁGINA-N ...     registra de novo a coluna N da página, procurando cada linha pela leitura (linhas tortas ou apagadas)
+    registrar.py --aplicar ARQUIVO ...      grava o que --refazer achou, a partir de trabalho/refeita-*.json
     registrar.py --anotar COLUNA ...        põe em paginas.csv as colunas que --vaos acrescentou
     registrar.py --falsas [COLUNA ...]      tira de colunas.csv as já lidas que não são texto bíblico (todas, se não se diz qual)
     registrar.py --leitor COLUNA            que leitor A usar: o que não treinou com o livro da coluna
@@ -399,6 +401,143 @@ def completar(paginas):
         print(f'página {n}: {len(novas)} parte(s) nova(s)', flush=True)
 
 
+def procurar(foto, k, achadas, p, fim, larg, altura, leitor, texto):
+    """[(lugar da linha, começo, fim no controle)] de uma coluna. A cada linha, experimenta alturas e inclinações perto de onde ela devia
+    estar e fica com a que o leitor lê mais parecida com o que o controle traz dali em diante. O controle só diz onde está a linha."""
+    import treinar as R
+    minhas = sorted((q for q in achadas if q['coluna'] == k), key=lambda q: q['topo'])
+    meio = lambda v: sorted(v)[len(v) // 2]
+    x0, x1, alt, g = meio([q['x0'] for q in minhas]), meio([q['x1'] for q in minhas]), meio([q['base'] - q['topo'] for q in minhas]), meio([q['g'] for q in minhas])
+    difs = [b['topo'] - a['topo'] for a, b in zip(minhas, minhas[1:]) if 95 < b['topo'] - a['topo'] < 150]
+    passo, out, y, primeira = meio(difs) if difs else 122, [], next(q['topo'] for q in minhas if q['topo'] > .07 * altura), True
+
+    def tentar(lugares, a, b):
+        qs = [dict(x0=x0, x1=x1, topo=t, base=t + alt, g=i, coluna=k, linha=str(n)) for n, (t, i) in enumerate(lugares, 1) if 0 < t < altura - alt]
+        melhor = (0, None, 0, 0, 0, '')
+        for q, t in zip(qs, leitor(foto, qs, R.CIMA, R.BAIXO)):
+            t = ''.join(x for x in t if 'א' <= x <= 'ת')
+            s, i, j = parecida(t, texto[a:b])
+            n = s * len(t)
+            nota = n - 1.2 * (len(t) - n) - (.1 * abs(a + i - p) if primeira else .25 * max(0, i - 3))
+            if nota > melhor[0]:
+                melhor = (nota, q, a + i, a + j, s, t)
+        return melhor
+    while y < .9 * altura and p < fim:
+        a, b = (max(0, p - 260), p + 260) if primeira else (max(0, p - 2), p + 75)
+        m = tentar([(y + d, g + i) for d in range(-56, 57, 14) for i in (-.02, 0, .02)], a, b)
+        if m[1]:
+            m = max(m, tentar([(m[1]['topo'] + d, m[1]['g'] + i) for d in (-7, 0, 7) for i in (-.01, 0, .01) if d or i], a, b), key=lambda x: x[0])
+        nota, q, i, j, s, t = m
+        certo = q and s >= .6 and s * (j - i) >= (8 if primeira or i - p > 12 else 3)
+        print(f'  y={y} ', f'topo={q["topo"]} g={q["g"]:.3f}' if q else '', round(s, 2), t, '|', texto[p:p + 24], '' if certo else 'NÃO', flush=True)
+        if certo:
+            if i - p > 4 and not primeira:
+                print('    pulou', texto[p:i])
+            out.append((q, i, j, len(t) * (1 - s)))
+            y, p, primeira = q['topo'] + passo, j, False
+        else:
+            y += passo
+    return out
+
+
+def refazer(quais):
+    """Registra de novo colunas de páginas em que a divisão por regiões falhou: linhas tortas, apagadas ou de espaçamento irregular."""
+    import cv2, shutil
+    import codice, pagina as P, testar as T, treinar as R
+    with open(os.path.join(AQUI, MODELO), encoding='utf-8') as f:
+        m = json.load(f)
+    pasta = os.path.join(RAIZ, 'trabalho')
+    os.makedirs(pasta, exist_ok=True)
+    texto, versos = biblia()
+    onde = {v: i for i, v in versos}
+    leitor = R.leitor(T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256']))
+    for qual in quais:
+        n, k = qual.split('-')
+        todas = A.colunas()
+        velhas = [c for c in todas if c['coluna'].startswith(f'p{n}-{k}')]
+        base = velhas[0] if velhas else next(c for c in todas if c['coluna'].startswith(f'p{n}-'))
+        if any(A.decisoes(c['coluna']) for c in velhas):
+            raise SystemExit(f'{qual}: já tem decisões de uma pessoa')
+        foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
+        altura, larg = cv2.imread(foto).shape[:2]
+        achadas = P.segmentar(cv2.imread(foto), True, True, n)
+        ini = min(onde[c['inicio']] for c in velhas)
+        fim = max(onde[c['fim']] for c in velhas) + 900
+        print(qual, 'velhas', [c['coluna'] for c in velhas], flush=True)
+        ls = procurar(foto, int(k), achadas, ini, fim, larg, altura, leitor, texto)
+        os.remove(foto)
+        # só troca se ficou melhor: mais letras no lugar, e a coluna toda coberta
+        antes = sum((1 - acerto(c)) * sum(1 for _ in A.leitura(c['coluna'], 'A')) for c in velhas if A.pronta(c))
+        linhas = sum(int(c['linha_fim']) - int(c['linha_ini']) + 1 for c in velhas)
+        agora = sum(x[3] for x in ls)
+        vale = len(ls) >= linhas and agora + 12 * linhas < antes + 12 * len(ls) - 4 and not any(b[1] - a[2] > 12 for a, b in zip(ls, ls[1:]))
+        print(f'{qual}: antes {linhas} linhas e {antes:.0f} letras fora do lugar; agora {len(ls)} e {agora:.0f}', '' if vale else '; fica como estava', flush=True)
+        if not vale:
+            continue
+        ls = [x[:3] for x in ls]
+        livro_de = lambda p, q: versiculos(p, q, versos, len(texto))[0].split('.')[0]
+        grupos = []                                         # divide onde há linha em branco e onde começa outro livro
+        for q, i, j in ls:
+            if grupos and q['topo'] - grupos[-1][-1][0]['topo'] < 190 and livro_de(i, j) == livro_de(*grupos[-1][-1][1:]):
+                grupos[-1].append((q, i, j))
+            else:
+                grupos.append([(q, i, j)])
+        novas, lugares, p = [], [], 1
+        for t, tr in enumerate(x for x in grupos if livro_de(*x[0][1:]) not in POETICOS):
+            q0, q1 = tr[0][0], tr[-1][0]
+            ate = tr[-1][2]
+            while ate > tr[-1][1] + 1 and livro_de(ate - 1, ate) != livro_de(*tr[-1][1:]):
+                ate -= 1
+            ini_, fim_, pi, pf = versiculos(tr[0][1], ate, versos, len(texto))
+            x, l = q0['x0'] + int(larg * .03), q0['x1'] - q0['x0'] - int(larg * .046)
+            folga, d0, d1 = 32, q0['g'] * (x + l / 2 - q0['x0']), q1['g'] * (x + l / 2 - q1['x0'])
+            y0, y1 = max(0, round(q0['topo'] - folga + d0)), round(q1['base'] + folga + d1)
+            col = dict(base, coluna=f'p{n}-{k}{chr(97 + t)}', x=x, l=l, y=y0, a=y1 - y0, margem_x=max(0, x - 160), margem_l=min(1250, larg - max(0, x - 160)), linha_ini=p,
+                       linha_fim=p + len(tr) - 1, inicio=ini_, fim=fim_, parcial_inicio=pi, parcial_fim=pf, nota='Linhas achadas uma a uma pela leitura (leitor/lugares.csv).')
+            novas.append(col)
+            lugares += [dict(coluna=col['coluna'], linha=p + i, **{c: q[c] for c in ('x0', 'x1', 'topo', 'base')}, g=round(q['g'], 4)) for i, (q, _, _) in enumerate(tr)]
+            p += len(tr)
+            print(col['coluna'], ini_, fim_, pi or 0, pf or 0, 'linhas', len(tr), flush=True)
+        with open(os.path.join(pasta, f'refeita-{qual}.json'), 'w', encoding='utf-8') as f:
+            json.dump({'velhas': [c['coluna'] for c in velhas], 'novas': novas, 'lugares': lugares}, f, ensure_ascii=False)
+        aplicar([os.path.join(pasta, f'refeita-{qual}.json')])
+
+
+def aplicar(arquivos):
+    """Põe em colunas.csv, paginas.csv e leitor/lugares.csv o que refazer() achou, e apaga o que era das partes velhas."""
+    import glob, shutil
+    for arquivo in arquivos:
+        with open(arquivo, encoding='utf-8') as f:
+            d = json.load(f)
+        tirar, novas = set(d['velhas']), d['novas']
+        n = novas[0]['coluna'].split('-')[0][1:]
+        todas, arq = A.colunas(), os.path.join(RAIZ, 'colunas.csv')
+        with open(arq, encoding='utf-8') as f:
+            campos = next(csv.reader(f))
+        escrever(arq, campos, [c for c in todas if c['coluna'] not in tirar] + novas)
+        arq = os.path.join(AQUI, 'lugares.csv')
+        escrever(arq, ['coluna', 'linha', 'x0', 'x1', 'topo', 'base', 'g'], [q for q in A.ler_csv(arq) if q['coluna'] not in tirar] + d['lugares'])
+        for c in tirar:
+            for x in ('leituras', 'exames'):
+                shutil.rmtree(os.path.join(RAIZ, x, c), ignore_errors=True)
+            for x in ('pesos', 'divergencias', 'revisao', 'saida/*'):
+                for y in glob.glob(os.path.join(RAIZ, *x.split('/'), c + '.*')):
+                    os.remove(y)
+        feitas = A.ler_csv(FEITAS)
+        for x in feitas:
+            if x['pagina'] == n:
+                x['colunas'] = ' '.join([c for c in x['colunas'].split() if c not in tirar] + [c['coluna'] for c in novas])
+                x['avisos'] = '; '.join(y for y in x['avisos'].split('; ') if not y.startswith(novas[0]['coluna'][:-1]))
+        escrever(FEITAS, ['pagina', 'colunas', 'avisos'], feitas)
+
+
+def escrever(arq, campos, linhas):
+    with open(arq, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, campos, lineterminator='\n')
+        w.writeheader()
+        w.writerows(linhas)
+
+
 def main(paginas):
     import cv2
     import codice, ler, pagina as P, testar as T, treinar as R
@@ -482,4 +621,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else falsas(sys.argv[2:]) if sys.argv[1] == '--falsas' else completar(sys.argv[2:]) if sys.argv[1] == '--vaos' else anotar(sys.argv[2:]) if sys.argv[1] == '--anotar' else main(sys.argv[1:])
+    print(json.dumps(pendentes())) if sys.argv[1:] == ['--pendentes'] else print(leitor_de(sys.argv[2])) if sys.argv[1] == '--leitor' else falsas(sys.argv[2:]) if sys.argv[1] == '--falsas' else refazer(sys.argv[2:]) if sys.argv[1] == '--refazer' else aplicar(sys.argv[2:]) if sys.argv[1] == '--aplicar' else completar(sys.argv[2:]) if sys.argv[1] == '--vaos' else anotar(sys.argv[2:]) if sys.argv[1] == '--anotar' else main(sys.argv[1:])
