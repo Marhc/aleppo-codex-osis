@@ -4,7 +4,7 @@
  "data": "2026-12-26",
  "instrucao": "leitor/modelo.json sha256:bc510b60b8082bfa72fe136db92a2fc73e0ee9f8f023ed565938e617921698cf",
  "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:479",
- "sha256_leitura": "cadcc9a784e8ee381453b9a1ca9095bfb1986b8284830af3053b301ae8aa400d",
+ "sha256_leitura": "a3dd628d060153a891c73206020f002c12f6c78512c5fbc9166ded67fe905c61",
  "escrita_continua": true,
  "treinado_com": "leningrado"
 }
