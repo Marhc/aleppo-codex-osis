@@ -40,4 +40,10 @@ jobs:
               gh issue close "$n" --comment "Revisto e publicado / Reviewed and published: https://github.com/$GITHUB_REPOSITORY/releases/tag/texto-$LIVRO-$en-v$EDICAO"
             done
             gh workflow run paginas.yml || true
+            # e se abre a issue "Segunda revisão", se o livro ainda não tem uma, aberta ou fechada. O número da edição não importa.
+            t="Segunda revisão / Second review: $nome"
+            if ! gh issue list --state all --limit 1000 --json title --jq '.[].title' | grep -Fxq "$t"; then
+              python aleppo.py segunda "$LIVRO" > /tmp/segunda.json
+              if [ -s /tmp/segunda.json ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/issues" --input /tmp/segunda.json --jq .html_url; fi
+            fi
           fi

@@ -17,6 +17,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
   primeira LIVRO      escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário
+  segunda LIVRO       escreve a issue que chama um segundo revisor para o livro, em JSON
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
                       GitHub que publicou o comentário, e não algo que o texto diga; com --conferir, não grava;
                       com --reexame, são as respostas do primeiro revisor aos pontos em que a maioria discorda dele
@@ -1624,6 +1625,35 @@ def pagina_livro(livro, ev=None, primeira=False):
     return t.replace('__TITULO__', html.escape(f'{livro["nome"]} / {livro["nome_en"]}')).replace('__DADOS__', json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 
 
+def segunda(livro):
+    """A issue que chama um segundo revisor para um livro já revisto por uma pessoa, em JSON para a API do GitHub. Nada, se não há o que rever."""
+    _, donos, nivel = montar(livro)[:3]
+    t = pagina_livro(livro, evidencias())
+    n = len(json.JSONDecoder().raw_decode(t, t.index('"itens":') + 8)[0])
+    if nivel not in ('triado', 'provisorio') or not n:
+        return
+    v = '–'.join(donos[i].split('.', 1)[1].replace('.', ':') for i in (0, -1))
+    t = f'''Procuramos uma segunda pessoa para rever **{n} pontos de {livro['nome']} {v}** no Códice de Alepo. É preciso ler hebraico com vogais e acentos; não é preciso programar.
+
+1. Abra a [página de revisão]({PAGINAS}{livro['livro']}.html) e responda pelo que vê na foto. Dá para parar e continuar.
+2. Não veja antes as decisões do primeiro revisor nem o texto publicado.
+3. No fim, copie o resultado e cole aqui, num comentário. Um robô confere e responde; depois, o responsável pelo projeto aceita.
+
+A revisão fica no nome da sua conta do GitHub, e as respostas são publicadas em CC0 1.0. Onde você discordar do primeiro revisor, o ponto fica listado para uma terceira pessoa desempatar.
+
+---
+
+We are looking for a second person to review **{n} points of {livro['nome_en']} {v}** in the Aleppo Codex. You need to read Hebrew with vowels and accents; no programming is needed.
+
+1. Open the [review page]({PAGINAS}{livro['livro']}.html) and answer from what you see in the photograph. You can stop and continue later.
+2. Please do not look at the first reviewer's decisions or the published text beforehand.
+3. When you finish, copy the result and paste it here as a comment. A bot checks it and replies; the project owner then accepts it.
+
+The review is credited to your GitHub account, and the answers are published under CC0 1.0. Where you disagree with the first reviewer, the point is listed for a third person to settle.
+'''
+    print(json.dumps({'title': f'Segunda revisão / Second review: {livro["nome"]} / {livro["nome_en"]}', 'body': t, 'labels': ['help wanted']}, ensure_ascii=False))
+
+
 def reexames(livro):
     """[(coluna:id, versículo, palavra, leitura do primeiro, leitura da maioria, quantos)] que esperam o reexame do primeiro revisor."""
     cols, out = {c['coluna']: c for c in colunas()}, []
@@ -2009,6 +2039,8 @@ def main(a):
         importar(r[0], r[1], r[2:] == ['--conferir'], r[2:] == ['--reexame'])
     elif cmd == 'reexame' and len(r) == 1:
         reexaminar(next(x for x in livros() if x['livro'] == r[0]))
+    elif cmd == 'segunda' and len(r) == 1:
+        segunda(next(x for x in livros() if x['livro'] == r[0]))
     elif cmd == 'primeira' and len(r) == 1:
         os.makedirs(P('revisao', 'primeira'), exist_ok=True)
         gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos() + livros() if x['livro'] == r[0]), {}, True))

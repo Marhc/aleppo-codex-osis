@@ -43,6 +43,6 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
 - [ ] A edição aparece em Releases com o nível, a precisão, os avisos e os arquivos certos.
 - [ ] A issue de primeira revisão se fechou (edição revista) ou existe com dados atuais (edição automática).
 - [ ] A página de segunda revisão foi atualizada e abre com as fotos.
-- [ ] Com o sim do proprietário, abre-se a issue "Segunda revisão", com o número de pontos e o trecho.
+- [ ] Existe a issue "Segunda revisão", com o número de pontos e o trecho. O `publicar-texto` a abre na primeira edição revista por uma pessoa, qualquer que seja o número dela.
 - [ ] Resultado de segundo revisor: o robô confere, o proprietário aceita com `/aceitar CONTA`. Discordância não muda o texto nem baixa o nível; se dois concordam contra o primeiro, abre-se um "Reexame".
 - [ ] Defeito achado depois de publicar: corrigir a causa, procurar o mesmo defeito **em todos os livros**, criar uma trava que o impeça de voltar e publicar a edição seguinte.
