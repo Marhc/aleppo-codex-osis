@@ -23,6 +23,11 @@ def escolher(achadas, col):
     """As linhas achadas na página que correspondem à região registrada em colunas.csv."""
     x, y, l, a, p, u = (int(col[k]) for k in ('x', 'y', 'l', 'a', 'linha_ini', 'linha_fim'))
     xm, passo, out = x + l / 2, a / (u - p + 1), []
+    largas = [q for q in achadas if q.get('larga') and x <= (q['x0'] + q['x1']) / 2 <= x + l and y <= (q['topo'] + q['base']) / 2 <= y + a]
+    if largas:                                              # bloco largo: a região tem todos os pedaços, na ordem
+        if len(largas) != u - p + 1:
+            raise SystemExit(f'{col["coluna"]}: {len(largas)} pedaços de linha na região, e não {u - p + 1}')
+        return [dict(q, linha=str(p + i)) for i, q in enumerate(largas)]
     if p == u and col.get('nota', '').startswith('Linha curta, apagada'):      # achada por registrar.py --vaos: vale o lugar registrado
         q = min((q for q in achadas if q['x0'] < xm < q['x1']), key=lambda q: abs(q['topo'] - y))
         alt, topo = q['base'] - q['topo'], y + a / 2 - q['g'] * (xm - q['x0'])
@@ -48,13 +53,13 @@ def main(nome, pasta, saida, qual='leitor/modelo.json'):
         m = json.load(f)
     modelo = os.environ.get('MODELO') or T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
     foto = executar.baixar_foto(col, pasta)
-    ls = escolher(pagina.segmentar(cv2.imread(foto), True, True), col)
+    ls = escolher(pagina.segmentar(cv2.imread(foto), True, True, nome), col)
     lugares = []
     lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO, lugares)
     # letras e sinais só; a ordem dos sinais segue a da ferramenta
     texto = ''.join(f"{q['linha']} " + ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) + '\n' for q, t in zip(ls, lidas))
     A.gravar(saida, texto)
-    A.gravar(saida + '.lugares.json', json.dumps({q['linha']: {**{k: q[k] for k in ('x0', 'x1', 'topo', 'base', 'g')}, 'x': x} for q, x in zip(ls, lugares)}) + '\n')
+    A.gravar(saida + '.lugares.json', json.dumps({q['linha']: {**{k: q[k] for k in ('x0', 'x1', 'topo', 'base', 'g')}, 'x': x} for q, x in zip(ls, lugares)}, default=int) + '\n')
     print(texto)
 
 

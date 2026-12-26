@@ -174,6 +174,42 @@ def partes(ls, onde, versos):
     return out, passo
 
 
+def largo(n, c, ls, lidas, texto, versos, indice, campos, url, h, larg, alt, avisos, prontos):
+    """Partes de um bloco largo: o que se procura no controle é a linha inteira, com os seus pedaços emendados."""
+    import ler, pagina as P
+    x0, x1, _ = P.blocos(n)[c - 1]
+    por = collections.OrderedDict()
+    for q, t in zip(ls, lidas):
+        por.setdefault(q['larga'], []).append((q, t))
+    por = [v for v in por.values() if any(t for _, t in v)]
+    linhas = [dict(v[0][0], topo=min(q['topo'] for q, _ in v), base=max(q['base'] for q, _ in v), pedacos=v) for v in por]
+    trechos, passo = partes(linhas, localizar([''.join(t for _, t in v) for v in por], texto, indice), versos)
+    k, out = 1, []
+    for i, tr in enumerate(trechos):
+        ini, fim, pi, pf = versiculos(tr[0][1][0], tr[-1][1][1], versos, len(texto))
+        meios = [(q['topo'] + q['base']) / 2 for l, _ in tr for q, _ in l['pedacos']]
+        y0, y1, m = min(meios) - passo * .3, max(meios) + passo * .3, sum(len(l['pedacos']) for l, _ in tr)
+        col = dict.fromkeys(campos, '')
+        col.update(coluna=f'p{n}-{c}{"abcdefgh"[i]}', imagem_url=url, imagem_hash=h, largura=larg, altura=alt, x=x0, l=x1 - x0, y=round(y0), a=round(y1 - y0),
+                   margem_x=max(0, x0 - 260), margem_l=min(larg, x1 + 300) - max(0, x0 - 260), linha_ini=k, linha_fim=k + m - 1, inicio=ini, fim=fim,
+                   parcial_inicio=pi, parcial_fim=pf, arranjo=ARRANJO, nota='Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.')
+        k += m
+        livro = ini.split('.')[0]
+        try:
+            if livro in POETICOS or livro in prontos or livro != fim.split('.')[0]:
+                raise SystemExit('fora do alcance')
+            if len(ler.escolher(ls, {a: str(b) for a, b in col.items()})) != m:
+                raise SystemExit('as linhas da região não são as que foram lidas')
+        except SystemExit as e:
+            avisos.append(f'{col["coluna"]}: {e}')
+            continue
+        out.append(col)
+        print(col['coluna'], ini, fim, pi or 0, pf or 0, 'pedaços', m, 'linhas', len(tr), flush=True)
+    usadas = {l['larga'] for tr in trechos for l, _ in tr}
+    print('  fora:', [t for l in linhas if l['larga'] not in usadas for _, t in l['pedacos']], flush=True)
+    return out
+
+
 def parecida(s, t):
     """(fração das letras de s que batem com o melhor lugar dela em t, começo, fim)."""
     if not s or not t:
@@ -209,8 +245,10 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
     import cv2
     altura = cv2.imread(foto).shape[0]
     out = []
-    for k in sorted(por):
-        certas = faixa[k]
+    achar = lambda ks, i: next(([faixa[z][i]] for z in ks if z in faixa), [])
+    for k in (1, 2, 3):
+        certas = faixa.get(k, [])
+        usadas.setdefault(k, {})
         difs = sorted(b[0]['topo'] - a[0]['topo'] for a, b in zip(certas, certas[1:]))
         passo = difs[len(difs) // 2] if difs else 125
         soltas = [q for q in achadas if q['coluna'] == k and q['topo'] not in usadas[k] and .08 * altura < q['topo'] < .89 * altura]
@@ -221,8 +259,8 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
             else:
                 grupos.append([q])
         for g in grupos:
-            antes = [x for x in certas if x[0]['topo'] < g[0]['topo']] or faixa.get(k - 1, [])
-            depois = [x for x in certas if x[0]['topo'] > g[-1]['topo']] or faixa.get(k + 1, [])
+            antes = [x for x in certas if x[0]['topo'] < g[0]['topo']] or achar(range(k - 1, 0, -1), -1)
+            depois = [x for x in certas if x[0]['topo'] > g[-1]['topo']] or achar(range(k + 1, 4), 0)
             a = antes[-1][1][1] if antes else None
             b = depois[0][1][0] if depois else None
             if a is None and b is None:
@@ -230,7 +268,7 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
             dentro = a is not None and b is not None and -5 < b - a < 1200
             b = max(a, b) if dentro else b
             livre = 45 * len(g) + 30
-            i, j = (a, b) if dentro else (max(0, b - livre), b) if a is None or b is not None and abs(certas[0][0]['topo'] - g[-1]['topo']) < 1.5 * passo else (a, a + livre)
+            i, j = (a, b) if dentro else (max(0, b - livre), b) if a is None or b is not None and certas and abs(certas[0][0]['topo'] - g[-1]['topo']) < 1.5 * passo else (a, a + livre)
             lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, g, R.CIMA, R.BAIXO)]
             # um vão menor que a linha: as vizinhas tomaram letras dela ao se alinharem, e o lugar se procura mais ao largo
             sobra = max(0, sum(map(len, lidas)) - (j - i)) if dentro else 0
@@ -248,33 +286,37 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
                     or dentro and j - i >= 2 and sobra <= 3 and len(x[1]) >= 2 and x[2][0] >= .5]
             if not boas or dentro and sum(len(x[1]) for x in boas) < .5 * (j - i):
                 continue
-            ini0, fim0 = de + boas[0][2][1], de + boas[-1][2][2]
-            if dentro and not sobra:                                      # o trecho que falta é o do vão
-                ini0, fim0 = (a if ini0 - a < 6 else ini0), (b if b - fim0 < 6 else fim0)
-            if fim0 - ini0 < 2:
-                continue
-            ini, fim, pi, pf = versiculos(ini0, fim0, versos, len(texto))
-            if ini.split('.')[0] != fim.split('.')[0]:
-                continue
-            q0, q1, ref = boas[0][0], boas[-1][0], usadas[k][certas[0][0]['topo']]
-            x, l = int(ref['x']), int(ref['l'])
-            desvio, folga = q0['g'] * (x + l / 2 - q0['x0']), (passo - q0['base'] + q0['topo']) / 2
-            daqui = [c for c in cols + out if c['coluna'].startswith(f'p{n}-{k}')]
-            letra = chr(max(ord(c['coluna'][-1]) for c in daqui) + 1)
-            p = max(int(c['linha_fim']) for c in daqui) + 1
-            col = dict.fromkeys(campos, '')
-            col.update(ref, coluna=f'p{n}-{k}{letra}', y=max(0, round(q0['topo'] - folga + desvio)), a=round(q1['base'] - q0['topo'] + 2 * folga),
-                       linha_ini=p, linha_fim=p + len(boas) - 1, inicio=ini, fim=fim, parcial_inicio=pi, parcial_fim=pf,
-                       nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.')
-            try:
-                achou = ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})
-                if letra > 'z' or len(achou) != len(boas) or any(abs(q['topo'] - x[0]['topo']) > 3 for q, x in zip(achou, boas)):
+            filas = [boas]
+            while filas:                                    # linhas que não se espaçam por igual não cabem numa região só: divide-se
+                boas = filas.pop(0)
+                ini0, fim0 = de + boas[0][2][1], de + boas[-1][2][2]
+                if dentro and not sobra:                    # o trecho que falta é o do vão
+                    ini0, fim0 = (a if ini0 - a < 6 else ini0), (b if b - fim0 < 6 else fim0)
+                if fim0 - ini0 < 2:
                     continue
-            except SystemExit as e:
-                print(e)
-                continue
-            out.append(col)
-            print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(boas), flush=True)
+                ini, fim, pi, pf = versiculos(ini0, fim0, versos, len(texto))
+                q0, q1 = boas[0][0], boas[-1][0]
+                x, l = q0['x0'] + int(larg * .03), q0['x1'] - q0['x0'] - int(larg * .046)
+                desvio, folga = q0['g'] * (x + l / 2 - q0['x0']), (passo - q0['base'] + q0['topo']) / 2
+                daqui = [c for c in cols + out if c['coluna'].startswith(f'p{n}-{k}')]
+                letra = chr(max([ord(c['coluna'][-1]) for c in daqui] or [96]) + 1)
+                p = max([int(c['linha_fim']) for c in daqui] or [0]) + 1
+                col = dict.fromkeys(campos, '')
+                col.update((usadas[k][certas[0][0]['topo']] if certas else cols[0]), coluna=f'p{n}-{k}{letra}', x=x, l=l, y=max(0, round(q0['topo'] - folga + desvio)),
+                           a=round(q1['base'] - q0['topo'] + 2 * folga), margem_x=max(0, x - 160), margem_l=min(1250, larg - max(0, x - 160)),
+                           linha_ini=p, linha_fim=p + len(boas) - 1, inicio=ini, fim=fim, parcial_inicio=pi, parcial_fim=pf,
+                           nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.' if len(boas) < 6 else 'Região e versículos achados por programa, na segunda busca.')
+                try:
+                    achou = ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})
+                    serve = letra <= 'z' and ini.split('.')[0] == fim.split('.')[0] and len(achou) == len(boas) and all(abs(q['topo'] - x_[0]['topo']) <= 3 for q, x_ in zip(achou, boas))
+                except SystemExit as e:
+                    print(e)
+                    serve = False
+                if serve:
+                    out.append(col)
+                    print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(boas), flush=True)
+                elif len(boas) > 1:
+                    filas[:0] = [boas[:len(boas) // 2], boas[len(boas) // 2:]]
     return out
 
 
@@ -330,10 +372,10 @@ def completar(paginas):
         campos = next(csv.reader(f))
     for n in paginas:
         cols = [c for c in A.colunas() if re.match(rf'p{n}-\d\w$', c['coluna']) and c['arranjo'] == ARRANJO]
-        if not cols or {c['inicio'].split('.')[0] for c in cols} & {x['livro'] for x in A.livros()} or any(c['nota'].startswith(SOLTA) for c in cols) and not os.environ.get('DE_NOVO'):
+        if not cols or P.blocos(n) or {c['inicio'].split('.')[0] for c in cols} & {x['livro'] for x in A.livros()} or any(c['nota'].startswith(SOLTA) for c in cols) and not os.environ.get('DE_NOVO'):
             continue                                        # livro já revisto por uma pessoa, ou página já completada
         foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
-        novas = vaos(n, foto, P.segmentar(cv2.imread(foto), True, True), cols, leitor, texto, versos, indice, campos)
+        novas = vaos(n, foto, P.segmentar(cv2.imread(foto), True, True, n), cols, leitor, texto, versos, indice, campos)
         os.remove(foto)
         if novas:
             with open(os.path.join(RAIZ, 'colunas.csv'), 'a', encoding='utf-8', newline='') as f:
@@ -366,13 +408,16 @@ def main(paginas):
         im = cv2.imread(foto)
         alt, larg = im.shape[:2]
         try:
-            achadas = P.segmentar(im, True, True)
+            achadas = P.segmentar(im, True, True, n)
         except Exception as e:                              # capa, folha sem texto, página que não tem três colunas
             achadas = []
             avisos.append(f'sem três colunas de texto ({type(e).__name__})')
         for c in (1, 2, 3):
             ls = [q for q in achadas if q['coluna'] == c and not q.get('fraca')]
             lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, ls, R.CIMA, R.BAIXO)] if ls else []
+            if any(q.get('larga') for q in ls):
+                novas += largo(n, c, ls, lidas, texto, versos, indice, campos, url, h, larg, alt, avisos, prontos)
+                continue
             ls, lidas = [q for q, t in zip(ls, lidas) if t], [t for t in lidas if t]
             trechos, passo = partes(ls, localizar(lidas, texto, indice), versos)
             k = 1
@@ -401,7 +446,7 @@ def main(paginas):
                     continue
                 novas.append(col)
                 print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(tr), flush=True)
-        novas += vaos(n, foto, achadas, novas, leitor, texto, versos, indice, campos) if achadas else []
+        novas += vaos(n, foto, achadas, novas, leitor, texto, versos, indice, campos) if achadas and not P.blocos(n) else []
         emendar(novas)
         with open(os.path.join(RAIZ, 'colunas.csv'), 'a', encoding='utf-8', newline='') as f:
             csv.DictWriter(f, campos, lineterminator='\n').writerows(novas)
