@@ -3,13 +3,13 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p388-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Joel">
 <chapter osisID="Joel.2">
 <verse osisID="Joel.2.15"><milestone type="line" n="15"/>תִּקְע֥וּ שׁוֹפָ֖ר בְּצִיּ֑וֹן קַדְּשׁוּ־<milestone type="line" n="16"/>צ֖וֹם קִרְא֥וּ עֲצָרָֽה</verse>
-<verse osisID="Joel.2.16">אִסְפוּ־<milestone type="line" n="17"/>עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ <milestone type="line" n="18"/>זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י <milestone type="line" n="19"/>שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ <milestone type="line" n="20"/>וְכַלָּ֖ה <seg type="x-duvidosa">מֵחֻפָּתָֽהּ</seg></verse>
-<verse osisID="Joel.2.17">בֵּ֤ין הָאוּלָם֙ <milestone type="line" n="21"/>וְלַמִּזְבֵּ֔חַ יִבְכּוּ֙ הַכֹּ֣הֲנִ֔ים <milestone type="line" n="22"/>מְשָׁרְתֵ֖י יְהוָ֑ה <seg type="x-duvidosa">וְיֹאמְר֞וּ</seg> <milestone type="line" n="23"/>ח֧וּסָה יְהוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־<milestone type="line" n="24"/>תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ <milestone type="line" n="25"/>לִמְשָׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ <milestone type="line" n="26"/>בָעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם</verse>
+<verse osisID="Joel.2.16">אִסְפוּ־<milestone type="line" n="17"/>עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ <milestone type="line" n="18"/>זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י <milestone type="line" n="19"/>שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ <milestone type="line" n="20"/>וְכַלָּ֖ה מִחֻפָּתָֽהּ</verse>
+<verse osisID="Joel.2.17">בֵּ֤ין הָאוּלָם֙ <milestone type="line" n="21"/>וְלַמִּזְבֵּ֔חַ יִבְכּוּ֙ הַכֹּ֣הֲנִ֔ים <milestone type="line" n="22"/>מְשָׁרְתֵ֖י יְהוָ֑ה וְֽיֹאמְר֞וּ <milestone type="line" n="23"/>ח֧וּסָה יְהוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־<milestone type="line" n="24"/>תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ <milestone type="line" n="25"/>לִמְשָׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ <milestone type="line" n="26"/>בָעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם</verse>
 <verse osisID="Joel.2.18"><milestone type="line" n="27"/>וַיְקַנֵּ֥א יְהוָ֖ה לְאַרְצ֑וֹ וַיַּחְמֹ֖ל</verse>
 </chapter>
 </div>

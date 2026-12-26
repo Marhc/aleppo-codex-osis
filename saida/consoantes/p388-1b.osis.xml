@@ -3,13 +3,13 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p388-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Joel">
 <chapter osisID="Joel.2">
 <verse osisID="Joel.2.15"><milestone type="line" n="15"/>תקעו שופר בציון קדשו <milestone type="line" n="16"/>צום קראו עצרה</verse>
-<verse osisID="Joel.2.16">אספו <milestone type="line" n="17"/>עם קדשו קהל קבצו <milestone type="line" n="18"/>זקנים אספו עוללים וינקי <milestone type="line" n="19"/>שדים יצא חתן מחדרו <milestone type="line" n="20"/>וכלה <seg type="x-duvidosa">מחפתה</seg></verse>
-<verse osisID="Joel.2.17">בין האולם <milestone type="line" n="21"/>ולמזבח יבכו הכהנים <milestone type="line" n="22"/>משרתי יהוה <seg type="x-duvidosa">ויאמרו</seg> <milestone type="line" n="23"/>חוסה יהוה על עמך ואל <milestone type="line" n="24"/>תתן נחלתך לחרפה <milestone type="line" n="25"/>למשל בם גוים למה יאמרו <milestone type="line" n="26"/>בעמים איה אלהיהם</verse>
+<verse osisID="Joel.2.16">אספו <milestone type="line" n="17"/>עם קדשו קהל קבצו <milestone type="line" n="18"/>זקנים אספו עוללים וינקי <milestone type="line" n="19"/>שדים יצא חתן מחדרו <milestone type="line" n="20"/>וכלה מחפתה</verse>
+<verse osisID="Joel.2.17">בין האולם <milestone type="line" n="21"/>ולמזבח יבכו הכהנים <milestone type="line" n="22"/>משרתי יהוה ויאמרו <milestone type="line" n="23"/>חוסה יהוה על עמך ואל <milestone type="line" n="24"/>תתן נחלתך לחרפה <milestone type="line" n="25"/>למשל בם גוים למה יאמרו <milestone type="line" n="26"/>בעמים איה אלהיהם</verse>
 <verse osisID="Joel.2.18"><milestone type="line" n="27"/>ויקנא יהוה לארצו ויחמל</verse>
 </chapter>
 </div>

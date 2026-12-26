@@ -1017,7 +1017,9 @@ def _resolver(col, ev=None):
             aviso = (f'{mais[1]} revisores leram aqui {t}.', f'{mais[1]} reviewers read {t} here.') if t else (f'{mais[1]} revisores não leram letra nenhuma aqui.', f'{mais[1]} reviewers read no letter here.')
             final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(aviso, col, C, projetar(inverter(ac), i1))]
         if d['id'] in explica and final:
-            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1), projetar(inverter(ac), i2 - 1) if i2 > i1 + 1 else None)]
+            # letras que só o controle tem: a palavra é a delas, e não a da letra seguinte
+            falta_ali = next((j1 for op, a1, a2, j1, j2 in ac if op == 'insert' and a1 == i1), None) if i1 == i2 else None
+            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, falta_ali if falta_ali is not None else projetar(inverter(ac), i1), projetar(inverter(ac), i2 - 1) if i2 > i1 + 1 else None)]
         resto = [q for s in velho[len(novo):] for q in s.get('qere', [])]   # a letra que levava a nota caiu
         if resto and pos < len(A):
             A[pos] = dict(A[pos], qere=resto + A[pos].get('qere', []))

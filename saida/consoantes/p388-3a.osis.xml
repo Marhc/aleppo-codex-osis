@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p388-3a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Joel">
 <chapter osisID="Joel.2">
 <verse osisID="Joel.2.25"><milestone type="line" n="1"/>שלחתי בכם</verse>
-<verse osisID="Joel.2.26"><seg type="x-duvidosa">ואכלתם</seg> <milestone type="line" n="2"/>אכול ושבוע <seg type="x-duvidosa">והללתם</seg> את <milestone type="line" n="3"/>שם יהוה אלהיכם אשר <milestone type="line" n="4"/>עשה עמכם להפליא ולא <milestone type="line" n="5"/>יבשו עמי לעולם</verse>
+<verse osisID="Joel.2.26">ואכלתם <milestone type="line" n="2"/>אכול ושבוע <seg type="x-duvidosa">והללתם</seg><note type="x-leitura" xml:lang="pt">A forma do acento sobre o tav é incerta; transcrito como revia. Leningrado: וְהִלַּלְתֶּ֗ם.</note><note type="x-leitura" xml:lang="en">The shape of the accent above the tav is uncertain; transcribed as revia. Leningrad: וְהִלַּלְתֶּ֗ם.</note> את <milestone type="line" n="3"/>שם יהוה אלהיכם אשר <milestone type="line" n="4"/>עשה עמכם להפליא ולא <milestone type="line" n="5"/>יבשו עמי לעולם</verse>
 <verse osisID="Joel.2.27">וידעתם <milestone type="line" n="6"/>כי בקרב ישראל אני ואני <milestone type="line" n="7"/>יהוה אלהיכם ואין עוד <milestone type="line" n="8"/>ולא יבשו עמי לעולם</verse>
 </chapter>
 </div>

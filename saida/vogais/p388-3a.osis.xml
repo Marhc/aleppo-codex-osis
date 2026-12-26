@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p388-3a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Joel">
 <chapter osisID="Joel.2">
 <verse osisID="Joel.2.25"><milestone type="line" n="1"/>שִׁלַּחְתִּי בָּכֶם</verse>
-<verse osisID="Joel.2.26"><seg type="x-duvidosa">וַאֲכַלְתֶּם</seg> <milestone type="line" n="2"/>אָכוֹל וְשָׂבוֹעַ <seg type="x-duvidosa">וְהִלַּלְתֶּם</seg> אֶת <milestone type="line" n="3"/>שֵׁם יְהוָה אֱלֹהֵיכֶם אֲשֶׁר <milestone type="line" n="4"/>עָשָׂה עִמָּכֶם לְהַפְלִיא וְלֹא <milestone type="line" n="5"/>יֵבֹשׁוּ עַמִּי לְעוֹלָם</verse>
+<verse osisID="Joel.2.26">וַאֲכַלְתֶּם <milestone type="line" n="2"/>אָכוֹל וְשָׂבוֹעַ <seg type="x-duvidosa">וְהִלַּלְתֶּם</seg><note type="x-leitura" xml:lang="pt">A forma do acento sobre o tav é incerta; transcrito como revia. Leningrado: וְהִלַּלְתֶּ֗ם.</note><note type="x-leitura" xml:lang="en">The shape of the accent above the tav is uncertain; transcribed as revia. Leningrad: וְהִלַּלְתֶּ֗ם.</note> אֶת <milestone type="line" n="3"/>שֵׁם יְהוָה אֱלֹהֵיכֶם אֲשֶׁר <milestone type="line" n="4"/>עָשָׂה עִמָּכֶם לְהַפְלִיא וְלֹא <milestone type="line" n="5"/>יֵבֹשׁוּ עַמִּי לְעוֹלָם</verse>
 <verse osisID="Joel.2.27">וִידַעְתֶּם <milestone type="line" n="6"/>כִּי בְקֶרֶב יִשְׂרָאֵל אָנִי וַאֲנִי <milestone type="line" n="7"/>יְהוָה אֱלֹהֵיכֶם וְאֵין עוֹד <milestone type="line" n="8"/>וְלֹא יֵבֹשׁוּ עַמִּי לְעוֹלָם</verse>
 </chapter>
 </div>
