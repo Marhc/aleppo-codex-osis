@@ -1,8 +1,0 @@
-id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
-9e7dd4860a,conferir,,26,[עֲ]שׂ֣וֹת,עֲ,עֲ,עֲ,,certeza
-c10cf133a0,leitura,consoantes,26,עָ֑[וֶ]ל,וֶ,יֶ,וֶ,,certeza
-bb5e37a5fd,leitura,acentos,26,[יִ֥]חְיֶ֖ה,יִ֥,יִ,יִֽ,,certeza
-4315a8908c,conferir,,26,יִ֥[חְ]יֶ֖ה,חְ,חְ,חְ,,certeza
-4aa359faab,leitura,acentos,27,יָ[מ֖]וּת,מ֖,מ֥,מֽ,,certeza
-3424a48a86,conferir,,27,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
-26ff07bafe,qere esperado,qere,27,חַטֹּאתָו֨,sem nota,sem nota,חטאתיו,,revisar
