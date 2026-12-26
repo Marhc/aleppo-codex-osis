@@ -137,6 +137,7 @@ def pedacos(t, x0, x1, g, a, b):
     ys = np.clip((a + g * (xs - x0)).round().astype(int), 0, h - alt - 1)
     faixa = np.stack([t[ys + k, xs] for k in range(alt)])
     tem = faixa.sum(0) >= 2
+    letras = faixa[int(alt * .15):int(alt * .85)].sum(0) >= 2      # sem as pontas de letras e sinais que avançam sobre o espaço entre palavras
     cheios, out = np.nonzero(tem)[0], []
     if not len(cheios):
         return []
@@ -156,10 +157,11 @@ def pedacos(t, x0, x1, g, a, b):
         cortes = [i]
         for k in range(1, n):
             c = i + (j - i) * k // n
-            vazio, melhor, corre = ~tem[c - 130:c + 130], (0, c), 0
+            de = max(i, c - 240)                            # uma palavra comprida passa de 200 pontos: a janela tem de alcançar o espaço ao lado dela
+            vazio, melhor, corre = ~letras[de:c + 240], (0, c), 0
             for z, v in enumerate(vazio):
                 corre = corre + 1 if v else 0
-                melhor = max(melhor, (corre, c - 130 + z - corre // 2))
+                melhor = max(melhor, (corre, de + z - corre // 2))
             cortes.append(melhor[1])
         cortes.append(j)
         fim += list(zip(cortes, cortes[1:]))
