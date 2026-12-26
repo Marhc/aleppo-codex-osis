@@ -317,7 +317,7 @@ def controle(inicio, fim, qeres=None, texto=None):
 
 # ---------- leituras e comparação ----------
 def releituras(coluna):
-    """{linha: registro} de releituras.csv: linhas de tinta gasta que os dois leitores não conseguiram ler e outra IA leu na foto com o
+    """{linha: registro} de releituras.csv: linhas de tinta gasta que os dois leitores não conseguiram ler e uma IA geral leu na foto com o
     contraste tratado, com o texto de comparação à vista. Valem no lugar das duas leituras, que ficam como estavam em leituras/."""
     return {x['linha']: x for x in ler_csv(P('releituras.csv')) if x['coluna'] == coluna}
 
@@ -1381,8 +1381,8 @@ def notas_sozinho(livro, m):
     pc = lambda n: f'{100 - 100 * int(n) / int(x["sinais"]):.2f}%'
     mam = x and x.get('por') == 'mam'
     n = sum(len(releituras(c['coluna'])) for c in cs)
-    reler = (f'- {n} linhas de tinta muito gasta, que os dois modelos não conseguiram ler, foram lidas por outra IA (Claude) na foto com o contraste tratado, tendo à vista o texto de Leningrado. A lista está em releituras.csv.\n',
-             f'- {n} lines of badly worn ink, which the two models could not read, were read by another AI (Claude) on the photograph with enhanced contrast, with the Leningrad text in view. They are listed in releituras.csv.\n') if n else ('', '')
+    reler = (f'- {n} linhas foram lidas por uma IA geral, comparando a leitura com Leningrado. A lista está em releituras.csv.\n',
+             f'- {n} lines were read by a general AI, comparing the reading with Leningrad. They are listed in releituras.csv.\n') if n else ('', '')
     print(f"""**Situação: automático** (lido e decidido por programas; nenhuma pessoa reviu).
 **Status: automatic** (read and decided by programs; no person has reviewed it).
 
