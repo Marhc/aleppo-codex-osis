@@ -861,7 +861,11 @@
 <verse osisID="1Kgs.22.47">ויתר הקדש <milestone type="line" n="20"/>אשר נשאר בימי <seg type="x-duvidosa">אסא</seg> <milestone type="line" n="21"/>אביו בער מן הארץ</verse>
 <verse osisID="1Kgs.22.48"><milestone type="line" n="22"/>ומלך אין באדום נצב <milestone type="line" n="23"/>מלך</verse>
 <verse osisID="1Kgs.22.49">יהושפט <seg type="x-ketiv"><seg type="x-duvidosa">עשר</seg></seg><note type="variant" subType="x-incerta"><catchWord>עשר</catchWord><rdg type="x-qere-sem-nota"/></note> אניות <milestone type="line" n="24"/>תרשיש ללכת <seg type="x-duvidosa">אופירה</seg> <milestone type="line" n="25"/>לזהב ולא הלך כי <seg type="x-ketiv">נשברה</seg><note type="variant" subType="x-incerta"><catchWord>נשברה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="26"/>אניות בעציון גבר</verse>
-<verse osisID="1Kgs.22.50">אז <milestone type="line" n="27"/>אמר אחזיהו בן אחאב <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+<verse osisID="1Kgs.22.50">אז <milestone type="line" n="27"/>אמר אחזיהו בן אחאב <milestone type="column" n="179.3"/><milestone type="line" n="29"/>אל יהושפט ילכו עבדי עם <milestone type="line" n="30"/>עבדיך באניות ולא אבה <milestone type="line" n="31"/>יהושפט</verse>
+<verse osisID="1Kgs.22.51">וישכב <seg type="x-duvidosa">יהושפט</seg> <milestone type="line" n="32"/>עם אבתיו <seg type="x-duvidosa">ויקבר</seg> עם <milestone type="line" n="33"/>אבתיו בעיר דוד אביו <milestone type="line" n="34"/>וימלך יהורם בנו תחתיו</verse>
+<verse osisID="1Kgs.22.52"><milestone type="line" n="35"/>אחזיהו בן אחאב <milestone type="line" n="36"/>מלך על ישראל בשמרון <milestone type="line" n="37"/>בשנת שבע עשרה <milestone type="line" n="38"/>ליהושפט מלך יהודה <milestone type="line" n="39"/>וימלך על ישראל שנתים</verse>
+<verse osisID="1Kgs.22.53"><milestone type="line" n="40"/>ויעש הרע בעיני יהוה <milestone type="line" n="41"/>וילך בדרך אביו ובדרך <milestone type="line" n="42"/>אמו ובדרך ירבעם בן <milestone type="line" n="43"/>נבט אשר החטיא את <milestone type="line" n="44"/>ישראל</verse>
+<verse osisID="1Kgs.22.54"><seg type="x-duvidosa">ויעבד</seg> את הבעל <milestone type="line" n="45"/>וישתחוה לו ויכעס את <milestone type="line" n="46"/>יהוה אלהי ישראל ככל <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
 </chapter>
 </div>
 </osisText>
