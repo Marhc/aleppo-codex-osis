@@ -1,10 +1,10 @@
 {
  "leitor": "kraken-alepo",
  "versao": "leitor-v2",
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "instrucao": "leitor/modelo.json sha256:bc510b60b8082bfa72fe136db92a2fc73e0ee9f8f023ed565938e617921698cf",
  "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:466",
- "sha256_leitura": "e96a15c11d40a7843ae9cbab0c05377d8cc3c59248682bbf27e5f69b00253ad1",
+ "sha256_leitura": "9e52449eebdcaec292b3cb6d51d096a1ff2c0d35559330f1d35a2f1cefc8e216",
  "escrita_continua": true,
  "treinado_com": "leningrado"
 }
