@@ -1,0 +1,10 @@
+{
+ "leitor": "kraken-codice-2",
+ "versao": "leitor-codice-2-v1",
+ "data": "2026-12-26",
+ "instrucao": "leitor/modelo-codice-2.json sha256:4916138967609462238241fb9caa240f44d34a1773d28a52d923f4e3d564c444",
+ "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:457",
+ "sha256_leitura": "2e36dbd0ea20339175bc2692379866daf03ba43ceed087ec50345180387f507a",
+ "escrita_continua": true,
+ "treinado_com": "near-aleppo"
+}
