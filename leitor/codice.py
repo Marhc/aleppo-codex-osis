@@ -233,9 +233,10 @@ def preparar(metade, pasta):
     pdf = pypdfium2.PdfDocument(PDF)
     os.makedirs(pasta, exist_ok=True)
     por, P = collections.defaultdict(list), {l: L.palavras([l], texto) for l in livros}
-    outra = set()
-    for x in A.ler_csv(lista):
-        if lista != LISTA and x['pagina'] in DE_FORA:
+    outra, todas = set(), A.ler_csv(lista)
+    quantas = collections.Counter((x['pagina'], x['livro']) for x in todas)
+    for x in todas:
+        if lista != LISTA and (x['pagina'] in DE_FORA or quantas[x['pagina'], x['livro']] < 5):      # um pedaço ou dois de outro livro: acaso
             continue
         if x['livro'] in P:
             por[x['pagina']].append(x)
