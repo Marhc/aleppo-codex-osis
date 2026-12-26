@@ -316,8 +316,14 @@ def controle(inicio, fim, qeres=None, texto=None):
 
 
 # ---------- leituras e comparação ----------
+def releituras(coluna):
+    """{linha: registro} de releituras.csv: linhas de tinta gasta que os dois leitores não conseguiram ler e outra IA leu na foto com o
+    contraste tratado, com o texto de comparação à vista. Valem no lugar das duas leituras, que ficam como estavam em leituras/."""
+    return {x['linha']: x for x in ler_csv(P('releituras.csv')) if x['coluna'] == coluna}
+
+
 def leitura(coluna, leitor):
-    out = []
+    out, outra = [], releituras(coluna)
     with open(P('leituras', coluna, leitor + '.txt'), encoding='utf-8-sig') as f:
         for bruto in f.read().splitlines():
             if not bruto.strip() or bruto.startswith('#'):
@@ -325,7 +331,8 @@ def leitura(coluna, leitor):
             m = re.match(r'\s*(\d+)[\t .:)]+(.*)$', bruto)
             if not m:
                 raise SystemExit(f'{coluna}/{leitor}: falta o número da linha em {bruto[:30]!r}')
-            out += [dict(s, linha=m[1]) for s in ler_sinais(m[2], f'{coluna}/{leitor}, linha {m[1]}')]
+            x = outra.get(m[1])
+            out += [dict(s, linha=m[1]) for s in ler_sinais(x['texto'] if x else m[2], f'{coluna}/{leitor}, linha {m[1]}')]
     return out
 
 
@@ -1044,6 +1051,13 @@ def _resolver(col, ev=None):
         if len(novo) < len(velho) and any(s['novo'] for s in velho[len(novo):]) and pos < len(A):
             A[pos] = dict(A[pos], novo=True)
     final += A[pos:]
+    for lin, x in releituras(col['coluna']).items():
+        na = [i for i, s in enumerate(A) if s['linha'] == lin]
+        i = max((i for i in na if A[i]['duvida']), default=None)
+        nf = [k for k, s in enumerate(final) if s['linha'] == lin]
+        if x['nota'] and i is not None and len(nf) == len(na):       # a nota fica na última letra incerta da linha
+            k = nf[na.index(i)]
+            final[k]['notas'] = final[k].get('notas', []) + [com_controle((x['nota'], x['nota_en']), col, C, projetar(inverter(ac), i))]
     f, c = ''.join(s['c'] for s in final), ''.join(s['c'] for s in C)
     mapa, donos, verso = {}, [], dono[0]
     for op, i1, i2, j1, j2 in alinhar(f, c):
@@ -1366,6 +1380,9 @@ def notas_sozinho(livro, m):
     x = next((x for x in ler_csv(P('medidas.csv')) if x['livro'] == L), None)
     pc = lambda n: f'{100 - 100 * int(n) / int(x["sinais"]):.2f}%'
     mam = x and x.get('por') == 'mam'
+    n = sum(len(releituras(c['coluna'])) for c in cs)
+    reler = (f'- {n} linhas de tinta muito gasta, que os dois modelos não conseguiram ler, foram lidas por outra IA (Claude) na foto com o contraste tratado, tendo à vista o texto de Leningrado. A lista está em releituras.csv.\n',
+             f'- {n} lines of badly worn ink, which the two models could not read, were read by another AI (Claude) on the photograph with enhanced contrast, with the Leningrad text in view. They are listed in releituras.csv.\n') if n else ('', '')
     print(f"""**Situação: automático** (lido e decidido por programas; nenhuma pessoa reviu).
 **Status: automatic** (read and decided by programs; no person has reviewed it).
 
@@ -1377,7 +1394,7 @@ def notas_sozinho(livro, m):
 - Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
 - Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}{f' O códice não traz {OMITIDOS[L][0]}, e não é folha perdida: o texto passa direto ao versículo seguinte.' if L in OMITIDOS else ''}
 """ + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
-- O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
+{reler[0]}- O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
 
 ## English
 
@@ -1387,7 +1404,7 @@ def notas_sozinho(livro, m):
 - Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
 - Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}{f' The codex does not have {OMITIDOS[L][0]}, and no leaf is lost there: the text goes straight on to the next verse.' if L in OMITIDOS else ''}
 """ + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
-- The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
+{reler[1]}- The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
 
 ## Arquivos / Files
 
