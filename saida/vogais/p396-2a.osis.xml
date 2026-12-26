@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p396-2a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.7">
 <verse osisID="Mic.7.6"><milestone type="line" n="1"/>אִישׁ אַנְשֵׁי בֵיתוֹ</verse>
-<verse osisID="Mic.7.7"><seg type="x-duvidosa">וַאֲנִי</seg> <milestone type="line" n="2"/>בַּיהוָה אֲצַפֶּה אוֹחִילָה <milestone type="line" n="3"/>לֵאלֹהֵי יִשְׁעִי יִשְׁמָעֵנִי <milestone type="line" n="4"/>אֱלֹהָי</verse>
+<verse osisID="Mic.7.7">וַאֲנִי <milestone type="line" n="2"/>בַּיהוָה אֲצַפֶּה אוֹחִילָה <milestone type="line" n="3"/>לֵאלֹהֵי יִשְׁעִי יִשְׁמָעֵנִי <milestone type="line" n="4"/>אֱלֹהָי</verse>
 <verse osisID="Mic.7.8">אַל תִּשְׂמְחִי אֹיַבְתִּי <milestone type="line" n="5"/>לִי כִּי נָפַלְתִּי קָמְתִּי כִּי <milestone type="line" n="6"/>אֵשֵׁב בַּחֹשֶׁךְ יְהוָה אוֹר</verse>
 </chapter>
 </div>

@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p396-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.7">
 <verse osisID="Mic.7.6"><milestone type="line" n="1"/>איש אנשי ביתו</verse>
-<verse osisID="Mic.7.7"><seg type="x-duvidosa">ואני</seg> <milestone type="line" n="2"/>ביהוה אצפה אוחילה <milestone type="line" n="3"/>לאלהי ישעי ישמעני <milestone type="line" n="4"/>אלהי</verse>
+<verse osisID="Mic.7.7">ואני <milestone type="line" n="2"/>ביהוה אצפה אוחילה <milestone type="line" n="3"/>לאלהי ישעי ישמעני <milestone type="line" n="4"/>אלהי</verse>
 <verse osisID="Mic.7.8">אל תשמחי איבתי <milestone type="line" n="5"/>לי כי נפלתי קמתי כי <milestone type="line" n="6"/>אשב בחשך יהוה אור</verse>
 </chapter>
 </div>

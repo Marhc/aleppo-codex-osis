@@ -3,20 +3,20 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p396-1a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.6">
 <verse osisID="Mic.6.14"><milestone type="line" n="1"/>וַאֲשֶׁר תְּפַלֵּט לַחֶרֶב אֶתֵּן</verse>
-<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת <seg type="x-duvidosa">וְלֹא</seg> תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
+<verse osisID="Mic.6.15"><milestone type="line" n="2"/>אַתָּה תִזְרַע וְלֹא תִקְצוֹר <milestone type="line" n="3"/>אַתָּה תִדְרֹךְ זַיִת וְלְא תָסוּךְ <milestone type="line" n="4"/>שֶׁמֶן וְתִירוֹשׁ וְלֹא תִשְׁתֶּה <milestone type="line" n="5"/>יָּיִן</verse>
 <verse osisID="Mic.6.16">וְיִשְׁתַּמֵּר חֻקּוֹת עָמְרִי <milestone type="line" n="6"/>וְכֹל מַעֲשֵׂה בֵית אַחְאָב <milestone type="line" n="7"/>וַתֵּלְכוּ בְּמֹעֲצוֹתָם לְמַעַן <milestone type="line" n="8"/>תִּתִּי אֹתְךָ לְשַׁמָּה וְיֹשְׁבֶיהָ <milestone type="line" n="9"/>לִשְׁרֵקָה וְחֶרְפַּת עַמִּי <milestone type="line" n="10"/>תִּשָּׂאוּ</verse>
 </chapter>
 <chapter osisID="Mic.7">
-<verse osisID="Mic.7.1"><milestone type="line" n="11"/><seg type="x-duvidosa">אַלְלַי</seg> לִי כִּי הָיִיתִי כְּאָסְפֵּי <milestone type="line" n="12"/>קַיִץ <seg type="x-duvidosa">כְּעֹלְלֹת</seg> בָּצִיר אֵין <milestone type="line" n="13"/>אֶשְׁכּוֹל לֶאֱכוֹל בִּכּוּרָה <milestone type="line" n="14"/><seg type="x-duvidosa">אִוְּתָה</seg> נַפְשִׁי</verse>
-<verse osisID="Mic.7.2">אָבַד חָסִיד <milestone type="line" n="15"/>מִן הָאָרֶץ וְיָשָׁר בָּאָדָם <milestone type="line" n="16"/>אָיִן כֻּלָּם לְדָמִים <seg type="x-duvidosa">יֶאֱרֹבוּ</seg> <milestone type="line" n="17"/>אִישׁ אֶת אָחִיהוּ יָצוּדוּ <milestone type="line" n="18"/>חֵרֶם</verse>
-<verse osisID="Mic.7.3">עַל הָרַע <seg type="x-duvidosa">כַּפַיִם</seg> לְהֵיטִיב <milestone type="line" n="19"/>הַשַּׂר שֹׁאֵל וְהַשֹּׁפֵט <milestone type="line" n="20"/><seg type="x-duvidosa">בַּשִּׁלּוּם</seg> וְהַגָּדוֹל דֹּבֵר הַוַּת <milestone type="line" n="21"/>נַפְשׁוֹ הוּא וַיְעַבְּתוּהָ</verse>
+<verse osisID="Mic.7.1"><milestone type="line" n="11"/>אַלֲלַי לִי כִּי הָיִיתִי כְּאָסְפֵּי <milestone type="line" n="12"/>קַיִץ כְּעֹלֲלֹת בָּצִיר אֵין <milestone type="line" n="13"/>אֶשְׁכּוֹל לֶאֱכוֹל בִּכּוּרָה <milestone type="line" n="14"/>אִוְּתָה נַפְשִׁי</verse>
+<verse osisID="Mic.7.2">אָבַד חָסִיד <milestone type="line" n="15"/>מִן הָאָרֶץ וְיָשָׁר בָּאָדָם <milestone type="line" n="16"/>אָיִן כֻּלָּם לְדָמִים יֶאֱרֹבוּ <milestone type="line" n="17"/>אִישׁ אֶת אָחִיהוּ יָצוּרוּ<note type="x-leitura" xml:lang="pt">A penúltima letra tem a forma de um resh. Leningrado: יָצ֥וּדוּ.</note><note type="x-leitura" xml:lang="en">The next-to-last letter has the shape of a resh. Leningrad: יָצ֥וּדוּ.</note> <milestone type="line" n="18"/>חֵרֶם</verse>
+<verse osisID="Mic.7.3">עַל הָרַע כַּפַיִם לְהֵיטִיב <milestone type="line" n="19"/>הַשַּׂר שֹׁאֵל וְהַשֹּׁפֵט <milestone type="line" n="20"/>בַּשִּׁלּוּם וְהַגָּדוֹל דֹּבֵר הַוַּת <milestone type="line" n="21"/>נַפְשׁוֹ הוּא וַיְעַבְּתוּהָ</verse>
 <verse osisID="Mic.7.4">טוֹבָם <milestone type="line" n="22"/>כְּחֵדֶק יָשָׁר מִמְּסוּכָה יוֹם <milestone type="line" n="23"/>מְצַפֶּיךָ פְּקֻדָּתְךָ בָאָה עַתָּה <milestone type="line" n="24"/>תִהְיֶה מְבוּכָתָם</verse>
-<verse osisID="Mic.7.5">אַל <seg type="x-duvidosa">תַּאֲמִינוּ</seg> <milestone type="line" n="25"/>בְרֵעַ אַל תִּבְטְחוּ בְּאַלּוּף <milestone type="line" n="26"/>מִשֹּׁכֶבֶת חֵיקֶךָ שְׁמֹר פִּתְחֵי <milestone type="line" n="27"/>פִיךָ</verse>
+<verse osisID="Mic.7.5">אַל תַּאֲמִינוּ <milestone type="line" n="25"/>בְרֵעַ אַל תִּבְטְחוּ בְּאַלּוּף <milestone type="line" n="26"/>מִשֹּׁכֶבֶת חֵיקֶךָ שְׁמֹר פִּתְחֵי <milestone type="line" n="27"/>פִיךָ</verse>
 <verse osisID="Mic.7.6">כִּי בֵן מְנַבֵּל אָב בַּת קָמָה <milestone type="line" n="28"/>בְאִמָּהּ כַּלָּה בַּחֲמֹתָהּ אֹיְבֵי</verse>
 </chapter>
 </div>

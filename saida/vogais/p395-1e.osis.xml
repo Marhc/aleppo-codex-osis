@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p395-1e (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
-<verse osisID="Mic.5.3"><milestone type="line" n="26"/><seg type="x-duvidosa">בִּגְאוֹן</seg> שֵׁם יְהוָה אֱלֹהָיו <seg type="x-duvidosa">וְיָשָׁבוּ</seg> כִּי</verse>
+<verse osisID="Mic.5.3"><milestone type="line" n="26"/>בִּגְאוֹן שֵׁם יְהוָה אֱלֹהָיו וְיש<seg type="x-lacuna" subType="x-2">[..]</seg><note type="x-leitura" xml:lang="pt">A linha está muito borrada, e as duas letras depois do shin não se leem. Leningrado: וְיָשָׁ֕בוּ.</note><note type="x-leitura" xml:lang="en">The line is badly blurred, and the two letters after the shin cannot be read. Leningrad: וְיָשָׁ֕בוּ.</note> כִּי</verse>
 </chapter>
 </div>
 </osisText>

@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p396-2b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.7">
@@ -12,7 +12,7 @@
 <verse osisID="Mic.7.11">יוֹם לִבְנוֹת גְּדֵרָיִךְ <milestone type="line" n="17"/>יוֹם הַהוּא יִרְחַק חֹק</verse>
 <verse osisID="Mic.7.12">יוֹם <milestone type="line" n="18"/>הוּא וְעָדֶיךָ יָבוֹא לְמִנִּי <milestone type="line" n="19"/>אַשּׁוּר וְעָרֵי מָצוֹר וּלְמִנִּי <milestone type="line" n="20"/>מָצוֹר וְעַד נָהָר וְיָם מִיָּם <milestone type="line" n="21"/>וְהַר הָהָר</verse>
 <verse osisID="Mic.7.13">וְהָיְתָה הָאָרֶץ <milestone type="line" n="22"/>לִשְׁמָמָה עַל יֹשְׁבֶיהָ מִפְּרִי <milestone type="line" n="23"/>מַעַלְלֵיהֶם</verse>
-<verse osisID="Mic.7.14"><milestone type="line" n="24"/>רְעֵה עַמְּךָ <seg type="x-duvidosa">בְשִׁבְטֶךָ</seg> צֹאן <milestone type="line" n="25"/>נַחֲלָתֶךָ שֹׁכְנִי לְבָדָד יַעַר <milestone type="line" n="26"/>בְּתוֹךְ כַּרְמֶל יִרְעוּ בָשָׁן <milestone type="line" n="27"/>וְגִלְעָד כִּימֵי עוֹלָם</verse>
+<verse osisID="Mic.7.14"><milestone type="line" n="24"/>רְעֵה עַמְּךָ בְשִׁבְטֶךָ צֹאן <milestone type="line" n="25"/>נַחֲלָתֶךָ שֹׁכְנִי לְבָדָד יַעַר <milestone type="line" n="26"/>בְּתוֹךְ כַּרְמֶל יִרְעוּ בָשָׁן <milestone type="line" n="27"/>וְגִלְעָד כִּימֵי עוֹלָם</verse>
 <verse osisID="Mic.7.15">כִּימֵי</verse>
 </chapter>
 </div>

@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p395-3a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.6">
 <verse osisID="Mic.6.5"><milestone type="line" n="1"/>ומה ענה אתו בלעם בן <milestone type="line" n="2"/>בעור מן השטים עד <milestone type="line" n="3"/>הגלגל למען דעת צדקות <milestone type="line" n="4"/>יהוה</verse>
 <verse osisID="Mic.6.6">במה אקדם יהוה <milestone type="line" n="5"/>אכף לאלהי מרום האקדמנו <milestone type="line" n="6"/>בעולות בעגלים בני שנה</verse>
-<verse osisID="Mic.6.7"><milestone type="line" n="7"/>הירצה יהוה באלפי אילים <milestone type="line" n="8"/><seg type="x-duvidosa">ברבבות</seg> נחלי שמן האתן <milestone type="line" n="9"/>בכורי פשעי פרי בטני <milestone type="line" n="10"/>חטאת נפשי</verse>
+<verse osisID="Mic.6.7"><milestone type="line" n="7"/>הירצה יהוה באלפי אילים <milestone type="line" n="8"/>ברבבות נחלי שמן האתן <milestone type="line" n="9"/>בכורי פשעי פרי בטני <milestone type="line" n="10"/>חטאת נפשי</verse>
 <verse osisID="Mic.6.8">הגיד לך אדם <milestone type="line" n="11"/>מה טוב ומה יהוה דורש <milestone type="line" n="12"/>ממך כי אם עשות משפט <milestone type="line" n="13"/>ואהבת חסד והצנע לכת <milestone type="line" n="14"/>עם אלהיך</verse>
 <verse osisID="Mic.6.9"><milestone type="line" n="15"/>קול יהוה לעיר יקרא <milestone type="line" n="16"/>ותושיה יראה שמך <milestone type="line" n="17"/>שמעו מטה ומי יעדה</verse>
 <verse osisID="Mic.6.10"><milestone type="line" n="18"/>עוד האש בית רשע <milestone type="line" n="19"/>אצרות רשע ואיפת רזון <milestone type="line" n="20"/>זעומה</verse>
-<verse osisID="Mic.6.11">האזכה במאזני <milestone type="line" n="21"/>רשע ובכיס אבני <seg type="x-duvidosa">מרמה</seg></verse>
-<verse osisID="Mic.6.12"><milestone type="line" n="22"/>אשר עשיריה מלאו חמס <milestone type="line" n="23"/>וישביה דברו שקר <milestone type="line" n="24"/>ולשונם <seg type="x-duvidosa">רמיה</seg> בפיהם</verse>
+<verse osisID="Mic.6.11">האזכה במאזני <milestone type="line" n="21"/>רשע ובכיס אבני מרמה</verse>
+<verse osisID="Mic.6.12"><milestone type="line" n="22"/>אשר עשיריה מלאו חמס <milestone type="line" n="23"/>וישביה דברו שקר <milestone type="line" n="24"/>ולשונם רמיה בפיהם</verse>
 <verse osisID="Mic.6.13">וגם <milestone type="line" n="25"/>אני החליתי הכותך <milestone type="line" n="26"/>השמם על חטאתך</verse>
 <verse osisID="Mic.6.14">אתה <milestone type="line" n="27"/>תאכל ולא תשבע וישחך <milestone type="line" n="28"/>בקרבך ותסג ולא תפליט</verse>
 </chapter>

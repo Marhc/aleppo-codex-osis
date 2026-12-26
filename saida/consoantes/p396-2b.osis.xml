@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p396-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.7">
@@ -12,7 +12,7 @@
 <verse osisID="Mic.7.11">יום לבנות גדריך <milestone type="line" n="17"/>יום ההוא ירחק חק</verse>
 <verse osisID="Mic.7.12">יום <milestone type="line" n="18"/>הוא ועדיך יבוא למני <milestone type="line" n="19"/>אשור וערי מצור ולמני <milestone type="line" n="20"/>מצור ועד נהר וים מים <milestone type="line" n="21"/>והר ההר</verse>
 <verse osisID="Mic.7.13">והיתה הארץ <milestone type="line" n="22"/>לשממה על ישביה מפרי <milestone type="line" n="23"/>מעלליהם</verse>
-<verse osisID="Mic.7.14"><milestone type="line" n="24"/>רעה עמך <seg type="x-duvidosa">בשבטך</seg> צאן <milestone type="line" n="25"/>נחלתך שכני לבדד יער <milestone type="line" n="26"/>בתוך כרמל ירעו בשן <milestone type="line" n="27"/>וגלעד כימי עולם</verse>
+<verse osisID="Mic.7.14"><milestone type="line" n="24"/>רעה עמך בשבטך צאן <milestone type="line" n="25"/>נחלתך שכני לבדד יער <milestone type="line" n="26"/>בתוך כרמל ירעו בשן <milestone type="line" n="27"/>וגלעד כימי עולם</verse>
 <verse osisID="Mic.7.15">כימי</verse>
 </chapter>
 </div>

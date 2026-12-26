@@ -1268,9 +1268,11 @@ def montar(livro, ev=None):
             s['pagina'] = f'{folha}.{k}'
         final += f
         donos += d
-        niveis.append(n)
         regra += r
         dec += len(decisoes(c['coluna']))
+        # num livro que uma pessoa reviu, a parte sem nenhum ponto a decidir não baixa o nível
+        if n != 'automatico' or livro.get('sozinho') or any(d['triagem'] == 'certeza' and d['certeza'] < d['_marca'] and d['id'] not in decisoes(c['coluna']) for d in triar(c, divergencias(c), ev)):
+            niveis.append(n)
         cert += sum(d.get('triagem') == 'certeza' and d['id'] not in decisoes(c['coluna']) for d in triar(c, divergencias(c), ev)) if arranjo(c).get('certeza') else 0
     vistos = [v for i, v in enumerate(donos) if not i or donos[i - 1] != v]
     inteiro = lambda k, c, v: '1' if c['parcial_' + k] or c[k] != v else ''
@@ -1278,7 +1280,7 @@ def montar(livro, ev=None):
     i = todos.index(vistos[0]) if vistos and vistos[0] in todos else 0
     if not livro.get('sozinho') and (vistos != todos[i:i + len(vistos)] or i + len(vistos) != len(todos) and not livro.get('perdido') or i and not livro.get('perdido')):
         raise SystemExit(f'livros.csv, {livro["livro"]}: faltam ou sobram versículos: {sorted(set(vistos) ^ set(todos)) or "fora de ordem"}')
-    nivel = min(niveis, key=list(SITUACAO).index)
+    nivel = min(niveis or ['automatico'], key=list(SITUACAO).index)
     duv = [donos[a] for a, b in palavras(final) if any(s['duvida'] for s in final[a:b])]
     lac = sum(s['c'] == LACUNA for s in final)
     return final, donos, nivel, {'versiculos': len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'discordam': disc, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}

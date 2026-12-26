@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p395-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
 <verse osisID="Mic.5.1"><milestone type="line" n="1"/>מימי עולם</verse>
-<verse osisID="Mic.5.2">לכן יתנם עד עת <milestone type="line" n="2"/><seg type="x-duvidosa">יולדה</seg> ילדה ויתר אחיו <milestone type="line" n="3"/>ישובון על בני ישראל</verse>
+<verse osisID="Mic.5.2">לכן יתנם עד עת <milestone type="line" n="2"/>יולדה ילדה ויתר אחיו <milestone type="line" n="3"/>ישובון על בני ישראל</verse>
 <verse osisID="Mic.5.3"><milestone type="line" n="4"/>ועמד ורעה בעז יהוה</verse>
 </chapter>
 </div>
