@@ -428,6 +428,19 @@ def pares(ops):
     return {i1 + n: j1 + n for op, i1, i2, j1, _ in ops if op == 'equal' for n in range(i2 - i1)}
 
 
+def trecho(a, c, solto_ini, solto_fim):
+    """(começo, fim) do pedaço do controle que mais se parece com uma parte de poucas letras. A ponta que não é parcial fica presa: uma
+    palavra que se repete no versículo cai assim no lugar certo, e o que há entre as duas ocorrências não entra no texto."""
+    ant = [(0, i) if solto_ini else (i, 0) for i in range(len(c) + 1)]
+    for k, x in enumerate(a, 1):
+        lin = [(k, 0)]
+        for i, y in enumerate(c, 1):
+            lin.append(min((ant[i - 1][0] + (x != y), ant[i - 1][1]), (ant[i][0] + 1, ant[i][1]), (lin[-1][0] + 1, lin[-1][1])))
+        ant = lin
+    fim = min(range(len(c) + 1), key=lambda i: ant[i][0]) if solto_fim else len(c)
+    return ant[fim][1], fim
+
+
 def preparar(col):
     A, B, qeres, corte = leitura(col['coluna'], 'A'), leitura(col['coluna'], 'B'), [], 0
     versos = controle(col['inicio'], col['fim'], qeres, arranjo(col)['controle'])
@@ -436,10 +449,13 @@ def preparar(col):
     let = lambda x: ''.join(s['c'] for s in x)
     if arranjo(col).get('certeza') and A:
         # a coluna corta um versículo ao meio: do controle fica só o trecho que está nela, pelo encaixe das últimas (ou primeiras) letras
-        if col['parcial_fim'] == '1':
+        if len(A) < 60 and '1' in (col['parcial_inicio'], col['parcial_fim']):
+            corte, fica = trecho(let(A), let(C), col['parcial_inicio'] == '1', col['parcial_fim'] == '1')
+            C, dono = C[corte:fica], dono[corte:fica]
+        elif col['parcial_fim'] == '1':
             fica = len(C) - sobra(let(A)[-60:], let(C)[-420:])
             C, dono = C[:fica], dono[:fica]
-        if col['parcial_inicio'] == '1':
+        if len(A) >= 60 and col['parcial_inicio'] == '1':
             corte = sobra(let(A)[:60][::-1], let(C)[:420][::-1])
             C, dono = C[corte:], dono[corte:]
     antes = corte
@@ -1197,7 +1213,8 @@ def faltam_exames(col, div, ex):
 
 
 def curtos(livro):
-    """Versículos em que a leitura tem 10 letras ou mais a menos que o controle: quase sempre uma linha que o programa não achou na foto.
+    """Versículos em que a leitura tem 10 letras ou mais a menos que o controle, quase sempre uma linha que o programa não achou na foto,
+    ou 8 ou mais a mais, quase sempre um trecho repetido.
     Ficam fora os que têm lacuna e os vizinhos de folha perdida."""
     final, donos = montar(livro)[:2]
     tem = collections.Counter(v for s, v in zip(final, donos) if 'א' <= s['c'] <= 'ת')
@@ -1205,7 +1222,7 @@ def curtos(livro):
     texto = lambda e: '' if e.tag == NS + 'note' else (e.text or '') + ''.join(texto(x) + (x.tail or '') for x in e)
     vs = [(v.get('osisID'), len(re.findall('[א-ת]', texto(v)))) for v in ET.fromstring(livro_controle(livro['livro'], arranjo(next(c for c in colunas() if c['coluna'] == livro['colunas'].split()[0]))['controle'])).iter(NS + 'verse')]
     borda = lambda i: any(v not in tem for v, _ in vs[max(i - 1, 0):i + 2])
-    return [v.split('.', 1)[1].replace('.', ':') for i, (v, n) in enumerate(vs) if v in tem and n - tem[v] >= 10 and v not in lac and not borda(i)]
+    return [v.split('.', 1)[1].replace('.', ':') for i, (v, n) in enumerate(vs) if v in tem and (n - tem[v] >= 10 or tem[v] - n >= 8) and v not in lac and not borda(i)]
 
 
 def prontos():

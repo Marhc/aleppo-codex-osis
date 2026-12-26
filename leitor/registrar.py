@@ -148,13 +148,14 @@ def localizar(linhas, T, indice):
 
 
 def versiculos(p, q, versos, fim):
-    """(início, fim, parcial no começo, parcial no fim) do trecho p..q, com folga de duas letras."""
+    """(início, fim, parcial no começo, parcial no fim) do trecho p..q, com folga de duas letras, se não for só uma palavra."""
     from bisect import bisect_right
     so = [v for v, _ in versos]
-    a = bisect_right(so, p + 2) - 1
-    b = max(a, bisect_right(so, q - 3) - 1)
+    f = min(2, (q - p) // 6)
+    a = bisect_right(so, p + f) - 1
+    b = max(a, bisect_right(so, q - f - 1) - 1)
     ate = so[b + 1] if b + 1 < len(so) else fim
-    return versos[a][1], versos[b][1], '1' if p > so[a] + 2 else '', '1' if q < ate - 2 else ''
+    return versos[a][1], versos[b][1], '1' if p > so[a] + f else '', '1' if q < ate - f else ''
 
 
 def partes(ls, onde, versos):
@@ -270,8 +271,32 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
     return out
 
 
+def emendar(cols):
+    """Declara cortada a parte vizinha de uma linha achada depois: ela dava por seu o versículo até o fim (ou desde o começo), e o que não
+    se lia nela vinha do controle. Agora isso está na linha nova."""
+    ordem = lambda c: (lambda m: (int(m[1]), int(m[2]), int(c['y'])))(re.match(r'p(\d+)-(\d)', c['coluna']))
+    qs, mudou = sorted((c for c in cols if re.match(r'p\d+-\d\w$', c['coluna'])), key=ordem), []
+    for a, b in zip(qs, qs[1:]):
+        if b['nota'].startswith(SOLTA) and b['parcial_inicio'] == '1' and a['fim'] == b['inicio'] and a['parcial_fim'] != '1':
+            a['parcial_fim'] = '1'
+            mudou.append(a['coluna'])
+        if a['nota'].startswith(SOLTA) and a['parcial_fim'] == '1' and b['inicio'] == a['fim'] and b['parcial_inicio'] != '1':
+            b['parcial_inicio'] = '1'
+            mudou.append(b['coluna'])
+    return mudou
+
+
 def anotar(nomes):
-    """Põe colunas novas na linha da sua página em paginas.csv."""
+    """Põe colunas novas na linha da sua página em paginas.csv, e acerta em colunas.csv as vizinhas delas."""
+    arq = os.path.join(RAIZ, 'colunas.csv')
+    cols = A.ler_csv(arq)
+    mudou = emendar(cols)
+    if mudou:
+        with open(arq, 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, cols[0].keys(), lineterminator='\n')
+            w.writeheader()
+            w.writerows(cols)
+        print('vizinhas:', *mudou)
     pg = A.ler_csv(FEITAS)
     with open(FEITAS, 'w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, ['pagina', 'colunas', 'avisos'], lineterminator='\n')
@@ -370,6 +395,7 @@ def main(paginas):
                 novas.append(col)
                 print(col['coluna'], ini, fim, pi or 0, pf or 0, 'linhas', len(tr), flush=True)
         novas += vaos(n, foto, achadas, novas, leitor, texto, versos, indice, campos) if achadas else []
+        emendar(novas)
         with open(os.path.join(RAIZ, 'colunas.csv'), 'a', encoding='utf-8', newline='') as f:
             csv.DictWriter(f, campos, lineterminator='\n').writerows(novas)
         existe = os.path.exists(FEITAS)

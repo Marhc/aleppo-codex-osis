@@ -64,7 +64,7 @@ jobs:
             python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null || { echo "::warning::$c não se leu"; sed -i "/^$c,/d" colunas.csv; sed -i -E "s/ ?$c\b//" paginas.csv; rm -rf "leituras/$c"; continue; }
             python leitor/registrar.py --falsas "$c"             # não é texto bíblico: sai, com aviso em paginas.csv
             [ -d "leituras/$c" ] || continue
-            python aleppo.py ler "$c" B kraken-alepo > /dev/null
+            python aleppo.py ler "$c" B kraken-alepo > /dev/null || { echo "::warning::$c não se leu"; sed -i "/^$c,/d" colunas.csv; sed -i -E "s/ ?$c\b//" paginas.csv; rm -rf "leituras/$c"; continue; }
             python leitor/pesar.py "$c"
           done
           python aleppo.py verificar --entradas

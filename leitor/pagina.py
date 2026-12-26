@@ -107,6 +107,12 @@ def linhas(t, x0, x1, tudo=False, fracas=None):
             continue
         if h * .09 < y < h * .88 and all(abs(y - z) > passo * .62 for z in picos + leves):
             leves.append(int(y))
+    # onde a tinta nada diz (letras presas a uma mancha), vale o passo: lugares possíveis entre linhas afastadas
+    pts = sorted(picos + leves)
+    for y, z in zip(pts, pts[1:]):
+        k = round((z - y) / passo)
+        if 2 <= k <= 6:
+            leves += [v for v in (round(y + (z - y) * i / k) for i in range(1, k)) if h * .09 < v < h * .88]
     return float(g), faixas(at), faixas(sorted(leves))
 
 
