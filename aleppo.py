@@ -1188,7 +1188,7 @@ def por_ler(livro, cs, pg):
     """Falta algum versículo numa página que existe, mas de que o programa retirou ou não achou um trecho (aviso em paginas.csv)?
     Sem aviso, a falta é de folha perdida."""
     vs = _versos(livro['livro'], arranjo(cs[0])['controle'])
-    ruido = r'p\S+ retirada \([12] linha\(s\)\).*'                       # uma ou duas linhas: Massorá ou borda
+    ruido = r'p\S+ retirada \([12] linha\(s\)\).*|.*livro poético.*'     # uma ou duas linhas: Massorá ou borda; ou trecho de outro livro
     com = {int(x['pagina']) for x in ler_csv(P('paginas.csv')) if any(not re.fullmatch(ruido, y) for y in x['avisos'].split('; ') if y)}
     fx = [(vs.index(c['inicio']), vs.index(c['fim']), p) for c, p in zip(cs, pg)]
     for i in set(range(len(vs))) - {i for a, b, _ in fx for i in range(a, b + 1)}:
