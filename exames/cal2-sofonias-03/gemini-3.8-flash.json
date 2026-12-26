@@ -1,0 +1,8 @@
+{
+ "examinador": "gemini-3.8-flash",
+ "modelo": "gemini-3.8-flash",
+ "data": "2026-12-26",
+ "instrucao": "5706759d4c8afac83887c64a74a842b83239822181303412ca9dc3f74b8ae1e1",
+ "parametros": {},
+ "sha256": "06c9c3670f4f4dfa28f888bc7d562d210361dfaa81f205485a1d75ecdf115f38"
+}
