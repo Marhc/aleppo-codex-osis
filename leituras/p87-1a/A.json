@@ -1,10 +1,10 @@
 {
  "leitor": "kraken-codice-2",
  "versao": "leitor-codice-2-v1",
- "data": "2026-12-25",
+ "data": "2026-12-26",
  "instrucao": "leitor/modelo-codice-2.json sha256:4916138967609462238241fb9caa240f44d34a1773d28a52d923f4e3d564c444",
  "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:87",
- "sha256_leitura": "e49860be0857be79a73d345cc22ac9c2f387a32e09d1a44396dd025ab6bae3a9",
+ "sha256_leitura": "a1f20ee7a90ea46ca9a3cfeda15350ac41ee430748d9ffa98197532e5bee89e3",
  "escrita_continua": true,
  "treinado_com": "near-aleppo"
 }
