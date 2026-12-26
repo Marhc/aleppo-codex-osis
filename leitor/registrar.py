@@ -401,7 +401,7 @@ def completar(paginas):
         print(f'página {n}: {len(novas)} parte(s) nova(s)', flush=True)
 
 
-def procurar(foto, k, achadas, p, fim, larg, altura, leitor, texto):
+def procurar(foto, k, achadas, p, fim, larg, altura, leitor, texto, primeira=True):
     """[(lugar da linha, começo, fim no controle)] de uma coluna. A cada linha, experimenta alturas e inclinações perto de onde ela devia
     estar e fica com a que o leitor lê mais parecida com o que o controle traz dali em diante. O controle só diz onde está a linha."""
     import treinar as R
@@ -409,7 +409,7 @@ def procurar(foto, k, achadas, p, fim, larg, altura, leitor, texto):
     meio = lambda v: sorted(v)[len(v) // 2]
     x0, x1, alt, g = meio([q['x0'] for q in minhas]), meio([q['x1'] for q in minhas]), meio([q['base'] - q['topo'] for q in minhas]), meio([q['g'] for q in minhas])
     difs = [b['topo'] - a['topo'] for a, b in zip(minhas, minhas[1:]) if 95 < b['topo'] - a['topo'] < 150]
-    passo, out, y, primeira = meio(difs) if difs else 122, [], next(q['topo'] for q in minhas if q['topo'] > .07 * altura), True
+    passo, out, y = meio(difs) if difs else 122, [], next(q['topo'] for q in minhas if q['topo'] > .07 * altura)
 
     def tentar(lugares, a, b):
         qs = [dict(x0=x0, x1=x1, topo=t, base=t + alt, g=i, coluna=k, linha=str(n)) for n, (t, i) in enumerate(lugares, 1) if 0 < t < altura - alt]
@@ -462,20 +462,26 @@ def refazer(quais):
         altura, larg = cv2.imread(foto).shape[:2]
         achadas = P.segmentar(cv2.imread(foto), True, True, n)
         prim = min(velhas, key=lambda c: onde[c['inicio']])
-        ini = onde[prim['inicio']]
+        ini, sabe = onde[prim['inicio']], False
         if A.pronta(prim):                                  # a primeira linha já lida diz de que ponto do versículo se parte
             t = ''.join(s['c'] for s in A.leitura(prim['coluna'], 'A'))[:45]
             v, i, _ = parecida(t, texto[ini:ini + 320])
-            ini += i if v > .6 else 0
+            sabe = v > .75
+            ini += i if sabe else 0
         fim = max(onde[c['fim']] for c in velhas) + 900
         print(qual, 'velhas', [c['coluna'] for c in velhas], flush=True)
-        ls = procurar(foto, int(k), achadas, ini, fim, larg, altura, leitor, texto)
+        ls = procurar(foto, int(k), achadas, ini, fim, larg, altura, leitor, texto, not sabe)
         os.remove(foto)
         # só troca se ficou melhor: mais letras no lugar, e a coluna toda coberta
         antes = sum((1 - acerto(c)) * sum(1 for _ in A.leitura(c['coluna'], 'A')) for c in velhas if A.pronta(c))
         linhas = sum(int(c['linha_fim']) - int(c['linha_ini']) + 1 for c in velhas)
         agora = sum(x[3] for x in ls)
-        vale = len(ls) >= linhas and agora + 12 * linhas < antes + 12 * len(ls) - 4 and not any(b[1] - a[2] > 12 for a, b in zip(ls, ls[1:]))
+        ult = max(velhas, key=lambda c: onde[c['fim']])
+        t = ''.join(s['c'] for s in A.leitura(ult['coluna'], 'A'))[-16:] if A.pronta(ult) else ''
+        a = max(0, onde[ult['fim']] - 40)
+        v, _, j = parecida(t, texto[a:a + 340])
+        cobre = len(ls) >= linhas or ls and len(ls) == linhas - 1 and v > .6 and ls[-1][2] >= a + j - 4
+        vale = cobre and agora < antes + 12 * max(0, len(ls) - linhas) - 4 and not any(b[1] - a[2] > 12 for a, b in zip(ls, ls[1:]))
         print(f'{qual}: antes {linhas} linhas e {antes:.0f} letras fora do lugar; agora {len(ls)} e {agora:.0f}', '' if vale else '; fica como estava', flush=True)
         if not vale:
             continue

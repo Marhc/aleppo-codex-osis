@@ -13,7 +13,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 sys.path[:0] = [RAIZ, AQUI, os.path.join(RAIZ, 'leitores')]
 import aleppo as A
-import examinar, executar, ler, pagina
+import examinar, executar, ler, pagina, realcar
 import testar as T
 import treinar as R
 
@@ -27,7 +27,7 @@ def main(nome):
     pasta, F = A.P('trabalho'), set(A.FINAIS)
     os.makedirs(pasta, exist_ok=True)
     foto = executar.baixar_foto(col, pasta)
-    ls, im, dados = ler.escolher(pagina.segmentar(cv2.imread(foto), True, True, nome), col), Image.open(foto).convert('RGB'), A.preparar(col)
+    ls, im, dados = ler.escolher(pagina.segmentar(cv2.imread(foto), True, True, nome), col), Image.open(realcar.preparada(foto, nome)).convert('RGB'), A.preparar(col)
     S, div = dados[0], [d for d in A.divergencias(col, dados) if d['tipo'] != 'lacuna']
     texto = lambda t: R.pela_forma(''.join(A.grupo(dict(s, s=s['s'] - F)) for s in t))
     itens = {}

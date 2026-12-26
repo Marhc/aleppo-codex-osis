@@ -59,7 +59,8 @@ def main(nome, pasta, saida, qual='leitor/modelo.json'):
     foto = executar.baixar_foto(col, pasta)
     ls = escolher(pagina.segmentar(cv2.imread(foto), True, True, nome), col)
     lugares = []
-    lidas = R.leitor(modelo)(foto, ls, R.CIMA, R.BAIXO, lugares)
+    import realcar
+    lidas = R.leitor(modelo)(realcar.preparada(foto, nome), ls, R.CIMA, R.BAIXO, lugares)
     # letras e sinais só; a ordem dos sinais segue a da ferramenta
     texto = ''.join(f"{q['linha']} " + ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) + '\n' for q, t in zip(ls, lidas))
     A.gravar(saida, texto)

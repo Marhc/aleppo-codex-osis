@@ -40,7 +40,15 @@ jobs:
       - run: |
           python leitor/registrar.py --refazer "$COLUNA"
           j="trabalho/refeita-$COLUNA.json"
-          [ -e "$j" ] || exit 0
+          if [ ! -e "$j" ]; then                               # os lugares ficam; tinta apagada ainda pode pedir a foto realçada
+            c=$(grep -o "^p$COLUNA[a-z]*" colunas.csv); python leitor/realcar.py $c
+            c=$(tail -n +2 leitor/realce.csv | grep -x "p$COLUNA[a-z]*") || exit 0
+            python -c 'import csv, json, sys; print(json.dumps({"velhas": sys.argv[1:], "novas": [x for x in csv.DictReader(open("colunas.csv", encoding="utf-8")) if x["coluna"] in sys.argv[1:]], "lugares": [x for x in csv.DictReader(open("leitor/lugares.csv", encoding="utf-8")) if x["coluna"] in sys.argv[1:]]}))' $c > "$j"
+            for x in $c; do rm -rf "leituras/$x" "exames/$x"; done
+          else
+            python leitor/realcar.py $(python -c 'import json,sys; print(*[c["coluna"] for c in json.load(open(sys.argv[1]))["novas"]])' "$j")
+          fi
+          tail -n +2 leitor/realce.csv | grep -x "p$COLUNA[a-z]*" > /tmp/realce || true
           mkdir -p /tmp/e/leituras /tmp/e/pesos
           cp "$j" /tmp/e/achado.json
           for c in $(python -c 'import json,sys; print(*[c["coluna"] for c in json.load(open(sys.argv[1]))["novas"]])' "$j"); do
@@ -54,8 +62,9 @@ jobs:
           for vez in $(seq 1 20); do
             git fetch -q origin main && git reset -q --hard origin/main
             python leitor/registrar.py --aplicar /tmp/e/achado.json
+            { grep -vx "p$COLUNA[a-z]*" leitor/realce.csv; cat /tmp/realce; } > /tmp/r && cp /tmp/r leitor/realce.csv
             cp -r /tmp/e/leituras/. leituras/; cp -r /tmp/e/pesos/. pesos/
-            git add -A colunas.csv paginas.csv leitor/lugares.csv leituras pesos exames divergencias revisao saida && git commit -qm "Coluna $COLUNA, linha por linha"
+            git add -A colunas.csv paginas.csv leitor/lugares.csv leitor/realce.csv leituras pesos exames divergencias revisao saida && git commit -qm "Coluna $COLUNA, linha por linha"
             git push -q && break
             [ "$vez" = 20 ] && exit 1
             sleep $((RANDOM % 15 + 2))
