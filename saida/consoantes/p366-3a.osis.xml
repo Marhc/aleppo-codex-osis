@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p366-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.39">
+<verse osisID="Ezek.39.8"><milestone type="line" n="1"/>הוא היום אשר דברתי</verse>
+<verse osisID="Ezek.39.9"><seg type="x-duvidosa">ויצאו</seg> <milestone type="line" n="2"/>ישבי ערי ישראל ובערו <milestone type="line" n="3"/><seg type="x-duvidosa">והשיקו</seg> בנשק ומגן וצנה <milestone type="line" n="4"/>בקשת ובחצים ובמקל יד <milestone type="line" n="5"/>וברמח ובערו בהם אש <milestone type="line" n="6"/>שבע שנים</verse>
+<verse osisID="Ezek.39.10">ולא ישאו עצים <milestone type="line" n="7"/>מן השדה ולא יחטבו מן <milestone type="line" n="8"/>היערים כי בנשק <seg type="x-duvidosa">יבערו</seg> <milestone type="line" n="9"/>אש <seg type="x-duvidosa">ושללו</seg> את <seg type="x-duvidosa">שלליהם</seg> <milestone type="line" n="10"/>ובזזו את בזזיהם נאם <milestone type="line" n="11"/><seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.39.11"><milestone type="line" n="12"/>והיה ביום ההוא אתן <milestone type="line" n="13"/>לגוג מקום שם קבר <milestone type="line" n="14"/>בישראל גי העברים קדמת <milestone type="line" n="15"/>הים וחסמת היא את העברים <milestone type="line" n="16"/>וקברו <seg type="x-duvidosa">שם</seg> את גוג ואת כל <milestone type="line" n="17"/>המונה וקראו גיא המון <milestone type="line" n="18"/>גוג</verse>
+<verse osisID="Ezek.39.12">וקברום בית ישראל <milestone type="line" n="19"/>למען טהר את הארץ <milestone type="line" n="20"/>שבעה חדשים</verse>
+<verse osisID="Ezek.39.13"><seg type="x-duvidosa">וקברו</seg> כל <milestone type="line" n="21"/>עם הארץ והיה להם לשם <milestone type="line" n="22"/>יום הכבדי נאם <seg type="x-duvidosa">אדני</seg> יהוה</verse>
+<verse osisID="Ezek.39.14"><milestone type="line" n="23"/>ואנשי תמיד יבדילו עברים <milestone type="line" n="24"/>בארץ מקברים את העברים <milestone type="line" n="25"/>את הנותרים על פני הארץ <milestone type="line" n="26"/>לטהרה מקצה שבעה <milestone type="line" n="27"/>חדשים יחקרו</verse>
+<verse osisID="Ezek.39.15">ועברו העברים <milestone type="line" n="28"/>בארץ וראה עצם אדם ובנה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
