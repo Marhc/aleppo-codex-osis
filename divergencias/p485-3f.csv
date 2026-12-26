@@ -1,0 +1,21 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+30df571b99,variante?,vogais,22,[הָ]ב֣וּןרִ֑,הָ,הָ,ה,,certeza
+2ece6038c3,variante?,consoantes,22,הָ[ב֣]וּןרִ֑,ב֣,ב֣,,,certeza
+720c7aa0c6,variante?,vogais acentos,22,הָב֣[וּ]ןרִ֑,וּ,וּ,וָ֥,,certeza
+cfcca3d56b,variante?,consoantes,22,הָב֣וּ[ןרִ֑],ןרִ֑,ןרִ֑,ה,,certeza
+19fc08eadc,variante?,vogais acentos,22,[י]קתְּ,י,י,יִ֝,,certeza
+8fe2496c2f,variante?,consoantes,22,י[קתְּ],קתְּ,קתְּ,שְׁמַ֗ע,,certeza
+a27f0ca5d5,variante?,vogais,22,[בַ]קְשׁ֖וּבָבָ֣סֶ֥לָהחָסִ֣ידל֑וֹוּ,בַ,בַ,בְּ,,certeza
+2540d1e114,variante?,vogais,22,בַ[קְ]שׁ֖וּבָבָ֣סֶ֥לָהחָסִ֣ידל֑וֹוּ,קְ,קְ,קָ,,certeza
+5ded83c114,leitura,consoantes,22,בַקְ[שׁ֖וּבָבָ֣סֶ֥]לָהחָסִ֣ידל֑וֹוּ,שׁ֖וּבָבָ֣סֶ֥,שׁ֖וּבָבָ֣סְ,רְאִ֥יאֵ,,certeza
+65f1e6fe20,variante?,acentos,22,בַקְשׁ֖וּבָבָ֣סֶ֥[לָ]החָסִ֣ידל֑וֹוּ,לָ,לָ,לָֽ,,certeza
+da8e722eae,variante?,consoantes,22,בַקְשׁ֖וּבָבָ֣סֶ֥לָ[החָסִ֣]ידל֑וֹוּ,החָסִ֣,החָסִ֣,,,certeza
+2e1391f005,variante?,consoantes,23,בַקְשׁ֖וּבָבָ֣סֶ֥לָהחָסִ֣י[דל֑וֹ]וּ,דל֑וֹ,דל֑וֹ,,,certeza
+8f3264c23f,leitura,vogais,24,בַקְשׁ֖וּבָבָ֣סֶ֥לָהחָסִ֣ידל֑וֹ[וּ],וּ,ו,ו,,certeza
+864cbb8af3,variante?,acentos,24,[וְ]אַל־,וְ,וְ,וְֽ,,certeza
+c50898ee92,variante?,acentos,24,[תֶּ]חֱטָ֥אוּ,תֶּ,תֶּ,תֶּ֫,,certeza
+ddae39fe25,conferir,,24,תֶּ[חֱ]טָ֥אוּ,חֱ,חֱ,חֱ,,certeza
+63ecbc2eed,leitura,vogais,24,תֶּחֱטָ֥א[וּ],וּ,ו,וּ,,certeza
+86da39ffb2,variante?,consoantes,25,[]מִ־שְׁכַּבְכֶ֗ם,,,אִמְר֣וּבִ֭לְבַבְכֶםעַֽל־,,certeza
+bf71fa3438,variante?,acentos,25,[מִ־]שְׁכַּבְכֶ֗ם,מִ־,מִ־,מִ,,certeza
+7b40d38c2c,leitura,vogais acentos,25,[סֵ֥]לָה,סֵ֥,סְ,סֶֽ,,certeza

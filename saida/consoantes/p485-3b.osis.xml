@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p485-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.2">
+<verse osisID="Ps.2.12"><milestone type="line" n="7"/><seg type="x-duvidosa">וגילוברעדה<milestone type="line" n="8"/>ותאבדודרך<milestone type="line" n="9"/>אשריכלחוסי</seg> בו</verse>
+</chapter>
+<chapter osisID="Ps.3">
+<verse osisID="Ps.3.1"><milestone type="line" n="10"/><seg type="x-duvidosa">מזמור</seg> <seg type="x-duvidosa">לדוד</seg> <seg type="x-duvidosa">בברחו</seg> מפני <seg type="x-duvidosa">אבשלום</seg> בנו</verse>
+<verse osisID="Ps.3.2"><milestone type="line" n="11"/><seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">מה</seg> <seg type="x-duvidosa">רבו</seg> <seg type="x-duvidosa">צרי</seg> רבים קמים <seg type="x-duvidosa">עלי</seg></verse>
+<verse osisID="Ps.3.3"><seg type="x-duvidosa">רבים</seg> <seg type="x-duvidosa">אמרים</seg> <seg type="x-duvidosa">לנפשי</seg> <seg type="x-duvidosa">אין</seg> <seg type="x-duvidosa">י<milestone type="line" n="12"/>שועתה</seg> לו <seg type="x-duvidosa">באלהים</seg> סלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

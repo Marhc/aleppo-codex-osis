@@ -1,0 +1,23 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8d645485f2,variante?,vogais acentos,13,[כְּ]בוֹדִ֗י,כְּ,כְּ,כַ֗,,certeza
+87bcac5b24,variante?,vogais,13,כְּ[ב]וֹדִ֗י,ב,ב,בְ,,certeza
+628461e0e2,variante?,consoantes,13,כְּב[וֹדִ֗]י,וֹדִ֗,וֹדִ֗,תִּ,,certeza
+535953fecd,variante?,vogais acentos,13,[וּ]מֵרִ֥יםרֹאשִׁ֥יֹתֹ֜נַנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,וּ,וּ,וָֽ,,certeza
+d660da8174,variante?,consoantes,13,וּ[מֵרִ֥]יםרֹאשִׁ֥יֹתֹ֜נַנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,מֵרִ֥,מֵרִ֥,אִ֫,,certeza
+9b18e23324,variante?,consoantes,13,וּמֵרִ֥י[םרֹא]שִׁ֥יֹתֹ֜נַנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,םרֹא,םרֹא,,,certeza
+a29047c7c9,variante?,vogais,13,וּמֵרִ֥יםרֹא[שִׁ֥]יֹתֹ֜נַנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,שִׁ֥,שִׁ֥,שָׁ֥,,certeza
+d49a1df3d9,leitura,consoantes,13,וּמֵרִ֥יםרֹאשִׁ֥[יֹתֹ֜]נַנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,יֹתֹ֜,י,,,certeza
+637180506a,variante?,vogais,14,וּמֵרִ֥יםרֹאשִׁ֥יֹתֹ֜[נַ]נֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶ֥לָ,נַ,נַ,נָ,,certeza
+faefc5502e,variante?,consoantes,14,וּמֵרִ֥יםרֹאשִׁ֥יֹתֹ֜נַ[נֵ֨נִימֵ]הַ֖רקָדְשׁ֣וֹסֶ֥לָ,נֵ֨נִימֵ,נֵ֨נִימֵ,,,certeza
+8dc2de4eb3,variante?,vogais acentos,14,וּמֵרִ֥יםרֹאשִׁ֥יֹתֹ֜נַנֵ֨נִימֵ[הַ֖]רקָדְשׁ֣וֹסֶ֥לָ,הַ֖,הַ֖,ה,,certeza
+b1a01493ba,variante?,consoantes,14,וּמֵרִ֥יםרֹאשִׁ֥יֹתֹ֜נַנֵ֨נִימֵהַ֖[רקָדְשׁ֣וֹסֶ֥לָ],רקָדְשׁ֣וֹסֶ֥לָ,רקָדְשׁ֣וֹסֶ֥לָ,,,certeza
+7cd6d40198,variante?,vogais,14,[ה]קִיצ֑וֹתִי,ה,ה,הֱ,,certeza
+cfd96b7036,leitura,consoantes,15,יִסְמְכֵ֥[נִ]י,נִ,,נִ,,certeza
+c78adf17e3,variante?,consoantes,16,[]אֲ־שֶׁ֥ר,,,לֹֽא־אִ֭ירָאמֵרִבְב֥וֹתעָ֑ם,,certeza
+5a8f611f78,variante?,acentos,16,[אֲ־]שֶׁ֥ר,אֲ־,אֲ־,אֲ,,certeza
+23f150e078,variante?,acentos,16,[סָ]בִ֗יב,סָ,סָ,סָ֝,,certeza
+10e06a727a,leitura,vogais acentos,16,עָלָ֥[י]לֹ׀הַ֗י,י,יֶ֛,י,,certeza
+3c2451232d,variante?,consoantes,17,עָלָ֥י[]לֹ׀הַ֗י,,,ק֘וּמָ֤היְהוָ֨ה׀הוֹשִׁ֘יעֵ֤נִיאֱ,,certeza
+927632fb73,variante?,acentos,17,עָלָ֥י[לֹ׀]הַ֗י,לֹ׀,לֹ׀,לֹ,,certeza
+e0cf9337b9,variante?,consoantes,18,[]שִׁ־נֵּ֖י,,,אֶת־כָּל־אֹיְבַ֣ילֶ֑חִי,,certeza
+8aff4881fa,variante?,acentos,18,[שִׁ־]נֵּ֖י,שִׁ־,שִׁ־,שִׁ,,certeza

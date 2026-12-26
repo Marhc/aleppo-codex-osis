@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: Ps / Aleppo Codex: Ps (consoantes)</title>
+<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.1">
+<verse osisID="Ps.1.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>  <milestone type="column" n="485.2"/><milestone type="line" n="13"/><seg type="x-duvidosa">לאהלךבעצתרשעים<milestone type="line" n="14"/>עמדובמושבלצים</seg> לא ישב</verse>
+<verse osisID="Ps.1.2"><milestone type="line" n="15"/><seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">אם</seg> <seg type="x-duvidosa">בתורת</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">חפצו</seg> ובתורתו יהגה יומם ולילה</verse>
+<verse osisID="Ps.1.3"><milestone type="line" n="16"/><seg type="x-duvidosa">והיה</seg> <seg type="x-duvidosa">כעץ</seg> <seg type="x-duvidosa">שתול</seg> <seg type="x-duvidosa">על</seg> פלגי מים אשר פריו <milestone type="line" n="17"/><seg type="x-duvidosa">יתן</seg> <seg type="x-duvidosa">בעתו</seg> <seg type="x-duvidosa">ועלהו</seg> <seg type="x-duvidosa">לא</seg> יבול וכל אשר יעשה יצליח</verse>
+<verse osisID="Ps.1.4"><milestone type="line" n="18"/><seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">כן</seg> <seg type="x-duvidosa">הרשעים</seg> כי אם כמץ אשר תדפנו רוח</verse>
+<verse osisID="Ps.1.5"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="19"/>עים במשפט וחטאים בעדת <seg type="x-duvidosa">צדיקים</seg></verse>
+<verse osisID="Ps.1.6"><milestone type="line" n="20"/><seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">יודע</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">דרך</seg> <seg type="x-duvidosa">צדיקים</seg> ודרך רשעים תאבד</verse>
+</chapter>
+<chapter osisID="Ps.2">
+<verse osisID="Ps.2.1"><milestone type="line" n="21"/><seg type="x-duvidosa">למה</seg> <seg type="x-duvidosa">רגשו</seg> <seg type="x-duvidosa">גוים</seg> <seg type="x-duvidosa">ולאמים</seg> יהגו ריק</verse>
+<verse osisID="Ps.2.3"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="22"/><seg type="x-duvidosa">ורוזניםנוסדויחד<milestone type="line" n="23"/>ננתקהאתמוסרותימו<milestone type="line" n="24"/>ונשליכה</seg> <seg type="x-duvidosa">ממנו</seg> <seg type="x-duvidosa">עבתימו</seg></verse>
+<verse osisID="Ps.2.4">יושב בשמים ישחק <milestone type="line" n="25"/><seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">ילעג</seg> <seg type="x-duvidosa">למו</seg></verse>
+<verse osisID="Ps.2.5"><seg type="x-duvidosa">אז</seg> י</verse>
+<verse osisID="Ps.2.7"><milestone type="line" n="1"/><seg type="x-duvidosa">והלמו<milestone type="line" n="2"/>לעלציוןהרקדשי</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">אמר</seg> אלי בני <seg type="x-duvidosa">אתה<milestone type="line" n="4"/>אני</seg> <seg type="x-duvidosa">היום</seg> <seg type="x-duvidosa">ילדתיך</seg></verse>
+<verse osisID="Ps.2.8">שאל ממני ואתנה גוים <seg type="x-duvidosa">נחלתך</seg> <seg type="x-duvidosa">ואחזתך</seg> <seg type="x-duvidosa">אפסי</seg> <seg type="x-duvidosa">ארץ</seg></verse>
+<verse osisID="Ps.2.9"><milestone type="line" n="5"/><seg type="x-duvidosa">תרעם</seg> בשבט ברזל <milestone type="line" n="6"/><seg type="x-duvidosa">ככלי</seg> <seg type="x-duvidosa">יו</seg></verse>
+<verse osisID="Ps.2.11"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="7"/>עבדו את יהוה ביראה <milestone type="line" n="8"/><seg type="x-duvidosa">וגילו</seg> <seg type="x-duvidosa">ברעדה</seg></verse>
+<verse osisID="Ps.2.12">נשקו בר פן יאנף <milestone type="line" n="9"/><seg type="x-duvidosa">ותאבדו</seg> <seg type="x-duvidosa">דרך</seg> כי יבער כמעט אפו <milestone type="line" n="10"/><seg type="x-duvidosa">אשרי</seg> <seg type="x-duvidosa">כל</seg> <seg type="x-duvidosa">חוסי</seg> <seg type="x-duvidosa">בו</seg></verse>
+</chapter>
+<chapter osisID="Ps.3">
+<verse osisID="Ps.3.1">מזמור לדוד <seg type="x-duvidosa">בברחו</seg> <seg type="x-duvidosa">מפני</seg> <seg type="x-duvidosa">אבשלום</seg> <seg type="x-duvidosa">בנו</seg></verse>
+<verse osisID="Ps.3.2"><milestone type="line" n="11"/><seg type="x-duvidosa">יהוה</seg> מה רבו <seg type="x-duvidosa">צרי</seg> <seg type="x-duvidosa">רבים</seg> <seg type="x-duvidosa">קמים</seg> <seg type="x-duvidosa">עלי</seg></verse>
+<verse osisID="Ps.3.3"><milestone type="line" n="12"/>רבים <seg type="x-duvidosa">אמרים</seg> לנפשי אין <milestone type="line" n="13"/><seg type="x-duvidosa">ישועתה</seg> <seg type="x-duvidosa">לו</seg> <seg type="x-duvidosa">באלהי</seg></verse>
+<verse osisID="Ps.3.5"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="14"/>קולי אל יהוה אקרא <seg type="x-duvidosa">וי<milestone type="line" n="15"/>ענני</seg> <seg type="x-duvidosa">מהר</seg> <seg type="x-duvidosa">קדשו</seg> <seg type="x-duvidosa">סלה</seg></verse>
+<verse osisID="Ps.3.6">אני שכבתי ואישנה <seg type="x-duvidosa">הקיצותי</seg> <seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">יסמכני</seg></verse>
+<verse osisID="Ps.3.7"><milestone type="line" n="16"/>לא אירא מרבבות עם <milestone type="line" n="17"/><seg type="x-duvidosa">אשר</seg> <seg type="x-duvidosa">סביב</seg> <seg type="x-duvidosa">שתו</seg> <seg type="x-duvidosa">עלי</seg></verse>
+<verse osisID="Ps.3.8"><seg type="x-duvidosa">קומה</seg> יהוה <seg type="x-duvidosa">הושיעניא<milestone type="line" n="18"/>אתכלאיבילחי<milestone type="line" n="19"/>ליהוההישועהע</seg></verse>
+</chapter>
+<chapter osisID="Ps.4">
+<verse osisID="Ps.4.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="20"/>למנצח בנגינות מזמור <seg type="x-duvidosa">ל<milestone type="line" n="21"/>דוד</seg></verse>
+<verse osisID="Ps.4.2">בקראי ענני <seg type="x-duvidosa">אלהי</seg> <seg type="x-duvidosa">צדקי</seg> <seg type="x-duvidosa">בצר</seg> <seg type="x-duvidosa">הרחבת</seg> <seg type="x-duvidosa">לי</seg> <milestone type="line" n="22"/>חנני ושמע תפלתי</verse>
+<verse osisID="Ps.4.3"><milestone type="line" n="23"/><seg type="x-duvidosa">בני</seg> <seg type="x-duvidosa">איש</seg> עד מה כבודי לכלמה <seg type="x-duvidosa">תא<milestone type="line" n="24"/>הבון</seg> <seg type="x-duvidosa">ריק</seg> <seg type="x-duvidosa">תבקשו</seg> <seg type="x-duvidosa">כזב</seg> <seg type="x-duvidosa">סלה</seg></verse>
+<verse osisID="Ps.4.4">ודעו כי הפלה <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">חסיד</seg> <seg type="x-duvidosa">לו</seg> יהוה <seg type="x-duvidosa">ישמע</seg> בקראי <seg type="x-duvidosa">אלי<milestone type="line" n="26"/>ו</seg></verse>
+<verse osisID="Ps.4.5"><seg type="x-duvidosa">רגזו</seg> <seg type="x-duvidosa">ואל</seg></verse>
+</chapter>
+<chapter osisID="Ps.2">
+<verse osisID="Ps.2.6"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="column" n="485.3"/><milestone type="line" n="1"/><seg type="x-duvidosa">ואני</seg> נסכתי <seg type="x-duvidosa">מלכי</seg> <seg type="x-duvidosa">על</seg> <seg type="x-duvidosa">ציון</seg> <seg type="x-duvidosa">הר</seg> <seg type="x-duvidosa">קדשי</seg></verse>
+<verse osisID="Ps.2.7"><milestone type="line" n="2"/>אספרה אל חק <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="3"/><seg type="x-duvidosa">אמר</seg> <seg type="x-duvidosa">אלי</seg> <seg type="x-duvidosa">בני</seg> <seg type="x-duvidosa">אתה</seg> <seg type="x-duvidosa">אני</seg> היום ילדתיך</verse>
+<verse osisID="Ps.2.8"><milestone type="line" n="4"/><seg type="x-duvidosa">שאל</seg> <seg type="x-duvidosa">ממני</seg> <seg type="x-duvidosa">ואתנה</seg> <seg type="x-duvidosa">גוים</seg> <seg type="x-duvidosa">נחלתך</seg> ואחזתך אפסי ארץ</verse>
+<verse osisID="Ps.2.9"><milestone type="line" n="5"/><seg type="x-duvidosa">תרעם</seg> <seg type="x-duvidosa">בשבט</seg> <seg type="x-duvidosa">ברזל</seg> ככלי יוצר תנפצם</verse>
+<verse osisID="Ps.2.10"><milestone type="line" n="6"/><seg type="x-duvidosa">ועתה</seg> <seg type="x-duvidosa">מלכים</seg> <seg type="x-duvidosa">השכילו</seg> <seg type="x-duvidosa">הוסרו</seg> שפטי ארץ</verse>
+<verse osisID="Ps.2.12"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="7"/><seg type="x-duvidosa">וגילוברעדה<milestone type="line" n="8"/>ותאבדודרך<milestone type="line" n="9"/>אשריכלחוסי</seg> בו</verse>
+</chapter>
+<chapter osisID="Ps.3">
+<verse osisID="Ps.3.1"><milestone type="line" n="10"/><seg type="x-duvidosa">מזמור</seg> <seg type="x-duvidosa">לדוד</seg> <seg type="x-duvidosa">בברחו</seg> מפני <seg type="x-duvidosa">אבשלום</seg> בנו</verse>
+<verse osisID="Ps.3.2"><milestone type="line" n="11"/><seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">מה</seg> <seg type="x-duvidosa">רבו</seg> <seg type="x-duvidosa">צרי</seg> רבים קמים <seg type="x-duvidosa">עלי</seg></verse>
+<verse osisID="Ps.3.3"><seg type="x-duvidosa">רבים</seg> <seg type="x-duvidosa">אמרים</seg> <seg type="x-duvidosa">לנפשי</seg> <seg type="x-duvidosa">אין</seg> <seg type="x-duvidosa">י<milestone type="line" n="12"/>שועתה</seg> לו <seg type="x-duvidosa">באלהים</seg> סלה</verse>
+<verse osisID="Ps.3.6"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="13"/><seg type="x-duvidosa">כבתי</seg> <seg type="x-duvidosa">ואיש<milestone type="line" n="14"/>נה</seg> <seg type="x-duvidosa">ה<milestone type="line" n="15"/>קיצותי</seg> כי יהוה יסמכני</verse>
+<verse osisID="Ps.3.7"><milestone type="line" n="16"/><seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">אירא</seg> <seg type="x-duvidosa">מרבבות</seg> <seg type="x-duvidosa">עם</seg> אשר סביב שתו עלי</verse>
+<verse osisID="Ps.3.8"><milestone type="line" n="17"/><seg type="x-duvidosa">קומה</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">הושיעני</seg> <seg type="x-duvidosa">אלהי</seg> כי הכית <milestone type="line" n="18"/><seg type="x-duvidosa">את</seg> <seg type="x-duvidosa">כל</seg> <seg type="x-duvidosa">איבי</seg> <seg type="x-duvidosa">לחי</seg> שני רשעים שברת</verse>
+<verse osisID="Ps.3.9"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="19"/>ל עמך ברכתך סלה</verse>
+</chapter>
+<chapter osisID="Ps.4">
+<verse osisID="Ps.4.2"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="20"/>בצר הרחבת לי <milestone type="line" n="21"/><seg type="x-duvidosa">חנני</seg></verse>
+<verse osisID="Ps.4.4"><milestone type="line" n="22"/><seg type="x-duvidosa">הוה</seg> <seg type="x-duvidosa">ישמע</seg> <seg type="x-duvidosa">בקראיאלה<milestone type="line" n="23"/>חסי<milestone type="line" n="24"/>ו</seg></verse>
+<verse osisID="Ps.4.5">רגזו <seg type="x-duvidosa">ואל</seg> תחטאו <milestone type="line" n="25"/><seg type="x-duvidosa">אמרו</seg> <seg type="x-duvidosa">בלבבכם</seg> <seg type="x-duvidosa">על</seg> משכבכם ודמו סלה <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+c3ddb0e89f,variante?,acentos,14,וַ[יַּ],יַּ,יַּ,יַּֽ,,certeza
+7dc21eeb6c,variante?,consoantes,15,[]אֲנִ֥י,,,עֲנֵ֨נִימֵהַ֖רקָדְשׁ֣וֹסֶֽלָה,,certeza
+8eee34e018,conferir,,15,[אֲ]נִ֥י,אֲ,אֲ,אֲ,,certeza
+f0d3fbfba4,variante?,acentos,15,[וָ]אִישָׁ֥נָה,וָ,וָ,וָֽ,,certeza
+32340e6fe9,variante?,acentos,15,וָ[אִ]ישָׁ֥נָה,אִ,אִ,אִ֫,,certeza
+f41006e21c,variante?,consoantes,15,[חֱ],חֱ,חֱ,הֱקִיצ֑וֹתִיכִּ֖ייְהוָ֣היִסְמְכֵֽנִי,,certeza
+d4c6cd9dca,leitura,acentos,16,[אִ֖]ירָא,אִ֖,אִ,אִ֭,,certeza
+74eea07334,leitura,consoantes,17,[]ק֠וּמָ֤ה,,לֵּ֕,אֲשֶׁ֥רסָ֝בִ֗יבשָׁ֣תוּעָלָֽי,,certeza
+b10e3cad41,leitura,acentos,17,[ק֠]וּמָ֤ה,ק֠,ק֞,ק֘,,certeza
+f2802f0331,leitura,acentos,17,יְה[וָ֡]ה׀,וָ֡,וָ֜,וָ֨,,certeza
+60907e9cc8,variante?,acentos,17,הוֹ[שִׁ]יעֵ֤נִיאֱאֶתכָּלאֹיְבַ֣ילֶ֑חִילַ֥יהוָ֥ההַיְשׁוּעָ֑העַ,שִׁ,שִׁ,שִׁ֘,,certeza
+6cbb9deed5,leitura,consoantes,17,הוֹשִׁיעֵ֤נִי[אֱאֶתכָּלאֹיְבַ֣ילֶ֑חִילַ֥יהוָ֥ההַיְשׁוּעָ֑העַ],אֱאֶתכָּלאֹיְבַ֣ילֶ֑חִילַ֥יהוָ֥ההַיְשׁוּעָ֑העַ,אֱאֶתכָּלאֹיְבַ֣ילֶ֑חִילַ֥יהוָ֥ההַיְשׁוּעָ֑העַ֤,,,certeza

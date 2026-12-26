@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p485-2d (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.4">
+<verse osisID="Ps.4.1"><milestone type="line" n="20"/>לַמְנַצֵּחַ בִּנְגִינוֹת מִזְמוֹר <seg type="x-duvidosa">לְ<milestone type="line" n="21"/>דָוִד</seg></verse>
+<verse osisID="Ps.4.2">בְּקָרְאִי עֲנֵנִי <seg type="x-duvidosa">אֱלֹהֵי</seg> <seg type="x-duvidosa">צִדְקִי</seg> <seg type="x-duvidosa">בַּצָּר</seg> <seg type="x-duvidosa">הִרְחַבְתָּ</seg> <seg type="x-duvidosa">לִּי</seg> <milestone type="line" n="22"/>חָנֵּנִי וּשְׁמַע תְּפִלָּתִי</verse>
+<verse osisID="Ps.4.3"><milestone type="line" n="23"/><seg type="x-duvidosa">בְּנֵי</seg> <seg type="x-duvidosa">אִישׁ</seg> עַד מֶה כְבוֹדִי לִכְלִמָּה <seg type="x-duvidosa">תֶּאֱ<milestone type="line" n="24"/>הָבוּן</seg> <seg type="x-duvidosa">רִיק</seg> <seg type="x-duvidosa">תְּבַקְשׁוּ</seg> <seg type="x-duvidosa">כָזָב</seg> <seg type="x-duvidosa">סֶלָה</seg></verse>
+<verse osisID="Ps.4.4">וּדְעוּ כִּי הִפְלָה <seg type="x-duvidosa">יְהוָה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">חָסִיד</seg> <seg type="x-duvidosa">לוֹ</seg> יְהוָה <seg type="x-duvidosa">יִשְׁמַע</seg> בְּקָרְאִי <seg type="x-duvidosa">אֵלָי<milestone type="line" n="26"/>ו</seg></verse>
+<verse osisID="Ps.4.5"><seg type="x-duvidosa">רִגְזוּ</seg> <seg type="x-duvidosa">וְאִלְ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

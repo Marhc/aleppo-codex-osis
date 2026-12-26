@@ -1,0 +1,24 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9864811df1,leitura,consoantes,1,[אִרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּנִדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤]אותה־וּ,אִרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּנִדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤,אִרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּנִדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֖סלְמַלֹּ֤,,,certeza
+25651fd5b6,variante?,consoantes,3,אִרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּנִדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות[]ה־וּ,,,דְּבַר־יְהוָה֙בְּפִ֣ייִרְמְיָ֔,,certeza
+cd526f6836,variante?,acentos,3,אִרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּנִדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות[ה־]וּ,ה־,ה־,ה,,certeza
+9cfbe14d77,leitura,consoantes,4,[הִ־]שַּׁמָּה֨,הִ־,וְ,שַׁבְּתוֹתֶ֑יהָכָּל־יְמֵ֤יהָ,,certeza
+3929d7e108,variante?,consoantes,5,[]וּבִשְׁנַ֣ת,,,שָׁנָֽה,,certeza
+04742c9e78,variante?,consoantes,6,מֶ֣לֶךְ[]וָ֖־ה,,,פָּרַ֔סלִכְל֥וֹתדְּבַר־יְה,,certeza
+7eca0bc920,variante?,acentos,6,מֶ֣לֶךְ[וָ֖־]ה,וָ֖־,וָ֖־,וָ֖,,certeza
+123179b74f,leitura,consoantes,7,[דְ־],דְ־,,אֶת־ר֨וּחַ֙כּ֣וֹרֶשׁמֶֽלֶךְ־,,certeza
+a661033919,conferir,,7,וַיַּ֥[עֲ]בֶר־,עֲ,עֲ,עֲ,,certeza
+3cd4e28bb1,variante?,consoantes,8,בְּכָל־[]בְ־,,,מַלְכוּת֔וֹוְגַם־בְּמִכְתָּ֖,,certeza
+02c17fae40,leitura,vogais acentos,8,בְּכָל־[בְ־],בְ־,ב־,ב,,certeza
+f477856903,leitura,vogais acentos,8,[כֶּ֥]ה־,כֶּ֥,כֹּ֥,כֹּ,,certeza
+86ae547293,variante?,consoantes,9,אָמַ֞ר[]ל־׀,,,כּ֣וֹרֶשׁ׀מֶ֣לֶךְפָּרַ֗סכָּ,,certeza
+ddb06e5020,variante?,acentos,9,אָמַ֞ר[ל־׀],ל־׀,ל־׀,ל־,,certeza
+5bb8eacda0,variante?,consoantes,9,לִ֗[]ים,,,ייְהוָה֙אֱלֹהֵ֣יהַשָּׁמַ֔,,certeza
+b8ae0c3f86,variante?,vogais,9,לִ֗[י]ם,י,י,יִ,,certeza
+b2623b86ab,leitura,acentos,10,לִבְ[נ֥]וֹת־,נ֥,נ֖,נֽ,,certeza
+6af76fee54,leitura,vogais acentos,11,[בִּ]יהוּדָ֑ה,בִּ,בִּ֥,בַ֔,,certeza
+f3a34775b3,variante?,vogais,11,בִּ[י]הוּדָ֑ה,י,י,יִ,,certeza
+99936b1e37,variante?,consoantes,11,בִּי[]הוּדָ֑ה,,,תבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּֽי,,certeza
+271dc03458,variante?,acentos,11,[מִ]י־,מִ,מִ,מִֽ,,certeza
+afd00535dc,variante?,consoantes,12,עַמּ֗וֹ[]עַלוּה֒לוֹ,,,יְהוָ֧האֱלֹהָ֛יועִמּ֖וֹוְיָֽ,,certeza
+0b836c77f1,leitura,consoantes,12,עַמּ֗וֹעַל[וּה֒לוֹ],וּה֒לוֹ,סכוֹםהַפְּט֗וֹהאֹל֥וֹושְׁצ,,,certeza

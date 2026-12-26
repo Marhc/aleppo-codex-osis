@@ -1,0 +1,19 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+80f9713533,leitura,vogais acentos,1,[וּ֥]בַחֲרוֹנ֥וֹיְבַהֲלֵ֥מוֹלעַלצִיּ֗וֹןהַרקָדְשִׁ֥י,וּ֥,וּ,וָ֗,,certeza
+7ce5fa8dba,leitura,consoantes,1,וּ֥[בַחֲרוֹנ֥וֹיְבַ]הֲלֵ֥מוֹלעַלצִיּ֗וֹןהַרקָדְשִׁ֥י,בַחֲרוֹנ֥וֹיְבַ,בַ֥חַרוֹנ֥וֹיְבַ,,,certeza
+aa5c612835,variante?,vogais,1,וּ֥בַחֲרוֹנ֥וֹיְבַ[הֲ]לֵ֥מוֹלעַלצִיּ֗וֹןהַרקָדְשִׁ֥י,הֲ,הֲ,ה,,certeza
+069d1387e7,leitura,consoantes,1,וּ֥בַחֲרוֹנ֥וֹיְבַהֲ[לֵ֥מוֹלעַלצִיּ֗וֹןהַרקָדְשִׁ֥י],לֵ֥מוֹלעַלצִיּ֗וֹןהַרקָדְשִׁ֥י,לֵ֥מ֥וֹעַלנְיּ֔וֹןהַרקָדְשִׁ֥י,,,certeza
+aae7f1190f,leitura,acentos,3,אָ[מַ֜]ר,מַ֜,מַ֞,מַ֘,,certeza
+a1e7dd8290,leitura,consoantes,4,אַ֑תָּה[לַתּ],לַתּ,,אֲ֝נִ֗יהַיּ֥וֹםיְלִדְתִּֽיךָ,,certeza
+8af841034c,leitura,vogais acentos,4,[ג֖]וֹיִם,ג֖,גֹ,ג֭,,certeza
+c4dd1943c2,leitura,vogais,4,ג֖[וֹ]יִם,וֹ,וִ,וֹ,,certeza
+35e3e68172,leitura,vogais,4,ג֖וֹ[יִ]ם,יִ,י,יִ,,certeza
+6f522f39a2,leitura,acentos,4,[נַ]ז,נַ,נַ֣֨,נַ,,certeza
+6d34e782b0,leitura,consoantes,4,נַ[ז],ז,י֞י,חֲלָתֶ֑ךָוַ֝אֲחֻזָּתְךָ֗אַפְסֵי־אָֽרֶץ,,certeza
+6336c711c0,variante?,acentos,5,[תְּ־]רֹעֵם,תְּ־,תְּ־,תְּ֭,,certeza
+7d100039c5,leitura,consoantes,6,[זְעַתָּהמְ]לָכִ֣יםהַשְׂכִּ֑,זְעַתָּהמְ,ליְעַתָּהמְ,כִּכְ,,certeza
+ba11e3ee96,variante?,vogais acentos,6,זְעַתָּהמְ[לָ]כִ֣יםהַשְׂכִּ֑,לָ,לָ,לִ֖,,certeza
+dd16b2f241,variante?,consoantes,6,זְעַתָּהמְלָ[כִ֣]יםהַשְׂכִּ֑,כִ֣,כִ֣,,,certeza
+18dcc8e3e1,leitura,consoantes,6,זְעַתָּהמְלָכִ֣י[םהַשְׂכִּ֑],םהַשְׂכִּ֑,םהַשְּׂכִּ֑,,,certeza
+4939f58d36,variante?,consoantes,6,י[ל]וּ,ל,ל,,,certeza
+a1a6480b73,variante?,vogais,6,יל[וּ],וּ,וּ,וֹ,,certeza
