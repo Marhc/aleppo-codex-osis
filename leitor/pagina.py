@@ -99,9 +99,12 @@ def linhas(t, x0, x1, tudo=False, fracas=None):
         return float(g), faixas(at)
     ys, xs = np.nonzero(fracas[:, x0:x1])
     faixa, leves = suave(np.bincount(np.clip((ys - g * xs).round().astype(int), 0, h - 1), minlength=h) / w, alt), []
+    perto = int(passo * .3)
     for y in np.argsort(-faixa):
         if faixa[y] < lim * .3:
             break
+        if faixa[y] < faixa[max(0, y - perto):y + perto + 1].max():      # encosta de outra linha, não linha
+            continue
         if h * .09 < y < h * .88 and all(abs(y - z) > passo * .62 for z in picos + leves):
             leves.append(int(y))
     return float(g), faixas(at), faixas(sorted(leves))

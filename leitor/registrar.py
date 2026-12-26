@@ -298,7 +298,7 @@ def completar(paginas):
         campos = next(csv.reader(f))
     for n in paginas:
         cols = [c for c in A.colunas() if re.match(rf'p{n}-\d\w$', c['coluna']) and c['arranjo'] == ARRANJO]
-        if not cols or {c['inicio'].split('.')[0] for c in cols} & {x['livro'] for x in A.livros()} or any(c['nota'].startswith(SOLTA) for c in cols):
+        if not cols or {c['inicio'].split('.')[0] for c in cols} & {x['livro'] for x in A.livros()} or any(c['nota'].startswith(SOLTA) for c in cols) and not os.environ.get('DE_NOVO'):
             continue                                        # livro já revisto por uma pessoa, ou página já completada
         foto = codice.pagina_do_pdf(codice.conferido(), int(n), 3840, os.path.join(pasta, f'foto-pdf-{n}.jpg'))
         novas = vaos(n, foto, P.segmentar(cv2.imread(foto), True, True), cols, leitor, texto, versos, indice, campos)

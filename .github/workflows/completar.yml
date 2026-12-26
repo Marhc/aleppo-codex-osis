@@ -21,6 +21,7 @@ jobs:
     env:
       PARTE: ${{ matrix.parte }}
       PAGINAS: ${{ inputs.paginas }}
+      DE_NOVO: ${{ inputs.paginas && '1' || '' }}                       # página pedida pelo número se olha outra vez
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

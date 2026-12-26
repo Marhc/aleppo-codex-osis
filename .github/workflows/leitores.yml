@@ -60,7 +60,8 @@ jobs:
       - run: python leitor/registrar.py "$PAGINA"
       - run: |
           for c in $(grep -o "^p$PAGINA-[^,]*" colunas.csv); do
-            python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null
+            # leitura vazia: a parte é uma sombra, não uma linha, e sai
+            python aleppo.py ler "$c" A "$(python leitor/registrar.py --leitor "$c")" > /dev/null || { echo "::warning::$c não se leu"; sed -i "/^$c,/d" colunas.csv; sed -i -E "s/ ?$c\b//" paginas.csv; rm -rf "leituras/$c"; continue; }
             python leitor/registrar.py --falsas "$c"             # não é texto bíblico: sai, com aviso em paginas.csv
             [ -d "leituras/$c" ] || continue
             python aleppo.py ler "$c" B kraken-alepo > /dev/null
