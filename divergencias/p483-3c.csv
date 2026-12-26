@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+b469a56564,leitura,consoantes,7,[יָ]מַ֣,יָ,אָמַ֣ילְדַחֲלֵ֖,אָ,,certeza
+f9622245fc,leitura,vogais acentos,7,יָ[מַ֣],מַ֣,מְ,מַ֣,,certeza
+5e10fe5677,leitura,consoantes,7,[ללְכַהֲלֵ֑נִ],ללְכַהֲלֵ֑נִ,,רלְבַֽהֲלֵ֑נִי,,certeza
+07489c54f5,conferir,,7,[חֲ],חֲ,חֲ,חֲ,,certeza
+655151b6c2,leitura,consoantes,7,חֲ[],,ד,דַל־,,certeza
+99a6371465,variante?,acentos,8,[לְ־]ךָ֑,לְ־,לְ־,לְ,,certeza
+89174fb977,leitura,acentos,8,לְ־[ךָ֑],ךָ֑,ךָ֛,ךָ֛,,certeza
+d076c3f5ca,leitura,consoantes,8,[םֶ]אֱלֹהִ֥י,םֶ,מְ,מֵ,,certeza
+9d3c221739,conferir,,8,םֶ[אֱ]לֹהִ֥י,אֱ,אֱ,אֱ,,certeza
+e7f86f7135,leitura,consoantes,8,[אֲשֶׁ]ר־,אֲשֶׁ,,םאֲשֶׁ,,certeza
+07b2612b1b,leitura,consoantes,8,[ע]מֵּי,ע,,עִ,,certeza
+cd51bda8a6,variante?,vogais acentos,8,ע[מֵּ]י,מֵּ,מֵּ,מִּ֖,,certeza
+cb3f006bc4,leitura,consoantes,8,עמֵּ[י],י,,י,,certeza

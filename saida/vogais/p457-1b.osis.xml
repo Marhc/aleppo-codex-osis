@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p457-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.9"><milestone type="line" n="15"/>הָאֲרָצוֹת כָּל הַבָּא לְמַלֵּא <milestone type="line" n="16"/>יָדוֹ בְּפַר בֶּן בָּקָר <seg type="x-duvidosa">וְאֵילִם</seg> <milestone type="line" n="17"/>שִׁבְעָה וְהָיָה כֹהֵן לְלֹא <milestone type="line" n="18"/>אֱלֹהִים</verse>
+<verse osisID="2Chr.13.10">וַאֲנַחְנוּ <milestone type="line" n="19"/>יְהוָה אֱלֹהֵינוּ וְלֹא עֲזַבְנֻהוּ <milestone type="line" n="20"/>וְכֹהֲנִים מְשָׁרְתִים לַיהוָה <milestone type="line" n="21"/>בְּנֵי אַהֲרֹן <seg type="x-duvidosa">וְהַלְוִיִּם</seg> בַּמְלָאכֶת</verse>
+<verse osisID="2Chr.13.11"><milestone type="line" n="22"/>וּמַקְטִרִים לַיהוָה עֹלוֹת <milestone type="line" n="23"/>בַּבֹּקֶר בַּבֹּקֶר וּבָעֶרֶב בָּעֶרֶב <milestone type="line" n="24"/>וּקְטֹרֶת סַמִּים וּמַעֲרֶכֶת <milestone type="line" n="25"/>לֶחֶם עַל הַשֻּׁלְחָן הַטָּהוֹר <milestone type="line" n="26"/>וּמְנוֹרַת הַזָּהָב וְנֵרֹתֶיהָ <milestone type="line" n="27"/>לְבָעֵר בָּעֶרֶב בָּעֶרֶב כִּי <milestone type="line" n="28"/>שֹׁמְרִים אֲנַחְנוּ אֶת מִשְׁמֶרֶת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

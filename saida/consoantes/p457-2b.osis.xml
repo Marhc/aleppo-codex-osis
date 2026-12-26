@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p457-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.15"><milestone type="line" n="15"/>בהריע איש יהודה <seg type="x-duvidosa">והאלהים</seg> <milestone type="line" n="16"/>נגף את ירבעם וכל ישראל <milestone type="line" n="17"/>לפני אביה ויהודה</verse>
+<verse osisID="2Chr.13.16">וינוסו <milestone type="line" n="18"/><seg type="x-duvidosa">בני</seg> ישראל מפני יהודה <milestone type="line" n="19"/>ויתנם אלהים בידם</verse>
+<verse osisID="2Chr.13.17">ויכו <milestone type="line" n="20"/>בהם אביה ועמו מכה רבה <milestone type="line" n="21"/>ויפלו חללים מישראל <milestone type="line" n="22"/>חמש מאות אלף איש <milestone type="line" n="23"/>בחור</verse>
+<verse osisID="2Chr.13.18">ויכנעו בני ישראל <milestone type="line" n="24"/>בעת ההיא <seg type="x-duvidosa">ויאמצו</seg> <seg type="x-duvidosa">בני</seg> <seg type="x-duvidosa">י<milestone type="line" n="25"/>הודה</seg> כי נשענו על יהוה <milestone type="line" n="26"/>אלהי אבותיהם</verse>
+<verse osisID="2Chr.13.19">וירדף <milestone type="line" n="27"/>אביה אחרי ירבעם וילכד <milestone type="line" n="28"/><seg type="x-duvidosa">ממנו</seg> ערים את בית אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

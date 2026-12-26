@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p7-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.1"><milestone type="line" n="18"/>האזינו השמים ואדברה <milestone type="line" n="19"/>ותשמע הארץ אמרי פי</verse>
+<verse osisID="Deut.32.2"><milestone type="line" n="20"/>יערף כמטר לקחי <milestone type="line" n="21"/><seg type="x-duvidosa">תזל</seg> כטל אמרתי <milestone type="line" n="22"/>כשעירם עלי דשא <milestone type="line" n="23"/>וכרביבים עלי עשב</verse>
+<verse osisID="Deut.32.3"><milestone type="line" n="24"/>כי שם יהוה אקרא <milestone type="line" n="25"/>הבו גדל לאלהינו</verse>
+<verse osisID="Deut.32.4"><milestone type="line" n="26"/>הצור תמים <seg type="x-duvidosa">פעלו</seg> <milestone type="line" n="27"/>כי כל דרכיו משפט <milestone type="line" n="28"/>אל אמונה ואין עול <milestone type="line" n="29"/>צדיק וישר הוא</verse>
+<verse osisID="Deut.32.5"><milestone type="line" n="30"/>שחת לו לא בניו מומם <milestone type="line" n="31"/>דור עקש ופתלתל</verse>
+<verse osisID="Deut.32.6"><milestone type="line" n="32"/><seg type="x-duvidosa">ה</seg> <seg type="x-duvidosa">ליהוה</seg> תגמלו זאת <milestone type="line" n="33"/>עם נבל ולא חכם <milestone type="line" n="34"/>הלוא הוא <seg type="x-duvidosa">אביך</seg> קנך <milestone type="line" n="35"/>הוא עשך ויכננך</verse>
+<verse osisID="Deut.32.7"><milestone type="line" n="36"/>זכר ימות עולם בינו <milestone type="line" n="37"/>שנות <seg type="x-duvidosa">דור</seg> <seg type="x-duvidosa">ודור</seg> <milestone type="line" n="38"/>שאל אביך ויגדך <milestone type="line" n="39"/>זקניך ויאמרו לך</verse>
+<verse osisID="Deut.32.8"><milestone type="line" n="40"/>בהנחל עליון גוים <milestone type="line" n="41"/>בהפרידו בני אדם <milestone type="line" n="42"/>יצב גבלת עמים <milestone type="line" n="43"/>למספר בני ישראל</verse>
+<verse osisID="Deut.32.9"><milestone type="line" n="44"/>כי חלק <seg type="x-duvidosa">יהוה</seg> עמו <milestone type="line" n="45"/>יעקב חבל נחלתו</verse>
+<verse osisID="Deut.32.10"><milestone type="line" n="46"/>ימצאהו בארץ מדבר <milestone type="line" n="47"/>ובתהו ילל ישמן <milestone type="line" n="48"/><seg type="x-duvidosa">יסבבנהו</seg> <seg type="x-duvidosa">יבוננהו</seg> <milestone type="line" n="49"/><seg type="x-duvidosa">יצרנהו</seg> כאישון עינו</verse>
+<verse osisID="Deut.32.11"><milestone type="line" n="50"/>כנשר יעיר קנו <milestone type="line" n="51"/>על גוזליו ירחף <milestone type="line" n="52"/>יפרש כנפיו יקחהו <milestone type="line" n="53"/>ישאהו על אברתו</verse>
+<verse osisID="Deut.32.12"><milestone type="line" n="54"/>יהוה בדד ינחנו <milestone type="line" n="55"/>ואין עמו אל נכר</verse>
+<verse osisID="Deut.32.13"><milestone type="line" n="56"/>ירכבהו על <seg type="x-ketiv"><seg type="x-duvidosa">במותי</seg></seg><note type="variant" subType="x-incerta"><catchWord>במותי</catchWord><rdg type="x-qere-sem-nota"/></note> ארץ <milestone type="line" n="57"/>ויאכל תנובת שדי <milestone type="line" n="58"/><seg type="x-duvidosa">וינקהו</seg> דבש מסלע <milestone type="line" n="59"/>ושמן מחלמיש צור</verse>
+<verse osisID="Deut.32.14"><milestone type="line" n="60"/>חמאת בקר וחלב צאן <milestone type="line" n="61"/>עם חלב כרים ואילים <milestone type="line" n="62"/>בני בשן ועתודים <milestone type="line" n="63"/>עם חלב כליות חטה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

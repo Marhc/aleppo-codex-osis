@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p483-1h (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.35">
+<verse osisID="2Chr.35.14"><milestone type="line" n="19"/><seg type="x-duvidosa">וְלַכֹּ֣הֲנִ֔ים</seg> כִּ֤י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

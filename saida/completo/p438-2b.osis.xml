@@ -3,14 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p438-2b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.26">
-<verse osisID="1Chr.26.14"><milestone type="line" n="18"/><seg type="x-duvidosa">וַיִּפֹּ֧להַגּוֹרָ֛ל</seg> מִזְרָ֖חָה <milestone type="line" n="19"/><seg type="x-duvidosa">לְשֶׁלֶמְיָ֑הוּ</seg> וּזְכַרְיָ֨הוּ בְנ֜וֹ <milestone type="line" n="20"/>יוֹעֵ֣ץ׀ <seg type="x-duvidosa">בְּשֶׂ֗כֶל</seg> הִפִּ֨ילוּ֙ גּֽוֹרָל֔וֹת <milestone type="line" n="21"/><seg type="x-duvidosa">וַיֵּצֵ֥אגוֹר֩לְשֹ</seg></verse>
-<verse osisID="1Chr.26.15"><seg type="x-duvidosa">בֵּ֥<milestone type="line" n="22"/>יְזֶשיֶגיְכָה֨</seg> <seg type="x-duvidosa">וּלְאָיָ֖זהֵ֥</seg></verse>
-<verse osisID="1Chr.26.16"><seg type="x-duvidosa">י<milestone type="line" n="23"/>ךְיֻקְַֻשֵּ֤</seg> <seg type="x-duvidosa">וּלְחֹסָה֙</seg> <milestone type="line" n="24"/>לַֽמַּעֲרָ֔ב עִ֚ם שַׁ֣עַר <seg type="x-duvidosa">שַׁלֶּ֔כֶת<milestone type="line" n="25"/>בַּֽמְסִלָּ֖ההָ</seg> <seg type="x-duvidosa">עוֹלָ֑המִשְׁמָ֖ר</seg> <milestone type="line" n="26"/>לְעֻמַּ֥ת מִשְׁמָֽר</verse>
-<verse osisID="1Chr.26.17"><milestone type="line" n="27"/>לַמִּזְרָח֮ <seg type="x-duvidosa">הַלְוִיִּ֣ם</seg> שִׁשָּׁה֒</verse>
+<verse osisID="1Chr.26.11"><milestone type="line" n="11"/><seg type="x-duvidosa">אָ֖האָקָ֥רלְחֵקֶ֑יוַ<milestone type="line" n="12"/>מַלְלְחי</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p483-3d (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.35">
+<verse osisID="2Chr.35.23"><milestone type="line" n="9"/><seg type="x-duvidosa">שיהו</seg> <seg type="x-duvidosa">ויאמר</seg> <seg type="x-duvidosa">המלך</seg> <milestone type="line" n="10"/>לעבדיו העבירוני כי החליתי <milestone type="line" n="11"/>מאד</verse>
+<verse osisID="2Chr.35.24"><seg type="x-duvidosa">ויעבירהו</seg> <seg type="x-duvidosa">עבדיו</seg> <seg type="x-duvidosa">מן</seg> <seg type="x-duvidosa">המ<milestone type="line" n="12"/>רכבהו</seg> <seg type="x-duvidosa">ירכיבהו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

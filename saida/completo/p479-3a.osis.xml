@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p479-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.33">
+<verse osisID="2Chr.33.1"><milestone type="line" n="1"/>מָלַ֖ךְ בִּירוּשָׁלִָֽם</verse>
+<verse osisID="2Chr.33.2">וַיַּ֥עַשׂ הָרַ֖ע <milestone type="line" n="2"/>בְּעֵינֵ֣י יְהוָ֑ה כְּתֽוֹעֲבוֹת֙ הַגּוֹיִ֔ם <milestone type="line" n="3"/>אֲשֶׁר֙ הוֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י <milestone type="line" n="4"/>בְּנֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="2Chr.33.3">וַיָּ֗שָׁב <seg type="x-duvidosa">וַיִּ֨בֶן֙</seg> אֶת־<milestone type="line" n="5"/>הַבָּמ֔וֹת אֲשֶׁ֥ר נִתַּ֖ץ <seg type="x-duvidosa">יְחְזְקִיָּ֣הוּ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

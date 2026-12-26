@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p429-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.16">
+<verse osisID="1Chr.16.37"><milestone type="line" n="24"/><seg type="x-duvidosa">וַיַּעֲזָב־</seg>שָׁ֗ם לִפְנֵי֙ אֲר֣וֹן בְּרִית־יְהוָ֔ה <milestone type="line" n="25"/>לְאָסָ֖ף וּלְאֶחָ֑יו לְשָׁרֵ֞ת לִפְנֵ֧י <milestone type="line" n="26"/>הָאָר֛וֹן תָּמִ֖יד לִדְבַר־י֥וֹם בְּיוֹמֽוֹ</verse>
+<verse osisID="1Chr.16.38">וְ<milestone type="line" n="27"/>עֹבֵ֥ד אֱדֹ֛ם וַאֲחֵיהֶ֖ם שִׁשִּׁ֣ים <milestone type="line" n="28"/>וּשְׁמוֹנָ֑ה <milestone type="line" n="29"/>וְעֹבֵ֨ד אֱדֹ֧ם בֶּן־יְדִית֛וּן <milestone type="line" n="30"/>וְחֹסָ֖ה לְשֹׁעֲרִֽים</verse>
+<verse osisID="1Chr.16.39">וְאֵ֣ת׀ <milestone type="line" n="31"/>צָד֣וֹק הַכֹּהֵ֗ן וְאֶחָיו֙ הַכֹּ֣הֲנִ֔ים <milestone type="line" n="32"/>לִפְנֵ֖י מִשְׁכַּ֣ן יְהוָ֑ה בַּבָּמָ֖ה אֲשֶׁ֥ר <milestone type="line" n="33"/>בְּגִבְעֽוֹן</verse>
+<verse osisID="1Chr.16.40"><seg type="x-duvidosa">לְֽהַעֲלוֹת֩</seg> עֹל֨וֹת <milestone type="line" n="34"/>לַיהוָ֜ה עַל־מִזְבַּ֧ח <milestone type="line" n="35"/>הָעֹלָ֛ה תָּמִ֖יד לַבֹּ֣קֶר <milestone type="line" n="36"/>וְלָעָ֑רֶב וּלְכָל־הַכָּתוּב֙ <milestone type="line" n="37"/>בְּתוֹרַ֣ת יְהוָ֔ה אֲשֶׁ֥ר צִוָּ֖ה <milestone type="line" n="38"/>עַל־יִשְׂרָאֵֽל</verse>
+<verse osisID="1Chr.16.41">וְעִמָּהֶם֙ <milestone type="line" n="39"/>הֵימָ֣ן וִידוּת֔וּן וּשְׁ<milestone type="line" n="40"/>אָר֙ הַבְּרוּרִ֔ים אֲשֶׁ֥ר נִקְּב֖וּ בְּ<milestone type="line" n="41"/>שֵׁמ֑וֹת לְהֹדוֹת֙ <milestone type="line" n="42"/>לַֽיהוָ֔ה כִּ֥י לְעוֹלָ֖ם חַסְדּֽוֹ</verse>
+<verse osisID="1Chr.16.42">וְעִמָּהֶם֩ <milestone type="line" n="43"/>הֵימָ֨ן וִידוּת֜וּן חֲצֹצְר֤וֹת <milestone type="line" n="44"/>וּמְצִלְתַּ֨יִם֙ לְמַשְׁמִיעִ֔ים <milestone type="line" n="45"/>וּכְלֵ֖י שִׁ֣יר הָאֱלֹהִ֑ים <milestone type="line" n="46"/>וּבְנֵ֥י יְדוּת֖וּן לַשָּֽׁעַר</verse>
+<verse osisID="1Chr.16.43"><milestone type="line" n="47"/>וַיֵּלְכ֥וּ כָל־הָעָ֖ם אִ֣ישׁ לְבֵית֑וֹ <milestone type="line" n="48"/>וַיִּסֹּ֥ב דָּוִ֖יד לְבָרֵ֥ךְ אֶת־בֵּיתֽוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,8 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e1ac33b1ce,leitura,consoantes,19,וְ[לַ]כֹּ֣חֲנִית,לַ,,לַ,,certeza
+404f712ecc,leitura,vogais acentos,19,וְלַ[כֹּ֣]חֲנִית,כֹּ֣,כַ,כֹּ֣,,certeza
+c8896c055a,leitura,consoantes,19,וְלַכֹּ֣[חֲ]נִית,חֲ,י֣הֲ,הֲ,,certeza
+52e6e825da,variante?,acentos,19,וְלַכֹּ֣חֲ[נִ]ית,נִ,נִ,נִ֔,,certeza
+e501c56378,leitura,consoantes,19,וְלַכֹּ֣חֲנִי[ת],ת,ר,ם,,certeza
+5e4683b855,variante?,acentos,19,[כִּ]י,כִּ,כִּ,כִּ֤,,certeza
+918493d051,leitura,consoantes,19,כִּ[י],י,,י,,certeza

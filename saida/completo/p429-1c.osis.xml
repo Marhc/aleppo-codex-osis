@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p429-1c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.17">
+<verse osisID="1Chr.17.1"><milestone type="line" n="49"/>וַיְהִ֕י כַּאֲשֶׁ֛ר יָשַׁ֥ב דָּוִ֖יד בְּבֵית֑וֹ <milestone type="line" n="50"/>וַיֹּ֨אמֶר דָּוִ֜יד אֶל־נָתָ֣ן הַנָּבִ֗יא הִנֵּ֨ה <milestone type="line" n="51"/>אָנֹכִ֤י יוֹשֵׁב֙ בְּבֵ֣ית הָאֲרָזִ֔ים וַאֲר֥וֹן <milestone type="line" n="52"/>בְּרִית־יְהוָ֖ה תַּ֥חַת יְרִיעֽוֹת</verse>
+<verse osisID="1Chr.17.2"><milestone type="line" n="53"/>וַיֹּ֤אמֶר נָתָן֙ אֶל־דָּוִ֔יד כֹּ֛ל <milestone type="line" n="54"/>אֲשֶׁ֥ר בִּֽלְבָבְךָ֖ <milestone type="line" n="55"/>עֲשֵׂ֑ה כִּ֥י הָאֱלֹהִ֖ים עִמָּֽךְ</verse>
+<verse osisID="1Chr.17.3"><milestone type="line" n="56"/><seg type="x-duvidosa">וַיְהִ֖י</seg> בַּלַּ֣יְלָה הַה֑וּא <milestone type="line" n="57"/><seg type="x-duvidosa">וַיְהִי֙</seg> דְּבַר־אֱלֹהִ֔ים אֶל־<milestone type="line" n="58"/>נָתָ֖ן לֵאמֹֽר</verse>
+<verse osisID="1Chr.17.4">לֵ֤ךְ <seg type="x-duvidosa">וְאָמַרְתָּ֙</seg> <milestone type="line" n="59"/>אֶל־דָּוִ֣יד עַבְדִּ֔י <milestone type="line" n="60"/>כֹּ֖ה אָמַ֣ר יְהוָ֑ה לֹ֥א אַתָּ֛ה <milestone type="line" n="61"/>תִּבְנֶה־לִּ֥י הַבַּ֖יִת לָשָֽׁבֶת</verse>
+<verse osisID="1Chr.17.5">כִּ֣י לֹ֤א <milestone type="line" n="62"/>יָשַׁ֨בְתִּי֙ בְּבַ֔יִת מִן־הַיּ֗וֹם אֲשֶׁ֤ר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

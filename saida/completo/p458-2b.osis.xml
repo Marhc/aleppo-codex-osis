@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p458-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.14">
+<verse osisID="2Chr.14.14"><milestone type="line" n="15"/>מִקְנֶ֖ה הִכּ֑וּ וַיִּשְׁבּ֨וּ צֹ֤אן <milestone type="line" n="16"/>לָרֹב֙ וּגְמַלִּ֔ים וַיָּשֻׁ֖בוּ יְרוּשָׁלִָֽם</verse>
+</chapter>
+<chapter osisID="2Chr.15">
+<verse osisID="2Chr.15.1"><milestone type="line" n="17"/>וַעֲזַרְיָ֨הוּ֙ בֶּן־עוֹדֵ֔ד <milestone type="line" n="18"/>הָיְתָ֥ה עָלָ֖יו ר֥וּחַ אֱלֹהִֽים</verse>
+<verse osisID="2Chr.15.2"><milestone type="line" n="19"/>וַיֵּצֵא֮ לִפְנֵ֣י אָסָא֒ וַיֹּ֣אמֶר <milestone type="line" n="20"/>ל֔וֹ שְׁמָע֕וּנִי אָסָ֖א וְכָל־<milestone type="line" n="21"/>יְהוּדָ֣ה וּבִנְיָמִ֑ן יְהוָ֤ה עִמָּכֶם֙ <milestone type="line" n="22"/>בִּֽהְיוֹתְכֶ֣ם עִמּ֔וֹ וְאִֽם־תִּדְרְשֻׁ֨הוּ֙ <milestone type="line" n="23"/>יִמָּצֵ֣א לָכֶ֔ם וְאִם־תַּעַזְבֻ֖הוּ <milestone type="line" n="24"/>יַעֲזֹ֥ב אֶתְכֶֽם</verse>
+<verse osisID="2Chr.15.3"><milestone type="line" n="25"/>וְיָמִ֥ים רַבִּ֖ים לְיִשְׂרָאֵ֑ל <milestone type="line" n="26"/>לְלֹ֣א׀ אֱלֹהֵ֣י אֱמֶ֗ת וּלְלֹ֛א <milestone type="line" n="27"/>כֹּהֵ֥ן מוֹרֶ֖ה וּלְלֹ֥א תוֹרָֽה</verse>
+<verse osisID="2Chr.15.4"><milestone type="line" n="28"/>וַיָּ֨שָׁב֙ בַּצַּר־ל֔וֹ עַל־יְהוָ֖ה אֱלֹהֵ֣י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

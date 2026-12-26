@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p483-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.35">
+<verse osisID="2Chr.35.8"><milestone type="line" n="5"/><seg type="x-duvidosa">וזכריהו</seg> <seg type="x-duvidosa">ויחיאל</seg> <seg type="x-duvidosa">נגי</seg> <seg type="x-duvidosa">די</seg> <seg type="x-duvidosa">בית<milestone type="line" n="6"/>האלהים</seg> <seg type="x-duvidosa">לכהנים</seg> <seg type="x-duvidosa">נתנו</seg> <seg type="x-duvidosa">לפסחים</seg> <seg type="x-duvidosa">ועשםיעעו<milestone type="line" n="7"/>והמיםהלפים</seg> ושש מאות <milestone type="line" n="8"/>ובקר שלש <seg type="x-ketiv">מאות</seg><note type="variant" subType="x-incerta"><catchWord>מאות</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="2Chr.35.9"><seg type="x-duvidosa">וכונניהו</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">ושמעיהו</seg> <seg type="x-duvidosa">ונתנאל</seg> אחיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

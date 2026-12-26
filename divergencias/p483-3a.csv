@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e81aa83ede,leitura,consoantes,1,[עָ]לָ֞ה,עָ,אָ,עָ,,certeza
+b3bea44a0e,variante?,vogais,1,נְ[כֹ֧]ר,כֹ֧,כֹ֧,כ֧,,certeza
+3b76b5e6d7,variante?,consoantes,1,נְכֹ֧[ר],ר,ר,וֹ,,certeza
+8cc4bae16a,leitura,acentos,1,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+7c11312b89,leitura,consoantes,2,לְ[הִ]לָיָ֥ם,הִ,רִ,הִ,,certeza
+5c1afd3d45,variante?,vogais,2,לְהִ[לָ]יָ֥ם,לָ,לָ,לָּ,,certeza
+8f1388f123,leitura,consoantes,2,לְהִלָ[יָ֥םרְרַרְכְּרִ֖]ישׁ,יָ֥םרְרַרְכְּרִ֖,רֵ֥,חֵ֥םבְּכַרְכְּמִ֖,,certeza
+e5eaeca559,leitura,vogais,2,רְרַרְכְּרִ֖[י]שׁ,י,יְ,י,,certeza
+dcc82922f5,leitura,consoantes,2,רְרַרְכְּרִ֖י[]שׁ,,כַלְכְּיִ֖י,,,certeza
+5efb067b16,leitura,acentos,3,[לִ]קְרָאת֖וֹ,לִ,לִ֨,לִ,,certeza
+0a0134601f,leitura,consoantes,4,[ש]שִׁיָּ֥ה,ש,אְ,יֹא,,certeza
+82cc357aa2,variante?,consoantes,4,[]וַיִּשְׁלַ֣ח,,,וּ,,certeza

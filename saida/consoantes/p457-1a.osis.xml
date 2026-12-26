@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p457-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.6"><milestone type="line" n="1"/>שלמה בן דויד וימרד על <milestone type="line" n="2"/>אדניו</verse>
+<verse osisID="2Chr.13.7">ויקבצו עליו אנשים <milestone type="line" n="3"/>רקים בני בליעל ויתאמצו <milestone type="line" n="4"/>על רחבעם בן שלמה <milestone type="line" n="5"/>ורחבעם <seg type="x-duvidosa">היה</seg> נער ורך לבב <milestone type="line" n="6"/>ולא התחזק לפניהם</verse>
+<verse osisID="2Chr.13.8">ועתה <milestone type="line" n="7"/>אתם אמרים להתחזק <milestone type="line" n="8"/>לפני ממלכת יהוה ביד <milestone type="line" n="9"/>בני דויד ואתם המון רב <milestone type="line" n="10"/>ועמכם עגלי זהב אשר <milestone type="line" n="11"/>עשה לכם ירבעם לאלהים</verse>
+<verse osisID="2Chr.13.9"><milestone type="line" n="12"/>הלא הדחתם את כהני <milestone type="line" n="13"/>יהוה את בני אהרן והלוים <milestone type="line" n="14"/>ותעשו לכם <seg type="x-duvidosa">כהנים</seg> כעמי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p444-3b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.2">
+<verse osisID="2Chr.2.8"><milestone type="line" n="15"/>אֲשֶׁר אֲנִי בוֹנֶה גָּדוֹל <milestone type="line" n="16"/>וְהַפְלֵא</verse>
+<verse osisID="2Chr.2.9">וְהִנֵּה <seg type="x-duvidosa">לַחֹטְבִים</seg> <milestone type="line" n="17"/><seg type="x-duvidosa">לְכֹרְתֵי</seg> הָעֵצִים נָתַתִּי <milestone type="line" n="18"/>חִטִּים מַכּוֹת לַעֲבָדֶיךָ <milestone type="line" n="19"/>כֹּרִים עֶשְׂרִים אֶלֶף <milestone type="line" n="20"/>וּשְׂעֹרִים כֹּרִים עֶשְׂרִים <milestone type="line" n="21"/>אָלֶף וְיַיִן בַּתִּים עֶשְׂרִים <milestone type="line" n="22"/>אֶלֶף וְשֶׁמֶן בַּתִּים עֶשְׂרִים <milestone type="line" n="23"/>אָלֶף</verse>
+<verse osisID="2Chr.2.10">וַיֹּאמֶר <milestone type="line" n="24"/>חוּרָם <seg type="x-duvidosa">מֶלֶךְ</seg> צֹר בִּכְתָב <milestone type="line" n="25"/>וַיִּשְׁלַח אֶל שְׁלֹמֹה <milestone type="line" n="26"/>בְּאַהֲבַת יְהוָה אֶת עַמּוֹ <milestone type="line" n="27"/><seg type="x-duvidosa">נְתָנְךָ</seg> עֲלֵיהֶם מֶלֶךְ</verse>
+<verse osisID="2Chr.2.11">וַיֹּאמֶר <milestone type="line" n="28"/>חוּרָם בָּרוּךְ יְהוָה אֱלֹהֵי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

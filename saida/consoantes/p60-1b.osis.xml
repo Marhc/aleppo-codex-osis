@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p60-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.13">
+<verse osisID="Judg.13.12"><milestone type="line" n="15"/>ומעשהו</verse>
+<verse osisID="Judg.13.13">ויאמר מלאך <milestone type="line" n="16"/>יהוה אל מנוח מכל אשר <milestone type="line" n="17"/>אמרתי אל האשה תשמר</verse>
+<verse osisID="Judg.13.14"><milestone type="line" n="18"/>מכל אשר יצא מגפן <seg type="x-duvidosa">היין</seg> <milestone type="line" n="19"/>לא תאכל ויין ושכר אל <milestone type="line" n="20"/>תשת וכל טמאה אל <milestone type="line" n="21"/>תאכל כל אשר צויתיה <milestone type="line" n="22"/>תשמר</verse>
+<verse osisID="Judg.13.15">ויאמר <milestone type="line" n="23"/>מנוח אל מלאך יהוה <milestone type="line" n="24"/>נעצרה נא אותך ונעשה <milestone type="line" n="25"/>לפניך גדי עזים</verse>
+<verse osisID="Judg.13.16">ויאמר <milestone type="line" n="26"/>מלאך יהוה אל מנוח <milestone type="line" n="27"/>אם תעצרני לא אכל <milestone type="line" n="28"/>בלחמך ואם תעשה עלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,12 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+cba83a1142,leitura,consoantes,15,מַ[כְקִ֗י]יִ֥י,כְקִ֗י,מְֹאִ֖יקִ֥,פְשִׁיטִֽ,,certeza
+3803023b4d,leitura,vogais acentos,15,מַכְקִ֗י[יִ֥]י,יִ֥,י,י,,certeza
+bbfab6ee1f,variante?,consoantes,15,מַכְקִ֗ייִ֥[י],י,י,ם,,certeza
+285cbe10db,leitura,consoantes,15,וַיָּ[טִ]ירוּ,טִ,טסִ,סִ֨,,certeza
+ea4716f91f,leitura,consoantes,15,[]הָעֹלָ֜התוְּעְִלַ֥גּ֤וֹת,,רָעָֹ֜,,,certeza
+b7d4421499,leitura,vogais,15,[הָ]עֹלָ֜התוְּעְִלַ֥גּ֤וֹת,הָ,ה,הָ,,certeza
+605f3920e8,leitura,consoantes,15,הָ[עֹלָ֜התוְּעְִלַ֥]גּ֤וֹת,עֹלָ֜התוְּעְִלַ֥,גוֹּאךְיְִכָ,עֹלָ֜הלְ֠תִתָּםלְמִפְלַ,,certeza
+e636b16f23,leitura,vogais acentos,16,הָעֹלָ֜התוְּעְִלַ֥[גּ֤]וֹת,גּ֤,ג,גּ֤,,certeza
+2f8079c2c4,leitura,consoantes,16,הָעֹלָ֜התוְּעְִלַ֥גּ֤[]וֹת,,וּ֤,,,certeza
+5bf44ebcd0,leitura,vogais,16,אָ[ב]וֹת֨,ב,בֹ,ב,,certeza
+147455ae09,leitura,consoantes,16,אָב[וֹ]ת֨,וֹ,,וֹ,,certeza

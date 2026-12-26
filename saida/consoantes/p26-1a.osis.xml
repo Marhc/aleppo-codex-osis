@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p26-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.12">
+<verse osisID="Josh.12.7"><milestone type="line" n="1"/>ההר החלק העלה שעירה ויתנה <milestone type="line" n="2"/>יהושע לשבטי ישראל ירשה <milestone type="line" n="3"/>כמחלקתם</verse>
+<verse osisID="Josh.12.8">בהר ובשפלה ובערבה <milestone type="line" n="4"/>ובאשדות <seg type="x-duvidosa">ובמדבר</seg> ובנגב החתי <milestone type="line" n="5"/>האמרי והכנעני <milestone type="line" n="6"/>הפרזי החוי והיבוסי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p46-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.5">
+<verse osisID="Judg.5.1"><milestone type="line" n="34"/>ותשר דבורה <milestone type="line" n="35"/>וברק בן אבינעם <milestone type="line" n="36"/>ביום ההוא <milestone type="line" n="37"/>לאמר</verse>
+<verse osisID="Judg.5.2"><milestone type="line" n="38"/>בפרע פרעות בישראל <milestone type="line" n="39"/>בהתנדב <milestone type="line" n="40"/>עם ברכו יהוה</verse>
+<verse osisID="Judg.5.3"><milestone type="line" n="41"/>שמעו מלכים האזינו <milestone type="line" n="42"/>רזנים <milestone type="line" n="43"/>אנכי ליהוה אנכי אשירה <milestone type="line" n="44"/>אזמר <milestone type="line" n="45"/>ליהוה אלהי ישראל</verse>
+<verse osisID="Judg.5.4"><milestone type="line" n="46"/>יהוה בצאתך <milestone type="line" n="47"/>משעיר <milestone type="line" n="48"/>בצעדך משדה אדום <milestone type="line" n="49"/>ארץ <milestone type="line" n="50"/>רעשה גם שמים נטפו <milestone type="line" n="51"/>גם עבים נטפו <milestone type="line" n="52"/>מים</verse>
+<verse osisID="Judg.5.5"><milestone type="line" n="53"/>הרים נזלו מפני יהוה <milestone type="line" n="54"/>זה <milestone type="line" n="55"/>סיני מפני יהוה אלהי ישראל</verse>
+<verse osisID="Judg.5.6"><milestone type="line" n="56"/>בימי שמגר בן <milestone type="line" n="57"/>ענת <milestone type="line" n="58"/>בימי יעל חדלו ארחות <milestone type="line" n="59"/>והלכי <milestone type="line" n="60"/>נתיבות ילכו <milestone type="line" n="61"/>ארחות עקלקלות</verse>
+<verse osisID="Judg.5.7"><milestone type="line" n="62"/>חדלו פרזון בישראל <milestone type="line" n="63"/>חדלו <milestone type="line" n="64"/>עד שקמתי דבורה <milestone type="line" n="65"/>שקמתי אם בישראל</verse>
+<verse osisID="Judg.5.8"><milestone type="line" n="66"/>יבחר <milestone type="line" n="67"/>אלהים חדשים אז <milestone type="line" n="68"/>לחם שערים <milestone type="line" n="69"/>מגן אם יראה <milestone type="line" n="70"/>ורמח <milestone type="line" n="71"/>בארבעים אלף בישראל</verse>
+<verse osisID="Judg.5.9"><milestone type="line" n="72"/>לבי <milestone type="line" n="73"/><seg type="x-duvidosa">לחוקקי</seg> ישראל <milestone type="line" n="74"/>המתנדבים בעם ברכו <milestone type="line" n="75"/>יהוה</verse>
+<verse osisID="Judg.5.10"><milestone type="line" n="76"/>רכבי אתנות צחרות <milestone type="line" n="77"/>ישבי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

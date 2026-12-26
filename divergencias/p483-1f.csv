@@ -1,0 +1,5 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+95b37e058f,leitura,consoantes,17,[בַּזְת֖]וּדבְּ,בַּזְת֖,וַּזְר֖,כַּכָּת֖,,certeza
+a1e43efd33,leitura,consoantes,17,בַּזְת֖וּ[דבְּלֵ֣]פֶר,דבְּלֵ֣,דְּלֵ֣,בבְּסֵ֣,,certeza
+b7223c4e70,leitura,consoantes,17,[מֹ]שֶׁ֑ה,מֹ,כֹ,מֹ,,certeza
+99c1b4480e,leitura,consoantes,17,וְ[כֵ֖ן],כֵ֖ן,רֵ֖י,כֵ֖ן,,certeza

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p429-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.17">
+<verse osisID="1Chr.17.1"><milestone type="line" n="49"/>ויהי כאשר ישב דויד בביתו <milestone type="line" n="50"/>ויאמר דויד אל נתן הנביא הנה <milestone type="line" n="51"/>אנכי יושב בבית הארזים וארון <milestone type="line" n="52"/>ברית יהוה תחת יריעות</verse>
+<verse osisID="1Chr.17.2"><milestone type="line" n="53"/>ויאמר נתן אל דויד כל <milestone type="line" n="54"/>אשר בלבבך <milestone type="line" n="55"/>עשה כי האלהים עמך</verse>
+<verse osisID="1Chr.17.3"><milestone type="line" n="56"/><seg type="x-duvidosa">ויהי</seg> בלילה ההוא <milestone type="line" n="57"/><seg type="x-duvidosa">ויהי</seg> דבר אלהים אל <milestone type="line" n="58"/>נתן לאמר</verse>
+<verse osisID="1Chr.17.4">לך <seg type="x-duvidosa">ואמרת</seg> <milestone type="line" n="59"/>אל דויד עבדי <milestone type="line" n="60"/>כה אמר יהוה לא אתה <milestone type="line" n="61"/>תבנה לי הבית לשבת</verse>
+<verse osisID="1Chr.17.5">כי לא <milestone type="line" n="62"/>ישבתי בבית מן היום אשר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

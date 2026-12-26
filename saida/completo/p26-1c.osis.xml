@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p26-1c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.13">
+<verse osisID="Josh.13.1"><milestone type="line" n="67"/>וִיהוֹשֻׁ֣עַ זָקֵ֔ן בָּ֖א בַּיָּמִ֑ים וַיֹּ֨אמֶר יְהוָ֜ה <milestone type="line" n="68"/>אֵלָ֗יו אַתָּ֤ה זָקַ֨נְתָּה֙ בָּ֣אתָ בַיָּמִ֔ים <milestone type="line" n="69"/>וְהָאָ֛רֶץ נִשְׁאֲרָ֥ה הַרְבֵּֽה־מְאֹ֖ד לְרִשְׁתָּֽהּ</verse>
+<verse osisID="Josh.13.2"><milestone type="line" n="70"/><seg type="x-duvidosa">זֹאת</seg> הָאָ֖רֶץ הַנִּשְׁאָ֑רֶת כָּל־גְּלִיל֥וֹת <milestone type="line" n="71"/>הַפְּלִשְׁתִּ֖ים וְכָל־הַגְּשׁוּרִֽי</verse>
+<verse osisID="Josh.13.3">מִֽן־הַשִּׁיח֞וֹר <milestone type="line" n="72"/>אֲשֶׁ֣ר׀ עַל־פְּנֵ֣י מִצְרַ֗יִם וְעַ֨ד גְּב֤וּל <milestone type="line" n="73"/>עֶקְרוֹן֙ צָפ֔וֹנָה לַֽכְּנַעֲנִ֖י <milestone type="line" n="74"/>תֵּחָשֵׁ֑ב חֲמֵ֣שֶׁת׀ סַרְנֵ֣י <milestone type="line" n="75"/>פְלִשְׁתִּ֗ים הָעַזָּתִ֤י <seg type="x-duvidosa">וְהָאַשְׁדּוֹדִי֙</seg> <milestone type="line" n="76"/>הָאֶשְׁקְלוֹנִ֣י הַגִּתִּ֔י וְהָעֶקְרוֹנִ֖י וְהָעַוִּֽים</verse>
+<verse osisID="Josh.13.4"><milestone type="line" n="77"/>מִתֵּימָ֞ן כָּל־אֶ֣רֶץ הַֽכְּנַעֲנִ֗י וּמְעָרָ֛ה <milestone type="line" n="78"/>אֲשֶׁ֥ר לַצִּידֹנִ֖ים עַד־אֲפֵ֑קָה עַ֖ד <milestone type="line" n="79"/>גְּב֥וּל הָאֱמֹרִֽי</verse>
+<verse osisID="Josh.13.5">וְהָאָ֣רֶץ הַגִּבְלִ֗י וְכָל־<milestone type="line" n="80"/>הַלְּבָנוֹן֙ מִזְרַ֣ח הַשֶּׁ֔מֶשׁ מִבַּ֣עַל גָּ֔ד <milestone type="line" n="81"/>תַּ֖חַת הַר־חֶרְמ֑וֹן עַ֖ד לְב֥וֹא חֲמָֽת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

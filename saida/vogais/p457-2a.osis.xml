@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p457-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.13">
+<verse osisID="2Chr.13.11"><milestone type="line" n="1"/>יְהוָה אֱלֹהֵינוּ וְאַתֶּם עֲזַבְתֶּם <milestone type="line" n="2"/>אֹתוֹ</verse>
+<verse osisID="2Chr.13.12">וְהִנֵּה עִמָּנוּ בָרֹאשׁ <milestone type="line" n="3"/>הָאֱלֹהִים וְכֹהֲנָיו וַחֲצֹצְרוֹת <milestone type="line" n="4"/>הַתְּרוּעָה לְהָרִיעַ עֲלֵיכֶם בְּנֵי <milestone type="line" n="5"/>יִשְׂרָאֵל אַל תִּלָּחֲמוּ עִם <milestone type="line" n="6"/>יְהוָה אֱלֹהֵי אֲבֹתֵיכֶם כִּי לֹא <milestone type="line" n="7"/>תַצְלִיחוּ</verse>
+<verse osisID="2Chr.13.13"><seg type="x-duvidosa">וְיָרָבְעָם</seg> הֵסֵב אֶת <milestone type="line" n="8"/>הַמַּאְרָב לָבוֹא <seg type="x-duvidosa">מֵאַחֲרֵיהֶם</seg> <milestone type="line" n="9"/>וַיִּהְיוּ לִפְנֵי יְהוּדָה וְהַמַּאְרָב <milestone type="line" n="10"/>מֵאַחֲרֵיהֶם</verse>
+<verse osisID="2Chr.13.14">וַיִּפְנוּ יְהוּדָה <milestone type="line" n="11"/>וְהִנֵּה לָהֶם הַמִּלְחָמָה פָּנִים <milestone type="line" n="12"/>וְאָחוֹר וַיִּצְעֲקוּ לַיהוָה <milestone type="line" n="13"/>וְהַכֹּהֲנִים <seg type="x-ketiv"><seg type="x-duvidosa">מַחְצצְרִים</seg></seg><note type="variant" subType="x-incerta"><catchWord>מחצצרים</catchWord><rdg type="x-qere-sem-nota"/></note> בַּחֲצֹצְרוֹת</verse>
+<verse osisID="2Chr.13.15"><milestone type="line" n="14"/>וַיָּרִיעוּ אִישׁ יְהוּדָה וַיְהִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

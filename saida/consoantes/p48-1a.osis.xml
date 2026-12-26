@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p48-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.5">
+<verse osisID="Judg.5.25"><milestone type="line" n="1"/>שאל חלב נתנה <milestone type="line" n="2"/>בספל אדירים הקריבה <milestone type="line" n="3"/>חמאה</verse>
+<verse osisID="Judg.5.26"><milestone type="line" n="4"/>ידה ליתד תשלחנה <milestone type="line" n="5"/>וימינה <milestone type="line" n="6"/>להלמות עמלים <milestone type="line" n="7"/>והלמה סיסרא <seg type="x-duvidosa">מחקה</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">ראשו</seg> <milestone type="line" n="9"/>ומחצה וחלפה רקתו</verse>
+<verse osisID="Judg.5.27"><milestone type="line" n="10"/>בין <milestone type="line" n="11"/>רגליה כרע נפל שכב <milestone type="line" n="12"/>בין רגליה כרע <milestone type="line" n="13"/><seg type="x-duvidosa">נפל</seg> <milestone type="line" n="14"/>באשר כרע שם <milestone type="line" n="15"/>נפל שדוד</verse>
+<verse osisID="Judg.5.28"><milestone type="line" n="16"/>בעד <milestone type="line" n="17"/>החלון נשקפה ותיבב אם <milestone type="line" n="18"/>סיסרא בעד האשנב <milestone type="line" n="19"/>מדוע בשש רכבו <milestone type="line" n="20"/>לבוא <milestone type="line" n="21"/>מדוע <seg type="x-duvidosa">אחרו</seg> פעמי <milestone type="line" n="22"/>מרכבותיו</verse>
+<verse osisID="Judg.5.29"><milestone type="line" n="23"/>חכמות <milestone type="line" n="24"/>שרותיה תענינה <milestone type="line" n="25"/>אף היא <milestone type="line" n="26"/>תשיב אמריה <milestone type="line" n="27"/>לה</verse>
+<verse osisID="Judg.5.30"><milestone type="line" n="28"/>הלא ימצאו יחלקו שלל <milestone type="line" n="29"/>רחם <milestone type="line" n="30"/>רחמתים לראש גבר <milestone type="line" n="31"/>שלל צבעים <milestone type="line" n="32"/>לסיסרא <milestone type="line" n="33"/>שלל צבעים רקמה <milestone type="line" n="34"/>צבע <milestone type="line" n="35"/>רקמתים לצוארי שלל</verse>
+<verse osisID="Judg.5.31"><milestone type="line" n="36"/>כן יאבדו כ<milestone type="line" n="37"/>ל אויביך יהוה <milestone type="line" n="38"/>ואהביו כצאת <milestone type="line" n="39"/>השמש בגברתו <milestone type="line" n="40"/>ותשקט הארץ <milestone type="line" n="41"/>ארבעים שנה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

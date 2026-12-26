@@ -1,0 +1,15 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0c1fc6dba0,leitura,consoantes,16,[מעֵ֣זכְּשֶׁ֗כֶל],מעֵ֣זכְּשֶׁ֗כֶל,בוֹעֵ֣הכְּשֶׁ֗כֶל,יובֵּ֥ית,,certeza
+b9ba64e3f5,variante?,vogais,16,[הִ]פִּ֨י,הִ,הִ,הָ,,certeza
+8fe2a2077d,variante?,consoantes,16,הִ[]פִּ֨י,,,אֲסֻ,,certeza
+1ea8a10122,variante?,acentos,16,הִ[פִּ֨]י,פִּ֨,פִּ֨,פִּֽ,,certeza
+d11480204f,variante?,consoantes,16,[]לוּ֨גּ֥וֹרָל֔וֹתיְזֶשיֶגיְכָה֨,,,ם,,certeza
+d0cc366d57,variante?,vogais,16,[ל]וּ֨גּ֥וֹרָל֔וֹתיְזֶשיֶגיְכָה֨,ל,ל,לְ,,certeza
+c8d445e97a,leitura,consoantes,16,ל[וּ֨גּ֥וֹרָל֔וֹת]יְזֶשיֶגיְכָה֨,וּ֨גּ֥וֹרָל֔וֹת,וּ֨גְ֥רָל֔וֹתוְּדֶ֒ךְךָזוְּכָ,שֻׁפִּ֤,,certeza
+3074ed093d,leitura,vogais acentos,17,לוּ֨גּ֥וֹרָל֔וֹת[יְ]זֶשיֶגיְכָה֨,יְ,יָ֜,י,,certeza
+71bc33dcb3,leitura,consoantes,17,לוּ֨גּ֥וֹרָל֔וֹתיְ[זֶשיֶגיְכָה֨וּלְאָיָ֖זהֵ֥י],זֶשיֶגיְכָה֨וּלְאָיָ֖זהֵ֥י,ן,םוּלְחֹסָה֙,,certeza
+6e8c3ed074,leitura,vogais,18,[לַ֥]מַּעֲרָ֔ב,לַ֥,לַּ֥,לַֽ,,certeza
+742a7f166a,leitura,consoantes,18,לַ֥[מַּ]עֲרָ֔ב,מַּ,,מַּ,,certeza
+8378d88cac,conferir,,18,לַ֥מַּ[עֲ]רָ֔ב,עֲ,עֲ,עֲ,,certeza
+60bde4c031,leitura,consoantes,18,לַ֥מַּעֲ[רָ֔]ב,רָ֔,זדָ֔ךעַ֗,רָ֔,,certeza
+a6c2a64100,leitura,consoantes,18,[עַ֗ם],עַ֗ם,,עִ֚ם,,certeza

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p138-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.23">
+<verse osisID="2Sam.23.1"><milestone type="line" n="61"/>וְאֵ֛לֶּה דִּבְרֵ֥י דָוִ֖ד הָאַחֲרֹנִ֑ים נְאֻ֧ם <milestone type="line" n="62"/>דָּוִ֣ד בֶּן־<seg type="x-duvidosa">יִשַׁ֗י</seg> וּנְאֻ֤ם הַגֶּ֨בֶר֙ <seg type="x-duvidosa">הֻ֣קַם</seg> <milestone type="line" n="63"/>עָ֔ל מְשִׁ֨יחַ֙ אֱלֹהֵ֣י יַעֲקֹ֔ב וּנְעִ֖ים זְמִר֥וֹת <milestone type="line" n="64"/>יִשְׂרָאֵֽל</verse>
+<verse osisID="2Sam.23.2">ר֥וּחַ יְהוָ֖ה דִּבֶּר־בִּ֑י וּמִלָּת֖וֹ <milestone type="line" n="65"/>עַל־לְשׁוֹנִֽי</verse>
+<verse osisID="2Sam.23.3">אָמַר֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל <milestone type="line" n="66"/>לִ֥י דִבֶּ֖ר צ֣וּר יִשְׂרָאֵ֑ל מוֹשֵׁל֙</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

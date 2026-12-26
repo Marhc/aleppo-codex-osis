@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p26-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.13">
+<verse osisID="Josh.13.1"><milestone type="line" n="67"/>ויהושע זקן בא בימים ויאמר יהוה <milestone type="line" n="68"/>אליו אתה זקנתה באת בימים <milestone type="line" n="69"/>והארץ נשארה הרבה מאד לרשתה</verse>
+<verse osisID="Josh.13.2"><milestone type="line" n="70"/><seg type="x-duvidosa">זאת</seg> הארץ הנשארת כל גלילות <milestone type="line" n="71"/>הפלשתים וכל הגשורי</verse>
+<verse osisID="Josh.13.3">מן השיחור <milestone type="line" n="72"/>אשר על פני מצרים ועד גבול <milestone type="line" n="73"/>עקרון צפונה לכנעני <milestone type="line" n="74"/>תחשב חמשת סרני <milestone type="line" n="75"/>פלשתים העזתי <seg type="x-duvidosa">והאשדודי</seg> <milestone type="line" n="76"/>האשקלוני הגתי והעקרוני והעוים</verse>
+<verse osisID="Josh.13.4"><milestone type="line" n="77"/>מתימן כל ארץ הכנעני ומערה <milestone type="line" n="78"/>אשר לצידנים עד אפקה עד <milestone type="line" n="79"/>גבול האמרי</verse>
+<verse osisID="Josh.13.5">והארץ הגבלי וכל <milestone type="line" n="80"/>הלבנון מזרח השמש מבעל גד <milestone type="line" n="81"/>תחת הר חרמון עד לבוא חמת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

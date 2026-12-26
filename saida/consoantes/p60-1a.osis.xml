@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p60-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa, na segunda busca.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.13">
+<verse osisID="Judg.13.9"><milestone type="line" n="1"/>בקול מנוח ויבא מלאך <milestone type="line" n="2"/>האלהים עוד אל האשה <milestone type="line" n="3"/>והיא יושבת בשדה ומנוח <milestone type="line" n="4"/>אישה אין עמה</verse>
+<verse osisID="Judg.13.10">ותמהר <milestone type="line" n="5"/>האשה ותרץ ותגד לאישה <milestone type="line" n="6"/>ותאמר אליו הנה נראה <milestone type="line" n="7"/>אלי האיש אשר בא ביום <milestone type="line" n="8"/>אלי</verse>
+<verse osisID="Judg.13.11">ויקם וילך מנוח אחרי <milestone type="line" n="9"/>אשתו ויבא אל האיש <milestone type="line" n="10"/>ויאמר לו האתה האיש <milestone type="line" n="11"/>אשר דברת אל האשה <milestone type="line" n="12"/>ויאמר אני</verse>
+<verse osisID="Judg.13.12">ויאמר מנוח <milestone type="line" n="13"/>עתה יבא דבריך מה <milestone type="line" n="14"/>יהיה משפט הנער</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
