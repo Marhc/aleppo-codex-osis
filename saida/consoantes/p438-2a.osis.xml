@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p438-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.26">
+<verse osisID="1Chr.26.8"><milestone type="line" n="1"/>ואחיהם איש חיל <seg type="x-duvidosa">בכח</seg> <milestone type="line" n="2"/>לעבדה ששים ושנים <milestone type="line" n="3"/>לעבד אדם</verse>
+<verse osisID="1Chr.26.9">ולמשלמיהו <milestone type="line" n="4"/>בנים ואחים בני חיל <seg type="x-duvidosa">שמונה</seg> <milestone type="line" n="5"/>עשר</verse>
+<verse osisID="1Chr.26.10">ולחסה מן <milestone type="line" n="6"/>בני מררי בנים שמרי <milestone type="line" n="7"/>הראש כי <seg type="x-duvidosa">לא</seg> היה בכור <milestone type="line" n="8"/>וישימהו אביהו <seg type="x-duvidosa">לרא<milestone type="line" n="9"/>ש</seg></verse>
+<verse osisID="1Chr.26.11"><seg type="x-duvidosa">חלקיהו</seg> השני <seg type="x-duvidosa">טבליהו</seg> <milestone type="line" n="10"/>השלשי זכריהו <seg type="x-duvidosa">הרבעי</seg> <milestone type="line" n="11"/>כל בנים ואחים לחסה <milestone type="line" n="12"/>שלשה עשר</verse>
+<verse osisID="1Chr.26.12">לאלה <milestone type="line" n="13"/>מחלקות <seg type="x-duvidosa">השערים</seg> לראשי <milestone type="line" n="14"/>הגברים משמרות לעמת <milestone type="line" n="15"/>אחיהם לשרת בבית <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="1Chr.26.13"><milestone type="line" n="16"/>ויפילו גורלות כקטן כגדול <milestone type="line" n="17"/>לבית אבותם לשער ושער</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

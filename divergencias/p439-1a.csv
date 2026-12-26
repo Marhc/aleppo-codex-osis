@@ -1,0 +1,21 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7a45487a16,leitura,consoantes,1,[כֵ֖]ן־,כֵ֖,וִּמֵּ֖,מִ,,certeza
+162af6b475,leitura,consoantes,1,הִקְ[רִּ֑]ישׁוּ,רִּ֑,וְּדֶּ֑,דִּ֑,,certeza
+51ab97e006,leitura,consoantes,1,לְ[הַ]זֵּ֖ק,הַ,חַ,חַ,,certeza
+8ace7ee163,variante?,consoantes,2,לְבֵ֥[]ת,,,י,,certeza
+17d9c5d47f,leitura,acentos,2,[יְ]הוָ֥ה,יְ,יְ֠,יְ,,certeza
+8518be8a9f,leitura,consoantes,2,יְה[וָ֥]ה,וָ֥,הָ֥,וָֽ,,certeza
+de4a4d3cdd,variante?,acentos,2,[הַ]הִקְדִּ֜ישׁ,הַ,הַ,הַֽ,,certeza
+e7260e2ed4,leitura,consoantes,2,הַהִקְ[דִּ֜י]שׁ,דִּ֜י,וּ֜ו,דִּ֜י,,certeza
+447559c5e3,leitura,vogais,3,הָ[רֹ]אֶה֨,רֹ,ר,רֹ,,certeza
+b173ff3605,leitura,consoantes,4,וְיוֹאָ֖[ם],ם,ב,ב,,certeza
+c6fbdfaac9,leitura,consoantes,5,צְר[דָּ֑]ה,דָּ֑,דָּיָ֑,וּיָ֑,,certeza
+8006057d52,leitura,vogais,5,הַמַּקְ[דִּ֔]ישׁ,דִּ֔,דּ֔,דִּ֔,,certeza
+aa27849e38,leitura,consoantes,5,הַמַּקְדִּ֔[י]שׁ,י,וֹ,י,,certeza
+922e11537c,leitura,acentos,6,[עַ֤]ל,עַ֤,עַ,עַ֥,,certeza
+fc5ab29fbc,leitura,vogais acentos,6,עַ֤[ל],ל,לַ֕,ל,,certeza
+e8e8449826,leitura,consoantes,6,[יַ֔]ד־,יַ֔,,יַ,,certeza
+8c100fbf00,leitura,vogais,6,וְ[אֵ]חָ֖יוּ,אֵ,אֱ,אֶ,,certeza
+628ad84f82,leitura,consoantes,6,וְאֵ[חָ֖י]וּ,חָ֖י,הָ֑,חָֽי,,certeza
+6bf5450ff2,leitura,vogais,6,וְאֵחָ֖י[וּ],וּ,ו,ו,,certeza
+971580b47e,leitura,consoantes,6,וְאֵחָ֖יוּ[],,ן,,,certeza

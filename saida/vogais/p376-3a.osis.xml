@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p376-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.46">
+<verse osisID="Ezek.46.17"><milestone type="line" n="1"/>בָּנָיו לָהֶם <seg type="x-duvidosa">תִּהְיְה</seg></verse>
+<verse osisID="Ezek.46.18"><seg type="x-duvidosa">וְלֹא</seg> <seg type="x-duvidosa">יִקַּח</seg> <milestone type="line" n="2"/>הַנָּשִׂיא מִנַּחֲלַת <seg type="x-duvidosa">הָעָם</seg> <milestone type="line" n="3"/>לְהוֹנֹתָם מֵאֲחֻזָּתָם מֵאֲחֻזָּתוֹ <milestone type="line" n="4"/>יַנְחִל אֶת בָּנָיו לְמַעַן <seg type="x-duvidosa">אֲשֶׁר</seg> <milestone type="line" n="5"/>לֹא <seg type="x-duvidosa">יָפֻצוּ</seg> עַמִּי אִישׁ <seg type="x-duvidosa">מֵאֲחֻזָּתוֹ</seg></verse>
+<verse osisID="Ezek.46.19"><milestone type="line" n="6"/>וַיְבִיאֵנִי בַמָּבוֹא אֲשֶׁר עַל <milestone type="line" n="7"/>כֶּתֶף הַשַּׁעַר אֶל הַלִּשְׁכוֹת <milestone type="line" n="8"/>הַקֹּדֶשׁ אֶל הַכֹּהֲנִים <milestone type="line" n="9"/>הַפֹּנוֹת צָפוֹנָה וְהִנֵּה שָׁם <milestone type="line" n="10"/>מָקוֹם <seg type="x-ketiv">בַּיַּרְכָתַם</seg><note type="variant" subType="x-incerta"><catchWord>בירכתם</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">יָמָּה</seg></verse>
+<verse osisID="Ezek.46.20"><milestone type="line" n="11"/>וַיֹּאמֶר אֵלַי זֶה <seg type="x-duvidosa">הַמָּקוֹם</seg> <milestone type="line" n="12"/><seg type="x-duvidosa">אֲשֶׁר</seg> יְבַשְּׁלוּ שָׁם <seg type="x-duvidosa">הַכֹּהֲנִים</seg> <milestone type="line" n="13"/>אֶת הָאָשָׁם וְאֶת הַחַטָּאת <milestone type="line" n="14"/>אֲשֶׁר יֹאפוּ אֶת <seg type="x-duvidosa">הַמִּנְחָה</seg> <milestone type="line" n="15"/>לְבִלְתִּי <seg type="x-duvidosa">הוֹצִיא</seg> אֶל הֶחָצֵר <milestone type="line" n="16"/><seg type="x-duvidosa">הַחִיצוֹנָה</seg> לְקַדֵּשׁ אֶת <milestone type="line" n="17"/>הָעָם</verse>
+<verse osisID="Ezek.46.21">וַיּוֹצִיאֵנִי אֶל <seg type="x-duvidosa">הֶחָצֵר</seg> <milestone type="line" n="18"/><seg type="x-duvidosa">הַחִיצנָה</seg> <seg type="x-duvidosa">וַיַּעֲבִירֵנִי</seg> אֶל <milestone type="line" n="19"/>אַרְבַּעַת מִקְצוֹעֵי <seg type="x-duvidosa">הֶחָצֵר</seg> <milestone type="line" n="20"/>וְהִנֵּה חָצֵר בְּמִקְצֹעַ <seg type="x-duvidosa">הֶחָצֵר</seg> <milestone type="line" n="21"/>חָצֵר <seg type="x-duvidosa">בְּמִקְצֹעַ</seg> <seg type="x-duvidosa">הֶחָצֵר</seg></verse>
+<verse osisID="Ezek.46.22"><milestone type="line" n="22"/>בְּאַרְבַּעַת מִקְצֹעוֹת <seg type="x-duvidosa">הֶחָצֵר</seg> <milestone type="line" n="23"/><seg type="x-duvidosa">חֲצֵרוֹת</seg> <seg type="x-duvidosa">קְטֹרוֹת</seg> אַרְבָּעִים <milestone type="line" n="24"/>אֹרֶךְ וּשְׁלֹשִׁים רֹחַב מִדָּה <milestone type="line" n="25"/>אַחַת <seg type="x-duvidosa">לְאַרְבַּעְתָּם</seg> <seg type="x-duvidosa">מְהֻקְצָעוֹת</seg></verse>
+<verse osisID="Ezek.46.23"><milestone type="line" n="26"/>וְטוּר <seg type="x-duvidosa">סָבִיב</seg> <seg type="x-duvidosa">בָּהֶם</seg> סָבִיב <milestone type="line" n="27"/>לְאַרְבַּעְתָּם וּמְבַשְּׁלוֹת <seg type="x-duvidosa">עָשׂוּ<milestone type="line" n="28"/>י</seg> מִתַּחַת הַטִּירוֹת סָבִיב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

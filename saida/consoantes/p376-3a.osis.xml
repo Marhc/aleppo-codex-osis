@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p376-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.46">
+<verse osisID="Ezek.46.17"><milestone type="line" n="1"/>בניו להם <seg type="x-duvidosa">תהיה</seg></verse>
+<verse osisID="Ezek.46.18"><seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">יקח</seg> <milestone type="line" n="2"/>הנשיא מנחלת <seg type="x-duvidosa">העם</seg> <milestone type="line" n="3"/>להונתם מאחזתם מאחזתו <milestone type="line" n="4"/>ינחל את בניו למען <seg type="x-duvidosa">אשר</seg> <milestone type="line" n="5"/>לא <seg type="x-duvidosa">יפצו</seg> עמי איש <seg type="x-duvidosa">מאחזתו</seg></verse>
+<verse osisID="Ezek.46.19"><milestone type="line" n="6"/>ויביאני במבוא אשר על <milestone type="line" n="7"/>כתף השער אל הלשכות <milestone type="line" n="8"/>הקדש אל הכהנים <milestone type="line" n="9"/>הפנות צפונה והנה שם <milestone type="line" n="10"/>מקום <seg type="x-ketiv">בירכתם</seg><note type="variant" subType="x-incerta"><catchWord>בירכתם</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">ימה</seg></verse>
+<verse osisID="Ezek.46.20"><milestone type="line" n="11"/>ויאמר אלי זה <seg type="x-duvidosa">המקום</seg> <milestone type="line" n="12"/><seg type="x-duvidosa">אשר</seg> יבשלו שם <seg type="x-duvidosa">הכהנים</seg> <milestone type="line" n="13"/>את האשם ואת החטאת <milestone type="line" n="14"/>אשר יאפו את <seg type="x-duvidosa">המנחה</seg> <milestone type="line" n="15"/>לבלתי <seg type="x-duvidosa">הוציא</seg> אל החצר <milestone type="line" n="16"/><seg type="x-duvidosa">החיצונה</seg> לקדש את <milestone type="line" n="17"/>העם</verse>
+<verse osisID="Ezek.46.21">ויוציאני אל <seg type="x-duvidosa">החצר</seg> <milestone type="line" n="18"/><seg type="x-duvidosa">החיצנה</seg> <seg type="x-duvidosa">ויעבירני</seg> אל <milestone type="line" n="19"/>ארבעת מקצועי <seg type="x-duvidosa">החצר</seg> <milestone type="line" n="20"/>והנה חצר במקצע <seg type="x-duvidosa">החצר</seg> <milestone type="line" n="21"/>חצר <seg type="x-duvidosa">במקצע</seg> <seg type="x-duvidosa">החצר</seg></verse>
+<verse osisID="Ezek.46.22"><milestone type="line" n="22"/>בארבעת מקצעות <seg type="x-duvidosa">החצר</seg> <milestone type="line" n="23"/><seg type="x-duvidosa">חצרות</seg> <seg type="x-duvidosa">קטרות</seg> ארבעים <milestone type="line" n="24"/>ארך ושלשים רחב מדה <milestone type="line" n="25"/>אחת <seg type="x-duvidosa">לארבעתם</seg> <seg type="x-duvidosa">מהקצעות</seg></verse>
+<verse osisID="Ezek.46.23"><milestone type="line" n="26"/>וטור <seg type="x-duvidosa">סביב</seg> <seg type="x-duvidosa">בהם</seg> סביב <milestone type="line" n="27"/>לארבעתם ומבשלות <seg type="x-duvidosa">עשו<milestone type="line" n="28"/>י</seg> מתחת הטירות סביב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

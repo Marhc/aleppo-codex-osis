@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p377-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.47">
+<verse osisID="Ezek.47.14"><milestone type="line" n="1"/>ונפלה הארץ הזאת לכם <milestone type="line" n="2"/>בנחלה</verse>
+<verse osisID="Ezek.47.15">וזה גבול הארץ <milestone type="line" n="3"/>לפאת צפונה מן הים הגדול <milestone type="line" n="4"/>הדרך חתלן לבוא צדדה</verse>
+<verse osisID="Ezek.47.16"><milestone type="line" n="5"/>חמת ברותה סברים <milestone type="line" n="6"/>אשר בין גבול דמשק <milestone type="line" n="7"/>ובין גבול חמת חצר התיכון <milestone type="line" n="8"/>אשר אל גבול חורן</verse>
+<verse osisID="Ezek.47.17">והיה <milestone type="line" n="9"/>גבול מן הים חצר עינון <milestone type="line" n="10"/>גבול דמשק וצפון <seg type="x-duvidosa">צפונ<milestone type="line" n="11"/>ה</seg> וגבול חמת ואת פאת צפון</verse>
+<verse osisID="Ezek.47.18"><milestone type="line" n="12"/><seg type="x-duvidosa">ופאת</seg> <seg type="x-duvidosa">קדים</seg> מבין חורן ומבין <milestone type="line" n="13"/>דמשק ומבין הגלעד ומבין <milestone type="line" n="14"/>ארץ ישראל <seg type="x-duvidosa">הירדן</seg> מגבול <milestone type="line" n="15"/>על <seg type="x-duvidosa">הים</seg> הקדמוני תמדו <milestone type="line" n="16"/>ואת פאת קדימה</verse>
+<verse osisID="Ezek.47.19">ופאת <milestone type="line" n="17"/>נגב תימנה מתמר עד מי <milestone type="line" n="18"/>מריבות קדש נחלה אל <milestone type="line" n="19"/>הים הגדול ואת פאת <seg type="x-duvidosa">תימנה</seg> <milestone type="line" n="20"/>נגבה</verse>
+<verse osisID="Ezek.47.20">ופאת ים <seg type="x-duvidosa">הים</seg> <seg type="x-duvidosa">הגדול</seg> <milestone type="line" n="21"/>מגבול עד נכח לבוא חמת <milestone type="line" n="22"/>זאת פאת ים</verse>
+<verse osisID="Ezek.47.21"><seg type="x-duvidosa">וחלקתם</seg> את <milestone type="line" n="23"/>הארץ הזאת לכם לשבטי <milestone type="line" n="24"/>ישראל</verse>
+<verse osisID="Ezek.47.22">והיה <seg type="x-duvidosa">תפלו</seg> <seg type="x-duvidosa">אותה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">בנחלה</seg> לכם <seg type="x-duvidosa">ולהגרים</seg> הגרים <milestone type="line" n="26"/><seg type="x-duvidosa">בתוככם</seg> אשר הולדו בנים <milestone type="line" n="27"/>בתוככם והיו לכם כאזרח <milestone type="line" n="28"/>בבני ישראל אתכם יפלו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p455-3b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.12">
+<verse osisID="2Chr.12.2"><milestone type="line" n="25"/>ויהי <seg type="x-duvidosa">בשנהה</seg> <seg type="x-duvidosa">החמישית</seg> <seg type="x-duvidosa">ל<milestone type="line" n="26"/>מלך</seg> <seg type="x-duvidosa">רחבעם</seg> <seg type="x-duvidosa">עלה</seg> <seg type="x-duvidosa">שישק</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">מלך</seg> מצרים <seg type="x-duvidosa">עלירושלם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

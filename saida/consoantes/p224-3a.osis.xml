@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p224-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Isa">
+<chapter osisID="Isa.23">
+<verse osisID="Isa.23.8"><milestone type="line" n="1"/>נכבדי ארץ</verse>
+<verse osisID="Isa.23.9">יהוה <seg type="x-duvidosa">צבאות</seg> <milestone type="line" n="2"/>יעצה <seg type="x-duvidosa">לחלל</seg> גאון כל <seg type="x-duvidosa">צבי</seg> <milestone type="line" n="3"/>להקל כל נכבדי ארץ</verse>
+<verse osisID="Isa.23.10"><milestone type="line" n="4"/>עברי ארצך כיאר בת <milestone type="line" n="5"/>תרשיש אין מזח עוד</verse>
+<verse osisID="Isa.23.11">ידו <milestone type="line" n="6"/>נטה על הים הרגיז ממלכות <milestone type="line" n="7"/>יהוה צוה אל כנען לשמד <milestone type="line" n="8"/>מעזניה</verse>
+<verse osisID="Isa.23.12">ויאמר <seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">תוסיפי</seg> <milestone type="line" n="9"/>עוד לעלוז המעשקה <milestone type="line" n="10"/>בתולת בת צידון <seg type="x-ketiv">כתיים</seg><note type="variant" subType="x-incerta"><catchWord>כתיים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/><seg type="x-duvidosa">קומי</seg> עברי גם שם לא <milestone type="line" n="12"/><seg type="x-duvidosa">ינוח</seg> לך</verse>
+<verse osisID="Isa.23.13"><seg type="x-duvidosa">הן</seg> <seg type="x-duvidosa">ארץ</seg> <seg type="x-duvidosa">כשדים</seg> <milestone type="line" n="13"/>זה העם לא היה <seg type="x-duvidosa">אשור</seg> <milestone type="line" n="14"/><seg type="x-duvidosa">יסדה</seg> לציים הקימו <seg type="x-ketiv"><seg type="x-duvidosa">בחיניו</seg></seg><note type="variant" subType="x-incerta"><catchWord>בחיניו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="15"/><seg type="x-duvidosa">עררו</seg> <seg type="x-duvidosa">ארמנותיה</seg> שמה <milestone type="line" n="16"/>למפלה</verse>
+<verse osisID="Isa.23.14"><seg type="x-duvidosa">הילילו</seg> אניות <milestone type="line" n="17"/>תרשיש כי <seg type="x-duvidosa">שדד</seg> <seg type="x-duvidosa">מעזכן</seg></verse>
+<verse osisID="Isa.23.15"><milestone type="line" n="18"/>והיה ביום ההוא <milestone type="line" n="19"/>ונשכחת צר שבעים <seg type="x-duvidosa">שנה</seg> <milestone type="line" n="20"/>כימי מלך אחד מקץ שבעים <milestone type="line" n="21"/>שנה יהיה לצר כשירת <seg type="x-duvidosa">הזונה</seg></verse>
+<verse osisID="Isa.23.16"><milestone type="line" n="22"/>קחי כנור סבי עיר <seg type="x-duvidosa">זונה</seg> <milestone type="line" n="23"/>נשכחה <seg type="x-duvidosa">היטיבי</seg> נגן הרבי <milestone type="line" n="24"/>שיר למען תזכרי</verse>
+<verse osisID="Isa.23.17"><seg type="x-duvidosa">והיה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">מקץ</seg> שבעים שנה יפקד <milestone type="line" n="26"/>יהוה את צר ושבה <seg type="x-duvidosa">לאת<milestone type="line" n="27"/>ננה</seg> וזנתה את כל <milestone type="line" n="28"/>ממלכות הארץ על פני</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

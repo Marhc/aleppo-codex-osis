@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p479-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.32">
+<verse osisID="2Chr.32.24"><milestone type="line" n="14"/>בַּיָּמִים הָהֵם חָלָה <seg type="x-duvidosa">יְחִזְקִיָּהוּ</seg> <milestone type="line" n="15"/>עַד לָמוּת וַיִּתְפַּלֵּל אֶל יְהוָה <milestone type="line" n="16"/>וַיֹּאמֶר לוֹ וּמוֹפֵת נָתַן לוֹ</verse>
+<verse osisID="2Chr.32.25"><milestone type="line" n="17"/><seg type="x-duvidosa">וְלֹא</seg> <seg type="x-duvidosa">כִגְמֻל</seg> עָלָיו <seg type="x-duvidosa">הֵשִׁיב<milestone type="line" n="18"/>וְהִ</seg> <seg type="x-duvidosa">יְחִזְקִיָּהוּ</seg> כִּי גָבַהּ לִבּוֹ <seg type="x-duvidosa">וַיְהִי</seg> <milestone type="line" n="19"/>עָלָיו קֶצֶף וְעַל יְהוּדָה <milestone type="line" n="20"/>וִירוּשָׁלִָם</verse>
+<verse osisID="2Chr.32.26">וַיִּכָּנַע יְחִזְקִיָּהוּ <milestone type="line" n="21"/>בְּגֹבַהּ <seg type="x-duvidosa">לִבּוֹ</seg> הוּא <seg type="x-duvidosa">וְישְׁבֵי</seg> <milestone type="line" n="22"/>יְרוּשָׁלִָם וְלֹא בָא עֲלֵיהֶם <milestone type="line" n="23"/>קֶצֶף יְהוָה בִּימֵי יְחִזְקִיָּהוּ</verse>
+<verse osisID="2Chr.32.27"><milestone type="line" n="24"/>וַיְהִי <seg type="x-duvidosa">לִיחִזְקִיָּהוּ</seg> עֹשֶׁר וְכָבוֹד <milestone type="line" n="25"/>הַרְבֵּה מְאֹד <seg type="x-duvidosa">וְאֹצָרוֹת</seg> <seg type="x-duvidosa">עָשָׂה</seg> <milestone type="line" n="26"/>לוֹ לְכֶסֶף וּלְזָהָב <seg type="x-duvidosa">וּלְאֶבֶן</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">יְקָרָה</seg> וְלִבְשָׂמִים וּלְמָגִנִּים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

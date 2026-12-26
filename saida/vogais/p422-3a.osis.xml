@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p422-3a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.11">
+<verse osisID="1Chr.11.2"><milestone type="line" n="1"/>עַמִּי אֶת יִשְׂרָאֵל וְאַתָּה <seg type="x-duvidosa">תִּהְיֶה</seg> <milestone type="line" n="2"/>נָגִיד עַל עַמִּי יִשְׂרָאֵל</verse>
+<verse osisID="1Chr.11.3"><seg type="x-duvidosa">וַיָּבֹאוּ</seg> <milestone type="line" n="3"/>כָּל זִקְנֵי יִשְׂרָאֵל אֶל הַמֶּלֶךְ <milestone type="line" n="4"/>חֶבְרוֹנָה וַיִּכְרֹת לָהֶם <seg type="x-duvidosa">דָּויד</seg> <milestone type="line" n="5"/>בְּרִית <seg type="x-duvidosa">בְּחֶבְרוֹן</seg> לִפְנֵי יְהוָה <milestone type="line" n="6"/>וַיִּמְשְׁחוּ אֶת <seg type="x-duvidosa">דָּוִיד</seg> לְמֶלֶךְ <milestone type="line" n="7"/>עַל יִשְׂרָאֵל כִּדְבַר יְהוָה בְּיַד <milestone type="line" n="8"/><seg type="x-duvidosa">שְׁמוּאֵל</seg></verse>
+<verse osisID="1Chr.11.4">וַיֵּלֶךְ דָּוִיד <milestone type="line" n="9"/>וְכָל יִשְׂרָאֵל יְרוּשָׁלִַם הִיא <milestone type="line" n="10"/><seg type="x-duvidosa">יְבוּס</seg> <seg type="x-duvidosa">וְשָׁם</seg> <seg type="x-duvidosa">הַיְבוּסִי</seg> יֹשְׁבֵי <milestone type="line" n="11"/>הָאָרֶץ</verse>
+<verse osisID="1Chr.11.5"><seg type="x-duvidosa">וַיֹּאמְרוּ</seg> יֹשְׁבֵי יְבוּס <milestone type="line" n="12"/>לְדָוִיד <seg type="x-duvidosa">לֹא</seg> תָבוֹא הֵנָּה וַיִּלְכֹּד <milestone type="line" n="13"/><seg type="x-duvidosa">דָּוּיד</seg> אֶת <seg type="x-duvidosa">מְצֻדַת</seg> צִיּוֹן הִיא <milestone type="line" n="14"/>עִיר דָּוִיד</verse>
+<verse osisID="1Chr.11.6">וַיֹּאמֶר דָּוִיד כָּל <milestone type="line" n="15"/>מַכֵּה יְבוּסִי בָּרִאשׁוֹנָה יִהְיֶה <milestone type="line" n="16"/>לְרֹאשׁ וּלְשָׂר <seg type="x-duvidosa">וַיַּעַל</seg> <seg type="x-duvidosa">בָּרִאשׁוֹנָה</seg> <milestone type="line" n="17"/>יוֹאָב בֶּן <seg type="x-duvidosa">צְרוּיָה</seg> וַיְהִי לְרֹאשׁ</verse>
+<verse osisID="1Chr.11.7"><milestone type="line" n="18"/>וַיֵּשֶׁב דָּוִיד בַּמְצָד עַל כֵּן קָרְאוּ <milestone type="line" n="19"/>לוֹ <seg type="x-duvidosa">עִיר</seg> דָּוִיד</verse>
+<verse osisID="1Chr.11.8">וַיִּבֶן הָעִיר מִסָּבִיב <milestone type="line" n="20"/><seg type="x-duvidosa">מִן</seg> <seg type="x-duvidosa">הַמִּלּוֹא</seg> וְעַד <seg type="x-duvidosa">הַסָּבִיב</seg> <seg type="x-duvidosa">וְי<milestone type="line" n="21"/>וֹאָב</seg> יְחַיֶּה אֶת שְׁאָר הָעִיר</verse>
+<verse osisID="1Chr.11.9"><milestone type="line" n="22"/><seg type="x-duvidosa">וַיֵּלֶךְ</seg> דָּוִיד <seg type="x-duvidosa">הָלוֹךְ</seg> וְגָדוֹל <milestone type="line" n="23"/>וַיהוָה צְבָאוֹת עִמּוֹ</verse>
+<verse osisID="1Chr.11.10"><milestone type="line" n="24"/>וְאֵלֶּה רָאשֵׁי <seg type="x-duvidosa">הַגִּבּוֹרִים</seg> אֲשֶׁר <milestone type="line" n="25"/>לְדָוִיד הַמִּתְחַזְּקִים עִמּוֹ <milestone type="line" n="26"/><seg type="x-duvidosa">בְמַלְכוּתוֹ</seg> עִם כָּל <seg type="x-duvidosa">יִשְׂרָאֵל</seg> <milestone type="line" n="27"/>לְהַמְלִיכוֹ <seg type="x-duvidosa">כִּדְבַר</seg> <seg type="x-duvidosa">יְהוָפֹהַ</seg> <milestone type="line" n="28"/><seg type="x-duvidosa">אִשְרָאֵל</seg></verse>
+<verse osisID="1Chr.11.11">וְאֵלֶּה מִסְפַּר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

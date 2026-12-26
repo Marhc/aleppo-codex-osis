@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p87-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Sam">
+<chapter osisID="1Sam.14">
+<verse osisID="1Sam.14.30"><milestone type="line" n="1"/>רָבְתָה מַכָּה בַּפְּלִשְׁתִּים</verse>
+<verse osisID="1Sam.14.31">וַיַּכּוּ <milestone type="line" n="2"/>בַּיּוֹם הַהוּא בַּפְּלִשְׁתִּים <seg type="x-duvidosa">מִמִּכְמָשׂ</seg> <milestone type="line" n="3"/>אַיָּלֹנָה <seg type="x-duvidosa">וַיָּעַף</seg> הָעָם מְאֹד</verse>
+<verse osisID="1Sam.14.32"><seg type="x-ketiv">וַיַּעַש</seg><note type="variant" subType="x-incerta"><catchWord>ויעש</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/>הָעָם אֶל <seg type="x-ketiv">שָּׁלָל</seg><note type="variant" subType="x-incerta"><catchWord>שלל</catchWord><rdg type="x-qere-sem-nota"/></note> וַיִּקְחוּ צֹאן <milestone type="line" n="5"/><seg type="x-duvidosa">וּבָקָר</seg> וּבְנֵי <seg type="x-duvidosa">בָקָר</seg> וַיִּשְׁחֲטוּ <milestone type="line" n="6"/><seg type="x-duvidosa">אָרְצָה</seg> <seg type="x-duvidosa">וַיֹּאכַל</seg> הָעָם עַל הַדָּם</verse>
+<verse osisID="1Sam.14.33"><milestone type="line" n="7"/>וַיַּגִּידוּ לְשָׁאוּל <seg type="x-duvidosa">לֵאמֹר</seg> הִנֵּה <milestone type="line" n="8"/>הָעָם חֹטִאים לַיהוָה לֶאֱכֹל <milestone type="line" n="9"/>עַל הַדָּם וַיֹּאמֶר בְּגַדְתֶּם גֹּלּוּ <milestone type="line" n="10"/>אֵלַי הַיּוֹם אֶבֶן גְּדוֹלָה</verse>
+<verse osisID="1Sam.14.34"><seg type="x-duvidosa">וַיֹּאמֶר</seg> <milestone type="line" n="11"/>שָׁאוּל <seg type="x-duvidosa">פֻּצוּ</seg> בָעָם וַאֲמַרְתֶּם <milestone type="line" n="12"/>לָהֶם הַגִּישׁוּ <seg type="x-duvidosa">אֵלַי</seg> אִישׁ <seg type="x-duvidosa">שׁוֹרוֹ</seg> <milestone type="line" n="13"/>וְאִישׁ שְׂיֵהוּ וּשְׁחַטְתֶּם בָּזֶה <milestone type="line" n="14"/>וַאֲכַלְתֶּם <seg type="x-duvidosa">וְלֹא</seg> תֶחֶטְאוּ <seg type="x-duvidosa">לַיהוָה</seg> <milestone type="line" n="15"/>לֶאֱכֹל אֶל הַדָּם וַיַּגִּשׁוּ כָל <milestone type="line" n="16"/>הָעָם <seg type="x-duvidosa">אִישׁ</seg> שׁוֹרוֹ בְיָדוֹ הַלַּיְלָה <milestone type="line" n="17"/><seg type="x-duvidosa">וַיִּשְׁחֲטוּ</seg> שָׁם</verse>
+<verse osisID="1Sam.14.35">וַיִּבֶן שָׁאוּל <milestone type="line" n="18"/>מִזְבֵּחַ לַיהוָה אֹתוֹ הֵחֵל <milestone type="line" n="19"/>לִבְנוֹת מִזְבֵּחַ <seg type="x-duvidosa">לַיהוָה</seg></verse>
+<verse osisID="1Sam.14.36"><milestone type="line" n="20"/>וַיֹּאמֶר <seg type="x-duvidosa">שָׁאוּל</seg> נֵרְדָה אַחֲרֵי <milestone type="line" n="21"/>פְלִשְׁתִּי ם לַיְלָה <seg type="x-duvidosa">וְנָבֹזָה</seg> בָהֶם <milestone type="line" n="22"/>עַד אוֹר הַבֹּקֶר וְלֹא נַשְׁאֵר <milestone type="line" n="23"/>בָּהֶם אִישׁ וַיֹּאמְרוּ כָּל הַטּוֹב <milestone type="line" n="24"/>בְּעֵינֶיךָ עֲשֵׂה <milestone type="line" n="25"/><seg type="x-duvidosa">וַיֹּאמֶר</seg> הַכֹּהֵן <seg type="x-duvidosa">נִקְרְבָה</seg> <milestone type="line" n="26"/>הֲלֹם אֶל <seg type="x-duvidosa">הָאֱלֹהִים</seg></verse>
+<verse osisID="1Sam.14.37">וַיִּשְׁאַל <milestone type="line" n="27"/>שָׁאוּל <seg type="x-duvidosa">בֵּאלֹהִים</seg> הַאֵרֵד <milestone type="line" n="28"/>אַחֲרֵי <seg type="x-duvidosa">פְלִשְִתִּים</seg> <seg type="x-duvidosa">הֲתִתְּנֵם</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

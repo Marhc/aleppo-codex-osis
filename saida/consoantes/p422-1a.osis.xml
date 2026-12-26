@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p422-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.10">
+<verse osisID="1Chr.10.1"><milestone type="line" n="1"/><seg type="x-duvidosa">נס</seg> <seg type="x-duvidosa">איש</seg> <seg type="x-duvidosa">ישראל</seg> <seg type="x-duvidosa">מפני</seg> פלשתים <milestone type="line" n="2"/><seg type="x-duvidosa">ויפלו</seg> חללים בהר גלבע</verse>
+<verse osisID="1Chr.10.2">וידבקו <milestone type="line" n="3"/>פלשתים אחרי שאול <seg type="x-duvidosa">ואחרי</seg> <milestone type="line" n="4"/><seg type="x-duvidosa">כניו</seg> <seg type="x-duvidosa">ויכו</seg> <seg type="x-duvidosa">פלשתים</seg> את יונתן <milestone type="line" n="5"/>ואת <seg type="x-duvidosa">אבינדב</seg> <seg type="x-duvidosa">ואת</seg> <seg type="x-duvidosa">מלכי</seg> שוע <milestone type="line" n="6"/>בני <seg type="x-duvidosa">שאול</seg></verse>
+<verse osisID="1Chr.10.3">ותכבד המלחמה <milestone type="line" n="7"/>על <seg type="x-duvidosa">שאול</seg> <seg type="x-duvidosa">וימצאהו</seg> המורים <milestone type="line" n="8"/>בקשת ויחל מן <seg type="x-duvidosa">היורים</seg></verse>
+<verse osisID="1Chr.10.4"><milestone type="line" n="9"/>ויאמר <seg type="x-duvidosa">שאול</seg> אל <seg type="x-duvidosa">נשא</seg> כליו <milestone type="line" n="10"/>שלף חרבך <seg type="x-duvidosa">ודקרני</seg> בה פן <milestone type="line" n="11"/>יבאו הערלים האלה <milestone type="line" n="12"/>והתעללו בי <seg type="x-duvidosa">ולא</seg> אבה <milestone type="line" n="13"/><seg type="x-duvidosa">נשא</seg> כליו כי <seg type="x-duvidosa">ירא</seg> מאד <milestone type="line" n="14"/><seg type="x-duvidosa">ויקח</seg> <seg type="x-duvidosa">שאול</seg> את החרב <milestone type="line" n="15"/><seg type="x-duvidosa">ויפל</seg> עליה</verse>
+<verse osisID="1Chr.10.5">וירא נשא <seg type="x-duvidosa">כלק<milestone type="line" n="16"/>בי</seg> <seg type="x-duvidosa">מת</seg> שאול ויפל גם <seg type="x-duvidosa">הוא</seg> <milestone type="line" n="17"/>על <seg type="x-duvidosa">החרב</seg> וימת <seg type="x-duvidosa">רא<milestone type="line" n="18"/>ת</seg></verse>
+<verse osisID="1Chr.10.6">מת שאול <seg type="x-duvidosa">ושלשת</seg> <milestone type="line" n="19"/><seg type="x-duvidosa">בניו</seg> <seg type="x-duvidosa">וכל</seg> ביתו יחדו <seg type="x-duvidosa">מתו</seg></verse>
+<verse osisID="1Chr.10.7"><milestone type="line" n="20"/>ויראו כל איש <seg type="x-duvidosa">ישראל</seg> <milestone type="line" n="21"/>אשר בעמק <seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">נסו</seg> וכי מתו <milestone type="line" n="22"/><seg type="x-duvidosa">שאול</seg> <seg type="x-duvidosa">ובניו</seg> ויעזבו <seg type="x-duvidosa">עריהם</seg> <milestone type="line" n="23"/><seg type="x-duvidosa">וינסו</seg> ויבאו <seg type="x-duvidosa">פלשתים</seg> <milestone type="line" n="24"/><seg type="x-duvidosa">וישבו</seg> <seg type="x-duvidosa">בהם</seg></verse>
+<verse osisID="1Chr.10.8"><seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">ממחרת</seg> ויבאו פלשתים <milestone type="line" n="26"/><seg type="x-duvidosa">לפשט</seg> <seg type="x-duvidosa">את</seg> <seg type="x-duvidosa">החללים</seg> <seg type="x-duvidosa">וימצאו</seg> <milestone type="line" n="27"/>את שאול ואת בניו <seg type="x-duvidosa">נפלים</seg> <milestone type="line" n="28"/><seg type="x-duvidosa">בהר</seg> גלבע</verse>
+<verse osisID="1Chr.10.9"><seg type="x-duvidosa">ויפשיט</seg> <seg type="x-duvidosa">הו</seg> <seg type="x-duvidosa">ו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

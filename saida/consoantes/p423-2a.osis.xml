@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p423-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.11">
+<verse osisID="1Chr.11.19"><milestone type="line" n="1"/>האלה אשתה בנפשותם <milestone type="line" n="2"/>כי בנפשותם הביאום ולא <milestone type="line" n="3"/><seg type="x-duvidosa">אבה</seg> לשתותם <seg type="x-duvidosa">אלה</seg> עשו <milestone type="line" n="4"/><seg type="x-duvidosa">שלשת</seg> הגבורים</verse>
+<verse osisID="1Chr.11.20">ואבשי <milestone type="line" n="5"/>אחי יואב הוא היה ראש <milestone type="line" n="6"/>השלושה <seg type="x-duvidosa">והוא</seg> עורר את <milestone type="line" n="7"/>חניתו על שלש מאות <milestone type="line" n="8"/>חלל <seg type="x-ketiv">ולא</seg><note type="variant" subType="x-incerta"><catchWord>ולא</catchWord><rdg type="x-qere-sem-nota"/></note> שם <seg type="x-duvidosa">בשלושה</seg></verse>
+<verse osisID="1Chr.11.21"><milestone type="line" n="9"/>מן השלושה בשנים נכבד <milestone type="line" n="10"/>ויהי להם לשר ועד <milestone type="line" n="11"/>השלושה <seg type="x-duvidosa">לא</seg> בא</verse>
+<verse osisID="1Chr.11.22"><milestone type="line" n="12"/><seg type="x-duvidosa">בניה</seg> <seg type="x-duvidosa">בן</seg> <seg type="x-duvidosa">יהוידע</seg> <seg type="x-duvidosa">בן<milestone type="line" n="13"/>ייי</seg> איש חיל רב פעלים <seg type="x-duvidosa">מן</seg> <milestone type="line" n="14"/><seg type="x-duvidosa">קבצאל</seg> הוא הכה <seg type="x-duvidosa">את</seg> <milestone type="line" n="15"/>שני אריאלמ ואב <seg type="x-duvidosa">והוא</seg> <milestone type="line" n="16"/>ירד והכה את הארי בתוך <milestone type="line" n="17"/>הבור ביום השלג</verse>
+<verse osisID="1Chr.11.23"><seg type="x-duvidosa">והוא</seg> <milestone type="line" n="18"/>הכה את האיש המצרי <milestone type="line" n="19"/><seg type="x-duvidosa">איש</seg> מדה חמש באמה <milestone type="line" n="20"/>וביד המצרי חנית כמנור <milestone type="line" n="21"/>ארגים וירד אליו בשבט <milestone type="line" n="22"/>ויגזל את החנית מיד המצרי <milestone type="line" n="23"/>ויהרגהו <seg type="x-duvidosa">בחניתו</seg></verse>
+<verse osisID="1Chr.11.24">אלה עשה <milestone type="line" n="24"/>בניהו בן יהוידע <seg type="x-duvidosa">ולאה</seg> <milestone type="line" n="25"/><seg type="x-duvidosa">בשלושה</seg> הגברים</verse>
+<verse osisID="1Chr.11.25">מן <milestone type="line" n="26"/>השלושים הנו <seg type="x-duvidosa">נכבד</seg> <seg type="x-duvidosa">הו<milestone type="line" n="27"/>א</seg> ואל <seg type="x-duvidosa">השלושה</seg> לא בא <milestone type="line" n="28"/><seg type="x-duvidosa">וישימהו</seg> דויד על <seg type="x-duvidosa">משמעתו</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

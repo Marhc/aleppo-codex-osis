@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e36fc6426a,leitura,vogais,21,וּבַ[שָּׁ]נָ֨ה,שָּׁ,שָּ,שָּׁ,,certeza
+22f4b78ac4,leitura,consoantes,21,וּבַשָּׁ[נָ֨]ה,נָ֨,צָ֨,נָ֨,,certeza
+b7096f5b6a,leitura,consoantes,21,הִתְחַ[זַּ֣]ק,זַּ֣,וַּ֣,זַּ֣,,certeza
+6c1306e323,leitura,acentos,22,יְהוֹיָ[דָ֗]ע,דָ֗,דָ֔,דָ֗,,certeza
+71b8e4c547,leitura,consoantes,22,וַיִּ[]קַּ֣ח,,כ,,,certeza
+b9a28e7647,leitura,consoantes,23,הַ[כֶּרֶ֡ות],כֶּרֶ֡ות,מֵּד֨יַרַ,מֵּא֡וֹת,,certeza
+313e241a52,leitura,consoantes,23,לַ[עֲ]זַדְיָ֣הוּ,עֲ,אֲ,עֲ,,certeza
+f23d50ce91,leitura,consoantes,23,לַעֲזַ[דְ]יָ֣הוּ,דְ,רְ,רְ,,certeza
+250b16a839,leitura,vogais,23,בֶ[ן־],ן־,ןְ־,ן־,,certeza
+ee6f761cb4,leitura,consoantes,23,[יְ]רֹחָ֔ם,יְ,,יְ,,certeza
+36872f20dc,leitura,vogais acentos,23,יְ[רֹ]חָ֔ם,רֹ,רָֹ֜,רֹ,,certeza
+09e8624e65,leitura,consoantes,23,יְרֹ[חָ֔ם],חָ֔ם,ה,חָ֡ם,,certeza
+fc861dd0ca,leitura,consoantes,24,וּלְ[יֹ]שְׁמָעֵ֣אל,יֹ,רִ,יִ,,certeza
+afc345ebc8,leitura,vogais,24,וּלְיֹ[שְׁ]מָעֵ֣אל,שְׁ,שְ,שְׁ,,certeza
+a4ab7d5f3c,leitura,consoantes,24,יְ֠הוֹחָ[הָ],הָ,מָו,נָן,,certeza
+e21910e998,variante?,acentos,25,וְ[לַ]עֲדַרְיָ֨הוּ,לַ,לַ,לַֽ,,certeza
+891063ba34,conferir,,25,וְלַ[עֲ]דַרְיָ֨הוּ,עֲ,עֲ,עֲ,,certeza
+f58ce7929a,leitura,consoantes,25,וְלַעֲ[דַ]רְיָ֨הוּ,דַ,זַ,זַ,,certeza
+aaf4d559f7,leitura,consoantes,25,[ע]וֹבֵ֗ד,ע,צ,ע,,certeza
+936b336147,leitura,acentos,25,עוֹ[בֵ֗]ד,בֵ֗,בֵ֜,בֵ֜,,certeza
+11b806bbb8,conferir,,26,מַ[עֲ]שֵׂיָ֧הוּ,עֲ,עֲ,עֲ,,certeza
+de8871c1ee,leitura,vogais acentos,26,[בֶ֥],בֶ֥,בֵ֥,בֶ,,certeza
+aaa72643a6,leitura,consoantes,26,[עֲ־]דיָ֥הוּ,עֲ־,איַ,ן־עֲ,,certeza
+c8366b8a5e,variante?,vogais,26,עֲ־[ד]יָ֥הוּ,ד,ד,דָ,,certeza
+05716c6d95,variante?,acentos,26,עֲ־ד[יָ֥]הוּ,יָ֥,יָ֥,יָ֛,,certeza
+86a6bd1aa7,leitura,vogais,26,[וְ]אֶ֣ת־,וְ,ו,וְ,,certeza
+7dfbfeb60b,leitura,consoantes,26,וְ[אֶ֣ת־],אֶ֣ת־,שַ֣ר֣,אֶת־,,certeza
+ac5871c8db,conferir,,27,[אֱ]לִישָׁפָ֥ט,אֱ,אֱ,אֱ,,certeza
+5018368a96,leitura,vogais,27,אֱלִישָׁ[פָ֥]ט,פָ֥,פָּ֥,פָ֥,,certeza
+1d4a1baec5,leitura,consoantes,27,אֱלִישָׁפָ֥[ט],ט,,ט,,certeza
+3f12d119d3,leitura,consoantes,27,בֶּ[דִ־]כְרִ֖י,דִ־,ןִ,ן־זִ,,certeza

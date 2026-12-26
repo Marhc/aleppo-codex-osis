@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p438-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.26">
+<verse osisID="1Chr.26.14"><milestone type="line" n="18"/>וַיִּפֹּל הַגּוֹרָל מִזְרָחָה <milestone type="line" n="19"/><seg type="x-duvidosa">לְשֶׁלֶמְָוּוְבַרְאָהוּ</seg> <seg type="x-duvidosa">ו<milestone type="line" n="20"/>אֵהכְּשֶׁכֶל</seg> הִפִּילוּ גּוֹרָלוֹת <milestone type="line" n="21"/>וַיֵּצֵא <seg type="x-duvidosa">גוֹרָלוֹ</seg> צָפוֹנָה</verse>
+<verse osisID="1Chr.26.15"><seg type="x-duvidosa">לְעֹבֵ<milestone type="line" n="22"/>בֱּד</seg> <seg type="x-duvidosa">אֱדֹם</seg> <seg type="x-duvidosa">נֶגְבָּה</seg> וּלְבָנָיו בֵּית <milestone type="line" n="23"/><seg type="x-duvidosa">הָאֲסֻפִּים</seg></verse>
+<verse osisID="1Chr.26.16"><seg type="x-duvidosa">לְשֻׁפִּים</seg> <seg type="x-duvidosa">וּלְחֹסָה</seg> <milestone type="line" n="24"/><seg type="x-duvidosa">לַמַּעֲרָב</seg> עִם שַׁעַר שַׁלֶּכֶת <milestone type="line" n="25"/>בַּמְסִלָּה הָעוֹלָה מִשְׁמָר <milestone type="line" n="26"/>לְעֻמַּת מִשְׁמָר</verse>
+<verse osisID="1Chr.26.17"><milestone type="line" n="27"/>לַמִּזְרָח הַלְוִיִּם שִׁשָּׁה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

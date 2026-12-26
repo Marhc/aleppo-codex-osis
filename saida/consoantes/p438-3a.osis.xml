@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p438-3a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.26">
+<verse osisID="1Chr.26.17"><milestone type="line" n="1"/>לצפונה ליום ארבעה <milestone type="line" n="2"/><seg type="x-duvidosa">לנגבה</seg> ליום ארבעה <milestone type="line" n="3"/>ולאספים שנים <seg type="x-duvidosa">שנים</seg></verse>
+<verse osisID="1Chr.26.18"><milestone type="line" n="4"/>לפרבר למערב ארבעה <milestone type="line" n="5"/><seg type="x-duvidosa">למסלה</seg> שנים <seg type="x-duvidosa">לפרבד</seg></verse>
+<verse osisID="1Chr.26.19"><milestone type="line" n="6"/><seg type="x-duvidosa">לה</seg> מחלקות השערים <milestone type="line" n="7"/>לבני הקרחי ולבני מררי</verse>
+<verse osisID="1Chr.26.20"><milestone type="line" n="8"/><seg type="x-duvidosa">והלויםא</seg> חיה על אוצרות <milestone type="line" n="9"/>בית האלהים <seg type="x-duvidosa">ולאצרות</seg> <milestone type="line" n="10"/>הקדשים</verse>
+<verse osisID="1Chr.26.21">בני <milestone type="line" n="11"/>לעדן בני הגרשני ללעדן <milestone type="line" n="12"/>ראשי האבות ללעדן <milestone type="line" n="13"/>הגרשני <seg type="x-duvidosa">יחיאלי</seg></verse>
+<verse osisID="1Chr.26.22"><milestone type="line" n="14"/>בני <seg type="x-duvidosa">יחיאלי</seg> זתם <milestone type="line" n="15"/>ויואל אחיו על אצרות <milestone type="line" n="16"/>בית <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="1Chr.26.23">לעמרמי <milestone type="line" n="17"/>ליצהרי לחברוני <seg type="x-duvidosa">לעזיאלי</seg></verse>
+<verse osisID="1Chr.26.24"><milestone type="line" n="18"/>ושבאל בן גרשום בן <milestone type="line" n="19"/>משה נגיד על האצרות</verse>
+<verse osisID="1Chr.26.25"><milestone type="line" n="20"/>ואחיו <seg type="x-duvidosa">לאליעזר</seg> <milestone type="line" n="21"/>רחביהו בנו <seg type="x-duvidosa">וישעיהו</seg> ב <milestone type="line" n="22"/><seg type="x-duvidosa">נו</seg> <seg type="x-duvidosa">וירם</seg> בנו וזכרי בנוו <seg type="x-ketiv">שלמות</seg><note type="variant" subType="x-incerta"><catchWord>שלמות</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="23"/>בנו</verse>
+<verse osisID="1Chr.26.26">הוא שלמות <seg type="x-duvidosa">ואחיו</seg> <milestone type="line" n="24"/>על כל אצרות הקדשים <milestone type="line" n="25"/>אשר <seg type="x-duvidosa">הקדיש</seg> דויד <milestone type="line" n="26"/>המלך וראשי האבות <milestone type="line" n="27"/>לשרי האלפים <seg type="x-duvidosa">והמאות</seg> <milestone type="line" n="28"/>ושרי הצבא</verse>
+<verse osisID="1Chr.26.27">מן המלחמות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

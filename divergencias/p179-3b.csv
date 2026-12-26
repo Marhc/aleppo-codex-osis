@@ -1,0 +1,33 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+8dc5cfc263,conferir,,20,אַ[חֲ]רֵ֖י,חֲ,חֲ,חֲ,,certeza
+9821218af3,conferir,,21,אַ[חְ]אָ֥ב,חְ,חְ,חְ,,certeza
+4deb14147d,conferir,,21,[אֲ]חַזְיָ֡ה,אֲ,אֲ,אֲ,,certeza
+3c8fd2bfe6,leitura,vogais,21,אֲ[חַ]זְיָ֡ה,חַ,חֲ,חַ,,certeza
+e5649c894b,leitura,consoantes,21,אֲחַזְ[יָ֡]ה,יָ֡,וָ֔,יָ֜,,certeza
+6ba1aa1c4d,leitura,consoantes,22,הַשְּׂ[בָ]כָ֗ה,בָ,כָ,בָ,,certeza
+45dbe80248,leitura,consoantes,22,[בַּ]עֲלִית֛וֹ,בַּ,כַּ֥,בַּ,,certeza
+06381c2549,conferir,,22,בַּ[עֲ]לִית֛וֹ,עֲ,עֲ,עֲ,,certeza
+5fb7f65455,leitura,acentos,22,בַּעֲ[לִ]ית֛וֹ,לִ,לִ֔,לִ,,certeza
+c71d834bf4,variante?,vogais,22,בַּעֲלִ[י]ת֛וֹ,י,י,יָּ,,certeza
+e4d56d65c7,conferir,,22,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+423d0ae7e9,variante?,acentos,22,אֲ[שֶׁ֣]ר,שֶׁ֣,שֶׁ֣,שֶׁ֥,,certeza
+9cbbeecdef,leitura,consoantes,23,וַיִּשְׁלַ֣[ה],ה,ח,ח,,certeza
+4187cd626f,leitura,vogais,24,[מָ]לְאָבִ֗ים,מָ,מַ,מַ,,certeza
+ce0c560f18,variante?,consoantes,24,מָלְאָ[בִ֗]ים,בִ֗,בִ֗,כִ֔,,certeza
+31e0eedee3,leitura,acentos,24,וַ[יֹּ]אמֶר,יֹּ,יֹּ֤,יֹּ֤,,certeza
+530f90672a,leitura,vogais acentos,24,[אֱ]לֵהֶם֨,אֱ,אָ֤,אֲ,,certeza
+7aa8c15af0,leitura,vogais,24,אֱלֵ[הֶ]ם֨,הֶ,הְ,הֶ,,certeza
+9637106e5c,leitura,consoantes,24,אֱלֵהֶ[ם֨],ם֨,ס֣֨,ם֙,,certeza
+76f8f25bdc,variante?,consoantes,25,זְבוּ[כ֨],כ֨,כ֨,ב֙,,certeza
+b43e9db62b,conferir,,26,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+fc042c2800,leitura,vogais,26,אֶ[חְ]יֶ֖ה,חְ,חֱ,חְ,,certeza
+203f16025c,leitura,vogais,27,[מִ]חֳלִ֥חֶ֖ה,מִ,מַּ,מֵ,,certeza
+3267830e5a,leitura,vogais,27,מִ[חֳ]לִ֥חֶ֖ה,חֳ,חֲ,חֳ,,certeza
+38bd939e7b,leitura,consoantes,27,מִחֳלִ֥[חֶ֖ה],חֶ֖ה,יזֶל,יזֶֽה,,certeza
+7ea6ae9761,leitura,vogais acentos,28,וּמַלְ[אֶ֣]ךְ,אֶ֣,אֶ֥,אַ֣,,certeza
+c530bc44e4,leitura,vogais acentos,28,יְה[וָ֗]ה,וָ֗,וּ,וָ֗,,certeza
+e642e1e326,leitura,consoantes,28,יְהוָ֗[]ה,,וָ֜,,,certeza
+0becd89a7b,variante?,vogais,28,[דִ]בֵּר֨,דִ,דִ,דִּ,,certeza
+152e456fd1,leitura,consoantes,28,דִ[בֵּ]ר֨,בֵּ,כֵּ,בֶּ,,certeza
+a6d9f1d2c9,leitura,vogais,28,[אָ]ר־,אָ,אֵ,אֶ,,certeza
+565e130532,leitura,consoantes,28,אָ[ר־],ר־,ל,ל־,,certeza
