@@ -160,6 +160,10 @@ def buscar(t, livro):
         return f.read()
 
 
+# versículos dos textos de comparação que Alepo não traz: na foto, a linha seguinte à do anterior já é a do posterior. Não é folha perdida
+OMITIDOS = {'Josh': ('21:36–37', ('Josh.21.36', 'Josh.21.37'))}
+
+
 def livro_controle(livro, texto=None):
     """Um livro de um texto registrado, conferido pelo SHA-256 e sempre em OSIS."""
     texto = texto or arranjo()['controle']
@@ -180,8 +184,12 @@ def livro_controle(livro, texto=None):
     if sha256(dados) != t['sha256'][livro]:
         raise SystemExit(f'{texto}/{livro}: SHA-256 não confere; se o texto vem da internet, apague .cache e tente de novo')
     if t.get('formato') == 'mam-json':
-        return mam_em_osis(dados, livro, t['arquivos'][livro][1])
-    return linhas_em_osis(dados, livro) if t.get('formato') == 'linhas' else dados
+        dados = mam_em_osis(dados, livro, t['arquivos'][livro][1])
+    elif t.get('formato') == 'linhas':
+        dados = linhas_em_osis(dados, livro)
+    for v in OMITIDOS.get(livro, ('', ()))[1]:
+        dados = re.sub(rf'<verse osisID="{v}">.*?</verse>\s*'.encode() if isinstance(dados, bytes) else rf'<verse osisID="{v}">.*?</verse>\s*', b'' if isinstance(dados, bytes) else '', dados, flags=re.S)
+    return dados
 
 
 def mam_em_osis(dados, livro, parte):
@@ -1226,14 +1234,14 @@ def faltam_exames(col, div, ex):
 def curtos(livro):
     """Versículos em que a leitura tem 10 letras ou mais a menos que o controle, quase sempre uma linha que o programa não achou na foto,
     ou 8 ou mais a mais, quase sempre um trecho repetido.
-    Ficam fora os que têm lacuna e os vizinhos de folha perdida."""
+    Dos curtos, ficam fora os que têm lacuna e os vizinhos de folha perdida."""
     final, donos = montar(livro)[:2]
     tem = collections.Counter(v for s, v in zip(final, donos) if 'א' <= s['c'] <= 'ת')
     lac = {v for s, v in zip(final, donos) if s['c'] == LACUNA}
     texto = lambda e: '' if e.tag == NS + 'note' else (e.text or '') + ''.join(texto(x) + (x.tail or '') for x in e)
     vs = [(v.get('osisID'), len(re.findall('[א-ת]', texto(v)))) for v in ET.fromstring(livro_controle(livro['livro'], arranjo(next(c for c in colunas() if c['coluna'] == livro['colunas'].split()[0]))['controle'])).iter(NS + 'verse')]
     borda = lambda i: any(v not in tem for v, _ in vs[max(i - 1, 0):i + 2])
-    return [v.split('.', 1)[1].replace('.', ':') for i, (v, n) in enumerate(vs) if v in tem and (n - tem[v] >= 10 or tem[v] - n >= 8) and v not in lac and not borda(i)]
+    return [v.split('.', 1)[1].replace('.', ':') for i, (v, n) in enumerate(vs) if v in tem and (n - tem[v] >= 10 and v not in lac and not borda(i) or tem[v] - n >= 8)]
 
 
 def prontos():
@@ -1367,7 +1375,7 @@ def notas_sozinho(livro, m):
 
 - **Pode ter erros.** Serve para consulta e para quem quiser ajudar a rever; não o cite como leitura segura do códice.
 - Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
-- Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}
+- Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}{f' O códice não traz {OMITIDOS[L][0]}, e não é folha perdida: o texto passa direto ao versículo seguinte.' if L in OMITIDOS else ''}
 """ + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
 - O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
 
@@ -1377,7 +1385,7 @@ def notas_sozinho(livro, m):
 
 - **It may contain errors.** Use it for consultation, or to help review it; do not cite it as a secure reading of the codex.
 - Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
-- Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}
+- Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}{f' The codex does not have {OMITIDOS[L][0]}, and no leaf is lost there: the text goes straight on to the next verse.' if L in OMITIDOS else ''}
 """ + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
 - The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
 
