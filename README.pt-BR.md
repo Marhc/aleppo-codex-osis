@@ -38,7 +38,7 @@ python3 aleppo.py estado
 2. `python3 aleppo.py novo COLUNA`
 3. Preencha `leituras/COLUNA/A.txt` e `B.txt` com dois leitores diferentes, usando `prompts/leitura.md`. Depois, `A-margem.txt` e `B-margem.txt`, com `prompts/margem.md`.
 4. `python3 aleppo.py registrar COLUNA A nome-do-leitor versao` e o mesmo para `B`, `A-margem` e `B-margem`.
-   Para usar uma IA por chave de API ou um programa, troque os passos 3 e 4 por `python3 aleppo.py ler COLUNA A gemini` (ou `claude`, `chatgpt`, `local`), ou rode a automação **ler** no GitHub. O [modelo treinado em Alepo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v2) chama-se `kraken-alepo`, só faz a parte `B` e, no seu computador, pede `pip install -r leitor/requisitos.txt`. Detalhes em [ARRANJOS.md](ARRANJOS.md).
+   Para usar uma IA por chave de API ou um programa, troque os passos 3 e 4 por `python3 aleppo.py ler COLUNA A gemini` (ou `claude`, `chatgpt`, `local`), ou rode a automação **ler** no GitHub. O [modelo treinado em Alepo](https://github.com/Marhc/aleppo-codex-osis/releases/tag/leitor-v2) chama-se `kraken-alepo`, só faz a parte `B` e, no seu computador, pede `pip install -r leitor/requisitos.txt`. Detalhes em [ARRANJOS.md](ARRANJOS.md). A sequência de verificações de cada livro está em [ROTEIRO.md](ROTEIRO.md).
 5. `python3 aleppo.py gerar COLUNA`
 6. Revise em `revisao/COLUNA.html`, ponha o CSV em `decisoes/COLUNA/` e rode `gerar` de novo.
 
