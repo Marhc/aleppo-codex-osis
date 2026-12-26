@@ -1990,9 +1990,12 @@ def main(a):
                 if sem_nota(c):
                     print(c['coluna'])
     elif cmd == 'fila' and r[:1] == ['exame'] and len(r) == 2:
-        for c in filter(pronta, colunas()):
-            if r[1] in arranjo(c).get('examinadores', ()) and not os.path.exists(P('exames', c['coluna'], r[1] + '.json')):
-                print(c['coluna'])
+        cs = [c for c in filter(pronta, colunas()) if r[1] in arranjo(c).get('examinadores', ()) and not os.path.exists(P('exames', c['coluna'], r[1] + '.json'))]
+        # primeiro as que seguram um livro: falta-lhes outro examinador, e um ponto pede dois
+        falta = lambda c: any(not os.path.exists(P('exames', c['coluna'], n + '.json')) for n in arranjo(c)['examinadores'] if n != r[1])
+        segura = {c['coluna'] for c in cs if falta(c) and faltam_exames(c, triar(c, divergencias(c), {}), exames(c))}
+        for c in sorted(cs, key=lambda c: c['coluna'] not in segura):
+            print(c['coluna'])
     elif cmd == 'controle' and len(r) <= 1:
         total, texto = 0, r[0] if r else None
         for l in sorted(trava(texto)['sha256']):

@@ -68,7 +68,7 @@ jobs:
             fi
             [ -n "$c" ] || { echo "fila vazia"; break; }
             timeout $((fim - SECONDS + 600)) python aleppo.py examinar "$c" "$EXAMINADOR" || { echo "::warning::parou em $c; o próximo horário retoma"; break; }
-            git add exames && git commit -qm "Exame de $c ($EXAMINADOR)"
+            git add exames; git diff --cached --quiet || git commit -qm "Exame de $c ($EXAMINADOR)"
             for vez in 1 2 3 4 5 6 7 8 9; do git pull -q --rebase && git push -q && break; sleep 7; done
           done
       - if: always()
