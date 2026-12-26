@@ -206,7 +206,8 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
         faixa[k] = [(q, o) for q, o in zip(ls, localizar(lidas, texto, indice)) if o]
     if not all(faixa.values()):
         return []
-    altura = max(q['base'] for q in achadas)
+    import cv2
+    altura = cv2.imread(foto).shape[0]
     out = []
     for k in sorted(por):
         certas = faixa[k]
