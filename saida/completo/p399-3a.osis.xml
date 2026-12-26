@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p399-3a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Hab">
+<chapter osisID="Hab.2">
+<verse osisID="Hab.2.13"><milestone type="line" n="1"/><seg type="x-duvidosa">מֵאֵ֖ת</seg> יְהוָ֣ה <seg type="x-duvidosa">צְבָא֑וֹת</seg> וְיִֽיגְע֤וּ <milestone type="line" n="2"/>עַמִּים֙ בְּדֵי־אֵ֔שׁ וּלְאֻמִּ֖ים <milestone type="line" n="3"/>בְּדֵי־רִ֥יק יִעָֽפוּ</verse>
+<verse osisID="Hab.2.14">כִּ֚י תִּמָּלֵ֣א <milestone type="line" n="4"/>הָאָ֔רֶץ לָדַ֖עַת אֶת־כְּב֣וֹד <milestone type="line" n="5"/>יְהוָ֑ה כַּמַּ֖יִם יְכַסּ֥וּ עַל־יָֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

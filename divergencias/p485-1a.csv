@@ -1,0 +1,36 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+aecbc00efd,leitura,consoantes,1,וַ[וֶּ֛]גֶל,וֶּ֛,זֵּ,יֶּ֛,,certeza
+ff512c5abd,leitura,acentos,1,וַוֶּ֛[גֶ]ל,גֶ,גֶ֖,גֶ,,certeza
+256d3d6f64,variante?,acentos,1,[וַ]יִּ֥הְיוּ־,וַ,וַ,וַֽ,,certeza
+4f6392c042,leitura,acentos,1,וַ[יִּ֥]הְיוּ־,יִּ֥,יִּ,יִּ,,certeza
+b07c850dc3,conferir,,1,וַיִּ֥[הְ]יוּ־,הְ,הְ,הְ,,certeza
+5d37736cc2,conferir,,2,לַ[עֲ]בָדִ֔ים,עֲ,עֲ,עֲ,,certeza
+36dec0c3b0,leitura,vogais,2,לְמַלֹּ֤א[ו]ת,ו,וּ,ו,,certeza
+ffb03721bd,leitura,consoantes,3,[דָ]צְתָ֥ה,דָ,רָ,רָ,,certeza
+64962c5c6d,leitura,acentos,3,הָ[אָ֣]רֶץ,אָ֣,אָ֑,אָ֖,,certeza
+dd01980986,leitura,acentos,4,לְמַ[לֹּ֖]אות,לֹּ֖,לֹּ֥,לֹּ֖,,certeza
+cd9ac78f18,variante?,acentos,5,לְ[כ]וֹרֶשׁ֨,כ,כ,כ֨,,certeza
+2cd1b37c71,leitura,acentos,5,[מֶ֥]לֶךְ,מֶ֥,מֶ֣,מֶ֣,,certeza
+a0bd010e6e,leitura,consoantes,6,יִ[רְ]מְיָ֑הוּ,רְ,דְ,רְ,,certeza
+813c4907f2,variante?,acentos,6,הֵ[עִ֥]יר,עִ֥,עִ֥,עִ֣,,certeza
+45e3ee4055,leitura,vogais,6,הֵעִ֥י[ר],ר,רִ,ר,,certeza
+e0e3e2dcfa,variante?,acentos,6,יְה[וָ֔]ה,וָ֔,וָ֔,וָ֗,,certeza
+f9bc6482f1,leitura,acentos,7,[מֶ]לֶךְ־,מֶ,מֶ֥,מֶֽ,,certeza
+c6f129f575,leitura,consoantes,7,פָּרַ֔[ס],ס,ם,ס,,certeza
+1063a61a8f,conferir,,7,וַיַּ֥[עֲ]בֶר־,עֲ,עֲ,עֲ,,certeza
+35adc59f40,leitura,vogais,8,מַלְ[כ]וּת֔וֹ,כ,כִ,כ,,certeza
+ef5d69be9e,leitura,consoantes,8,מַלְכ[וּ]ת֔וֹ,וּ,י,וּ,,certeza
+17cbb7a10a,leitura,vogais,8,וְ[גַ]ם־,גַ,גַּ,גַ,,certeza
+540605f451,leitura,vogais acentos,8,[כֶּ֥]ה־,כֶּ֥,כֹּ֥,כֹּ,,certeza
+ddd8e3999a,variante?,acentos,9,[נָ֖]תַן,נָ֖,נָ֖,נָ֣,,certeza
+c808e36140,leitura,consoantes,9,נָ֖תַן[],,לִי,לִ֗י,,certeza
+0e6f416504,conferir,,10,[אֱ]לֹהֵ֣י,אֱ,אֱ,אֱ,,certeza
+db90c95f26,leitura,acentos,10,פָ[קַ֤]ד,קַ֤,קַ֣,קַ֤,,certeza
+bf63e1a5fc,leitura,acentos,10,לִבְ[נ֥]וֹת־,נ֥,נ,נֽ,,certeza
+91816650f7,conferir,,11,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+efbaa35e77,variante?,acentos,11,[בִּ]יהוּדָ֑ה,בִּ,בִּ,בִּֽ,,certeza
+c331ffa58a,variante?,acentos,11,[מִ]י־,מִ,מִ,מִֽ,,certeza
+7982d3d640,leitura,acentos,11,עַ[מּ֗]וֹ,מּ֗,מּ֔,מּ֗,,certeza
+298e10954b,conferir,,12,[אֱ]לֹהָ֛יו,אֱ,אֱ,אֱ,,certeza
+955c71c363,leitura,vogais acentos,12,וְיָ֥עַ[ל]סֹכוֹםהֵפע֑יזאֹל֗וֹ,ל,לִ֑,ל,,certeza
+3bfa4ea969,leitura,consoantes,12,וְיָ֥עַל[סֹכוֹםהֵפע֑יזאֹל֗וֹ],סֹכוֹםהֵפע֑יזאֹל֗וֹ,יםהֶטֶאֶיןיֹלוֹ,,,certeza

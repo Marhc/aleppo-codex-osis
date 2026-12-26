@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p485-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Chr">
+<chapter osisID="2Chr.36">
+<verse osisID="2Chr.36.19"><milestone type="line" n="1"/>להשחית</verse>
+<verse osisID="2Chr.36.20">ויגל השארית מן החרב אל בבל <seg type="x-duvidosa">ויהיו</seg> <milestone type="line" n="2"/>לו ולבניו לעבדים עד מלך מלכות פרס</verse>
+<verse osisID="2Chr.36.21">למלאות <milestone type="line" n="3"/>דבר יהוה בפי ירמיהו עד רצתה הארץ את <milestone type="line" n="4"/>שבתותיה כל ימי השמה שבתה למלאות שבעים <milestone type="line" n="5"/>שנה</verse>
+<verse osisID="2Chr.36.22">ובשנת אחת <seg type="x-duvidosa">לכורש</seg> מלך <milestone type="line" n="6"/>פרס לכלות דבר יהוה בפי ירמיהו <seg type="x-duvidosa">העיר</seg> <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="7"/>את רוח כורש <seg type="x-duvidosa">מלך</seg> פרס ויעבר קול בכל <milestone type="line" n="8"/>מלכותו וגם במכתב לאמר</verse>
+<verse osisID="2Chr.36.23"><seg type="x-duvidosa">כה</seg> אמר <milestone type="line" n="9"/>כורש מלך פרס כל ממלכות הארץ נתן <seg type="x-duvidosa">לי</seg> <milestone type="line" n="10"/>יהוה אלהי השמים והוא פקד עלי <seg type="x-duvidosa">לבנות</seg> לו <milestone type="line" n="11"/>בית בירושלם אשר <seg type="x-duvidosa">ביהודה</seg> מי בכם מכל עמו <milestone type="line" n="12"/>יהוה אלהיו עמו ויעל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

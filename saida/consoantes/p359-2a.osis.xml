@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p359-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ezek">
+<chapter osisID="Ezek.33">
+<verse osisID="Ezek.33.10"><milestone type="line" n="1"/>ישראל כן אמרתם לאמר <milestone type="line" n="2"/>כי פשעינו וחטאתינו עלינו <milestone type="line" n="3"/>ובם אנחנו נמקים ואיך <milestone type="line" n="4"/><seg type="x-duvidosa">נחיה</seg></verse>
+<verse osisID="Ezek.33.11">אמר אליהם חי <seg type="x-duvidosa">אני</seg> <milestone type="line" n="5"/>נאם <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg> אם <seg type="x-duvidosa">אחפץ</seg> <milestone type="line" n="6"/>במות הרשע כי אם <seg type="x-duvidosa">בשוב</seg> <milestone type="line" n="7"/>רשע מדרכו וחיה שובו <milestone type="line" n="8"/>שובו מדרכיכם הרעים <milestone type="line" n="9"/><seg type="x-duvidosa">ולמה</seg> <seg type="x-duvidosa">תמותו</seg> <seg type="x-duvidosa">בית</seg> ישראל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

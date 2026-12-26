@@ -8,9 +8,9 @@
 <div type="book" osisID="2Chr">
 <chapter osisID="2Chr.32">
 <verse osisID="2Chr.32.24"><milestone type="line" n="14"/>בימים ההם חלה <seg type="x-duvidosa">יחזקיהו</seg> <milestone type="line" n="15"/>עד למות ויתפלל אל יהוה <milestone type="line" n="16"/>ויאמר לו ומופת נתן לו</verse>
-<verse osisID="2Chr.32.25"><milestone type="line" n="17"/><seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">כגמל</seg> עליו <seg type="x-duvidosa">השיב<milestone type="line" n="18"/>וה</seg> <seg type="x-duvidosa">יחזקיהו</seg> כי גבה לבו <seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="19"/>עליו קצף ועל יהודה <milestone type="line" n="20"/>וירושלם</verse>
-<verse osisID="2Chr.32.26">ויכנע יחזקיהו <milestone type="line" n="21"/>בגבה <seg type="x-duvidosa">לבו</seg> הוא <seg type="x-duvidosa">וישבי</seg> <milestone type="line" n="22"/>ירושלם ולא בא עליהם <milestone type="line" n="23"/>קצף יהוה בימי יחזקיהו</verse>
-<verse osisID="2Chr.32.27"><milestone type="line" n="24"/>ויהי <seg type="x-duvidosa">ליחזקיהו</seg> עשר וכבוד <milestone type="line" n="25"/>הרבה מאד <seg type="x-duvidosa">ואצרות</seg> <seg type="x-duvidosa">עשה</seg> <milestone type="line" n="26"/>לו לכסף ולזהב <seg type="x-duvidosa">ולאבן</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">יקרה</seg> ולבשמים ולמגנים</verse>
+<verse osisID="2Chr.32.25"><milestone type="line" n="17"/><seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">כגמל</seg> עליו השיב <milestone type="line" n="18"/>יחזקיהו כי גבה לבו <seg type="x-duvidosa">ויהי</seg> <milestone type="line" n="19"/>עליו קצף ועל יהודה <milestone type="line" n="20"/>וירושלם</verse>
+<verse osisID="2Chr.32.26">ויכנע יחזקיהו <milestone type="line" n="21"/><seg type="x-duvidosa">בגבה</seg> לבו הוא <seg type="x-duvidosa">וישבי</seg> <milestone type="line" n="22"/>ירושלם ולא בא עליהם <milestone type="line" n="23"/>קצף יהוה <seg type="x-duvidosa">בימי</seg> <seg type="x-duvidosa">יחזקיהו</seg></verse>
+<verse osisID="2Chr.32.27"><milestone type="line" n="24"/>ויהי <seg type="x-duvidosa">ליחזקיהו</seg> עשר וכבוד <milestone type="line" n="25"/>הרבה מאד <seg type="x-duvidosa">ואצרות</seg> <seg type="x-duvidosa">עשה</seg> <milestone type="line" n="26"/>לו לכסף ולזהב ולאבן<milestone type="line" n="27"/>יקרה ולבשמים <seg type="x-duvidosa">ולמגנים</seg></verse>
 </chapter>
 </div>
 </osisText>
