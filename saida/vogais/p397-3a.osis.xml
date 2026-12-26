@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p397-3a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Nah">
 <chapter osisID="Nah.2">
-<verse osisID="Nah.2.10"><milestone type="line" n="1"/>בֹּזּוּ כֶסֶף <seg type="x-duvidosa">בֹּזּוּ</seg> זָהָב וְאֵין קֵצֶה <milestone type="line" n="2"/>לַתְּכוּנָה כָּבֹד מִכֹּל כְּלִי <milestone type="line" n="3"/>חֶמְדָּה</verse>
+<verse osisID="Nah.2.10"><milestone type="line" n="1"/>בֹּזּוּ כֶסֶף בֹּזּוּ זָהָב וְאֵין קֵצֶה <milestone type="line" n="2"/>לַתְּכוּנָה כָּבֹד מִכֹּל כְּלִי <milestone type="line" n="3"/>חֶמְדָּה</verse>
 <verse osisID="Nah.2.11">בּוּקָה וּמְבוּקָה <milestone type="line" n="4"/>וּמְבֻלָּקָה וְלֵב נָמֵס וּפִק <milestone type="line" n="5"/>בִּרְכַּיִם וְחַלְחָלָה בְּכָל <milestone type="line" n="6"/>מָתְנַיִם וּפְנֵי כֻלָּם קִבְּצוּ <milestone type="line" n="7"/>פָארוּר</verse>
 <verse osisID="Nah.2.12">אַיֵּה מְעוֹן אֲרָיוֹת <milestone type="line" n="8"/>וּמִרְעֶה הוּא לַכְּפִרִים <milestone type="line" n="9"/>אֲשֶׁר הָלַךְ אַרְיֵה לָבִיא <milestone type="line" n="10"/>שָׁם גּוּר אַרְיֵה וְאֵין מַחֲרִיד</verse>
 <verse osisID="Nah.2.13"><milestone type="line" n="11"/>אַרְיֵה טֹרֵף בְּדֵי גֹרוֹתָיו <milestone type="line" n="12"/>וּמְחַנֵּק לְלִבְאֹתָיו וַיְמַלֵּא <milestone type="line" n="13"/>טֶרֶף חֹרָיו וּמְעֹנֹתָיו טְרֵפָה</verse>
@@ -16,7 +16,7 @@
 <chapter osisID="Nah.3">
 <verse osisID="Nah.3.1"><milestone type="line" n="20"/>הוֹי עִיר דָּמִים כֻּלָּהּ כַּחַשׁ <milestone type="line" n="21"/>פֶּרֶק מְלֵאָה לֹא יָמִישׁ <milestone type="line" n="22"/>טָרֶף</verse>
 <verse osisID="Nah.3.2">קוֹל שׁוֹט וְקוֹל <milestone type="line" n="23"/>רַעַשׁ אוֹפָן וְסוּס דֹּהֵר <milestone type="line" n="24"/>וּמֶרְכָּבָה מְרַקֵּדָה</verse>
-<verse osisID="Nah.3.3">פָּרָשׁ <milestone type="line" n="25"/>מַעֲלֶה וְלַהַב חֶרֶב וּבְרַק <milestone type="line" n="26"/>חֲנִית וְרֹב חָלָל וְכֹבֶד פָּגֶר <milestone type="line" n="27"/>וְאֵין קֵצֶה לַגְּוִיָּה <seg type="x-ketiv"><seg type="x-duvidosa">יְכָשְׁלוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יכשלו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="28"/>בִּגְוִיָּתָם</verse>
+<verse osisID="Nah.3.3">פָּרָשׁ <milestone type="line" n="25"/>מַעֲלֶה וְלַהַב חֶרֶב וּבְרַק <milestone type="line" n="26"/>חֲנִית וְרֹב חָלָל וְכֹבֶד פָּגֶר <milestone type="line" n="27"/>וְאֵין קֵצֶה לַגְּוִיָּה <seg type="x-ketiv">יְכָשְׁלוּ</seg><note type="variant"><catchWord>יכשלו</catchWord><rdg type="x-qere">וכשלו</rdg></note> <milestone type="line" n="28"/>בִּגְוִיָּתָם</verse>
 <verse osisID="Nah.3.4">מֵרֹב זְנוּנֵי זוֹנָה</verse>
 </chapter>
 </div>

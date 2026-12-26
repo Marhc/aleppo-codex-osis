@@ -3,19 +3,19 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p397-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Nah">
 <chapter osisID="Nah.2">
-<verse osisID="Nah.2.1"><milestone type="line" n="1"/>הנה על ההרים רגלי <milestone type="line" n="2"/>מבשר משמיע שלום <milestone type="line" n="3"/>חגי יהודה חגיך שלמי <milestone type="line" n="4"/>נדריך כי לא יוסיף עוד <milestone type="line" n="5"/><seg type="x-ketiv">לעבור</seg><note type="variant" subType="x-incerta"><catchWord>לעבור</catchWord><rdg type="x-qere-sem-nota"/></note> בך בליעל כלה <milestone type="line" n="6"/>נכרת</verse>
-<verse osisID="Nah.2.2">עלה מפיץ על <milestone type="line" n="7"/>פניך נצור <seg type="x-duvidosa">מצרה</seg> <seg type="x-duvidosa">צפה</seg> <milestone type="line" n="8"/>דרך חזק מתנים אמץ <milestone type="line" n="9"/>כח מאד</verse>
-<verse osisID="Nah.2.3">כי שב <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="10"/>את גאון יעקב כגאון <milestone type="line" n="11"/>ישראל כי בקקום <seg type="x-duvidosa">בקקים</seg> <milestone type="line" n="12"/>וזמריהם שחתו</verse>
-<verse osisID="Nah.2.4">מגן <milestone type="line" n="13"/>גבריהו מאדם <seg type="x-duvidosa">אנשי</seg> חיל <milestone type="line" n="14"/>מתלעים באש <seg type="x-duvidosa">פלדות</seg> <milestone type="line" n="15"/>הרכב ביום הכינו והברשים <milestone type="line" n="16"/>הרעלו</verse>
-<verse osisID="Nah.2.5">בחוצות <seg type="x-duvidosa">יתהוללו</seg> <milestone type="line" n="17"/>הרכב ישתקשקון <milestone type="line" n="18"/>ברחבות מראיהן כלפידם <milestone type="line" n="19"/>כברקים ירוצצו</verse>
-<verse osisID="Nah.2.6">יזכר <milestone type="line" n="20"/>אדיריו יכשלו <seg type="x-ketiv">בהלכותם</seg><note type="variant" subType="x-incerta"><catchWord>בהלכותם</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="21"/>ימהרו חומתה והכן הסכך</verse>
+<verse osisID="Nah.2.1"><milestone type="line" n="1"/>הנה על ההרים רגלי <milestone type="line" n="2"/>מבשר משמיע שלום <milestone type="line" n="3"/>חגי יהודה חגיך שלמי <milestone type="line" n="4"/>נדריך כי לא יוסיף עוד <milestone type="line" n="5"/>לעבור בך בליעל כלה <milestone type="line" n="6"/>נכרת</verse>
+<verse osisID="Nah.2.2">עלה מפיץ על <milestone type="line" n="7"/>פניך נצור מצורה צפה <milestone type="line" n="8"/>דרך חזק מתנים אמץ <milestone type="line" n="9"/>כח מאד</verse>
+<verse osisID="Nah.2.3">כי שב יהוהה <milestone type="line" n="10"/>את גאון יעקב כגאון <milestone type="line" n="11"/>ישראל כי בקקום בקקים <milestone type="line" n="12"/>וזמריהם שחתו</verse>
+<verse osisID="Nah.2.4">מגן <milestone type="line" n="13"/>גבריהו מאדם אנשי חיל <milestone type="line" n="14"/>מתלעים באש פלדת <milestone type="line" n="15"/>הרכב ביום הכינו והברשים <milestone type="line" n="16"/>הרעלו</verse>
+<verse osisID="Nah.2.5">בחוצות יתהוללו <milestone type="line" n="17"/>הרכב ישתקשקון <milestone type="line" n="18"/>ברחבות מראיהן כלפידים <milestone type="line" n="19"/>כברקים ירוצצו</verse>
+<verse osisID="Nah.2.6">יזכר <milestone type="line" n="20"/>אדיריו יכשלו <seg type="x-ketiv">בהלכותם</seg><note type="variant"><catchWord>בהלכותם</catchWord><rdg type="x-qere">בהליכתם</rdg></note> <milestone type="line" n="21"/>ימהרו חומתה והכן הסכך</verse>
 <verse osisID="Nah.2.7"><milestone type="line" n="22"/>שערי הנהרות נפתחו <milestone type="line" n="23"/>וההיכל נמוג</verse>
-<verse osisID="Nah.2.8">והצב גלתה <milestone type="line" n="24"/>העלתה ואמהתיה <seg type="x-duvidosa">מנהגות</seg> <milestone type="line" n="25"/>כקול יונים <seg type="x-duvidosa">מתפפת</seg> על <milestone type="line" n="26"/>לבבהן</verse>
-<verse osisID="Nah.2.9"><seg type="x-duvidosa">ונינוה</seg> כברכת מים <milestone type="line" n="27"/>מימי היא והמה נסים <milestone type="line" n="28"/>עמדו עמדו ואין מפנה</verse>
+<verse osisID="Nah.2.8">והצב גלתה <milestone type="line" n="24"/>העלתה ואמהתיה מנהגות <milestone type="line" n="25"/>כקול יונים מתפפת על <milestone type="line" n="26"/>לבבהן</verse>
+<verse osisID="Nah.2.9">ונינוה כברכת מים <milestone type="line" n="27"/>מימי היא והמה נסים <milestone type="line" n="28"/>עמדו עמדו ואין מפנה</verse>
 </chapter>
 </div>
 </osisText>
