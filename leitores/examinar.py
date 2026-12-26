@@ -98,6 +98,7 @@ def pontos(col, nome=None):
     div = A.triar(col, A.divergencias(col, dados))
     if A.arranjo(col).get('certeza'):                       # aqui quem separa é a certeza dos leitores; no texto de calibração, um corte só
         corte = .95 if col['coluna'].startswith('cal') else A.arranjo(col)['examinadores'].get(nome, .95)
+        corte = float(os.environ.get('CORTE') or corte)      # exame extra, até outra certeza
         return dados[0], [d for d in div if d.get('triagem') == 'certeza' and 0 < d['certeza_leitores'] < corte and len(opcoes(d)) > 1]
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
@@ -109,7 +110,7 @@ def main(nome_col, nome=None):
     if not nome:
         raise SystemExit('a coluna precisa estar em colunas.csv, com um arranjo que tenha "examinador"')
     ficha, alvo = A.ficha('leitores', nome), A.P('exames', nome_col, nome)
-    if os.path.exists(alvo + '.json'):
+    if os.path.exists(alvo + '.json') and not os.environ.get('CORTE'):
         raise SystemExit('exame já gravado; não se altera')
     chave = os.environ.get(ficha.get('chave') or '', '')
     if ficha['tipo'] != 'api' or ficha.get('chave') and not chave:

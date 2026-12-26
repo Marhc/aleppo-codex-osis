@@ -16,6 +16,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
+  primeira LIVRO      escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
                       GitHub que publicou o comentário, e não algo que o texto diga; com --conferir, não grava;
                       com --reexame, são as respostas do primeiro revisor aos pontos em que a maioria discorda dele
@@ -1531,7 +1532,7 @@ ISSUES = 'https://github.com/Marhc/aleppo-codex-osis/issues?q='
 PAGINAS = 'https://marhc.github.io/aleppo-codex-osis/'
 
 
-def pagina_livro(livro, ev=None):
+def pagina_livro(livro, ev=None, primeira=False):
     """Página de segunda revisão de um livro inteiro. Não diz o que o primeiro revisor decidiu, nem quais pontos ele decidiu."""
     F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
     v = lambda t: [(s['c'], forma(s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t)]
@@ -1577,7 +1578,7 @@ def pagina_livro(livro, ev=None):
             ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
                           'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})
-    dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens}
+    dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens, **({'primeira': 1} if primeira else {})}
     with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
         t = f.read()
     return t.replace('__TITULO__', html.escape(f'{livro["nome"]} / {livro["nome_en"]}')).replace('__DADOS__', json.dumps(dados, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
@@ -1968,6 +1969,9 @@ def main(a):
         importar(r[0], r[1], r[2:] == ['--conferir'], r[2:] == ['--reexame'])
     elif cmd == 'reexame' and len(r) == 1:
         reexaminar(next(x for x in livros() if x['livro'] == r[0]))
+    elif cmd == 'primeira' and len(r) == 1:
+        os.makedirs(P('revisao', 'primeira'), exist_ok=True)
+        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos() if x['livro'] == r[0]), {}, True))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)

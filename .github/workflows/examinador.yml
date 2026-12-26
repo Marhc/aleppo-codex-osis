@@ -9,6 +9,8 @@ on:
         description: "só para comparar: outra ficha de leitores/ (vazio: a do arranjo, na fila)"
       colunas:
         description: "com outro examinador: que colunas, separadas por espaço"
+      corte:
+        description: "com colunas: examina de novo até esta certeza (ex.: 0.9), e não só até a do arranjo"
   schedule:
     - cron: '43 */2 * * *'
 permissions:
@@ -27,6 +29,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       EXAMINADOR: ${{ matrix.nome }}
       COLUNAS: ${{ inputs.colunas }}
+      CORTE: ${{ inputs.corte }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -55,7 +58,9 @@ jobs:
           fim=$((SECONDS + 18000))
           while [ $SECONDS -lt $fim ]; do
             git pull -q --rebase
-            if [ -n "$COLUNAS" ]; then
+            if [ -n "$CORTE" ]; then
+              c=$(echo "$COLUNAS" | cut -d' ' -f1); COLUNAS=$(echo "$COLUNAS" | cut -s -d' ' -f2-)
+            elif [ -n "$COLUNAS" ]; then
               c=$(for x in $COLUNAS; do [ -e "exames/$x/$EXAMINADOR.json" ] || echo "$x"; done | head -1)
             else
               c=$(python aleppo.py fila exame "$EXAMINADOR" | head -1)

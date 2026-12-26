@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          mkdir /tmp/p; cp revisao/livros/*.html /tmp/p/
+          mkdir -p /tmp/p/primeira; cp revisao/livros/*.html /tmp/p/; cp revisao/primeira/*.html /tmp/p/primeira/ || true
           { echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Códice de Alepo / Aleppo Codex</title>'
             echo '<body style="font:18px/1.6 system-ui;max-width:640px;margin:auto;padding:16px"><h1>Segunda revisão / Second review</h1><ul>'
             for f in /tmp/p/*.html; do echo "<li><a href=\"$(basename "$f")\">$(grep -o '<title>[^<]*' "$f" | cut -c8-)</a></li>"; done
