@@ -12,7 +12,7 @@ e descobre, comparando com o controle, que versículos estão ali.
 Onde há linhas em branco, ou onde começa outro livro, a coluna é dividida. Linhas que não batem com o texto da região (Massorá)
 ficam de fora. Só serve para páginas de três colunas. Requer numpy, opencv e kraken.
 """
-import collections, csv, json, os, re, sys
+import collections, itertools, csv, json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
@@ -244,7 +244,22 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
         return []
     import cv2
     altura = cv2.imread(foto).shape[0]
-    out = []
+    out, soltas = [], list(achadas)
+    regua = max(usadas, key=lambda k: len(usadas[k]), default=0)
+    for k in usadas:                                        # as três colunas têm as linhas à mesma altura: onde uma parece vazia, olha-se à altura da vizinha
+        minhas = sorted((q for q in achadas if q['coluna'] == k), key=lambda q: q['topo'])
+        if k == regua or len(usadas[regua]) < 26 or not minhas:
+            continue
+        pares = [(t, min((q['topo'] - t for q in minhas), key=abs)) for t in sorted(usadas[regua])]
+        certos = [x for x in pares if abs(x[1]) < 50]
+        for t, d in pares:
+            if abs(d) < 62 or len(certos) < 5:
+                continue
+            perto = sorted(x[1] for x in sorted(certos, key=lambda x: abs(x[0] - t))[:5])
+            q = min(minhas, key=lambda q: abs(q['topo'] - t))
+            soltas.append(dict(q, topo=t + perto[2], base=t + perto[2] + q['base'] - q['topo']))
+    achadas_e = achadas
+    achadas = sorted(soltas, key=lambda q: (q['coluna'], q['topo']))
     achar = lambda ks, i: next(([faixa[z][i]] for z in ks if z in faixa), [])
     for k in (1, 2, 3):
         certas = faixa.get(k, [])
@@ -307,7 +322,7 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
                            linha_ini=p, linha_fim=p + len(boas) - 1, inicio=ini, fim=fim, parcial_inicio=pi, parcial_fim=pf,
                            nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.' if len(boas) < 6 else 'Região e versículos achados por programa, na segunda busca.')
                 try:
-                    achou = ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})
+                    achou = ler.escolher(achadas_e, {a_: str(b_) for a_, b_ in col.items()})
                     serve = letra <= 'z' and ini.split('.')[0] == fim.split('.')[0] and len(achou) == len(boas) and all(abs(q['topo'] - x_[0]['topo']) <= 3 for q, x_ in zip(achou, boas))
                 except SystemExit as e:
                     print(e)
@@ -420,6 +435,8 @@ def main(paginas):
                 continue
             ls, lidas = [q for q, t in zip(ls, lidas) if t], [t for t in lidas if t]
             trechos, passo = partes(ls, localizar(lidas, texto, indice), versos)
+            livro_de = lambda o: versiculos(o[0], o[1], versos, len(texto))[0].split('.')[0]
+            trechos = [list(g) for tr in trechos for _, g in itertools.groupby(tr, key=lambda x: livro_de(x[1]))]      # um livro acaba e outro começa
             k = 1
             for i, tr in enumerate(trechos):
                 q0, q1 = tr[0][0], tr[-1][0]

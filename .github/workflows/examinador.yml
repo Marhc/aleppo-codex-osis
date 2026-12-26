@@ -16,15 +16,16 @@ on:
 permissions:
   contents: write
   actions: write
-concurrency: examinador-${{ inputs.examinador }}
 jobs:
   examinar:
     runs-on: ubuntu-24.04
     timeout-minutes: 350
+    # cada examinador tem a sua vez: o gratuito, que é lento, não segura os outros
     strategy:
       fail-fast: false
       matrix:
         nome: ${{ fromJSON(inputs.examinador && format('["{0}"]', inputs.examinador) || '["gpt-6.2-sol", "claude-sonnet-5-6", "gemini-3.8-flash"]') }}
+    concurrency: examinador-${{ matrix.nome }}
     env:
       GH_TOKEN: ${{ github.token }}
       EXAMINADOR: ${{ matrix.nome }}

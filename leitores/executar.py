@@ -97,8 +97,8 @@ def pedir(ficha, chave, texto, jpeg):
         except urllib.error.HTTPError as e:
             print(f'tentativa {vez + 1}: erro {e.code}', flush=True)
             motivo = e.read().decode('utf-8', 'replace')
-            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1 or 'per day' in motivo or 'per-day' in motivo:
-                raise SystemExit(f'o serviço recusou o pedido ({e.code}): {motivo[:700]}')      # cota do dia: não adianta insistir
+            if e.code not in (408, 429, 500, 502, 503, 504, 529) or vez == VEZES - 1 or 'per day' in motivo or 'per-day' in motivo or 'insufficient_quota' in motivo:
+                raise SystemExit(f'o serviço recusou o pedido ({e.code}): {motivo[:700]}')      # cota do dia ou crédito acabado: não adianta insistir
         except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError) as e:      # inclui resposta cortada no meio
             if vez == VEZES - 1:
                 raise SystemExit(f'sem resposta de {local.hostname}: {getattr(e, "reason", e)!r}')
