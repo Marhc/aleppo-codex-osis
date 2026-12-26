@@ -625,8 +625,7 @@
 <verse osisID="2Sam.21.18"><milestone type="line" n="27"/>ויהי אחרי כן ותהי עוד <milestone type="line" n="28"/>המלחמה בגוב עם פלשתים</verse>
 </chapter>
 <chapter osisID="2Sam.23">
-<verse osisID="2Sam.23.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="column" n="138.2"/><milestone type="line" n="4"/><seg type="x-duvidosa">רניחו</seg> <milestone type="line" n="5"/><seg type="x-duvidosa">דוד</seg> בן <seg type="x-duvidosa">ישי</seg> ונאם הגבר <seg type="x-duvidosa">הקם</seg> על <milestone type="line" n="6"/><seg type="x-duvidosa">משיח</seg> אלהי <seg type="x-duvidosa">י</seg></verse>
-<verse osisID="2Sam.23.3"><milestone type="column" n="139.1"/><milestone type="line" n="1"/>באדם צדיק מושל יראת אלהים</verse>
+<verse osisID="2Sam.23.3"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="column" n="139.1"/><milestone type="line" n="1"/>באדם צדיק מושל יראת אלהים</verse>
 <verse osisID="2Sam.23.4"><milestone type="line" n="2"/>וכאור בקר יזרח שמש בקר <milestone type="line" n="3"/>לא עבות מנגה ממטר דשא <milestone type="line" n="4"/>מארץ</verse>
 <verse osisID="2Sam.23.5"><seg type="x-duvidosa">כי</seg> לא כן ביתי עם אל <milestone type="line" n="5"/>כי ברית עולם שם לי ערוכה <milestone type="line" n="6"/>בכל ושמרה כי כל ישעי וכל <milestone type="line" n="7"/>חפץ <seg type="x-duvidosa">כי</seg> לא יצמיח</verse>
 <verse osisID="2Sam.23.6">ובליעל <milestone type="line" n="8"/>כקוץ מנד כלהם כי לא ביד <milestone type="line" n="9"/>יקחו</verse>
