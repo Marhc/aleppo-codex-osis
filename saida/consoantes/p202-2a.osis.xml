@@ -7,14 +7,14 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.20">
-<verse osisID="2Kgs.20.13"><milestone type="line" n="1"/>ואת שמן הטוב ואת בית <milestone type="line" n="2"/>כליו ואת כל אשר נמצא <milestone type="line" n="3"/><seg type="x-duvidosa">באוצרתיו</seg> <seg type="x-duvidosa">לא</seg> היה דבר <milestone type="line" n="4"/>אשר לא הראם חזקיהו <milestone type="line" n="5"/>בביתו ובכל ממשלתו</verse>
+<verse osisID="2Kgs.20.13"><milestone type="line" n="1"/>ואת שמן הטוב ואת בית <milestone type="line" n="2"/>כליו ואת כל אשר נמצא <milestone type="line" n="3"/>באוצרתיו לא היה דבר <milestone type="line" n="4"/>אשר לא הראם חזקיהו <milestone type="line" n="5"/>בביתו ובכל ממשלתו</verse>
 <verse osisID="2Kgs.20.14">ויבא <milestone type="line" n="6"/>ישעיהו הנביא אל המלך <milestone type="line" n="7"/>חזקיהו ויאמר אליו מה אמרו <milestone type="line" n="8"/>האנשים האלה ומאין יבאו <milestone type="line" n="9"/>אליך ויאמר חזקיהו מארץ <milestone type="line" n="10"/>רחוקה באו מבבל</verse>
 <verse osisID="2Kgs.20.15">ויאמר <milestone type="line" n="11"/>מה ראו בביתך ויאמר <milestone type="line" n="12"/>חזקיהו את כל אשר בביתי <milestone type="line" n="13"/>ראו לא היה דבר אשר לא <milestone type="line" n="14"/>הראיתם באצרתי</verse>
 <verse osisID="2Kgs.20.16">ויאמר <milestone type="line" n="15"/>ישעיהו אל חזקיהו שמע <milestone type="line" n="16"/>דבר יהוה</verse>
-<verse osisID="2Kgs.20.17">הנה ימים באים <milestone type="line" n="17"/>ונשא כל אשר בביתך <milestone type="line" n="18"/>ואשר אצרו אבתיך עד <milestone type="line" n="19"/>היום הזה בבלה <seg type="x-duvidosa">לא</seg> יותר <milestone type="line" n="20"/>דבר אמר יהוה</verse>
-<verse osisID="2Kgs.20.18">ומבניך אשר <milestone type="line" n="21"/>יצאו ממך אשר תוליד <seg type="x-ketiv"><seg type="x-duvidosa">יקח</seg></seg><note type="variant" subType="x-incerta"><catchWord>יקח</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="22"/>והיו סריסים בהיכל מלך <milestone type="line" n="23"/>בבל</verse>
+<verse osisID="2Kgs.20.17">הנה ימים באים <milestone type="line" n="17"/>ונשא כל אשר בביתך <milestone type="line" n="18"/>ואשר אצרו אבתיך עד <milestone type="line" n="19"/>היום הזה בבלה לא יותר <milestone type="line" n="20"/>דבר אמר יהוה</verse>
+<verse osisID="2Kgs.20.18">ומבניך אשר <milestone type="line" n="21"/>יצאו ממך אשר תוליד <seg type="x-ketiv">יקח</seg><note type="variant" subType="x-incerta"><catchWord>יקח</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="22"/>והיו סריסים בהיכל מלך <milestone type="line" n="23"/>בבל</verse>
 <verse osisID="2Kgs.20.19">ויאמר חזקיהו אל <milestone type="line" n="24"/>ישעיהו טוב דבר יהוה אשר <milestone type="line" n="25"/>דברת ויאמר הלוא אם שלום <milestone type="line" n="26"/>ואמת יהיה בימי</verse>
-<verse osisID="2Kgs.20.20">ויתר דברי <milestone type="line" n="27"/>חזקיהו וכל גבורתו ואשר <milestone type="line" n="28"/>עשה את הברכה ואת <seg type="x-duvidosa">התעל</seg></verse>
+<verse osisID="2Kgs.20.20">ויתר דברי <milestone type="line" n="27"/>חזקיהו וכל גבורתו ואשר <milestone type="line" n="28"/>עשה את הברכה ואת <seg type="x-duvidosa">העל</seg></verse>
 </chapter>
 </div>
 </osisText>

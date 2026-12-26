@@ -8,9 +8,9 @@
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.7">
 <verse osisID="2Kgs.7.3"><milestone type="line" n="11"/>וארבעה אנשים היו <milestone type="line" n="12"/>מצרעים פתח השער <milestone type="line" n="13"/>ויאמרו איש אל רעהו מה <milestone type="line" n="14"/>אנחנו ישבים פה עד מתנו</verse>
-<verse osisID="2Kgs.7.4"><milestone type="line" n="15"/>אם אמרנו נבוא העיר <milestone type="line" n="16"/>והרעב בעיר ומתנו שם <milestone type="line" n="17"/>ואם ישבנו פה ומתנו ועתה <milestone type="line" n="18"/>לכו ונפלה אל מחנה ארם <milestone type="line" n="19"/>אם יחינו <seg type="x-duvidosa">נחיה</seg> ואם ימיתנו <milestone type="line" n="20"/>ומתנו</verse>
-<verse osisID="2Kgs.7.5"><seg type="x-duvidosa">ויקומו</seg> בנשף לבוא <milestone type="line" n="21"/>אל מחנה ארם ויבאו עד <milestone type="line" n="22"/>קצה מחנה ארם והנה <milestone type="line" n="23"/>אין שם איש</verse>
-<verse osisID="2Kgs.7.6"><seg type="x-duvidosa">ואדני</seg> השמיע <milestone type="line" n="24"/>את מחנה ארם קול רכב <milestone type="line" n="25"/>קול סוס קול חיל גדול <milestone type="line" n="26"/>ויאמרו איש אל אחיו <milestone type="line" n="27"/>הנה שכר עלינו מלך ישראל</verse>
+<verse osisID="2Kgs.7.4"><milestone type="line" n="15"/>אם אמרנו נבוא העיר <milestone type="line" n="16"/>והרעב בעיר ומתנו שם <milestone type="line" n="17"/>ואם ישבנו פה ומתנו ועתה <milestone type="line" n="18"/>לכו ונפלה אל מחנה ארם <milestone type="line" n="19"/>אם יחינו נחיה ואם ימיתנו <milestone type="line" n="20"/>ומתנו</verse>
+<verse osisID="2Kgs.7.5"><seg type="x-duvidosa">ויקמו</seg> בנשף לבוא <milestone type="line" n="21"/>אל מחנה ארם ויבאו עד <milestone type="line" n="22"/>קצה מחנה ארם והנה <milestone type="line" n="23"/>אין שם איש</verse>
+<verse osisID="2Kgs.7.6">ואדני השמיע <milestone type="line" n="24"/>את מחנה ארם קול רכב <milestone type="line" n="25"/>קול סוס קול חיל גדול <milestone type="line" n="26"/>ויאמרו איש אל אחיו <milestone type="line" n="27"/>הנה שכר עלינו מלך ישראל</verse>
 </chapter>
 </div>
 </osisText>

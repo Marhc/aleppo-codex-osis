@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.10">
-<verse osisID="2Kgs.10.17"><milestone type="line" n="1"/><seg type="x-duvidosa">הִשְׁמִיד֑וֹ</seg> כִּדְבַ֣ר יְהוָ֔ה אֲשֶׁ֥ר <milestone type="line" n="2"/>דִּבֶּ֖ר אֶל־אֵלִיָּֽהוּ</verse>
+<verse osisID="2Kgs.10.17"><milestone type="line" n="1"/>הִשְׁמִד֑וֹ כִּדְבַ֣ר יְהוָ֔ה אֲשֶׁ֥ר <milestone type="line" n="2"/>דִּבֶּ֖ר אֶל־אֵלִיָּֽהוּ</verse>
 </chapter>
 </div>
 </osisText>

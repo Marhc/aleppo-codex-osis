@@ -8,13 +8,13 @@
 <div type="book" osisID="Ruth">
 <chapter osisID="Ruth.1">
 <verse osisID="Ruth.1.8"><milestone type="line" n="1"/>כַּאֲשֶׁר עֲשִׂיתֶם עִם הַמֵּתִים <milestone type="line" n="2"/>וְעִמָּדִי</verse>
-<verse osisID="Ruth.1.9">יִתֵּן יְהוָה לָכֶם <seg type="x-duvidosa">וּמְצֶאןָ</seg> <milestone type="line" n="3"/>מְנוּחָה אִשָּׁה בֵּית אִישָׁהּ <milestone type="line" n="4"/><seg type="x-duvidosa">וַתִּשַּׁק</seg> לָהֶן וַתִּשֶּׂאנָה קוֹלָן <milestone type="line" n="5"/><seg type="x-duvidosa">וַתִּבְכֶּינָה</seg></verse>
+<verse osisID="Ruth.1.9">יִתֵּן יְהוָה לָכֶם וּמְצֶאןָ <milestone type="line" n="3"/>מְנוּחָה אִשָּׁה בֵּית אִישָׁהּ <milestone type="line" n="4"/>וַתִּשַּׁק לָהֶן וַתִּשֶּׂאנָה קוֹלָן <milestone type="line" n="5"/>וַתִּבְכֶּינָה</verse>
 <verse osisID="Ruth.1.10">וַתֹּאמַרְנָה לָּהּ <seg type="x-duvidosa">כִּי</seg> <milestone type="line" n="6"/>אִתָּךְ נָשׁוּב לְעַמֵּךְ</verse>
-<verse osisID="Ruth.1.11">וַתֹּאמֶר <milestone type="line" n="7"/>נָעֳמִי שֹׁבְנָה בְנֹתַי לָמָּה <milestone type="line" n="8"/>תֵלַכְנָה עִמִּי הַעוֹד לִי בָנִים <milestone type="line" n="9"/><seg type="x-duvidosa">בְּמֵעַי</seg> וְהָיוּ לָכֶם לַאֲנָשִׁים</verse>
-<verse osisID="Ruth.1.12"><milestone type="line" n="10"/>שֹׁבְנָה בְנֹתַי לֵכְןָ כִּי זָקַנְתִּי <milestone type="line" n="11"/>מִהְיוֹת לְאִישׁ כִּי אָמַרְתִּי <milestone type="line" n="12"/>יֶשׁ לִי תִקְוָה גַּם הָיִיתִי <seg type="x-duvidosa">הַלו<milestone type="line" n="13"/>הַלַּוְלָה</seg> לְאִישׁ וְגַם יָלַדְתִּי <milestone type="line" n="14"/>בָנִים</verse>
+<verse osisID="Ruth.1.11">וַתֹּאמֶר <milestone type="line" n="7"/>נָעֳמִי שֹׁבְנָה בְנֹתַי לָמָּה <milestone type="line" n="8"/>תֵלַכְנָה עִמִּי הַעוֹד לִי בָנִים <milestone type="line" n="9"/>בְּמֵעַי וְהָיוּ לָכֶם לַאֲנָשִׁים</verse>
+<verse osisID="Ruth.1.12"><milestone type="line" n="10"/>שֹׁבְנָה בְנֹתַי לֵכְןָ כִּי זָקַנְתִּי <milestone type="line" n="11"/>מִהְיוֹת לְאִישׁ כִּי אָמַרְתִּי <milestone type="line" n="12"/>יֶשׁ לִי תִקְוָה גַּם הָיִיתִי <seg type="x-duvidosa">הלו<milestone type="line" n="13"/>הַלַּוְלָה</seg> לְאִישׁ וְגַם יָלַדְתִּי <milestone type="line" n="14"/>בָנִים</verse>
 <verse osisID="Ruth.1.13">הֲלָהֵן תְּשַׂבֵּרְנָה עַד <milestone type="line" n="15"/>אֲשֶׁר יִגְדָּלוּ הֲלָהֵן תֵּעָגֵנָה <milestone type="line" n="16"/>לְבִלְתִּי הֱיוֹת לְאִישׁ אַל <milestone type="line" n="17"/>בְּנֹתַי כִּי מַר לִי מְאֹד מִכֶּם <milestone type="line" n="18"/>כִּי יָצְאָה בִי יַד יְהוָה</verse>
 <verse osisID="Ruth.1.14">וַתִּשֶּׂנָה <milestone type="line" n="19"/>קוֹלָן וַתִּבְכֶּינָה עוֹד וַתִּשַּׁק <milestone type="line" n="20"/>עָרְפָּה לַחֲמוֹתָהּ וְרוּת דָּבְקָה <milestone type="line" n="21"/>בָּהּ</verse>
-<verse osisID="Ruth.1.15">וַתֹּאמֶר הִנֵּה שָׁבָה יְבִמְתֵּךְ <milestone type="line" n="22"/>אֶל עַמָּהּ וְאֶל אֱלֹהֶיהָ <seg type="x-duvidosa">שׁוּבִי</seg> <milestone type="line" n="23"/>אַחֲרֵי יְבִמְתֵּךְ</verse>
+<verse osisID="Ruth.1.15">וַתֹּאמֶר הִנֵּה שָׁבָה יְבִמְתֵּךְ <milestone type="line" n="22"/>אֶל עַמָּהּ וְאֶל אֱלֹהֶיהָ שׁוּבִי <milestone type="line" n="23"/>אַחֲרֵי יְבִמְתֵּךְ</verse>
 <verse osisID="Ruth.1.16">וַתֹּאמֶר רוּת <milestone type="line" n="24"/>אַל תִּפְגְּעִי בִי לְעָזְבֵךְ לָשׁוּב <milestone type="line" n="25"/>מֵאַחֲרָיִךְ כִּי אֶל אֲשֶׁר תֵּלְכִי <milestone type="line" n="26"/>אֵלֵךְ וּבַאֲשֶׁר תָּלִינִי אָלִין <milestone type="line" n="27"/>עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי</verse>
 <verse osisID="Ruth.1.17"><milestone type="line" n="28"/>בַּאֲשֶׁר תָּמוּתִי אָמוּת וְשָׁם</verse>
 </chapter>

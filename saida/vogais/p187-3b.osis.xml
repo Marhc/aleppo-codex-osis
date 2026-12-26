@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.6">
-<verse osisID="2Kgs.6.24"><milestone type="line" n="14"/><seg type="x-duvidosa">וַיְהִי</seg> <seg type="x-duvidosa">אַחֲרֵי</seg> כֵן וַיִּקְבֹּץ בֶּן הֲדַד <milestone type="line" n="15"/><seg type="x-duvidosa">מֶלֶךְ</seg> אֲרָם אֶת כָּל מַחֲנֵהוּ <milestone type="line" n="16"/>וַיַּעַל וַיָּצַר עַל שֹׁמְרוֹן</verse>
-<verse osisID="2Kgs.6.25">וַיְהִי <milestone type="line" n="17"/>רָעָב גָּדוֹל <seg type="x-duvidosa">בְּשֹׁמְרוֹן</seg> וְהִנֵּה <milestone type="line" n="18"/>צָרִים עָלֶיהָ עַד הֱיוֹת רֹאשׁ <milestone type="line" n="19"/>חֲמוֹר בִּשְׁמֹנִים כֶּסֶף וְרֹבַע <milestone type="line" n="20"/>הַקַּב <seg type="x-ketiv"><seg type="x-duvidosa">חִרי</seg></seg> <seg type="x-ketiv">יוֹנִים</seg><note type="variant" subType="x-incerta"><catchWord>חרי יונים</catchWord><rdg type="x-qere-sem-nota"/></note> בַּחֲמִשָּׁה <milestone type="line" n="21"/>כָסֶף</verse>
+<verse osisID="2Kgs.6.24"><milestone type="line" n="14"/>וַיְהִי <seg type="x-duvidosa">אַחֲרֵי</seg> כֵן וַיִּקְבֹּץ בֶּן הֲדַד <milestone type="line" n="15"/>מֶלֶךְ אֲרָם אֶת כָּל מַחֲנֵהוּ <milestone type="line" n="16"/>וַיַּעַל וַיָּצַר עַל שֹׁמְרוֹן</verse>
+<verse osisID="2Kgs.6.25">וַיְהִי <milestone type="line" n="17"/>רָעָב גָּדוֹל <seg type="x-duvidosa">בְּשֹׁמְרֹה</seg> וְהִנֵּה <milestone type="line" n="18"/>צָרִים עָלֶיהָ עַד הֱיוֹת רֹאשׁ <milestone type="line" n="19"/>חֲמוֹר בִּשְׁמֹנִים כֶּסֶף וְרֹבַע <milestone type="line" n="20"/>הַקַּב <seg type="x-ketiv">חִרי</seg> <seg type="x-ketiv">יוֹנִים</seg><note type="variant" subType="x-incerta"><catchWord>חרי יונים</catchWord><rdg type="x-qere-sem-nota"/></note> בַּחֲמִשָּׁה <milestone type="line" n="21"/>כָסֶף</verse>
 <verse osisID="2Kgs.6.26">וַיְהִי מֶלֶךְ יִשְׂרָאֵל <milestone type="line" n="22"/>עֹבֵר עַל הַחֹמָה וְאִשָּׁה צָעֲקָה <milestone type="line" n="23"/>אֵלָיו לֵאמֹר הוֹשִׁיעָה אֲדֹנִי <milestone type="line" n="24"/>הַמֶּלֶךְ</verse>
-<verse osisID="2Kgs.6.27">וַיֹּאמֶר אַל יוֹשִׁעֵךְ <milestone type="line" n="25"/><seg type="x-duvidosa">יְהוָה</seg> מֵאַיִן אוֹשִׁיעֵךְ הֲמִן <milestone type="line" n="26"/>הַגֹּרֶן אוֹ מִן הַיָּקֶב</verse>
-<verse osisID="2Kgs.6.28"><seg type="x-duvidosa">וַיֹּאמֶר</seg> לָהּ <milestone type="line" n="27"/>הַמֶּלֶךְ מַה לָּךְ וַתֹּאמֶר הָאִשָּׁה</verse>
+<verse osisID="2Kgs.6.27">וַיֹּאמֶר אַל יוֹשִׁעֵךְ<milestone type="line" n="25"/>הוָה מֵאַיִן אוֹשִׁיעֵךְ הֲמִן <milestone type="line" n="26"/>הַגֹּרֶן אוֹ מִן הַיָּקֶב</verse>
+<verse osisID="2Kgs.6.28">וַיֹּאמֶר לָהּ <milestone type="line" n="27"/>הַמֶּלֶךְ מַה לָּךְ וַתֹּאמֶר הָאִשָּׁה</verse>
 </chapter>
 </div>
 </osisText>

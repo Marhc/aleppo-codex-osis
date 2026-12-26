@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.3">
-<verse osisID="2Kgs.3.1"><milestone type="line" n="25"/>וִיהוֹרָ֣ם בֶּן־אַחְאָ֗ב מָלַ֤ךְ עַל־<milestone type="line" n="26"/>יִשְׂרָאֵל֙ בְּשֹׁ֣מְר֔וֹן בִּשְׁנַת֙ <seg type="x-duvidosa">שְׁמֹנֶ֣ה</seg></verse>
+<verse osisID="2Kgs.3.1"><milestone type="line" n="25"/>וִיהוֹרָ֣ם בֶּן־אַחְאָ֗ב מָלַ֤ךְ עַל־<milestone type="line" n="26"/>יִשְׂרָאֵל֙ בְּשֹׁ֣מְר֔וֹן בִּשְׁנַת֙ שְׁמֹנֶ֣ה</verse>
 </chapter>
 </div>
 </osisText>

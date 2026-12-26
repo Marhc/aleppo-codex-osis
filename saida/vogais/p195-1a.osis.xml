@@ -14,7 +14,7 @@
 <verse osisID="2Kgs.11.12">וַיּוֹצִא אֶת <milestone type="line" n="14"/>בֶּן הַמֶּלֶךְ וַיִּתֵּן עָלָיו אֶת <milestone type="line" n="15"/>הַנֵּזֶר וְאֶת הָעֵדוּת וַיַּמְלִכוּ <milestone type="line" n="16"/>אֹתוֹ וַיִּמְשָׁחֻהוּ <seg type="x-duvidosa">וַיַּכּוּ</seg> כָף <milestone type="line" n="17"/>וַיֹּאמְרוּ יְחִי הַמֶּלֶךְ</verse>
 <verse osisID="2Kgs.11.13"><milestone type="line" n="18"/>וַתִּשְׁמַע עֲתַלְיָה <milestone type="line" n="19"/>אֶת קוֹל הָרָצִין הָעָם וַתָּבֹא <milestone type="line" n="20"/>אֶל הָעָם בֵּית יְהוָה</verse>
 <verse osisID="2Kgs.11.14">וַתֵּרֶא <milestone type="line" n="21"/>וְהִנֵּה הַמֶּלֶךְ עֹמֵד עַל הָעַמּוּד <milestone type="line" n="22"/>כַּמִּשְׁפָּט וְהַשָּׂרִים וְהַחֲצֹצְרוֹת <milestone type="line" n="23"/>אֶל הַמֶּלֶךְ וְכָל עַם הָאָרֶץ <milestone type="line" n="24"/>שָׂמֵחַ וְתֹקֵעַ בַּחֲצֹצְרוֹת <milestone type="line" n="25"/>וַתִּקְרַע עֲתַלְיָה אֶת בְּגָדֶיהָ <milestone type="line" n="26"/>וַתִּקְרָא קֶשֶׁר קָשֶׁר</verse>
-<verse osisID="2Kgs.11.15"><seg type="x-duvidosa">וַיְצַו</seg> <milestone type="line" n="27"/>יְהוֹיָדָע הַכֹּהֵן אֶת שָׂרֵי <milestone type="line" n="28"/><seg type="x-ketiv"><seg type="x-duvidosa">הַמֵּיאוֹת</seg></seg><note type="variant" subType="x-incerta"><catchWord>המיאות</catchWord><rdg type="x-qere-sem-nota"/></note> פְּקֻדֵי הַחַיִל וַיֹּאמֶר</verse>
+<verse osisID="2Kgs.11.15"><seg type="x-duvidosa">וַיְצַו</seg> <milestone type="line" n="27"/>יְהוֹיָדָע הַכֹּהֵן אֶת שָׂרֵי <milestone type="line" n="28"/><seg type="x-ketiv"><seg type="x-duvidosa">הַמֵּיאֹוֹת</seg></seg><note type="variant" subType="x-incerta"><catchWord>המיאות</catchWord><rdg type="x-qere-sem-nota"/></note> פְּקֻדֵי הַחַיִל וַיֹּאמֶר</verse>
 </chapter>
 </div>
 </osisText>

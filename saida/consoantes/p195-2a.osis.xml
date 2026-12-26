@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.11">
-<verse osisID="2Kgs.11.15"><milestone type="line" n="1"/>אליהם הוציאו <seg type="x-duvidosa">אתה</seg> אל</verse>
+<verse osisID="2Kgs.11.15"><milestone type="line" n="1"/>אליהם הוציאו אתה אל</verse>
 </chapter>
 </div>
 </osisText>

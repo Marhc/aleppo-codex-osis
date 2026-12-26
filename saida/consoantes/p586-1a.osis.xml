@@ -11,10 +11,10 @@
 <verse osisID="Ruth.1.2"><milestone type="line" n="5"/>ושם האיש אלימלך ושם <milestone type="line" n="6"/>אשתו נעמי ושם שני בניו <milestone type="line" n="7"/>מחלון וכליון אפרתים <milestone type="line" n="8"/>מבית לחם יהודה ויבאו <milestone type="line" n="9"/><seg type="x-duvidosa">שדי</seg> מואב ויהיו שם</verse>
 <verse osisID="Ruth.1.3">וימת <milestone type="line" n="10"/>אלימלך איש נעמי <milestone type="line" n="11"/>ותשאר היא ושני בניה</verse>
 <verse osisID="Ruth.1.4"><milestone type="line" n="12"/>וישאו להם נשים מאביות <milestone type="line" n="13"/>שם האחת ערפה ושם <milestone type="line" n="14"/>השנית רות וישבו שם <milestone type="line" n="15"/>כעשר שנים</verse>
-<verse osisID="Ruth.1.5"><seg type="x-duvidosa">וימותו</seg> גם <milestone type="line" n="16"/>שניהם מחלון וכליון ותשאר <milestone type="line" n="17"/>האשה משני ילדיה <milestone type="line" n="18"/>ומאישה</verse>
+<verse osisID="Ruth.1.5">וימתו גם <milestone type="line" n="16"/>שניהם מחלון וכליון ותשאר <milestone type="line" n="17"/>האשה משני ילדיה <milestone type="line" n="18"/>ומאישה</verse>
 <verse osisID="Ruth.1.6">ותקם היא וכלתיה <milestone type="line" n="19"/>ותשב משדי מואב כי <milestone type="line" n="20"/>שמעה בשדה מואב כי <milestone type="line" n="21"/>פקד יהוה את עמו לתת <milestone type="line" n="22"/>להם לחם</verse>
-<verse osisID="Ruth.1.7">ותצא מן המקום <milestone type="line" n="23"/>אשר <seg type="x-duvidosa">היתה</seg> שמה ושתי <milestone type="line" n="24"/><seg type="x-duvidosa">כלתיה</seg> עמה ותלכנה בדרך <milestone type="line" n="25"/>לשוב אל ארץ יהודה</verse>
-<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>ותאמר נעמי לשתי כלתיה <milestone type="line" n="27"/>לכנה <seg type="x-duvidosa">שבנה</seg> אשה לבית <seg type="x-ketiv">אמה</seg><note type="variant" subType="x-incerta"><catchWord>אמה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="28"/><seg type="x-duvidosa">יעשה</seg> יהוה עמכם חסד</verse>
+<verse osisID="Ruth.1.7">ותצא מן המקום <milestone type="line" n="23"/>אשר <seg type="x-duvidosa">היתה</seg> שמה ושתי <milestone type="line" n="24"/><seg type="x-duvidosa">כלותיה</seg> עמה ותלכנה בדרך <milestone type="line" n="25"/>לשוב אל ארץ יהודה</verse>
+<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>ותאמר נעמי לשתי כלתיה <milestone type="line" n="27"/>לכנה שבנה אשה לבית <seg type="x-ketiv">אמה<milestone type="line" n="28"/>עשה</seg><note type="variant" subType="x-incerta"><catchWord>אמהעשה</catchWord><rdg type="x-qere-sem-nota"/></note> יהוה עמכם חסד</verse>
 </chapter>
 </div>
 </osisText>

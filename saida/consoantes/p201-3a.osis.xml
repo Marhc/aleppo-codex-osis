@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.19">
-<verse osisID="2Kgs.19.36"><milestone type="line" n="1"/>וישב סנחריב <seg type="x-duvidosa">מלך</seg> אשור <milestone type="line" n="2"/>וישב בנינוה</verse>
-<verse osisID="2Kgs.19.37">ויהי הוא משתחוה <milestone type="line" n="3"/>בית נסרך אלהיו ואדרמלך <milestone type="line" n="4"/>ושראצר<note type="variant" subType="x-incerta"><rdg type="x-qere-sem-nota"/></note> הכהו בחרב <milestone type="line" n="5"/>והמה נמלטו ארץ אררט <milestone type="line" n="6"/>וימלך <seg type="x-duvidosa">אסר</seg> חדן בנו תחתיו</verse>
+<verse osisID="2Kgs.19.36"><milestone type="line" n="1"/>וישב סנחריב מלך אשור <milestone type="line" n="2"/>וישב בנינוה</verse>
+<verse osisID="2Kgs.19.37">ויהי הוא משתחוה <milestone type="line" n="3"/>בית נסרך אלהיו ואדרמלך <milestone type="line" n="4"/>ושראצר<note type="variant" subType="x-incerta"><rdg type="x-qere-sem-nota"/></note> הכהו בחרב <milestone type="line" n="5"/>והמה נמלטו ארץ אררט <milestone type="line" n="6"/>וימלך אסר חדן בנו תחתיו</verse>
 </chapter>
 </div>
 </osisText>

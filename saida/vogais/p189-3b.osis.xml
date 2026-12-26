@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.8">
-<verse osisID="2Kgs.8.7"><milestone type="line" n="18"/>וַיָּבֹא אֱלִישָׁע דַּמֶּשֶׂק וּבֶן <milestone type="line" n="19"/>הֲדַד <seg type="x-duvidosa">מֶלֶךְ</seg> אֲרָם חֹלֶה וַיֻּגַּד <milestone type="line" n="20"/>לוֹ לֵאמֹר בָּא אִישׁ הָאֱלֹהִים <milestone type="line" n="21"/>עַד הֵנָּה</verse>
-<verse osisID="2Kgs.8.8">וַיֹּאמֶר הַמֶּלֶךְ אֶל <milestone type="line" n="22"/>חֲזָהאֵל קַח <seg type="x-duvidosa">בְּיָדְךָ</seg> מִנְחָה וְלֵךְ <milestone type="line" n="23"/>לִקְרַאת אִישׁ הָאֱלֹהִים <milestone type="line" n="24"/>וְדָרַשְׁתָּ אֶת יְהוָה מֵאוֹתוֹ <milestone type="line" n="25"/>לֵאמֹר הַאֶחְיֶה מֵחֳלִי זֶה</verse>
+<verse osisID="2Kgs.8.7"><milestone type="line" n="18"/>וַיָּבֹא אֱלִישָׁע דַּמֶּשֶׂק וּבֶן <milestone type="line" n="19"/>הֲדַד מֶלֶךְ אֲרָם חֹלֶה וַיֻּגַּד <milestone type="line" n="20"/>לוֹ לֵאמֹר בָּא אִישׁ הָאֱלֹהִים <milestone type="line" n="21"/>עַד הֵנָּה</verse>
+<verse osisID="2Kgs.8.8">וַיֹּאמֶר הַמֶּלֶךְ אֶל <milestone type="line" n="22"/>חֲזָהאֵל קַח בְּיָדְךָ מִנְחָה וְלֵךְ <milestone type="line" n="23"/>לִקְרַאת אִישׁ הָאֱלֹהִים <milestone type="line" n="24"/>וְדָרַשְׁתָּ אֶת יְהוָה מֵאוֹתוֹ <milestone type="line" n="25"/>לֵאמֹר הַאֶחְיֶה מֵחֳלִי זֶה</verse>
 <verse osisID="2Kgs.8.9"><milestone type="line" n="26"/>וַיֵּלֶךְ חֲזָאֵל לִקְרָאתוֹ וַיִּקַּח <milestone type="line" n="27"/>מִנְחָה בְיָדוֹ וְכָל טוּב דַּמֶּשֶׂק</verse>
 </chapter>
 </div>

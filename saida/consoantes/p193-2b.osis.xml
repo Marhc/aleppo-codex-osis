@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.10">
-<verse osisID="2Kgs.10.15"><milestone type="line" n="16"/>וילך <seg type="x-duvidosa">משם</seg> וימצא <milestone type="line" n="17"/>את יהונדב בן רכב לקראתו <milestone type="line" n="18"/><seg type="x-duvidosa">ויברכהו</seg> ויאמר אליו היש <milestone type="line" n="19"/>את לבבך ישר כאשר לבבי <milestone type="line" n="20"/>עם לבבך ויאמר יהונדב <milestone type="line" n="21"/>יש ויש תנה את ידך ויתן <milestone type="line" n="22"/>ידו ויעלהו אליו אל <milestone type="line" n="23"/>המרכבה</verse>
+<verse osisID="2Kgs.10.15"><milestone type="line" n="16"/>וילך משם וימצא <milestone type="line" n="17"/>את יהונדב בן רכב לקראתו <milestone type="line" n="18"/>ויברכהו ויאמר אליו היש <milestone type="line" n="19"/>את לבבך ישר כאשר לבבי <milestone type="line" n="20"/>עם לבבך ויאמר יהונדב <milestone type="line" n="21"/>יש ויש תנה את ידך ויתן <milestone type="line" n="22"/>ידו ויעלהו אליו אל <milestone type="line" n="23"/>המרכבה</verse>
 <verse osisID="2Kgs.10.16">ויאמר לכה <milestone type="line" n="24"/>אתי וראה בקנאתי ליהוה <milestone type="line" n="25"/>וירכבו אתו ברכבו</verse>
 <verse osisID="2Kgs.10.17">ויבא <milestone type="line" n="26"/>שמרון ויך את כל הנשארים <milestone type="line" n="27"/>לאחאב בשמרון עד</verse>
 </chapter>

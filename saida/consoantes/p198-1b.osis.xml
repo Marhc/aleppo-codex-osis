@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.14">
-<verse osisID="2Kgs.14.8"><milestone type="line" n="26"/>אז שלח אמציה מלאכים <milestone type="line" n="27"/>אל יהואש בן <seg type="x-duvidosa">יהואחז</seg> בן</verse>
+<verse osisID="2Kgs.14.8"><milestone type="line" n="26"/>אז שלח אמציה מלאכים <milestone type="line" n="27"/>אל יהואש בן יהואחז בן</verse>
 </chapter>
 </div>
 </osisText>

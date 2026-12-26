@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.11">
-<verse osisID="2Kgs.11.2"><milestone type="line" n="1"/>בְּנֵי הַמֶּלֶךְ <seg type="x-ketiv"><seg type="x-duvidosa">הַמּמָותִתים</seg></seg><note type="variant" subType="x-incerta"><catchWord>הממותתים</catchWord><rdg type="x-qere-sem-nota"/></note> אֹתוֹ <milestone type="line" n="2"/>וְאֶת מֵינִקְתּוֹ בַּחֲדַר הַמִּטּוֹת <milestone type="line" n="3"/>וַיַּסְתִּרוּ אֹתוֹ מִפְּנֵי עֲתַלְיָהוּ <milestone type="line" n="4"/>וְלֹא הוּמָת</verse>
+<verse osisID="2Kgs.11.2"><milestone type="line" n="1"/>בְּנֵי הַמֶּלֶךְ <seg type="x-ketiv"><seg type="x-duvidosa">הַמֻּמָוּתִתים</seg></seg><note type="variant" subType="x-incerta"><catchWord>הממותתים</catchWord><rdg type="x-qere-sem-nota"/></note> אֹתוֹ <milestone type="line" n="2"/>וְאֶת מֵינִקְתּוֹ בַּחֲדַר הַמִּטּוֹת <milestone type="line" n="3"/>וַיַּסְתִּרוּ אֹתוֹ מִפְּנֵי עֲתַלְיָהוּ <milestone type="line" n="4"/>וְלֹא הוּמָת</verse>
 <verse osisID="2Kgs.11.3">וַיְהִי אִתָּהּ בֵּית <milestone type="line" n="5"/>יְהוָה מִתְחַבֵּא שֵׁשׁ שָׁנִים <milestone type="line" n="6"/>וַעֲתַלְיָה מֹלֶכֶת עַל הָאָרֶץ</verse>
 </chapter>
 </div>

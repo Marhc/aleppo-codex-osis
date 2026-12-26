@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.6">
-<verse osisID="2Kgs.6.24"><milestone type="line" n="14"/><seg type="x-duvidosa">ויהי</seg> <seg type="x-duvidosa">אחרי</seg> כן ויקבץ בן הדד <milestone type="line" n="15"/><seg type="x-duvidosa">מלך</seg> ארם את כל מחנהו <milestone type="line" n="16"/>ויעל ויצר על שמרון</verse>
-<verse osisID="2Kgs.6.25">ויהי <milestone type="line" n="17"/>רעב גדול <seg type="x-duvidosa">בשמרון</seg> והנה <milestone type="line" n="18"/>צרים עליה עד היות ראש <milestone type="line" n="19"/>חמור בשמנים כסף ורבע <milestone type="line" n="20"/>הקב <seg type="x-ketiv"><seg type="x-duvidosa">חרי</seg></seg> <seg type="x-ketiv">יונים</seg><note type="variant" subType="x-incerta"><catchWord>חרי יונים</catchWord><rdg type="x-qere-sem-nota"/></note> בחמשה <milestone type="line" n="21"/>כסף</verse>
+<verse osisID="2Kgs.6.24"><milestone type="line" n="14"/>ויהי <seg type="x-duvidosa">אחרי</seg> כן ויקבץ בן הדד <milestone type="line" n="15"/>מלך ארם את כל מחנהו <milestone type="line" n="16"/>ויעל ויצר על שמרון</verse>
+<verse osisID="2Kgs.6.25">ויהי <milestone type="line" n="17"/>רעב גדול <seg type="x-duvidosa">בשמרה</seg> והנה <milestone type="line" n="18"/>צרים עליה עד היות ראש <milestone type="line" n="19"/>חמור בשמנים כסף ורבע <milestone type="line" n="20"/>הקב <seg type="x-ketiv">חרי</seg> <seg type="x-ketiv">יונים</seg><note type="variant" subType="x-incerta"><catchWord>חרי יונים</catchWord><rdg type="x-qere-sem-nota"/></note> בחמשה <milestone type="line" n="21"/>כסף</verse>
 <verse osisID="2Kgs.6.26">ויהי מלך ישראל <milestone type="line" n="22"/>עבר על החמה ואשה צעקה <milestone type="line" n="23"/>אליו לאמר הושיעה אדני <milestone type="line" n="24"/>המלך</verse>
-<verse osisID="2Kgs.6.27">ויאמר אל יושעך <milestone type="line" n="25"/><seg type="x-duvidosa">יהוה</seg> מאין אושיעך המן <milestone type="line" n="26"/>הגרן או מן היקב</verse>
-<verse osisID="2Kgs.6.28"><seg type="x-duvidosa">ויאמר</seg> לה <milestone type="line" n="27"/>המלך מה לך ותאמר האשה</verse>
+<verse osisID="2Kgs.6.27">ויאמר אל יושעך<milestone type="line" n="25"/>הוה מאין אושיעך המן <milestone type="line" n="26"/>הגרן או מן היקב</verse>
+<verse osisID="2Kgs.6.28">ויאמר לה <milestone type="line" n="27"/>המלך מה לך ותאמר האשה</verse>
 </chapter>
 </div>
 </osisText>

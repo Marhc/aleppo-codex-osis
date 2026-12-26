@@ -8,14 +8,14 @@
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.11">
 <verse osisID="2Kgs.11.15"><milestone type="line" n="2"/>המת בחרב כי אמר הכהן <milestone type="line" n="3"/>אל תומת בית יהוה</verse>
-<verse osisID="2Kgs.11.16">וישמו <milestone type="line" n="4"/>לה ידים ותבוא <seg type="x-duvidosa">דרך</seg> מבוא <milestone type="line" n="5"/>הסוסים בית המלך ותומת <milestone type="line" n="6"/>שם</verse>
-<verse osisID="2Kgs.11.17">ויכרת יהוידע <milestone type="line" n="7"/>את הברית בין יהוה ובין <milestone type="line" n="8"/>המלך ובין העם להיות <milestone type="line" n="9"/>לעם <seg type="x-duvidosa">ליהוה</seg> ובין המלך ובין <milestone type="line" n="10"/>העם</verse>
-<verse osisID="2Kgs.11.18">ויבאו כל עם הארץ <milestone type="line" n="11"/>בית הבעל ויתצהו את <milestone type="line" n="12"/><seg type="x-ketiv">מזבחתו</seg><note type="variant" subType="x-incerta"><catchWord>מזבחתו</catchWord><rdg type="x-qere-sem-nota"/></note> ואת צלמיו שברו <milestone type="line" n="13"/>היטב ואת מתן כהן הבעל <milestone type="line" n="14"/>הרגו <seg type="x-duvidosa">לפני</seg> המזבחות וישם <milestone type="line" n="15"/>הכהן <seg type="x-duvidosa">פקדות</seg> על בית יהוה</verse>
+<verse osisID="2Kgs.11.16">וישמו <milestone type="line" n="4"/>לה ידים ותבוא דרך מבוא <milestone type="line" n="5"/>הסוסים בית המלך ותומת <milestone type="line" n="6"/>שם</verse>
+<verse osisID="2Kgs.11.17">ויכרת יהוידע <milestone type="line" n="7"/>את הברית בין יהוה ובין <milestone type="line" n="8"/>המלך ובין העם להיות <milestone type="line" n="9"/>לעם ליהוה ובין המלך ובין <milestone type="line" n="10"/>העם</verse>
+<verse osisID="2Kgs.11.18">ויבאו כל עם הארץ <milestone type="line" n="11"/>בית הבעל ויתצהו את <milestone type="line" n="12"/><seg type="x-ketiv">מזבחתו</seg><note type="variant" subType="x-incerta"><catchWord>מזבחתו</catchWord><rdg type="x-qere-sem-nota"/></note> ואת צלמיו שברו <milestone type="line" n="13"/>היטב ואת מתן כהן הבעל <milestone type="line" n="14"/>הרגו לפני המזבחות וישם <milestone type="line" n="15"/>הכהן <seg type="x-duvidosa">פקדת</seg> על בית יהוה</verse>
 <verse osisID="2Kgs.11.19"><milestone type="line" n="16"/>ויקח את שרי המאות <milestone type="line" n="17"/>ואת הכרי ואת הרצים <milestone type="line" n="18"/>ואת כל עם הארץ וירידו <milestone type="line" n="19"/>את המלך מבית יהוה <milestone type="line" n="20"/>ויבואו <seg type="x-duvidosa">דרך</seg> שער הרצים <milestone type="line" n="21"/>בית <seg type="x-duvidosa">המלך</seg> וישב על כסא <milestone type="line" n="22"/>המלכים</verse>
 <verse osisID="2Kgs.11.20">וישמח כל עם <milestone type="line" n="23"/>הארץ והעיר שקטה <milestone type="line" n="24"/>ואת עתליהו המיתו בחרב <milestone type="line" n="25"/>בית <seg type="x-ketiv">מלך</seg><note type="variant" subType="x-incerta"><catchWord>מלך</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
 </chapter>
 <chapter osisID="2Kgs.12">
-<verse osisID="2Kgs.12.1">בן שבע <milestone type="line" n="26"/>שנים <seg type="x-duvidosa">יהואש</seg> במלכו</verse>
+<verse osisID="2Kgs.12.1">בן שבע <milestone type="line" n="26"/>שנים יהואש במלכו</verse>
 </chapter>
 </div>
 </osisText>
