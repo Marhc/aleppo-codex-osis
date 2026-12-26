@@ -57,7 +57,7 @@ pagina,colunas,avisos
 63,p63-1a p63-2a p63-3a p63-3b,
 55,p55-1a p55-2a p55-2b p55-3a p55-3b,
 56,p56-1a p56-1b p56-2a p56-2b p56-3a,
-60,p60-2a p60-2b p60-3a p60-3b,p60-1a: p60-1a: não achei a linha 17 perto de y=2497; confira a região em colunas.csv
+60,p60-2a p60-2b p60-3a p60-3b p60-1a p60-1b,p60-1a: p60-1a: não achei a linha 17 perto de y=2497; confira a região em colunas.csv
 57,p57-1a p57-1b p57-2a p57-2b p57-3a,
 61,p61-1a p61-2a p61-3a,"p61-3b: retirada (1 linha(s)), acerto de 25% com Judg.15.6-Judg.15.6"
 62,p62-1a p62-1b p62-2a p62-3a p62-3b p62-3c,
