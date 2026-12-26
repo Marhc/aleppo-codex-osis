@@ -188,7 +188,7 @@ def mam_em_osis(dados, livro, parte):
     """JSON do MAM-parsed-plus e do near-Aleppo. Lê só os campos de texto; um modelo desconhecido é erro, nunca palpite."""
     def ler(x):
         if isinstance(x, str):
-            return re.sub('[\u034f\u05af\u05bf\u05c6{}|]', '', x)
+            return re.sub('[\u034f\u05af\u05bf\u05c6\ufb1e{}|]', '', x)
         if isinstance(x, list):
             return ''.join(map(ler, x))
         n, p = x['tmpl_name'], x.get('tmpl_params', {})
@@ -200,6 +200,14 @@ def mam_em_osis(dados, livro, parte):
             return ' {' + letras(ler(p['1'])) + '|' + ler(p['2']) + '} '
         if n in ('כתיב ולא קרי', 'קרי ולא כתיב'):
             return ' {' + letras(ler(p['2'])) + '|} ' if n[0] == 'כ' else ' {|' + ler(p['2']) + '} '
+        if n == 'מ:קמץ':                                    # qamats qatan e gadol: no manuscrito o sinal é um só
+            return ler(p['ס'])
+        if n in ('מ:דחי', 'מ:צינור', 'מ:סילוק לפני געיה', 'מ:נו״ן הפוכה'):      # o segundo campo repete o acento na sílaba tônica
+            return ler(p['1'])
+        if n in ('ש', 'מ:לגרמיה-2', 'מ:פסק'):
+            return ''
+        if n == 'מ:מקף אפור':
+            return '\u05be'
         if n in ('רווח בלי ניקוד', 'ניקוד בלי אות', 'ניקוד בלי אות ובלי רווח'):
             return ''
         raise SystemExit(f'{livro}: modelo desconhecido no JSON: {n}')
@@ -1349,6 +1357,7 @@ def notas_sozinho(livro, m):
     cortes, inc, mil = sum(bool(s.get('buraco')) for s in final), len(q['duvidas']), lambda n, p: f'{n:,}'.replace(',', p)
     x = next((x for x in ler_csv(P('medidas.csv')) if x['livro'] == L), None)
     pc = lambda n: f'{100 - 100 * int(n) / int(x["sinais"]):.2f}%'
+    mam = x and x.get('por') == 'mam'
     print(f"""**Situação: automático** (lido e decidido por programas; nenhuma pessoa reviu).
 **Status: automatic** (read and decided by programs; no person has reviewed it).
 
@@ -1359,7 +1368,7 @@ def notas_sozinho(livro, m):
 - **Pode ter erros.** Serve para consulta e para quem quiser ajudar a rever; não o cite como leitura segura do códice.
 - Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
 - Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}
-""" + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o near-Aleppo e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O near-Aleppo serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
+""" + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
 - O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
 
 ## English
@@ -1369,7 +1378,7 @@ def notas_sozinho(livro, m):
 - **It may contain errors.** Use it for consultation, or to help review it; do not cite it as a secure reading of the codex.
 - Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
 - Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}
-""" + (f"- Measure: {pc(x['near'])} agreement with near-Aleppo and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). Near-Aleppo was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
+""" + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
 - The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
 
 ## Arquivos / Files

@@ -4,14 +4,15 @@
     medidas.py LIVRO [LIVRO ...]
 
 Conta letras, vogais e acentos do livro e, letra a letra, em quantas a letra ou os sinais dela diferem. Só entram os versículos que o
-livro tem; o que falta dentro deles conta como diferença, menos nas pontas cortadas por folha perdida. O near-Aleppo serve só para medir: nada dele vai para o texto."""
+livro tem; o que falta dentro deles conta como diferença, menos nas pontas cortadas por folha perdida. Os livros que o near-Aleppo não traz (Rute, Cântico, Salmos,
+Provérbios e Jó) se comparam com o MAM. Os dois servem só para medir: nada deles vai para o texto."""
 import datetime, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import aleppo as A
 import csv
 
-F, CAMPOS = set(A.FINAIS), ['livro', 'sinais', 'near', 'leningrado', 'data']
+F, CAMPOS = set(A.FINAIS), ['livro', 'sinais', 'near', 'leningrado', 'data', 'por']
 
 
 def diferencas(S, K, corte=('', '')):
@@ -29,8 +30,9 @@ def diferencas(S, K, corte=('', '')):
 def medir(nome):
     S, donos, _, q = A.montar(next(x for x in A.livros() + A.livros_sozinhos() if x['livro'] == nome))
     ids, tem = A._versos(nome, 'leningrado'), set(donos)
-    out = {'livro': nome, 'sinais': len(S) + sum(len(s['s'] & (A.VOGAIS | A.ACENTOS) - F) for s in S), 'data': datetime.date.today().isoformat()}
-    for campo, texto in (('near', 'near-aleppo'), ('leningrado', 'leningrado')):
+    por = 'near-aleppo' if nome in A.trava('near-aleppo')['sha256'] else 'mam'
+    out = {'livro': nome, 'por': por, 'sinais': len(S) + sum(len(s['s'] & (A.VOGAIS | A.ACENTOS) - F) for s in S), 'data': datetime.date.today().isoformat()}
+    for campo, texto in (('near', por), ('leningrado', 'leningrado')):
         out[campo] = diferencas(S, [s for v, x in A.controle(ids[0], ids[-1], None, texto) if v in tem for s in x], q['corte'])
     return out
 

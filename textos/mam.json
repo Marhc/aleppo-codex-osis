@@ -1,0 +1,36 @@
+{
+ "nome": "Miqra according to the Masorah (MAM-parsed-plus, de Ben Denckla)",
+ "licenca": "CC BY-SA 4.0. Atribuição: Hebrew Wikisource, Miqra according to the Masorah. Usado só para medir por fora os livros que o near-Aleppo não traz; não entra em treino, leituras, controle nem decisões.",
+ "formato": "mam-json",
+ "url": "https://raw.githubusercontent.com/bdenckla/MAM-basics/{commit}/MAM-parsed/plus/{livro}.json",
+ "commit": "8fa685339f7aa7f6cefe043b2a59985ba6ab7d0c",
+ "arquivos": {
+  "Ruth": [
+   "E2-Ruth",
+   null
+  ],
+  "Song": [
+   "E1-Song%20of%20Songs",
+   null
+  ],
+  "Ps": [
+   "D1-Psalms",
+   null
+  ],
+  "Prov": [
+   "D2-Proverbs",
+   null
+  ],
+  "Job": [
+   "D3-Job",
+   null
+  ]
+ },
+ "sha256": {
+  "Ruth": "0f20e2e82df0a8603acd459bebfe981a3265a2b204747158e1d5e14213aa2685",
+  "Song": "2f969ae7b0ca82529aa748bca5837f6bf1e5f2c58443a6349825de3c234c39b4",
+  "Ps": "ce4f009fcb60ea66a6287ae51c46e62a3e6d69f10ad91f40cc4fd695849b2a84",
+  "Prov": "de15be25c3dd0afa35fcd8d05a55860cd54eb8f1f88adffc17f338e7e39574d2",
+  "Job": "0ef82d3b8be9729c43fd68521efec9922bf9085ed37b66e594e3d68f5b9b20cf"
+ }
+}
