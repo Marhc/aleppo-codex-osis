@@ -1973,7 +1973,7 @@ def main(a):
         reexaminar(next(x for x in livros() if x['livro'] == r[0]))
     elif cmd == 'primeira' and len(r) == 1:
         os.makedirs(P('revisao', 'primeira'), exist_ok=True)
-        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos() if x['livro'] == r[0]), {}, True))
+        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos() + livros() if x['livro'] == r[0]), {}, True))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)
