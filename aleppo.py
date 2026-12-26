@@ -1404,7 +1404,7 @@ def notas_livro(osisid):
 {livro['nome'] + (', em tudo o que resta dele, transcrito' if any(q['corte']) else ', inteiro, transcrito')} das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
-{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. Estão marcadas no texto, com nota.
+{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto, com nota' if q['duvidas'] else ''}.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -1414,7 +1414,7 @@ def notas_livro(osisid):
 {'All that survives of ' + livro['nome_en'] if any(q['corte']) else livro['nome_en'] + ', complete'}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
-{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + ')' if q['duvidas'] else ''}. They are marked in the text, with a note.
+{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text, with a note' if q['duvidas'] else ''}.
 - Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
