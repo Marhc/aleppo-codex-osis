@@ -53,4 +53,4 @@ Nah 3:19	אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַ
 
 # Notas / Notes
 # Nah 1:7 לְמָע֖וֹן: A última letra pode ser um nun final ou um zayin: o traço de cima é curto, e a perna não desce abaixo da linha. Transcrita como nun final. Leningrado: לְמָע֖וֹז. / The last letter may be a final nun or a zayin: its top stroke is short, and the leg does not go below the line. Transcribed as final nun. Leningrad: לְמָע֖וֹז.
-# Nah 3:12 [.]אֵנִ֖ים: O pergaminho está danificado, e duas letras não se leem. Leningrado: מִבְצָרַ֔יִךְ. / The parchment is damaged, and two letters cannot be read. Leningrad: מִבְצָרַ֔יִךְ.
+# Nah 3:12 [.]אֵנִ֖ים: O pergaminho está danificado, e duas letras não se leem. Leningrado: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים. / The parchment is damaged, and two letters cannot be read. Leningrad: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים.

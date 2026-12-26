@@ -943,11 +943,11 @@ def inverter(ops):
     return [(troca.get(op, op), j1, j2, i1, i2) for op, i1, i2, j1, j2 in ops]
 
 
-def com_controle(nota, col, C, j):
+def com_controle(nota, col, C, j, ate=None):
     """Toda nota termina com a palavra do controle naquele lugar, para comparar."""
     nome = {'leningrado': ('Leningrado', 'Leningrad')}.get(arranjo(col)['controle'], (arranjo(col)['controle'],) * 2)
-    a, b = next((a, b) for a, b in palavras(C) if a <= j < b)
-    palavra = ''.join(grupo(dict(s, s=s['s'] - set(FINAIS) | s['s'] & {'\u05c0'})) for s in C[a:b])
+    ps = [(a, b) for a, b in palavras(C) if a <= max(j, ate or j) and j < b]                  # o ponto pode pegar duas palavras
+    palavra = ' '.join(''.join(grupo(dict(s, s=s['s'] - set(FINAIS) | s['s'] & {'\u05c0'})) for s in C[a:b]) for a, b in ps)
     return tuple(f'{t} {n}: {palavra}.' for t, n in zip(nota, nome))
 
 
@@ -1017,7 +1017,7 @@ def _resolver(col, ev=None):
             aviso = (f'{mais[1]} revisores leram aqui {t}.', f'{mais[1]} reviewers read {t} here.') if t else (f'{mais[1]} revisores não leram letra nenhuma aqui.', f'{mais[1]} reviewers read no letter here.')
             final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(aviso, col, C, projetar(inverter(ac), i1))]
         if d['id'] in explica and final:
-            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1))]
+            final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i1), projetar(inverter(ac), i2 - 1) if i2 > i1 + 1 else None)]
         resto = [q for s in velho[len(novo):] for q in s.get('qere', [])]   # a letra que levava a nota caiu
         if resto and pos < len(A):
             A[pos] = dict(A[pos], qere=resto + A[pos].get('qere', []))
