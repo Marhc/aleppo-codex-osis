@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p177-2d (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Kgs">
+<chapter osisID="1Kgs.21">
+<verse osisID="1Kgs.21.28"><milestone type="line" n="27"/><seg type="x-duvidosa">ויהי</seg> <seg type="x-duvidosa">דבר</seg> <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">אל</seg> <seg type="x-duvidosa">אליהו</seg> <seg type="x-duvidosa">התשבי</seg> <seg type="x-duvidosa">לאמ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

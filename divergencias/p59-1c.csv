@@ -1,0 +1,5 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+edd2983bee,variante?,vogais,28,[גִ]לְעָ֥ד,גִ,גִ,גִּ,,certeza
+69220bc504,variante?,acentos,28,גִלְ[עָ֥]ד,עָ֥,עָ֥,עָ,,certeza
+1233f7a2e1,variante?,vogais acentos,28,גִלְעָ֥[ד],ד,ד,דִ֔,,certeza
+ae85c6c498,variante?,consoantes,28,גִלְעָ֥ד[],,,יוַיִּקָּבֵ֖רבְּעָרֵ֥יגִלְעָֽד,,certeza

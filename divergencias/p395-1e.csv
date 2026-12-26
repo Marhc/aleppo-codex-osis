@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+cd82fc2931,leitura,consoantes,26,בִּ[נְ]אִ֕הו,נְ,גְ,גְ,,certeza
+11f05711d9,leitura,vogais,26,בִּנְ[אִ֕]הו,אִ֕,א֕,א֕,,certeza
+9e0f3e4be4,leitura,consoantes,26,בִּנְאִ֕[ה]ו,ה,,,,certeza
+5be0851282,variante?,vogais,26,בִּנְאִ֕ה[ו],ו,ו,וֹ,,certeza
+62f18b931b,leitura,consoantes,26,[]שֵׁ֖ם,,ן,ן,,certeza
+ab8e0d3512,leitura,vogais,26,יְהוָ֣[ה],ה,הֹ,ה,,certeza
+2f697fda3c,conferir,,26,[אֱ]לֹהָ֑יו,אֱ,אֱ,אֱ,,certeza
+d486c8d6a0,leitura,vogais,26,אֱלֹ[הָ֑]יו,הָ֑,הֵ֑,הָ֑,,certeza
+4b2fba7444,leitura,consoantes,26,אֱלֹהָ֑י[]ו,,ך,,,certeza
+a2985e3505,leitura,vogais,26,אֱלֹהָ֑י[ו],ו,וְַ,ו,,certeza
+ebba830cd1,leitura,consoantes,26,[וְיָעָׂם],וְיָעָׂם,שעְא,וְיָשָׁ֕בוּ,,certeza
+3c801ebf2e,leitura,vogais acentos,26,[כִּ֥]י־,כִּ֥,כּ,כִּֽ,,certeza

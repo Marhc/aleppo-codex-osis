@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p354-2d (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
-<chapter osisID="Ezek.29">
-<verse osisID="Ezek.29.2"><milestone type="line" n="27"/><seg type="x-duvidosa">וְהִנָּבֵ֣א</seg></verse>
+<chapter osisID="Ezek.28">
+<verse osisID="Ezek.28.24"><milestone type="line" n="27"/>יְהוִֽה</verse>
 </chapter>
 </div>
 </osisText>

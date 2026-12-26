@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-3c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.34"><milestone type="line" n="23"/><seg type="x-duvidosa">הלא</seg> הוא כמס עמדי <milestone type="line" n="24"/><seg type="x-duvidosa">חתם</seg> <seg type="x-duvidosa">באוצרתי</seg></verse>
+<verse osisID="Deut.32.35">לי נקם <seg type="x-duvidosa">ושלם</seg> <seg type="x-duvidosa">לעת</seg> <seg type="x-duvidosa">תמוט</seg> <seg type="x-duvidosa">רגלם</seg> <milestone type="line" n="25"/>כי קרוב יום אידם <milestone type="line" n="26"/><seg type="x-duvidosa">וחש</seg> <seg type="x-duvidosa">עתדת</seg> <seg type="x-duvidosa">למו</seg></verse>
+<verse osisID="Deut.32.36">כי ידין יהוה עמו <milestone type="line" n="27"/><seg type="x-duvidosa">ועל</seg> <seg type="x-duvidosa">עבדיו</seg> <seg type="x-duvidosa">יתנחם</seg> כי יראה <seg type="x-duvidosa">כי</seg> אזלת יד <milestone type="line" n="28"/><seg type="x-duvidosa">ואפס</seg> <seg type="x-duvidosa">עצור</seg> <seg type="x-duvidosa">ועזוב</seg></verse>
+<verse osisID="Deut.32.37"><seg type="x-duvidosa">ואמר</seg> אי אלהימו <milestone type="line" n="29"/><seg type="x-duvidosa">צור</seg> <seg type="x-duvidosa">חסיו</seg> <seg type="x-duvidosa">בו</seg></verse>
+<verse osisID="Deut.32.38"><seg type="x-duvidosa">אשר</seg> חלב זבחימו <seg type="x-duvidosa">יאכלו</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">ישתו</seg> <seg type="x-duvidosa">יין</seg> <seg type="x-duvidosa">נסיכם</seg> <seg type="x-duvidosa">יקומו</seg> ויעזרכם <milestone type="line" n="31"/><seg type="x-duvidosa">יהי</seg> <seg type="x-duvidosa">עליכם</seg> <seg type="x-duvidosa">סתרה</seg></verse>
+<verse osisID="Deut.32.39"><seg type="x-duvidosa">ראו</seg> <seg type="x-duvidosa">עתה</seg> כי אני אני הוא <milestone type="line" n="32"/><seg type="x-duvidosa">ואין</seg> <seg type="x-duvidosa">אלהים</seg> <seg type="x-duvidosa">עמדי</seg> אני אמית ואחיה <milestone type="line" n="33"/><seg type="x-duvidosa">מחצתי</seg> <seg type="x-duvidosa">ואני</seg> <seg type="x-duvidosa">ארפא</seg> ואין מידי <seg type="x-duvidosa">מציל</seg></verse>
+<verse osisID="Deut.32.40"><milestone type="line" n="34"/><seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">אשא</seg> <seg type="x-duvidosa">אל</seg> <seg type="x-duvidosa">שמים</seg> <seg type="x-duvidosa">ידי</seg> <seg type="x-duvidosa">ואמרתי</seg> חי אנכי לעלם</verse>
+<verse osisID="Deut.32.41"><milestone type="line" n="35"/><seg type="x-duvidosa">אם</seg> <seg type="x-duvidosa">שנותי</seg> <seg type="x-duvidosa">ברק</seg> <seg type="x-duvidosa">חרבי</seg> ותאחז במשפט ידי <milestone type="line" n="36"/><seg type="x-duvidosa">אשיב</seg> <seg type="x-duvidosa">נקם</seg> <seg type="x-duvidosa">לצרי</seg> ולמשנאי <seg type="x-duvidosa">אשלם</seg></verse>
+<verse osisID="Deut.32.42"><seg type="x-duvidosa">אשכיר</seg> <seg type="x-duvidosa">חצי</seg> <seg type="x-duvidosa">מדם</seg> <milestone type="line" n="37"/>וחרבי תאכל <seg type="x-duvidosa">בשר<milestone type="line" n="38"/>מדם</seg> <seg type="x-duvidosa">חלל</seg> <seg type="x-duvidosa">ושביה</seg> <seg type="x-duvidosa">מראש</seg> פרעות אויב</verse>
+<verse osisID="Deut.32.43"><milestone type="line" n="39"/><seg type="x-duvidosa">הרנינו</seg> <seg type="x-duvidosa">גוים</seg> <seg type="x-duvidosa">עמו</seg> כי דם עבדיו <seg type="x-duvidosa">יקום<milestone type="line" n="40"/>ונקם</seg> <seg type="x-duvidosa">ישיב</seg> <seg type="x-duvidosa">לצריו</seg> <seg type="x-duvidosa">וכפר</seg> אדמתו עמו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

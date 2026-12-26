@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-3c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.34"><milestone type="line" n="23"/><seg type="x-duvidosa">הֲלֹא־</seg>ה֖וּא כָּמֻ֣ס עִמָּדִ֑י <milestone type="line" n="24"/><seg type="x-duvidosa">חָתֻ֖ם</seg> <seg type="x-duvidosa">בְּאוֹצְרֹתָֽי</seg></verse>
+<verse osisID="Deut.32.35">לִ֤י נָקָם֙ <seg type="x-duvidosa">וְשִׁלֵּ֔ם</seg> <seg type="x-duvidosa">לְעֵ֖ת</seg> <seg type="x-duvidosa">תָּמ֣וּט</seg> <seg type="x-duvidosa">רַגְלֵּ֔ם</seg> <milestone type="line" n="25"/>כִּ֤י קָרוֹב֙ י֣וֹם אֵידָ֔ם <milestone type="line" n="26"/><seg type="x-duvidosa">וְחָ֖שׁ</seg> <seg type="x-duvidosa">עֲתִדֹ֥ת</seg> <seg type="x-duvidosa">לָֽמוֹ</seg></verse>
+<verse osisID="Deut.32.36">כִּֽי־יָדִ֤ין יְהוָה֙ עַמּ֔וֹ <milestone type="line" n="27"/><seg type="x-duvidosa">וְעַל־</seg><seg type="x-duvidosa">עֲבָדָ֖יו</seg> <seg type="x-duvidosa">יִתְנֶחָ֑ם</seg> כִּ֤־י יִרְאֶה֙ <seg type="x-duvidosa">כִּי־</seg>אָ֣זְלַת יָ֔ד <milestone type="line" n="28"/><seg type="x-duvidosa">וְאָפֶס</seg> <seg type="x-duvidosa">עָצ֥וּר</seg> <seg type="x-duvidosa">וְעָזֽוּב</seg></verse>
+<verse osisID="Deut.32.37"><seg type="x-duvidosa">וְאָמַ֖ר</seg> אֵ֣י אֱלֹהֵ֑ימוֹ <milestone type="line" n="29"/><seg type="x-duvidosa">צ֖וּר</seg> <seg type="x-duvidosa">חָסָ֥יוּ</seg> <seg type="x-duvidosa">בֽוֹ</seg></verse>
+<verse osisID="Deut.32.38"><seg type="x-duvidosa">אֲשֶׁ֨ר</seg> חֵ֤לֶב זְבָחֵ֨ימוֹ֙ <seg type="x-duvidosa">יֹאכֵ֔לוּ</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">יָשְׁתּ֖וּ</seg> <seg type="x-duvidosa">יֵ֣ין</seg> <seg type="x-duvidosa">נְסִיכָ֑ם</seg> <seg type="x-duvidosa">יָק֨וּמוּ֙</seg> וְיַעְזְרֻכֶ֔ם <milestone type="line" n="31"/><seg type="x-duvidosa">יְהִ֥י</seg> <seg type="x-duvidosa">עֲלֵיכֶ֖ם</seg> <seg type="x-duvidosa">סִתְרָֽה</seg></verse>
+<verse osisID="Deut.32.39"><seg type="x-duvidosa">רְא֣וּ׀</seg> <seg type="x-duvidosa">עַתָּ֗ה׀</seg> כִּ֣י אֲנִ֤י אֲנִי֙ ה֔וּא <milestone type="line" n="32"/><seg type="x-duvidosa">וְאֵ֥ין</seg> <seg type="x-duvidosa">אֱלֹהִ֖ים</seg> <seg type="x-duvidosa">עִמָּדִ֑י</seg> אֲנִ֧י אָמִ֣ית וַאֲחַיֶּ֗ה <milestone type="line" n="33"/><seg type="x-duvidosa">מָחַ֨צְתִּי֙</seg> <seg type="x-duvidosa">וַאֲנִ֣י</seg> <seg type="x-duvidosa">אֶרְפָּ֔א</seg> וְאֵ֥ין מִיָּדִ֖י <seg type="x-duvidosa">מַצִּֽיל</seg></verse>
+<verse osisID="Deut.32.40"><milestone type="line" n="34"/><seg type="x-duvidosa">כִּֽי־</seg><seg type="x-duvidosa">אֶשָּׂ֥א</seg> <seg type="x-duvidosa">אֶל־</seg><seg type="x-duvidosa">שָׁמַ֖יִם</seg> <seg type="x-duvidosa">יָדִ֑י</seg> <seg type="x-duvidosa">וְאָמַ֕־רְתִּי</seg> חַ֥י אָנֹכִ֖י לְעֹלָֽם</verse>
+<verse osisID="Deut.32.41"><milestone type="line" n="35"/><seg type="x-duvidosa">אִם־</seg><seg type="x-duvidosa">שַׁנּוֹתִי֙</seg> <seg type="x-duvidosa">בְּרַ֣ק</seg> <seg type="x-duvidosa">חַרְבִּ֔י</seg> וְ־תֹאחֵ֥ז בְּמִשְׁפָּ֖ט יָדִ֑י <milestone type="line" n="36"/><seg type="x-duvidosa">אָשִׁ֤יב</seg> <seg type="x-duvidosa">נָקָם֙</seg> <seg type="x-duvidosa">לְצָרָ֔י</seg> וְלִמְשַׂנְאַ֖י <seg type="x-duvidosa">אֲשַׁלֵּֽם</seg></verse>
+<verse osisID="Deut.32.42"><seg type="x-duvidosa">אַשְׁכִּ֤יר</seg> <seg type="x-duvidosa">חִצַּי֙</seg> <seg type="x-duvidosa">מִדָּ֔ם</seg> <milestone type="line" n="37"/>וְחַרְבִּ֖י תֹּאכַ֣ל <seg type="x-duvidosa">בָּשָׂ֑ר<milestone type="line" n="38"/>מִדַּ֤ם</seg> <seg type="x-duvidosa">חָלָל֙</seg> <seg type="x-duvidosa">וְשִׁבְיָ֔ה</seg> <seg type="x-duvidosa">מֵרֹ֖אשׁ</seg> פַּרְע֥וֹת אוֹיֵֽב</verse>
+<verse osisID="Deut.32.43"><milestone type="line" n="39"/><seg type="x-duvidosa">הַרְנִ֤ינוּ</seg> <seg type="x-duvidosa">גוֹיִם֙</seg> <seg type="x-duvidosa">עַמּ֔וֹ</seg> כִּ֥י דַם־עֲבָדָ֖יו <seg type="x-duvidosa">יִקּ֑וֹם<milestone type="line" n="40"/>וְנָקָם֙</seg> <seg type="x-duvidosa">יָשִׁ֣יב</seg> <seg type="x-duvidosa">לְצָרָ֔יו</seg> <seg type="x-duvidosa">וְכִפֶּ֥ר</seg> אַדְמָת֖וֹ עַמּֽוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

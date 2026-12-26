@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+769ab6e5f3,leitura,acentos,26,וַ[יֹּ]אמֶר,יֹּ,יֹּ֗,יֹּ֥,,certeza
+8b789b4b41,leitura,vogais,26,[אַ]בְשָׁל֖וֹם,אַ,אִ,אַ,,certeza
+71e57f6248,leitura,consoantes,26,אַ[בְ]שָׁל֖וֹם,בְ,כְ,בְ,,certeza
+baea5706b2,conferir,,26,[אֲ]חִיתֹ֑פֶל,אֲ,אֲ,אֲ,,certeza
+8bf111e56f,leitura,acentos,26,אֲחִי[תֹ֑]פֶל,תֹ֑,תֹ,תֹ֑,,certeza
+9f08413c1e,leitura,vogais,27,הָ[בִ֥]י,בִ֥,ב֥,ב֥,,certeza
+29befb035a,leitura,consoantes,27,הָבִ֥[י],י,וי,וּ,,certeza
+6156a6835e,leitura,consoantes,27,לָכֶ֛[ם],ם,סוּ,ם,,certeza
+056af3cf8c,variante?,vogais,27,[נַ]עֲשֶׂ֥ה,נַ,נַ,נַּ,,certeza
+949344d08e,leitura,consoantes,27,נַ[]עֲשֶׂ֥ה,,יְ,,,certeza
+b205a9fb6f,conferir,,27,נַ[עֲ]שֶׂ֥ה,עֲ,עֲ,עֲ,,certeza
+78f57f9dbe,conferir,,28,[אֲ]חִיתֹ֨פֶל,אֲ,אֲ,אֲ,,certeza
+74612cfec8,variante?,acentos,28,אֲחִיתֹ֨פֶ[ל],ל,ל,ל֙,,certeza

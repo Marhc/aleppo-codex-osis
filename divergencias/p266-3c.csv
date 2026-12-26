@@ -1,0 +1,5 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+9bbe1cae36,leitura,consoantes,27,דִבְ[]רֵי־,,אֵיהָ֔,,,certeza
+aba5532425,leitura,vogais acentos,27,דִבְ[רֵ]י־,רֵ,רִ֣,רֵ,,certeza
+7bd2db0d38,leitura,consoantes,27,דִבְרֵ[י־רָ֔עהִ֣]ין,י־רָ֔עהִ֣,,י־רָ֔עדִּ֣,,certeza
+bf0269afe1,leitura,consoantes,27,[רָ֔]נוּ,רָ֔,מָ֔,דָ֔,,certeza
