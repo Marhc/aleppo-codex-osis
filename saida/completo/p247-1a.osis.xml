@@ -12,7 +12,7 @@
 <verse osisID="Isa.49.10">לֹ֤א יִרְעָ֨בוּ֙ וְלֹ֣א <milestone type="line" n="10"/>יִצְמָ֔אוּ וְלֹא־יַכֵּ֥ם שָׁרָ֖ב <milestone type="line" n="11"/>וָשָׁ֑מֶשׁ <seg type="x-duvidosa">כִּי־</seg>מְרַחֲמָ֣ם יְנַהֲגֵ֔ם <milestone type="line" n="12"/>וְעַל־מַבּ֥וּעֵי מַ֖יִם יְנַהֲלֵֽם</verse>
 <verse osisID="Isa.49.11"><milestone type="line" n="13"/>וְשַׂמְתִּ֥י כָל־הָרַ֖י לַדָּ֑רֶךְ <milestone type="line" n="14"/>וּמְסִלֹּתַ֖י יְרֻמֽוּן</verse>
 <verse osisID="Isa.49.12">הִנֵּה־אֵ֕לֶּה <milestone type="line" n="15"/>מֵרָח֖וֹק יָבֹ֑אוּ <seg type="x-duvidosa">וְהִֽנֵּה־</seg>אֵ֨לֶּה֙ <milestone type="line" n="16"/>מִצָּפ֣וֹן וּמִיָּ֔ם וְאֵ֖לֶּה מֵאֶ֥רֶץ <milestone type="line" n="17"/>סִינִֽים</verse>
-<verse osisID="Isa.49.13">רָנּ֤וּ שָׁמַ֨יִם֙ וְגִ֣ילִי <milestone type="line" n="18"/>אָ֔רֶץ <seg type="x-ketiv"><seg type="x-duvidosa">יפִצְח֥וּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יפצחו</catchWord><rdg type="x-qere-sem-nota"/></note> הָרִ֖ים רִנָּ֑ה כִּֽי־<milestone type="line" n="19"/>נִחַ֤ם יְהוָה֙ עַמּ֔וֹ וַעֲנִיָּ֖ו <seg type="x-duvidosa">יְרַחֵֽם</seg></verse>
+<verse osisID="Isa.49.13">רָנּ֤וּ שָׁמַ֨יִם֙ וְגִ֣ילִי <milestone type="line" n="18"/>אָ֔רֶץ <seg type="x-ketiv"><seg type="x-duvidosa">יפִצְח֥וּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יפצחו</catchWord><rdg type="x-qere-sem-nota"/></note> הָרִ֖ים רִנָּ֑ה כִּֽי־<milestone type="line" n="19"/>נִחַ֤ם יְהוָה֙ עַמּ֔וֹ <seg type="x-duvidosa">וַעֲנִיָּ֖יו</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.52">
-<verse osisID="Jer.52.30"><milestone type="line" n="28"/><seg type="x-duvidosa">מאות</seg> <seg type="x-duvidosa">ארבעים</seg> <seg type="x-duvidosa">וחמשה</seg> <seg type="x-duvidosa">כל</seg> <seg type="x-duvidosa">נפש</seg> <seg type="x-duvidosa">ארבעת</seg> <seg type="x-duvidosa">אלפים</seg> <seg type="x-duvidosa">ושש</seg> <seg type="x-duvidosa">מאות</seg></verse>
+<verse osisID="Jer.52.30"><milestone type="line" n="28"/>מאות</verse>
 </chapter>
 </div>
 </osisText>

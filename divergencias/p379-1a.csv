@@ -1,8 +1,6 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 b67a4f7fe1,leitura,consoantes,1,[]שּריה,,אמ,,,certeza
-a9713d6131,leitura,vogais acentos,1,[שּ]ריה,שּ,שּׁ֒,שְׂ,,certeza
-3f9ede4d4d,leitura,consoantes,1,שּ[ר]יה,ר,וֹאוּויןעִ,רִ,,certeza
-25f5a36ac2,leitura,vogais,1,שּר[י]ה,י,יִ,י,,certeza
-6c612356b1,variante?,consoantes,1,שּרי[]ה,,,ם֙אֶ֔לֶףבַּחֲמִשָּׁ֥,,certeza
+0092a10c89,leitura,vogais acentos,1,[שּ]ריה,שּ,שּׁ֒,שָּׁ֤,,certeza
+99c6f575bc,leitura,consoantes,1,שּ[רי]ה,רי,וֹאוּויןעִיִ,,,certeza
 d18934d254,leitura,vogais acentos,1,[וּ],וּ,וַ֤,וְ,,certeza
 75f43ec36e,leitura,consoantes,1,וּ[],,ם,,,certeza

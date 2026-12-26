@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.10">
-<verse osisID="Isa.10.15"><milestone type="line" n="1"/>על החצב בו אם יתגדל המשור <milestone type="line" n="2"/>על מניפו כהניף שבט ואת <milestone type="line" n="3"/>מרימיו כהרים מטה לא <seg type="x-duvidosa">עץ</seg></verse>
+<verse osisID="Isa.10.15"><milestone type="line" n="1"/>על החצב בו אם יתגדל המשור <milestone type="line" n="2"/>על מניפו כהניף שבט ואת <milestone type="line" n="3"/>מרימיו כהרים מטה לא</verse>
 </chapter>
 </div>
 </osisText>

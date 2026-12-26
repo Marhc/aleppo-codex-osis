@@ -1,4 +1,4 @@
 id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 e7cb94c568,leitura,consoantes,2,[לְֵיַ],לְֵיַ,יָז֑ייֵ֤,,,certeza
-66374ba30b,leitura,acentos,3,וּ[מֵ֥]ם,מֵ֥,מֵ,מֵ,,certeza
-df484a7c07,leitura,consoantes,3,וּמֵ֥[םשֵׂיבָ֥ה],םשֵׂיבָ֥ה,י֨שֵׂיבָ֥ה,חֲדָרִ֖יםאֵ,,certeza
+66374ba30b,leitura,acentos,3,וּ[מֵ֥]םשֵׂיבָ֥ה,מֵ֥,מֵ,מֵ,,certeza
+832773c90a,leitura,consoantes,3,וּמֵ֥[םשֵׂיבָ֥ה],םשֵׂיבָ֥ה,י֨שֵׂיבָ֥ה,,,certeza

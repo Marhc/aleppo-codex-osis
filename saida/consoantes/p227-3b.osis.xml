@@ -8,7 +8,7 @@
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.28">
 <verse osisID="Isa.28.9"><milestone type="line" n="25"/>את מי יורה דעה ואת מי <milestone type="line" n="26"/>יבין שמועה גמולי מחלב <milestone type="line" n="27"/>עתיקי משדים</verse>
-<verse osisID="Isa.28.10">כי <seg type="x-duvidosa">צו</seg> לצו</verse>
+<verse osisID="Isa.28.10">כי <seg type="x-duvidosa">צו</seg> <seg type="x-duvidosa">לצי</seg></verse>
 </chapter>
 </div>
 </osisText>

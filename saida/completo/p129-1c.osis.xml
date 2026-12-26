@@ -8,7 +8,7 @@
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.16">
 <verse osisID="2Sam.16.17"><milestone type="line" n="24"/>אֶת־רֵעֶֽךָ</verse>
-<verse osisID="2Sam.16.18">וַיֹּ֣אמֶר חוּשַׁי֮ אֶל־<milestone type="line" n="25"/>אַבְשָׁלֹם֒ לֹ֕א כִּי֩ אֲשֶׁ֨ר בָּחַ֧ר</verse>
+<verse osisID="2Sam.16.18">וַיֹּ֣אמֶר חוּשַׁי֮ אֶל־<milestone type="line" n="25"/>אַבְשָׁלֹם֒ לֹ֕א כִּי֩ אֲשֶׁ֨ר <seg type="x-duvidosa">בָּחַ֧ם</seg></verse>
 </chapter>
 </div>
 </osisText>

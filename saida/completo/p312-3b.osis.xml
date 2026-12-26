@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.44">
-<verse osisID="Jer.44.30"><milestone type="line" n="3"/>כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה הִנְנִ֣י נֹ֠תֵן <milestone type="line" n="4"/>אֶת־פַּרְעֹ֨ה חָפְרַ֤ע מֶֽלֶךְ־<milestone type="line" n="5"/>מִצְרַ֨יִם֙ בְּיַ֣ד <seg type="x-duvidosa">אֹֽיְבָ֔יו</seg> וּבְיַ֖ד <milestone type="line" n="6"/>מְבַקְשֵׁ֣י נַפְשׁ֑וֹ כַּאֲשֶׁ֨ר <milestone type="line" n="7"/>נָתַ֜תִּי אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־<milestone type="line" n="8"/>יְהוּדָ֗ה בְּיַ֨ד נְבוּכַדְרֶאצַּ֧ר <milestone type="line" n="9"/>מֶלֶךְ־בָּבֶ֛ל אֹיְב֖וֹ וּמְבַקֵּ֥שׁ <seg type="x-duvidosa">נַפְשֽׁוֹ</seg></verse>
+<verse osisID="Jer.44.30"><milestone type="line" n="3"/>כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה הִנְנִ֣י נֹ֠תֵן <milestone type="line" n="4"/>אֶת־פַּרְעֹ֨ה חָפְרַ֤ע מֶֽלֶךְ־<milestone type="line" n="5"/>מִצְרַ֨יִם֙ בְּיַ֣ד <seg type="x-duvidosa">אֹֽיְבָ֔יו</seg> וּבְיַ֖ד <milestone type="line" n="6"/>מְבַקְשֵׁ֣י נַפְשׁ֑וֹ כַּאֲשֶׁ֨ר <milestone type="line" n="7"/>נָתַ֜תִּי אֶת־צִדְקִיָּ֣הוּ מֶלֶךְ־<milestone type="line" n="8"/>יְהוּדָ֗ה בְּיַ֨ד נְבוּכַדְרֶאצַּ֧ר <milestone type="line" n="9"/>מֶלֶךְ־בָּבֶ֛ל אֹיְב֖וֹ וּמְבַקֵּ֥שׁ</verse>
 </chapter>
 </div>
 </osisText>
