@@ -4,7 +4,7 @@
  "data": "2026-12-26",
  "instrucao": "leitor/modelo-codice-2.json sha256:4916138967609462238241fb9caa240f44d34a1773d28a52d923f4e3d564c444",
  "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:479",
- "sha256_leitura": "a2d1d11b1ae47f5ff7379aa2c8e03adcb6dabb9f729aeda5b4f1f8f12e4580b3",
+ "sha256_leitura": "728d58e3c5ddefe97cd73ae5163ee3bb71ee16c98454e6587dade7638cbf45ec",
  "escrita_continua": true,
  "treinado_com": "near-aleppo"
 }
