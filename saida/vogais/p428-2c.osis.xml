@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p428-2c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.16">
+<verse osisID="1Chr.16.23"><milestone type="line" n="45"/>שִׁירוּ לַיהוָה כָּל הָאָרֶץ <milestone type="line" n="46"/>בַּשְּׂרוּ מִיּוֹם אֶל יוֹם יְשׁוּעָתוֹ</verse>
+<verse osisID="1Chr.16.24"><milestone type="line" n="47"/>סַפְּרוּ בַגּוֹיִם אֶת כְּבוֹדוֹ <milestone type="line" n="48"/>בְּכָל הָעַמִּים נִפְלְאֹתָיו</verse>
+<verse osisID="1Chr.16.25"><milestone type="line" n="49"/>כִּי גָדוֹל יְהוָה וּמְהֻלָּל מְאֹד <milestone type="line" n="50"/>וְנוֹרָא הוּא עַל כָּל אֱלֹהִים</verse>
+<verse osisID="1Chr.16.26"><milestone type="line" n="51"/>כִּי כָּל אֱלֹהֵי <seg type="x-duvidosa">הָעַמִּים</seg> אֱלִילִים <milestone type="line" n="52"/>וַיהוָה שָׁמַיִם עָשָׂה</verse>
+<verse osisID="1Chr.16.27"><milestone type="line" n="53"/>הוֹד וְהָדָר לְפָנָיו <milestone type="line" n="54"/>עֹז וְחֶדְוָה בִּמְקֹמוֹ</verse>
+<verse osisID="1Chr.16.28"><milestone type="line" n="55"/>הָבוּ לַיהוָה מִשְׁפְּחוֹת עַמִּים <milestone type="line" n="56"/>הָבוּ לַיהוָה כָּבוֹד וָעֹז</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

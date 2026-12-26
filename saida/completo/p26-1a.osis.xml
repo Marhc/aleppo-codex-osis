@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p26-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Josh">
+<chapter osisID="Josh.12">
+<verse osisID="Josh.12.7"><milestone type="line" n="1"/>הָהָ֥ר הֶחָלָ֖ק הָעֹלֶ֣ה שֵׂעִ֑ירָה וַיִּתְּנָ֨<milestone type="line" n="2"/>הּ יְהוֹשֻׁ֜עַ לְשִׁבְטֵ֧י יִשְׂרָאֵ֛ל יְרֻשָּׁ֖ה <milestone type="line" n="3"/>כְּמַחְלְקֹתָֽם</verse>
+<verse osisID="Josh.12.8">בָּהָ֣ר וּבַשְּׁפֵלָ֗ה <seg type="x-duvidosa">וּבָֽעֲו<milestone type="line" n="4"/>יָרָבָה֙</seg> וּבָ֣אֲשֵׁד֔וֹת <seg type="x-duvidosa">וּבַמִּדְבָ֖ר</seg> וּבַנֶּ֑גֶב הַֽחִתִּי֙ <milestone type="line" n="5"/>הָאֱמֹרִ֔י וְהַֽכְּנַעֲנִי֙ <milestone type="line" n="6"/>הַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִֽי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

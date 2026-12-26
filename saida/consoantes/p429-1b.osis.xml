@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p429-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="1Chr">
+<chapter osisID="1Chr.16">
+<verse osisID="1Chr.16.37"><milestone type="line" n="24"/><seg type="x-duvidosa">ויעזב</seg> שם לפני ארון ברית יהוה לאסף <milestone type="line" n="25"/>ולאחיו לשרת לפני <milestone type="line" n="26"/>הארון תמיד לדבר יום ביומו</verse>
+<verse osisID="1Chr.16.38"><seg type="x-duvidosa">ועבד</seg> <milestone type="line" n="27"/>אדם ואחיהם ששים <milestone type="line" n="28"/>ושמונה <milestone type="line" n="29"/>ועבד אדם בן ידיתון <milestone type="line" n="30"/>וחסה לשערים</verse>
+<verse osisID="1Chr.16.39">ואת <milestone type="line" n="31"/>צדוק הכהן ואחיו הכהנים לפני <milestone type="line" n="32"/>משכן יהוה בבמה אשר <milestone type="line" n="33"/>בגבעון</verse>
+<verse osisID="1Chr.16.40"><seg type="x-duvidosa">להעלות</seg> עלות <milestone type="line" n="34"/>ליהוה על מזבח <milestone type="line" n="35"/>העלה תמיד לבקר <milestone type="line" n="36"/>ולערב ולכל הכתוב <milestone type="line" n="37"/>בתורת יהוה אשר צוה <milestone type="line" n="38"/>על ישראל</verse>
+<verse osisID="1Chr.16.41">ועמהם <milestone type="line" n="39"/>הימן וידותון <milestone type="line" n="40"/>ושאר הברורים אשר <seg type="x-duvidosa">ני<milestone type="line" n="41"/>נקבו</seg> בשמות להדות <milestone type="line" n="42"/>ליהוה כי לעולם חסדו</verse>
+<verse osisID="1Chr.16.42">ועמהם הימן <milestone type="line" n="43"/>וידותון חצצרות <milestone type="line" n="44"/>ומצלתים למשמיעים <milestone type="line" n="45"/>וכלי שיר <milestone type="line" n="46"/>האלהים ובני ידותון לשער</verse>
+<verse osisID="1Chr.16.43"><milestone type="line" n="47"/>וילכו כל העם איש לביתו ויסב <milestone type="line" n="48"/>דויד לברך את ביתו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

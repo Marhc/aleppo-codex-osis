@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p46-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.5">
+<verse osisID="Judg.5.1"><milestone type="line" n="34"/>וַתָּ֣שַׁר דְּבוֹרָ֔ה וּבָרָ֖ק <milestone type="line" n="35"/>בֶּן־אֲבִינֹ֑עַם <milestone type="line" n="36"/>בַּיּ֥וֹם הַה֖וּא <milestone type="line" n="37"/>לֵאמֹֽר</verse>
+<verse osisID="Judg.5.2"><milestone type="line" n="38"/>בִּפְרֹ֤עַ פְּרָעוֹת֙ בְּיִשְׂרָאֵ֔ל <milestone type="line" n="39"/>בְּהִתְנַדֵּ֖ב <milestone type="line" n="40"/>עָ֑ם בָּרֲכ֖וּ יְהוָֽה</verse>
+<verse osisID="Judg.5.3"><milestone type="line" n="41"/>שִׁמְע֣וּ מְלָכִ֔ים הַאֲזִ֖ינוּ <milestone type="line" n="42"/>רֹֽזְנִ֑ים <milestone type="line" n="43"/>אָנֹכִ֗י לַֽיהוָה֙ אָנֹכִ֣י אָשִׁ֔ירָה <milestone type="line" n="44"/>אֲזַמֵּ֕ר <milestone type="line" n="45"/>לַֽיהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="Judg.5.4"><milestone type="line" n="46"/>יְהוָ֗ה בְּצֵאתְךָ֤ <milestone type="line" n="47"/>מִשֵּׂעִיר֙ <milestone type="line" n="48"/>בְּצַעְדְּךָ֙ מִשְּׂדֵ֣ה אֱד֔וֹם <milestone type="line" n="49"/>אֶ֣רֶץ <milestone type="line" n="50"/>רָעָ֔שָׁה גַּם־שָׁמַ֖יִם נָטָ֑פוּ <milestone type="line" n="51"/>גַּם־עָבִ֖ים נָ֥טְפוּ <milestone type="line" n="52"/>מָֽיִם</verse>
+<verse osisID="Judg.5.5"><milestone type="line" n="53"/>הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהוָ֑ה <milestone type="line" n="54"/>זֶ֣ה <milestone type="line" n="55"/>סִינַ֔י מִפְּנֵ֕י יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="Judg.5.6"><milestone type="line" n="56"/>בִּימֵ֞י שַׁמְגַּ֤ר בֶּן־<milestone type="line" n="57"/>עֲנָת֙ <milestone type="line" n="58"/>בִּימֵ֣י יָעֵ֔ל חָדְל֖וּ אֳרָח֑וֹת <milestone type="line" n="59"/>וְהֹלְכֵ֣י <milestone type="line" n="60"/>נְתִיב֔וֹת יֵלְכ֕וּ אֳרָח֖וֹת <milestone type="line" n="61"/>עֲקַלְקַלּֽוֹת</verse>
+<verse osisID="Judg.5.7"><milestone type="line" n="62"/>חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל <milestone type="line" n="63"/>חָדֵ֑לּוּ <milestone type="line" n="64"/>עַ֤ד שַׁקַּ֨מְתִּי֙ דְּבוֹרָ֔ה <milestone type="line" n="65"/>שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל</verse>
+<verse osisID="Judg.5.8"><milestone type="line" n="66"/>יִבְחַר֙ <milestone type="line" n="67"/>אֱלֹהִ֣ים חֲדָשִׁ֔ים אָ֖ז <milestone type="line" n="68"/>לָחֶ֣ם שְׁעָרִ֑ים <milestone type="line" n="69"/>מָגֵ֤ן אִם־יֵֽרָאֶה֙ <milestone type="line" n="70"/>וָרֹ֔מַח <milestone type="line" n="71"/>בְּאַרְבָּעִ֥ים אֶ֖לֶף בְּיִשְׂרָאֵֽל</verse>
+<verse osisID="Judg.5.9"><milestone type="line" n="72"/>לִבִּי֙ <milestone type="line" n="73"/><seg type="x-duvidosa">לְחוֹקְקֵ֣י</seg> יִשְׂרָאֵ֔ל <milestone type="line" n="74"/>הַמִּֽתְנַדְּבִ֖ים בָּעָ֑ם בָּרֲכ֖וּ <milestone type="line" n="75"/>יְהוָֽה</verse>
+<verse osisID="Judg.5.10"><milestone type="line" n="76"/>רֹכְבֵי֩ אֲתֹנ֨וֹת צְחֹר֜וֹת <milestone type="line" n="77"/>יֹשְׁבֵ֧י</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

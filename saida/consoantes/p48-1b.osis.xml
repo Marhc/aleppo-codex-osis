@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p48-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Judg">
+<chapter osisID="Judg.6">
+<verse osisID="Judg.6.1"><milestone type="line" n="42"/>ויעשו בני ישראל הרע <milestone type="line" n="43"/>בעיני יהוה ויתנם יהוה ביד מדין שבע <milestone type="line" n="44"/>שנים</verse>
+<verse osisID="Judg.6.2">ותעז יד מדין <milestone type="line" n="45"/>על ישראל מפני מדין עשו <milestone type="line" n="46"/>להם בני ישראל את המנהרות <milestone type="line" n="47"/>אשר בהרים ואת <milestone type="line" n="48"/>המערות ואת המצדות</verse>
+<verse osisID="Judg.6.3">והיה <milestone type="line" n="49"/>אם זרע ישראל ועלה מדין <milestone type="line" n="50"/>ועמלק ובני קדם ועלו <milestone type="line" n="51"/>עליו</verse>
+<verse osisID="Judg.6.4">ויחנו עליהם וישחיתו <milestone type="line" n="52"/>את יבול הארץ עד בואך <milestone type="line" n="53"/>עזה ולא ישאירו מחיה <milestone type="line" n="54"/>בישראל ושה ושור וחמור</verse>
+<verse osisID="Judg.6.5">כי <milestone type="line" n="55"/>הם ומקניהם יעלו <milestone type="line" n="56"/>ואהליהם <seg type="x-ketiv"><seg type="x-duvidosa">יבאו</seg></seg><note type="variant" subType="x-incerta"><catchWord>יבאו</catchWord><rdg type="x-qere-sem-nota"/></note> כדי ארבה לרב <milestone type="line" n="57"/>ולהם ולגמליהם אין <milestone type="line" n="58"/>מספר ויבאו בארץ לשחתה</verse>
+<verse osisID="Judg.6.6"><milestone type="line" n="59"/>וידל ישראל מאד מפני מדין <milestone type="line" n="60"/><seg type="x-duvidosa">ויזעקו</seg> <seg type="x-duvidosa">בני</seg> ישראל <milestone type="line" n="61"/>אל יהוה</verse>
+<verse osisID="Judg.6.7"><milestone type="line" n="62"/>ויהי כי זעקו בני ישראל <milestone type="line" n="63"/>אל יהוה על אדות מדין</verse>
+<verse osisID="Judg.6.8">וישלח <milestone type="line" n="64"/>יהוה איש נביא אל <milestone type="line" n="65"/>בני ישראל ויאמר להם <milestone type="line" n="66"/>כה אמר יהוה אלהי ישראל אנכי <milestone type="line" n="67"/>העליתי אתכם <milestone type="line" n="68"/>ממצרים ואציא אתכם מבית <milestone type="line" n="69"/>עבדים</verse>
+<verse osisID="Judg.6.9">ואצל אתכם <milestone type="line" n="70"/>מיד מצרים ומיד כל לחציכם <milestone type="line" n="71"/>ואגרש אותם מפניכם <milestone type="line" n="72"/>ואתנה לכם את ארצם</verse>
+<verse osisID="Judg.6.10">ואמרה לכם <milestone type="line" n="73"/>אני יהוה אלהיכם לא <milestone type="line" n="74"/><seg type="x-duvidosa">תיראו</seg> את אלהי האמרי <milestone type="line" n="75"/>אשר אתם יושבים בארצם <seg type="x-duvidosa">ו<milestone type="line" n="76"/>ולא</seg> שמעתם בקולי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p137-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="2Sam">
+<chapter osisID="2Sam.22">
+<verse osisID="2Sam.22.1"><milestone type="line" n="17"/>וַיְדַבֵּ֤ר דָּוִד֙ <seg type="x-duvidosa">לַיהוָ֔ה</seg> אֶת־דִּבְרֵ֖י <milestone type="line" n="18"/>הַשִּׁירָ֣ה הַזֹּ֑את <milestone type="line" n="19"/>בְּיוֹם֩ הִצִּ֨יל יְהוָ֥ה אֹת֛וֹ <milestone type="line" n="20"/>מִכַּ֥ף כָּל־אֹיְבָ֖יו וּמִכַּ֥ף שָׁאֽוּל</verse>
+<verse osisID="2Sam.22.2"><milestone type="line" n="21"/>וַיֹּאמַ֑ר יְהוָ֛ה <seg type="x-duvidosa">סַֽלְעִ֥י</seg> וּמְצֻדָתִ֖י <milestone type="line" n="22"/>וּמְפַלְטִי־לִֽי</verse>
+<verse osisID="2Sam.22.3"><milestone type="line" n="23"/>אֱלֹהֵ֥י צוּרִ֖י אֶחֱסֶה־בּ֑וֹ <milestone type="line" n="24"/>מָגִנִּ֞י וְקֶ֣רֶן יִשְׁעִ֗י <milestone type="line" n="25"/>מִשְׂגַּבִּי֙ וּמְנוּסִ֔י <milestone type="line" n="26"/><seg type="x-duvidosa">מֹשִׁעִ֕י</seg> מֵחָמָ֖ס תֹּשִׁעֵֽנִי</verse>
+<verse osisID="2Sam.22.4"><milestone type="line" n="27"/>מְהֻלָּ֖ל אֶקְרָ֣א יְהוָ֑ה <milestone type="line" n="28"/>וּמֵאֹיְבַ֖י אִוָּשֵֽׁעַ</verse>
+<verse osisID="2Sam.22.5"><milestone type="line" n="29"/>כִּ֥י אֲפָפֻ֖נִי מִשְׁבְּרֵי־מָ֑וֶת <milestone type="line" n="31"/>נַחֲלֵ֥י בְלִיַּ֖עַל יְבַעֲתֻֽנִי</verse>
+<verse osisID="2Sam.22.6"><milestone type="line" n="32"/>חֶבְלֵ֥י שְׁא֖וֹל סַבֻּ֑נִי <milestone type="line" n="34"/>קִדְּמֻ֖נִי מֹֽקְשֵׁי־מָֽוֶת</verse>
+<verse osisID="2Sam.22.7"><milestone type="line" n="35"/>בַּצַּר־לִי֙ אֶקְרָ֣א <milestone type="line" n="36"/>יְהוָ֔ה וְאֶל־אֱלֹהַ֖י אֶקְרָ֑א <milestone type="line" n="37"/>וַיִּשְׁמַ֤ע מֵהֵֽיכָלוֹ֙ <milestone type="line" n="38"/>קוֹלִ֔י וְשַׁוְעָתִ֖י בְּאָזְנָֽיו</verse>
+<verse osisID="2Sam.22.8"><milestone type="line" n="39"/><seg type="x-ketiv">וַתְגָּעַ֤שׁ</seg><note type="variant" subType="x-incerta"><catchWord>ותגעש</catchWord><rdg type="x-qere-sem-nota"/></note> וַתִּרְעַשׁ֙ הָאָ֔רֶץ <milestone type="line" n="40"/>מוֹסְד֥וֹת הַשָּׁמַ֖יִם יִרְגָּ֑זוּ <milestone type="line" n="41"/><seg type="x-duvidosa">וַיִּֽתְגָּעֲשׁ֖וּ</seg> כִּי־חָ֥רָה לֽוֹ</verse>
+<verse osisID="2Sam.22.9"><milestone type="line" n="42"/>עָלָ֤ה עָשָׁן֙ בְּאַפּ֔וֹ וְאֵ֥שׁ <milestone type="line" n="43"/>מִפִּ֖יו תֹּאכֵ֑ל <milestone type="line" n="44"/>גֶּחָלִ֖ים בָּעֲר֥וּ מִמֶּֽנּוּ</verse>
+<verse osisID="2Sam.22.10"><milestone type="line" n="45"/>וַיֵּ֥ט שָׁמַ֖יִם וַיֵּרַ֑ד <milestone type="line" n="46"/>וַעֲרָפֶ֖ל תַּ֥חַת רַגְלָֽיו</verse>
+<verse osisID="2Sam.22.11"><milestone type="line" n="47"/>וַיִּרְכַּ֥ב עַל־כְּר֖וּב וַיָּעֹ֑ף <milestone type="line" n="48"/>וַיֵּרָ֖א עַל־כַּנְפֵי־רֽוּחַ</verse>
+<verse osisID="2Sam.22.12"><milestone type="line" n="49"/>וַיָּ֥שֶׁת חֹ֛שֶׁךְ סְבִיבֹתָ֖יו סֻכּ֑וֹת <milestone type="line" n="50"/><seg type="x-duvidosa">חַֽשְׁרַת־</seg>מַ֖יִם עָבֵ֥י שְׁחָקִֽים</verse>
+<verse osisID="2Sam.22.13"><milestone type="line" n="51"/>מִנֹּ֖גַהּ נֶגְדּ֑וֹ בָּעֲר֖וּ גַּחֲלֵי־אֵֽשׁ</verse>
+<verse osisID="2Sam.22.14"><milestone type="line" n="52"/>יַרְעֵ֥ם מִן־שָׁמַ֖יִם יְהוָ֑ה <milestone type="line" n="53"/>וְעֶלְי֖וֹן יִתֵּ֥ן קוֹלֽוֹ</verse>
+<verse osisID="2Sam.22.15"><milestone type="line" n="54"/>וַיִּשְׁלַ֥ח חִצִּ֖ים <seg type="x-duvidosa">וַיְפִיצֵ֑ן<milestone type="line" n="55"/>נֶ֑ם</seg> בָּרָ֖ק <seg type="x-ketiv">וַיָּהֹֽמם</seg><note type="variant" subType="x-incerta"><catchWord>ויהמם</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="2Sam.22.16"><milestone type="line" n="56"/>וַיֵּֽרָאוּ֙ אֲפִ֣קֵי <milestone type="line" n="57"/>יָ֔ם יִגָּל֖וּ מֹסְד֣וֹת תֵּבֵ֑ל <milestone type="line" n="58"/>בְּגַעֲרַ֣ת יְהוָ֔ה מִנִּשְׁמַ֖ת <milestone type="line" n="59"/>ר֥וּחַ אַפּֽוֹ</verse>
+<verse osisID="2Sam.22.17"><milestone type="line" n="60"/>יִשְׁלַ֥ח מִמָּר֖וֹם יִקָּחֵ֑נִי <milestone type="line" n="61"/><seg type="x-duvidosa">יַֽמְשֵׁ֖נִי</seg> מִמַּ֥יִם רַבִּֽים</verse>
+<verse osisID="2Sam.22.18"><milestone type="line" n="62"/>יַצִּילֵ֕נִי מֵאֹיְבִ֖י עָ֑ז <milestone type="line" n="63"/>מִשֹּׂ֣נְאַ֔י כִּ֥י אָמְצ֖וּ מִמֶּֽנִּי</verse>
+<verse osisID="2Sam.22.19"><milestone type="line" n="64"/>יְקַדְּמֻ֖נִי בְּי֣וֹם <milestone type="line" n="65"/>אֵידִ֑י וַיְהִ֧י יְהוָ֛ה מִשְׁעָ֖ן לִֽי</verse>
+<verse osisID="2Sam.22.20"><milestone type="line" n="66"/>וַיֹּצֵ֥א לַמֶּרְחָ֖ב אֹתִ֑י <milestone type="line" n="67"/>יְחַלְּצֵ֖נִי כִּי־<seg type="x-duvidosa">חָ֥פֵֽץ</seg> בִּֽי</verse>
+<verse osisID="2Sam.22.21"><milestone type="line" n="68"/>יִגְמְלֵ֥נִי יְהוָ֖ה כְּצִדְקָתִ֑י <milestone type="line" n="69"/>כְּבֹ֥ר יָדַ֖י יָשִׁ֥יב לִֽי</verse>
+<verse osisID="2Sam.22.22"><milestone type="line" n="70"/>כִּ֥י שָׁמַ֖רְתִּי דַּרְכֵ֣י יְהוָ֑ה <milestone type="line" n="71"/>וְלֹ֥א רָשַׁ֖עְתִּי מֵאֱלֹהָֽי</verse>
+<verse osisID="2Sam.22.23"><milestone type="line" n="72"/><seg type="x-duvidosa">כִּ֥י</seg> כָל־<seg type="x-ketiv">מִשְׁפָּטָ֖ו</seg><note type="variant" subType="x-incerta"><catchWord>משפטו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="73"/>לְנֶגְדִּ֑י וְחֻקֹּתָ֖יו לֹא־אָס֥וּר מִמֶּֽנָּה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

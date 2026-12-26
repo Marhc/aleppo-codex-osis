@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.48"><milestone type="line" n="62"/>וידבר יהוה אל משה בעצם היום הזה <milestone type="line" n="63"/>לאמר</verse>
+<verse osisID="Deut.32.49">עלה אל הר העברים <milestone type="line" n="64"/>הזה הר נבו אשר בארץ <milestone type="line" n="65"/>מואב אשר על פני ירחו וראה <milestone type="line" n="66"/>את ארץ כנען אשר <milestone type="line" n="67"/>אני נתן לבני <seg type="x-duvidosa">ישראל</seg> לאחזה</verse>
+<verse osisID="Deut.32.50">ומת <milestone type="line" n="68"/>בהר אשר אתה עלה שמה והאסף <milestone type="line" n="69"/>אל עמיך כאשר מת אהרן <milestone type="line" n="70"/>אחיך בהר ההר ויאסף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

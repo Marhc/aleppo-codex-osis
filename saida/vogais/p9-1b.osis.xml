@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p9-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.44"><milestone type="line" n="48"/>וַיָּבֹא מֹשֶׁה וַיְדַבֵּר אֶת כָּל דִּבְרֵי <milestone type="line" n="49"/>הַשִּׁירָה הַזֹּאת בְּאָזְנֵי הָעָם <seg type="x-duvidosa">הוּא</seg> <milestone type="line" n="50"/>וְהוֹשֵׁעַ בִּן נוּן</verse>
+<verse osisID="Deut.32.45">וַיְכַל מֹשֶׁה <milestone type="line" n="51"/>לְדַבֵּר אֶת כָּל הַדְּבָרִים הָאֵלֶּה <milestone type="line" n="52"/>אֶל כָּל יִשְׂרָאֵל</verse>
+<verse osisID="Deut.32.46">וַיֹּאמֶר אֲלֵהֶם שִׂימוּ <milestone type="line" n="53"/>לְבַבְכֶם <seg type="x-duvidosa">לְכָל</seg> הַדְּבָרִים <milestone type="line" n="54"/>אֲשֶׁר אָנֹכִי מֵעִיד בָּכֶם הַיּוֹם <milestone type="line" n="55"/>אֲשֶׁר תְּצַוֻּם אֶת בְּנֵיכֶם לִשְׁמֹר לַעֲשׂוֹת <milestone type="line" n="56"/>אֶת כָּל דִּבְרֵי הַתּוֹרָה <milestone type="line" n="57"/>הַזֹּאת</verse>
+<verse osisID="Deut.32.47">כִּי לֹא דָבָר רֵק הוּא <milestone type="line" n="58"/>מִכֶּם כִּי הוּא חַיֵּיכֶם וּבַדָּבָר הַזֶּה <milestone type="line" n="59"/>תַּאֲרִיכוּ יָמִים עַל הָאֲדָמָה <milestone type="line" n="60"/>אֲשֶׁר אַתֶּם עֹבְרִים <milestone type="line" n="61"/>אֶת הַיַּרְדֵּן שָׁמָּה לְרִשְׁתָּהּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

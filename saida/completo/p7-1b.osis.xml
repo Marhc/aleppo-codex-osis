@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p7-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Deut">
+<chapter osisID="Deut.32">
+<verse osisID="Deut.32.1"><milestone type="line" n="18"/>הַאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָה <milestone type="line" n="19"/>וְתִשְׁמַ֥ע הָאָ֖רֶץ אִמְרֵי־פִֽי</verse>
+<verse osisID="Deut.32.2"><milestone type="line" n="20"/>יַעֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔י <milestone type="line" n="21"/><seg type="x-duvidosa">תִּזַּ֥ל</seg> כַּטַּ֖ל אִמְרָתִ֑י <milestone type="line" n="22"/>כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁא <milestone type="line" n="23"/>וְכִרְבִיבִ֖ים עֲלֵי־עֵֽשֶׂב</verse>
+<verse osisID="Deut.32.3"><milestone type="line" n="24"/>כִּ֛י שֵׁ֥ם יְהוָ֖ה אֶקְרָ֑א <milestone type="line" n="25"/>הָב֥וּ גֹ֖דֶל לֵאלֹהֵֽינוּ</verse>
+<verse osisID="Deut.32.4"><milestone type="line" n="26"/>הַצּוּר֙ תָּמִ֣ים <seg type="x-duvidosa">פָּעֳל֔וֹ</seg> <milestone type="line" n="27"/>כִּ֥י כָל־דְּרָכָ֖יו מִשְׁפָּ֑ט <milestone type="line" n="28"/>אֵ֤ל אֱמוּנָה֙ וְאֵ֣ין עָ֔וֶל <milestone type="line" n="29"/>צַדִּ֥יק וְיָשָׁ֖ר הֽוּא</verse>
+<verse osisID="Deut.32.5"><milestone type="line" n="30"/>שִׁחֵ֥ת ל֛וֹ לֹ֖א בָּנָ֣יו מוּמָ֑ם <milestone type="line" n="31"/>דּ֥וֹר עִקֵּ֖שׁ וּפְתַלְתֹּֽל</verse>
+<verse osisID="Deut.32.6"><milestone type="line" n="32"/><seg type="x-duvidosa">הַ־</seg><seg type="x-duvidosa">לְיְהוָה֙</seg> תִּגְמְלוּ־זֹ֔את <milestone type="line" n="33"/>עַ֥ם נָבָ֖ל וְלֹ֣א חָכָ֑ם <milestone type="line" n="34"/>הֲלוֹא־הוּא֙ <seg type="x-duvidosa">אָבִ֣יךָ</seg> קָּנֶ֔ךָ <milestone type="line" n="35"/>ה֥וּא עָשְׂךָ֖ וַֽיְכֹנְנֶֽךָ</verse>
+<verse osisID="Deut.32.7"><milestone type="line" n="36"/>זְכֹר֙ יְמ֣וֹת <milestone type="line" n="37"/>עוֹלָ֔ם בִּ֖ינוּ שְׁנ֣וֹת <seg type="x-duvidosa">דּוֹר־</seg><seg type="x-duvidosa">וָד֑וֹר</seg> <milestone type="line" n="38"/>שְׁאַ֤ל אָבִ֨יךָ֙ וְיַגֵּ֔דְךָ <milestone type="line" n="39"/>זְקֵנֶ֖יךָ וְיֹ֥אמְרוּ לָֽךְ</verse>
+<verse osisID="Deut.32.8"><milestone type="line" n="40"/>בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם <milestone type="line" n="41"/>בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם <milestone type="line" n="42"/>יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים <milestone type="line" n="43"/>לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל</verse>
+<verse osisID="Deut.32.9"><milestone type="line" n="44"/>כִּ֛י חֵ֥לֶק <seg type="x-duvidosa">יְהֹוָ֖ה</seg> עַמּ֑וֹ <milestone type="line" n="45"/>יַעֲקֹ֖ב חֶ֥בֶל נַחֲלָתֽוֹ</verse>
+<verse osisID="Deut.32.10"><milestone type="line" n="46"/>יִמְצָאֵ֨הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔ר <milestone type="line" n="47"/>וּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן <milestone type="line" n="48"/><seg type="x-duvidosa">יְסֹבְבֶ֨נְהוּ֙</seg> <seg type="x-duvidosa">יְב֣וֹנְנֵ֔הוּ</seg> <milestone type="line" n="49"/><seg type="x-duvidosa">יִצְּרֶ֖נְהוּ</seg> כְּאִישׁ֥וֹן עֵינֽוֹ</verse>
+<verse osisID="Deut.32.11"><milestone type="line" n="50"/>כְּנֶ֨שֶׁר֙ יָעִ֣יר קִנּ֔וֹ <milestone type="line" n="51"/>עַל־גּוֹזָלָ֖יו יְרַחֵ֑ף <milestone type="line" n="52"/>יִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ <milestone type="line" n="53"/>יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ</verse>
+<verse osisID="Deut.32.12"><milestone type="line" n="54"/>יְהוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ <milestone type="line" n="55"/>וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר</verse>
+<verse osisID="Deut.32.13"><milestone type="line" n="56"/>יַרְכִּבֵ֨הוּ֙ עַל־<seg type="x-ketiv"><seg type="x-duvidosa">בָּ֣מֳותֵי</seg></seg><note type="variant" subType="x-incerta"><catchWord>במותי</catchWord><rdg type="x-qere-sem-nota"/></note> אָ֔רֶץ <milestone type="line" n="57"/>וַיֹּאכַ֖ל תְּנוּבֹ֣ת שָׂדָ֑י <milestone type="line" n="58"/><seg type="x-duvidosa">וַיֵּנִקֵ֤הוּ</seg> דְבַשׁ֙ מִסֶּ֔לַע <milestone type="line" n="59"/>וְשֶׁ֖מֶן מֵחַלְמִ֥ישׁ צֽוּר</verse>
+<verse osisID="Deut.32.14"><milestone type="line" n="60"/>חֶמְאַ֨ת בָּקָ֜ר וַחֲלֵ֣ב צֹ֗אן <milestone type="line" n="61"/>עִם־חֵ֨לֶב כָּרִ֜ים וְאֵילִ֤ים <milestone type="line" n="62"/>בְּנֵֽי־בָשָׁן֙ וְעַתּוּדִ֔ים <milestone type="line" n="63"/>עִם־חֵ֖לֶב כִּלְי֣וֹת חִטָּ֑ה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
