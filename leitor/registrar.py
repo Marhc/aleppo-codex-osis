@@ -440,7 +440,10 @@ def main(paginas):
             k = 1
             for i, tr in enumerate(trechos):
                 q0, q1 = tr[0][0], tr[-1][0]
-                ini, fim, pi, pf = versiculos(tr[0][1][0], tr[-1][1][1], versos, len(texto))
+                ate = tr[-1][1][1]
+                while ate > tr[-1][1][0] + 1 and livro_de((ate - 1, ate)) != livro_de(tr[-1][1]):      # a última linha do livro não invade o seguinte
+                    ate -= 1
+                ini, fim, pi, pf = versiculos(tr[0][1][0], ate, versos, len(texto))
                 x, l = q0['x0'] + int(larg * .03), q0['x1'] - q0['x0'] - int(larg * .046)
                 desvio, folga = q0['g'] * (x + l / 2 - q0['x0']), (passo - q0['base'] + q0['topo']) / 2
                 col = dict.fromkeys(campos, '')
