@@ -1,0 +1,20 @@
+name: diagnostico
+on:
+  push:
+    branches: [diagnostico-linhas]
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          pip install -q pillow
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install -q -r leitor/requisitos.txt
+      - uses: actions/cache/restore@v4
+        with: {path: fotos-do-codice, key: codice-pdf}
+      - run: python leitor/realce.py p483-3a p483-1a p418-2a p438-1a p438-2a p438-2b p150-3a p388-2a p405-1a p100-1a
