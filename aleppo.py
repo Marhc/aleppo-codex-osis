@@ -1575,6 +1575,8 @@ def pagina_livro(livro, ev=None, primeira=False):
             i = d['_ch'][0]
             r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
             m0, m1 = int(col['margem_x']), int(col['margem_x']) + int(col['margem_l'])
+            if int(col['x']) < .2 * int(col['largura']):       # a terceira coluna tem notas também na margem de fora, à esquerda
+                m0 = 0
             ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
                           'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})

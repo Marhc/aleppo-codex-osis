@@ -23,6 +23,10 @@ def escolher(achadas, col):
     """As linhas achadas na página que correspondem à região registrada em colunas.csv."""
     x, y, l, a, p, u = (int(col[k]) for k in ('x', 'y', 'l', 'a', 'linha_ini', 'linha_fim'))
     xm, passo, out = x + l / 2, a / (u - p + 1), []
+    if p == u and col.get('nota', '').startswith('Linha curta, apagada'):      # achada por registrar.py --vaos: vale o lugar registrado
+        q = min((q for q in achadas if q['x0'] < xm < q['x1']), key=lambda q: abs(q['topo'] - y))
+        alt, topo = q['base'] - q['topo'], y + a / 2 - q['g'] * (xm - q['x0'])
+        return [dict(q, topo=round(topo - alt / 2), base=round(topo - alt / 2) + alt, linha=str(p))]
     for n in range(p, u + 1):
         ym = y + (n - p + .5) * passo
         c = lambda q: (q['topo'] + q['base']) / 2 + q['g'] * (xm - q['x0'])

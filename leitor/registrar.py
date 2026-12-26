@@ -237,6 +237,11 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
             de = max(0, i - 3 - sobra)
             janela = texto[de:j + 3 + sobra]
             boas = [(q, t, parecida(t, janela)) for q, t in zip(g, lidas)]
+            if dentro and 3 <= j - i <= 24 and not any(x[2][0] >= .6 for x in boas):      # o vão é de uma linha só: procura-a um pouco acima e abaixo
+                perto = [dict(q, topo=q['topo'] + round(d * passo), base=q['base'] + round(d * passo)) for q in g for d in (-.45, -.3, -.15, .15, .3, .45)]
+                lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, perto, R.CIMA, R.BAIXO)]
+                x = max(((q, t, parecida(t, janela)) for q, t in zip(perto, lidas)), key=lambda x: (x[2][0] * min(1, len(x[1]) / (j - i)), x[2][0]))
+                boas = [x] if x[2][0] >= .7 else boas
             print(f'  vão p{n}-{k} topo={g[0]["topo"]}', 'faltam', j - i if dentro else '?', [(t, round(s[0], 2)) for _, t, s in boas], 'texto', texto[i:j][:60], flush=True)
             # quanto menos se sabe do lugar, mais a leitura tem de se parecer com o texto dali
             boas = [x for x in boas if len(x[1]) >= 8 and x[2][0] >= .6 or len(x[1]) >= 4 and x[2][0] >= .9
@@ -262,7 +267,8 @@ def vaos(n, foto, achadas, cols, leitor, texto, versos, indice, campos):
                        linha_ini=p, linha_fim=p + len(boas) - 1, inicio=ini, fim=fim, parcial_inicio=pi, parcial_fim=pf,
                        nota=SOLTA + ', achada depois das outras; a numeração segue a das linhas já registradas.')
             try:
-                if letra > 'z' or [q['topo'] for q in ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})] != [q['topo'] for q, _, _ in boas]:
+                achou = ler.escolher(achadas, {a_: str(b_) for a_, b_ in col.items()})
+                if letra > 'z' or len(achou) != len(boas) or any(abs(q['topo'] - x[0]['topo']) > 3 for q, x in zip(achou, boas)):
                     continue
             except SystemExit as e:
                 print(e)
