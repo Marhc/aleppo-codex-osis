@@ -256,25 +256,25 @@ def ler_poeticos(modelos, destino, faixa='485-488'):
     import pagina, testar as T, treinar as R
     os.makedirs('trabalho', exist_ok=True)
     quem = {}
-    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json'):
+    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json', 'modelo-ps-a.json', 'modelo-ps-b.json', 'modelo-jp-a.json', 'modelo-jp-b.json'):
         with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
             m = json.load(f)
         quem[m['versao']] = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
     for arq in sorted(glob.glob(os.path.join(modelos, '**', '*.safetensors'), recursive=True)):
-        quem[os.path.basename(arq)[len('codice-'):-len('.safetensors')]] = arq
+        quem[os.path.basename(arq)[len('codice-'):-len('.safetensors')]] = arq       # modelo ainda não publicado
     pdf, (a, b), pedacos, fotos = pypdfium2.PdfDocument(PDF), map(int, faixa.split('-')), [], {}
     for n in range(a, b + 1):
         fotos[n] = os.path.join('trabalho', f'{n}.jpg')
         foto(pdf, n, 2 * LARGURA).save(fotos[n], quality=95)
         pedacos += [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in pagina.segmentar(cv2.imread(fotos[n]), True, nome=n, duas=True)]
     pedacos = ajustar(pedacos, fotos, quem['leitor-codice-1-v1'])
-    leituras = {}
+    leituras, lugares = {}, {}
     for nome, arq in quem.items():
-        ler, leituras[nome] = R.leitor(arq), []
+        ler, leituras[nome], lugares[nome] = R.leitor(arq), [], []
         for n in fotos:
-            leituras[nome] += ler(fotos[n], [q for q in pedacos if q['pagina'] == n], R.CIMA, R.BAIXO)
+            leituras[nome] += ler(fotos[n], [q for q in pedacos if q['pagina'] == n], R.CIMA, R.BAIXO, lugares[nome])
         print(nome, len(leituras[nome]), flush=True)
-    A.gravar(destino, json.dumps({'pedacos': pedacos, 'leituras': leituras}, ensure_ascii=False, indent=0) + '\n')
+    A.gravar(destino, json.dumps({'pedacos': pedacos, 'leituras': leituras, 'lugares': lugares}, ensure_ascii=False) + '\n')
 
 
 def juntar_poeticos(pasta):

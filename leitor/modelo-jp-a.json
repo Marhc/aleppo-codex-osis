@@ -1,0 +1,7 @@
+{
+ "arquivo": "codice-jp-a.safetensors",
+ "versao": "leitor-jp-a-v1",
+ "url": "https://github.com/Marhc/aleppo-codex-osis/releases/download/leitor-jp-a-v1/codice-jp-a.safetensors",
+ "sha256": "e3f814f1e3aa6540e54c18d47aa3f3453256bc4c906b8d6c5ce1d534289b7f17",
+ "treinado_com": "mam"
+}

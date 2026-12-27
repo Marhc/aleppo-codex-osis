@@ -1,0 +1,7 @@
+{
+ "arquivo": "codice-ps-a.safetensors",
+ "versao": "leitor-ps-a-v1",
+ "url": "https://github.com/Marhc/aleppo-codex-osis/releases/download/leitor-ps-a-v1/codice-ps-a.safetensors",
+ "sha256": "e7fa38d3aed74acfafb0447c0eaaf7a1a4c8d81a2041d5c6a298258b9307a016",
+ "treinado_com": "mam"
+}
