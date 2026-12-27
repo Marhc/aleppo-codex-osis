@@ -42,3 +42,18 @@ Um revisor respondeu 120 pontos sorteados, sem saber de que tipo era cada um ([p
 - Os leitores perdem acentos raros, de que Jó e Provérbios têm poucos exemplos. Leningrado, `jp-a` e `jp-b`: iluy 18, 7 e 4; galgal 26, 9 e 6; ole 37, 33 e 14.
 
 Por isso os leitores de Salmos passam a treinar também na outra metade dos Salmos (`s1` e `s2`, em `leitor/codice.py`).
+
+## Leitores com a outra metade dos Salmos, primeiro treino (27/12/2026)
+
+Mesmos 125 versículos. O treino parou cedo demais (o melhor ponto foi quase sempre o primeiro ciclo), porque as páginas de validação eram de livros que `jp` já conhecia. Vai ser refeito com validação só em páginas de Salmos.
+
+| Leitor | Acerto | iluy (18) | galgal (26) | ole (37) |
+|---|---|---|---|---|
+| jp-a | 97,44% | 7 | 9 | 33 |
+| s1-a | 97,83% | 10 | 12 | 32 |
+| s2-a | 97,89% | 11 | 13 | 33 |
+| jp-b | 96,27% | 4 | 6 | 14 |
+| s1-b | 96,92% | 10 | 19 | 26 |
+| s2-b | 96,60% | 8 | 18 | 22 |
+
+Entre parênteses, quantos há em Leningrado. Pontos em que A e B concordam contra o MAM: 61 em `jp`, 38 em `s1`, 34 em `s2`.
