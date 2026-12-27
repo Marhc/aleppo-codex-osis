@@ -5,20 +5,24 @@
 "linha": 1,
 "x0": 1945,
 "x1": 3581,
-"topo": 126,
-"base": 182,
-"g": -0.02,
-"pagina": 485
+"topo": 133,
+"base": 189,
+"g": -0.005,
+"pagina": 485,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "coluna": 1,
 "linha": 2,
 "x0": 1945,
 "x1": 3581,
-"topo": 202,
-"base": 258,
-"g": -0.02,
-"pagina": 485
+"topo": 134,
+"base": 190,
+"g": -0.005,
+"pagina": 485,
+"desvio": -1,
+"giro": 0.015
 },
 {
 "coluna": 1,
@@ -28,7 +32,9 @@
 "topo": 534,
 "base": 590,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -38,7 +44,9 @@
 "topo": 657,
 "base": 713,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -48,7 +56,9 @@
 "topo": 775,
 "base": 831,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -58,7 +68,9 @@
 "topo": 898,
 "base": 954,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -68,7 +80,9 @@
 "topo": 1014,
 "base": 1070,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -78,7 +92,9 @@
 "topo": 1126,
 "base": 1182,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -88,7 +104,9 @@
 "topo": 1247,
 "base": 1303,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -98,7 +116,9 @@
 "topo": 1375,
 "base": 1431,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -108,7 +128,9 @@
 "topo": 1490,
 "base": 1546,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -118,7 +140,9 @@
 "topo": 1610,
 "base": 1666,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -128,7 +152,9 @@
 "topo": 1733,
 "base": 1789,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -138,17 +164,21 @@
 "topo": 1856,
 "base": 1912,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
 "linha": 15,
 "x0": 1945,
 "x1": 3581,
-"topo": 1943,
-"base": 1999,
+"topo": 1923,
+"base": 1979,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -158,7 +188,9 @@
 "topo": 2215,
 "base": 2271,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -168,7 +200,9 @@
 "topo": 2343,
 "base": 2399,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -178,7 +212,9 @@
 "topo": 2471,
 "base": 2527,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -188,7 +224,9 @@
 "topo": 2594,
 "base": 2650,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -198,7 +236,9 @@
 "topo": 2708,
 "base": 2764,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -208,7 +248,9 @@
 "topo": 2830,
 "base": 2886,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -218,7 +260,9 @@
 "topo": 2949,
 "base": 3005,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -228,7 +272,9 @@
 "topo": 3066,
 "base": 3122,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -238,7 +284,9 @@
 "topo": 3284,
 "base": 3340,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -248,7 +296,9 @@
 "topo": 3406,
 "base": 3462,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -258,7 +308,9 @@
 "topo": 3526,
 "base": 3582,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -268,7 +320,9 @@
 "topo": 3651,
 "base": 3707,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
@@ -278,67 +332,81 @@
 "topo": 3776,
 "base": 3832,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 1,
 "linha": 29,
 "x0": 1945,
 "x1": 3581,
-"topo": 4097,
-"base": 4153,
+"topo": 4077,
+"base": 4133,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "coluna": 1,
 "linha": 30,
 "x0": 1945,
 "x1": 3581,
-"topo": 4173,
-"base": 4229,
-"g": -0.02,
-"pagina": 485
+"topo": 4122,
+"base": 4178,
+"g": -0.005,
+"pagina": 485,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "coluna": 1,
 "linha": 31,
 "x0": 1945,
 "x1": 3581,
-"topo": 4249,
-"base": 4305,
+"topo": 4210,
+"base": 4266,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "coluna": 2,
 "linha": 1,
 "x0": 235,
 "x1": 1821,
-"topo": 149,
-"base": 205,
+"topo": 188,
+"base": 244,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0.7,
+"giro": 0
 },
 {
 "coluna": 2,
 "linha": 2,
 "x0": 235,
 "x1": 1821,
-"topo": 230,
-"base": 286,
+"topo": 174,
+"base": 230,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": -1,
+"giro": 0
 },
 {
 "coluna": 2,
 "linha": 3,
 "x0": 235,
 "x1": 1821,
-"topo": 306,
-"base": 362,
-"g": -0.02,
-"pagina": 485
+"topo": 262,
+"base": 318,
+"g": -0.035,
+"pagina": 485,
+"desvio": -1,
+"giro": -0.015
 },
 {
 "coluna": 2,
@@ -348,7 +416,9 @@
 "topo": 548,
 "base": 604,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -358,7 +428,9 @@
 "topo": 676,
 "base": 732,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -368,7 +440,9 @@
 "topo": 796,
 "base": 852,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -378,7 +452,9 @@
 "topo": 921,
 "base": 977,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -388,7 +464,9 @@
 "topo": 1037,
 "base": 1093,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -398,7 +476,9 @@
 "topo": 1152,
 "base": 1208,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -408,7 +488,9 @@
 "topo": 1267,
 "base": 1323,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -418,7 +500,9 @@
 "topo": 1391,
 "base": 1447,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -428,7 +512,9 @@
 "topo": 1510,
 "base": 1566,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -438,7 +524,9 @@
 "topo": 1758,
 "base": 1814,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -448,7 +536,9 @@
 "topo": 1886,
 "base": 1942,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -458,7 +548,9 @@
 "topo": 2002,
 "base": 2058,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -468,7 +560,9 @@
 "topo": 2130,
 "base": 2186,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -478,7 +572,9 @@
 "topo": 2246,
 "base": 2302,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -488,7 +584,9 @@
 "topo": 2372,
 "base": 2428,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -498,7 +596,9 @@
 "topo": 2492,
 "base": 2548,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -508,7 +608,9 @@
 "topo": 2619,
 "base": 2675,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -518,7 +620,9 @@
 "topo": 2738,
 "base": 2794,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -528,7 +632,9 @@
 "topo": 2862,
 "base": 2918,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -538,7 +644,9 @@
 "topo": 3096,
 "base": 3152,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -548,7 +656,9 @@
 "topo": 3214,
 "base": 3270,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -558,7 +668,9 @@
 "topo": 3337,
 "base": 3393,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -568,7 +680,9 @@
 "topo": 3453,
 "base": 3509,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -578,7 +692,9 @@
 "topo": 3571,
 "base": 3627,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -588,7 +704,9 @@
 "topo": 3686,
 "base": 3742,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
@@ -598,27 +716,33 @@
 "topo": 3815,
 "base": 3871,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": 0,
+"giro": 0
 },
 {
 "coluna": 2,
 "linha": 30,
 "x0": 235,
 "x1": 1821,
-"topo": 4132,
-"base": 4188,
+"topo": 4112,
+"base": 4168,
 "g": -0.02,
-"pagina": 485
+"pagina": 485,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "coluna": 2,
 "linha": 31,
 "x0": 235,
 "x1": 1821,
-"topo": 4208,
-"base": 4264,
-"g": -0.02,
-"pagina": 485
+"topo": 4140,
+"base": 4196,
+"g": -0.005,
+"pagina": 485,
+"desvio": -1,
+"giro": 0.015
 },
 {
 "larga": 1,
@@ -626,10 +750,12 @@
 "linha": 1,
 "x0": 2795,
 "x1": 3571,
-"topo": 177,
-"base": 235,
+"topo": 218,
+"base": 276,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0.7,
+"giro": 0
 },
 {
 "larga": 1,
@@ -637,10 +763,12 @@
 "linha": 2,
 "x0": 2129,
 "x1": 2823,
-"topo": 167,
-"base": 225,
-"g": 0.015,
-"pagina": 486
+"topo": 141,
+"base": 199,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -648,10 +776,12 @@
 "linha": 3,
 "x0": 2547,
 "x1": 3470,
-"topo": 243,
-"base": 301,
-"g": 0.015,
-"pagina": 486
+"topo": 195,
+"base": 253,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 3,
@@ -662,7 +792,9 @@
 "topo": 574,
 "base": 632,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -673,7 +805,9 @@
 "topo": 562,
 "base": 620,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -684,7 +818,9 @@
 "topo": 702,
 "base": 760,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -695,7 +831,9 @@
 "topo": 693,
 "base": 751,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -703,10 +841,12 @@
 "linha": 8,
 "x0": 3595,
 "x1": 3686,
-"topo": 836,
-"base": 894,
-"g": 0.015,
-"pagina": 486
+"topo": 795,
+"base": 853,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 5,
@@ -717,7 +857,9 @@
 "topo": 828,
 "base": 886,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -728,7 +870,9 @@
 "topo": 814,
 "base": 872,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -736,10 +880,12 @@
 "linha": 11,
 "x0": 3275,
 "x1": 3690,
-"topo": 937,
-"base": 995,
-"g": 0.015,
-"pagina": 486
+"topo": 940,
+"base": 998,
+"g": 0.0,
+"pagina": 486,
+"desvio": 0,
+"giro": -0.015
 },
 {
 "larga": 6,
@@ -750,7 +896,9 @@
 "topo": 954,
 "base": 1012,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -761,7 +909,9 @@
 "topo": 939,
 "base": 997,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -772,7 +922,9 @@
 "topo": 1064,
 "base": 1122,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -783,7 +935,9 @@
 "topo": 1062,
 "base": 1120,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -794,7 +948,9 @@
 "topo": 1307,
 "base": 1365,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -802,10 +958,12 @@
 "linha": 17,
 "x0": 2038,
 "x1": 2424,
-"topo": 1319,
-"base": 1377,
-"g": 0.015,
-"pagina": 486
+"topo": 1302,
+"base": 1360,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 9,
@@ -816,7 +974,9 @@
 "topo": 1394,
 "base": 1452,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -824,10 +984,12 @@
 "linha": 19,
 "x0": 2791,
 "x1": 3467,
-"topo": 1411,
-"base": 1469,
-"g": 0.015,
-"pagina": 486
+"topo": 1426,
+"base": 1484,
+"g": 0.03,
+"pagina": 486,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "larga": 9,
@@ -835,10 +997,12 @@
 "linha": 20,
 "x0": 2073,
 "x1": 2492,
-"topo": 1367,
-"base": 1425,
-"g": 0.015,
-"pagina": 486
+"topo": 1422,
+"base": 1480,
+"g": 0.03,
+"pagina": 486,
+"desvio": 1,
+"giro": 0.015
 },
 {
 "larga": 10,
@@ -849,7 +1013,9 @@
 "topo": 1439,
 "base": 1497,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -857,10 +1023,12 @@
 "linha": 22,
 "x0": 1990,
 "x1": 2512,
-"topo": 1451,
-"base": 1509,
-"g": 0.015,
-"pagina": 486
+"topo": 1435,
+"base": 1493,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 11,
@@ -871,7 +1039,9 @@
 "topo": 1571,
 "base": 1629,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -882,7 +1052,9 @@
 "topo": 1565,
 "base": 1623,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -893,7 +1065,9 @@
 "topo": 1545,
 "base": 1603,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -904,7 +1078,9 @@
 "topo": 1686,
 "base": 1744,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -915,7 +1091,9 @@
 "topo": 1669,
 "base": 1727,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -926,7 +1104,9 @@
 "topo": 1817,
 "base": 1875,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -934,10 +1114,12 @@
 "linha": 29,
 "x0": 2061,
 "x1": 2484,
-"topo": 1830,
-"base": 1888,
-"g": 0.015,
-"pagina": 486
+"topo": 1813,
+"base": 1871,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 14,
@@ -948,7 +1130,9 @@
 "topo": 1952,
 "base": 2010,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -956,10 +1140,12 @@
 "linha": 31,
 "x0": 2001,
 "x1": 2832,
-"topo": 1967,
-"base": 2025,
+"topo": 1947,
+"base": 2005,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 15,
@@ -970,7 +1156,9 @@
 "topo": 2080,
 "base": 2138,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -981,7 +1169,9 @@
 "topo": 2072,
 "base": 2130,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -989,10 +1179,12 @@
 "linha": 34,
 "x0": 2019,
 "x1": 2894,
-"topo": 2070,
-"base": 2128,
-"g": 0.015,
-"pagina": 486
+"topo": 2043,
+"base": 2101,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 16,
@@ -1003,7 +1195,9 @@
 "topo": 2214,
 "base": 2272,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -1014,7 +1208,9 @@
 "topo": 2212,
 "base": 2270,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -1025,7 +1221,9 @@
 "topo": 2190,
 "base": 2248,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -1036,7 +1234,9 @@
 "topo": 2324,
 "base": 2382,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -1047,7 +1247,9 @@
 "topo": 2316,
 "base": 2374,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -1055,10 +1257,12 @@
 "linha": 40,
 "x0": 3575,
 "x1": 3706,
-"topo": 2464,
-"base": 2522,
-"g": 0.015,
-"pagina": 486
+"topo": 2424,
+"base": 2482,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 18,
@@ -1069,7 +1273,9 @@
 "topo": 2453,
 "base": 2511,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -1080,7 +1286,9 @@
 "topo": 2445,
 "base": 2503,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -1091,7 +1299,9 @@
 "topo": 2579,
 "base": 2637,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -1099,10 +1309,12 @@
 "linha": 44,
 "x0": 1970,
 "x1": 2813,
-"topo": 2591,
-"base": 2649,
+"topo": 2571,
+"base": 2629,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 20,
@@ -1113,7 +1325,9 @@
 "topo": 2720,
 "base": 2778,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -1121,10 +1335,12 @@
 "linha": 46,
 "x0": 1976,
 "x1": 2635,
-"topo": 2723,
-"base": 2781,
-"g": 0.015,
-"pagina": 486
+"topo": 2698,
+"base": 2756,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 21,
@@ -1132,10 +1348,12 @@
 "linha": 47,
 "x0": 2750,
 "x1": 3464,
-"topo": 2860,
-"base": 2918,
-"g": 0.015,
-"pagina": 486
+"topo": 2834,
+"base": 2892,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 21,
@@ -1146,7 +1364,9 @@
 "topo": 2824,
 "base": 2882,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -1154,10 +1374,12 @@
 "linha": 49,
 "x0": 2820,
 "x1": 3477,
-"topo": 2984,
-"base": 3042,
-"g": 0.015,
-"pagina": 486
+"topo": 2969,
+"base": 3027,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 22,
@@ -1165,10 +1387,12 @@
 "linha": 50,
 "x0": 1970,
 "x1": 2705,
-"topo": 2962,
-"base": 3020,
+"topo": 2942,
+"base": 3000,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 23,
@@ -1176,10 +1400,12 @@
 "linha": 51,
 "x0": 2637,
 "x1": 3480,
-"topo": 3107,
-"base": 3165,
+"topo": 3066,
+"base": 3124,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 23,
@@ -1190,7 +1416,9 @@
 "topo": 3071,
 "base": 3129,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -1201,7 +1429,9 @@
 "topo": 3199,
 "base": 3257,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -1209,10 +1439,12 @@
 "linha": 54,
 "x0": 3022,
 "x1": 3481,
-"topo": 3192,
-"base": 3250,
-"g": 0.015,
-"pagina": 486
+"topo": 3216,
+"base": 3274,
+"g": 0.0,
+"pagina": 486,
+"desvio": 0.35,
+"giro": -0.015
 },
 {
 "larga": 24,
@@ -1223,7 +1455,9 @@
 "topo": 3196,
 "base": 3254,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -1231,10 +1465,12 @@
 "linha": 56,
 "x0": 3080,
 "x1": 3467,
-"topo": 3242,
-"base": 3300,
+"topo": 3201,
+"base": 3259,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 25,
@@ -1242,10 +1478,12 @@
 "linha": 57,
 "x0": 2092,
 "x1": 2950,
-"topo": 3227,
-"base": 3285,
-"g": 0.015,
-"pagina": 486
+"topo": 3193,
+"base": 3251,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 26,
@@ -1253,10 +1491,12 @@
 "linha": 58,
 "x0": 2531,
 "x1": 3135,
-"topo": 3425,
-"base": 3483,
-"g": 0.015,
-"pagina": 486
+"topo": 3441,
+"base": 3499,
+"g": 0.03,
+"pagina": 486,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "larga": 26,
@@ -1264,10 +1504,12 @@
 "linha": 59,
 "x0": 2003,
 "x1": 2399,
-"topo": 3411,
-"base": 3469,
-"g": 0.015,
-"pagina": 486
+"topo": 3434,
+"base": 3492,
+"g": 0.0,
+"pagina": 486,
+"desvio": 0.35,
+"giro": -0.015
 },
 {
 "larga": 27,
@@ -1278,7 +1520,9 @@
 "topo": 3491,
 "base": 3549,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -1286,10 +1530,12 @@
 "linha": 61,
 "x0": 2574,
 "x1": 3455,
-"topo": 3477,
-"base": 3535,
-"g": 0.015,
-"pagina": 486
+"topo": 3430,
+"base": 3488,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 27,
@@ -1297,10 +1543,12 @@
 "linha": 62,
 "x0": 2035,
 "x1": 2602,
-"topo": 3481,
-"base": 3539,
+"topo": 3440,
+"base": 3498,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 28,
@@ -1308,10 +1556,12 @@
 "linha": 63,
 "x0": 2709,
 "x1": 3471,
-"topo": 3617,
-"base": 3675,
+"topo": 3576,
+"base": 3634,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 28,
@@ -1319,10 +1569,12 @@
 "linha": 64,
 "x0": 2017,
 "x1": 2650,
-"topo": 3586,
-"base": 3644,
-"g": 0.015,
-"pagina": 486
+"topo": 3570,
+"base": 3628,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 29,
@@ -1330,10 +1582,12 @@
 "linha": 65,
 "x0": 2829,
 "x1": 3453,
-"topo": 3728,
-"base": 3786,
-"g": 0.015,
-"pagina": 486
+"topo": 3712,
+"base": 3770,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 29,
@@ -1341,10 +1595,12 @@
 "linha": 66,
 "x0": 1988,
 "x1": 2857,
-"topo": 3725,
-"base": 3783,
+"topo": 3684,
+"base": 3742,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 30,
@@ -1352,10 +1608,12 @@
 "linha": 67,
 "x0": 2804,
 "x1": 3491,
-"topo": 3863,
-"base": 3921,
-"g": 0.015,
-"pagina": 486
+"topo": 3828,
+"base": 3886,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 30,
@@ -1363,10 +1621,12 @@
 "linha": 68,
 "x0": 2069,
 "x1": 2740,
-"topo": 3852,
-"base": 3910,
-"g": 0.015,
-"pagina": 486
+"topo": 3816,
+"base": 3874,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 31,
@@ -1374,10 +1634,12 @@
 "linha": 69,
 "x0": 3116,
 "x1": 3430,
-"topo": 3989,
-"base": 4047,
-"g": 0.015,
-"pagina": 486
+"topo": 3946,
+"base": 4004,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 31,
@@ -1385,10 +1647,12 @@
 "linha": 70,
 "x0": 2714,
 "x1": 3055,
-"topo": 3983,
-"base": 4041,
-"g": 0.015,
-"pagina": 486
+"topo": 3965,
+"base": 4023,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 31,
@@ -1396,10 +1660,12 @@
 "linha": 71,
 "x0": 1993,
 "x1": 2638,
-"topo": 3971,
-"base": 4029,
-"g": 0.015,
-"pagina": 486
+"topo": 3946,
+"base": 4004,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 32,
@@ -1407,10 +1673,12 @@
 "linha": 72,
 "x0": 3241,
 "x1": 3721,
-"topo": 4226,
-"base": 4284,
-"g": 0.015,
-"pagina": 486
+"topo": 4230,
+"base": 4288,
+"g": 0.0,
+"pagina": 486,
+"desvio": 0,
+"giro": -0.015
 },
 {
 "larga": 33,
@@ -1418,10 +1686,12 @@
 "linha": 73,
 "x0": 3067,
 "x1": 3715,
-"topo": 4282,
-"base": 4340,
+"topo": 4224,
+"base": 4282,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -1,
+"giro": 0
 },
 {
 "larga": 33,
@@ -1429,10 +1699,12 @@
 "linha": 74,
 "x0": 2022,
 "x1": 3095,
-"topo": 4263,
-"base": 4321,
-"g": 0.015,
-"pagina": 486
+"topo": 4235,
+"base": 4293,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 34,
@@ -1440,10 +1712,12 @@
 "linha": 75,
 "x0": 2808,
 "x1": 3721,
-"topo": 4333,
-"base": 4391,
-"g": 0.015,
-"pagina": 486
+"topo": 4306,
+"base": 4364,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 34,
@@ -1451,10 +1725,12 @@
 "linha": 76,
 "x0": 2067,
 "x1": 2836,
-"topo": 4340,
-"base": 4398,
-"g": 0.015,
-"pagina": 486
+"topo": 4294,
+"base": 4352,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 35,
@@ -1465,7 +1741,9 @@
 "topo": 4479,
 "base": 4537,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 36,
@@ -1476,7 +1754,9 @@
 "topo": 4555,
 "base": 4613,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 37,
@@ -1487,7 +1767,9 @@
 "topo": 4640,
 "base": 4698,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 37,
@@ -1498,7 +1780,9 @@
 "topo": 4643,
 "base": 4701,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 37,
@@ -1509,7 +1793,9 @@
 "topo": 4626,
 "base": 4684,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 1,
@@ -1517,10 +1803,12 @@
 "linha": 1,
 "x0": 900,
 "x1": 1705,
-"topo": 130,
-"base": 190,
-"g": 0.015,
-"pagina": 486
+"topo": 145,
+"base": 205,
+"g": 0.03,
+"pagina": 486,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "larga": 1,
@@ -1528,10 +1816,12 @@
 "linha": 2,
 "x0": 235,
 "x1": 928,
-"topo": 114,
-"base": 174,
-"g": 0.015,
-"pagina": 486
+"topo": 88,
+"base": 148,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -1539,10 +1829,12 @@
 "linha": 3,
 "x0": 995,
 "x1": 1682,
-"topo": 197,
-"base": 257,
-"g": 0.015,
-"pagina": 486
+"topo": 150,
+"base": 210,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -1550,10 +1842,12 @@
 "linha": 4,
 "x0": 554,
 "x1": 1023,
-"topo": 178,
-"base": 238,
+"topo": 136,
+"base": 196,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 3,
@@ -1564,7 +1858,9 @@
 "topo": 533,
 "base": 593,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -1575,7 +1871,9 @@
 "topo": 524,
 "base": 584,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -1586,7 +1884,9 @@
 "topo": 667,
 "base": 727,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -1597,7 +1897,9 @@
 "topo": 665,
 "base": 725,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -1608,7 +1910,9 @@
 "topo": 798,
 "base": 858,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -1619,7 +1923,9 @@
 "topo": 787,
 "base": 847,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -1630,7 +1936,9 @@
 "topo": 775,
 "base": 835,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -1641,7 +1949,9 @@
 "topo": 918,
 "base": 978,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -1652,7 +1962,9 @@
 "topo": 906,
 "base": 966,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -1663,7 +1975,9 @@
 "topo": 1030,
 "base": 1090,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -1674,7 +1988,9 @@
 "topo": 1026,
 "base": 1086,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -1685,7 +2001,9 @@
 "topo": 1158,
 "base": 1218,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -1696,7 +2014,9 @@
 "topo": 1143,
 "base": 1203,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -1707,7 +2027,9 @@
 "topo": 1281,
 "base": 1341,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -1718,7 +2040,9 @@
 "topo": 1275,
 "base": 1335,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -1729,7 +2053,9 @@
 "topo": 1540,
 "base": 1600,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -1740,7 +2066,9 @@
 "topo": 1528,
 "base": 1588,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -1751,7 +2079,9 @@
 "topo": 1523,
 "base": 1583,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -1762,7 +2092,9 @@
 "topo": 1654,
 "base": 1714,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -1773,7 +2105,9 @@
 "topo": 1646,
 "base": 1706,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -1784,7 +2118,9 @@
 "topo": 1790,
 "base": 1850,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -1795,7 +2131,9 @@
 "topo": 1780,
 "base": 1840,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -1806,7 +2144,9 @@
 "topo": 1918,
 "base": 1978,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -1817,7 +2157,9 @@
 "topo": 1910,
 "base": 1970,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -1828,7 +2170,9 @@
 "topo": 2039,
 "base": 2099,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -1839,7 +2183,9 @@
 "topo": 2026,
 "base": 2086,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -1850,7 +2196,9 @@
 "topo": 2178,
 "base": 2238,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -1861,7 +2209,9 @@
 "topo": 2164,
 "base": 2224,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -1872,7 +2222,9 @@
 "topo": 2293,
 "base": 2353,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -1883,7 +2235,9 @@
 "topo": 2275,
 "base": 2335,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -1894,7 +2248,9 @@
 "topo": 2426,
 "base": 2486,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -1905,7 +2261,9 @@
 "topo": 2421,
 "base": 2481,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -1916,7 +2274,9 @@
 "topo": 2414,
 "base": 2474,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -1927,7 +2287,9 @@
 "topo": 2556,
 "base": 2616,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -1938,7 +2300,9 @@
 "topo": 2547,
 "base": 2607,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -1949,7 +2313,9 @@
 "topo": 2689,
 "base": 2749,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -1960,7 +2326,9 @@
 "topo": 2681,
 "base": 2741,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -1971,7 +2339,9 @@
 "topo": 2810,
 "base": 2870,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -1982,7 +2352,9 @@
 "topo": 2797,
 "base": 2857,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -1993,7 +2365,9 @@
 "topo": 2939,
 "base": 2999,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -2004,7 +2378,9 @@
 "topo": 2926,
 "base": 2986,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -2015,7 +2391,9 @@
 "topo": 3060,
 "base": 3120,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -2026,7 +2404,9 @@
 "topo": 3043,
 "base": 3103,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -2037,7 +2417,9 @@
 "topo": 3189,
 "base": 3249,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -2048,7 +2430,9 @@
 "topo": 3172,
 "base": 3232,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -2059,7 +2443,9 @@
 "topo": 3340,
 "base": 3400,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -2067,10 +2453,12 @@
 "linha": 51,
 "x0": 892,
 "x1": 1668,
-"topo": 3332,
-"base": 3392,
+"topo": 3290,
+"base": 3350,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 24,
@@ -2078,10 +2466,12 @@
 "linha": 52,
 "x0": 198,
 "x1": 920,
-"topo": 3304,
-"base": 3364,
-"g": 0.015,
-"pagina": 486
+"topo": 3288,
+"base": 3348,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 25,
@@ -2089,10 +2479,12 @@
 "linha": 53,
 "x0": 1760,
 "x1": 1901,
-"topo": 3432,
-"base": 3492,
-"g": 0.015,
-"pagina": 486
+"topo": 3491,
+"base": 3551,
+"g": 0.03,
+"pagina": 486,
+"desvio": 1,
+"giro": 0.015
 },
 {
 "larga": 25,
@@ -2103,7 +2495,9 @@
 "topo": 3425,
 "base": 3485,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -2114,7 +2508,9 @@
 "topo": 3397,
 "base": 3457,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -2125,7 +2521,9 @@
 "topo": 3558,
 "base": 3618,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -2133,10 +2531,12 @@
 "linha": 57,
 "x0": 215,
 "x1": 978,
-"topo": 3543,
-"base": 3603,
+"topo": 3522,
+"base": 3582,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 27,
@@ -2147,7 +2547,9 @@
 "topo": 3671,
 "base": 3731,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -2158,7 +2560,9 @@
 "topo": 3646,
 "base": 3706,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -2169,7 +2573,9 @@
 "topo": 3804,
 "base": 3864,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -2180,7 +2586,9 @@
 "topo": 3777,
 "base": 3837,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -2188,10 +2596,12 @@
 "linha": 62,
 "x0": 989,
 "x1": 1658,
-"topo": 3946,
-"base": 4006,
-"g": 0.015,
-"pagina": 486
+"topo": 3920,
+"base": 3980,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 29,
@@ -2199,10 +2609,12 @@
 "linha": 63,
 "x0": 228,
 "x1": 1017,
-"topo": 3943,
-"base": 4003,
+"topo": 3922,
+"base": 3982,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 30,
@@ -2210,10 +2622,12 @@
 "linha": 64,
 "x0": 991,
 "x1": 1718,
-"topo": 4260,
-"base": 4320,
+"topo": 4302,
+"base": 4362,
 "g": 0.015,
-"pagina": 486
+"pagina": 486,
+"desvio": 0.7,
+"giro": 0
 },
 {
 "larga": 30,
@@ -2221,10 +2635,12 @@
 "linha": 65,
 "x0": 218,
 "x1": 1019,
-"topo": 4254,
-"base": 4314,
-"g": 0.015,
-"pagina": 486
+"topo": 4239,
+"base": 4299,
+"g": 0.0,
+"pagina": 486,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 31,
@@ -2232,10 +2648,12 @@
 "linha": 66,
 "x0": 820,
 "x1": 1665,
-"topo": 4325,
-"base": 4385,
-"g": 0.015,
-"pagina": 486
+"topo": 4277,
+"base": 4337,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 31,
@@ -2243,10 +2661,12 @@
 "linha": 67,
 "x0": 296,
 "x1": 848,
-"topo": 4317,
-"base": 4377,
-"g": 0.015,
-"pagina": 486
+"topo": 4292,
+"base": 4352,
+"g": 0.03,
+"pagina": 486,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 1,
@@ -2254,10 +2674,12 @@
 "linha": 1,
 "x0": 2910,
 "x1": 3519,
-"topo": 159,
-"base": 213,
-"g": 0.0075,
-"pagina": 487
+"topo": 173,
+"base": 227,
+"g": 0.0225,
+"pagina": 487,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "larga": 1,
@@ -2265,10 +2687,12 @@
 "linha": 2,
 "x0": 2066,
 "x1": 2938,
-"topo": 132,
-"base": 186,
-"g": 0.0075,
-"pagina": 487
+"topo": 125,
+"base": 179,
+"g": 0.0225,
+"pagina": 487,
+"desvio": 0,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -2276,10 +2700,12 @@
 "linha": 3,
 "x0": 2546,
 "x1": 3518,
-"topo": 216,
-"base": 270,
-"g": 0.0075,
-"pagina": 487
+"topo": 155,
+"base": 209,
+"g": 0.0225,
+"pagina": 487,
+"desvio": -1,
+"giro": 0.015
 },
 {
 "larga": 3,
@@ -2290,7 +2716,9 @@
 "topo": 615,
 "base": 669,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -2301,7 +2729,9 @@
 "topo": 596,
 "base": 650,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -2312,7 +2742,9 @@
 "topo": 737,
 "base": 791,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -2323,7 +2755,9 @@
 "topo": 720,
 "base": 774,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -2334,7 +2768,9 @@
 "topo": 837,
 "base": 891,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -2345,7 +2781,9 @@
 "topo": 833,
 "base": 887,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -2356,7 +2794,9 @@
 "topo": 965,
 "base": 1019,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -2367,7 +2807,9 @@
 "topo": 958,
 "base": 1012,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -2378,7 +2820,9 @@
 "topo": 966,
 "base": 1020,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -2389,7 +2833,9 @@
 "topo": 954,
 "base": 1008,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -2400,7 +2846,9 @@
 "topo": 1070,
 "base": 1124,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -2411,7 +2859,9 @@
 "topo": 1060,
 "base": 1114,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -2422,7 +2872,9 @@
 "topo": 1189,
 "base": 1243,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -2433,7 +2885,9 @@
 "topo": 1179,
 "base": 1233,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -2444,7 +2898,9 @@
 "topo": 1308,
 "base": 1362,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -2455,7 +2911,9 @@
 "topo": 1302,
 "base": 1356,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -2466,7 +2924,9 @@
 "topo": 1432,
 "base": 1486,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -2477,7 +2937,9 @@
 "topo": 1430,
 "base": 1484,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -2488,7 +2950,9 @@
 "topo": 1551,
 "base": 1605,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -2499,7 +2963,9 @@
 "topo": 1548,
 "base": 1602,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -2510,7 +2976,9 @@
 "topo": 1671,
 "base": 1725,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -2521,7 +2989,9 @@
 "topo": 1667,
 "base": 1721,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -2532,7 +3002,9 @@
 "topo": 1780,
 "base": 1834,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -2543,7 +3015,9 @@
 "topo": 1780,
 "base": 1834,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -2554,7 +3028,9 @@
 "topo": 2023,
 "base": 2077,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -2565,7 +3041,9 @@
 "topo": 2020,
 "base": 2074,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -2576,7 +3054,9 @@
 "topo": 2137,
 "base": 2191,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -2587,7 +3067,9 @@
 "topo": 2138,
 "base": 2192,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -2598,7 +3080,9 @@
 "topo": 2253,
 "base": 2307,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -2609,7 +3093,9 @@
 "topo": 2248,
 "base": 2302,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -2620,7 +3106,9 @@
 "topo": 2376,
 "base": 2430,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -2631,7 +3119,9 @@
 "topo": 2372,
 "base": 2426,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -2642,7 +3132,9 @@
 "topo": 2491,
 "base": 2545,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -2653,7 +3145,9 @@
 "topo": 2491,
 "base": 2545,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -2664,7 +3158,9 @@
 "topo": 2619,
 "base": 2673,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -2675,7 +3171,9 @@
 "topo": 2614,
 "base": 2668,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -2686,7 +3184,9 @@
 "topo": 2740,
 "base": 2794,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -2697,7 +3197,9 @@
 "topo": 2747,
 "base": 2801,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -2708,7 +3210,9 @@
 "topo": 2862,
 "base": 2916,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -2719,7 +3223,9 @@
 "topo": 2858,
 "base": 2912,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -2730,7 +3236,9 @@
 "topo": 2979,
 "base": 3033,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -2741,7 +3249,9 @@
 "topo": 2977,
 "base": 3031,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -2752,7 +3262,9 @@
 "topo": 3097,
 "base": 3151,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -2763,7 +3275,9 @@
 "topo": 3096,
 "base": 3150,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -2774,7 +3288,9 @@
 "topo": 3211,
 "base": 3265,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -2785,7 +3301,9 @@
 "topo": 3212,
 "base": 3266,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -2796,7 +3314,9 @@
 "topo": 3329,
 "base": 3383,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -2807,7 +3327,9 @@
 "topo": 3328,
 "base": 3382,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -2818,7 +3340,9 @@
 "topo": 3443,
 "base": 3497,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -2829,7 +3353,9 @@
 "topo": 3444,
 "base": 3498,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -2840,7 +3366,9 @@
 "topo": 3574,
 "base": 3628,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -2851,7 +3379,9 @@
 "topo": 3566,
 "base": 3620,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -2862,7 +3392,9 @@
 "topo": 3577,
 "base": 3631,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -2870,10 +3402,12 @@
 "linha": 57,
 "x0": 2754,
 "x1": 3687,
-"topo": 3684,
-"base": 3738,
-"g": 0.0075,
-"pagina": 487
+"topo": 3691,
+"base": 3745,
+"g": -0.0075,
+"pagina": 487,
+"desvio": 0,
+"giro": -0.015
 },
 {
 "larga": 28,
@@ -2884,7 +3418,9 @@
 "topo": 3690,
 "base": 3744,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -2892,10 +3428,12 @@
 "linha": 59,
 "x0": 2611,
 "x1": 3483,
-"topo": 4044,
-"base": 4098,
+"topo": 4063,
+"base": 4117,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": 0.35,
+"giro": 0
 },
 {
 "larga": 29,
@@ -2903,10 +3441,12 @@
 "linha": 60,
 "x0": 2028,
 "x1": 2639,
-"topo": 4037,
-"base": 4091,
-"g": 0.0075,
-"pagina": 487
+"topo": 4014,
+"base": 4068,
+"g": 0.0225,
+"pagina": 487,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 30,
@@ -2914,10 +3454,12 @@
 "linha": 61,
 "x0": 2962,
 "x1": 3480,
-"topo": 4091,
-"base": 4145,
-"g": 0.0075,
-"pagina": 487
+"topo": 4049,
+"base": 4103,
+"g": 0.0225,
+"pagina": 487,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 30,
@@ -2925,10 +3467,12 @@
 "linha": 62,
 "x0": 2347,
 "x1": 2990,
-"topo": 4104,
-"base": 4158,
+"topo": 4066,
+"base": 4120,
 "g": 0.0075,
-"pagina": 487
+"pagina": 487,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 1,
@@ -2938,8 +3482,10 @@
 "x1": 1735,
 "topo": 121,
 "base": 178,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 1,
@@ -2947,10 +3493,12 @@
 "linha": 2,
 "x0": 265,
 "x1": 918,
-"topo": 122,
-"base": 178,
-"g": -0.0,
-"pagina": 487
+"topo": 107,
+"base": 163,
+"g": -0.015,
+"pagina": 487,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 2,
@@ -2958,10 +3506,12 @@
 "linha": 3,
 "x0": 968,
 "x1": 1731,
-"topo": 192,
-"base": 248,
-"g": -0.0,
-"pagina": 487
+"topo": 147,
+"base": 203,
+"g": 0.015,
+"pagina": 487,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -2969,10 +3519,12 @@
 "linha": 4,
 "x0": 590,
 "x1": 996,
-"topo": 192,
-"base": 248,
-"g": -0.0,
-"pagina": 487
+"topo": 150,
+"base": 206,
+"g": 0.015,
+"pagina": 487,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 3,
@@ -2982,8 +3534,10 @@
 "x1": 1727,
 "topo": 462,
 "base": 518,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -2993,8 +3547,10 @@
 "x1": 868,
 "topo": 459,
 "base": 515,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -3004,8 +3560,10 @@
 "x1": 1721,
 "topo": 588,
 "base": 644,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -3015,8 +3573,10 @@
 "x1": 1119,
 "topo": 582,
 "base": 638,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -3026,8 +3586,10 @@
 "x1": 1728,
 "topo": 712,
 "base": 768,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -3037,8 +3599,10 @@
 "x1": 722,
 "topo": 710,
 "base": 766,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -3046,10 +3610,12 @@
 "linha": 11,
 "x0": 925,
 "x1": 1723,
-"topo": 831,
-"base": 887,
-"g": -0.0,
-"pagina": 487
+"topo": 825,
+"base": 881,
+"g": 0.015,
+"pagina": 487,
+"desvio": 0,
+"giro": 0.015
 },
 {
 "larga": 6,
@@ -3059,8 +3625,10 @@
 "x1": 953,
 "topo": 822,
 "base": 878,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -3070,8 +3638,10 @@
 "x1": 1722,
 "topo": 944,
 "base": 1000,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -3081,8 +3651,10 @@
 "x1": 613,
 "topo": 939,
 "base": 995,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -3092,8 +3664,10 @@
 "x1": 1719,
 "topo": 1052,
 "base": 1108,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -3103,8 +3677,10 @@
 "x1": 1079,
 "topo": 1052,
 "base": 1108,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -3114,8 +3690,10 @@
 "x1": 1717,
 "topo": 1174,
 "base": 1230,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -3125,8 +3703,10 @@
 "x1": 830,
 "topo": 1174,
 "base": 1230,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -3136,8 +3716,10 @@
 "x1": 1709,
 "topo": 1302,
 "base": 1358,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -3147,8 +3729,10 @@
 "x1": 1181,
 "topo": 1296,
 "base": 1352,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -3158,8 +3742,10 @@
 "x1": 1715,
 "topo": 1424,
 "base": 1480,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -3167,10 +3753,12 @@
 "linha": 22,
 "x0": 360,
 "x1": 880,
-"topo": 1409,
-"base": 1465,
-"g": -0.0,
-"pagina": 487
+"topo": 1405,
+"base": 1461,
+"g": 0.015,
+"pagina": 487,
+"desvio": 0,
+"giro": 0.015
 },
 {
 "larga": 12,
@@ -3180,8 +3768,10 @@
 "x1": 1707,
 "topo": 1656,
 "base": 1712,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -3191,8 +3781,10 @@
 "x1": 971,
 "topo": 1650,
 "base": 1706,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -3202,8 +3794,10 @@
 "x1": 1706,
 "topo": 1769,
 "base": 1825,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -3213,8 +3807,10 @@
 "x1": 859,
 "topo": 1769,
 "base": 1825,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -3224,8 +3820,10 @@
 "x1": 1701,
 "topo": 1884,
 "base": 1940,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -3235,8 +3833,10 @@
 "x1": 1247,
 "topo": 1883,
 "base": 1939,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -3246,8 +3846,10 @@
 "x1": 1909,
 "topo": 2011,
 "base": 2067,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -3257,8 +3859,10 @@
 "x1": 882,
 "topo": 2008,
 "base": 2064,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -3268,8 +3872,10 @@
 "x1": 1699,
 "topo": 2126,
 "base": 2182,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -3279,8 +3885,10 @@
 "x1": 1183,
 "topo": 2128,
 "base": 2184,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -3290,8 +3898,10 @@
 "x1": 1961,
 "topo": 2244,
 "base": 2300,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -3301,8 +3911,10 @@
 "x1": 1706,
 "topo": 2243,
 "base": 2299,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -3312,8 +3924,10 @@
 "x1": 822,
 "topo": 2252,
 "base": 2308,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -3323,8 +3937,10 @@
 "x1": 1710,
 "topo": 2368,
 "base": 2424,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -3334,8 +3950,10 @@
 "x1": 978,
 "topo": 2374,
 "base": 2430,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -3345,8 +3963,10 @@
 "x1": 1952,
 "topo": 2489,
 "base": 2545,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -3356,8 +3976,10 @@
 "x1": 1702,
 "topo": 2488,
 "base": 2544,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -3367,8 +3989,10 @@
 "x1": 1016,
 "topo": 2494,
 "base": 2550,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -3378,8 +4002,10 @@
 "x1": 1962,
 "topo": 2620,
 "base": 2676,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -3389,8 +4015,10 @@
 "x1": 1721,
 "topo": 2619,
 "base": 2675,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -3400,8 +4028,10 @@
 "x1": 1156,
 "topo": 2631,
 "base": 2687,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -3411,8 +4041,10 @@
 "x1": 1701,
 "topo": 2746,
 "base": 2802,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -3422,8 +4054,10 @@
 "x1": 974,
 "topo": 2746,
 "base": 2802,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -3433,8 +4067,10 @@
 "x1": 1885,
 "topo": 2863,
 "base": 2919,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -3444,8 +4080,10 @@
 "x1": 1698,
 "topo": 2862,
 "base": 2918,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -3455,8 +4093,10 @@
 "x1": 894,
 "topo": 2865,
 "base": 2921,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -3466,8 +4106,10 @@
 "x1": 1695,
 "topo": 2975,
 "base": 3031,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -3477,8 +4119,10 @@
 "x1": 1001,
 "topo": 2981,
 "base": 3037,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -3488,8 +4132,10 @@
 "x1": 1883,
 "topo": 3099,
 "base": 3155,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -3499,8 +4145,10 @@
 "x1": 1692,
 "topo": 3095,
 "base": 3151,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -3510,8 +4158,10 @@
 "x1": 758,
 "topo": 3101,
 "base": 3157,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -3521,8 +4171,10 @@
 "x1": 1695,
 "topo": 3217,
 "base": 3273,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -3532,8 +4184,10 @@
 "x1": 704,
 "topo": 3221,
 "base": 3277,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -3543,8 +4197,10 @@
 "x1": 1688,
 "topo": 3333,
 "base": 3389,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -3552,10 +4208,12 @@
 "linha": 57,
 "x0": 362,
 "x1": 892,
-"topo": 3351,
-"base": 3407,
-"g": -0.0,
-"pagina": 487
+"topo": 3335,
+"base": 3391,
+"g": -0.015,
+"pagina": 487,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 27,
@@ -3565,8 +4223,10 @@
 "x1": 1689,
 "topo": 3449,
 "base": 3505,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -3576,8 +4236,10 @@
 "x1": 905,
 "topo": 3452,
 "base": 3508,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -3587,8 +4249,10 @@
 "x1": 1730,
 "topo": 3570,
 "base": 3626,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -3598,8 +4262,10 @@
 "x1": 714,
 "topo": 3568,
 "base": 3624,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -3609,8 +4275,10 @@
 "x1": 1695,
 "topo": 3682,
 "base": 3738,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -3620,8 +4288,10 @@
 "x1": 1303,
 "topo": 3688,
 "base": 3744,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 30,
@@ -3629,10 +4299,12 @@
 "linha": 64,
 "x0": 1004,
 "x1": 1695,
-"topo": 4032,
-"base": 4088,
-"g": -0.0,
-"pagina": 487
+"topo": 4071,
+"base": 4127,
+"g": 0.0,
+"pagina": 487,
+"desvio": 0.7,
+"giro": 0
 },
 {
 "larga": 30,
@@ -3640,10 +4312,12 @@
 "linha": 65,
 "x0": 283,
 "x1": 1032,
-"topo": 4029,
-"base": 4085,
-"g": -0.0,
-"pagina": 487
+"topo": 3984,
+"base": 4040,
+"g": 0.015,
+"pagina": 487,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 31,
@@ -3651,10 +4325,12 @@
 "linha": 66,
 "x0": 1183,
 "x1": 1695,
-"topo": 4110,
-"base": 4166,
-"g": -0.0,
-"pagina": 487
+"topo": 4054,
+"base": 4110,
+"g": 0.0,
+"pagina": 487,
+"desvio": -1,
+"giro": 0
 },
 {
 "larga": 31,
@@ -3662,10 +4338,12 @@
 "linha": 67,
 "x0": 510,
 "x1": 1211,
-"topo": 4116,
-"base": 4172,
-"g": -0.0,
-"pagina": 487
+"topo": 4060,
+"base": 4116,
+"g": 0.0,
+"pagina": 487,
+"desvio": -1,
+"giro": 0
 },
 {
 "larga": 31,
@@ -3675,8 +4353,10 @@
 "x1": 452,
 "topo": 4111,
 "base": 4167,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 32,
@@ -3686,8 +4366,10 @@
 "x1": 899,
 "topo": 4310,
 "base": 4366,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 33,
@@ -3697,8 +4379,10 @@
 "x1": 1325,
 "topo": 4404,
 "base": 4460,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 33,
@@ -3708,8 +4392,10 @@
 "x1": 748,
 "topo": 4404,
 "base": 4460,
-"g": -0.0,
-"pagina": 487
+"g": 0.0,
+"pagina": 487,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 1,
@@ -3717,10 +4403,12 @@
 "linha": 1,
 "x0": 2911,
 "x1": 3424,
-"topo": 154,
-"base": 212,
-"g": -0.01,
-"pagina": 488
+"topo": 170,
+"base": 228,
+"g": 0.005,
+"pagina": 488,
+"desvio": 0.35,
+"giro": 0.015
 },
 {
 "larga": 1,
@@ -3728,10 +4416,12 @@
 "linha": 2,
 "x0": 2010,
 "x1": 2939,
-"topo": 166,
-"base": 224,
+"topo": 146,
+"base": 204,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 2,
@@ -3739,10 +4429,12 @@
 "linha": 3,
 "x0": 2745,
 "x1": 3424,
-"topo": 237,
-"base": 295,
+"topo": 179,
+"base": 237,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": -1,
+"giro": 0
 },
 {
 "larga": 3,
@@ -3753,7 +4445,9 @@
 "topo": 509,
 "base": 567,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -3764,7 +4458,9 @@
 "topo": 521,
 "base": 579,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -3775,7 +4471,9 @@
 "topo": 642,
 "base": 700,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -3786,7 +4484,9 @@
 "topo": 648,
 "base": 706,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -3797,7 +4497,9 @@
 "topo": 775,
 "base": 833,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -3808,7 +4510,9 @@
 "topo": 781,
 "base": 839,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -3819,7 +4523,9 @@
 "topo": 894,
 "base": 952,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -3830,7 +4536,9 @@
 "topo": 904,
 "base": 962,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -3841,7 +4549,9 @@
 "topo": 1008,
 "base": 1066,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -3849,10 +4559,12 @@
 "linha": 13,
 "x0": 1977,
 "x1": 2805,
-"topo": 1018,
-"base": 1076,
+"topo": 1038,
+"base": 1096,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0.35,
+"giro": 0
 },
 {
 "larga": 8,
@@ -3863,7 +4575,9 @@
 "topo": 1134,
 "base": 1192,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -3874,7 +4588,9 @@
 "topo": 1140,
 "base": 1198,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -3885,7 +4601,9 @@
 "topo": 1251,
 "base": 1309,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -3896,7 +4614,9 @@
 "topo": 1375,
 "base": 1433,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -3907,7 +4627,9 @@
 "topo": 1507,
 "base": 1565,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -3918,7 +4640,9 @@
 "topo": 1516,
 "base": 1574,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -3929,7 +4653,9 @@
 "topo": 1515,
 "base": 1573,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -3940,7 +4666,9 @@
 "topo": 1637,
 "base": 1695,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -3951,7 +4679,9 @@
 "topo": 1644,
 "base": 1702,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -3962,7 +4692,9 @@
 "topo": 1751,
 "base": 1809,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -3973,7 +4705,9 @@
 "topo": 1755,
 "base": 1813,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -3984,7 +4718,9 @@
 "topo": 1865,
 "base": 1923,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -3995,7 +4731,9 @@
 "topo": 1875,
 "base": 1933,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -4006,7 +4744,9 @@
 "topo": 1988,
 "base": 2046,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -4017,7 +4757,9 @@
 "topo": 1993,
 "base": 2051,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -4028,7 +4770,9 @@
 "topo": 2122,
 "base": 2180,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -4039,7 +4783,9 @@
 "topo": 2125,
 "base": 2183,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -4050,7 +4796,9 @@
 "topo": 2245,
 "base": 2303,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -4061,7 +4809,9 @@
 "topo": 2249,
 "base": 2307,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -4072,7 +4822,9 @@
 "topo": 2368,
 "base": 2426,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -4083,7 +4835,9 @@
 "topo": 2376,
 "base": 2434,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -4094,7 +4848,9 @@
 "topo": 2496,
 "base": 2554,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -4105,7 +4861,9 @@
 "topo": 2502,
 "base": 2560,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -4116,7 +4874,9 @@
 "topo": 2624,
 "base": 2682,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -4127,7 +4887,9 @@
 "topo": 2633,
 "base": 2691,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -4138,7 +4900,9 @@
 "topo": 2756,
 "base": 2814,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -4149,7 +4913,9 @@
 "topo": 2765,
 "base": 2823,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -4160,7 +4926,9 @@
 "topo": 3005,
 "base": 3063,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -4171,7 +4939,9 @@
 "topo": 3009,
 "base": 3067,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -4182,7 +4952,9 @@
 "topo": 3135,
 "base": 3193,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -4193,7 +4965,9 @@
 "topo": 3143,
 "base": 3201,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -4204,7 +4978,9 @@
 "topo": 3254,
 "base": 3312,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -4215,7 +4991,9 @@
 "topo": 3264,
 "base": 3322,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -4226,7 +5004,9 @@
 "topo": 3374,
 "base": 3432,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -4237,7 +5017,9 @@
 "topo": 3386,
 "base": 3444,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -4248,7 +5030,9 @@
 "topo": 3492,
 "base": 3550,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -4259,7 +5043,9 @@
 "topo": 3498,
 "base": 3556,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -4270,7 +5056,9 @@
 "topo": 3501,
 "base": 3559,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -4281,7 +5069,9 @@
 "topo": 3621,
 "base": 3679,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -4292,7 +5082,9 @@
 "topo": 3625,
 "base": 3683,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -4303,7 +5095,9 @@
 "topo": 3747,
 "base": 3805,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -4314,7 +5108,9 @@
 "topo": 3747,
 "base": 3805,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -4325,7 +5121,9 @@
 "topo": 3879,
 "base": 3937,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 29,
@@ -4336,7 +5134,9 @@
 "topo": 3889,
 "base": 3947,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 30,
@@ -4344,10 +5144,12 @@
 "linha": 58,
 "x0": 2637,
 "x1": 3479,
-"topo": 4225,
-"base": 4283,
-"g": -0.01,
-"pagina": 488
+"topo": 4259,
+"base": 4317,
+"g": 0.005,
+"pagina": 488,
+"desvio": 0.7,
+"giro": 0.015
 },
 {
 "larga": 30,
@@ -4355,10 +5157,12 @@
 "linha": 59,
 "x0": 2001,
 "x1": 2665,
-"topo": 4240,
-"base": 4298,
+"topo": 4260,
+"base": 4318,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0.35,
+"giro": 0
 },
 {
 "larga": 31,
@@ -4366,10 +5170,12 @@
 "linha": 60,
 "x0": 3096,
 "x1": 3479,
-"topo": 4298,
-"base": 4356,
+"topo": 4257,
+"base": 4315,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 31,
@@ -4377,10 +5183,12 @@
 "linha": 61,
 "x0": 2320,
 "x1": 3124,
-"topo": 4300,
-"base": 4358,
-"g": -0.01,
-"pagina": 488
+"topo": 4265,
+"base": 4323,
+"g": -0.025,
+"pagina": 488,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 32,
@@ -4391,7 +5199,9 @@
 "topo": 4661,
 "base": 4719,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 32,
@@ -4402,7 +5212,9 @@
 "topo": 4667,
 "base": 4725,
 "g": -0.01,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 1,
@@ -4410,10 +5222,12 @@
 "linha": 1,
 "x0": 948,
 "x1": 1609,
-"topo": 192,
-"base": 250,
-"g": -0.0125,
-"pagina": 488
+"topo": 177,
+"base": 235,
+"g": -0.0275,
+"pagina": 488,
+"desvio": -0.35,
+"giro": -0.015
 },
 {
 "larga": 1,
@@ -4421,10 +5235,12 @@
 "linha": 2,
 "x0": 141,
 "x1": 976,
-"topo": 205,
-"base": 263,
-"g": -0.0125,
-"pagina": 488
+"topo": 178,
+"base": 236,
+"g": 0.0025,
+"pagina": 488,
+"desvio": -0.35,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -4432,10 +5248,12 @@
 "linha": 3,
 "x0": 1280,
 "x1": 1610,
-"topo": 267,
-"base": 325,
-"g": -0.0125,
-"pagina": 488
+"topo": 224,
+"base": 282,
+"g": 0.0025,
+"pagina": 488,
+"desvio": -0.7,
+"giro": 0.015
 },
 {
 "larga": 2,
@@ -4443,10 +5261,12 @@
 "linha": 4,
 "x0": 541,
 "x1": 1308,
-"topo": 278,
-"base": 336,
-"g": -0.0125,
-"pagina": 488
+"topo": 243,
+"base": 301,
+"g": -0.0275,
+"pagina": 488,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 3,
@@ -4457,7 +5277,9 @@
 "topo": 540,
 "base": 598,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 3,
@@ -4468,7 +5290,9 @@
 "topo": 546,
 "base": 604,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -4479,7 +5303,9 @@
 "topo": 658,
 "base": 716,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -4490,7 +5316,9 @@
 "topo": 668,
 "base": 726,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 4,
@@ -4501,7 +5329,9 @@
 "topo": 672,
 "base": 730,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -4512,7 +5342,9 @@
 "topo": 791,
 "base": 849,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 5,
@@ -4523,7 +5355,9 @@
 "topo": 803,
 "base": 861,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -4534,7 +5368,9 @@
 "topo": 913,
 "base": 971,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 6,
@@ -4545,7 +5381,9 @@
 "topo": 922,
 "base": 980,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -4556,7 +5394,9 @@
 "topo": 1033,
 "base": 1091,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 7,
@@ -4567,7 +5407,9 @@
 "topo": 1045,
 "base": 1103,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 8,
@@ -4578,7 +5420,9 @@
 "topo": 1272,
 "base": 1330,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -4589,7 +5433,9 @@
 "topo": 1401,
 "base": 1459,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 9,
@@ -4600,7 +5446,9 @@
 "topo": 1402,
 "base": 1460,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -4611,7 +5459,9 @@
 "topo": 1529,
 "base": 1587,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 10,
@@ -4622,7 +5472,9 @@
 "topo": 1531,
 "base": 1589,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -4633,7 +5485,9 @@
 "topo": 1660,
 "base": 1718,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 11,
@@ -4644,7 +5498,9 @@
 "topo": 1659,
 "base": 1717,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -4655,7 +5511,9 @@
 "topo": 1766,
 "base": 1824,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 12,
@@ -4666,7 +5524,9 @@
 "topo": 1781,
 "base": 1839,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -4677,7 +5537,9 @@
 "topo": 1891,
 "base": 1949,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -4688,7 +5550,9 @@
 "topo": 1898,
 "base": 1956,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 13,
@@ -4699,7 +5563,9 @@
 "topo": 1903,
 "base": 1961,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -4710,7 +5576,9 @@
 "topo": 2016,
 "base": 2074,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 14,
@@ -4721,7 +5589,9 @@
 "topo": 2022,
 "base": 2080,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -4732,7 +5602,9 @@
 "topo": 2147,
 "base": 2205,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 15,
@@ -4743,7 +5615,9 @@
 "topo": 2156,
 "base": 2214,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -4754,7 +5628,9 @@
 "topo": 2267,
 "base": 2325,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 16,
@@ -4765,7 +5641,9 @@
 "topo": 2278,
 "base": 2336,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 17,
@@ -4776,7 +5654,9 @@
 "topo": 2506,
 "base": 2564,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -4787,7 +5667,9 @@
 "topo": 2642,
 "base": 2700,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 18,
@@ -4798,7 +5680,9 @@
 "topo": 2647,
 "base": 2705,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -4809,7 +5693,9 @@
 "topo": 2774,
 "base": 2832,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 19,
@@ -4820,7 +5706,9 @@
 "topo": 2784,
 "base": 2842,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -4831,7 +5719,9 @@
 "topo": 2897,
 "base": 2955,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 20,
@@ -4842,7 +5732,9 @@
 "topo": 2909,
 "base": 2967,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -4853,7 +5745,9 @@
 "topo": 3025,
 "base": 3083,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 21,
@@ -4864,7 +5758,9 @@
 "topo": 3027,
 "base": 3085,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -4875,7 +5771,9 @@
 "topo": 3142,
 "base": 3200,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 22,
@@ -4886,7 +5784,9 @@
 "topo": 3151,
 "base": 3209,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -4897,7 +5797,9 @@
 "topo": 3265,
 "base": 3323,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 23,
@@ -4908,7 +5810,9 @@
 "topo": 3274,
 "base": 3332,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -4919,7 +5823,9 @@
 "topo": 3388,
 "base": 3446,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 24,
@@ -4930,7 +5836,9 @@
 "topo": 3398,
 "base": 3456,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -4941,7 +5849,9 @@
 "topo": 3504,
 "base": 3562,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 25,
@@ -4952,7 +5862,9 @@
 "topo": 3518,
 "base": 3576,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -4963,7 +5875,9 @@
 "topo": 3631,
 "base": 3689,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 26,
@@ -4974,7 +5888,9 @@
 "topo": 3643,
 "base": 3701,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -4985,7 +5901,9 @@
 "topo": 3762,
 "base": 3820,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 27,
@@ -4996,7 +5914,9 @@
 "topo": 3768,
 "base": 3826,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": 0,
+"giro": 0
 },
 {
 "larga": 28,
@@ -5004,10 +5924,12 @@
 "linha": 55,
 "x0": 1107,
 "x1": 1652,
-"topo": 4264,
-"base": 4322,
+"topo": 4223,
+"base": 4281,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": -0.7,
+"giro": 0
 },
 {
 "larga": 28,
@@ -5015,10 +5937,12 @@
 "linha": 56,
 "x0": 228,
 "x1": 1135,
-"topo": 4251,
-"base": 4309,
+"topo": 4231,
+"base": 4289,
 "g": -0.0125,
-"pagina": 488
+"pagina": 488,
+"desvio": -0.35,
+"giro": 0
 },
 {
 "larga": 29,
@@ -5026,10 +5950,12 @@
 "linha": 57,
 "x0": 1045,
 "x1": 1652,
-"topo": 4319,
-"base": 4377,
-"g": -0.0125,
-"pagina": 488
+"topo": 4283,
+"base": 4341,
+"g": -0.0275,
+"pagina": 488,
+"desvio": -0.7,
+"giro": -0.015
 },
 {
 "larga": 29,
@@ -5037,16 +5963,18 @@
 "linha": 58,
 "x0": 296,
 "x1": 1073,
-"topo": 4341,
-"base": 4399,
-"g": -0.0125,
-"pagina": 488
+"topo": 4277,
+"base": 4335,
+"g": 0.0025,
+"pagina": 488,
+"desvio": -1,
+"giro": 0.015
 }
 ],
 "leituras": {
 "leitor-v2": [
-"ּוּעְִפרוִבכֵּ֛יילֵ֣תִּירֶיֶרָּרֶעָ֖יָיֵרי",
-"וּצֵּּ֥דנִיכֶּ֖רֶימֵ֣יאֶרֶאֶידּבֵבִ֣ייַרהּיּ",
+"ֶ֣לֶיֵ֥יארֶרהֶּ֥ךְּדצֶֶ֣֣יעָריִדְַ֣רֻתַ֣תְיָיֶ֣ידֶרְרֶ֣עֶיֵֶׂריה",
+"ֶ֣לֶיֵ֣יאֶמֶרַדֶּ֥ךְּדָבֶ֣יכָריִדֶרֻמַ֣תֶיָיֶ֣ידֶרָרֶ֣עיֶׂ֣רר",
 "לְהַשְׁחִ֥יתוַיֶּגֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַ֥עֲבָדִ֔יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֖סלְמַלֹּ֤אות",
 "דְּבַריְהוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -5059,7 +5987,7 @@
 "יְהוָה֨אֱלֹהֵ֣יהַשָּׁמַ֔יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֖וֹתל֣וֹ",
 "בַ֔יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּיהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהוָ֧האֱלֹהָ֛יועִמּ֖וֹוְיָ֥עַלחכוםהַפֹּסּוֹהאֹל֥וֹוּשְׁבֹצ",
-"מ֥אותוּיםוּחַמֹּשֹׁה",
+"֔תמִּת֨וּסּוּפ֨וְךָנַּ֨סַּך",
 "אַ֥שְׁרֵיהָאִ֗ישׁאֲשֶׁ֣רלֹ֥אהָלַךְ֘בַּעֲצָ֣תרְשָׁעִ֥ים",
 "וּבְדֶ֣רֶךְחַטָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵצִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהוָ֗החֶפְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -5073,12 +6001,12 @@
 "עַליְהוָ֗הוְעַלמְשִׁיח֥וֹנְ֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַ֣יִםיִשְׂחָ֑ק",
 "יִלְעַגלָ֥מ֥וֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"וּמִּיּוּוּשּוּעּוּוֹּּוּווּעֹאריעיוּרבּ֤יירּוּ",
-"מִזּזןיַ֥ירהוּבִּייּרנּיּותוֹגבוּל֨יֹּריֹםיּוּיחֹזרתם",
-"יאייובְּי֞֕תיים",
-"אִּומּוּזִנּ֖העִ֣יעיטתדּנַּרּםוּעַ֧ריִירְוּגּשצֶריּצַּבֵּילֶ֨אםמַּהרבֶינָעָ",
-"לֻּיעַלֵ֖ירָצֶךָ֖יצָיָנָ֣ייָנַ֥ייָאי֖דרֶרֵכֶּייֶ֣יא",
-"י֨יְא֨ורַדאְאתְּּ֨ד֨ררֹדּוָיְ",
+"נָגָָךְָךָדֹנָּ֣כֵּרךֵדֵּ֨ובָ֥ווּּהוּתַּבּרנוּגּוּורָּםּוּוּו",
+"רְֶֶָךָב֣אֹ֨כֹ֣א֣֣אֹ֣אא֨אֶןבְרֹאֹאדֶ֣נֵ֣ץֶ֣אְיֹ֣אֹ֣לָר֣֣֨",
+"רָאֶאבֶֶ֤֨בֶבֶךָ֣רָ֣רָ֤דְךָ֣י",
+"ֶָָ֣֣ךָ֥ךָךךלָ֣לֶרֶךֶזָודֶ֣ךֵיֹדָ֣ךָָב֨ילָ֞באֹ֞גוֹךְא֨בךא֞",
+"יָ֣אדָ֣ורַ֣דַךֶ֣ץְְֶָעַ֣יאֶץרְזֶ֣ירַדֶ֣יָאָבֶ֣רָדֶ֣ייַאֶרְֶעֵ֣ייֶדעְךָדךְאֻאָ֖",
+"רָּ֥עֵרַ֣ירדֶךֶ֨יעָרָ֨דַ֣יֶלֶעָ֨אֶרַֹ֣גְדֶךֱ֣בֶדֶֹךְֹא",
 "וּבַ֥חֲרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַאֲנִ֥ינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצְיּוֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְהוָ֗ה",
 "אָמַ֞ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲנִ֗יהַיּ֥וֹםיְלִדְתִּ֣יךָ",
@@ -5105,93 +6033,93 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְהוָהחָסִ֣ידל֑וֹ",
 "יְהוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יורִגְז֗וּוְאַלתֶּחֱטָ֥או",
 "אִמְר֣וּבִלְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסְלָה",
-"יוּּוֹאִיבִיֹ֨יוּטּבתִםמּוםאּוּוֹםאֹפּוּצם",
-"חּבבְּּאוּמּוּיוּמוֹֹ֒יוּאּּ",
-"אֶ֜ידגהִעַּ֖ראִֻזהְׁ֘טֹּזבִֵּּ֤ר",
-"נַרֶיעְרכִּיּאהוּהוּרע֨וו",
-"וּואאיהוִּּיגָּיבּוּויבוֹא",
+"הַוּנּעֹּריאּבאָּפוגףַּ֨וּבוִבגֵּםאגּהָ֥וּךאָא֨וּף",
+"בַכֶׂ֣ריֶ֣דרֶצֶ֣רֶ֣ד֣רַּדֶילֶרְיְִיִיייִיּיּררּוֹט֣ו",
+"אֶגְרָבָּ֨גגֶָֹ֞֞א",
+"נרוּּבַּפּוּגְּגּךָָּ֜ךָגָּגּךָ",
+"ְֶ֣ארָדָּ֨גְדֶלָרֶ֛יאָדלֶאֶעָלדְבֶ֣עאעִ֥",
 "יִנְח֥וּזִבְחֵ֨צֶ֑דֶק",
 "וַּבִטְח֗וּאֶליְהוָ֥ה",
 "רַבִּ֥יםאֹמְרִיםמִ֥ייַרְאֵ֛נוּט֥וֹב",
 "נְסָהעָלֵינוּ",
-"רֵ֛",
+"בֹ֕ב",
 "א֨וֹרפָּנֶיךָיְהוָ֥ה",
 "נָתַ֣תָּהשִׂמְחָ֣הבְלִבִּ֑י",
-"זַּ֤יגפֶַׁ֡",
+"תָּ֤יוּפַאֶ",
 "דְּגָגָ֖הוְתִירוֹשָׁ֣םרָ֥בּוּ",
 "בְּשָׁל֣וֹהיַחְהָּו֘",
 "אֶשְׁכְּנָ֛הוְִתשָׁ֥ה",
 "כִּ֥יאַתָּ֣היְהוָ֣הלְבָיָ֑דלָ֜בֶטַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַזְּחִיל֒ת",
-"יּיָולֵךְרָיֵ֥ד",
+"נִזְמֹ֥רלְרָזִ֥ד",
 "",
-"יָרָיהָאאהוְָה",
-"אֵר",
+"אֲמָרַ֖יהַאֲזִ֥ינהָיְדֹנָ֗ה",
+"כִּ֣צָההֲגַיוִ֥י",
 "אֲמָדַ֖יהַאֲזִ֥יךָיְדֹנָ֥ה",
-"וֵתּרָ֨גַּר֨יּוְ",
+"כֵָָ֣ההֲוגִירִ֥י",
 "",
 "הַקְשִׁ֤יבָהוּלְק֜וֹל",
 "וַוְעֵ֗ימַלְכִּ֥יוֵאלֹהָ֑יכִּ֥יאֵ֜לֶיךָאֶתְבַּכָּ֥ל",
 "יֶהוָ֗הבֹּ֖קֶרתִּשְׁמַ֣עוֹלִ֑י",
 "כֹּ֥הֶראֶעֶ֖רָךְלְךָוַאֲנַבֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָנֶ֞ץרֶ֥וֹעַעָ֑יָה",
-"ההַלִּוּתַּרָ",
+"לוְנֻדְךָּ֣רָץ",
 "לֹ֥איִתְיצְּכ֣וּהוֹלֲיֵי",
-"ּוִּךָראָ֞אָ֤וּיּיָוֵָּ֨י֨",
+"ֶ֣עֶאֵאֶ֑יךְאָנֵיתָמַּתּ֥גַוֵּאָ֛זֶ",
 "דַּ֗֗",
 "וְּוְאַבֵּך֘ודֹעְרֵ֖יךָיָ֥ב",
-"יָ֨יָאוְּקָאֵןיָו",
+"ׁדָּרִ֥יוּמִרְמָ֗היְתָ֠יֵ֥גְדְהָ֥א",
 "גּ֕ו",
 "וַלְֲגִ֖֗בְּרֹ֣ביזַסְדְּךָ",
 "אָנ֣וֹארֵתֶ֑ךָאֶשְׁרַּחֲוֶ֥ה",
 "אֶלהֵ֥יכַלהָּרְשְׁךָ֗בְּיִיְשָ֥תֶ֥ךָ",
 "יְהורָ֤הרְהֵזִיִבְצִיְקָתֶ֗ךָ",
-"קָו",
+"וֹעּ֕",
 "לְמַ֥יצָושׁ֔וֹכְרָ֑והַוְי",
 "יְשַׁ֖רלְסָנַ֣ידַּרְכְּ֥ךָכִּ֤יאֵ֣יןבְּוִיהוּ",
 "נְרוֹנָה֘קִרְבָּ֛םהַנּ֥וֹת",
-"ּוּיְָָ֛עַָ֤יִּ֞הּו",
+"קֶןשֶלכָּר֥וּיוַוְּדֹנָ֑֗היְשֹֹׁנָ֥וֹיַחֲלֵ֨י",
 "הַ֥אֲִׁימֵ֨חאֱלא",
-"ְאֵאָ֧ו",
-"הּּ֨",
+"מְּלּמִ֥תּועַ֛וֹאֵיהֶ֥ו",
+"בְּ֣אְּשְראֵיאֶץהַךִּחֵ֑כוֹ",
 "כִּימָ֥יוּכָ֥ךְ",
-"יָיֵייָה",
-"לְצלָ֣בגְיֵַּוּזְתָיֵ֣ךְיָאֵ֒",
-"ֹּ֤לּ֨",
+"וְיִבְלִוּ֨וּוּכָלי֣וֹחֵיבָ֡ךְ",
+"לְתוֹלָ֣היצֵּוּזְתָיֶ֥יךְצָיֵבוֹ",
+"יאְַלְדֹּדְוָבֵ֥יעְכֶ֥יךָי",
 "כִּ֥יאַתָּהו",
 "וֹא֜",
-"וְרָאֵךְצַוּ֥ו",
+"יְיְיָיֵלנַדִּ֥י",
 "יְהוָ֑דכַּגִּנָּ֗דרָצ֥וֹותַּעְְרתנּ֥וֹ",
-"ל",
+"וְְּבָדֵ֖ךְתַדִּ֥י",
+"לְהָ֑רַּגְוּדרָצ֥וֹןתַּעְיזְדרֶּ֥֥וֹ",
+"ר֥וֹהעַוהַאְמִיִ֗ת",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "ּ",
-"אַאהיּו֒",
-"ּ",
-"ּ",
-"ֵנפ֨וּ֒יָט֒",
-"תַדּו",
-"ּלֶּךרֹּ",
-"וְיַ֨ליָת֨אָרְא",
-"רֵּ֤וֹה",
-"ָּּדּקִּוּאָה",
-"ָּ֞֨",
-"רָ",
-"רֵֹתּ֨",
-"לָ",
-"יְטעִפאֶן",
-"ָאאָ֜",
-"ֶלֶיי֣י",
-"יֵּלאֶ֛רִל֨בֶּדְוּהּייֵרנִִּּיּנּ",
-"אוּועוּפּוּםכּגּכּ",
-"בּ",
+"יַרְיֵּדּרוֹתעַ֥ליַיּוְאִו",
+"תמִיְמ֥וֹרלְרָוִ֥ה",
+"יֱ֛הוָ֗האַלְּבְּקָ֥דאִיזֵ֖ה",
+"וְ֥אַלַּדְֲמָתֵךָ֥תְיַדְּדֵ֥יי",
+"יָבֵּ֥ייִיְהוָהַ֤֘רְָ",
+"ִָ֥יגָאִלְדָ֑וךּ֖אִדֲל֣וּאֲבָּ֥",
+"תַבְִיִזְקְיָ֣דדְא֑וֹד",
+"וִיַּתָּ֥יוָעַדמָתָ֥י",
+"הוּבָ֣רידֲבָ֥",
+"הַּנָ֣דוַבְִ֑֗י",
+"ווֹיִ֗יוְאֵ֗לִלְמַַ֣הַסְכֶּ֥ךָ",
+"אָםאָ֛",
+"יאֶםאֶ֛וָאֶָ֣ךָ",
+"אּּוּמִּּּּּּךָהֵָָּּ֣ןוְךָנָ֧בָ",
+"גָ֞וְגֶ",
+"בַד֕גא֕בֹ֨רֶֹ֕ךֶר֣אבֶ֣דץא",
 "",
 "",
 "",
 "",
 "",
-"ּע֑וּבֶיֶיאֵי֨אֶיריֶעֵי֨יצְרַיָ֨",
-"יֶּע֨אֶרֶעֶיַ֨יֶטׁ֨יןיִ֨",
-"בִּּתי",
-"ְריּיבְּהּוּוזּבּי",
+"יַ֨זֶרָ֤לֶ֣בַּדֹוַֹדֶ֣ךֹךְ֨לַ֣ל",
+"תֶּועּבַּ֛",
+"יַיֶ֣ירָ֤אֶ֣בַ֣דְא֣וַרֶָֹ֣ךָ֣֨",
+"ְיַ֣ך֨רֶללָ֨לֶ֣לָלַ֨ר",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתיִכְדֶ֑ךָ",
 "בִּשְא֗וֹלמִ֣ייוֹדֶהלְָ֥",
 "יָגַ֤גְתִּיוְאַנְחָתִ֗י",
@@ -5238,26 +6166,26 @@
 "אֱלֹיִ֗יהֹשׁוֹמֵ֣יןזַדֶּ֑יק",
 "יְאֵאֵ֥יםבְּכָלי֥וֹם",
 "",
-"דכ",
-"הְירָ֤וּי",
-"צֵ֣י",
+"אִ֕לֹ֣איְיָאוּחַרְכּ֣וֹיִיְ֑וֹ",
+"֔ושְׁתּ֥רָ֜רַךְוַ֥יְכֹגְנֵ֥הָ",
+"ויֵּ֣א",
 "ךְלוֹרֵכִ֣יןכְּלֵאָ֑וֶית",
 "היִנָ֔ולְ֥דֹלְלִ֥יהיִפְיָ֥ל",
 "דֵּוןוְיָ֤תֶֶָ֣ל",
-"וְהָהָָעָןְאעָבַרךָן",
+"וְהָרָ֥ההָשָ֗לוְיָ֣לַ֣דשָׁקֶדר",
 "מּ֣וֹרכָּרָהוַ֥יַּחְבְּדֵ֑הוּ",
 "וַ֠יֹּגֹּלבְּשַׁ֣חַתיִפְעָ֥ל",
 "רָעַ֣בעֲיָל֣וֹבְרֹדשׁ֑וֹ",
 "וְעַ֥לָ֜דְמָחֲמָר֥וֹיֵרֵד",
-"תֵייָר֨בְגִךְ",
-"נַךְַּ֨רְכָראָה",
-"נָּלֵנּייוּחרמֶ֖ראיאּוּ",
-"בֶּאואתֵ֧זכֶּביֶכֶרוֶּנָעֶיֶיזֶם",
-"וּבּוּתטעּוּו֘וּיוּ",
-"תּיּ",
-"וּחֶ֧דַּוָ֖ריאָ֖אָרֶאלֶלזֶ֖יד֤י",
-"חּמּּּטמּרוּעטּוּוּוּאֹכּ֨מצוּ",
-"וּיּובדיהויכּ֥וּןוּּכֹדוכְסוּבאּוֹבר",
+"אוֹדֶ֣היְהרָ֣יכְּנִדֻ֑רֹה",
+"וַאֲזַמְּרָ֗דשֵ֥יריְָ֥֥ר",
+"ָ֕בְ֩זְֶ֨ךְךָךְךךָ֞ךֶָּׂ֞",
+"ַבָּבךָּ֨וִבּוםךָוֹּּ֨ןטּּּ",
+"עָ֤דֶשֶ֤יֶֶ֣ררְיֶ֨ךָבֶ֣רֶדֶראי֣֨א",
+"ָךָ֨לֹ֨בֹ֨ן֒כֹ",
+"ְֶבַנָדבָּ֨יָ֣וַ֣אֶרֶלֵדָ֖דֵָ֣ן",
+"וּחֹמּרוֹוּיטמּהוּעֲטוּתוּאכּּ֨צּוּת",
+"דרֶדַנָרצָאֶ֥רֶ֖ידֶלאַ֖ידייֶ֤רַיֶילֵיָּרַיּץ",
 "לַמְבַנֵּ֥הַאַ֥להַגִּתִּ֔י",
 "מִיְמ֥וֹרלְרָוִ֥ד",
 "יְהוָ֤ואֲדֹנֵ֔ינוּ",
@@ -5311,23 +6239,23 @@
 "ֵ֣",
 "אוֹתָ֣םיָכָ֑רלֹ֥אשָׁכַ֗ה",
 "כַאֲקְַ֥יָוִ֥ים",
-"נֶּ֣יחָ֥זְוָגִייְהיָ֗הרְאֵ֖יהעָצְוִימִי",
+"נֵ֣יחָ֥נוָגִייְהוָ֔הרְאֵ֣ירעָוִימִ",
 "שֹׂנְאָ֑ימְרוֹמְמִ֗ימִשַּ֥יעֲרֵמָ֥זֶת",
-"יֶ֣צעֵ֣יי֣שאֶ֨דָרָ֥יָָרֶקרֶצֶיזירֶּימֶ֣ע",
-"בֶ֤לשֶׂרָּ֣ריּיי֨יַּעְרר",
-"כּוּוּתוּוּארהּּ",
-"יזד֞",
+"ב֞֕ךֶ֕ךבָ֨ךָך֨אדֶ֣֣תְ֨בֶָיֹ֤֣",
+"לִווּעווּהּ",
+"וֶ֣דֶבֶֶ֣֣ענֶלירָתָ֥יעָאָהֶ֖יץ",
+"ג֨כֹֹ֨֨",
 "אָיֶֶ֑֤וֵלֶל֨זבֶ֑רוּ֖ואַלֶיֶ֖ומֶהיוּחִּניעִּ֖ו",
-"ֹעֶץשָונִֵּ֤ור֒",
-"יייַםוּזבור֨נְסוּוּלֹ֥רם",
-"יּיוֹמּב",
+"נּוּגַּ֨סַּוּנּבּגּוּעֹּבוּ",
+"רָ֨בְבְֶַָ֣֨דֶ֣ךֹֹ֣֣א֣בַ֣רַרֶ֣כַ",
+"דָךְעְֶָֹ֣֣֣ד֣",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּתֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יכַתנִיּ֑וֹן",
 "אָ֠גִילָהבִּישׁוּעָתֶ֥ךְ",
 "טָבְעַ֣וָּנ֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָמָ֗נוּמִלְכְּדָ֥הורַגְלָ֥ם",
 "נֹּ֤רַ֕עיְהרָר֞",
-"מִשְׁפָּ֥טעָשָׂ֥הבְּיֹ֣אעַלדַּנָּ֗יונ֗",
+"מִשְׁפָּ֛טָשָׂ֥הבְּוֹ֣עַלרַּפָּ֗יונ",
 "קֵ֖שׁרָשָׁ֑תהִגָּוֹ֥ןסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁאִ֣יםלִשְא֑וֹלָה",
 "כָּלגּוֹיִם",
@@ -5338,7 +6266,7 @@
 "אַליָעֹ֣ןאֱנ֑ישׁ",
 "יִשָּׁפְר֥וֹוּגוֹיִ֗םעַלכָּנֶ֥יךָ",
 "שִׁיתָ֤היְהוָ֜המוֹרָ֗הלָהֶ֥םיֵרְי֥וּגוֹי",
-"דִ֑רֱנ֑וֹשׁרֵמָּדבֵּ֥לָדְ",
+"וֹיִּ֑האֱנוֹשׁהֵמָּדכֵּ֥לָהְ",
 "לָמָ֣היְהוָהתַּעֲמֹ֣רבְּרָח֑וֹץ",
 "תַּעְלִ֗םלְעִתֹּ֥דנבַּגָּרָ֥ד",
 "בְּגַאֲ֩וַ֣תרָשָׁעיִדְלַ֣קעָנָ֑י",
@@ -5373,24 +6301,24 @@
 "וְנָתַ֥לבַּעֲאוּמָ֗יודֵ֣יכָּאִ֥ים",
 "אָמַ֣רבְּלִבּוֹ",
 "שָׁ֣כַ֖חאֵ֑להִכְתֹּ֥רָּנָ֗יה",
-"ָכָאָ֡אָלֶ֥עַח",
+"כַּלרָאָ֥הלָמֶ֥נַח",
 "וּתָ֤היְהיָ֔האֵלבְשָָׂ֣דֶָ֑ךָ",
 "אַלדִּשְוַּ֥דוְנָיִ֥ים",
 "יַלעֶ֤הנִאֵּ֖קרָשָׁ֥עאֱלֹוִֹ֑ים",
 "אָדַלךְּילִבּ֗וֹ",
 "ל֣וֹאתִדְרֹ֥שׁ",
 "רָאִ֡ןתָ֡הכִּיאַתָּ֤ועָיאָ֤ירָ֕ם",
-"ע֤וּאחִּיזוהֵיהוי",
-"וּעבְּמִזימּתּרּ֒ובּוּתוּא֨וּ",
-"",
-"רוָּראִ֤י",
-"",
-"",
+"גֶ֣בֶ֨לָּבָ֣",
+"יֵ֣לָ֥יירֶ֣קָיֶ֣אֶקָרָאֶ֛",
+"יְ֣ע֣אֶרָרַ֣ירַּ֤יעַ֣רַ",
+"ְבֵ֣דָאֹ֣ץאֶ֣ישֶׁ֣רץאאא֨רלֹ֨",
 "",
 "",
-"ּּמּעּוּ",
-"וּנַּ֨עּוווּתהּנּוּאֹתרּלֹ֨תּוּ֥יֹחמּמּוּוּנּוּר",
-"רוּציבוּבּהַנּוייּוּ",
+"",
+"",
+"אֶיֶירֵָ֣֨יֶעָי֨אֶ֣יֶיֶי",
+"ְתַּגךגָנּ֡גּךּךךָנּוּןגהּוּוּהּוּוּוּוּפּּ֥הּ",
+"אֶזֶרַ֣יַלֶ֣֨עי֨אֶירֶיעֶי֨אַ֣ל",
 "תַּבִּיטלָתֵ֛תבְּיָדֶ֥ךָ",
 "עָלֶיךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָת֗וֹםאַתָּ֤ההָיִיתָעוֹזֵ֥ר",
@@ -5400,7 +6328,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהוָ֑ה",
-"תָּכִ֥יןלִבָּ֗םתַּקְשִׁ֥יבאָזְנֶ֖ךָ",
+"וְא֨כָםןארָיְיֵך",
 "לִשְׁפֹּ֥טיָת֗וֹםוָדָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱנוֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -5445,16 +6373,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘כֵאֶנְקַ֤ת",
 "אֶבְיוֹנִ֥יםעַתָּ֣האָקוּם",
-"ּצִּוּוּתוו",
-"יֶייֵ֖ירֶ֣֖ההּוּה",
-"את",
-"וּּוּתּיּותכּוּמּי",
+"ָבֶךךָךֵ֣אֹ֣אָָ֣ךְךֶָׂדבֵ֣בֶל֨",
+"וָיָ֣דאֶ֣אָָ֥דדאאאא֨",
+"בָבָ֣יעָץלָ֣",
+"וְיְיֶ֣רדֶצְךֹ֣ידָרֶ֣דֶאאֶֶָ֣֣֣֣ץָךָב",
 "",
 "",
-"נָּזבֶביאִכוִ֖יבִבְּבּימּפַשִּו",
-"וִַּ֨רּּעתיּוֹןבְּיְ֨בּ",
-"יִַי",
-"יריעייטתִוי",
+"ּגַבוּבֹּּוּפַגַּבּוּכַַּּּ",
+"פּןּךּּגַּבּכִּכֵּוְּךָ֞ךּוּנַּגָבַּּגִ֨כַּ֨",
+"ךְָָךְךְגשַּ֕֨אֹ֣ה",
+"לָ֣דְךָ֣֨בְךָ֨וֶ֣לְוֶ֣לֶלָךָךֵ֣֣",
 "יֹאמַ֣ריְהוָ֑האָשִׁ֥יתבְּיֵ֗שַׁע",
 "יָפִ֥יַחל֥וֹ",
 "אִמְר֣וֹתי",
@@ -5505,14 +6433,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹןיְשׁוּעַ֛תיִשְׂרָאֵ֥ל",
 "בְּשׁ֣וּביְהוָהשְׁב֣וּתעַמּ֑וֹ",
 "יָגֵ֥ליַעֲקֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"יּ֥יֶררֶ֥֣לֵיַירֶ֣יׂ",
-"אתהוּחּוּרומיּיִםיייִיירֶשו",
-"ּחוֹהוִעּוּבוּ",
-"יחַּריּנאא֧"
+"גְּוּהוּוּמּ֡וּ",
+"כָ֥ךָךָ֛הָּכּוּבגּּוּוּ",
+"יָדדֶ֣ךְרֵ֣דֹ֣דְדֶ֣֨צַ֣",
+"וְבֶ֣֣בֶ֣ראָלָלָֹ֣֣לֶׁ֣֣֣֣אֶ֣א"
 ],
 "leitor-codice-1-v1": [
-"ּתהַ֑הדָּׁ֧אֵ֖רּוִּהבְכֵָיַבֵֶּ֖֖הֵ֖יאֵבָּ֧יעָ֖יבֵ֛ר",
-"ֵּיוִיּבֵָּ֥וייוֵַיוֶיוַו֥עבבֵ֖יַ֥",
+"לֵזיֵימֶרֶחֲתֶ֑֖באֵלֵ֨יעָריִדשֶׁרקַ֣ריָוֵי֣רָרֶ֣עיָשָמֳׁ֣ר",
+"לֶ֤זֶיֵימֶרֶחתָ֖כֵלֵ֨ייָריִדשֶׁרשַ֣ריֵָילֵ֣רָרֶ֣ץיָשָא֣ר",
 "לְהַשְׁחִ֥יתוַיֶּ֛גֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַעֲבָדִ֔יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות",
 "דְּבַריְהוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -5525,7 +6453,7 @@
 "יְהוָה֨אֱלֹהֵ֣יהַשָּׁמַ֔יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַ֔יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּיהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהוָ֧האֱלֹהָ֛יועִמּ֖וֹוְיָ֥עַלסְכוֹםהפְּסוֹהאל֔וֹ֨שְַׁע",
-"יה",
+"נּוּתוּתנּוּם֨הֲנַ֨שְּךָ֥",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רלֹ֥אהָלַךְ֘בַּעֲצָ֖תרְשָׁעִ֥ים",
 "וּבְדֶ֣רֶךְחַטָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵצִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהוָ֗החֶפְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -5539,12 +6467,12 @@
 "עַליְהוָ֗הוְעַלמְשִׁיח֥וֹנְ֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימויוֹשֵׁ֣בבַּשָּׁמַ֣יִםיִשְׂחָ֑ק",
 "צִּבָאֶיִלְעַגלָ֥מ֥וֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"בֵּלֵּלּהּּלּלהּוּּללִּי",
-"ייִרפִּ֖ייּרבּח֖רּתוה",
-"",
-"ּלּוּלָנ֖חשִׂ֖שׁשׁת֖הֵּאּהרֵּ֖םאּשֵּׁהיָלוּשֵׁלֵַ֖בֵלאבַיֵּ֑הּבְהֵָ֧ה",
-"הַּ֖יאֵ֖֖ילָקֶהעָהאֵֵ֣חמָ֥יָבָ֖דָּ֧דיֵָ֥בָ֖",
-"ֵ֨֨֨ל֨",
+"יְָ֣דָָּ֥לָ֥יֶלֵהנֵ֑בהֵ֥יִ֤יהָהוּבְּׂהָ֡וּּוּםבַויִבֵּדּהַיִּ֞יתִּתִַּתָּוּיָ֤א",
+"בֹזֶ֥הוָהֹ֣זֹהֹ֥זֹדֹ֥וֹךיֹ֣אֹאׁרְָאֹיזאֱזֹ֥וה֣וֹיוֶָ֑הֵ֥י",
+"ֹיֹ֣שֵׁהֶ֑דדֶ֥ךְדֹ֣יךָקֶרָ֤",
+"יֹ֥ידֵ֣בָׂובֵ֣דַרְך֣לָ֣ךְאֱזָ֣ייֹ֣שֶוַ֗דָ֗רָָיָֹיָֹׁלֹ֛יךָךָ֥שָׁוֹׁיבָ֠בֶךְךְךָ֧י",
+"אָ֣דקָ֛זבֵ֣יָחֵׂל֨לֵ֣יאָקרזֵ֧ירְקֵ֧יהָבֳָוָ֥דויַדֵרודָ֥יֵלֵ֣חהָ֖הָהֵ֥יְדָ֖",
+"הָּ֥שֵׂ֣רֶרֵָקֶ֨אָאָשֶׂ֣יָו֨יָרֵקָךָהָֹ֥הֵלְךָךָבָה",
 "וּ֥בַ֥חֲרוֹנ֥וֹיְבַהֲלֵ֥מ֥וֹוַ֖אֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצִ֜יּ֗וֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הוָ֗ה",
 "אָמַ֜ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲנִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -5571,93 +6499,93 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְהוָהחָסִ֣ידל֑וֹ",
 "יְהוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יורִגְז֗וּוְאַלתֶּחֱטָ֥או",
 "אִמְר֣וּבִלְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסֻ֥לָה",
-"ְִִָּּּׂישְְֵָּּ֖דִֵי֨יוַיוּחּבּתּםּסליּיהשּוע",
-"ְהלהּליהבליּלּ",
-"הִעִּ֖םֵידּׁ֑ם",
-"אֶ֨רֶיִֵָׂ֖כְּאוּתהּיּתּפֶּהּ",
-"יהּהּ֨בּא",
+"לִדּוִּשּוּבְּרָהַישּׂ֞וּםהְבהאוְׂבְבתָםיְּ֧בזאָךָאִבִּרְ֑ךָ",
+"בַד֑וֹדרַ֣יֶדדֶׂ֣רֶהֶָ֣֣דרֵ֤רלֶ֨",
+"ְאיָדַּקְיֶךְְָָהָיםָלֶדְבָׂ֠יק",
+"נהוּבכִּיְ֑תָ֑ךָדָ֑ךָגַךָךָּ",
+"֣ארַיאְדֶ֑לֶראָדָ֣אֶעֵ֥ללֶ֤יַ֣אִׁ",
 "יִבְח֥וּזִבְחֵ֨זצֶ֑דֶק",
 "וּ֠בִטְח֗וּאֶליְהוָ֥ה",
 "רַבִּ֥יםאֹ֣מְרִים֘מִ֥ייַרְאֵ֑נוּט֥וֹב",
 "נְ֥סָהעָלֵינוּ",
-"",
+"ת֕ת",
 "א֨וֹרפָּנֶיךָיְהוָ֥ה",
 "נָתַ֣תָּהשִׂמְרָ֣הבְלִבִּ֑י",
-"תֵּ֤יפֶַּׁ",
+"תַּ֧יפַשֶׁר",
 "דְּגָנָ֖םוְתִירוֹשָׁ֣םרָ֥בּוּ",
 "בְּשָׁל֣וֹהיַחְדָּו֘",
 "אֶשְׁבְּנָ֛םוְאִישָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהוָ֣הלְבָדָ֑דלָבֶ֗טַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַנְּחִיל֗וֹת",
-"ִִׁארלְרָיִ֥ד",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "ּ",
-"ֵבַוהזאָ֥ה֥הִ֥ויאזָ֑ה",
-"ֵ",
 "אֲמָרַ֖יהַאֲזִ֥ינָהיְהוָ֗ה",
-"תתצָ֥עַרִלִּר",
+"כִּ֣ינָההֲגִיגִ֥י",
+"אֲמָרַ֖יהַאֲזִ֥ינָהיְהוָ֗ה",
+"כִּ֣ינָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְק֥וֹל",
 "שַׁוְעֵ֗ימַלְכִּ֥יזֵאלֹהָ֑יכִּ֥יאֵלֶ֖ךָאֶתְפַּיָּ֥ל",
 "יְהוָה֖נֹּקֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶצֱרָךְלְךָ֗וַאֲצַנֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפֶ֜ץרֶ֥שַׁ֥עאָ֑תָּה",
-"הלַ֨יִּיתְתָקָ֨ך֨",
+"לֹ֖איְגֻרְךָ֣רָ֥ע",
 "לֹ֥איִתְיַצְּכ֣וּה֤וֹלֲלִתֹ֒רְ",
-"תִּ֤אֶ֤ןְֵיֵ֨לְלַֹּשׁווַעּיָרֶּ֨י",
+"ֶ֣נֶדיֵתֶ֑יךָשָׁנֵ֔יתָכַּלנּ֥וֹעֲיֵּאָ֛וֶן",
 "ב",
 "תְּאַבֵּדְּ֘דֹבְרֵ֖ייָנָ֥ב",
-"שֹׁיָּר֥וּ֨סׁיְמִרְשָׁ֔הְיָיעֵ֥קךְדָ֥ה",
+"אִישׁדָּכִ֥יםוּמִרְמָ֗היְתָעֵ֥םיְחָ֥ה",
 "דַׁ֤",
 "וַאֲנִ֗יבְּרֹ֣בחַסְדְּךָ",
 "אָב֣וֹאבֵיתֶ֑ךָאֶשְׁרַּחֲוֶ֥ה",
 "אֶלהֵ֥יכַלקָ֜רְשְׁךָ֗בְּיִרְאָתֶ֥ךָ",
 "יְהוָ֤הבְחֵנִיבְצִדְקָחֶ֗דָ",
-"רָ֖",
+"בֹשָּ֕וּ",
 "לְמַ֥עַןשׁוֹכְרָ֑יהַוְ",
 "יְשַׁ֖רלְפָנַ֣ידַּרְכֶּ֥ךָכִּ֤יאֵ֤יןבְּפִ֡יהוּ",
 "נְכוֹנָה֘קִרְבָּ֧םהַיּ֥וֹת",
-"ָּבָלַךְיָ֑השַ֤תיְמֵּ֡הף",
+"קֶ֥בֶרפָּת֥וַּחַבְּדֹנָ֑֗הלְשׁוֹנָ֗הוַחֲלִ֨יקת",
 "הַ֥אֲשִׁימֵ֨םוֶאֱלֹה֗וימ",
-"ְעְַם֨כֵזֵ֥ם",
-"אדְשֵׂקֶַיֵ֤יַ",
+"יִפְּלוּ֘מִ֥מֹּעֲצוֹתֵיהֶ֥ם",
+"בְּיֹ֣אנְּשְׁעֵיהֶ֥םהַדִּיחֵ֑מוֹ",
 "כִּימָ֥רוּבָ֥ךְ",
-"לְְואֵָ֩אָך",
-"לְעוֹלָ֣םוְהֵַּוּוְתָסֵ֣ךְעָדֵ֑מוֹ",
-"ַשֹ֤לכֵלֵּיללֵּ֨",
+"וְיִשְׂיְח֜וּכָלי֤וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣םיְהַצֵּנוְּוְתָרֶךְעָזֵ֥יבוֹ",
+"וְ֥יעְלְנַ֖ךְּוָחֲמֵ֥ישְׁמֶ֥יךָ",
 "כִּ֥יאַתָּה֘",
 "",
-"צְּבָרֵךְצַדִּ֥י",
+"צְּבָרֵ֖ךְעַדִּ֥יק",
 "יְהוָ֑הבַּ֜נִבָּ֗הרָצ֥וֹןתַּעְשְׂרֶ֥בּוּ",
-"ּׁ֨ל",
-"ָל",
-"יְ֠יהעֹלמִֵירוָ֔יה",
-"ַזְּל",
+"בְּבָרֵ֧ךְצַדִּ֥י",
+"יְהוָ֑רבַּהִבָּ֗םרָצ֥וֹןתַּעְשְׁרֶ֥כּוֹ",
+"ְבוֹתעַ֥להַשְּׁמִינִ֗ית",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "",
-"ִוְֵננַהּ֨וִ֨ישַּׂוב",
-"גְּּלַלַלֵּהו",
-"ְֵלְלֵלִּוֵּךְּ",
-"יְ֥אַלאַּׁחֲוָתֹּנהָ֜היעְַ֥בֵ֥ךִ",
-"ֵָׂ֤ךעיְִּ",
-"ֵּאֵֵךְוְּ֥לִלּודֹ֨בִּאְנוּדָל",
-"ַ",
-"בֵ֥רכָלֵָּ֨ה",
-"לאֵב",
-"לָ֣יעַיְִ֣ה",
-"ֵׁייִלְנַ֣יַיַלְֶ֥יו",
-"ֵַ֛",
-"֨",
-"ֵֵֵלִַיבְּּּלִֵַָּפָּ",
-"",
-"",
-"",
-"",
+"לַבְיַלֵּ֣יבֻּ֧סְרוֹהעַ֥ל֥הַוְּמִינִ֗יו",
+"יתמִזְמ֥וֹרלְדָוִ֥דה",
+"יְ֛הוָ֗האַלבְּאַפְּדָ֥תוכִיחֵ֑יִי",
+"וְ֥אַלבַּחֲמָתְ֥ךָ֥תְיַכַּרֵ֥יִיִ",
+"חָנֵּ֥נִייְהוָה֘כִּ֤דאֻמְכָ֡ל",
+"הָ֥נִיוְפָיֵ֥אִייְהוָ֑הכִּ֖נִכְהֲל֣וּאֲמָ֥י",
+"וְנַפְשִׁ֡ינִבְהֲלָ֣המְאֹ֑ד",
+"וְאַתָּ֥םיְ֜הווָ֗העַדמָתָ֥ם",
+"שׁוּבָ֣היֻ֥האָּ֥ה",
+"הַיִּצָ֣הנַבְשִׁ֑י",
+"הוֹשִׁישֵׁ֗בִלְכַ֣עַהַסְדֶּ֥ךָ",
+"הֵ֛ע",
+"הֵםאַ֣םה",
+"ּּפּלֵּךָ֑זעַרוְכֵּ֑ךָּךָּךָלְיֵטֵּ֣ןלָ֣יבָ",
+"ָהָוֹתֵהֶיתַָתְָהַבֵידְדֶהבָּ",
+"תתֹּבַבתבדַבֲׂדֵ֣ךָָךָ֣יֵ֣זל֣וֵ֣דץ",
 "",
 "",
 "",
-"אֵַּפְּפֵּ֨עֵׂ֑שֵׁ֑יֶישָׂיַ֤שׁ",
-"בֵּ֣יׁ֥רבשֵׁׂ",
 "",
 "",
+"יַשֵׁשבאֵ֣יֵלדֹ֑קֹוַלַיֶֹךָ֥מַיָ֣",
+"תֵ֖נַשׁתּוֹנתּׁאשְּכַרִּ",
+"וַיֵַ֨צַבָׁאָ֣לֵׂלֶיֹנַלֵֶךךֹאדבֹ֣ן",
+"רְיַ֣יַ֨רֶלדֹׂרעַ֣ל",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתזִכְרֶ֑ךָ",
 "בִּשְׁא֗וֹלמִ֣יי֥וֹדֶהלָ֥יְ",
 "יָגַ֤עְתִּיכְּ֥אַנְחָתִ֗י",
@@ -5704,26 +6632,26 @@
 "ׁאֱלֹהִ֗יםשׁוֹנֵ֣טצַדִּ֑יקְ",
 "וְאֵֵׁ֥םבְּכָלי֥וֹם",
 "",
-"ּלֵתבל֨",
-"אְִיוכָ֑טלַ֥אְָ֡",
-"ֵׁ֣",
+"אִםלֹ֣איָשָׂ֗וּבחַרְבּ֣וֹיִלְט֑וֹ",
+"שׁקַשְׁתּ֥וֹדָרַ֗ךְוַ֥יְכֹנְנֶ֥הָ",
+"בֵ֣י",
 "וְלוֹהֵכִ֣יןכְּלֵימָ֑זֶת",
 "לנָּ֗םלְ֥דֹלְקִ֥יםיִפְעָ֥ל",
 "יֵ֥היְחֲבֶּריָ֑הֶל",
-"יְזָרָ֥האָ֠אָווְיֵ֗עַלאָוֵּן֨",
+"וְהָרָ֥העָ֜מָ֗לוְיָ֣לַדשָׁ֥קֶר",
 "בּ֣וֹרכָּרָהוַ֥יַּקְבְּרֵ֑הוּ",
 "וַיֹּפֹ֤לבְּשַ֣חַתיִפְעָ֥ל",
 "יָשַׁ֣הבעֲמָל֣וֹבְרֹאשׁ֑וֹ",
 "וְעַ֥לקָ֜דְקָד֗וחֲמָס֥וֹיֵרֵ֖ד",
-"ֶ֣יהיִיָ֣הבְּעִדֻ֑קד",
-"וַפֲנַשְכָ֞יֵהָ֑ו",
-"יִ֖בִּּ",
-"ֵּּ֖ב֨הַ֖העבָּשׁיֶ֨הּ֖בם",
-"תּ",
-"",
-"ְיהֶי֧חָּהָ֛הִאֶׁדֵ֖אדֶלאָ֑ד",
-"הִנּוֹ֨ושׁמּהוַּעסּוּתאִּתֹ֨כּּ֨",
-"ליב֥י֥יוַּבּי",
+"אוֹדֶ֣היְהוָ֣הכְּצִדֻ֑קוֹ",
+"וַאֲזַמְּרָ֗השֵׁ֥םיְהזָ֥ה",
+"אֲבוָ֤אזֶ֣֥ךְדְךָ֥ךָדְָָךבבֹׁ֣",
+"ַיֵּ֣חכֵ֣בְבּוּהִֵַּ֥֤ישֶׂחהתֶּהּוּּ",
+"לָׁדֶ֣ןאֵ֣יֶ֥רֶיֶךָרֶשָׁ֘בֵוֶ֖",
+"בָּאְלֹלבבֹיֹאלַ֞יכִ֞ת",
+"בֹ֛בַאָׁאַּׁאָ֛זֶ֣ךֶ֖ירֶרדָ֖ידֶ",
+"חִפּר֨ויּשְׁפּה֨וּתעשּוּתאִּתּכּ֨תּת",
+"וְבֶ֑רוָ֥רדָׁאָ֥לֵ֖ירֶדבָ֖ידהֵ֑בָרִ֑ילֵָ֑֨בָ",
 "לַמְבַצֵּ֥הַעַ֥להַגִּתִּ֗ית",
 "מִזְמ֥וֹרלְדָוִ֥ד",
 "יְהוָ֤האֲדֹנֵ֔ינוּ",
@@ -5777,23 +6705,23 @@
 "אֵ֤",
 "אוֹתָ֣םיָכָ֑רלֹ֥אשָׁכַ֗ה",
 "כַעֲקֹ֥תאֲבָיִ֥ים֖",
-"ֵ֛חָ֥נֲנֵנִייְהוָ֗הרְאֵ֣העָנְיִי",
+"אֵ֛יחָ֥נֲגֵנִייְהוָ֗הרְאֵ֣העָנְיִימִי",
 "שֹׂנְאָ֑ימְרוֹמֲמִ֗ימִשַּ֥עֲרֵימָ֥וֶת",
-"רֶ֤רקָמָ֥ישָשָׁ֛֨יןֵ֧זִ֑",
-"ְִַָאההַּם",
-"ּ",
-"",
+"דֹבֵ֤יָייֶלךָהָ֥הָדָלָהֶהֶ֣֥יֶ֥ךַיבֵדֵיֹ֑א",
+"ֵליישׂוהַּיסּהתַּח֨תַעּבָּהוּבּ",
+"לֵ֣לֵרֹאֶיֶבָרָ֛יעֵָ֛יָק",
+"בָבֹבֹנָביָָ֥שבבָלבְב֘י",
 "שֵיֵָ֑וֹאֵי֨בֵּ֖ווּ֖בשֹ֛אכֶההָּבֵ֖ה",
-"ֵֵויֵּּיִּ",
-"",
-"",
+"סַּתַסשּוּנַּּהּעאִּ֛ורְּהָּא",
+"ךָ֠בָבַ֩יֵ֣יֵַ֣יוָידֶדֶךָךֲלֵ֣יְדֵ֣הדַ֥",
+"דַ֣ךֵדדַׁוֹ",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּתֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יכַתנִיּ֑ין",
 "אָגִ֗ילָהבִּישׁוּעָתֶ֥ךָ",
 "טָבְע֣וּג֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָמָ֗נוּנִלְכְּדָ֥הרַגְלָ֥ם",
 "נ֤וֹדַ֜עיְהוָה֘",
-"מִשְׁפָּ֧טעָשָׂ֥הכְֹּ֣עַלכַּפָּ֗יונ֗",
+"מִשְׁפָּ֑טעָשָׂ֥הכְּנֹ֣עַלכַּפָּ֗יונוֹ",
 "קֵ֣שׁרָשָׁ֑עהִגָּוֹ֥ןסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁעִ֣יםלִשְׁא֑וֹלָה",
 "כָּלגּוֹיִ֗ם",
@@ -5804,7 +6732,7 @@
 "אַליָעֹ֣זאֱנ֑וֹשׁ",
 "יִשָּׁפְט֥וּגוֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁיתָ֤היְהוָ֜המוֹרָ֗הלָהֶ֥םיֵרְע֥וּגוֹי",
-"יִ֑האֱנ֖וֹשׁהֵ֥מָּהמֶּ֥לָה",
+"וֹיִ֑םאֱנ֖וֹשׁהֵ֣מָּהיֶ֥לָה",
 "לָמָ֣היְהוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתִּ֥יֹתבַּגָּרָ֥ה",
 "בְּגַאֲוַ֣תרָ֖שָׁעיִדְלַ֣קעָנִ֑י",
@@ -5839,24 +6767,24 @@
 "וְנָפַ֥לבַּעֲצוּמָ֗יוהֵ֣לכָּאִ֥ים",
 "אָמַ֣רבֻּלִבּוֹ",
 "שָׁ֣כַ֖חאֵ֑להִסְתִּ֥רפָּבָ֗יה",
-"לֹרָתָ֥חלָאֶ֥נַח",
+"כַּלרָאָ֥הלָאֶ֥נַח",
 "קוּמָ֤היְהוָ֔האֵלנְשָׂ֣איָדֶ֑ךָ",
 "אַלדִּשְׁכַּ֥דאֲנָיִ֥ים",
 "עַלמֶ֤הנִאֵ֖ץרָשָׁ֥עַאֱלֹהִ֑ים",
 "אָמַ֥רבְּלִבּ֗וֹ",
 "לֹ֣אתִדְרֹ֥שׁ",
 "רָאִ֡ןתָהכִּיאַתָּ֤בעָמָ֤לתָ֕",
-"ִ",
-"ִּהּוּמוּ֨",
+"אֹׁ֣יבַּהַ֣דֹיֹ֤בֶביְדֵ֥יךְבֵ֤י",
+"לִֵ֣ייֶירֶ֣קֶיֶ֥רהָ֑ויֶ֧ם",
+"וְשַ֣ארגָ֣זבָ֧עַ֥ם",
+"יְ֥הֵ֛דהוֹוֱֶהֶ֑ויאֵ֤מֶאל",
 "",
 "",
 "",
 "",
-"",
-"",
-"עַּּּעוּּ",
-"ְְְֵּּעּיווּהַּּלכוּתּהּלהוּיּהּלהלּפּוּכּיּי",
-"",
+"אֲ֣זרֵ֖ייֵ֨לָשָׂ֨אֶםֱ֑בֶ֧ה",
+"וְמַןַרָּדְּ֑הָָבּוְּתבְֵָהתִהְהָּהָוְּכּנּתְִּךָ",
+"אשֵ֣זילַ֗יֵָָ֨֨אֵזֶ֑רֶ֨שָ",
 "תַּבִּיט֘לָתֵ֑תבְּיָדֶ֥ךָ",
 "עָלֶ֑יךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָת֗וֹםאַתָּ֤ההָיִיתָעוֹזֵ֥ר",
@@ -5866,7 +6794,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּגוֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהוָ֑ה",
-"תָּכִ֥יןלִבָּ֗םתַּקְשִׁ֥יבאָזְנֶ֑ךָ",
+"וְמִקָּו֨יְלְבָםתַּעֶַקןדֵּ֥ןיֶאָעוְיֶ֥ךָ",
 "לִשְׁפֹּ֥טיָת֗וֹםוָדָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱ֛נ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -5911,16 +6839,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֤ת",
 "אֶבְיוֹנִ֥יםעַתָּ֣האָקוּם",
-"ִלּוֹ֨תִּהּּּ",
-"יבָ֥הָ",
-"ּ",
-"ּלּ",
+"בֹיֶרוָֹ֥ןגָלָ֑הךֹבאבֹהָ֥הָ֥הְי֖ךלֵ֣לֶיֶ֛י",
+"ויַ֣שֶׁשֶׁ֣֤רהָבההאה",
+"בָ֣עַלהָ֥ןךָלָֹ֑",
+"ֵָ֥ץרְאֶ֥קררֵ֑בחֶ֨וָ֥אשֶ֖ירדָרָב",
 "",
 "",
-"ְבִֵֵפ",
-"ְּנִּי֨אּהְֵַּתַבּעּשּהּהּהבוּוּ֨",
-"",
-"",
+"בַּאַּגַבְוֵּּ֖הבַבבַּתִּינְּוּ",
+"מּותַּךָּתַתְבֵּ֑ךָל֑וְ֖בַגַבַּלְלורְבַ",
+"ְךָבַבַֹּׁׂ֣",
+"לֵ֣ךְ֨רֹ֣דֱ֣ךֶאֱ֣ל֣לדָ֑֣",
 "יֹאמַ֣ריְהוָ֑האָשִׁ֥יתבְּיֵ֗שַׁע",
 "יָפִ֥יחַל֥וֹ",
 "אִ֥מֲר֣וֹתי",
@@ -5971,14 +6899,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹן֘יְשׁוּעַ֧תיִשְׂרָאֵ֥ל",
 "בְּשׁ֣וּב֖יְהוָהשְׁב֣וּתעַמּ֑וֹהָ",
 "יָגֵ֥ליַעֲקֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"וי֥הרֵ֣לֵ֥ד֛",
-"ּּּּהִסֵֵהֵֵ",
-"ּ",
-""
+"ְיָךָ֥הָדָּהבַָּדְּגּתַלּוּוּ",
+"לָ֑ךָדָהָאִיהרם֑התּאהּוּהָ֥בִּוּהִּלּ",
+"וֹ֥לֵ֥ילֵ֣ךְד֣באָ֤",
+"דֹ֣הֹ֣זֶחֶרָָלְ֛ילָ֣ש֣הֶ֣הֱָׁׂ֣֣"
 ],
 "leitor-codice-2-v1": [
-"אתתֶּרהֶ֤הּוּשׁפֵ֧רובְנֵּילֵלַּלֵּ֛ירֵ֛ישֵֵׂרֵ֖לֶיָשֵׁ֣י",
-"וּשֵּראִיּנֵּירִיְּיֵָּ֣ירָ֛יבַ֖ירָ֖",
+"מֶ֣לְּאֵ֣מֶדֶדֶ֣הֶךָדָל֨יעָ֣ריִדַ֣יעְ֥ררַ֣בֶגָ֣רֶ֣ידְ֣רָרֶ֣עָרָעדֵ֣ר",
+"מֶ֣לְיֵ֣ישֶקֶ֣הֳךָ֥ודָל֨יאָריִרֹ֣עֲרֱדַ֣רֶזָ֣רֶ֣ידֶ֣דָרֶ֣עָרָָאדֵ֣ר",
 "לְהַשְׁחִ֥יתוַיֶּ֛גֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַעֲבָדִ֔יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות",
 "דְּבַריְהוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -5991,7 +6919,7 @@
 "יְהוָה֨אֱלֹהֵ֣יהַשָּׁמַ֔יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַ֔יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּיהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהוָ֧האֱלֹהָ֛יועִמּ֖וֹוְיָ֥עַלּםפִּסּוה֒לוֹ",
-"םשּה",
+"נוּּוּתוּםּסּוּםהְמִשֵּ֣",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רלֹ֥אהָלַךְ֘בַּעֲצַ֖תרְשָׁעִ֥ים",
 "וּבְדֶ֣רֶךְחַטָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵצִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהוָ֗החֶפְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -6005,12 +6933,12 @@
 "עַליְהוָ֗הוְעַלמְשִׁיח֥וֹנְ֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַ֣יִםיִשְׂחָ֑ק",
 "אְ֠לָרֶיִלְעַגלָ֥מוֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"וּפְּדִּיּושׁוּשׁהּּוּיוּשּׁ֖ריעשׂשׁש",
-"מִשֵּׂיִּשׂרִכּוּיוִּיּות",
-"",
-"שּכּוּהִנֶּהּ֣שִׁ֣שׁישׁת֖הִּסנִּרִּ֧םוּשׁרדַבוּאּׁרֵשֵּּׁל֨וּכבחָּ֑הבֵ֛ישָׁ",
-"רֶּ֥יעַרֵ֖ירָלךְ֥ישָ֨לָלַ֣יֶּינָ֨עָשָׂביָ֖֖לדָ֤לרֶשְבלְרָמ",
-"רֹ֨יע֨תר֨",
+"רָ֣ךָָךָ֖יֶאֵֶאֵֵ֖יוּשְּךבִתּסַּבבאָּרֵירסַּווּ",
+"הָבָרָרָוָרֶרָָ֣דדֶ֣זֶדָ֣בֹ֣וֹדָאֶ֤רָ֖י֨",
+"רָכרֵֶדֵֶ֣ךָאֹ֣רֶרֶָרֶרַ֨",
+"רָיֶךָ֨בֵלהֶרֶךֶ֣דֱדֵךֵ֣לךָךָללָ",
+"וָ֣צֶלָ֥זרֵ֣לעַ֣תדֶדַלדֶ֣רֶרֻזֵ֤ירֶ֛ליָדָכֳדָד֣ויָדדדָ֣עֵלֵ֣אלָתָ֣דוָךָ֥",
+"בָּ֥יֲיֹרֵ֑ירָזֶךֶ֨שָ֨ךָ֨רָ֣ילָהָלָךָךָרֶ֣ךָלֶ",
 "וּ֥בַחֲרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַאֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצֹ֜יּוֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הוָ֗ה",
 "אָמַ֞ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲנִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -6037,93 +6965,93 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְהוָ֔החָסִ֣ידל֑וֹ",
 "יְהוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יורִגְז֗וּוְ֥אַלתֶּחֱטָ֥או",
 "אִמְר֣וּבִלְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסְ֥לָה",
-"דִּשּׂעַתאִשׁרעֶּשׂתִדשׂעצּהיֹּבֵי֨יּשּׁוּביםיּםיירּע",
-"ּּ",
-"ּ֨סִזֹּ֖לפִּדֹדֹשׁםשׁׂם",
-"בֵּ֨דְרֵּער֣כִותהההּ",
-"ּר",
+"יָגּ֤וּשּרשְּׁ֡ךיִּשַּתּרתֵּרֵיךֵשֵּבֵיםיֵּ֣םאָָסַּנֶר",
+"בָ֥רָָשֹ֣יאדָ֣דֶרָדַ֣הרֵּרכֵלָּ֨",
+"רָדָ֨דֶךגָדֵרָר",
+"נְיּ֖וּבֵּ֣בתֵּךָרָ֣ךָאָ",
+"דֶדֶלַןְלֶךָלֶ֧רָזֳלָ֣דָרעָלבֶ֤ווָ֥ק",
 "יִבְח֥וּזִבְחֵ֨יצֶ֑דֶק",
 "וּבִטְח֗וּאֶליְהוָ֥ה",
 "רַבִּ֥יםאֹמְרִים֘מִ֥ייַרְאֵ֛נוּט֥וֹב",
 "נְ֥סָהעָלֵ֑ינוּ",
-"ָ",
+"",
 "א֡וֹרפָּנֶ֑יךָיְהוָ֥ה",
 "נָתַ֣תָּהשִׂמְחָ֣הבְלִבִּ֑י",
-"פָּ֤י",
+"פָּ֣ימִֵ",
 "דְּנָנָ֖םוְתִירוֹשָׁ֣סרָ֥בּוּ",
 "בְּשָׁל֣וֹהיַחְדָּר֘",
 "אֶשְׁבְּכָ֛הוְאִישָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהוָ֣הלְבָדָ֑דלָ֨בֶ֗טַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַיְּחִילוֹ֗ת",
-"יְלְרָיִ֥ד",
+"נִזְמ֥וֹךלְדָוִ֥",
 "",
-"לְכָוהָאְזיְאָ֖ה",
-"",
+"אֲמָרַ֖יהַאֲזִ֥ינָהיְהוָ֥ה",
+"כִּ֣נָההֲגִיגִ֥י",
 "אֲמָרַ֖יהַאֲזִ֥ינָהָיְדוָ֥ה",
-"נָרלִהֶּ֨",
+"כִּ֣נָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְקוֹל֨",
 "שַׁוְעֵ֗ימַלְכִּ֥יוֵאלֹהָ֑יכִּ֥יאֵלֶ֖ךָאֶתְוַּלָּ֥ל",
 "יֶ֥הוֹהַכֹּ֖קֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶעֱרָךְלְךָ֗רַאֲצַפֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפֶ֜ץרֶ֥עַעבָ֑תָּה",
-"הְַלֵתְּהָ֨",
+"לֹ֖איְנֻרְךָ֣רָ֥ע",
 "לֹ֥איִתְיַצְּכ֣וּה֤וֹלֲלִחְ",
-"תֶּ֨יאֶוֹרָוּקָיֶ֨",
+"לֶ֣נֶדיֵמֶ֑יךָָצֵ֔ותָמַּכּ֥וֹעֲיֵאָ֛וֶן",
 "",
 "תְּאַבֵּד֘רֹבְרֵ֖יכָזָ֥ב",
-"ֹכָּק֥ו֨םמִ֨דְעָ֨אךְמָעֵ֥ךְדָ֥",
+"ִשׁדָּרִ֥יםוּמִרְמָ֗חיְתָעֵ֥ביְהָ֥",
 "תּ֗",
 "וַאֲבִ֗בְּרֹ֣כֶטַ֣סְדְּךָ",
 "אָב֣וֹאבֵחֶ֑ךָאֶשְׁרַּחֲוֶ֥ה",
 "אֶלהֵ֥יכַליָּרְשְׁךָ֗בְּיִרְאָ֥תֶ֥ךָ",
 "יְהוָ֤הוְחֵנְיבְצִדְקָתֶ֗ךָ",
-"",
+"בֹפָּ֜",
 "לְמַ֥עַןשׁׂוֹרְרָ֑והַוְ",
 "יֹשַׁ֖ריְפָנַ֣ידַּרְכְּ֥ךָכִּ֤יאֵ֤יןבְּפִ֨יהוּ",
 "נְרוֹנָה֘קִרְכָּ֛םהַיּ֥וֹת",
-"ּלָךְאָאָ֤עַיֲלֵ֨ה",
+"קֶ֥בֶרפָּת֥וּוַגְּרֹנָ֑הלְשׁנָ֗רַַחֲלִיְ֥תּ",
 "הַ֥אֲשִימֵ֨םאֱלֹ֗וֹם",
-"ְֹ֨יֵאֶ֥ן",
-"ֵֶאֵל",
+"יִפְּלוּמִ֥מֹּעֲצ֛וֹכֵיהֶ֥ה",
+"בְּלֹ֣ושֹֻּ֥שְׁעֵיהֶםהַדִּחֵ֑כוֹ",
 "כִּימָ֥רוּבָ֥ךְ",
-"ְְלעָלַל֩לֵאָן",
-"לְעוֹדָ֣ריֲַנֵּנוּוְתָרֵ֣דיָדֵ֑כוֹ",
-"הדְמוֹכֵָ֨",
+"וְיִשְׂיְח֔וּכָלר֣וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣היהֲוֵּוּותֳרֶךְצָרֵ֨בוֹ",
+"ַוְְב֥וֲָּכֵ֥שְׁכֶ֥הָ",
 "כִּ֥ידַתָּה֘",
 "",
-"וְרָאֵךְתַבִּ֥י",
+"דְּרָרֵ֖ךְצַדִּ֥יק",
 "יְהוָ֑הכַּזִּנָּ֗הרָצ֥וֹןתַּעְטְרֶ֥נּוּ",
+"וְּרָלֵ֑ךְצַדִּ֥י",
+"יְהָ֑דְבַּאְגָּ֗תרָצ֥וֹןתַּעְשְרֶ֥נּוֹ",
+"מוֹהעַ֥יהַבְּמִינִ֗ים",
+"מִזְמ֥וֹרלְרָזִ֥ד",
+"",
+"לְַבַיֵּ֣לַ֖תֶּהְכוֹהעַל֥הְַּמִי",
+"מִזְמ֥וֹרלְדָזִ֥ד",
+"יֶ֛הוָ֗האַלבְּאַפְּדָ֥דכִיהֵ֑",
+"וְ֥אַלוַּהֲדָתְךָ֥תְיַלַּהֵ֥יִיִ",
+"רָנֵּ֥ייִיְהוָהּ֤֨אֻרְלָ",
+"ִָ֥וְכָיֵ֥אִיְהָ֑ןגִּ֖נִבְדֲר֣וּלֲבָּ֥",
+"וְנַפְשִיִוְהֲלָ֣דרְאֹ֑ד",
+"וְתַתָּ֥יְייָ֗עַדמָתָ֥י",
+"שׁוּכָ֣הרְהָ",
+"וָ֣דיַמְֹאִ֑י",
+"הוֹשִׁישֵּׁיֵלְמַ֣צַיַסְיֶּ֥ךָ",
+"",
+"וָלָ֣",
+"שּוּשּכִּוּבחְורָ֡זנּטפּוּבָ֤ראשֵ֣ךָםָ",
+"אֶררֶ",
+"ָתָדָ֣וֵ֣ד",
 "",
 "",
-"מְפֹּלמִ",
-"",
-"",
-"יִיֵ֣עָוּ֒וְ",
-"",
-"ֶהוֵ",
-"יְ֥יַליֲבָגֶ֩ךָתְשְַׁקֵ֥יִ",
-"לָבֵןלֶךְ",
-"השָיֵךְְאִּוֹ",
-"ךְָ",
-"֥",
-"",
-"לְָ֨",
-"לְעֲַ֣רְֶ֥ך",
-"",
-"שָוּ֣בבֶילָ֨",
-"שֵּ֑ביְלֵּ֛ירִצ֨בִּלִּהׂשֵּׂ֨",
-"וּששׁ",
 "",
 "",
 "",
-"",
-"",
-"",
-"ובְוֵּ֨בֵַּשׂשֶׁייַ֣ייָ֣יֶ֨וְאֵיְיָ֨",
-"יֵּעַ֨צְרֶילָ֨֨",
-"בבִוּת",
-"יי",
+"יָ֨צֶרָרָ֗יֵ֣לֵַלֶלֶ֨לֶ֣ללךָ֥לַ֣",
+"תֶּשוּּ",
+"יֵ֨דָךָיֵ֣ללַרֶקֶ֨אֶ֣אל",
+"רֵיֲרָ֨רָל֨בָ֨תֶלָ֣לָ֣",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתיִכְרֶ֑ךָ",
 "בִּשְׁא֗וֹלמִ֣יי֥וֹדֶהלְָ֥",
 "יָגַ֤נְתִּיכְּ֥אַנְחָתִ֗י",
@@ -6170,26 +7098,26 @@
 "אֱלֹהִ֗יםשׁוֹפֵ֣קצַבֶּ֑ק",
 "וְבֵקֵ֥םבְּכָלי֥וֹם",
 "",
-"",
-"םרָכַ֤ןַקֶךָ֡",
-"שֻׁ֣֖י",
+"אִםלֹ֣איָשׁ֗וּלחַרְמּ֣וִֹמֹ֑",
+"קַשְׁתּ֥וֹרָדַךְוַ֥יְכֹנְנֶ֥הָ",
+"עֵ֣ל",
 "אְלוֹיֵכִ֣יןכְּלֵרָ֑וֶת",
 "בָּ֗ולְ֥דֹלְלִ֥יםיִפְעָ֥ל",
 "יֵ֥חיְיֲעֶיָ֑ה",
-"יְקָקָָ֥יְיָבַקָ֠ח",
+"וְהָרָ֥האָ֠מָ֗לוְיָ֣לַדשָׁ֥קֶ",
 "בּ֣וֹרכָּרָהוַ֥יְַּבְּרֵ֑הוּ",
 "וַיֹּצֹׁלבְּשַׁ֣חַתיִפְעָ֥ל",
 "יָשׁׂ֣וּבעֲמָלֹ֣וֹבְרֹאשׁ֑וֹ",
 "וְעַ֥לקָדְסָד֗חֲמָכ֥וֹיֵרֵ֣ד",
-"שתֶ֣יְְאָ֣דכְּנִדְקֹ֑ד",
-"ַפֲ֨ךְבָ֡הֵךְ֒הָ֥",
-"לֵָבֵּיוּחֵבִֵּּשּ",
-"ושׁתֵכְכֶּבֶּיכַרֵּעֻּלָשׂיֵּדֲבֵּב",
-"יִבּוּתשּוּוּּ",
-"ּ",
-"הֶּ֑תאַ֛דשִיאילֶּ֖ידֶדצָ֑ידֶ֑י",
-"וּהִבּוּר֡ושׁוּהעְשוּתאתכ֨",
-"ּיּּבִּדווּ",
+"אוֹדֶ֣היְהְוָ֣הכְּצִדְק֑וֹ",
+"וַאֲזַמְּרָ֗דשֵׁ֥יְהָ֥יה",
+"בֶֶֶלךָָבֵ",
+"ֵ֣גבֵּ֤בֵּ֤יֵָ֣שּה",
+"ָדֶ֣וַ֤ורֶרקָ֨דָרָ֣לְ֨וְיֹ֤יְצאֵבָבוֹיֵ֨",
+"",
+"ראֲוָדיַזֹדֶ֥יבֶדדָ֥דָן",
+"הִכּרעשוּתאתם֨תּּ",
+"רֶ֛ךיָ֥דשָשאֶׂ֖לַהֶיֶדֶלצָ֖֑דיִ֣תִרָלֶ֑ילֵ֨שׂמָדָו",
 "לַמְבַנֵּ֥הַאַלהַגִּתִּ֔ית",
 "מִזְמ֥וֹרלְדָוִ֥ד",
 "יְהוָ֤האֲדֹנֵ֔ינוּ",
@@ -6243,23 +7171,23 @@
 "",
 "אוֹתָ֣םיָכָ֑רלֹ֥אשָׁכַ֗ה",
 "כַעֲסֶ֥תאֲנָיִ֥ים",
-"יֶ֛יחָ֥זֲנֵנִייְהוָ֗הרְאֵ֣העָנְ֥וִיִ",
+"ֵחָ֥נֲנַנְיִיְהוָ֗הרְאֵ֣העָנְוִיִ",
 "שֹׂנְאָ֑ומְרוֹמֲמִ֗ימִשַּ֥עֲרֵימָ֥יֶת",
-"דֹשלֵ֣֤יעָשֶׁ֨זקָּרֳלָוֶ֨יֶקדֳדָ֣יזֵ֤בֶּדלֶ֑עַ",
-"שָ֖֣שׂו֣קַּ֣ם֨",
-"שׂתיּּום",
-"ּ",
+"בֵךָהֶָ֥דֵרֵרֵלֶא",
+"רושׁוהֵ֤םּטּוּ֨וּעְּרִייֵּם",
+"דֹ֣דֵ֣רָ֤אֶ֨ךָרֶ֥ידָאֶָ֨יֶקֶ",
+"",
 "שָׁיכֶּׁוֵלֵל֨וְבֶ֤רוּ֣יֶשׁלֹלֹ֛ייֵהיֵּפתּ֖ם",
-"שֹׁפֶשעשׂפִּ",
-"ה",
-"ֹ",
+"טּפַשּׁנִּוועוּרֵרָ",
+"ךָכָלֵרֵָ֣דֶ֤רֶרָרָ֤לֶ֤אַ֣רֵלַ",
+"לֶ֣לֵר֣י",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּתֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יבַתנִיּ֑וֹן",
 "אָ֠גִילָהבִּישׁוּעָוֶ֥ךָ",
 "טָבְע֣וּג֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָמָ֗נוּנִלְכְּדָ֥הרַגְלָ֥ם",
 "נ֤וֹדַעיְהוָה֘",
-"מִשְׁפָּ֛טעָשָׂ֥הכְּאֹ֣עַלֻכַּפָּ֗יו",
+"מִשְׁפָּטעָשָׂ֥הכְּוֹ֣עַלֻרַּפָּיו",
 "קֵ֥שׁרָשָׁ֑עהִגָּוֹ֥ןסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁעִ֣יםלִשְׁא֑וֹלָה",
 "כָּלגּוֹיִ֔ם",
@@ -6270,7 +7198,7 @@
 "אַליָעֹ֣זאֱנ֑וֹשׁ",
 "יִשָּׁפְט֥וּגוֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁיתָ֤היְהוָ֜המוֹרָ֗הלָהֶ֥םיֵרְצ֥וּגוֹ",
-"יִ֑םאֶנוֹשׁהֵ֣מָּהיֵּ֥לָדְ",
+"וֹיִ֑םאֱנ֖וֹשׁהֵ֣מָּהיֵ֥לָה",
 "לָמָ֣היְהוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתּ֥וֹדבַּנָּרָ֥ד",
 "בְּגַאֲוַ֣תרָשָׁעיִדְלַ֣קעָגִ֑י",
@@ -6305,24 +7233,24 @@
 "וְנָפַ֥לבַּעֲנוּמָ֗יודֵ֣יכָּאִ֥ים",
 "אָמַ֣רבֻּלִבּוֹ",
 "שָׁ֣כַ֖חאֵ֑להִסְתִ֥רבָּדָ֗ין",
-"ָאָ֥חלָיֶ֥נַח",
+"כַּלרָאָ֥הלָשֶׁ֥נַח",
 "וּמָ֤היְהיָ֗האֵלנְשָׂ֣איָדֶ֑ךָ",
 "אַלדִּשְׁדַּ֥רעֲנָיִ֥ם",
 "עַלמֶ֤הנִאֵ֖ץרָשָׁ֥עַאֱלִֹ֑ים",
 "אָלַ֥דְּלִבּ֗וֹ",
 "לֹ֣אתִרְרֹ֥שׁ",
 "רָאִתָהכִּיאַתָּ֤העָדָ֤לוָ֔",
-"עּׁ֒פֵּרֵללֵּיתֵכֵּ֑ם",
-"שׁבּרויהנּ֨רוּ֨םּו",
+"רְרֶלָּבָ",
+"יֶ֣רֶֶלֶ֣הֶֶ֣לֶ֣תֶ֛",
+"וְאֶ֣אֶלָבֶ֤זבֶֶ֤֣דַ֨בֶ",
+"וֹאֶ֛תֵ֣דאֶדדֶתֶ֣דֶ",
 "",
 "",
 "",
 "",
-"",
-"",
-"ּוּשּׁעשׁת",
-"וּנֵלעּּתּּ",
-"",
+"אָילרָ֗ל֨כָשָלֵ֨שׂשֵּ֖רֵ",
+"ְכֵּנֵרָכֵתֵתֵוְרֵּהימִוכְּוּךֵ",
+"צָלרַ֗וַלַ֨ועָצָב֨עֵֶ֑דֶיעֶ֣לֶ֨שַל",
 "תַּבִּיטלָתֵ֧תבְּיָדֶ֥ךָ",
 "עָלֶ֡יךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָת֗וֹםאַתָּ֤ההָיִיתָעוֹזֵ֥ר",
@@ -6332,7 +7260,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהוָ֑ה",
-"תָּכִ֥יןלִבָּ֗םתַּקְשִׁ֥יבאָזְנֶ֑ךָ",
+"וְכָהּ֩ילְאַסתַּקְ֩ק֥֠יאיָאיְ֥יֶך",
 "לִשְׁפֹּ֥טיָת֗וֹםוָדָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱנ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -6377,16 +7305,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֤ת",
 "אֶבְיוֹנִ֥יםעַתָּ֣האָקוּם",
-"ּוִּּיּתתּיוּ֣וֵּּה",
-"אָיֵ֖ליֵרֵדהָ֑דּ",
-"",
-"ּּשּּווּ",
-"",
-"",
-"בבֹבגֵלשִֹּּׁ֖",
-"כִּוּּוּעשתםבִ֨",
+"כֹכלָ֤לדךָאדאֵ֣לֶ֣",
+"ויָ֣עָשֶׁ֣דדָד֨",
+"לֶלכָ֣ךָלָל֨",
+"לֵ֣רֶרֶ֥ךֲרֹ֖ודָ֤דֵ֣לנֵ֕יָֹ֣רֵ֖א֣דָךָ",
 "",
 "",
+"בֹּצטפּובַּ֥חכַּנֶּשּ",
+"טּפַּראפָּ֣רָוּוכֵנֵבֵּיְת",
+"בָּ",
+"ךָ֣רֵליֶ֣דֶָ֣",
 "יֹאמַ֣ריְהוָ֑האָשִׁ֥יתבְּיֵ֔שַׁע",
 "יָפִ֥יחַל֥וֹ",
 "אִ֥מֲר֣וֹתְ",
@@ -6437,14 +7365,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹןיְשׁוּעַ֛תיִשְׂרָאֵ֥ל",
 "בְּשׁ֣וּביְהוָהשְׁב֣וּתעַמּ֑וָֹ",
 "יָגֵ֥ליַעֲחֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"יְ֥יְמָָ֣דֶ֥לוֶ֤רֵ",
-"אגּתִּההּהּסּשּיּוֹםיֵֵּרִּשּׁ",
-"וּשׁבבּיּידו",
-"ּּ"
+"יֶריֵּ֣הֵנֵַּ֣הּ",
+"אָ֑ךָךָ֑ךָשַּוֵםשֵ֤יוּיּוויּם",
+"יְ֥ידקָלֶ֣ךְאֹיָוָ",
+"הָ֣דֹדֶרָלַ֣יֹלָ֣ירֶ֣ררֶ֣רֶרֶ"
 ],
 "ps-a": [
-"תחתרהֶ֑רְָּפילָּ֥לאבעָ֥",
-"אִֵּיפּיפְֵ֥י֣יפי֥ע",
+"שֵֵ",
+"ֵָ֥",
 "לְהַשְׁחִ֥יתוַיֶּ֪גֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַעֲבָדִ֗יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות",
 "דְּבַריְהֹוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -6457,7 +7385,7 @@
 "יְהֹוָה֨אֱלֹהֵ֣יהַשָּׁמַ֗יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַ֗יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּיהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהֹוָ֪האֱלֹהָ֪יועִמּ֖וֹוְיָ֥עַלכוםהֹפְּסוֹה֗אלוֹ",
-"ה",
+"נַּגּוּתתּתּוּםהָ֖נַלְָּ",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רלֹ֥אהָלַךְ֘בַּעֲצָ֣תרְשָׁ֫עִ֥ים",
 "וּבְדֶ֣רֶךְחַ֖טָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵ֜צִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהֹוָ֗החֶ֫פְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -6471,12 +7399,12 @@
 "עַליְ֜הֹוָ֗הוְעַלמְשִׁיח֥וֹנְ֖֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַ֣יִםיִשְׂחָ֑ק",
 "פִּ֜בְיִלְעַגלָ֥מוֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"",
-"ְרפִיר",
-"",
-"שִ֣ישהַ֖לרםאּעַריכֶאּשׁל֥פפפֵּאֶּ֥בׁ֑",
-"יַּ֥עלבָהֶעָ֥֥",
-"יָ",
+"יְַָּּ֥֖֖֖יַ֖יִּשִּוַָתִּעְָּםנְ֑בֵּרּהַיִּתִּתְתּיָ",
+"לָ֫בוֲָֹוָָהָָָָָוֵהָֹֹ",
+"לָ֑בֵָָָֹ",
+"בָָָָרְצָלָׂיָךָ֥שָֹׁ",
+"מָָ֣֣יבָ֣משֵַרָבָעָיְֵָָ",
+"קָּ֥שֵׂלרָ֥אָעָרֵ֣יְָָָָָָָָ",
 "וּ֥בַחַרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַ֖אֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצִ֜יּ֗וֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הֹוָ֗ה",
 "אָמַ֘ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲ֜נִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -6503,11 +7431,11 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְ֖הֹוָהחָסִ֣ידל֑וֹ",
 "יְהֹוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יורִגְז֗וּוְ֥אַלתֶּ֫חֱטָ֥או",
 "אִמְר֣וּבִ֖לְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסֶ֥לָה",
-"ּסּבּתם",
-"",
-"֑הִעַּ֖בְ",
-"ֵ֥כְּּתּסּ",
-"",
+"ִּ֥וּםעְּ֖רִטָּםָשָּוָָםדָּבְ֖יִֵאְְבְתְָבְָעְְִּ֑",
+"בֵַ֣י",
+"ַָ֖",
+"נג֥נִתַ֖ךָךָָ֖נַ",
+"דלֶלָ",
 "יִבְח֥וּזִבְחֵיצֶ֑דֶק",
 "וּ֜בִטְח֗וּאֶליְהֹוָ֥ה",
 "רַבִּ֥יםאֹמְרִים֘מִ֥ייַרְאֵ֪נוּט֥וֹב",
@@ -6515,30 +7443,30 @@
 "",
 "א֨וֹרפָּנֶ֬יךָיְהֹוָ֥ה",
 "נָתַ֣תָּהשִׂמְרָ֣הבְלִבִּ֑י",
-"֤פַ֥תשֶּ",
+"ַּ֤פַשֵּת",
 "דְּגָנָ֖םוְתִירוֹשָׁ֣םרָ֥כּוּ",
 "בְּשָׁל֣וֹםיַחְדָּו֘",
 "אֶשְׁבְּבָ֪םוְאִ֫ישָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהֹוָ֣הלְבָדָ֑דלָ֜בֶ֗טַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַנְּחִיל֗וֹת",
-"שִׁלְרָיִ֥ד",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "",
-"נהַ֥נָוָ֥היא",
-"",
+"אֲמָרַ֖יהַאֲזִ֥ינָ֥היְהֹוָ֗ה",
+"כִּ֣ינָההֲגִיגִ֥י",
 "אֲמָרַ֖יהַאֲזִ֥ינָהיְהֹוָ֗ה",
-"תּעַרִיּ",
+"כִּ֣ינָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְק֬וֹל",
 "שַׁוְעֵ֗ימַלְכִּ֥יוֵאלֹהָ֑יכִּ֥יאֵ֜לֶ֗ךָאֶתְפַּלָּ֥ל",
 "יְ֥הֹוָהבֹּ֖קֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶעֱרָךְלְ֜ךָ֗וַאֲצַפֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפֶ֘ץרֶ֥שַׁעאָ֑תָּה",
-"ַיִּ֨וְתֵָ",
+"לֹ֖איְגֻרְךָ֣רָ֥ע",
 "לֹ֥איִתְיַצְּב֣וּה֣וֹלְלִת",
-"גּוֵּ֘נֵייֶָ",
+"נֶ֣גֶדעֵנֶ֑יךָשָׁ֜נֵ֗אתָכַּלנּ֥וֹמְיֵאָ֥וֶן",
 "",
 "תְּאַבֵּדּ֘דֹבְרֵ֪יפָ֫זָ֥ב",
-"שֹׁרָּק֥וֹםומִלְשמָתיְיָ֘עֵ֥םיְהָֹּ֥ם",
+"אִישׁדָּרִ֥יםוּמִרְמָ֗היְתָ֫עֵ֥םיְהָ֥ה",
 "",
 "וַאֲנִ֗יבְּרֹ֣בחַ֖סְדְּךָ",
 "אָב֣וֹאבֵיתֶ֑ךָאֶשְׁבַּחֲוֶ֥ה",
@@ -6548,48 +7476,48 @@
 "לְמַ֥עַןשׁוֹכְרָ֑י",
 "ְשַׁ֖רלְפָנַ֣ידַּרְכֶּ֥ךָכִּ֤יאֵ֣יןבְּפִ֡יהוּ",
 "נְכוֹנָה֘קִרְבָּ֪םהַ֫יּ֥וֹת",
-"ַביְ",
+"קֶ֥בֶרפָּת֥וַּחַגְּרֹנָ֑םלְ֜שֹׁונָ֗היַחֲלִיק֥וּ",
 "הַ֥אֲשִׁימֵ֨םאֱ֥לֹהִ֗ים",
-"עַםלֵזָ֥ם",
-"ַ",
+"יִפְּלוּ֘מִ֥מֹּעֲצ֪וֹתֵ֫יהֶ֥ם",
+"בְּרֹ֣נבִּ֖שְׁעֵיהֶםהַדִּיחֵ֑מוֹ",
 "כִּימָ֥רוּבָ֥ךְ",
-"ְלִלְעוּשָעֵאָ֗ךּ",
-"לְעוֹלָ֣םזְ֖רַבֵּנוּזְתָמֵ֣ךְעָדֵ֑ימוֹ",
-"ּ֤",
+"וְיִשְׂמְח֨וּכָלד֣וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣םוְוַ֖נֵּנוּותֳמֶךְעָ֑זֵימוֹ",
+"וְ֥יַעְלְצ֥וּבְנָ֗חֲמֵ֥ישְׁמֶ֥יךָ",
 "כִּ֥יאַתָּה֘",
 "",
-"פְּפָרֵ֥רְצַדִּ֥י",
+"תְּבָרֵ֑ךְצַ֫דִּ֥יק",
 "יְהֹוָ֑הכַּ֜פִּבָּ֗הרָצ֥וֹןתַּעְטְרֶ֥נּוּ",
+"תְּבָרֵ֪ךְצַ֫דִּ֥י",
+"יְהֹוָ֑רבַּ֜פִבָּ֗הרָע֥וֹןתַּעְשְרֶ֥כּוֹ",
+"נִיוֹתעַ֥להַשְּׁמִיפִ֗ית",
+"מִזְמ֥וֹרלְדָוִ֥ד",
+"",
+"לַבְנַמֵּ֣מבֵּ֑בְנִרוֹתעַ֥להְַּמִינִ֗ים",
+"מִזְמ֥וֹרלְדָוִ֥ד",
+"יְ֥הֹוָ֗האַלבְּאַפְּדָ֥תוכִיחֵ֑יִי",
+"וְ֥אַלבַּ֜חֲמָתְךָ֥תְיַכְּרֵ֥נִי",
+"אָנֵּ֥נִייְהֹוָה֘כִּ֤יאֻמְ֫֫",
+"אָ֥נִיוְפֵָ֥נִייְהֹוָ֑כִּ֖ינְכְהֲר֣ועֲמָ֥י",
+"וְ֖נַפְשִינִבְהֲלָ֣המְאֹ֑ד",
+"וְאַתָּ֥םיְ֜הֹוָ֗העַדמָתָ֥ם",
+"שׁוּבָ֣היְ֖וְאָ",
+"וַבְּצָ֣הנַפְשִׁ֑ה",
+"ה֜וֹשִׁישֵׁנִלְמַ֣עַחַסְדֶּ֥ךָ",
 "",
 "",
-"עמִינָ֔יה",
-"ַ",
-"",
-"",
-"",
-"",
-"יְ֥אַלַחֲוָתֶךָ֥תְיַקְרֵ֥",
-"",
-"שִע",
-"",
-"",
-"לֹ֜",
-"ַ֣",
-"עֵיְִעָ֣נאַלְיָ֥וּ",
-"",
-"",
-"",
-"",
-"",
-"",
-"",
-"",
+"פּרָ֣זוְנֵּ֖וגָּּּתִוּיְְָָָּ",
+"ְוְָָָָבָבתֹ",
+"ת֘בַ֘",
 "",
 "",
 "",
 "",
 "",
+"וָ֥לֵֵַּ֥",
 "",
+"וַלֵַ",
+"רֵֵַַ",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתזִכְרֶ֑ךָ",
 "בִּ֜שְׁא֗וֹלמִ֣יי֥וֹדֶהלָ֥ךְ",
 "יָגַ֤עְתִּיכְּ֥אַנְחָתִ֗י",
@@ -6636,26 +7564,26 @@
 "אֱ֖לֹהִיםשׁוֹפֵ֣טצַדִּ֑יק",
 "וְ֜אֵ֗שֵ֥םבְּכָלי֥וֹם",
 "",
-"",
-"שׁאְירָ֑כַלִַ֥",
-"",
+"אִםלֹ֣איָ֖שׂוּבחַרְבּ֣וֹרִלשְט֑וֹ",
+"ׁקַשְׁתּ֥וֹרָ֜רַ֗ךְוַ֥יְכֹנְנֶ֥הָ",
+"֪",
 "וְ֖לוֹהֵכִ֣יןכְּלֵימָ֑וֶת",
 "לִ֜נָּ֗יולְ֥דֹּלְקִ֥יםיִפְעָ֥ל",
 "ֵּ֥היְדַבֶּריֶָ֑י",
-"יְזָרָ֥השָ֜אָיְעֵ֣נַׂ",
+"וְהָרָ֥העָ֜מָ֗לוְיָ֣לַדשָׁ֥קֶר",
 "בּ֣וֹרכָּ֖רָהוַ֥יַּקְפְּרֵ֑הוּ",
 "וַ֜יִּפַּ֗לבְּשַׂ֣חַתיִפְעָ֥ל",
 "יָשַׁ֣ובעֲמָל֣וֹבְרֹאשׁ֑וֹ",
 "וְעַ֥לקָ֜דְקָר֗ןחֲמָס֥וֹיֵרֵ֣ד",
-"פוֹרֶ֣היָ֣בְּנִדְקֹד",
-"ַפֲנַסְרָבקֵם",
+"אוֹדֶ֣היְהֹוָ֣הכְּצִדְס֑וֹ",
+"וַ֜אֲזַמְּרָ֗השֵׁ֥םיְהֹוָ֥ה",
+"עַ֫בְךָךְָדְָ֥ךְָָ",
+"ִַַ֖בְבתִֵַּּּ֥֣א",
+"ָ",
+"ְ֫דְָבָ",
+"ׁשַּׁ֥",
 "",
-"ֵ֥ב",
-"",
-"",
-"הֶֶַלֶ֣א֑",
-"הַ֖נּ",
-"",
+"ֵ֪֣",
 "לַמְבַנֵּ֥הַעַ֥להַגִּתִּ֗ית",
 "מִזְמ֥וֹרלְדָוִ֥ד",
 "יְהֹוָ֤האֲדֹנֵ֗ינוּ",
@@ -6709,15 +7637,15 @@
 "",
 "אוֹתָ֣םזָכָ֑רלֹ֥אשָׁ֜כַ֗ח",
 "עַעֲקַ֥תעֲנָיִ֥ים",
-"חָ֥נֲנֵ֬נִייְהֹוָ֗הרְאֵ֣העָ֖נְיִי",
+"נֵ֣֥יחָ֥נְגֵ֬נִייְהֹוָ֗הרְאֵ֣העָ֖נְיִי",
 "שֹׂנְאָ֑ימְ֜רוֹמְמִ֗ימִשַּ֥עֲרֵימָ֥וֶת",
-"מָָ֥",
-"",
-"פוּ",
-"",
+"ָָָ",
+"ע",
+"ֵ֣רֹ",
+"בְבָ",
 "ש֪וֶפֶ֣",
-"",
-"",
+"ְִתַַּתּנַּּהעאּ֖ותְּוהָ",
+"ָוְדֶ֣ךָדדזֵר",
 "",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּ֫תֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יבַתנִיּ֑וֹן",
@@ -6725,7 +7653,7 @@
 "טָבְע֣וּג֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָ֜מָ֗נוּנִלְכְּדָ֥הרַגְלָ֥ם",
 "נ֤וֹדַ֨עיְהֹוָר֘",
-"מִשְׁפָּ֪טעָ֫שָׂ֥הבְּפֹ֣עַלכַּ֖פָּיונוֹ",
+"מִשְׁפָּ֪טעָ֫שָׂ֥הבְּפֹ֣עַלכַּ֖פָּיווֹ",
 "קֵ֣שׁרָשָׁ֑עהִגָּיֹ֥ןסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁעִ֣יםלִשְׁא֑וֹלָה",
 "כָּלגֹּ֜יִ֗ם",
@@ -6736,7 +7664,7 @@
 "אַליָעֹ֣זאֱנ֑וֹשׁ",
 "יִשָּׁפְט֥וּג֜וֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁ֘יתָ֤היְהֹוָ֨המוֹרָ֗הלָ֫הֶ֥םיֵרְע֥וּגוֹ",
-"יִ֑םעֱנ֣וֹשׁהֵ֥מָּהמֶּ֥לָה",
+"וִֹיִ֑םע֣וֹשׁהֵ֣מָּהכֶּ֥לָה",
 "לָמָ֣היְ֖הֹוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתּ֥וֹתבַּצָּרָ֥ה",
 "בְּגַאֲוַ֣תרָ֖שָׁעיִדְלַ֣קעָנִ֑י",
@@ -6771,24 +7699,24 @@
 "וְנָפַ֥לבַּ֜עֲצוּמָ֗יוהֵ֣ילכָּאִ֥ים",
 "אָמַ֣רבְּ֖לִבּוֹ",
 "שָׁ֣כַ֥חאֵ֑להִסְתִּ֥רפָּבָ֗יו",
-"רָאָ֥חלָמֶ֥נַח",
+"כַּלרָאָ֥הלָבֶ֥צַח",
 "קוּמָ֤היְהֹוָ֗האֵ֖לנְשָׂ֣איָדֶ֑ךָ",
 "אַלדִּשְׁדַּ֥דעֲנָיִ֥ים",
 "עַלמֶ֤הנִאֵ֖ץרָשָׁ֥עאֱלֹהִ֑ים",
 "אָמַ֥רנְ֜לִבּ֗וֹ",
 "לֹ֣אתִדְרֹ֥שׁ",
 "רָאִ֡ותָ֬הכִּיאַתָּ֤רעָ֘מָ֤ל",
+"ַָבְלֵֹ֥ב",
+"ָ֣",
+"",
+"ֹלֵֵהרו",
 "",
 "",
 "",
 "",
-"",
-"",
-"",
-"",
-"",
-"ְְְעֹ",
-"",
+"אֵַ֣אָָעע֪",
+"ְ֖נְֵֵ֖רְבָנִּויְְתְְָָ֑גָּיִָּּּיתִּוָּךָ",
+"ַָ֣",
 "תַּבִּיט֘לָתֵ֪תבְּיָ֫דֶ֥ךָ",
 "עָ֖לֶיךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָ֜ת֗וֹםאַתָּ֤ההָיִ֬יתָעוֹזֵ֥ר",
@@ -6798,7 +7726,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהֹוָ֑ה",
-"תָּכִ֥יןלִ֜בָּ֗םתַּקְשִׁ֥יבאָזְנֶ֥ךָ",
+"מִהּולֵבָ֬סיַּעַקמּ֥ויבאָיְ֥יֶ֥ךָ",
 "לִשְׁפֹּ֥טיָת֗וֹםוָ֫דָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱ֜נ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -6843,16 +7771,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֤ת",
 "אֶבְי֫וֹנִ֥יםעַתָּ֣האָ֖קוּם",
-"",
-"ָ",
-"",
-"ּ",
-"",
-"",
-"",
-"ע",
+"ָָָָָָדְֵָ",
+"הָ",
+"בבָָּ",
+"הֵֵָ",
 "",
 "",
+"נַַגצְעַּ֑ונעְַּבּיְתְּנּּ",
+"נְְֵַּבְרָלְנַַ֖בַלְתְּ",
+"",
+"֣",
 "יֹאמַ֣ריְהֹוָ֑האָשִׁ֥יתבְּ֜יֵ֗שַׁע",
 "יָפִ֥יַחַל֥וֹ",
 "אִ֥מְר֣וֹת",
@@ -6903,14 +7831,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹן֘יְשׁוּעַ֪תיִשְׂרָ֫אֵ֥ל",
 "בְּשׁ֣וּביְ֖הֹוָהשְׁב֣וּתעַמּ֑וֹ",
 "יָגֵ֥ליַ֜עֲקֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"ְעְ",
-"",
-"",
-""
+"ְ֖ךּ֖יְהָהָתּנַּיּ",
+"ָָ֖בָ֖֥הְָנָוְּתּתתִּתִּהְִּתּּ֑",
+"ָרֵךֵ",
+"רהָ"
 ],
 "jp-a": [
-"תע֑֑ריִבִכֵּ֑ירֵעֵּירֵשֵרֵעָ֖יָעעֵ֣י",
-"ֶּּבצִיּכְּיֵּריְכָ֣ייצרֵעבָ֖יָ֥",
+"עֶלאֵּ֣ישֶדָ֣קֶָךָָליעָרַָירֶ֣ץְרְלַ֣כָוָ֣רִ֣ידְרָרֶעָרָאָאֵלֵ֑ע",
+"עֶלֶאֵ֣ישֶקְ֣הֶ֑ךָליעָרַירֵ֣ץֳרְדַ֣כָוָוָ֣רִ֣ידְרָרֶ֣שאָאֵדֵ֣ל",
 "לְחַשְׁחִ֥יתוַיֶּגֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַעֲבָדִ֔יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֤אות",
 "דְּבַריְהֹוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -6923,7 +7851,7 @@
 "יְהֹוָה֨אֱלֹהֵ֣יהַשָּׁמַ֔יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַ֔יִתבִּירוּשָׁלַ֖םאֲשֶׁ֣רבִּיהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהֹוָ֧האֱלֹהָ֛יועִמּ֖וֹוְיָ֥עַלּ",
-"שּׁ",
+"ּ֤וּתוּסּסֶּם֨הֲשֵּ֣ך֥",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רלֹ֥אהָלַךְ֘בַּעֲצַ֣תרְשָׁ֫עִ֥ים",
 "וּבְדֶ֣רֶךְחַ֖טָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵ֜צִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהֹוָ֗החֶ֫פְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -6937,12 +7865,12 @@
 "עַליְ֜הֹוָ֗הוְעַלמְשִׁיח֥וֹנְ֥נַתְקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַ֣יִםיִשְׂחָ֑ק",
 "אִ֜לָךֶיִלְעַגלָ֥מוֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"מִּ֑יוּשׁגעוּּשווּשּׁ֖וּיעשׁ֗וּ",
-"ֵֵּׁיּשׁׂרכּ֑וּוּרבַחּוּתּ",
-"",
-"כ֗וּמִֵּ֖השַׁ֣שׁבֶ֑שעתדֵּםפְמֵּ֑םוּשׁלעכֵ֑וּשּׁרֵיּשּׁבָּלאכֵמֵ֑דבֵָָׁׂ",
-"רִּ֥יעָערֵירָ֖ילְְָעָיָשמֶיעָָבעְָלודָ֑לרָ֖צָבֶרְָא",
-"֨ת֨",
+"ֵֵָָ֣שֵּׁיוִַַּׁ֣֣עִּעּבּאֵּרירּשֵּתּ",
+"ָאָרָָָ",
+"צָליַל",
+"ֵָָָָ",
+"זָ֥אֱצָ֖וְרֵ֤יעַקללַלצָמִרֻזצִׁירֶעיָלָרָעָלויָדָראליְ֣קָ֣תָריְרָרָ֥",
+"רָּ֥שַׁ֣יֵ֑ירָללָיָעָךָרָ֣ייָ֣רָאוָגָ֣רַיךָלָ֘",
 "וּ֥בַחַרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַ֖אֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצְ֜יּ֗וֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הֹוָ֗ה",
 "אָמַ֗ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲ֜נִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -6969,11 +7897,11 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְ֖הֹוָהחָסִ֣ידל֑וֹ",
 "יְהֹוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יןרִגְז֗וּוְ֥אַלתֶּ֫חֱטָ֥או",
 "אִמְר֣וּבִ֖לְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסֶ֥לָה",
-"שּיִשׁרעַּשדִיישׁׂתֶ֑היֵּבֵֶם֨ישּבִים",
+"יגָּ֣צשֵּ֣עַּׁךיַּתַּתּךָתָּרֵיֵךֵּבְיִֵםאָבַּתךָ",
+"יֶ֣דרָ֥רְרְדֶֶ֣צרְֹּבֶל",
 "",
-"הִעַּ֣בפֵרִדשסשׁ",
-"ִ",
-"",
+"נָגּ֣וּעַּךבֵתָּךָיָ֣ךָצָ",
+"צָשָרָרלליָ",
 "יִבְח֥וּזִבְחֵיצֶ֑דֶק",
 "וּ֜בִטְח֗וּאֶליְהֹוָ֥ה",
 "רַבִּ֥יםאֹמְרִים֘מִ֥ייַרְאֵ֛נוּט֥וֹב",
@@ -6981,30 +7909,30 @@
 "",
 "א֨וֹרפָּנֶיךָיְהֹוָ֥ה",
 "נָתַ֣תָּהשִׂמְחָ֣הבְלִבִּ֑י",
-"פָּ֣ימָּ֥צֵד",
+"ָּ֣ימָעֵ֨ד",
 "דְּגָנָ֖םוְתִירוֹשָׁ֣םרָ֥בּוּ",
 "בְּשָׁל֣וֹםיַחְדָּ֘",
 "אֶשְׁכְּבָ֛הוְאִ֫ישָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהֹוָ֣הלְבָדָ֑דלָ֜בֶ֗טַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַגְּחִילוֹ֗ת",
-"לְרָיִ֥ד",
-"",
-"עְמָמקַ֥אזְהָיְּהָֹ֑הָ",
+"נִזְמ֥וֹרלְדָוִ֥ד",
 "",
 "אֲמָרַ֖יהַאֲזִ֥ינָהיְהֹוָ֥ה",
-"ּ",
+"כִּ֣ינָההֲגִיגִ֥י",
+"אֲמָרַ֖יהַאֲזִ֥ינָהיְהֹוָ֥ה",
+"כִּ֣ינָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְק֤וֹל",
 "שַׁוְעֵ֗ימַלְכִּ֥יוֵאלֹהָ֑יכִּ֥יאֵ֜לֶ֗יךָאֶתְפַּכָּ֥ל",
 "יֵ֛הֹוָהַבֹּ֖קֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶעֱרָךְלְ֜ךָ֗ואֲצַפֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפֶ֗ץרֶ֥זֹ֥עַעאָ֑תָּה",
-"ת",
+"לֹ֖איְגֻרְךָּ֣רָ֥ע",
 "לֹ֥איִתְיַצְּב֣וּה֣וֹלְלִת",
-"תִּאֶוקֶָן",
+"יֶ֣נֶדעֵנֶ֑יךָשָׁׂנֵ֗אתָמָּכּ֥וְמְיֵאָ֥וֶן",
 "",
 "תְּאַבֵּך֘רֹבְרֵ֪יכָזָ֥ב",
-"שֹ֘בָּב֥שומִרְשָ֑איְתָ֫עֵ֥ץיְדָ֥ו",
+"אִישׁדָּרִ֥יםוּמִרְנָ֗היְתָ֘עֵ֥ביְהֹוָ֥ו",
 "",
 "וַאֲנִ֗יבְּרֹ֣ביַ֖סְדְּךָ",
 "אָב֣וֹאבֵיתֶ֑ךָאֶשְׁרַּחֲוֶ֥ה",
@@ -7014,47 +7942,47 @@
 "לְמַ֥עַןשׁוֹרְרָ֑יהְַ",
 "יְשַׁ֖ריְפָנַ֣ידַּרְכְּ֥ךָכִּ֤יאֵ֤יןבְּפִ֨יהוּ",
 "נְכוֹנָה֘קִרְבָּ֛םחַ֫לּ֥וֹת",
-"֤עַאְֵ",
+"קֶ֣בֶרפָּת֥וּחַגְּרֹנָ֑םלְ֜שֹׁוֹנָ֗היַחֲלִיקְ֥וּ",
 "הַ֥אֲשִׁימֵ֨םאֱ֥לֹחִ֗ים",
-"עֵ֥",
-"",
+"יִפְּלוּ֘מָ֥מּעֲצ֥וֹתֵיהֶ֥ם",
+"בְּרֹ֣ךמֹּ֖שְׁעֵיהֶםהַדִּיחֵ֑כוֹ",
 "כִּימָ֥רוּבָךְ",
-"ְ֜כֵָיאָך",
-"לְעוֹלָ֣םרְ֖נֵּנוּוְתָרֵ֣ךְעָדֵ֑ימוֹ",
-"",
+"וְיִשְׂמְח֨וּכָלר֣וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣םיְרַ֖נֵּנוּוְתָרֶךְעָלֵיבוֹ",
+"וְ֥יַעְרְנ֥וּתְוָ֗ץהֲמֵ֥ישְׁכֶ֥ךָ",
 "כִּ֥יאַתָּה",
 "",
-"וְבָדֵדְתָ֫בִּ֥יי",
+"תְּדָרֵ֑ךְצַ֫דִּ֥יק",
 "יְהֹוָ֑הכַּ֜צִּנָּ֗הרָצ֥וֹןתַּעְטְרֶ֥נּוּ",
+"תְּבָרֵ֑ךְצַ֫דִּ֥יי",
+"יְהֹוָ֑דבַּ֗גְגָּ֗דרָצ֥וֹןתַּעְטְרֶ֥נּוֹ",
+"נִמּוֹתעַ֥להַשְּׁמִינִ֗ית",
+"מִזְמ֥וֹרלְוָוִ֥ד",
 "",
+"לַבְדַיֵּ֣ךַאִַּ֣יְגִרוֹהעַלַ֥הַּמִיימִ֔יו",
+"מִזְמ֥וֹרלְדָזִ֥ד",
+"יֹ֛הֹוָ֗האַלבְּאַפְּדָ֥תוכִיחִֵ֑",
+"וְ֥אַלוַּחֲמָתְךָ֥תְיַכְּדֵ֥נִי",
+"נֵּ֥גִייְהֹוָה֩כִ֤רֻמְלָ֞",
+"ָ֥כִיוְפָי֥אֵ֥ייְהֹהָכִּ֖ינִבְךְל֣וּאֲבָ֥ה",
+"וְ֖נַפְשִׁינִבְהֲלָ֣הבְאֹ֑ד",
+"וִאַתָּ֥ייְ֜הֹוָ֗העַדמָתָ֥ם",
+"וּבָ֣הרְָּ֖",
+"צָ֣הנַמְִ֑ל",
+"ה֜וֹשִׁישֵּׁ֗יִלְמַ֣עַהַסְגֶּ֥ךָ",
 "",
-"מ֜דסֹ֥למִימֹ֥י",
-"",
-"",
-"יִיֵּ֣מַוּ",
-"",
-"",
-"יְ֥יַּלעֲעָתֶךָוְעעְיֵ֥גִ",
-"",
-"",
-"",
-"",
-"",
-"ָ֣",
-"ֶָ֣֥",
-"",
-"בֶלָ",
-"ֵֵ֑יִלִִֹ",
-"ָגש",
-"",
-"",
+"ע",
+"ּבָשֵָׁ",
 "",
 "",
 "",
 "",
-"ֵֵשעָָלָעֵָעָיָאָרַ֥עָ",
-"יֶּעָשֵתעֶָ֨",
 "",
+"",
+"",
+"יֵללֵַךָ֣לַל",
+"",
+"יֵרָךָל",
 "",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתיִכְרֶ֑ךָ",
 "בִּ֜שְׁא֗וֹלמִ֣יי֥וֹדֶהלָ֥",
@@ -7102,26 +8030,26 @@
 "אֱ֖לֹהִ֗יםשׁוֹפֵ֣טצַדִּ֑יק",
 "וְ֜דֵ֗רעֵ֥םבְּכָלי֥וֹם",
 "",
-"",
-"ׁשכָרַ֤יַשָ",
+"אִםלֹ֣איָ֖שׁוּבחַרְבּ֣וֹיִשְפ֑וֹ",
+"קַשְׁתּ֥וֹרָ֜רַ֗ךְוַ֥יְכֹתְנֶ֥הָ",
 "",
 "וְ֖לוֹהֵכִ֣יןכְּלֵימָ֑וֶת",
 "לִ֜נָּ֗הלְ֥דֹלְלִ֥יםיִפְנָ֥ל",
 "יֵ֥היְיָעֶליָ֑יֶה",
-"יְאָלָ֥הָ֜מָןיְיָכַָ",
+"וְהָרָ֥העָ֜מָ֗לוְיָ֣לַדשָׁ֥קֶר",
 "כּ֣וֹרכָּ֖רָהוַ֥יַּקְבְּרֵ֑הוּ",
 "וַ֜יִּבֹ֗רבְּשַׁ֣חַתיִפְעָ֥ל",
 "יָשׁ֣וּבעֲמָל֣וֹבְרֹאשׁ֑וֹ",
 "וְעַ֥לקָ֜דְסָר֗וֹחֲמָכ֥וֹיֵרֵ֥ד",
-"מדֶ֣החְיָ֣דכְּנִדְקֹ֑ו",
-"פֲיַאְךָ֑יֵע",
+"אוֹדֶ֣היְהֹוָ֣הכְּצִדְק֑וֹ",
+"וַ֜אֲזַמְּרָ֗השֵׁ֥ביְהֹוָ֥יו",
 "",
-"ת",
-"וּמִּיּתשּוּו",
 "",
-"ֶדֵ֣דצָ֑יד",
-"חִפְּרֵאפשֹמפּ",
-"ּר֘שוּ",
+"ֵרֵמָ֤רָדָשְׂוְיֵצָ֥בָבוֹ֥֘ם",
+"",
+"אָ֣יָדֵילָ֑ראָ֖צד",
+"",
+"הָֹ֘יָעֵ֖דֶדצָ֑ידָיִחֻבָּירֶ֑יילֵצְלָרָ",
 "לַמְבַנֵּ֥חַעַ֥להַגִּתִּ֗ית",
 "מִיְמ֥וֹרלְדָוִ֥ד",
 "יְהֹוָ֤האֲדֹנֵ֗ינוּ",
@@ -7175,15 +8103,15 @@
 "",
 "אוֹתָ֣םיָכָ֑רלֹ֥אשָׁ֜כַ֗ח",
 "כַעֲקַ֥תאֲנָיִ֥ים",
-"ְ֣יחָ֥נְנִנִייְהֹוָ֗הרְאֵ֣העָ֖נְיִימִ",
+"חָ֥נֲנִנִייְהֹוָ֗הרְאֵ֣העָ֖נְיִי",
 "שֹׂנְאָ֑ומְ֜רוֹמְמִ֗ימִשַּ֥יעֲרֵימָ֥וֶת",
-"ָאִשששלֶדָמָ֥יָאוֶ֨יֶיןדצָיָ֣זֶרֵמע",
-"צֻ֣תַּ֣ם",
 "",
+"",
+"אֹלֶ֤עמְֶ֥צֳָאֶך֨יָךָ",
 "",
 "ָיֵוֵובֶּ֑רּיֶשׁשֹםמהש",
-"שֹפֶעשׁוֶ֑פֶּאיִ",
-"",
+"מַ֣טּנַּמּוּעאִּמִּ",
+"יָלָ֤לְיָדָ֣לָ֣עֵָ",
 "",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּתֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יבַתנִיּ֑וֹן",
@@ -7202,7 +8130,7 @@
 "אַליָעֹ֣זאֱנ֑וֹשׁ",
 "יִשָּׁפְט֥וּג֜וֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁ֘יתָ֤היְהֹוָ֜המוֹרָ֗הלָ֫הֶ֥םיֵרְע֥וּגוֹי",
-"יִ֑םאֱנ֑וֹשׁהֵ֣מָּהכֵּ֥לָד",
+"וְיִ֑םאֱנ֑וֹשׁזֵ֥מָּהרֵּ֥לָד",
 "לָמָ֣היְ֖הֹוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתּ֥וֹתבַּצָּרָ֥ה",
 "בְּגַאֲוַ֣תרָ֖שָׁעיִדְלַ֣קעָנִ֑י",
@@ -7237,24 +8165,24 @@
 "וְנָפַ֥לבַּ֜עֲצוּמָ֗יוחֵ֣ילכָּאִ֥ים",
 "אָמַ֣רבְּ֖לִבּוֹ",
 "שָׁ֣כַ֥חאֵ֑להִסְתִּ֥ירפָּדָ֗ין",
-"ךָאָ֥חלָוֶ֥נַח",
+"כַּלרָאָ֥הלָאֶ֥נַח",
 "וּמָ֤היְהֹוָ֗האֵ֖לנְשָׂ֣איָדֶ֑ךָ",
 "אַלתִּשְׁרַּ֥רעֲנָיִיִ֥ם",
 "עַלמֶ֤הנִאֵ֖ץרָשָׁ֥עַאֱלֹחִ֑ים",
 "אָרַ֥יוְּ֜לִבּ֗וֹ",
 "לֹ֣אתִדְרֹ֥שׁ",
 "רָאִ֡תָ֬הכִּיאַתָּ֤העָ֘מָ֤ל",
-"בִפֵּ",
+"",
+"לָלָ֣קֶ֣לֶלָתָלְּ",
+"וְשָ֣עֶ֤ז",
+"ֵרָמֹ֣ררֵָשָלָ",
 "",
 "",
 "",
 "",
-"",
-"",
-"",
-"",
-"",
-"",
+"ָָשָב֨עֵבֵ֑ר",
+"ֵֵּ֣רתךָמֵתֵתֵיּתּקתִּתּךָ",
+"ָמְָָצָי֨שֶ֑דֶיֶעֶל֨עָל",
 "תַּבִּיט֘לָתֵ֪תבְּיָדֶ֥ךָ",
 "עָ֖לֶיךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָ֜ת֗וֹםאַתָּ֤ההָיִ֬יתָעוֹזֵ֥ר",
@@ -7264,7 +8192,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהֹוָ֑ה",
-"תָּכִ֥יןלִ֜בָּ֗םתַּקְשִׁ֥יבאָזְנֶ֑ךָ",
+"ָ֩לְאַסתַּק֥יאוָףַיְיֶ֥ךְ",
 "לִשְׁפֹּ֥טיָת֗וֹםוָדָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱ֜נ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -7310,13 +8238,13 @@
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֤ת",
 "אֶבְי֫וֹנִ֥יםעַתָּ֣האָ֖קוּם",
 "",
-"בְרֵדָה",
+"מָ֥שְשָֻ֤דָהָד",
+"ָללָלָל",
+"ָררְלרָהֵוְרָ֣ןָָ",
 "",
-"ּ",
 "",
-"",
-"גִשׁ",
-"",
+"ַּּ",
+"ַּמּרֵֶבָָּכֵ֣צבּ",
 "",
 "",
 "יֹאמַ֣ריְהֹוָ֑האָשִׁ֥יתבְּ֜יֵ֗שַׁע",
@@ -7369,14 +8297,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹן֘יְשׁוּעַ֣תיִשְׂרָ֫אֵ֥ל",
 "בְּשׁ֣וּביְ֖הֹוָהשְׁב֣וּתעַמּ֑וֹ",
 "יָגֵ֥ליַ֜עֲרֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"מְהָָהֵָ",
-"ִּהשֵ",
-"",
-""
+"ךָ֣יְּ֣עּ֣ה",
+"עָּךָךָ֣וָאֵרֵֵּאֹמּרתּראוִּ",
+"יְ",
+"מָאָלָילָ֣"
 ],
 "ps-b": [
-"בטִּילַכִּיּ",
-"עּ֖בְוִעַּילִ֣יְפִּ֪יטאייַ",
+"֣לֶאֶ֖מהֻּיעָ֣רַיערֻתַ֣ר",
+"֣לֶאֶ֣הֻרָּלצָיערֻמַ֣רֶי֣",
 "לְהַשְׁחִ֥יתוַיֶּגֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיולַעֲבָדִ֗יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֥אות",
 "דְּבַריְהוָה֨בְּפִ֣ייִרְמְיָ֗הוּעַדרָצְתָ֥ההָאָ֥רֶץאֶת",
@@ -7389,7 +8317,7 @@
 "יְהוָה֨אֱלֹהֵ֣יהַשָּׁמַ֗יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַּ֗יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּ֥יהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהוָ֤האֱלֹהָ֪יועִמּ֖וֹוְיָ֥עַלסכסהַפְּעּוֹהאֹלוֹ",
-"",
+"ּּתוּםפּכנִ֣טּגֹ֖ת",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רלֹ֥אהָלַךְ֘בַּעֲצָ֪תרְשָׁ֫עִ֥ים",
 "וּבְדֶ֣רֶךְחַ֖טָּאִיםלֹאעָמָ֑דוּבְמוֹשַׁ֥בלֵ֜צִיםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהוָ֗החֶ֫פְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -7403,12 +8331,12 @@
 "עַליְ֜הוָ֗הוְעַלמְשִׁיח֥וֹנְ֖֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַיִ֣םיִשְׂחָ֑ק",
 "צְ֜כָ֥תיִלְעַגלָ֥מוֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"ּי",
-"פ֜ירהִּכּייוּ",
-"",
-"מוּטּּחעִּ֣שעתרָ֖זנַּרּםזּעַ֣רכַיםוּ֤ערזפֵּ֣יאִםמֶ֑רְבֶ֖י",
-"ְ֥עֵלֶּירָ֥ל֖יעָהָעָ֣ייָ֣נָיָ֑כ֥כֶאעָיָ֣ט",
-"",
+"נ֖גָּיּ֥פִּפּיַגְּ֣וּרָּתִנּוָּ",
+"ָֹֹֹבֹ֣בֶדטֶ֣אוֹ֣אֹד",
+"אֹ֣עֵ֣בבַל֣",
+"ָלֹצְעָ֣דרֵ֣יבָךָה֣י֣לרָבֹ֣יֹ",
+"דָ֣אדָ֖ירָ֣יעַעל֣יאֶ֣מרְ֖אֶ֣ירְדֶ֣יָבָבָנריַ֣אכֶבָ֣יִ֥דכַ֖הַעָ",
+"ְּ֥עֵ֤ר֣ורְדֶךָיְעָכָעַ֣יימָבְּעֹךָלֶ֣ברֶךָלבְכ",
 "וּ֥בַחֲרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַ֖אֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצִ֜יּ֗וֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הוָ֗ה",
 "אָמַ֗ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲ֜נִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -7435,11 +8363,11 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְ֖הוָהחָסִ֣ידל֑וֹ",
 "יְהוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יורִגְז֗וּוְ֥אַלתֶּחֱטָ֥אוּ",
 "אִמְר֣וּכִ֖לְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסְלָ֣ה",
-"בִר֬יטּּגבּ",
-"",
-"אֶנ֑וֶּםהִנַּ֖םפְ֖חוהִּםּ֖",
-"ערֶיע֖כִּּ",
-"",
+"יגּ֖וּוִּּ֖יעַּזּייַאּגּךָיָב֖ךָנ֑יע֖וִ",
+"ב",
+"ג",
+"כַּ֣נָּזְגָ֑ךָָ֖ךָג",
+"ָלרגָ֣דעָבְרֻ֣יַץ",
 "יִנְח֥וּזִבְחֵיצֶ֑דֶק",
 "וּ֜בִטְח֗וּאֶליְהוָ֥ה",
 "רַבִּ֥יםאֹמְרִים֘מִ֥ייַרְאֵ֪נוּט֥וֹב",
@@ -7447,81 +8375,81 @@
 "",
 "א֨וֹרפָּנֶ֬יךָיְהוָ֥ה",
 "נָתַ֣תָּהשִׂמְהָ֣הבְלִבִּ֑י",
-"עִּיפַ֖פֶר",
+"יַּיפָ֖פֵפת",
 "דְּנָנָ֖םוְתִירוֹשָׁ֣םרָ֥בּוּ",
 "בְּשָׁל֣וֹםיַחְדָּ֘",
 "אֶשְׁכְּבָ֪רוְאִ֫שָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהוָ֣הלְבָדָ֑דלָ֜בֶ֗טַחתּוֹשִׁינֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַנְּחִיל֗וֹת",
-"יִיִלְרָיֵ֥ד",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "",
-"הֹנַ֤תאְהָ֥טָטְ֥יהְהוָ֑ה",
-"",
+"אֲמָרַ֖יהַאֲזִ֥ינָהיְהוָ֗ה",
+"כִּ֣ינָההֲגִיגִ֥י",
 "אֲמָדַ֖יהַאֲזִ֥ינָהיְהוָ֗ה",
-"ת",
+"כִּ֣ינָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְק֬וֹל",
 "שַׁוְעֵ֗ימַלְכִּ֥יוֵ֥אלֹהָ֑יכִּ֥יאֵ֜לֶיךָאֶתְפַּלָּ֥ל",
 "יְ֥הוָ֗הבֹּ֖קֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶ֥עֶ֥רָךְ֜לְ֜ךָ֗וַאֲנַפֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפִ֘ץרֶֹ֥עַעאָ֑תָּה",
-"",
+"לֹ֖איְגֻדְךָ֣רָ֥ע",
 "לֹאיִתְיַצְּכ֣וּה֖וֹלְלִית",
-"",
+"עֶ֣דעֵינֶ֑יךָשָׁ֜נֵ֗יתָכַּפֹּ֥עַוָּאָ֥וֶן",
 "",
 "תְּאַבֵּדּ֘רֹבְרֵ֪יכָ֫זָ֥ב",
-"מָיאָ֫עֵ֥איחָ֥י",
+"אִשֹׁדָּרִ֥יםוּמִרְמָ֗היְתָ֫עֵ֥ברְהָ֥ה",
 "",
 "וַאֲנִ֖יבְּרֹ֣ביַ֖סְדְּךָ",
 "אָב֣וֹאכֵתֶ֑ךָאֶשְׁמַּחֲוֶ֥ת",
 "אֶלהֵ֥יכַלקָּ֜רְשְׁךָ֗בְּיִרְאָתֶ֥ךָ",
 "יְהוָ֤םנְחֵנִיבְצִדְקָתֶ֗ךָ",
-"",
+"ֹעו",
 "לְמַ֥עַןשׁוֹכְרָ֑יהְַ",
 "יְשַׁ֖רלְסָנַ֣ידַּרְכֶּ֥ךָכִּ֤יאֵ֤יִןבְּפִ֨יהוּ",
 "נְכוֹנָה֘קִרְבָּ֪םהַ֫זּ֥וֹת",
-"עַ֤בַיִלֵ֪חזּהּ",
+"קֶ֥בֶדפָּת֥וּחַגְּרֹנָ֑םלְ֜שֹׁנָ֗החֲלִיק֥וּ",
 "הַ֥אֲשִ֗ימֵ֨םאֱ֥לֹהִ֗ים",
-"",
-"א֜אֶא",
+"יִפְּלוּ֘מִ֥מֹּעֲנ֪וֹתֵ֫יהֶ֥ם",
+"בְּרֹ֣בעֹּ֖שְׁעֵיהֶםהַדִּיחֵ֑מוֹ",
 "כִּימָ֥רוּבָ֥ךְ",
-"ֵעָך",
-"לְעוֹלָ֣םיְלַ֖יֵּויְתָחִ֣ךְעָיֵימוֹ",
-"֤",
+"וְיִשְׂמְח֨וּכָלת֤וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣םיְ֖דַנֵּנוּוְתָמֶךְעָזֵיכ֥וֹ",
+"וְ֥יַעְׁלְצַ֥ךּבְבֵ֥ישְׁמֶ֥ךָ",
 "כִּ֥יאַתָּה֘",
 "",
-"וְּאָאֵךְצַ֫דִּ֥י",
+"תְּבָרֵ֪ךְצַ֫דִּ֥י",
 "יְהוָ֑הכַּ֜צִנָּ֗הרָצ֥וֹןתַּעְטְרֶ֥נּוּ",
+"תְּבָרֵ֑ךְצַ֫דִּ֥י",
+"יְהָ֑הכַּ֜גִנָּ֗הרָצ֥וֹןתַּעְשְׁרֶ֥כּוֹ",
+"גִיוֹתעַ֥להַשְּׁמִימִ֗ית",
+"מִזְמ֥וֹרלְדָוִ֥ד",
 "",
+"לַנְנַנֵ֣שָּכֶּ֖נְגְרוֹתעַלּ֥הַֹּבמִיבִ֗ים",
+"מִזְמ֥וֹרלְדָוִ֥ן",
+"יֱֹהוָ֗האַלבְּאַפְּדָ֥תֹעִירֵ֑יִי",
+"וְ֥אַלבַּ֜חֲמָתֵדָ֥תְיַקְּרֵ֥נִי",
+"אָנֵּ֥נִייְהוָה֘כִּ֤יאמְלָ֡ם",
+"אָ֥נִיוְגָאֵ֥נִיהְהָ֑הכִּ֖נִבְדָל֣וּעֲזָכָּ֥ה",
+"וְ֖נַפְשִׁינִכְהֲלָ֣המְאֹ֑ד",
+"וְצַתָּ֥ביְ֜זוָ֗העַדמָתָ֥י",
+"שׁוּכָ֣ההְ֖תָּה",
+"יְּצָ֣הנַפְשִׁ֑י",
+"ה֜וֹשִׁישֵׁנִלְכַ֣עַחַסְבֶּ֥ךָ",
 "",
-"סֹ֖להמִּר֗",
-"בַא֣וֹ",
+"ֶ֣וַעֲ֣וָל",
+"גּ֖וָּ",
 "",
-"",
-"",
-"",
-"יְ֥אַללֵ֥י",
-"ָבֵ֤ו",
-"",
-"ַּ",
-"",
-"",
-"",
-"לְעַ֣יֶ֥",
-"",
-"",
-"נ",
-"ּ",
-"",
-"",
-"",
-"",
+"֘א֘בַבֹ֣בָדַעַ",
 "",
 "",
 "",
-"בֶּטֶׁ֣ב",
 "",
-"ּ",
+"",
+"ַלַ֣לַ֣דַ֣רלַ֣בָלַ֣֥ל",
+"",
+"עַ֣לַַ֣",
+"ַלַעָע֣לָ֣ל֨",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתזִכְרֶ֑ךָ",
 "בִּ֜שְׁא֗וֹלמִ֣יי֥וֹדֶהלָ֥",
 "יָגַ֤עְתִּיבְּ֥אַנְחָתִ֗י",
@@ -7568,26 +8496,26 @@
 "אֱ֖לֹהִ֗יםשׁוֹפֵ֣טצַדִּ֑י",
 "וְ֜אֵלעֵ֥םבְּכָלי֥וֹם",
 "",
+"אִ֗םלֹ֣איָ֖שׁוּבחַרְבּ֣וֹיִלְב֑וֹ",
+"שֹׁקַשְׁתּ֥וֹרָ֜רַ֗ךְוַ֥יְכְֹנֶ֥הָ",
 "",
-"ע֥אִ֗ירָעַ֤לַ֥",
-"ִׁ֣י",
 "וְ֖לוֹהֵכִ֣יןבְּלֵימָ֑וֶת",
 "לִנָּ֗םלְ֥דֹלְקִ֥יםיִפְעָ֥ל",
 "דִּיֵּ֥היְיַבֶליָ֑הֶ",
-"יְהָרָ֥השָ֜אָ֗ייְיָכָר֜",
+"וְהָרָ֥העָ֜מָ֗לוְיָ֣לַ֣דשָׁ֥קֶר",
 "כּ֣וֹרכָּ֖רָהוַ֥יַּקְבְּרֵ֑הוּ",
 "וַ֜יִּצֹּ֗לבְּשַׁ֣חַתיִפְעָ֥ל",
 "יָשׁ֣וּבעֲמָל֣וּבְרֹאשׁ֑וֹ",
 "וְעַ֥ליָ֜דְקָד֗וֹחֲמָס֥וֹיֵרֵ֣ד",
-"בְּצִדְקִ֥י",
-"פְ֨אְאָדֵ֥",
-"זִנִּי",
-"והְ֥בוֶּר֣עֶּ֖פָעֶ֖יפעֶ",
+"אוֹדֶ֣היְהוָ֣יכְּצִדְקֹ֑וֹ",
+"וַ֜אֲזַמְּרָ֗דשֵׁ֥םיְהוָ֥ם",
 "",
+"נֵּ֣י",
+"ַרְרֶ֨דָבעֳ֜ר֣טי",
 "",
-"אֶלשֶ֑יר",
+"בַמָדַָּ֣֣בִ֖ירֶרדָ֖י",
 "",
-"",
+"רָָ֣֣רֶאאֶראַ֖י",
 "לַמְבַנֵּ֥חַאַלהַגִּתִּ֗ית",
 "מִזְמ֥וֹרלְדָוִ֥ד",
 "יְהוָ֤האֲדֹנֵ֗ינוּ",
@@ -7641,23 +8569,23 @@
 "",
 "אוֹתָ֣םזָכָ֑םלֹאשָׁ֜כַה",
 "כַעֲקֶ֥תעֲבָיִ֥ים",
-"חָ֥נְנֵנִייְהוָ֗הרְאֵ֣העָ֖נְיִיִי",
+"נֵ֣יחָ֥נְנֵ֬נִ֥ייְהוָ֗הרְאֵ֣העָ֖נְיִיִי",
 "שֹׂנְאָ֑ימְ֜רוֹמְמִ֗ימִשַּ֥יעֲרֵימָ֥יֶת",
-"אָ֖אָאָאָ֨הִיקָָ֣֣ע",
-"ַ֣",
-"",
+"ֹ֣",
+"ועוֹחּ",
+"ֶץעא֣שעֶאָאֳעָבָהיקך",
 "",
 "ַטְבֶ֣ריָּ֖גּאמייֱסֶהֶיּחָּם",
-"טסֹנֶ֑סטִֵ֑ינֶא",
-"",
-"",
+"נִםכִּ֖בִּעּגֹּ֖אְּךָ֖ית",
+"֣בֹקָ֖֣עַלַ֣ירהֵ",
+"ררָ֣דר֣",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּ֫הֶ֥יךָ",
 "בְּשַׁעֳדֵ֥יבַתנִיּ֑וֹן",
 "אָ֜גִ֗ילָהבִּ֥ישׁוּעָתֶ֥ךָ",
 "טָבְע֣וּג֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָ֜מָ֗נוּנִלְכְּדָ֥הרַגְלָ֥ם",
 "נ֤וֹדַ֨עיְהוָה֘",
-"מִשְׁפָּ֪טעָ֫שָׂ֥הבְּנֹ֣עַלכַּ֖פָּ֑יונו",
+"מִשְׁפָּ֪טעָ֫שָׂ֥הבְּגֹֹ֣עַלכַּפָּ֑יונוֹ",
 "קֵ֖שׁרָשָׁ֑עהִגָּי֥חסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁעִ֣יםלִשְׁא֑וֹלָה",
 "כָּלגּ֜וֹיִ֗ם",
@@ -7668,7 +8596,7 @@
 "אַליָעֹ֣זאֱנ֑ישׁ",
 "יִשָּׁפְט֥וּג֜וֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁ֘יתָ֤היְהוָ֨המוֹרָ֗הלָ֫הֶ֥םיֵדְע֥וּנוֹי",
-"ֹיִ֑םאֱנ֑וֹשׁהֵ֣מָּהכֶּ֥לָה",
+"וֹיִ֑םאֱנוֹשׁהֵ֣מָּהכֵּ֥לָה",
 "לָמָ֣היְ֖הוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתּ֥וֹתבַּצָּרָ֥ה",
 "בְּגַאֲוַ֣תרָ֖שָׁעיִדְלַ֣קעָנִ֑י",
@@ -7703,24 +8631,24 @@
 "יְנָפַ֥לבַּ֜עֲצוּמָ֗יודֵ֣כָּאִ֥ים",
 "אָמַ֣רבְּ֖לִבּוֹ",
 "שָׁ֣כַ֥חאֵ֑להִסְתִּ֥רפָּבָ֗י",
-"כָאָ֥הלָמֶ֥צַח",
+"כַּלרָאָ֥הלָמֶ֥נַח",
 "קוּמָ֤היְהוָ֗האֵ֖לנְשָׂ֣איָדֶ֑ךָ",
 "אַלדִּשְׁכַּ֥דעֲנָיִ֥ים",
 "עַלמֶ֤הנִאֵּ֖קרָשָׁ֥עאֱלֹהִ֑ים",
 "אָמַ֥תְ֜לִבּ֗וֹ",
 "לֹ֣אתִדְרֹ֥שׁ",
 "רָאִ֡תָ֬הכִּ֥יאַתָּ֤העָ֘מָ֤ל",
-"",
-"עפִּרּת",
-"",
-"",
+"ַ֣",
+"אֵ֣ירָ֣לֶיעָ֣הֶ֣יהְָטֶ֪יֶ",
+"ָ֣",
+"אֱֹ֪בֲריאֶאֶמְא֣תא",
 "",
 "ִט",
 "",
 "",
-"",
-"ּנְּערתּּ",
-"",
+"עֶלָָעֶ֑עֶ֑י",
+"ייוּוָוּבּפּינּוּוּ",
+"רַיָ",
 "תַּבִּיט֘לָתֵ֪תבְּיָ֫דֶ֥ךָ",
 "עָ֖לֶיךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָ֜ת֗וֹםאַתָּ֤ההָיִ֬יתָעוֹזֵ֥ר",
@@ -7730,7 +8658,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהוָּ֑ה",
-"תָּכִ֥יןלִ֜בָּ֗םתַּקְשִׁ֥יבאָזְנֶ֑ךָ",
+"",
 "לִשְׁפֹּ֥טיָת֗וֹםוָ֫דָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱ֜נ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -7775,16 +8703,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֪ת",
 "אֶבְי֫וֹנִ֥יםעַתָּ֣האָ֖קוּם",
+"֣אַהָ֖רָ֣הֵ֑ילִ֪י",
+"ע֣אֳאָרר",
 "",
-"טֶבֶּהכּ",
-"",
-"ּ",
-"",
-"",
-"ֹבֶ֑ב",
-"נִּ֣",
+"א֜מָעֶ֣בָלָד",
 "",
 "",
+"כַ֖פַּט",
+"עַּ֖כנַ֖גָב",
+"כָּ֫אֹ֣ך",
+"ָרַר֣לָוֵעַ֣לָלעַ֣ד",
 "יֹאמַ֣ריְהוָ֑האָשִׁ֥יתבְּ֜יֵ֗שַׁע",
 "יָפִ֥יַחל֥וֹ",
 "אִ֥מְר֣וֹת",
@@ -7835,14 +8763,14 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹן֘יְשׁוּעַ֪תיִשְׂרָ֫אֵ֥ל",
 "בְּשׁ֣וּביְ֖הוָהשְׁב֣וּתעַמּ֑וֹ",
 "יָגֵ֥לוַ֜עֲוֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"אכָ֣֥ק",
-"",
-"",
-""
+"֖י",
+"ָפָ֖ףּּ",
+"אדֶ֣רעֹ֣א",
+"בֶ֣בעללעַ֣ל֣ט֣יע֣אֵׂ֣"
 ],
 "jp-b": [
-"חַּעְרֵ֣פֵיִבנֵּ֣ילֵ֧לִּירֵיצֶבָּרֶעָ֖יָייֵּנֵ֤יי",
-"וּעּ֑גרנִעַּייִיְעֵ֣יא֖וְאֵדָּבבִּ֣ייַמ",
+"ֶ֣֪לאֵ֤ררֶדָדֶ֑רָּצֵ֣יעָ֣ריִץרֶתַ֣רי֣ידֶ֣רָרָ֣עָר֣י",
+"ֶ֤לֶאֵ֤ררֶ֑יָדֶּרָצָ֣יעַ֣רירֻמַּ֣רְיָ֣ידֶ֣רָּבֶ֣עעָץׁ֣",
 "לְחַשְׁחִ֥יתוַיּגֶלהַשְּׁאֵרִ֥יתמִןהַחֶ֖רֶבאֶלבָּבֶ֑לוַיִּ֥הְיוּ",
 "ל֤וֹוּלְבָנָיו֨לַ֥עֲבָדִ֗יםעַדמְלֹ֖ךְמַלְכ֥וּתפָּרָ֥סלְמַלֹּ֣אוּת",
 "דְּבַריְהוָה֨בְּפִ֣ייִרְמְיָ֔הוּעַדרָצְתָ֥ההָאָ֖רֶץאֶת",
@@ -7855,7 +8783,7 @@
 "יְהוָה֨אֱלֹהֵ֣יהַשָּׁמַ֔יִםוְה֥וּאפָקַ֤דעָלַי֨לִבְנ֥וֹתל֣וֹ",
 "בַ֔יִתבִּירוּשָׁלִַ֖םאֲשֶׁ֣רבִּ֥יהוּדָ֑המִיבָכֶ֣םמִכָּלעַמּ֗וֹ",
 "יְהוָ֤האֱלֹהָ֛יועִמּ֖וֹוְיָ֥עַלסִכִסהַפֹּסוּקאֹל֗וֹשְׁבֹצ",
-"מותשׁסיםוּחַמּשֹהּ",
+"מַּוֹּתּ֨פַב֨וְהָגַ֨פ֖",
 "אַ֥שְׁ֥רֵיהָאִ֗ישׁאֲשֶׁ֤רְלֹ֥אהָלַךְ֘בַּעֲצָ֪תרְשָׁעִ֥ים",
 "וּבְדֶ֣רֶךְחַ֖טָּאִיםלֹ֥אעָמָ֑דוּבְמוֹשַׁ֥בלֵ֜צִ֗יםלֹ֣איָשָׁ֥ב",
 "כִּ֤יאִ֥םבְּתוֹרַ֥תיְהוָ֗החֶ֜פְצ֥וֹוּ֥בְתוֹרָת֥וֹיֶהְגֶּ֗היוֹמָ֥םוָלָ֥יְלָה",
@@ -7869,12 +8797,12 @@
 "עַליְ֜הוָ֗הוְעַלמְשִׁיח֥וֹנְ֖֥נַתְּקָהאֶתמ֥וֹסְרוֹתֵ֑ימוֹ",
 "וְנַשְׁלִ֖יכָהמִמֶּ֣נּוּעֲבֹתֵ֥ימוֹיוֹשֵׁ֣בבַּשָּׁמַיִ֣םיִשְׂחָ֑ק",
 "צָ֜אָאָיִלְעַגלָ֥מוֹאָ֤זיְדַבֵּ֣ראֵלֵ֣ימוֹבְאַפּ֑וֹ",
-"ִּ֑וּּׁ֜פֹרוּתּוְי֥וּשֹׁרִיעשוּבּי֤יר",
-"שֵּייִ֖רתֶכִּייּּ֣שַרחֹ֖ר",
-"י",
-"ֹּשׁכּיוֹחעִ֣יטיִעתרנַּרּוּעַ֣רעַ֤בוּ֤עֶרעַנֶּלֶאםמֶ֑רבָ֑ץ",
-"רֹּ֖֣עַלֵירַ֑ץ֖יצָיָע֣ייָנָ֥עא֖דהַכֶּ֥עביִ֣יא",
-"דַ֨",
+"ָּ֑פּאְּ֣וּחָּּ֣סּוּ",
+"בֶלֶ֣דֶוָוֹ֣גדָץֶ֤ל֨",
+"גֶ֤֤בדֶ֥דַ֣",
+"ֶֶ֤֤֤חֶ֣עָ֣ד֣דֶ֤בָָ֘ב֣",
+"ָ֣דדָ֣יבֵ֣עַרָ֣ץלָעַיאֶ֣רְזֵירֶ֖דיָצָעעָד֣ייַאֶרץָ֣ל֣יִדמַ֣דוָ֥",
+"רְּ֥שֵׂרֶ֑ירָדֶרֶיעָעָ֨דַ֣ייָ֣עָדּעָךָ֤לֶבֶֶ֪",
 "וּ֥בַחַרוֹנ֥וֹיְבַהֲלֵ֥מוֹוַ֖אֲנִינָסַ֣כְתִּימַלְכִּ֑י",
 "עַלצִ֜יּ֗וֹןהַרקָדְשִׁ֥יאֲסַפְּרָ֗האֶ֥לחֹ֥קיְ֥הוָ֗ה",
 "אָמַ֗ראֵלַ֥יבְּנִ֥יאַ֑תָּהאֲ֜נִ֗יהַיּ֥וֹםיְלִדְתִּ֥יךָ",
@@ -7901,11 +8829,11 @@
 "וּדְע֗וּכִּ֥יהִפְלָ֣היְ֖הוָהחָסִ֣ידל֑וֹ",
 "יְהוָ֥היִ֜שְׁמַ֗עבְּקָרְאִ֥יאֵלָ֥יןרִגְז֗וּוְאַלתֶּחֱטָ֥אוּ",
 "אִמְר֣וּבִ֖לְבַבְכֶםעַ֥למִשְׁכַּבְכֶ֗םוְדֹ֣מּוּסֻלָה",
-"עּועַאִ֖עַרִ֖ישׁיֵביבֵי֨יוּטּוּבּתםםאפּוּצִר",
-"ּעּעמוֹשׁעי",
-"אִעַּבעֻרֻהשׁ֖ם",
-"֘רֶ֑יעֻדכִּאוּחוּרּעי֑ו",
-"אתִ֜יגִּיברו",
+"ִצּ֥וּנּשּּּׁ֖עַּתּוָ֖",
+"ַיֵ֣דצֶצדֶ֣דדרֶ֣ררַּ֣בֻלַר",
+"",
+"וּבַּּגָ֑ךָרָ֑ךָ",
+"אָדַץָלָלאָ֣לץץזבֶ֣י֣",
 "יִבְח֥וּזֶבְחֵצֶ֑דֶק",
 "וּ֜בִטְח֗וּאֶליְהוָ֥ה",
 "רַבִּ֥יםאֹ֣מְרִים֘מִ֥ייַרְאֵ֪נוּט֥וֹב",
@@ -7913,81 +8841,81 @@
 "",
 "א֨וֹרפָּנֶ֪יךָיְהוָ֥ה",
 "נָתַ֣תָּהשִׂמְחָ֣הבְלִבִּ֑י",
-"יַּ֤פַ֖שֶ",
+"יַּ֤מַ֖פֶר",
 "דְּגָגָ֖םוְתִירוֹשָׁ֣םרָ֥בּוּ",
 "בְּשָׁל֣וֹהיַחְדָּ",
 "אֶשְׁכְּבָ֑דוְ֥אִ֜ישָׁ֥ן",
 "כִּ֥יאַתָּ֣היְהוָ֣הלְבָיָ֑דלָ֜בֶ֗טַחתּוֹשִׁיבֵ֥נִי",
 "לַמְנַצֵּ֥חַאֶ֥להַנְּחִיל֗וֹת",
-"לְרָיֵ֥ד",
+"מִזְמ֥וֹרלְרָזִ֥ד",
 "",
-"ֻמַרהָ֖אהוְאוָ֑ה",
-"",
+"אֲמָרַ֖יהַאֲוִ֥ינָהיְהוָ֗ה",
+"כִּ֣ינָההֲגִיגִ֥י",
 "אֲמָרַ֖יהַאֲזִ֥ינָהיְהוָ֥֗ה",
-"תּ",
+"כִּ֣ינָההֲגִיגִ֥י",
 "",
 "הַקְשִׁ֤יבָהלְק֜וֹל",
 "שַׁוְעֵ֗ימַלְכִּ֥יוֵאלֹהָ֑יכִּ֥יאֵ֜לֶ֗יךָאֶתְפַּלָּ֥ל",
 "יְ֥הוָ֗הבֹּ֖קֶרתִּשְׁמַ֣עקוֹלִ֑י",
 "בֹּ֥קֶראֶ֥עֶ֥רָךְלְ֜ךָ֗וַאֲנַפֶּ֥ה",
 "כִּ֤ילֹ֤אאֵ֥לחָפִ֞ץרֶ֥וֹ֥עַעאָ֑תָּה",
-"",
+"לֹ֖איְגֻרְךָּ֣רָ֥ע",
 "לֹ֥איִתְיַצְּכ֣וּה֑וֹלֲלִנ",
-"אֶוֵּ",
+"ֶ֣גֶדאֹענֶ֑יךָשָ֜נֵ֗יתָמַּעֹּ֥םֲוֵּאָ֥וֶן",
 "",
 "תְּאַבֵּדּ֘רֹבְרֵ֪יכָזָ֥ב",
-"מָאיְתָ֘אֵ֥ייְדיָ֥יו",
+"אִישׁדָּרִ֥יםוּמִרְמָהיְתָ֘עֵ֥נרְהָ֥ה",
 "צֵ֨ו",
 "וַאֲנִיבְּרֹ֣ביֹ֖זַ֖סְדְּךָ",
 "אָב֣וֹאבֵיתֶ֑ךָאֶשְׁרַּחֲוֶ֥ה",
 "אֶלהֵ֥יכַלָּ֜רְשְׁךָ֗בְּיִרְאָ֥תֶ֥ךָ",
 "יְהֹרָ֤הַבְחֵנִיבְצִדְקָרֶ֗ךָ",
-"֖",
+"ֹעָ֨ו",
 "לְמַ֥עַןשׁוֹכְרָ֑יהְַ",
 "יְשַׁ֖רלְסָנַ֣ידַּרְכֶּ֥ךָכִּ֤יאֵ֤יןבְּפִ֨יהוּ",
 "נְכוֹנָה֘קִרְבָּ֑םאַ֜נּ֥וֹת",
-"יָ֤֞",
+"קֶ֥בֶדפָּת֥וּחַגְּרֹנָ֑֗חלְ֜שֹׁוֹנָ֗היַחֲלִיץוּ",
 "הַ֥אֲשִׁימֵ֨םאֱ֥לֹאִ֗ים",
-"",
-"יֵ֣",
+"יִפְּלכּ֘מִ֥מּעֲב֤וֹתֵיהֶ֥ה",
+"בְּלֹ֣אפְּ֖שְׁעֵיהֶץהַדִּיחֵ֑מוֹ",
 "כִּימָ֥רוּבָ֥ךְ",
-"ָָ֥ך",
-"לְעׂלָ֣םיְ֖יַגֵּוְתָאֵ֣ךְעָיֵ֑מוֹ",
-"ֵָ֤",
+"וְיִשְׂמְח֨וּכָלמ֣וֹסֵיבָ֡ךְ",
+"לְעוֹלָ֣ייְ֖רַנֵּנוּוְתָתֶךְצָזֵימ֥וֹ",
+"וְ֥יַצְלְנ֥וּבְנָ֗בֵ֥ישְׁכֶ֥ךָי",
 "כִּ֥יאַתָּה",
 "",
-"גְּאָאֵךְעַדִּ֥יר",
+"תְמָרֵ֑ךצַדִּ֥י",
 "יְהוָ֑הכַּ֜צִנָּ֗הרָצ֥וֹןתַּעְטְרֶ֥נּוּ",
+"ְּבָרֵךְצַ֜דִּ֥יי",
+"יְהרָ֑רבַּ֜גִוָּ֗דרָצֹ֥וֹןתַּעְטְרֶ֥נּוֹ",
+"גִיוֹתעַ֥להַשְּׁמִינִ֗ית",
+"מִזְמ֥וֹרלְדָיִ֥ד",
+"",
+"לַכְמַיאבֵּ֑גְכוֹתעַלהְַמִינֹ֗֔ו",
+"מִזְמ֥וֹרלְרָוִ֥ה",
+"יְהוָ֗האַלבְּאַפְּדָ֥תכִירֵ֑י",
+"וְ֥אַלבַּאֲמָתֵךָ֥תְיַקְּרֵ֥נִי",
+"נֵּ֥נִייְהוָה֩כִּ֤יאֻמְָ֘",
+"גָ֥בִיוְפָאִיחְזָ֑הכִּ֖נִבְדֲל֣וּאֲנַבָּ֥ה",
+"וְ֖גַ֖פְשִׁינִכְהֲלָ֣דמְא֑וֹ֑ד",
+"וִאַתָּ֥םיְ֜הוָ֗העַדמָתָ֥י",
+"ׁוּבָ֣תרְּ֖ה",
+"צָ֣הנַבְשִׁ֑י",
+"ה֗֜וֹשִׁישֵׁ֗יִלְכַ֣עַחַסְכֶּ֥ךָ",
+"",
+"א֣וְעֶ֣קָ",
+"ּ֖וָּ",
+"נָאמאֹ֘ב֘ג֗",
+"֘",
 "",
 "",
-"סַלֹאַמִיּ֔ח",
-"בַהְא֣י",
 "",
 "",
 "",
+"ַ֥֨דֶלַ֣דבַָ֣֣לַ֥",
 "",
-"וְ֥אַלְיָתָ֜תִטֵ֥י",
-"֤ו",
-"וּ",
-"",
-"",
-"",
-"",
-"ְאַ֣ם",
-"פ֤",
-"",
-"רִלבֶ֣לּ",
-"ער֜וּזּפאעֹתוּּוּ",
-"",
-"",
-"",
-"",
-"",
-"",
-"יָאַ֥י",
-"תֶּ֥יָמֶ֣בעִָ֣טִי",
-"",
-"רּחַּבּ",
+"ַ֥לַ֣לַַבַך",
+"ֶֶַַָָ֥֣֣֥ל",
 "כִּ֤יאֵ֣יןבַּמָּ֣וֶתיִכְרֶ֑ךָ",
 "בִּ֜שְׁא֗וֹלמִ֣יי֥וֹדֶהלָ֥",
 "יָגַ֤עְתִּיבְּ֥אַנְחָתִ֗י",
@@ -8034,26 +8962,26 @@
 "אֱ֖לֹהִ֗יםשׁוֹפֵ֣טצַדִּ֑יק",
 "וְ֜אֵ֗לעֵ֥םבְּכָלי֥וֹם",
 "",
+"אִ֗םלֹ֣איָ֖שׁיּבחַרְבּ֣וֹרִשְ֑וֹ",
+"שׁקַ֔שְׁתּ֥ןרָ֜רַ֗ךְוַ֥יְכְֹנֶ֥הָ",
 "",
-"֗יָט֤",
-"ִׁ֣֥י",
 "וְ֖לוֹתֵכִ֣יןבְּלֵמָ֑וֶת",
 "לִ֜נָּ֗אלְ֥דֹלְקִ֣יםיִפְעָ֥ל",
 "בֵ֥חייַ֤בֶליָ֑וֶ",
-"וְיָרָ֥הָָ֘ןיְָ",
+"וְהָרָ֥העָ֜מָ֗לוְיָ֣לַ֣דשָׁ֥קֶר",
 "בּ֣וֹרכָּ֖רָהוַ֥יַּקְבְּדֵ֑הוּ",
 "וַ֜יִּצֹּ֗לבְּשַׁ֣חַתיִפְעָ֥ל",
 "יָע֣וּבעֲמָל֣וֹבְדֹאשׁ֑וֹ",
 "וְעַ֥ל֜רְקָ֗וֹחֲמָס֥וֹיֵרֵ֣ד",
-"ולֶ֣ירַכְּצִדְקִי",
-"ִַּיַקְכָאֵ֗",
-"ּיִ֑נּי",
-"ֶעֶ֖עיְֶֶיֶם",
-"יִמּיאתַטעֹנּוֹ",
+"אוֹדֶ֣היְהוָ֣יכְּצִדְקֹ֑ר",
+"וַ֜אֲזַמְּדָ֗דשֵׁ֥םיְחהֹזָ֥יו",
+"ַ֘֞",
+"ּנֹּ֖",
+"ַָ֤דֶשָ֤יֶרֶ֥רְיֶ֨דָל֨יא֣ו",
 "",
-"ֶֶאֶלצַ֑יה",
-"וּתוּתּכּ֨",
-"וּבַרושּ",
+"ַּרֶ֖דֱרדָד֣",
+"ּּ֜֨֜וּת",
+"רֶ֑רוָ֥רצָא֖יֶ֣רֶ֥רֶלאַ֖יד֤יָ֑֥רַ",
 "לַמְבַנֵּ֥חַאַ֥להַגִּתִּ֗ית",
 "מִיְמ֥וֹרלְדָוִ֥ד",
 "יְהוָ֤האֲדֹנֵ֗ינוּ",
@@ -8107,23 +9035,23 @@
 "",
 "אוֹתָ֣םזָכָ֑םלֹ֥אשָׁ֜בַ֗ה",
 "כַאֲקַ֥תעֲנָיִ֥ים",
-"ֶּ֣חָ֥נְנֵנִייְהֹוָ֗הרְאֵ֣העָ֖נְיִי",
+"נֵ֣יחָ֥נְנֵנִייְתֹוָ֗הרְאֵ֣העָ֖נְיִי",
 "שֹׂנְאָ֑ימְ֜רוֹמְמִ֗ימִשַּׁ֥יעֲרֵימָ֥וֶת",
-"ֶ֣צ֤דֶייֶָ֣֣דָרָָ֥וָ֥יֶקרֶ֣עַחַ֣ירַּ֤יא֣אֶ֑ע",
-"רַ֤ר",
-"נּשׁוּתאּוּאהּחַוּ",
-"֜",
+"",
+"",
+"ֶדֶ֣דֶ֣ץ֣ע֤עֶׁ֨תָרָ֖צָעָ֨רֶק",
+"",
 "עַ֑יֶנֶ֑וֹלבֶ֑ריֹּ֣יּשַיֱמֶהחַנ",
-"שֹׂ֑פֶעֶשָׂינֶּ֤אֹעאמִּרִיו֒",
-"בְּמֹש֥אילֹ֗ים",
-"לוֹּ",
+"ּוּופּ֜תּ֜וִץיָ֗֜ת",
+"גָ֣לֶָאָכַ֣ידֶ֣",
+"ַ֤",
 "לְמַ֥עַןאֲסַפְּרָ֗הכָּ֥לתְּהִלָּתֶ֥יךָ",
 "בְּשַׁעֲרֵ֥יבַתנִיִּ֑ין",
 "אָ֜גִ֗ילָהבִּישׁוּעָתֶ֥ךְ",
 "טָבְע֣וּנ֖וֹיִםבְּשַׁ֣חַתעָשׂ֑וּ",
 "בְּרֶ֥שֶׁתז֥וּטָ֜מָ֗נוּנִלְכְּדָ֥הרַגְלָ֥ם",
 "נֹ֤וֹרַ֨עיְהוָר֘",
-"מִשְׁפָּ֣טעָשָׂ֥הבְּפֹ֣עַלכַּ֖נָּ֗יו",
+"מִשְׁפָּ֑טעָשָׂ֥הבְּפֹ֣עַלכַּ֖פָּיונוֹ",
 "קֵ֖שׁרָשָׁ֑עהִגָּוֹ֥חסֶ֥לָה",
 "יָשׁ֣וּבוּרְשָׁעִ֣יםלִשְׁא֑וֹלָה",
 "כָּלגּוֹיִ֗ם",
@@ -8134,7 +9062,7 @@
 "אַליָעֹ֣זאֱנ֑ישׁ",
 "יִשָּׁפְט֥וּ֘ג֜וֹיִ֗םעַלפָּנֶ֥יךָ",
 "שִׁ֜יתָ֤היְהוָ֨המוֹרָ֗הלָ֘הֶ֥םיֵרְע֥וּנוֹ",
-"וֹיִ֑םאֱנ֑וֹשׁהֵ֥מָּהכֵּ֥לָה",
+"וֹיִ֑םאֱנוֹשׁהֵ֣מָּהכֵּ֥לָה",
 "לָמָ֣היְ֖הוָהתַּעֲמֹ֣רבְּרָח֑וֹק",
 "תַּ֜עְלִ֗יםלְעִתּ֥וֹתנַּצָּרָ֥ה",
 "בְּגַאֲוַ֣תרָ֖שָׁעיִדְלַ֣קעָנִ֑י",
@@ -8169,24 +9097,24 @@
 "וְנָפַ֥לבַּ֜עֲצוּמָ֗יואֵ֣ילכָּאִ֥ים",
 "אָמַ֣רבְּ֖לִבּוֹ",
 "שָׁ֣כַ֥חאֵ֑לחִסְתִּ֥רפָּבָ֗יה",
-"ָאָ֥ולָמֶ֥עַח",
+"בַּלדָאָ֥הלָמֶ֥נַח",
 "וּמָ֤היְהוָ֗האֵ֖לנְשָׂ֣איָדֶ֑ךָ",
 "אַלדִּשְׁתַּ֥רעֲנָיִ֥ים",
 "עַלמֶ֤הנִאֵּ֖ץרָשָׁ֥עאֱלֹהִ֑ים",
 "אָמַ֥דהְ֜לִבּ֗וֹ",
 "לֹ֣אתִדְרֹ֥שׁ",
 "רָאִזתָהכִּ֥יאַתָּ֤העָ֘ימָ֤לתָ֘",
-"ע֑וֶּ֧מֵיֶתִּ֑",
-"עֹמִ֑יאאֹאנּ֜וּ",
+"לַּ֣",
+"ֵדָ֣רֶקלֵ֣רקָ֑֑",
+"ַ֣אַגַ֣ז֤",
+"דֶ֤דֶדיצֶר֣רל",
 "",
 "",
 "",
 "",
-"",
-"",
-"",
-"ִּעַרחּנּוּאֹתַרּב֨תּוּיחיֹווּוּּוּ",
-"יֹעִיבַּ",
+"אָ֣ירַ֣עָלעָי֨עֶ֑עֶ֑י",
+"ַּוּתּּ֖הּ",
+"אֱ֪֤רַ֣לֶ",
 "תַּבִּיט֘לָתֵ֪תבְּיָדֶ֥ךָ",
 "עָ֖לֶיךָיַעֲזֹ֣בחֵלֵ֑כָה",
 "יָ֜ת֗וֹםאַתָּ֤ההָיִיתָעוֹזֵ֥ר",
@@ -8196,7 +9124,7 @@
 "עוֹלָ֣םוָעֶ֑דאָבְד֥וּג֜וֹיִ֗ם",
 "מֵאַרְצ֥וֹתַּאֲוַתעֲנָוִ֣ים",
 "שָׁמַ֣עְתָּיְהוָ֑ה",
-"תָּכִ֥יןלִ֜בָּ֗םתַּקְשִׁ֥יבאָזְנֶ֥ךָ",
+"ח֜אָיְיֵ֥ך",
 "לִשְׁפֹּ֥טיָת֗וֹםוָדָ֥ךְבַּליוֹסִ֥יף",
 "ע֑וֹדלַעֲרֹ֥ץאֱ֜נ֗וֹשׁ",
 "מִןהָאָ֥רֶץ",
@@ -8241,16 +9169,16 @@
 "מִ֖יאָד֣וֹןלָ֥נוּ",
 "מִשֹּׁ֥דעֲנִיִּים֘מֵאֶנְקַ֣ת",
 "אֶבְיוֹנִ֥יםעַתָּ֣האָ֖קוּם",
-"נִוּתּת֣וּ",
-"ֶאֶיאֶ֖הּ",
-"א",
-"וּּ֜וּיוּוּ",
+"ְַ֣דבֶ֪֑ל",
+"ָצצָָ",
+"וָרעָ",
+"יַּ֣מדַ֣ץ֖֣אדֵ֪בֶלְ֨עָ֥ןדֶ֤ד",
 "",
 "",
-"ֶבבימֹפֹ֑",
-"ִוֹבִּי֨֜בּ",
+"וּתַּ֖",
+"ַ֖גָב",
 "",
-"עיֹעַר֨",
+"לַלֶ֣לְֶדֶלַל",
 "יֹאמַ֣ריְהוָ֑האָשִׁ֥יתבְּ֜יֵ֗שַׁע",
 "יָפִ֥יַחל֥וֹ",
 "אִ֥מְר֣וֹת",
@@ -8301,10 +9229,10 @@
 "מִ֥ייִתֵּ֣ןמִצִּיּוֹן֘יְשׁוּעַ֛תיִשְׂרָאֵ֥ל",
 "בְּשׁ֣וּביְ֖הוָהשְׁב֣וּתעַמּ֑וֹ",
 "יָגֵ֥ליַ֜זְמְוֹ֗ביִשְׂמַ֥חיִשְׂרָאֵ֥ל",
-"֥ררַ֣ר֣֥",
-"אתֵועוּיֵ֤םייירֶ֑",
-"עּאֻּבּוּ",
-"יּענ"
+"",
+"ּּ֖",
+"ָאֶ֣ררֵ֤",
+"דָדָדֶָ֤֥ללַיל֣ע֣עעץֶ֣ץֶץ֣"
 ]
 }
 }
