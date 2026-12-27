@@ -1054,6 +1054,10 @@ def _resolver(col, ev=None):
         if len(novo) < len(velho) and any(s['novo'] for s in velho[len(novo):]) and pos < len(A):
             A[pos] = dict(A[pos], novo=True)
     final += A[pos:]
+    # no nome divino, o ponto do ḥolam fica entre o he e o vav: se o vav já tem vogal, o ponto é do he
+    for h, v in zip(final, final[1:]):
+        if h['c'] == 'ה' and v['c'] == 'ו' and '\u05b9' in v['s'] and v['s'] & VOGAIS - {'\u05b9', '\u05bc'}:
+            h['s'], v['s'] = h['s'] | {'\u05b9'}, v['s'] - {'\u05b9'}
     for lin, x in releituras(col['coluna']).items():
         na = [i for i, s in enumerate(A) if s['linha'] == lin]
         i = max((i for i in na if A[i]['duvida']), default=None)
@@ -1488,6 +1492,7 @@ def notas_livro(osisid):
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
+    sem_nota = any(any(s['duvida'] for s in m[0][a:b]) and not any(s.get('notas') for s in m[0][a:b]) for a, b in palavras(m[0]))
     mudou = lambda campo, titulo: f'\n- {titulo}: {livro[campo]}' if livro.get(campo) else ''
     print(f"""**Situação: {POR_EXTENSO.get(nivel, nivel)}** ({diz[0]}).
 **Status: {en}** ({diz[1]}).
@@ -1497,7 +1502,7 @@ def notas_livro(osisid):
 {livro['nome'] + (', em tudo o que resta dele, transcrito' if any(q['corte']) else ', inteiro, transcrito')} das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
-{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto, com nota' if q['duvidas'] else ''}.
+{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto' + ('' if sem_nota else ', com nota') if q['duvidas'] else ''}.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -1507,7 +1512,7 @@ def notas_livro(osisid):
 {'All that survives of ' + livro['nome_en'] if any(q['corte']) else livro['nome_en'] + ', complete'}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
-{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text, with a note' if q['duvidas'] else ''}.
+{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text' + ('' if sem_nota else ', with a note') if q['duvidas'] else ''}.
 - Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
@@ -1667,12 +1672,13 @@ def pagina_livro(livro, ev=None, primeira=False):
         for d in divergencias_qere(col, dados)[1]:
             i = d['_ch'][0]
             r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
-            m0, m1 = int(col['margem_x']), int(col['margem_x']) + int(col['margem_l'])
+            m0, m1 = max(0, int(col['margem_x']) - 160), int(col['margem_x']) + int(col['margem_l'])      # a nota pode começar antes da margem medida
             if int(col['x']) < .2 * int(col['largura']):       # a terceira coluna tem notas também na margem de fora, à esquerda
                 m0 = 0
             ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
-                          'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})
+                          'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1],
+                          'e': [m0, int(col['x']) + 260]})      # a margem da esquerda, que também traz qere
     dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens, **({'primeira': 1} if primeira else {})}
     with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
         t = f.read()
