@@ -209,13 +209,42 @@ def ajustar(pedacos, fotos, modelo):
                 for g in (0, -.015, .015):
                     y = round(d * alt - g * (q['x1'] - q['x0']) / 2)
                     tent.append((i, d, g, dict(q, topo=q['topo'] + y, base=q['base'] + y, g=round(float(q['g']) + g, 4))))
-        nota = {}
+        nota = [[] for _ in qs]
         for (i, d, g, q), r in zip(tent, net.predict(im, R.segmentacao(arq, [t[3] for t in tent], R.CIMA, R.BAIXO), RecognitionInferenceConfig())):
-            v = sum(c for x, c in zip(r.prediction, r.confidences) if 'א' <= x <= 'ת') - (0 if not d and not g else 1.5)     # só muda se valer a pena
-            if i not in nota or v > nota[i][0]:
-                nota[i] = v, dict(q, desvio=d, giro=g)
-        out += [nota[i][1] for i in range(len(qs))]
-        print(n, 'pedaços', len(qs), 'mudados', sum(1 for v, q in nota.values() if q['desvio'] or q['giro']), flush=True)
+            v = sum(c for x, c in zip(r.prediction, r.confidences) if 'א' <= x <= 'ת')
+            nota[i].append((v - (1.5 if d or g else 0), dict(q, desvio=d, giro=g)))               # só muda se valer a pena
+        fica = []
+        for ns in sorted((sorted(ns, key=lambda x: -x[0]) for ns in nota), key=lambda ns: -ns[0][0]):
+            for v, q in ns:                                 # quem lê melhor escolhe primeiro; dois pedaços não ficam no mesmo lugar
+                if v >= 1.5 and not any(mesmo(q, z) for z in fica):
+                    fica.append(q)
+                    break
+        out += em_ordem(fica)
+        print(n, 'pedaços', len(qs), 'ficam', len(fica), 'mudados', sum(1 for q in fica if q['desvio'] or q['giro']), flush=True)
+    return out
+
+
+def meio(q):
+    return q['topo'] + float(q['g']) * (q['x1'] - q['x0']) / 2
+
+
+def mesmo(a, b):
+    """Os dois pedaços cobrem o mesmo lugar da página?"""
+    comum = min(a['x1'], b['x1']) - max(a['x0'], b['x0'])
+    return a['coluna'] == b['coluna'] and abs(meio(a) - meio(b)) < .75 * (a['base'] - a['topo']) and comum > .3 * min(a['x1'] - a['x0'], b['x1'] - b['x0'])
+
+
+def em_ordem(qs):
+    """Os pedaços de uma página na ordem do texto, com as linhas numeradas de novo."""
+    out = []
+    for c in sorted({q['coluna'] for q in qs}):
+        filas = []
+        for q in sorted((q for q in qs if q['coluna'] == c), key=meio):
+            if filas and meio(q) - meio(filas[-1][0]) < .9 * (q['base'] - q['topo']):
+                filas[-1].append(q)
+            else:
+                filas.append([q])
+        out += [dict(q, linha=i) for i, q in enumerate((q for f in filas for q in sorted(f, key=lambda q: -q['x1'])), 1)]
     return out
 
 
