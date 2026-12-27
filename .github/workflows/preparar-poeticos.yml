@@ -23,8 +23,6 @@ jobs:
       - run: |
           pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
           pip install --quiet -r leitor/requisitos.txt
-          for r in 52116052882 52116055629 52116058454 52116062837; do gh run download $r -D modelos/$r; done
-          sha256sum $(find modelos -name '*.safetensors')
       - run: |
           python leitor/codice.py ler-poeticos modelos leitor/comparacao/poeticos-485-488.json
           git config user.name "github-actions[bot]"
