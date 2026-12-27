@@ -193,6 +193,33 @@ def achar_poeticos(faixa, prefixo):
             w.writerows(ls)
 
 
+def ler_poeticos(modelos, destino, faixa='485-488'):
+    """Lê as páginas que ficaram fora dos treinos com os leitores de prosa em uso e com os modelos da pasta. Serve para medir; nada entra em leituras/."""
+    import cv2
+    import pypdfium2
+    import pagina, testar as T, treinar as R
+    os.makedirs('trabalho', exist_ok=True)
+    quem = {}
+    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json'):
+        with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
+            m = json.load(f)
+        quem[m['versao']] = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
+    for arq in sorted(glob.glob(os.path.join(modelos, '**', '*.safetensors'), recursive=True)):
+        quem[os.path.basename(arq)[len('codice-'):-len('.safetensors')]] = arq
+    pdf, (a, b), pedacos, fotos = pypdfium2.PdfDocument(PDF), map(int, faixa.split('-')), [], {}
+    for n in range(a, b + 1):
+        fotos[n] = os.path.join('trabalho', f'{n}.jpg')
+        foto(pdf, n, 2 * LARGURA).save(fotos[n], quality=95)
+        pedacos += [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in pagina.segmentar(cv2.imread(fotos[n]), True, nome=n, duas=True)]
+    leituras = {}
+    for nome, arq in quem.items():
+        ler, leituras[nome] = R.leitor(arq), []
+        for n in fotos:
+            leituras[nome] += ler(fotos[n], [q for q in pedacos if q['pagina'] == n], R.CIMA, R.BAIXO)
+        print(nome, len(leituras[nome]), flush=True)
+    A.gravar(destino, json.dumps({'pedacos': pedacos, 'leituras': leituras}, ensure_ascii=False, indent=0) + '\n')
+
+
 def juntar_poeticos(pasta):
     for t in ('mam', 'leningrado'):
         ls = [x for arq in glob.glob(os.path.join(pasta, '**', f'*-{t}.csv'), recursive=True) for x in A.ler_csv(arq)]
@@ -296,6 +323,8 @@ if __name__ == '__main__':
         achar(*a[1:])
     elif a[:1] == ['achar-poeticos'] and len(a) == 3:
         achar_poeticos(*a[1:])
+    elif a[:1] == ['ler-poeticos'] and len(a) in (3, 4):
+        ler_poeticos(*a[1:])
     elif a[:1] == ['juntar-poeticos'] and len(a) == 2:
         juntar_poeticos(a[1])
     elif a[:1] == ['juntar'] and len(a) == 2:
