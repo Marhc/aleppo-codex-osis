@@ -24,6 +24,7 @@ jobs:
           pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
           pip install --quiet -r leitor/requisitos.txt
       - run: |
+          for r in 52159824901 52159826919 52159828789 52159830617; do gh run download $r -D modelos; done
           python leitor/codice.py ler-poeticos modelos leitor/comparacao/poeticos-485-488.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -15,6 +15,10 @@ Malaquias não entram em nenhuma: servem para medir.
 Os livros poéticos (Salmos, Jó e Provérbios) têm outra página, de duas colunas com linhas partidas ao meio, e outros acentos. Neles, cada
 leitor de prosa continua o treino: ps lê Jó e Provérbios depois de treinar em Salmos, e jp faz o contrário. Para a leitura A o texto é o
 MAM, e para a B, Leningrado. As páginas com Salmos 1 a 15 não entram em treino nenhum: servem para calibrar.
+
+Jó e Provérbios têm poucos exemplos de alguns acentos (iluy, ole, galgal), e jp os perde nos Salmos. Por isso os Salmos também se dividem:
+s1 parte de jp, treina ainda nos Salmos 73 a 150 e lê os Salmos 1 a 72; s2 faz o contrário. O Salmo 108 repete trechos do 57 e do 60: nem
+um nem outros entram no treino de quem lê o par.
 """
 import collections, csv, glob, hashlib, json, os, subprocess, sys, urllib.request
 
@@ -27,12 +31,16 @@ import alinhar as L
 TEXTO, LISTA = 'near-aleppo', os.path.join(AQUI, 'treinos', 'codice.csv')
 METADES = {'1': '1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr'.split(), '2': 'Deut Josh Judg Isa Jer Ezek Hos Joel Amos Obad Jonah Mic Nah Hab'.split()}
 POETICOS = {'ps': ['Ps'], 'jp': ['Job', 'Prov']}
+SALMOS = {'s1': set(range(73, 151)) - {108}, 's2': set(range(1, 73)) - {57, 60}}      # os Salmos em que cada um treina
 DE_FORA = {'485', '486', '487', '488'}                      # Salmos 1 a 15
 # {metade: (livros, texto, lista de linhas, modelo de partida)}. Cada um parte do leitor que não leu trechos paralelos: Sl 96 e 105 estão em 1 Crônicas
 TREINOS = {m: (v, TEXTO, LISTA, None) for m, v in METADES.items()}
 for _m, _v in POETICOS.items():
     for _p, _t in (('a', 'mam'), ('b', 'leningrado')):
         TREINOS[f'{_m}-{_p}'] = (_v, _t, os.path.join(AQUI, 'treinos', f'poeticos-{_t}.csv'), 'modelo.json' if _p == 'b' else 'modelo-codice-1.json' if _m == 'ps' else 'modelo-codice-2.json')
+for _p, _t in (('a', 'mam'), ('b', 'leningrado')):
+    for _m in SALMOS:
+        TREINOS[f'{_m}-{_p}'] = (['Ps', 'Job', 'Prov'], _t, os.path.join(AQUI, 'treinos', f'poeticos-{_t}.csv'), f'modelo-jp-{_p}.json')
 URL = 'https://upload.wikimedia.org/wikipedia/commons/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf'
 PDF = os.path.join(RAIZ, 'fotos-do-codice', 'codice.pdf')
 CAMPOS = 'pagina livro coluna linha x0 x1 topo base g ini fim custo'.split()
@@ -322,7 +330,8 @@ def preparar(metade, pasta):
     for x in todas:
         if lista != LISTA and (x['pagina'] in DE_FORA or quantas[x['pagina'], x['livro']] < 5):      # um pedaço ou dois de outro livro: acaso
             continue
-        if x['livro'] in P:
+        s = SALMOS.get(metade.split('-')[0]) if x['livro'] == 'Ps' else None
+        if x['livro'] in P and (not s or {int(w[0].split('.')[1]) for w in P['Ps'][int(x['ini']):int(x['fim'])]} <= s):
             por[x['pagina']].append(x)
         else:
             outra.add(x['pagina'])

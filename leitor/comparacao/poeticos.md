@@ -32,3 +32,13 @@ Os quatro leitores continuaram o treino a partir dos anteriores, com os recortes
 Pontos em que `jp-a` e `jp-b` divergem: 376 antes, 323 agora; em que concordam contra o MAM: 55 antes, 61 agora.
 Com `ps-a` e `ps-b`: 301 e 265; 34 e 32. Salmos serão lidos por `jp`, e Jó e Provérbios por `ps`; a medida de `ps` em Salmos é, por
 isso, mais favorável do que a leitura que ele fará.
+
+## Calibração pela foto em Salmos 1 a 14 (27/12/2026)
+
+Um revisor respondeu 120 pontos sorteados, sem saber de que tipo era cada um ([pontos](../calibracao/salmos-1-14.json), [respostas](../calibracao/salmos-1-14-revisor-1.json)).
+
+- Nos 60 em que `jp-a`, `jp-b` e Leningrado concordam, o revisor confirmou todos, dois deles só numa segunda olhada. Com essa amostra, os erros que ninguém aponta ficam abaixo de uns 5%.
+- Nos 57 em que divergem, fora o ḥolam do Nome, Leningrado estava certo em 46, `jp-a` em 28 e `jp-b` em 20. Com os dois leitores de acordo contra Leningrado (17), Leningrado estava certo em 11.
+- Os leitores perdem acentos raros, de que Jó e Provérbios têm poucos exemplos. Leningrado, `jp-a` e `jp-b`: iluy 18, 7 e 4; galgal 26, 9 e 6; ole 37, 33 e 14.
+
+Por isso os leitores de Salmos passam a treinar também na outra metade dos Salmos (`s1` e `s2`, em `leitor/codice.py`).
