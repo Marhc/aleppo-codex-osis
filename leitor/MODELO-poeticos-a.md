@@ -9,7 +9,7 @@ Serve como uma das leituras do método, a ser comparada; não como texto final. 
 
 A Kraken 7.3 model that reads letters, vowels and accents in the poetic books of the Aleppo Codex (Psalms, Job and Proverbs), trained with the MAM text. There are two, each meant only for the books it has not seen: `leitor-ps-a`, trained on Psalms, reads Job and Proverbs; `leitor-jp-a`, trained on Job and Proverbs, reads Psalms. They continue the training of `leitor-codice-1` (`ps-a`) and `leitor-codice-2` (`jp-a`). Accuracy on Psalms 1 to 14, kept out of every training and measured against MAM: 98.33% (`ps-a`) and 97.44% (`jp-a`). Meant as one reading to be compared, not as a final text. Having learned from an edition, it tends to repeat the expected form where the codex may differ.
 
-**Licença / License: CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/). Projeto / project: https://github.com/Marhc/aleppo-codex-osis. Diferente do código do repositório, que é MIT.
+**Licença / License: CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/). © 2026 Marcio Henrique Coutinho. Diferente do código do repositório, que é MIT.
 
 Obra derivada de / derived from:
 
