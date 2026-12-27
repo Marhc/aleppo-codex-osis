@@ -545,7 +545,8 @@ def divergencias_qere(col, dados=None):
     A, B, C, dono, ab, ac, qeres = dados or preparar(col)
     so_controle = arranjo(col).get('margem') == 'qere do controle'
     junto = so_controle or continua(col['coluna'], 'B')    # sem palavras em B, a nota se ancora nas de A
-    ma, mb = ({}, {}) if so_controle else (margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B))
+    # sem leitura completa da margem, A-margem.txt traz só o qere achado nela que o controle não tem
+    ma, mb = (margem(col['coluna'], 'A', A) or {}, {}) if so_controle else (margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B))
     if ma is None or mb is None:
         return {}, [], False
     ps = palavras(A)
@@ -1969,6 +1970,8 @@ def registrar(nome, letra, leitor, versao, instrucao=None, **extra):
         raise SystemExit('uso: registrar COLUNA A|B|A-margem|B-margem LEITOR VERSAO')
     guia = 'margem.md' if 'margem' in letra else 'leitura.md'
     S = leitura(nome, 'A' if 'margem' in letra and continua(nome, letra[0]) else letra[0])
+    if guia == 'margem.md' and continua(nome, 'A'):          # leitura sem espaços: as palavras vêm do controle
+        S = preparar(col)[0]
     if not S or guia == 'margem.md' and margem(nome, letra[0], S) is None:
         raise SystemExit('a leitura está vazia; se a margem não traz qere, escreva "nenhuma"')
     if os.path.exists(P('leituras', nome, letra + '.json')):
