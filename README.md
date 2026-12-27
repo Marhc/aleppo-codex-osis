@@ -119,4 +119,4 @@ CC0 does not require credit, but please cite the edition you used. Each book and
 
 The control text (OSHB, CC BY 4.0) is downloaded, not redistributed, but short excerpts appear in `divergencias/` and `revisao/`: Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.
 
-The repository contains no images. The rights to the photographs are stated inconsistently by their sources, and the Ben-Zvi Institute claims copyright; please do not add images or crops.
+**Images.** We use the files on Wikimedia Commons, the ones Hebrew Wikisource uses; the main one is the [full PDF of the codex](https://commons.wikimedia.org/wiki/File:1_Aleppo_Codex_FULL_high-resolution.pdf), made from the images at the [Internet Archive](https://archive.org/details/Aleppo_Codex). Photographs: Ardon Bar-Hama. The terms of use are on the page of each file. The repository contains no images, only their addresses; please do not add images or crops.
