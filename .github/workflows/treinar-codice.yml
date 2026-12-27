@@ -4,7 +4,7 @@ name: treinar-codice
 on:
   workflow_dispatch:
     inputs:
-      metade: {description: metade do códice, type: choice, options: ['1', '2', ps-a, jp-a, ps-b, jp-b], required: true}
+      metade: {description: metade do códice, type: choice, options: ['1', '2', ps-a, jp-a, ps-b, jp-b, s1-a, s2-a, s1-b, s2-b], required: true}
       etapa: {description: número da etapa, default: '1'}
       anterior: {description: execução da etapa anterior (vazio na primeira)}
 permissions:
