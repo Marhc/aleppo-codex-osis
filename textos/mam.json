@@ -1,6 +1,6 @@
 {
  "nome": "Miqra according to the Masorah (MAM-parsed-plus, de Ben Denckla)",
- "licenca": "CC BY-SA 4.0. Atribuição: Hebrew Wikisource, Miqra according to the Masorah. Usado só para medir por fora os livros que o near-Aleppo não traz; não entra em treino, leituras, controle nem decisões.",
+ "licenca": "CC BY-SA 4.0. Atribuição: Hebrew Wikisource, Miqra according to the Masorah. Usado para medir por fora os livros que o near-Aleppo não traz e para treinar o leitor A dos livros poéticos (leitor-ps-a e leitor-jp-a); não entra em leituras, controle nem decisões.",
  "formato": "mam-json",
  "url": "https://raw.githubusercontent.com/bdenckla/MAM-basics/{commit}/MAM-parsed/plus/{livro}.json",
  "commit": "8fa685339f7aa7f6cefe043b2a59985ba6ab7d0c",
