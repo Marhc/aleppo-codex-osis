@@ -17,3 +17,18 @@ Letras em que os dois leitores concordam entre si, mas não com o MAM: 240 com o
 
 As meias linhas passaram a procurar a altura e a inclinação em que melhor se leem (`ajustar`, em `leitor/codice.py`), porque a página
 se curva. Os treinos desta medida ainda usaram os recortes antigos.
+
+## Segunda medida (27/12/2026)
+
+Os quatro leitores continuaram o treino a partir dos anteriores, com os recortes novos. Mesmos 125 versículos.
+
+| Leitor | Letras | Vogais | Acentos | Acerto | Antes |
+|---|---|---|---|---|---|
+| ps-a | 62 | 41 | 44 | 98,33% | 98,05% |
+| jp-a | 79 | 59 | 87 | 97,44% | 97,15% |
+| ps-b | 70 | 106 | 68 | 97,22% | 96,94% |
+| jp-b | 95 | 119 | 114 | 96,27% | 95,90% |
+
+Pontos em que `jp-a` e `jp-b` divergem: 376 antes, 323 agora; em que concordam contra o MAM: 55 antes, 61 agora.
+Com `ps-a` e `ps-b`: 301 e 265; 34 e 32. Salmos serão lidos por `jp`, e Jó e Provérbios por `ps`; a medida de `ps` em Salmos é, por
+isso, mais favorável do que a leitura que ele fará.
