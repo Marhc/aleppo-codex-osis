@@ -193,6 +193,32 @@ def achar_poeticos(faixa, prefixo):
             w.writerows(ls)
 
 
+def ajustar(pedacos, fotos, modelo):
+    """A página se curva, e a altura achada para a coluna pode cair entre duas linhas. Cada pedaço experimenta alturas e inclinações vizinhas e
+    fica com aquela em que o leitor de prosa tem mais letras com mais certeza."""
+    from PIL import Image
+    from kraken.configs import RecognitionInferenceConfig
+    from kraken.tasks import RecognitionTaskModel
+    import treinar as R
+    net, out = RecognitionTaskModel.load_model(modelo), []
+    for n, arq in fotos.items():
+        im, qs, tent = Image.open(arq).convert('RGB'), [q for q in pedacos if q['pagina'] == n], []
+        for i, q in enumerate(qs):
+            alt = q['base'] - q['topo']
+            for d in (0, -.35, .35, -.7, .7, -1, 1):
+                for g in (0, -.015, .015):
+                    y = round(d * alt - g * (q['x1'] - q['x0']) / 2)
+                    tent.append((i, d, g, dict(q, topo=q['topo'] + y, base=q['base'] + y, g=round(float(q['g']) + g, 4))))
+        nota = {}
+        for (i, d, g, q), r in zip(tent, net.predict(im, R.segmentacao(arq, [t[3] for t in tent], R.CIMA, R.BAIXO), RecognitionInferenceConfig())):
+            v = sum(c for x, c in zip(r.prediction, r.confidences) if 'א' <= x <= 'ת') - (0 if not d and not g else 1.5)     # só muda se valer a pena
+            if i not in nota or v > nota[i][0]:
+                nota[i] = v, dict(q, desvio=d, giro=g)
+        out += [nota[i][1] for i in range(len(qs))]
+        print(n, 'pedaços', len(qs), 'mudados', sum(1 for v, q in nota.values() if q['desvio'] or q['giro']), flush=True)
+    return out
+
+
 def ler_poeticos(modelos, destino, faixa='485-488'):
     """Lê as páginas que ficaram fora dos treinos com os leitores de prosa em uso e com os modelos da pasta. Serve para medir; nada entra em leituras/."""
     import cv2
@@ -211,6 +237,7 @@ def ler_poeticos(modelos, destino, faixa='485-488'):
         fotos[n] = os.path.join('trabalho', f'{n}.jpg')
         foto(pdf, n, 2 * LARGURA).save(fotos[n], quality=95)
         pedacos += [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in pagina.segmentar(cv2.imread(fotos[n]), True, nome=n, duas=True)]
+    pedacos = ajustar(pedacos, fotos, quem['leitor-codice-1-v1'])
     leituras = {}
     for nome, arq in quem.items():
         ler, leituras[nome] = R.leitor(arq), []
