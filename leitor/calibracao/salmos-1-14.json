@@ -1,0 +1,854 @@
+{
+ "leitores": [
+  "leitor-jp-a-v1",
+  "leitor-jp-b-v1"
+ ],
+ "versiculos": 130,
+ "letras": {
+  "iguais": 3869,
+  "divergem": 383,
+  "nome": 56
+ },
+ "pontos": {
+  "Ps-p485:bba34e30f8": {
+   "v": "Ps.1.1",
+   "tipo": "iguais",
+   "A": "י",
+   "B": "י",
+   "controle": "י"
+  },
+  "Ps-p485:dc7e245634": {
+   "v": "Ps.1.2",
+   "tipo": "iguais",
+   "A": "וֹ",
+   "B": "וֹ",
+   "controle": "וֹ"
+  },
+  "Ps-p485:82dc119f09": {
+   "v": "Ps.1.2",
+   "tipo": "iguais",
+   "A": "ת֥",
+   "B": "ת֥",
+   "controle": "ת֥"
+  },
+  "Ps-p485:bb2ae3f091": {
+   "v": "Ps.1.3",
+   "tipo": "iguais",
+   "A": "ץ֘",
+   "B": "ץ֘",
+   "controle": "ץ֮"
+  },
+  "Ps-p485:1ed1c56228": {
+   "v": "Ps.1.3",
+   "tipo": "divergem",
+   "A": "ת֑",
+   "B": "ת֗",
+   "controle": "ת֪"
+  },
+  "Ps-p485:7e1d2d3435": {
+   "v": "Ps.1.3",
+   "tipo": "divergem",
+   "A": "י֨",
+   "B": "י֜",
+   "controle": "י֨"
+  },
+  "Ps-p485:380a9db7a5": {
+   "v": "Ps.1.4",
+   "tipo": "divergem",
+   "A": "אֲ֥",
+   "B": "אֲ",
+   "controle": "אֲֽ"
+  },
+  "Ps-p485:51a9a4c90a": {
+   "v": "Ps.1.5",
+   "tipo": "iguais",
+   "A": "ן",
+   "B": "ן",
+   "controle": "ן"
+  },
+  "Ps-p485:9acb39e564": {
+   "v": "Ps.1.5",
+   "tipo": "iguais",
+   "A": "שָׁ",
+   "B": "שָׁ",
+   "controle": "שָׁ"
+  },
+  "Ps-p485:e073d3cdf5": {
+   "v": "Ps.2.1",
+   "tipo": "iguais",
+   "A": "מִּ֗",
+   "B": "מִּ֗",
+   "controle": "מִּ֗"
+  },
+  "Ps-p485:f508e223d1": {
+   "v": "Ps.2.5",
+   "tipo": "iguais",
+   "A": "לֵ֣",
+   "B": "לֵ֣",
+   "controle": "לֵ֣"
+  },
+  "Ps-p485:397139fa65": {
+   "v": "Ps.2.6",
+   "tipo": "divergem",
+   "A": "י֗",
+   "B": "יּ֗",
+   "controle": "יּ֗"
+  },
+  "Ps-p485:fb72502a3e": {
+   "v": "Ps.2.6",
+   "tipo": "divergem",
+   "A": "ז",
+   "B": "ן",
+   "controle": "ן"
+  },
+  "Ps-p485:07f073b5d4": {
+   "v": "Ps.2.8",
+   "tipo": "divergem",
+   "A": "זָּ",
+   "B": "וָּ",
+   "controle": "זָּ"
+  },
+  "Ps-p485:8b9c9c93f2": {
+   "v": "Ps.2.10",
+   "tipo": "divergem",
+   "A": "יְ֖",
+   "B": "וְ֖",
+   "controle": "וְ֭"
+  },
+  "Ps-p485:4488ef5f48": {
+   "v": "Ps.3.2",
+   "tipo": "iguais",
+   "A": "לָ֥",
+   "B": "לָ֥",
+   "controle": "לָֽ"
+  },
+  "Ps-p485:6dc36a12a0": {
+   "v": "Ps.3.3",
+   "tipo": "divergem",
+   "A": "יִ֥",
+   "B": "יְ֥",
+   "controle": "יְֽ"
+  },
+  "Ps-p485:e6e6511112": {
+   "v": "Ps.3.3",
+   "tipo": "divergem",
+   "A": "הִ",
+   "B": "הִ",
+   "controle": "הִ֬"
+  },
+  "Ps-p485:18ae76d544": {
+   "v": "Ps.3.6",
+   "tipo": "iguais",
+   "A": "אֲ",
+   "B": "אֲ",
+   "controle": "אֲ"
+  },
+  "Ps-p485:94b5f5cf96": {
+   "v": "Ps.3.6",
+   "tipo": "divergem",
+   "A": "אִ֫",
+   "B": "אִ",
+   "controle": "אִ֫"
+  },
+  "Ps-p485:36a605f9e6": {
+   "v": "Ps.3.9",
+   "tipo": "divergem",
+   "A": "לַ֥",
+   "B": "לַ֥",
+   "controle": "לַ"
+  },
+  "Ps-p485:13c22de8db": {
+   "v": "Ps.4.2",
+   "tipo": "divergem",
+   "A": "לֹ",
+   "B": "לֹ",
+   "controle": "לֹ֘"
+  },
+  "Ps-p485:1ab75a4d47": {
+   "v": "Ps.4.2",
+   "tipo": "iguais",
+   "A": "לָּ",
+   "B": "לָּ",
+   "controle": "לָּ"
+  },
+  "Ps-p485:284410e6b2": {
+   "v": "Ps.4.3",
+   "tipo": "divergem",
+   "A": "מֶ",
+   "B": "מֶ",
+   "controle": "מֶ֬"
+  },
+  "Ps-p485:788752a5b2": {
+   "v": "Ps.4.4",
+   "tipo": "divergem",
+   "A": "ן",
+   "B": "ן",
+   "controle": "ו"
+  },
+  "Ps-p486:10339970f6": {
+   "v": "Ps.4.6",
+   "tipo": "iguais",
+   "A": "דֶ",
+   "B": "דֶ",
+   "controle": "דֶ"
+  },
+  "Ps-p486:aa1e32d667": {
+   "v": "Ps.4.7",
+   "tipo": "divergem",
+   "A": "נ",
+   "B": "נ",
+   "controle": "נ֫"
+  },
+  "Ps-p486:c75b7b8331": {
+   "v": "Ps.5.3",
+   "tipo": "iguais",
+   "A": "שִׁ֤",
+   "B": "שִׁ֤",
+   "controle": "שִׁ֤"
+  },
+  "Ps-p486:758a7c2088": {
+   "v": "Ps.5.3",
+   "tipo": "iguais",
+   "A": "וֹ",
+   "B": "וֹ",
+   "controle": "וֹ"
+  },
+  "Ps-p486:6ad5e9a9da": {
+   "v": "Ps.5.3",
+   "tipo": "iguais",
+   "A": "ךָ",
+   "B": "ךָ",
+   "controle": "ךָ"
+  },
+  "Ps-p486:2251547312": {
+   "v": "Ps.5.4",
+   "tipo": "divergem",
+   "A": "אֶ",
+   "B": "אֶ֥",
+   "controle": "אֶֽ"
+  },
+  "Ps-p486:6f2dd6116a": {
+   "v": "Ps.5.5",
+   "tipo": "divergem",
+   "A": "תָּ",
+   "B": "תָ",
+   "controle": "תָּ"
+  },
+  "Ps-p486:e1111a695d": {
+   "v": "Ps.5.8",
+   "tipo": "divergem",
+   "A": "אֲ",
+   "B": "חֲ",
+   "controle": "אֲ"
+  },
+  "Ps-p486:9b87ad4ee9": {
+   "v": "Ps.5.8",
+   "tipo": "iguais",
+   "A": "ךָ",
+   "B": "ךָ",
+   "controle": "ךָ"
+  },
+  "Ps-p486:c4c0c4312d": {
+   "v": "Ps.5.9",
+   "tipo": "divergem",
+   "A": "הַ",
+   "B": "הְַ",
+   "controle": "הַ"
+  },
+  "Ps-p486:260f120d94": {
+   "v": "Ps.5.9",
+   "tipo": "divergem",
+   "A": "יְ",
+   "B": "לְ",
+   "controle": "לְ"
+  },
+  "Ps-p486:a44936fb98": {
+   "v": "Ps.5.11",
+   "tipo": "divergem",
+   "A": "מּ",
+   "B": "מּ",
+   "controle": "מֹּ"
+  },
+  "Ps-p486:8220e1f3f6": {
+   "v": "Ps.5.11",
+   "tipo": "divergem",
+   "A": "תֵ֫",
+   "B": "תֵ",
+   "controle": "תֵ֫"
+  },
+  "Ps-p486:2d54564a73": {
+   "v": "Ps.5.13",
+   "tipo": "divergem",
+   "A": "כִּ֥",
+   "B": "כִּ",
+   "controle": "כִּֽ"
+  },
+  "Ps-p486:7738076137": {
+   "v": "Ps.6.2",
+   "tipo": "divergem",
+   "A": "∅",
+   "B": "י",
+   "controle": "י"
+  },
+  "Ps-p486:f23d33b669": {
+   "v": "Ps.6.2",
+   "tipo": "divergem",
+   "A": "סְּ",
+   "B": "קְּ",
+   "controle": "סְּ"
+  },
+  "Ps-p486:13022e8290": {
+   "v": "Ps.6.4",
+   "tipo": "divergem",
+   "A": "בְ",
+   "B": "כְ",
+   "controle": "בְ"
+  },
+  "Ps-p486:f94adeab1d": {
+   "v": "Ps.6.4",
+   "tipo": "iguais",
+   "A": "מְ",
+   "B": "מְ",
+   "controle": "מְ"
+  },
+  "Ps-p486:365fb98097": {
+   "v": "Ps.6.4",
+   "tipo": "divergem",
+   "A": "אֹ֑",
+   "B": "א֑",
+   "controle": "אֹ֑"
+  },
+  "Ps-p486:7fed74238f": {
+   "v": "Ps.6.4",
+   "tipo": "divergem",
+   "A": "וִ",
+   "B": "וְ",
+   "controle": "וְ"
+  },
+  "Ps-p486:b1fb072a1a": {
+   "v": "Ps.6.7",
+   "tipo": "iguais",
+   "A": "י",
+   "B": "י",
+   "controle": "י"
+  },
+  "Ps-p486:c151fc6686": {
+   "v": "Ps.6.7",
+   "tipo": "iguais",
+   "A": "בְ",
+   "B": "בְ",
+   "controle": "בְ"
+  },
+  "Ps-p486:7805f7b735": {
+   "v": "Ps.6.8",
+   "tipo": "divergem",
+   "A": "רְ",
+   "B": "רֲ",
+   "controle": "רְ"
+  },
+  "Ps-p486:25efbe6714": {
+   "v": "Ps.6.10",
+   "tipo": "nome",
+   "A": "הֹ",
+   "B": "ה",
+   "controle": "ה"
+  },
+  "Ps-p486:74eb3ea6c0": {
+   "v": "Ps.6.11",
+   "tipo": "divergem",
+   "A": "יֵ֤",
+   "B": "יֵ",
+   "controle": "יֵ"
+  },
+  "Ps-p486:8ecc3c1163": {
+   "v": "Ps.6.11",
+   "tipo": "iguais",
+   "A": "בָּ",
+   "B": "בָּ",
+   "controle": "בָּ"
+  },
+  "Ps-p486:20bd844750": {
+   "v": "Ps.6.11",
+   "tipo": "iguais",
+   "A": "ל",
+   "B": "ל",
+   "controle": "ל"
+  },
+  "Ps-p486:18f5ba9344": {
+   "v": "Ps.7.2",
+   "tipo": "iguais",
+   "A": "סִ֑",
+   "B": "סִ֑",
+   "controle": "סִ֑"
+  },
+  "Ps-p486:24c335553e": {
+   "v": "Ps.7.5",
+   "tipo": "iguais",
+   "A": "צ",
+   "B": "צ",
+   "controle": "צ"
+  },
+  "Ps-p486:58501cf664": {
+   "v": "Ps.7.5",
+   "tipo": "divergem",
+   "A": "רְ",
+   "B": "רֲ",
+   "controle": "רְ"
+  },
+  "Ps-p486:e3a9f86d9e": {
+   "v": "Ps.7.7",
+   "tipo": "iguais",
+   "A": "ךָ",
+   "B": "ךָ",
+   "controle": "ךָ"
+  },
+  "Ps-p486:4659c99c2a": {
+   "v": "Ps.7.11",
+   "tipo": "divergem",
+   "A": "יִ",
+   "B": "לֹ",
+   "controle": "לֹ"
+  },
+  "Ps-p486:69c810f406": {
+   "v": "Ps.7.11",
+   "tipo": "iguais",
+   "A": "רֵ",
+   "B": "רֵ",
+   "controle": "רֵ"
+  },
+  "Ps-p486:a6cc3a7ecf": {
+   "v": "Ps.7.11",
+   "tipo": "iguais",
+   "A": "לֵ֥",
+   "B": "לֵ֥",
+   "controle": "לֵֽ"
+  },
+  "Ps-p486:6f56020247": {
+   "v": "Ps.7.16",
+   "tipo": "divergem",
+   "A": "יִּ",
+   "B": "יֹּ",
+   "controle": "יִּ"
+  },
+  "Ps-p486:7289be6c0e": {
+   "v": "Ps.7.17",
+   "tipo": "divergem",
+   "A": "כ֥",
+   "B": "ח֥",
+   "controle": "ס֥"
+  },
+  "Ps-p487:bf4e4e0edf": {
+   "v": "Ps.8.1",
+   "tipo": "iguais",
+   "A": "מ֥",
+   "B": "מ֥",
+   "controle": "מ֥"
+  },
+  "Ps-p487:ab4b90c143": {
+   "v": "Ps.8.4",
+   "tipo": "iguais",
+   "A": "תָּ",
+   "B": "תָּ",
+   "controle": "תָּ"
+  },
+  "Ps-p487:7472cd39ff": {
+   "v": "Ps.8.5",
+   "tipo": "divergem",
+   "A": "וְ",
+   "B": "זְ",
+   "controle": "זְ"
+  },
+  "Ps-p487:0473276712": {
+   "v": "Ps.8.8",
+   "tipo": "iguais",
+   "A": "דָ֥",
+   "B": "דָ֥",
+   "controle": "דָֽ"
+  },
+  "Ps-p487:cabe235fa4": {
+   "v": "Ps.8.9",
+   "tipo": "iguais",
+   "A": "ר",
+   "B": "ר",
+   "controle": "ר"
+  },
+  "Ps-p487:a144cf1c9c": {
+   "v": "Ps.9.1",
+   "tipo": "divergem",
+   "A": "יְ",
+   "B": "זְ",
+   "controle": "זְ"
+  },
+  "Ps-p487:2f22268cb5": {
+   "v": "Ps.9.1",
+   "tipo": "divergem",
+   "A": "רָ",
+   "B": "רָ",
+   "controle": "דָ"
+  },
+  "Ps-p487:77fad9b830": {
+   "v": "Ps.9.3",
+   "tipo": "iguais",
+   "A": "וְ",
+   "B": "וְ",
+   "controle": "וְ"
+  },
+  "Ps-p487:d519a3cb7d": {
+   "v": "Ps.9.5",
+   "tipo": "iguais",
+   "A": "כִ",
+   "B": "כִ",
+   "controle": "כִ"
+  },
+  "Ps-p487:0f2194b37e": {
+   "v": "Ps.9.6",
+   "tipo": "iguais",
+   "A": "וֹ",
+   "B": "וֹ",
+   "controle": "וֹ"
+  },
+  "Ps-p487:0c7b4c7cc1": {
+   "v": "Ps.9.6",
+   "tipo": "divergem",
+   "A": "כַּ֣",
+   "B": "בַּ֣",
+   "controle": "בַּ֣"
+  },
+  "Ps-p487:ac05beed13": {
+   "v": "Ps.9.8",
+   "tipo": "iguais",
+   "A": "מִּ",
+   "B": "מִּ",
+   "controle": "מִּ"
+  },
+  "Ps-p487:7074242e2e": {
+   "v": "Ps.9.8",
+   "tipo": "iguais",
+   "A": "פָּ֣",
+   "B": "פָּ֣",
+   "controle": "פָּ֣"
+  },
+  "Ps-p487:4d856db1b1": {
+   "v": "Ps.9.11",
+   "tipo": "iguais",
+   "A": "יְ",
+   "B": "יְ",
+   "controle": "יְ"
+  },
+  "Ps-p487:0a28c3ce41": {
+   "v": "Ps.9.13",
+   "tipo": "divergem",
+   "A": "רֵ֣",
+   "B": "∅",
+   "controle": "רֵ֣"
+  },
+  "Ps-p487:65ce5abaaa": {
+   "v": "Ps.9.14",
+   "tipo": "divergem",
+   "A": "שַּ֥",
+   "B": "שַּ֥",
+   "controle": "שַּׁ֥"
+  },
+  "Ps-p487:944c6bf926": {
+   "v": "Ps.9.20",
+   "tipo": "iguais",
+   "A": "יִ֗",
+   "B": "יִ֗",
+   "controle": "יִ֗"
+  },
+  "Ps-p487:bdc94c632b": {
+   "v": "Ps.9.21",
+   "tipo": "iguais",
+   "A": "ם",
+   "B": "ם",
+   "controle": "ם"
+  },
+  "Ps-p487:3e2d4470db": {
+   "v": "Ps.9.21",
+   "tipo": "divergem",
+   "A": "הֵ֣",
+   "B": "הֵ֖",
+   "controle": "הֵ֣"
+  },
+  "Ps-p487:8597225dd2": {
+   "v": "Ps.10.5",
+   "tipo": "divergem",
+   "A": "כָ֜",
+   "B": "כָ֜",
+   "controle": "כָ֨"
+  },
+  "Ps-p487:1b6b15f4ab": {
+   "v": "Ps.10.5",
+   "tipo": "divergem",
+   "A": "י",
+   "B": "י",
+   "controle": "מִ֭"
+  },
+  "Ps-p487:5240a3e6b7": {
+   "v": "Ps.10.6",
+   "tipo": "divergem",
+   "A": "עִ",
+   "B": "שׂ",
+   "controle": "ע"
+  },
+  "Ps-p487:a8af201a73": {
+   "v": "Ps.10.7",
+   "tipo": "iguais",
+   "A": "פִּ֣",
+   "B": "פִּ֣",
+   "controle": "פִּ֣"
+  },
+  "Ps-p487:fe89b1a8a9": {
+   "v": "Ps.10.8",
+   "tipo": "iguais",
+   "A": "ם",
+   "B": "ם",
+   "controle": "ם"
+  },
+  "Ps-p487:aa1a0eceb5": {
+   "v": "Ps.10.9",
+   "tipo": "iguais",
+   "A": "יֶ֖",
+   "B": "יֶ֖",
+   "controle": "יֶ֭"
+  },
+  "Ps-p487:2945797558": {
+   "v": "Ps.10.9",
+   "tipo": "iguais",
+   "A": "טֹ֥",
+   "B": "טֹ֥",
+   "controle": "טֹ֥"
+  },
+  "Ps-p487:ed08d65ea6": {
+   "v": "Ps.10.12",
+   "tipo": "iguais",
+   "A": "שְׁ",
+   "B": "שְׁ",
+   "controle": "שְׁ"
+  },
+  "Ps-p487:9b4fad993c": {
+   "v": "Ps.10.13",
+   "tipo": "divergem",
+   "A": "תִ",
+   "B": "תִ",
+   "controle": "תִּ"
+  },
+  "Ps-p488:3778bdf61e": {
+   "v": "Ps.11.1",
+   "tipo": "divergem",
+   "A": "נ֜",
+   "B": "נ֜",
+   "controle": "נ֗֝"
+  },
+  "Ps-p488:777965deff": {
+   "v": "Ps.11.1",
+   "tipo": "divergem",
+   "A": "י",
+   "B": "י",
+   "controle": "ו"
+  },
+  "Ps-p488:93b53884c5": {
+   "v": "Ps.11.2",
+   "tipo": "iguais",
+   "A": "ת",
+   "B": "ת",
+   "controle": "ת"
+  },
+  "Ps-p488:fa6994f9fa": {
+   "v": "Ps.11.2",
+   "tipo": "divergem",
+   "A": "נֲ",
+   "B": "נְ",
+   "controle": "נְ"
+  },
+  "Ps-p488:0848ab4125": {
+   "v": "Ps.11.2",
+   "tipo": "iguais",
+   "A": "עַ",
+   "B": "עַ",
+   "controle": "עַ"
+  },
+  "Ps-p488:1d88adba2e": {
+   "v": "Ps.11.3",
+   "tipo": "divergem",
+   "A": "יֵ",
+   "B": "יֵ",
+   "controle": "יֵֽ"
+  },
+  "Ps-p488:6bf68a8af1": {
+   "v": "Ps.11.3",
+   "tipo": "iguais",
+   "A": "ל",
+   "B": "ל",
+   "controle": "ל"
+  },
+  "Ps-p488:8d518a9559": {
+   "v": "Ps.11.4",
+   "tipo": "nome",
+   "A": "הֹ",
+   "B": "ה",
+   "controle": "ה"
+  },
+  "Ps-p488:98de44bff0": {
+   "v": "Ps.11.4",
+   "tipo": "divergem",
+   "A": "בְּ֥",
+   "B": "בְּ",
+   "controle": "בְּֽ"
+  },
+  "Ps-p488:799266d871": {
+   "v": "Ps.12.3",
+   "tipo": "divergem",
+   "A": "א",
+   "B": "אֹ",
+   "controle": "א"
+  },
+  "Ps-p488:6ac824cacc": {
+   "v": "Ps.12.3",
+   "tipo": "iguais",
+   "A": "וֹ",
+   "B": "וֹ",
+   "controle": "וֹ"
+  },
+  "Ps-p488:48f91beb5f": {
+   "v": "Ps.12.4",
+   "tipo": "iguais",
+   "A": "דֹ",
+   "B": "דֹ",
+   "controle": "דֹ"
+  },
+  "Ps-p488:cf2608c6ca": {
+   "v": "Ps.12.6",
+   "tipo": "iguais",
+   "A": "עֲ",
+   "B": "עֲ",
+   "controle": "עֲ"
+  },
+  "Ps-p488:15fd23a1c5": {
+   "v": "Ps.12.6",
+   "tipo": "nome",
+   "A": "הֹ",
+   "B": "ה",
+   "controle": "ה"
+  },
+  "Ps-p488:7326e73f71": {
+   "v": "Ps.12.7",
+   "tipo": "iguais",
+   "A": "לָ",
+   "B": "לָ",
+   "controle": "לָ"
+  },
+  "Ps-p488:6f98bb71e1": {
+   "v": "Ps.13.1",
+   "tipo": "iguais",
+   "A": "נַ",
+   "B": "נַ",
+   "controle": "נַ"
+  },
+  "Ps-p488:b360844d0e": {
+   "v": "Ps.13.2",
+   "tipo": "iguais",
+   "A": "נִּ",
+   "B": "נִּ",
+   "controle": "נִּ"
+  },
+  "Ps-p488:69b1e33096": {
+   "v": "Ps.13.3",
+   "tipo": "iguais",
+   "A": "צ֡",
+   "B": "צ֡",
+   "controle": "צ֡"
+  },
+  "Ps-p488:d842886dc4": {
+   "v": "Ps.13.6",
+   "tipo": "iguais",
+   "A": "סְ",
+   "B": "סְ",
+   "controle": "סְ"
+  },
+  "Ps-p488:fab5a7a7b2": {
+   "v": "Ps.13.6",
+   "tipo": "divergem",
+   "A": "גֵ֣",
+   "B": "ג",
+   "controle": "גֵ֥"
+  },
+  "Ps-p488:05f28cdd61": {
+   "v": "Ps.13.6",
+   "tipo": "divergem",
+   "A": "ד",
+   "B": "לֵ֥",
+   "controle": "ל"
+  },
+  "Ps-p488:98e9f53a61": {
+   "v": "Ps.13.6",
+   "tipo": "divergem",
+   "A": "בִּ",
+   "B": "בִּ",
+   "controle": "בִּֽ"
+  },
+  "Ps-p488:2e905ac2e9": {
+   "v": "Ps.14.1",
+   "tipo": "iguais",
+   "A": "אָ֘",
+   "B": "אָ֘",
+   "controle": "אָ֘"
+  },
+  "Ps-p488:227424a54f": {
+   "v": "Ps.14.1",
+   "tipo": "iguais",
+   "A": "ת",
+   "B": "ת",
+   "controle": "ת"
+  },
+  "Ps-p488:c773d07ddb": {
+   "v": "Ps.14.2",
+   "tipo": "divergem",
+   "A": "יְ֥",
+   "B": "יְ",
+   "controle": "יְֽ"
+  },
+  "Ps-p488:13225d2941": {
+   "v": "Ps.14.3",
+   "tipo": "iguais",
+   "A": "י",
+   "B": "י",
+   "controle": "י"
+  },
+  "Ps-p488:82cb189082": {
+   "v": "Ps.14.4",
+   "tipo": "divergem",
+   "A": "לֵ",
+   "B": "לֵ",
+   "controle": "לֵ֫"
+  },
+  "Ps-p488:a97f0ee8f6": {
+   "v": "Ps.14.4",
+   "tipo": "iguais",
+   "A": "י",
+   "B": "י",
+   "controle": "י"
+  },
+  "Ps-p488:abce8157b6": {
+   "v": "Ps.14.4",
+   "tipo": "iguais",
+   "A": "ן",
+   "B": "ן",
+   "controle": "ן"
+  },
+  "Ps-p488:1267a17e8b": {
+   "v": "Ps.14.6",
+   "tipo": "iguais",
+   "A": "חְ",
+   "B": "חְ",
+   "controle": "חְ"
+  },
+  "Ps-p488:9739461fc8": {
+   "v": "Ps.14.7",
+   "tipo": "divergem",
+   "A": "ן֘",
+   "B": "ן",
+   "controle": "ן֮"
+  }
+ }
+}
