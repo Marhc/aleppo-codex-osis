@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Juízes / Aleppo Codex: Judges (completo)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.1">
 <verse osisID="Judg.1.1"><milestone type="column" n="41.2"/><milestone type="line" n="6"/><seg type="x-duvidosa">וַיְהִ֗י</seg> <seg type="x-duvidosa">אַחֲרֵי֙</seg> מ֣וֹת יְהוֹשֻׁ֔עַ <milestone type="line" n="7"/><seg type="x-duvidosa">וַֽיִּשְׁאֲלוּ֙</seg> בְּנֵ֣י יִשְׂרָאֵ֔ל בַּיהוָ֖ה <milestone type="line" n="8"/>לֵאמֹ֑ר מִ֣י יַעֲלֶה־לָּ֧נוּ אֶל־<milestone type="line" n="9"/>הַֽכְּנַעֲנִ֛י בַּתְּחִלָּ֖ה לְהִלָּ֥חֶם <milestone type="line" n="10"/>בּֽוֹ</verse>

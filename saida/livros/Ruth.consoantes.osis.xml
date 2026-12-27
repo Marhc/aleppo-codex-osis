@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Rute / Aleppo Codex: Ruth (consoantes)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ruth">
 <chapter osisID="Ruth.1">
 <verse osisID="Ruth.1.1"><milestone type="column" n="586.1"/><milestone type="line" n="1"/>ויהי בימי שפט השפטים <milestone type="line" n="2"/>ויהי רעב בארץ וילך איש <milestone type="line" n="3"/>מבית לחם יהודה לגור בשדי <milestone type="line" n="4"/>מואב הוא ואשתו ושני בניו</verse>

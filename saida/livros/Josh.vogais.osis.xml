@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Josué / Aleppo Codex: Joshua (vogais)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.1">
 <verse osisID="Josh.1.1"><milestone type="column" n="12.1"/><milestone type="line" n="1"/>וַיְהִי אַחֲרֵי מוֹת מֹשֶׁה עֶבֶד <milestone type="line" n="2"/>יְהוָה וַיֹּאמֶר יְהוָה אֶל יְהוֹשֻׁעַ <milestone type="line" n="3"/>בִּן נוּן מְשָׁרֵת מֹשֶׁה לֵאמֹר</verse>

@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Ezequiel / Aleppo Codex: Ezekiel (vogais)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.1">
 <verse osisID="Ezek.1.1"><milestone type="column" n="324.2"/><milestone type="line" n="15"/>וַיְהִי בִּשְׁלֹשִׁים שָׁנָה בָּרְבִיעִי <milestone type="line" n="16"/>בַּחֲמִשָּׁה לַחֹדֶשׁ וַאֲנִי בְתוֹךְ <milestone type="line" n="17"/><seg type="x-duvidosa">הַגּוֹלָה</seg> עַל נְהַר כְּבָר נִפְתְּחוּ <milestone type="line" n="18"/>הַשָּׁמַיִם וָאֶרְאֶה מַרְאוֹת <milestone type="line" n="19"/>אֱלֹהִים</verse>

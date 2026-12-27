@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Oseias / Aleppo Codex: Hosea (consoantes)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Hos">
 <chapter osisID="Hos.1">
 <verse osisID="Hos.1.1"><milestone type="column" n="379.3"/><milestone type="line" n="6"/>דבר יהוה אשר היה אל <milestone type="line" n="7"/><seg type="x-duvidosa">הושע</seg> בן בארי בימי עזיה <milestone type="line" n="8"/>יותם אחז יחזקיה מלכי <milestone type="line" n="9"/>יהודה ובימי ירבעם בן <milestone type="line" n="10"/>יואש מלך ישראל</verse>

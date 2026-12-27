@@ -1,5 +1,6 @@
 # Códice de Alepo: Oseias / Aleppo Codex: Hosea
 # Situação: automatico / Status: automatic
+# CC0 1.0. https://github.com/Marhc/aleppo-codex-osis
 # [?] depois da palavra: leitura incerta / uncertain reading
 # […]: folha perdida / lost leaf; ou trecho não achado / or passage not found
 # Nenhuma pessoa reviu este texto / No person has reviewed this text

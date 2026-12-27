@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Habacuque / Aleppo Codex: Habakkuk (completo)</title>
 <description>Situação: triado / Status: triaged. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. A margem de Alepo traz qere em 3:14 (פרזיו), lido por uma pessoa. Uma IA percorreu o resto das margens e não achou outro; em 1:2–12, a margem esquerda está em parte escondida pela encadernação. As demais notas da margem (massorá) não foram transcritas.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Hab">
 <chapter osisID="Hab.1">
 <verse osisID="Hab.1.1"><milestone type="column" n="398.2"/><milestone type="line" n="22"/>הַמַּשָּׂא֙ אֲשֶׁ֣ר חָזָ֔ה חֲבַקּ֖וּק <milestone type="line" n="23"/>הַנָּבִֽיא</verse>

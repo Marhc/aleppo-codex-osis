@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Miqueias / Aleppo Codex: Micah (vogais)</title>
 <description>Situação: triado / Status: triaged. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. O que resta do livro começa no meio de 5:1. Uma IA percorreu as margens e não achou qere; na página 396, a margem esquerda está em parte escondida pela encadernação. As notas da margem (massorá) não foram transcritas.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
 <verse osisID="Mic.5.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>  <milestone type="column" n="395.1"/><milestone type="line" n="1"/>מִימֵי עוֹלָם</verse>

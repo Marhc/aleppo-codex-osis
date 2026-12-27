@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Zacarias / Aleppo Codex: Zechariah (completo)</title>
 <description>Situação: triado / Status: triaged. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. A margem de Alepo traz os três qere que Leningrado tem neste trecho (11:2, 14:2 e 14:6), lidos por uma pessoa. Uma IA percorreu o resto das margens e não achou outro. As demais notas da margem (massorá) não foram transcritas.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Zech">
 <chapter osisID="Zech.9">
 <verse osisID="Zech.9.17"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>  <milestone type="column" n="403.1"/><milestone type="line" n="1"/>בַּחוּרִ֔ים וְתִיר֖וֹשׁ יְנוֹבֵ֥ב בְּתֻלֽוֹת</verse>

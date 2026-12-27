@@ -4,7 +4,7 @@
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: 2 Reis / Aleppo Codex: 2 Kings (vogais)</title>
 <description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
-<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.1">
 <verse osisID="2Kgs.1.1"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>  <milestone type="column" n="179.3"/><milestone type="line" n="20"/>מוֹאָב בְּיִשְׂרָאֵל אַחֲרֵי <milestone type="line" n="21"/>מוֹת אַחְאָב</verse>

@@ -54,6 +54,12 @@ python3 aleppo.py estado
 | `leitores/`, `textos/`, `arranjos/` | fichas das ferramentas, dos textos e das combinações usadas |
 | `divergencias/`, `revisao/`, `saida/` | geradas; não edite |
 
+## Como citar
+
+A CC0 não exige crédito, mas pedimos que cite a edição usada. Cada livro e edição traz a sua citação na publicação e no começo dos arquivos. Para o projeto inteiro:
+
+> Códice de Alepo: transcrição diplomática com vogais e acentos. 2026. https://github.com/Marhc/aleppo-codex-osis
+
 ## Licenças
 
 **Uso de IA.** O código e os documentos foram escritos com o Claude (Anthropic), sob a direção de Marcio Henrique Coutinho. As decisões sobre o texto são de revisores humanos e ficam em `decisoes/`; cada leitura em `leituras/` diz que pessoa, modelo ou serviço a fez. Os commits até 25 de dezembro de 2026 trazem o Claude como autor; os seguintes o citam como coautor.

@@ -1,5 +1,6 @@
 # Códice de Alepo: Zacarias / Aleppo Codex: Zechariah
 # Situação: triado / Status: triaged
+# CC0 1.0. https://github.com/Marhc/aleppo-codex-osis
 # [?] depois da palavra: leitura incerta / uncertain reading
 # […]: folha perdida / lost leaf
 

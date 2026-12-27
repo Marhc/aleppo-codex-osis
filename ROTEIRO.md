@@ -40,7 +40,7 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
 
 ## 4. Depois de publicar
 
-- [ ] A edição aparece em Releases com o nível, a precisão, os avisos e os arquivos certos.
+- [ ] A edição aparece em Releases com o nível, a precisão, os avisos, a citação e os arquivos certos.
 - [ ] A issue de primeira revisão se fechou (edição revista) ou existe com dados atuais (edição automática).
 - [ ] A página de segunda revisão foi atualizada e abre com as fotos.
 - [ ] Existe a issue "Segunda revisão", com o número de pontos e o trecho. O `publicar-texto` a abre na primeira edição revista por uma pessoa, qualquer que seja o número dela.

@@ -30,7 +30,7 @@ jobs:
           if [ -e "livros/$LIVRO.md" ]; then diff /tmp/notas.md "livros/$LIVRO.md"; fi      # só os livros que uma pessoa reviu
           read -r pt en <<< "$(python aleppo.py situacao "$LIVRO")"
           nome=$(python -c "import os,aleppo as A; x=next(x for x in A.livros()+A.livros_sozinhos() if x['livro']==os.environ['LIVRO']); print(x['nome']+' / '+x['nome_en'])")
-          mkdir /tmp/p; cp saida/livros/"$LIVRO".* /tmp/p/; (cd /tmp/p; sha256sum * > SHA256SUMS; cat SHA256SUMS)
+          python aleppo.py edicao "$LIVRO" "$EDICAO" /tmp/p >> /tmp/notas.md; (cd /tmp/p; sha256sum * > SHA256SUMS; cat SHA256SUMS)
           gh release create "texto-$LIVRO-$en-v$EDICAO" /tmp/p/* --target "$GITHUB_SHA" --latest="$([ "$en" = automatic ] && echo false || echo true)" \
             --title "$nome: $pt / $en (v$EDICAO)" --notes-file /tmp/notas.md
           # quando uma pessoa reviu, a issue "Primeira revisão" do livro se fecha e a página de segunda revisão se atualiza

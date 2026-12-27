@@ -105,6 +105,12 @@ The [model trained on Aleppo](https://github.com/Marhc/aleppo-codex-osis/release
 
 Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to the left or right of the vowel. The OSIS files have not been validated against the official schema.
 
+## How to cite
+
+CC0 does not require credit, but please cite the edition you used. Each book and edition carries its citation in its release and at the top of its files. For the project as a whole:
+
+> Aleppo Codex: diplomatic transcription with vowels and accents. 2026. https://github.com/Marhc/aleppo-codex-osis
+
 ## Licenses
 
 © 2026 Marcio Henrique Coutinho. Code, documents and instructions: MIT ([LICENSE](LICENSE)). Trained model (in Releases): CC BY-SA 4.0 ([leitor/MODELO.md](leitor/MODELO.md)). Transcription and decisions (`leituras/`, `decisoes/`, `saida/`, `colunas.csv`, `notas.csv`): CC0 1.0 ([LICENSE-DATA](LICENSE-DATA)); by sending readings or decisions you agree to release them this way.

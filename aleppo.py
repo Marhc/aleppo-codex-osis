@@ -24,6 +24,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   reexame LIVRO       lista esses pontos, no texto de uma issue
   livro LIVRO         refaz só os textos de um livro
   notas LIVRO         notas da publicação de um livro, em português e inglês
+  edicao LIVRO N PASTA   arquivos do livro com a citação da edição N no cabeçalho, e a citação para as notas
   situacao LIVRO      nível do livro, nas duas línguas
   formas TEXTO        refaz a lista de palavras de um texto de controle, usada na triagem
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
@@ -1102,7 +1103,11 @@ def osis(col, camada, res=None):
 FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'   # nos livros lidos por programa, também trecho não achado
 
 
-def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
+REPO = 'https://github.com/Marhc/aleppo-codex-osis'
+DIREITOS = 'CC0 1.0'
+
+
+def em_osis(final, donos, camada, titulo, descricao, corte=('', ''), origem=False):
     """OSIS de letras já decididas. Se elas dizem de que página e coluna são ('pagina'), cada mudança vira um marco.
 
     corte: se o códice perdeu a folha antes do começo, ou depois do fim, no meio de um versículo."""
@@ -1115,7 +1120,7 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', '')):
          f'<header><work osisWork="{obra}">',
          f'<title>{escape(titulo)}</title>',
          f'<description>{escape(descricao)}</description>',
-         f'<identifier type="OSIS">Bible.{obra}</identifier><refSystem>Bible</refSystem></work></header>',
+         f'<identifier type="OSIS">Bible.{obra}</identifier>' + (f'<identifier type="URL">{REPO}</identifier><rights>{DIREITOS}</rights>' if origem else '') + '<refSystem>Bible</refSystem></work></header>',
          f'<div type="book" osisID="{livro}">']
     aberto, linha, onde, texto, i = None, None, None, '', 0
     espera = []                                   # notas de qere à espera da última palavra do ketiv: [faltam, ketiv, nota]
@@ -1344,8 +1349,8 @@ def saidas_livro(livro, ev=None):
         desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
                 + ''.join(a for a, ha in ((AVISO_CONTINUA, any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
-        yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'])
-    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *(['# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
+        yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'], True)
+    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *(['# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
     porv = {}
     for a, b in palavras(final):
         t = ('[…] ' if final[a].get('buraco') else '') + grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
@@ -1362,6 +1367,32 @@ def saidas_livro(livro, ev=None):
     yield P('saida', 'livros', f'{livro["livro"]}.txt'), '\n'.join(L) + '\n'
     if not livro.get('sozinho'):
         yield P('revisao', 'livros', f'{livro["livro"]}.html'), pagina_livro(livro, ev)
+
+
+def edicao(livro, n, pasta):
+    """Copia para a pasta os arquivos do livro com a citação desta edição no cabeçalho, e escreve a citação para o texto da publicação."""
+    nivel, ano = montar(livro)[2], datetime.date.today().year
+    url = f'{REPO}/releases/tag/texto-{livro["livro"]}-{SITUACAO[nivel]}-v{n}'
+    cita = [f'Códice de Alepo: {livro["nome"]}. Transcrição diplomática, situação: {POR_EXTENSO.get(nivel, nivel)}, edição {n}. {ano}. {url}',
+            f'Aleppo Codex: {livro["nome_en"]}. Diplomatic transcription, status: {SITUACAO[nivel]}, edition {n}. {ano}. {url}']
+    marca = {'txt': (f'# {DIREITOS}. {REPO}\n', ''.join(f'# {t}: {c}\n' for t, c in zip(('Como citar', 'How to cite'), cita))),
+             'xml': (f'<rights>{DIREITOS}', f'. Como citar: {escape(cita[0])} / How to cite: {escape(cita[1])}')}
+    os.makedirs(pasta, exist_ok=True)
+    for arq in ('txt', 'consoantes.osis.xml', 'vogais.osis.xml', 'completo.osis.xml'):
+        with open(P('saida', 'livros', f'{livro["livro"]}.{arq}'), encoding='utf-8') as f:
+            t = f.read()
+        a, b = marca[arq[-3:]]
+        if t.count(a) != 1:
+            raise SystemExit(f'{livro["livro"]}.{arq}: sem o cabeçalho esperado; refaça com "livro"')
+        gravar(os.path.join(pasta, f'{livro["livro"]}.{arq}'), t.replace(a, a + b))
+    print(f"""
+## Como citar / How to cite
+
+A CC0 não exige crédito, mas pedimos que cite a edição usada. / CC0 does not require credit, but please cite the edition you used.
+
+> {cita[0]}
+
+> {cita[1]}""")
 
 
 def grupo_texto(S):
@@ -2049,6 +2080,8 @@ def main(a):
             gravar(caminho, texto)
     elif cmd == 'notas' and len(r) == 1:
         notas_livro(*r)
+    elif cmd == 'edicao' and len(r) == 3:
+        edicao(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0]), r[1], r[2])
     elif cmd == 'situacao' and len(r) == 1:
         n = montar(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0]))[2]
         print(POR_EXTENSO.get(n, n), SITUACAO[n])
