@@ -159,16 +159,17 @@ def achar_poeticos(faixa, prefixo):
     import pagina, testar as T, treinar as R
     a, b = map(int, faixa.split('-'))
     os.makedirs('trabalho', exist_ok=True)
-    with open(os.path.join(AQUI, 'modelo-codice-2.json'), encoding='utf-8') as f:
+    with open(os.path.join(AQUI, 'modelo-codice-1.json'), encoding='utf-8') as f:
         m = json.load(f)
-    ler = R.leitor(T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256']))
+    modelo = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
+    ler = R.leitor(modelo)
     pdf, livros = pypdfium2.PdfDocument(PDF), sum(POETICOS.values(), [])
     P = {(t, l): L.palavras([l], t) for t in ('mam', 'leningrado') for l in livros}
     out = {'mam': [], 'leningrado': []}
     for n in range(a, b + 1):
         arq = os.path.join('trabalho', f'{n}.jpg')
         foto(pdf, n, 2 * LARGURA).save(arq, quality=95)
-        achadas = pagina.segmentar(cv2.imread(arq), True, nome=n, duas=True)
+        achadas = ajustar([dict(q, pagina=n) for q in pagina.segmentar(cv2.imread(arq), True, nome=n, duas=True)], {n: arq}, modelo)
         por, pedacos = collections.Counter(), collections.Counter((q['coluna'], q.get('larga')) for q in achadas)
         for c in sorted({q['coluna'] for q in achadas}):
             ls = [q for q in achadas if q['coluna'] == c]
@@ -191,6 +192,89 @@ def achar_poeticos(faixa, prefixo):
             w = csv.DictWriter(f, CAMPOS, lineterminator='\n', extrasaction='ignore')
             w.writeheader()
             w.writerows(ls)
+
+
+def ajustar(pedacos, fotos, modelo):
+    """A página se curva, e a altura achada para a coluna pode cair entre duas linhas. Cada pedaço experimenta alturas e inclinações vizinhas e
+    fica com aquela em que o leitor de prosa tem mais letras com mais certeza."""
+    from PIL import Image
+    from kraken.configs import RecognitionInferenceConfig
+    from kraken.tasks import RecognitionTaskModel
+    import treinar as R
+    net, out = RecognitionTaskModel.load_model(modelo), []
+    for n, arq in fotos.items():
+        im, qs, tent = Image.open(arq).convert('RGB'), [q for q in pedacos if q['pagina'] == n], []
+        for i, q in enumerate(qs):
+            alt = q['base'] - q['topo']
+            for d in (0, -.35, .35, -.7, .7, -1, 1):
+                for g in (0, -.015, .015):
+                    y = round(d * alt - g * (q['x1'] - q['x0']) / 2)
+                    tent.append((i, d, g, dict(q, topo=q['topo'] + y, base=q['base'] + y, g=round(float(q['g']) + g, 4))))
+        nota = [[] for _ in qs]
+        for (i, d, g, q), r in zip(tent, net.predict(im, R.segmentacao(arq, [t[3] for t in tent], R.CIMA, R.BAIXO), RecognitionInferenceConfig())):
+            v = sum(c for x, c in zip(r.prediction, r.confidences) if 'א' <= x <= 'ת')
+            nota[i].append((v - (1.5 if d or g else 0), dict(q, desvio=d, giro=g)))               # só muda se valer a pena
+        fica = []
+        for ns in sorted((sorted(ns, key=lambda x: -x[0]) for ns in nota), key=lambda ns: -ns[0][0]):
+            for v, q in ns:                                 # quem lê melhor escolhe primeiro; dois pedaços não ficam no mesmo lugar
+                if v >= 1.5 and not any(mesmo(q, z) for z in fica):
+                    fica.append(q)
+                    break
+        out += em_ordem(fica)
+        print(n, 'pedaços', len(qs), 'ficam', len(fica), 'mudados', sum(1 for q in fica if q['desvio'] or q['giro']), flush=True)
+    return out
+
+
+def meio(q):
+    return q['topo'] + float(q['g']) * (q['x1'] - q['x0']) / 2
+
+
+def mesmo(a, b):
+    """Os dois pedaços cobrem o mesmo lugar da página?"""
+    comum = min(a['x1'], b['x1']) - max(a['x0'], b['x0'])
+    return a['coluna'] == b['coluna'] and abs(meio(a) - meio(b)) < .75 * (a['base'] - a['topo']) and comum > .3 * min(a['x1'] - a['x0'], b['x1'] - b['x0'])
+
+
+def em_ordem(qs):
+    """Os pedaços de uma página na ordem do texto, com as linhas numeradas de novo."""
+    out = []
+    for c in sorted({q['coluna'] for q in qs}):
+        filas = []
+        for q in sorted((q for q in qs if q['coluna'] == c), key=meio):
+            if filas and meio(q) - meio(filas[-1][0]) < .9 * (q['base'] - q['topo']):
+                filas[-1].append(q)
+            else:
+                filas.append([q])
+        out += [dict(q, linha=i) for i, q in enumerate((q for f in filas for q in sorted(f, key=lambda q: -q['x1'])), 1)]
+    return out
+
+
+def ler_poeticos(modelos, destino, faixa='485-488'):
+    """Lê as páginas que ficaram fora dos treinos com os leitores de prosa em uso e com os modelos da pasta. Serve para medir; nada entra em leituras/."""
+    import cv2
+    import pypdfium2
+    import pagina, testar as T, treinar as R
+    os.makedirs('trabalho', exist_ok=True)
+    quem = {}
+    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json'):
+        with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
+            m = json.load(f)
+        quem[m['versao']] = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
+    for arq in sorted(glob.glob(os.path.join(modelos, '**', '*.safetensors'), recursive=True)):
+        quem[os.path.basename(arq)[len('codice-'):-len('.safetensors')]] = arq
+    pdf, (a, b), pedacos, fotos = pypdfium2.PdfDocument(PDF), map(int, faixa.split('-')), [], {}
+    for n in range(a, b + 1):
+        fotos[n] = os.path.join('trabalho', f'{n}.jpg')
+        foto(pdf, n, 2 * LARGURA).save(fotos[n], quality=95)
+        pedacos += [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in pagina.segmentar(cv2.imread(fotos[n]), True, nome=n, duas=True)]
+    pedacos = ajustar(pedacos, fotos, quem['leitor-codice-1-v1'])
+    leituras = {}
+    for nome, arq in quem.items():
+        ler, leituras[nome] = R.leitor(arq), []
+        for n in fotos:
+            leituras[nome] += ler(fotos[n], [q for q in pedacos if q['pagina'] == n], R.CIMA, R.BAIXO)
+        print(nome, len(leituras[nome]), flush=True)
+    A.gravar(destino, json.dumps({'pedacos': pedacos, 'leituras': leituras}, ensure_ascii=False, indent=0) + '\n')
 
 
 def juntar_poeticos(pasta):
@@ -296,6 +380,8 @@ if __name__ == '__main__':
         achar(*a[1:])
     elif a[:1] == ['achar-poeticos'] and len(a) == 3:
         achar_poeticos(*a[1:])
+    elif a[:1] == ['ler-poeticos'] and len(a) in (3, 4):
+        ler_poeticos(*a[1:])
     elif a[:1] == ['juntar-poeticos'] and len(a) == 2:
         juntar_poeticos(a[1])
     elif a[:1] == ['juntar'] and len(a) == 2:
