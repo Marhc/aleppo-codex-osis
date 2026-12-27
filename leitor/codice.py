@@ -159,16 +159,17 @@ def achar_poeticos(faixa, prefixo):
     import pagina, testar as T, treinar as R
     a, b = map(int, faixa.split('-'))
     os.makedirs('trabalho', exist_ok=True)
-    with open(os.path.join(AQUI, 'modelo-codice-2.json'), encoding='utf-8') as f:
+    with open(os.path.join(AQUI, 'modelo-codice-1.json'), encoding='utf-8') as f:
         m = json.load(f)
-    ler = R.leitor(T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256']))
+    modelo = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
+    ler = R.leitor(modelo)
     pdf, livros = pypdfium2.PdfDocument(PDF), sum(POETICOS.values(), [])
     P = {(t, l): L.palavras([l], t) for t in ('mam', 'leningrado') for l in livros}
     out = {'mam': [], 'leningrado': []}
     for n in range(a, b + 1):
         arq = os.path.join('trabalho', f'{n}.jpg')
         foto(pdf, n, 2 * LARGURA).save(arq, quality=95)
-        achadas = pagina.segmentar(cv2.imread(arq), True, nome=n, duas=True)
+        achadas = ajustar([dict(q, pagina=n) for q in pagina.segmentar(cv2.imread(arq), True, nome=n, duas=True)], {n: arq}, modelo)
         por, pedacos = collections.Counter(), collections.Counter((q['coluna'], q.get('larga')) for q in achadas)
         for c in sorted({q['coluna'] for q in achadas}):
             ls = [q for q in achadas if q['coluna'] == c]
