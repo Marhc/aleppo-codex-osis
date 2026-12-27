@@ -39,7 +39,7 @@ Joel 2:12	וְגַם־עַתָּה֙ נְאֻם־יְהוָ֔ה שֻׁ֥בוּ �
 Joel 2:13	וְקִרְע֤וּ לְבַבְכֶם֙ וְאַל־בִּגְדֵיכֶ֔ם וְשׁ֖וּבוּ אֶל־יְהוָ֣ה אֱלֹהֵיכֶ֑ם כִּֽי־חַנּ֤וּן וְרַחוּם֙ ה֔וּא אֶ֤רֶךְ אַפַּ֨יִם֙ וְרַב־חֶ֔סֶד וְנִחָ֖ם עַל־הָרָעָֽה
 Joel 2:14	מִ֥י יוֹדֵ֖עַ יָשׁ֣וּב וְנִחָ֑ם וְהִשְׁאִ֤יר אַחֲרָיו֙ בְּרָכָ֔ה מִנְחָ֣ה וָנֶ֔סֶךְ לַיהוָ֖ה אֱלֹהֵיכֶֽם
 Joel 2:15	תִּקְע֥וּ שׁוֹפָ֖ר בְּצִיּ֑וֹן קַדְּשׁוּ־צ֖וֹם קִרְא֥וּ עֲצָרָֽה
-Joel 2:16	אִסְפוּ־עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ וְכַלָּ֖ה מִחֻפָּתָֽהּ
+Joel 2:16	אִסְפוּ־עָ֞ם קַדְּשׁ֤וּ קָהָל֙ קִבְצ֣וּ זְקֵנִ֔ים אִסְפוּ֙ עֽוֹלָלִ֔ים וְיֹנְקֵ֖י שָׁדָ֑יִם יֵצֵ֤א חָתָן֙ מֵֽחֶדְר֔וֹ וְכַלָּ֖ה מֵחֻפָּתָֽהּ
 Joel 2:17	בֵּ֤ין הָאוּלָם֙ וְלַמִּזְבֵּ֔חַ יִבְכּוּ֙ הַכֹּ֣הֲנִ֔ים מְשָׁרְתֵ֖י יְהוָ֑ה וְֽיֹאמְר֞וּ ח֧וּסָה יְהוָ֣ה עַל־עַמֶּ֗ךָ וְאַל־תִּתֵּ֨ן נַחֲלָתְךָ֤ לְחֶרְפָּה֙ לִמְשָׁל־בָּ֣ם גּוֹיִ֔ם לָ֚מָּה יֹאמְר֣וּ בָעַמִּ֔ים אַיֵּ֖ה אֱלֹהֵיהֶֽם
 Joel 2:18	וַיְקַנֵּ֥א יְהוָ֖ה לְאַרְצ֑וֹ וַיַּחְמֹ֖ל עַל־עַמּֽוֹ
 Joel 2:19	וַיַּ֨עַן יְהוָ֜ה וַיֹּ֣אמֶר לְעַמּ֗וֹ הִנְנִ֨י שֹׁלֵ֤חַ לָכֶם֙ אֶת־הַדָּגָן֙ וְהַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר וּשְׂבַעְתֶּ֖ם אֹת֑וֹ וְלֹא־אֶתֵּ֨ן אֶתְכֶ֥ם ע֛וֹד חֶרְפָּ֖ה בַּגּוֹיִֽם
@@ -81,7 +81,7 @@ Joel 4:21	וְנִקֵּ֖יתִי דָּמָ֣ם לֹֽא־נִקֵּ֑יתִי
 # Notas / Notes
 # Joel 2:2 וַאֲפֵלָ֗ה: Dentro do lamed há um ponto castanho, da cor das manchas em volta; pode ser um daguesh. Omitido nesta transcrição. Leningrado: וַאֲפֵלָ֗ה. / Inside the lamed there is a brown dot, the colour of the stains around it; it may be a dagesh. Omitted in this transcription. Leningrad: וַאֲפֵלָ֗ה.
 # Joel 2:20 הַצְּפוֹנִ֞י: O vav e o nun têm os topos unidos por uma mancha e, juntos, parecem um tav. Leningrado: הַצְּפוֹנִ֞י. / The tops of the vav and the nun are joined by a stain, and together they look like a tav. Leningrad: הַצְּפוֹנִ֞י.
-# Joel 2:20 בָאְשׁ֗וֹ: A primeira letra tem a forma de um kaf; transcrita como bet, pelo sentido. Leningrado: בָאְשׁ֗וֹ. / The first letter has the shape of a kaf; transcribed as bet, following the sense. Leningrad: בָאְשׁ֗וֹ.
+# Joel 2:20 בָאְשׁ֗וֹ: A primeira letra pode parecer um kaf. Leningrado: בָאְשׁ֗וֹ. / The first letter may look like a kaf. Leningrad: בָאְשׁ֗וֹ.
 # Joel 2:25 לָכֶם֙: Uma mancha cobre o lugar do sinal sob o lamed; vê-se nela a sombra de um qamats. Leningrado: לָכֶם֙. / A stain covers the place of the sign under the lamed; the shadow of a qamats is visible in it. Leningrad: לָכֶם֙.
 # Joel 2:25 [..]ל: Uma mancha cobre as duas primeiras letras, que não se leem. Leningrado: אָכַ֣ל. / A stain covers the first two letters, which cannot be read. Leningrad: אָכַ֣ל.
 # Joel 2:26 וְהִלַּלְתֶּ֗ם: A forma do acento sobre o tav é incerta; transcrito como revia. Leningrado: וְהִלַּלְתֶּ֗ם. / The shape of the accent above the tav is uncertain; transcribed as revia. Leningrad: וְהִלַּלְתֶּ֗ם.

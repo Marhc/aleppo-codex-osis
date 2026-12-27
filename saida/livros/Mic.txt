@@ -19,7 +19,7 @@ Mic 5:12	וְהִכְרַתִּ֧י פְסִילֶ֛יךָ וּמַצֵּבוֹ�
 Mic 5:13	וְנָתַשְׁתִּ֥י אֲשֵׁירֶ֖יךָ מִקִּרְבֶּ֑ךָ וְהִשְׁמַדְתִּ֖י עָרֶֽיךָ
 Mic 5:14	וְעָשִׂ֜יתִי בְּאַ֧ף וּבְחֵמָ֛ה נָקָ֖ם אֶת־הַגּוֹיִ֑ם אֲשֶׁ֖ר לֹ֥א שָׁמֵֽעוּ
 Mic 6:1	שִׁמְעוּ־נָ֕א אֵ֥ת אֲשֶׁר־יְהוָ֖ה אֹמֵ֑ר ק֚וּם רִ֣יב אֶת־הֶהָרִ֔ים וְתִשְׁמַ֥עְנָה הַגְּבָע֖וֹת קוֹלֶֽךָ
-Mic 6:2	שִׁמְע֤וּ הָרִים֙ אֶת־רִ֣יב יְהוָ֔ה וְהָאֵתָנִ֖ים מ֣וֹסְדֵי אָ֑רֶץ כֵּ֣י רִ֤יב לַֽיהוָה֙ עִם־עַמּ֔וֹ וְעִם־יִשְׂרָאֵ֖ל יִתְוַכָּֽח
+Mic 6:2	שִׁמְע֤וּ הָרִים֙ אֶת־רִ֣יב יְהוָ֔ה וְהָאֵתָנִ֖ים מ֣וֹסְדֵי אָ֑רֶץ כִּ֣י[?] רִ֤יב לַֽיהוָה֙ עִם־עַמּ֔וֹ וְעִם־יִשְׂרָאֵ֖ל יִתְוַכָּֽח
 Mic 6:3	עַמִּ֛י מֶה־עָשִׂ֥יתִי לְךָ֖ וּמָ֣ה הֶלְאֵתִ֑יךָ עֲנֵ֥ה בִֽי
 Mic 6:4	כִּ֤י הֶעֱלִתִ֨יךָ֙ מֵאֶ֣רֶץ מִצְרַ֔יִם וּמִבֵּ֥ית עֲבָדִ֖ים פְּדִיתִ֑יךָ וָאֶשְׁלַ֣ח לְפָנֶ֔יךָ אֶת־מֹשֶׁ֖ה אַהֲרֹ֥ן וּמִרְיָֽם
 Mic 6:5	עַמִּ֗י זְכָר־נָא֙ מַה־יָּעַ֗ץ בָּלָק֙ מֶ֣לֶךְ מוֹאָ֔ב וּמֶה־עָנָ֥ה אֹת֖וֹ בִּלְעָ֣ם בֶּן־בְּע֑וֹר מִן־הַשִּׁטִּים֙ עַד־הַגִּלְגָּ֔ל לְמַ֕עַן דַּ֖עַת צִדְק֥וֹת יְהוָֽה
@@ -58,5 +58,6 @@ Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְ�
 # Notas / Notes
 # Mic 5:3 וְישָׁ[..]: A linha está muito borrada, e as duas letras depois do shin não se leem. O yod está sem sinais legíveis. Leningrado: וְיָשָׁ֕בוּ. / The line is badly blurred, and the two letters after the shin cannot be read. No signs are legible on the yod. Leningrad: וְיָשָׁ֕בוּ.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
-# Mic 6:2 כֵּ֣י: O kaf traz tsere. Leningrado: כִּ֣י. / The kaf has a tsere. Leningrad: כִּ֣י.
+# Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere. Leningrad: כִּ֣י.
 # Mic 6:15 וְלא־: Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא. / No ḥolam is visible in the word. Leningrad: וְלֹא.
+# Mic 7:3 כַּפַ֨יִם֙: Nenhum daguesh se distingue no pe. Leningrado: כַּפַּ֨יִם֙. / No dagesh can be made out in the pe. Leningrad: כַּפַּ֨יִם֙.

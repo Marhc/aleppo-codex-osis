@@ -17,6 +17,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
   primeira LIVRO      escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário
+  diferencas LIVRO    palavras do texto pronto com letra ou vogal diferente do controle, para a conferência gramatical
   segunda LIVRO       escreve a issue que chama um segundo revisor para o livro, em JSON
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
                       GitHub que publicou o comentário, e não algo que o texto diga; com --conferir, não grava;
@@ -1369,6 +1370,28 @@ def saidas_livro(livro, ev=None):
         yield P('revisao', 'livros', f'{livro["livro"]}.html'), pagina_livro(livro, ev)
 
 
+def diferencas(livro):
+    """Palavras de saida/livros/ que diferem do controle em letra, vogal ou daguesh. Acentos não entram. Serve só para achar o que conferir na foto."""
+    fora = re.compile('[^\u05d0-\u05ea\u05b0-\u05bc\u05c1\u05c2\u05c7]')
+    partes = lambda t: [g[0] + ''.join(sorted(fora.sub('', g[1:]))) for g in re.findall('[\u05d0-\u05ea][^\u05d0-\u05ea]*', t)]
+    vs = _versos(livro, 'leningrado')
+    ctl = {v: partes(grupo_texto(x)) for v, x in controle(vs[0], vs[-1], None, 'leningrado')}
+    with open(P('saida', 'livros', livro + '.txt'), encoding='utf-8') as f:
+        linhas = [l.rstrip('\n').split('\t') for l in f if l.startswith(livro + ' ') and '\t' in l]
+    for r, t in linhas:
+        palavras_, letras_, dono, visto = re.split('[ \u05be]', re.sub(r'\{.*?\}', '', t)), [], [], {}
+        for i, w in enumerate(palavras_):
+            g = partes(w)
+            letras_ += g
+            dono += [i] * len(g)
+        c = ctl[r.replace(' ', '.').replace(':', '.')]
+        for op, i, j, k, m in difflib.SequenceMatcher(None, letras_, c, False).get_opcodes():
+            if op != 'equal' and dono:
+                visto.setdefault(dono[min(i, len(dono) - 1)], []).append(f'{" ".join(letras_[i:j]) or "∅"} / {" ".join(c[k:m]) or "∅"}')
+        for i, x in visto.items():
+            print(r, palavras_[i], '; '.join(x)[:100], sep='\t')
+
+
 def edicao(livro, n, pasta):
     """Copia para a pasta os arquivos do livro com a citação desta edição no cabeçalho, e escreve a citação para o texto da publicação."""
     nivel, ano = montar(livro)[2], datetime.date.today().year
@@ -2070,6 +2093,8 @@ def main(a):
         importar(r[0], r[1], r[2:] == ['--conferir'], r[2:] == ['--reexame'])
     elif cmd == 'reexame' and len(r) == 1:
         reexaminar(next(x for x in livros() if x['livro'] == r[0]))
+    elif cmd == 'diferencas' and len(r) == 1:
+        diferencas(r[0])
     elif cmd == 'segunda' and len(r) == 1:
         segunda(next(x for x in livros() if x['livro'] == r[0]))
     elif cmd == 'primeira' and len(r) == 1:
