@@ -80,10 +80,10 @@ Zech 14:20	בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ עַל־מְצִ
 Zech 14:21	וְ֠הָיָה כָּל־סִ֨יר בִּירוּשָׁלִַ֜ם וּבִיהוּדָ֗ה קֹ֚דֶשׁ לַיהוָ֣ה צְבָא֔וֹת וּבָ֨אוּ֙ כָּל־הַזֹּ֣בְחִ֔ים וְלָקְח֥וּ מֵהֶ֖ם וּבִשְּׁל֣וּ בָהֶ֑ם וְלֹ֥א־יִ֥הְיֶ֨ה כְנַעֲנִ֥י ע֛וֹד בְּבֵית־יְהוָ֥ה צְבָא֖וֹת בַּיּ֥וֹם הַהֽוּא
 
 # Notas / Notes
-# Zech 10:5 כְגִבֹּרִ֜ים: A tinta está descascada, e um resto dela no guímel pode parecer um daguesh. Leningrado: כְגִבֹּרִ֜ים. / The ink is flaked, and a remnant of it in the gimel may look like a dagesh. Leningrad: כְגִבֹּרִ֜ים.
+# Zech 10:5 כְגִבֹּרִ֜ים: A tinta está descascada, e um resto dela no guímel pode parecer um daguesh; transcrevemos sem daguesh. Leningrado: כְגִבֹּרִ֜ים. / The ink is flaked, and a remnant of it in the gimel may look like a dagesh; we transcribe no dagesh. Leningrad: כְגִבֹּרִ֜ים.
 # Zech 12:3 גוֹיֵ֥י: Nenhum daguesh se vê no guímel. Leningrado: גּוֹיֵ֥י. / No dagesh is visible in the gimel. Leningrad: גּוֹיֵ֥י.
 # Zech 12:8 בָּהֶ֛ם: A primeira letra pode ser um bet ou um kaf: a ponta à direita na base, comum no bet, não se vê, mas pode estar apagada. Transcrita como bet. Leningrado: בָּהֶ֛ם. / The first letter may be a bet or a kaf: the tip at the right of the base, common in a bet, is not visible, but it may have faded. Transcribed as bet. Leningrad: בָּהֶ֛ם.
-# Zech 12:10 דָּקָ֑רוּ: O atnaḥ está escrito entre o dálet e o qof e pode parecer do dálet. Leningrado: דָּקָ֑רוּ. / The atnaḥ is written between the dalet and the qof and may look as if it belonged to the dalet. Leningrad: דָּקָ֑רוּ.
-# Zech 12:13 וּנְשֵׁיהֶ֖ם: Sob o he só se veem dois pontos, e o sinal pode parecer um tsere. Leningrado: וּנְשֵׁיהֶ֖ם. / Only two dots are visible under the he, and the sign may look like a tsere. Leningrad: וּנְשֵׁיהֶ֖ם.
+# Zech 12:10 דָּקָ֑רוּ: O atnaḥ está escrito entre o dálet e o qof e pode parecer do dálet; transcrevemos no qof, porque é a sílaba tônica. Leningrado: דָּקָ֑רוּ. / The atnaḥ is written between the dalet and the qof and may look as if it belonged to the dalet; we transcribe it on the qof, because that is the stressed syllable. Leningrad: דָּקָ֑רוּ.
+# Zech 12:13 וּנְשֵׁיהֶ֖ם: Sob o he só se veem dois pontos, e o sinal pode parecer um tsere; transcrevemos como segol, porque é a vogal desse sufixo. Leningrado: וּנְשֵׁיהֶ֖ם. / Only two dots are visible under the he, and the sign may look like a tsere; we transcribe it as segol, because that is the vowel of this suffix. Leningrad: וּנְשֵׁיהֶ֖ם.
 # Zech 13:7 רֹעי֙: O ḥireq não está claro sob o ayin, mas pode estar apagado. Leningrado: רֹעִי֙. / The ḥireq is not clear under the ayin, but it may have faded. Leningrad: רֹעִי֙.
 # Zech 14:6 לֽא־: Nenhum ḥolam se vê na palavra. Leningrado: לֹֽא. / No ḥolam is visible in the word. Leningrad: לֹֽא.

@@ -58,6 +58,6 @@ Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְ�
 # Notas / Notes
 # Mic 5:3 וְישָׁ[..]: A linha está muito borrada, e as duas letras depois do shin não se leem. O yod está sem sinais legíveis. Leningrado: וְיָשָׁ֕בוּ. / The line is badly blurred, and the two letters after the shin cannot be read. No signs are legible on the yod. Leningrad: וְיָשָׁ֕בוּ.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
-# Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere. Leningrad: כִּ֣י.
+# Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere; transcrevemos como ḥireq, porque o segundo ponto é de outra cor. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere; we transcribe it as ḥireq, because the second dot is of another colour. Leningrad: כִּ֣י.
 # Mic 6:15 וְלא־: Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא. / No ḥolam is visible in the word. Leningrad: וְלֹא.
 # Mic 7:3 כַּפַ֨יִם֙: Nenhum daguesh se distingue no pe. Leningrado: כַּפַּ֨יִם֙. / No dagesh can be made out in the pe. Leningrad: כַּפַּ֨יִם֙.
