@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+6486f987c3,leitura,consoantes,1,וַ֥יְ[ב]וֹנְנֹ֤נִי,ב,כ,כ,,certeza
+b8e66f063e,leitura,vogais acentos,1,וַ֥יְבוֹנְ[נֹ֤]נִי,נֹ֤,נִ֤,נ֑,,certeza
+5813b6c416,leitura,consoantes,1,וַ֥יְבוֹנְנֹ֤[]נִי,,י,וּ,,certeza
+cf81ccf129,leitura,acentos,1,וַ֥יְבוֹנְנֹ֤[נִ]י,נִ,נִ֥,נִ,,certeza
+721bbe39bc,conferir,,1,[הֲ֜]בִינֵ֗נִי,הֲ֜,הֲ֜,הֲ֝,,certeza
+4dc8f7ad11,conferir,,5,יָדַ֣[עְ]תִּי,עְ,עְ,עְ,,certeza
+eaa15dee17,leitura,vogais,5,יְ֖[הֹ]וָה,הֹ,ה,ה,,certeza
+385b50a378,leitura,vogais,5,צֶ֣[ד]ק,ד,דָ,דֶ,,certeza
+96859fecd5,leitura,consoantes,6,צֶ֣ד[]ק,,זֶ,,,certeza
+5a2499a017,variante?,acentos,6,[וֶ֨]אֱמוּנָ֗ה,וֶ֨,וֶ֨,וֶ֝,,certeza
+7e104864d2,conferir,,6,וֶ֨[אֱ]מוּנָ֗ה,אֱ,אֱ,אֱ,,certeza
+64e9e5ce31,conferir,,7,לְנַ[חֲ]מֵ֑נִי,חֲ,חֲ,חֲ,,certeza
+9e3b030843,leitura,vogais,8,[לְ]עַבְדֶּ֥ךָ,לְ,ל,לְ,,certeza
+99c51617a0,leitura,consoantes,9,יְ[בֹג֣]וּנִי,בֹג֣,מֹא֣,בֹא֣,,certeza
+b7bf9314f0,leitura,acentos,9,יְבֹג֣וּ[נִ]י,נִ,נִ֥,נִ,,certeza
+731b028b7b,leitura,consoantes,9,[רַ]חֲמֶ֣יךָ,רַ,דַ,רַ,,certeza
+a54d5e3486,conferir,,9,רַ[חֲ]מֶ֣יךָ,חֲ,חֲ,חֲ,,certeza
+e48ca26ec8,variante?,acentos,9,וְ[אֶ]חְיֶ֑ה,אֶ,אֶ,אֶֽ,,certeza
+bec6650eae,conferir,,9,וְאֶ[חְ]יֶ֑ה,חְ,חְ,חְ,,certeza
+338685f9cc,leitura,acentos,10,[ת֥]וֹרָתְךָ֗,ת֥,ת֜,תֽ֝,,certeza
+609ac167fe,variante?,acentos,10,[שַׁ]עֲשֻׁעָ֥י,שַׁ,שַׁ,שַֽׁ,,certeza
+cd14974110,conferir,,10,שַׁ[עֲ]שֻׁעָ֥י,עֲ,עֲ,עֲ,,certeza
+b0501903ae,leitura,consoantes,11,יֵבֹ֣שׁוּ[יזֵ֖]דִים,יזֵ֖,יֵ,זֵ֭,,certeza
+e588e328a5,leitura,acentos,11,זֵ֖[דִ]ים,דִ,דִ֖,דִ,,certeza
+facae495f5,leitura,consoantes,11,[נִּי־],נִּי־,מִּ,כִּי־,,certeza
+286d8dad55,conferir,,12,[אֲ֜]נִ֗י,אֲ֜,אֲ֜,אֲ֝,,certeza
+9e6d7049f9,variante?,consoantes,12,בְּפִקּוּ[רֶ֥]יךָ,רֶ֥,רֶ֥,דֶֽ,,certeza
+7bbd433d69,leitura,acentos,13,יָ[שׁ֖]וּבוּ,שׁ֖,שׁ֣,שׁ֣,,certeza
+85085f736c,leitura,consoantes,14,וְ֜יֹדְעֵ֗[יו],יו,י,ו,,certeza
+2edf2037d8,leitura,acentos,15,יְ[הִ]י־,הִ,הִ֥,הִֽ,,certeza
+4fb63b4d52,variante?,consoantes,15,[כִּ֣]י,כִּ֣,כִּ֣,לִבִּ֣,,certeza
+403f0511d8,variante?,acentos,16,[לְ]מַ֗עַן,לְ,לְ,לְ֝,,certeza
+23f5b5adc8,qere esperado,qere,14,וְ֜יֹדְעֵ֗יו,sem nota,sem nota,וידעי,,revisar

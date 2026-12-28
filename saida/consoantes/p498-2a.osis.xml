@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p498-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.48">
+<verse osisID="Ps.48.9"><milestone type="line" n="1"/>כאשר שמענו כן ראינו <milestone type="line" n="2"/>בעיר יהוה <seg type="x-duvidosa">צבאות</seg> <milestone type="line" n="3"/>בעיר אלהינו אלהים <milestone type="line" n="4"/>יכוננה עד עולם סלה</verse>
+<verse osisID="Ps.48.10"><milestone type="line" n="5"/>דמינו אלהים חסדך <milestone type="line" n="6"/>בקרב היכלך</verse>
+<verse osisID="Ps.48.11"><milestone type="line" n="7"/>כשמך אלהים כן תהלתך <milestone type="line" n="8"/>על קצוי ארץ <milestone type="line" n="9"/>צדק מלאה ימינך</verse>
+<verse osisID="Ps.48.12"><milestone type="line" n="10"/>ישמח הר ציון תגלנה <milestone type="line" n="11"/>בנות יהודה למען <milestone type="line" n="12"/>משפטיך</verse>
+<verse osisID="Ps.48.13">סבו ציון והקיפוה <milestone type="line" n="13"/>ספרו מגדליה</verse>
+<verse osisID="Ps.48.14"><milestone type="line" n="14"/>שיתו לבכם לחילה <milestone type="line" n="15"/>פסגו ארמנותיה <milestone type="line" n="16"/>למען תספרו לדור <seg type="x-duvidosa">אחרו<milestone type="line" n="17"/>ן</seg></verse>
+<verse osisID="Ps.48.15">כי זה אלהים אלהינו <milestone type="line" n="18"/>עולם ועד <milestone type="line" n="19"/>הוא ינהגנו על מות</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

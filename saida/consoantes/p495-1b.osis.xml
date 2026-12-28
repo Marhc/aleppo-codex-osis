@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p495-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.40">
+<verse osisID="Ps.40.1"><milestone type="line" n="27"/>למנצח לדוד מזמור</verse>
+<verse osisID="Ps.40.2"><milestone type="line" n="28"/>קוה קויתי יהוה <milestone type="line" n="29"/>ויט אלי וישמע שועתי</verse>
+<verse osisID="Ps.40.3"><milestone type="line" n="30"/>ויעלני מבור שאון מטיט <milestone type="line" n="31"/>היון ויקם על <milestone type="line" n="32"/>סלע רגלי כונן אשרי</verse>
+<verse osisID="Ps.40.4"><milestone type="line" n="33"/>ויתן בפי שיר חדש <milestone type="line" n="34"/>תהלה לאלהינו <milestone type="line" n="35"/>יראו רבים וייראו ויבטחו ביהוה</verse>
+<verse osisID="Ps.40.5"><milestone type="line" n="36"/><seg type="x-duvidosa">אשרי</seg> הגבר אשר שם <milestone type="line" n="37"/>יהוה מבטחו ולא פנה <milestone type="line" n="38"/>אל רהבים ושטי כזב</verse>
+<verse osisID="Ps.40.6"><milestone type="line" n="39"/>רבות עשית <milestone type="line" n="40"/>אתה יהוה אלהי <milestone type="line" n="41"/>נפלאתיך ומחשבתיך <milestone type="line" n="42"/>אלינו אין ערך אליך <milestone type="line" n="43"/>אגידה ואדברה <milestone type="line" n="44"/>עצמו <seg type="x-duvidosa">מספר</seg></verse>
+<verse osisID="Ps.40.7"><milestone type="line" n="45"/>זבח ומנחה לא חפצת <milestone type="line" n="46"/>אזנים כרית לי עולה <milestone type="line" n="47"/>וחטאה לא שאלת</verse>
+<verse osisID="Ps.40.8"><milestone type="line" n="48"/>אז אמרתי הנה באתי <milestone type="line" n="49"/>במגלת ספר <milestone type="line" n="50"/>כתוב עלי</verse>
+<verse osisID="Ps.40.9"><milestone type="line" n="51"/>לעשות רצונך אלהי חפצתי <milestone type="line" n="52"/>ותורתך בתוך מעי</verse>
+<verse osisID="Ps.40.10"><milestone type="line" n="53"/>בשרתי צדק בקהל רב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

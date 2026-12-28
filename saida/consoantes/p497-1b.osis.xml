@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p497-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.45">
+<verse osisID="Ps.45.1"><milestone type="line" n="37"/><seg type="x-duvidosa">למנצח</seg> על ששנים <milestone type="line" n="38"/>לבני קרח משכיל שיר <milestone type="line" n="39"/>ידידת</verse>
+<verse osisID="Ps.45.2">רחש לבי דבר טוב <milestone type="line" n="40"/>אמר אני <milestone type="line" n="41"/>מעשי <seg type="x-duvidosa">למלך</seg> <milestone type="line" n="42"/>לשוני עט סופר מהיר</verse>
+<verse osisID="Ps.45.3"><milestone type="line" n="43"/>יפיפית <seg type="x-duvidosa">מבני</seg> אדם <milestone type="line" n="44"/>הוצק חן <seg type="x-duvidosa">בשפתותיך</seg> <milestone type="line" n="45"/>על כן <seg type="x-duvidosa">ברכך</seg> <seg type="x-duvidosa">אלהים</seg> לעולם</verse>
+<verse osisID="Ps.45.4"><milestone type="line" n="46"/>חגור חרבך <milestone type="line" n="47"/>על ירך גבור הודך <milestone type="line" n="48"/>והדרך</verse>
+<verse osisID="Ps.45.5"><seg type="x-duvidosa">והדרך</seg> צלח רכב <milestone type="line" n="49"/>על דבר <seg type="x-duvidosa">אמת</seg> וענוה צדק <milestone type="line" n="50"/>ותורך <milestone type="line" n="51"/>נוראות ימינך</verse>
+<verse osisID="Ps.45.6"><milestone type="line" n="52"/>חציך שנונים עמים תחתיך <milestone type="line" n="53"/>יפלו בלב אויבי המלך</verse>
+<verse osisID="Ps.45.7"><milestone type="line" n="54"/>כסאך <seg type="x-duvidosa">אלהים</seg> עולם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

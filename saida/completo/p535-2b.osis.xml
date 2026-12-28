@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p535-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.133">
+<verse osisID="Ps.133.1"><milestone type="line" n="23"/>שִׁ֥יר הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד <milestone type="line" n="24"/>הִנֵּ֣ה מַה־טּ֭וֹב וּמַה־נָּעִ֑ים <milestone type="line" n="25"/>שֶׁ֖בֶת אַחִ֣ים גַּם־יָֽחַד</verse>
+<verse osisID="Ps.133.2"><milestone type="line" n="26"/>כַּשֶּׁ֤מֶן הַטּ֨וֹב׀ עַל־<seg type="x-duvidosa">הָרֹ֗אשׁ</seg> <milestone type="line" n="27"/>יֹרֵ֗ד עַֽל־הַזָּקָ֥ן זְקַֽן־<milestone type="line" n="28"/>אַ־הֲרֹ֑ן שֶׁ֝יֹּרֵ֗ד עַל־פִּ֥י מִדּוֹתָֽיו</verse>
+<verse osisID="Ps.133.3"><milestone type="line" n="29"/>כְּטַל־<milestone type="line" n="30"/>חֶרְמ֗וֹן <seg type="x-duvidosa">שֶׁיֹּרֵד֮</seg> עַל־הַרְרֵ֪י צִ֫יּ֥וֹן <milestone type="line" n="31"/><seg type="x-duvidosa">כִּ֤י</seg> <seg type="x-duvidosa">שָׁ֨ם׀</seg> <seg type="x-duvidosa">צִוָּ֣ה</seg> יְ֭הוָה אֶת־הַבְּרָכָ֑ה <milestone type="line" n="32"/>חַ֝יִּ֗ים עַד־הָעוֹלָֽם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

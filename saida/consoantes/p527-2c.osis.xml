@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p527-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.113">
+<verse osisID="Ps.113.1"><milestone type="line" n="29"/><seg type="x-duvidosa">הללו</seg> עבדי יהוה <milestone type="line" n="30"/><seg type="x-duvidosa">הללו</seg> את שם יהוה</verse>
+<verse osisID="Ps.113.2"><milestone type="line" n="31"/>יהי שם יהוה מברך <milestone type="line" n="32"/>מעתה ועד עולם</verse>
+<verse osisID="Ps.113.3"><milestone type="line" n="33"/>ממזרח שמש עד <milestone type="line" n="34"/>מבואו מהלל שם יהוה</verse>
+<verse osisID="Ps.113.4"><milestone type="line" n="35"/>רם על כל גוים יהוה <milestone type="line" n="36"/>על השמים כבודו</verse>
+<verse osisID="Ps.113.5"><milestone type="line" n="37"/>מי כיהוה אלהינו <milestone type="line" n="38"/>המגביהי לשבת</verse>
+<verse osisID="Ps.113.6"><milestone type="line" n="39"/>המשפילי לראות <milestone type="line" n="40"/>בשמים ובארץ</verse>
+<verse osisID="Ps.113.7"><milestone type="line" n="41"/><seg type="x-duvidosa">מקימי</seg> מעפר דל <milestone type="line" n="42"/><seg type="x-duvidosa">מאשפת</seg> ירים אביון</verse>
+<verse osisID="Ps.113.8"><milestone type="line" n="43"/>להושיבי עם נדיבים <milestone type="line" n="44"/>עם נדיבי עמו</verse>
+<verse osisID="Ps.113.9"><milestone type="line" n="45"/>מושיבי עקרת הבית <milestone type="line" n="46"/><seg type="x-duvidosa">אם</seg> הבנים <seg type="x-duvidosa">שמחה</seg> <seg type="x-duvidosa">הללו</seg> <seg type="x-duvidosa">יה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

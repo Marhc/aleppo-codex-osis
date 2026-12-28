@@ -1,0 +1,41 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+b01696478b,leitura,consoantes,26,יְּדִי[ר֥]וֹת,ר֥,ד֥,ד֥,,certeza
+be857210b8,leitura,vogais,27,יְ[הֹ]וָ֥ה,הֹ,ה,ה,,certeza
+62bd796451,variante?,acentos,28,נִכְסְ[פָ]ה,פָ,פָ,פָ֬,,certeza
+9cbb7ebca6,leitura,acentos,29,[יְ֫]הֹוָ֥ה,יְ֫,יְ,יְ,,certeza
+df086e234e,leitura,vogais acentos,29,יְ֫[הֹ]וָ֥ה,הֹ,ה֫,ה֫,,certeza
+4f1ed52828,leitura,consoantes,31,[צִ]פּ֗וֹר׀,צִ,כִ,צִ,,certeza
+e2bf50fc20,variante?,acentos,31,צִ[פּ֗]וֹר׀,פּ֗,פּ֗,פּ֨,,certeza
+b9172684d4,variante?,acentos,32,[מָ֤]צְאָ֤ה,מָ֤,מָ֤,מָ֪,,certeza
+1e3b8ec503,leitura,acentos,32,מָ֤צְ[אָ֤]ה,אָ֤,אָ,אָ,,certeza
+c5fef80af3,leitura,acentos,32,לָ[הּ],הּ,הּ֘,הּ֮,,certeza
+34ec890a42,conferir,,33,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+1ae1ca6e55,leitura,acentos,33,[שָׁ֣]תָה,שָׁ֣,שָׁ֪,שָׁ֪,,certeza
+3c90b2a7b2,leitura,vogais,35,יְ[הֹ]וָ֣ה,הֹ,ה,ה,,certeza
+55b6aab00a,leitura,consoantes,36,מַ֜לְ[כִּ֗]י,כִּ֗,בִּ֗,כִּ֗,,certeza
+428f2f5162,leitura,vogais,37,[בִ]יתֶ֑ךָ,בִ,בֵ,בֵ,,certeza
+a59d722348,leitura,acentos,38,[ע֗]וֹד,ע֗,ע֗֜,ע֗֝,,certeza
+4161b4783b,apontado,,38,יְ֥הַ[לְ]ל֥וּךָ,לְ,לְ,לְ,,certeza
+48ed752433,leitura,consoantes,39,אָ֖[רָב],רָב,רָה,דָם,,certeza
+f6e49665c9,leitura,acentos,39,[ע֥]וֹ,ע֥,ע,עֽ,,certeza
+298b58d0cf,leitura,consoantes,39,ע֥[וֹ],וֹ,רֹ,וֹז־,,certeza
+3697cb10fe,leitura,acentos,40,[ל֥־]וֹ,ל֥־,ל־,ל֥,,certeza
+53dc15873f,leitura,consoantes,41,הַ֖[בָּ]כָא,בָּ,כָּ,בָּ,,certeza
+9f70c50b29,conferir,,42,מַ[עְ]יָ֣ן,עְ,עְ,עְ,,certeza
+34515e758b,conferir,,43,יַ[עְ]טֶ֥ה,עְ,עְ,עְ,,certeza
+e9823bedf0,conferir,,45,[אֱ]לֹהִ֣ים,אֱ,אֱ,אֱ,,certeza
+0af89886a0,leitura,consoantes,45,בְּצִיּ֥[וֹ],וֹ,הֹ,וֹן,,certeza
+a53f8db22f,variante?,acentos,46,[יְ֘]הֹוָ֤ה,יְ֘,יְ֘,יְ,,certeza
+fd1f00b59c,leitura,vogais acentos,46,יְ֘[הֹ]וָ֤ה,הֹ,ה,ה֘,,certeza
+b5040de580,conferir,,46,[אֱ]לֹהִ֣ים,אֱ,אֱ,אֱ,,certeza
+0a726f5e04,conferir,,48,הַ[אֲ]זִ֜י֜נָה,אֲ,אֲ,אֲ,,certeza
+bc0fe02dea,variante?,acentos,48,הַאֲ[זִ֜]י֜נָה,זִ֜,זִ֜,זִ֨,,certeza
+26788fd7fd,leitura,vogais acentos,48,הַאֲזִ֜[י֜]נָה,י֜,יִ֜,י,,certeza
+e811036139,conferir,,48,[אֱ]לֹהֵ֖י,אֱ,אֱ,אֱ,,certeza
+19e19db401,conferir,,48,יַ[עֲ]קֹ֣ב,עֲ,עֲ,עֲ,,certeza
+a3fa98a0d6,conferir,,50,[אֱ]לֹהִ֑ים,אֱ,אֱ,אֱ,,certeza
+aeadd13522,leitura,consoantes,51,[כִּ֤]י,כִּ֤,בִּ֤,כִּ֤,,certeza
+c33fa7f6db,conferir,,52,בַּ[חֲ]צֵרֶ֗יךָ,חֲ,חֲ,חֲ,,certeza
+c57a190cf4,leitura,consoantes,53,[בָּ]חַ֗רְתִּי,בָּ,כָּ,בָּ,,certeza
+6dd6a1ee67,leitura,vogais,53,[הַ֖]סְתּוֹפֵף,הַ֖,הִ֖,הִ֭,,certeza
+18d32c2f01,leitura,acentos,53,הַ֖סְתּוֹ[פֵ]ף,פֵ,פֵ֥,פֵ,,certeza

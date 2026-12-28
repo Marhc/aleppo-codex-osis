@@ -1,0 +1,27 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+6d697e0757,leitura,consoantes,31,[טֹ֖א]ב,טֹ֖א,מ֖אֹ,ט֭וֹ,,certeza
+53ad44d52a,leitura,consoantes,31,[נָשִׂ֣]יתָ,נָשִׂ֣,מָיִ֣,עָשִׂ֣,,certeza
+44e011eb22,leitura,consoantes,31,עַבְדְּ[ךָ֑],ךָ֑,דָ֑,ךָ֑,,certeza
+7bd4d59512,leitura,vogais,32,יְ֜[הֹ]וָ֗ה,הֹ,ה,ה,,certeza
+a2bd22b863,leitura,consoantes,32,[בִּן]דְבָרֶ֥ךָומַ֣עַם,בִּן,בִּ,כִּ,,certeza
+e76303044e,leitura,consoantes,32,בִּןדְבָרֶ֥[]ךָומַ֣עַם,,י,,,certeza
+25fced4611,leitura,consoantes,33,בִּןדְבָרֶ֥ךָ[ומַ֣]עַם,ומַ֣,נַ֣י,ט֤וּבטַ֣,,certeza
+35139bcb1c,variante?,consoantes,33,[יָ]דַ֣עַת,יָ,יָ,וָ,,certeza
+cdd94fe1dd,leitura,consoantes,33,יָדַ֣[עַ]ת,עַ,ינַ,עַ,,certeza
+aa0ba6a2a3,leitura,consoantes,33,לַ[מְּ]דֵ֑נִי,מְּ,כְּ,מְּ,,certeza
+8e62599a2c,leitura,consoantes,34,[כִּ֖]י,כִּ֖,,כִּ֖,,certeza
+68aabfb1b3,leitura,vogais,34,[בִ]מִשְוֹתֶ֣יךָ,בִ,ב,בְ,,certeza
+2f9ae9a375,leitura,consoantes,34,בִמִ[שְוֹתֶ֣]יךָ,שְוֹתֶ֣,מְיֹבֶ֣,צְוֺתֶ֣,,certeza
+64eaf2ca47,conferir,,34,הֶ[אֱ]מָ֥נְּנִ,אֱ,אֱ,אֱ,,certeza
+2eff2c3321,leitura,consoantes,34,הֶאֱמָ֥[נְּנִ],נְּנִ,גאִ֖מְחָרְךָ֥,נְתִּיטֶ֣רֶםאֶ֭עֱנֶהאֲנִ֣י,,certeza
+d91b965363,leitura,vogais,35,[שֹׂ]צֵ֑ב,שֹׂ,שָׁ,שֹׁ,,certeza
+82ea9c2d5b,leitura,consoantes,35,שֹׂ[צֵ֑בוְעַדָּ֥האִ]מְרָתְךָ֥,צֵ֑בוְעַדָּ֥האִ,,גֵ֑גוְ֝עַתָּ֗האִ,,certeza
+5fdff4ea7e,leitura,vogais acentos,35,אִ[מְ]רָתְךָ֥,מְ,מָ֥,מְ,,certeza
+a52221ed04,leitura,vogais,35,אִמְ[רָ]תְךָ֥,רָ,רְ,רָ,,certeza
+c53c2d1246,leitura,vogais,35,אִמְרָ[תְ]ךָ֥,תְ,תִּ,תְ,,certeza
+3d20177e99,leitura,consoantes,35,אִמְרָתְ[ךָ֥שָׁמְָ֥תִּ]ימוֹדאַדָּ֥,ךָ֥שָׁמְָ֥תִּ,,ךָ֥שָׁמָֽרְתִּ,,certeza
+531851f655,leitura,consoantes,36,שָׁמְָ֥תִּי[מוֹדאַדָּ֥טוּ]מֵ־פִ֑יטָפְלוּפָדַ֣ישֶׁ֣לֶרנֵבִ֑,מוֹדאַדָּ֥טוּ,מבאַיָּ֥הוּרֵ,טוֹב־אַתָּ֥הוּ,,certeza
+263d7884b3,leitura,vogais acentos,36,טוּ[מֵ־]פִ֑יטָפְלוּפָדַ֣ישֶׁ֣לֶרנֵבִ֑,מֵ־,מִ֗־,מֵ,,certeza
+60b088187c,leitura,consoantes,36,טוּמֵ־[פִ֑]יטָפְלוּפָדַ֣ישֶׁ֣לֶרנֵבִ֑,פִ֑,,טִ֗,,certeza
+80d601dd1c,leitura,consoantes,37,טוּמֵ־פִ֑י[טָפְלוּפָדַ֣ישֶׁ֣לֶרנֵבִ֑],טָפְלוּפָדַ֣ישֶׁ֣לֶרנֵבִ֑,טָזִפְל֬וּעָלַ֣ישֶׁ֣נלֶרמֵדִ֑,ב,,certeza
+cefdde379f,variante?,vogais,37,[ל],ל,ל,לַ,,certeza

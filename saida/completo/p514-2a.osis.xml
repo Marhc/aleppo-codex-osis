@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p514-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.83">
+<verse osisID="Ps.83.9"><milestone type="line" n="1"/>לִבְנֵי־ל֣וֹט סֶֽלָה</verse>
+<verse osisID="Ps.83.10"><milestone type="line" n="2"/>עֲשֵֽׂה־לָהֶ֥ם כְּמִדְיָ֑ן <milestone type="line" n="3"/>כְּֽסִיסְרָ֥א כְ֝יָבִ֗ין <milestone type="line" n="4"/>בְּנַ֣חַל קִישֽׁוֹן</verse>
+<verse osisID="Ps.83.11">נִשְׁמְד֥וּ בְֽעֵין־<milestone type="line" n="5"/>דֹּ֑אר הָ֥יוּ <seg type="x-duvidosa">דֹ֗֝מֶן</seg> לָאֲדָמָֽה</verse>
+<verse osisID="Ps.83.12"><milestone type="line" n="6"/>שִׁיתֵ֣מוֹ <seg type="x-duvidosa">נְ֭דִיבֵמוֹ</seg> <milestone type="line" n="7"/>כְּעֹרֵ֣ב וְכִזְאֵ֑ב <milestone type="line" n="8"/>וּֽכְזֶ֥בַח וּ֝כְצַלְמֻנָּ֗ע כָּל־נְסִיכֵֽמוֹ</verse>
+<verse osisID="Ps.83.13"><milestone type="line" n="9"/>אֲשֶׁ֣ר אָ֭מְרוּ <seg type="x-duvidosa">נִ֣ירֲשָׁה</seg> לָּ֑נוּ <milestone type="line" n="10"/>אֵ֗֝ת נְא֣וֹת אֱלֹהִֽים</verse>
+<verse osisID="Ps.83.14"><milestone type="line" n="11"/>אֱֽלֹהַ֗י שִׁיתֵ֥מוֹ כַגַּלְגַּ֑ל <milestone type="line" n="12"/>כְּ֝קַ֗שׁ לִפְנֵי־רֽוּחַ</verse>
+<verse osisID="Ps.83.15"><milestone type="line" n="13"/>כְּאֵ֥שׁ תִּבְעַר־יָ֑עַר <milestone type="line" n="14"/>וּ֝כְלֶהָבָ֗ה תְּלַהֵ֥ט הָרִֽים</verse>
+<verse osisID="Ps.83.16"><milestone type="line" n="15"/>כֵּ֭ן תִּרְדְּפֵ֣ם בְּסַעֲרֶ֑ךָ <milestone type="line" n="16"/>וּבְסוּפָתְךָ֥ תְבַהֲלֵֽם</verse>
+<verse osisID="Ps.83.17"><milestone type="line" n="17"/>מַלֵּ֣א פְנֵיהֶ֣ם קָל֑וֹן <milestone type="line" n="18"/><seg type="x-duvidosa">וִיבַקְשׁ֖וּ</seg> שִׁמְךָ֣ יְהוָֽה</verse>
+<verse osisID="Ps.83.18"><milestone type="line" n="19"/>יֵבֹ֖שׁוּ וְיִבָּהֲל֥וּ עֲדֵי־עַ֗ד <milestone type="line" n="20"/>וְֽיַחְפְּר֥וּ וְיֹאבֵֽדוּ</verse>
+<verse osisID="Ps.83.19"><milestone type="line" n="21"/>וְֽיֵדְע֗וּ כִּי־אַתָּ֬ה שִׁמְךָ֣ <milestone type="line" n="22"/>יְהוָ֣ה לְבַדֶּ֑ךָ <milestone type="line" n="23"/>עֶ֝לְי֗וֹן עַל־כָּל־הָאָֽרֶץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

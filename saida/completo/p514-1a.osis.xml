@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p514-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.81">
+<verse osisID="Ps.81.15"><milestone type="line" n="1"/>כִּ֭מְעַט אוֹיְבֵיהֶ֣ם אַכְנִ֑יעַ <milestone type="line" n="2"/>וְעַ֥ל צָ֝רֵיהֶ֗ם <milestone type="line" n="3"/>אָשִׁ֥יב יָדִֽי</verse>
+<verse osisID="Ps.81.16"><milestone type="line" n="4"/>מְשַׂנְאֵ֣י יְ֭הוָה יְכַחֲשׁוּ־<milestone type="line" n="5"/>ל֑וֹ וִיהִ֖י עִתָּ֣ם לְעוֹלָֽם</verse>
+<verse osisID="Ps.81.17"><milestone type="line" n="6"/>וַֽ֭יַּאֲכִילֵהוּ <milestone type="line" n="7"/>מֵחֵ֣לֶב חִטָּ֑ה <milestone type="line" n="8"/>וּ֝מִצּ֗וּר דְּבַ֣שׁ אַשְׂבִּיעֶֽךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

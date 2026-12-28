@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p533-2c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.124">
+<verse osisID="Ps.124.1"><milestone type="line" n="39"/>שִׁיר הַמַּעֲלוֹת לְדָוִד <milestone type="line" n="40"/>לוּלֵי יְהוָה שֶׁהָיָה לָנוּ <milestone type="line" n="41"/>יֹאמַר נָא יִשְׂרָאֵל</verse>
+<verse osisID="Ps.124.2"><milestone type="line" n="42"/>לוּלֵי יְהוָה <seg type="x-duvidosa">שֶׁהָיָה</seg> לָנוּ <milestone type="line" n="43"/>בְּקוּם עָלֵינוּ אָדָם</verse>
+<verse osisID="Ps.124.3"><milestone type="line" n="44"/>אֲזַי חַיִּים בְּלָעוּנוּ <milestone type="line" n="45"/>בַּחֲרוֹת אַפָּם בָּנוּ</verse>
+<verse osisID="Ps.124.4"><milestone type="line" n="46"/>אֲזַי הַמַּיִם שְׁטָפוּנוּ <milestone type="line" n="47"/>נַחְלָה עָבַר עַל נַפְשֵׁנוּ</verse>
+<verse osisID="Ps.124.5"><milestone type="line" n="48"/>אֲזַי <seg type="x-duvidosa">עָבַר</seg> עַל נַפְשֵׁנוּ <milestone type="line" n="49"/>הַמַּיִם <seg type="x-duvidosa">הַזֵּידוֹנִים</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

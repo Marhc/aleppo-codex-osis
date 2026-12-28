@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p531-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.89"><milestone type="line" n="33"/>לעולם <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="34"/>דברך נצב בשמים</verse>
+<verse osisID="Ps.119.90"><milestone type="line" n="35"/><seg type="x-duvidosa">לדר</seg> <seg type="x-duvidosa">ודר</seg> אמונתך <milestone type="line" n="36"/>כוננת <seg type="x-duvidosa">ארץ</seg> ותעמד</verse>
+<verse osisID="Ps.119.91"><milestone type="line" n="37"/><seg type="x-duvidosa">למשפטיך</seg> עמדו היום <milestone type="line" n="38"/>כי <seg type="x-duvidosa">הכל</seg> עבדיך</verse>
+<verse osisID="Ps.119.92"><milestone type="line" n="39"/>לולי תורתך שעשעי <milestone type="line" n="40"/>אז אבדתי <seg type="x-duvidosa">בעניי</seg></verse>
+<verse osisID="Ps.119.93"><milestone type="line" n="41"/><seg type="x-duvidosa">לעולם</seg> לא אשכח פקודיך <milestone type="line" n="42"/>כי בם חייתני</verse>
+<verse osisID="Ps.119.94"><milestone type="line" n="43"/><seg type="x-duvidosa">לך</seg> אני הושיעני <milestone type="line" n="44"/>כי פקודיך דרשתי</verse>
+<verse osisID="Ps.119.95"><milestone type="line" n="45"/>לי קוו רשעים <seg type="x-duvidosa">לאבדני</seg> <milestone type="line" n="46"/>עדתיך אתבונן</verse>
+<verse osisID="Ps.119.96"><milestone type="line" n="47"/><seg type="x-duvidosa">לכל</seg> תכלה ראיתי קץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

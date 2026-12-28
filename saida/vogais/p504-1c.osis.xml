@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p504-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.65">
+<verse osisID="Ps.65.1"><milestone type="line" n="47"/>לַמְנַצֵּחַ מִזְמוֹר לְדָוִד שִׁיר</verse>
+<verse osisID="Ps.65.2"><milestone type="line" n="48"/>לְךָ <seg type="x-duvidosa">דֻמִיָּה</seg> <seg type="x-duvidosa">תְהִלָּה</seg> <milestone type="line" n="49"/><seg type="x-duvidosa">אֱלֹהִים</seg> בְּצִיּוֹן וּלְךָ יְשֻׁלַּם נֶדֶר</verse>
+<verse osisID="Ps.65.3"><milestone type="line" n="50"/>שֹׁמֵעַ תְּפִלָּה <milestone type="line" n="51"/>עָדֶיךָ כָּל בָּשָׂר יָבֹאוּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

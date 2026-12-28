@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p538-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.143">
+<verse osisID="Ps.143.1"><milestone type="line" n="36"/>מִזְמ֗וֹר לְדָ֫וִ֥ד <milestone type="line" n="37"/>יְהוָ֤ה׀ שְׁמַ֬ע תְּפִלָּתִ֗י <milestone type="line" n="38"/>הַאֲזִ֥ינָה אֶל־תַּחֲנוּנַ֑י <milestone type="line" n="39"/>בֶּאֱמֻנָתְךָ֥ <seg type="x-duvidosa">עֲ֝נֵ֗י<milestone type="line" n="40"/>נִי</seg> בְּצִדְקָתֶֽךָ</verse>
+<verse osisID="Ps.143.2">וְאַל־תָּב֣וֹא <milestone type="line" n="41"/>בְ֭מִשְׁפָּט אֶת־עַבְדֶּ֑ךָ <milestone type="line" n="42"/>כִּ֤י <seg type="x-duvidosa">לֹֽא־</seg>יִצְדַּ֖ק <milestone type="line" n="43"/><seg type="x-duvidosa">לְפָנֶ֣יךָ</seg> כָל־חָֽי</verse>
+<verse osisID="Ps.143.3"><milestone type="line" n="44"/>כִּ֥י רָ֘דַ֤ף אוֹיֵ֨ב׀ נַפְשִׁ֗י <milestone type="line" n="45"/>דִּכָּ֣א <milestone type="line" n="46"/>לָ֭אָרֶץ חַיָּתִ֑י <milestone type="line" n="47"/><seg type="x-duvidosa">הוֹשִׁיבַ֥נִי</seg> בְ֝מַחֲשַׁכִּ֗ים כְּמֵתֵ֥י <milestone type="line" n="48"/>עוֹלָֽם</verse>
+<verse osisID="Ps.143.4">וַתִּתְעַטֵּ֣ף עָ<milestone type="line" n="49"/>לַ֣י רוּחִ֑י בְּ֝תוֹכִ֗י <seg type="x-duvidosa">יִשְׁתּוֹמֵ֥ם</seg> לִבִּֽי</verse>
+<verse osisID="Ps.143.5"><milestone type="line" n="50"/>זָ֘כַ֤רְתִּי יָמִ֨ים׀ מִקֶּ֗דֶם <milestone type="line" n="51"/>הָגִ֥יתִי בְכָל־פָּעֳלֶ֑ךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

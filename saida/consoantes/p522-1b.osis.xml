@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p522-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.104">
+<verse osisID="Ps.104.1"><milestone type="line" n="33"/><seg type="x-duvidosa">ברכי</seg> נפשי את יהוה <milestone type="line" n="34"/>יהוה אלהי גדלת <milestone type="line" n="35"/>מאד הוד והדר לבשת</verse>
+<verse osisID="Ps.104.2">עט<milestone type="line" n="36"/>ה אור כשלמה <milestone type="line" n="37"/>נוטה שמים כיריעה</verse>
+<verse osisID="Ps.104.3"><milestone type="line" n="38"/><seg type="x-duvidosa">המקרה</seg> במים <milestone type="line" n="39"/><seg type="x-duvidosa">עליותיו</seg> השם עבים <milestone type="line" n="40"/>רכובו <seg type="x-duvidosa">המהלך</seg> על <milestone type="line" n="41"/>כנפי רוח</verse>
+<verse osisID="Ps.104.4"><milestone type="line" n="42"/>עשה מלאכיו רוחות <milestone type="line" n="43"/>משרתיו אש להט</verse>
+<verse osisID="Ps.104.5"><milestone type="line" n="44"/>יסד ארץ על <milestone type="line" n="45"/>מכוניה בל תמוט <milestone type="line" n="46"/>עולם ועד</verse>
+<verse osisID="Ps.104.6"><milestone type="line" n="47"/>תהום כלבוש כסיתו <milestone type="line" n="48"/>על הרים <seg type="x-duvidosa">יעמדו</seg> <milestone type="line" n="49"/>מים</verse>
+<verse osisID="Ps.104.7"><seg type="x-duvidosa">מן</seg> גערתך ינוסון <milestone type="line" n="50"/>מן קול רעמך <milestone type="line" n="51"/>יחפזון</verse>
+<verse osisID="Ps.104.8"><milestone type="line" n="52"/>יעלו הרים ירדו בקעות <milestone type="line" n="53"/>אל מקום זה <seg type="x-duvidosa">יסדת</seg> להם</verse>
+<verse osisID="Ps.104.9"><milestone type="line" n="54"/>גבול שמת</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

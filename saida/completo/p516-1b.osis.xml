@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p516-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.88">
+<verse osisID="Ps.88.1"><milestone type="line" n="3"/>שִׁ֥יר מִזְמ֗וֹר לִבְנֵ֫י קֹ֥רַח <milestone type="line" n="4"/>לַמְנַצֵּ֣חַ עַל־מָחֲלַ֣ת לְעַנּ֑וֹת <milestone type="line" n="5"/>מַ֝שְׂכִּ֗יל <milestone type="line" n="6"/>לְהֵימָ֥ן הָאֶזְרָחִֽי</verse>
+<verse osisID="Ps.88.2"><milestone type="line" n="7"/>יְ֭הוָה אֱלֹהֵ֣י יְשׁוּעָתִ֑י <milestone type="line" n="8"/>יוֹם־צָעַ֖קְתִּי בַלַּ֣יְלָה <seg type="x-duvidosa">נֶגְדֶּֽךָ</seg></verse>
+<verse osisID="Ps.88.3"><milestone type="line" n="9"/>תָּב֣וֹא לְ֭פָנֶיךָ <milestone type="line" n="10"/>תְּפִלָּתִ֑י הַטֵּֽה־אָ֝זְנְךָ֗ לְרִנָּתִֽי</verse>
+<verse osisID="Ps.88.4"><milestone type="line" n="11"/>כִּֽי־שָׂבְעָ֣ה <milestone type="line" n="12"/>בְרָע֣וֹת נַפְשִׁ֑י <milestone type="line" n="13"/><seg type="x-duvidosa">וְחַיַּ֗י</seg> לִשְׁא֥וֹל הִגִּֽיעוּ</verse>
+<verse osisID="Ps.88.5"><milestone type="line" n="14"/>נֶ֭חְשַׁבְתִּי עִם־י֣וֹרְדֵי ב֑וֹר <milestone type="line" n="15"/>הָ֝יִ֗יתִי כְּגֶ֣בֶר אֵֽין־אֱיָֽל</verse>
+<verse osisID="Ps.88.6"><milestone type="line" n="16"/>בַּמֵּתִ֗ים חָ֫פְשִׁ֥י <milestone type="line" n="17"/>כְּמ֤וֹ חֲלָלִ֨ים׀ שֹׁ֥כְבֵי <milestone type="line" n="18"/>קֶ֗בֶר אֲשֶׁ֤ר לֹ֣א זְכַרְתָּ֣ם ע֑וֹד <milestone type="line" n="19"/>וְ֝הֵ֗מָּה <milestone type="line" n="20"/>מִיָּדְךָ֥ נִגְזָֽרוּ</verse>
+<verse osisID="Ps.88.7"><milestone type="line" n="21"/>שַׁ֭תַּנִי בְּב֣וֹר תַּחְתִּיּ֑וֹת <milestone type="line" n="22"/>בְּ֝מַחֲשַׁכִּ֗ים בִּמְצֹלֽוֹת</verse>
+<verse osisID="Ps.88.8"><milestone type="line" n="23"/>עָ֭לַי סָמְכָ֣ה חֲמָתֶ֑ךָ <milestone type="line" n="24"/>וְכָל־מִ֝שְׁבָּרֶ֗יךָ עִנִּ֥יתָ סֶּֽלָה</verse>
+<verse osisID="Ps.88.9"><milestone type="line" n="25"/>הִרְחַ֥קְתָּ <milestone type="line" n="26"/>מְיֻדָּעַ֗י מִ֫מֶּ֥נִּי <milestone type="line" n="27"/>שַׁתַּ֣נִי תוֹעֵב֣וֹת לָ֑מוֹ <milestone type="line" n="28"/>כָּ֝לֻ֗א וְלֹ֣א אֵצֵֽא</verse>
+<verse osisID="Ps.88.10"><milestone type="line" n="29"/>עֵינִ֥י דָאֲבָ֗ה מִנִּ֫י עֹ֥נִי <milestone type="line" n="30"/>קְרָאתִ֣יךָ יְהוָ֣ה <milestone type="line" n="31"/>בְּכָל־י֑וֹם שִׁטַּ֖חְתִּי אֵלֶ֣יךָ כַפָּֽי</verse>
+<verse osisID="Ps.88.11"><milestone type="line" n="32"/>הֲלַמֵּתִ֥ים תַּעֲשֶׂה־פֶּ֑לֶא <milestone type="line" n="33"/>אִם־רְ֝פָאִ֗ים <milestone type="line" n="34"/>יָק֤וּמוּ׀ יוֹד֬וּךָ סֶּֽלָה</verse>
+<verse osisID="Ps.88.12"><milestone type="line" n="35"/>הַיְסֻפַּ֣ר בַּקֶּ֣בֶר חַסְדֶּ֑ךָ <milestone type="line" n="36"/>אֱ֝מֽוּנָתְךָ֗ בָּאֲבַדּֽוֹן</verse>
+<verse osisID="Ps.88.13"><milestone type="line" n="37"/>הֲיִוָּדַ֣ע בַּחֹ֣שֶׁךְ פִּלְאֶ֑ךָ <milestone type="line" n="38"/>וְ֝צִדְקָתְךָ֗ בְּאֶ֣רֶץ נְשִׁיָּֽה</verse>
+<verse osisID="Ps.88.14"><milestone type="line" n="39"/>וַאֲנִ֤י׀ אֵלֶ֣יךָ <milestone type="line" n="40"/>יְהוָ֣ה שִׁוַּ֑עְתִּי <milestone type="line" n="41"/>וּ֝בַבֹּ֗קֶר תְּֽפִלָּתִ֥י <seg type="x-duvidosa">תְקַדְּמֶֽךָ</seg></verse>
+<verse osisID="Ps.88.15"><milestone type="line" n="42"/>לָמָ֣ה יְ֭הוָה תִּזְנַ֣ח נַפְשִׁ֑י <milestone type="line" n="43"/>תַּסְתִּ֖יר פָּנֶ֣יךָ מִמֶּֽנִּי</verse>
+<verse osisID="Ps.88.16"><milestone type="line" n="44"/><seg type="x-duvidosa">עָ֘נִ֤י</seg> אֲנִ֣י וְגֹוֵ֣עַ מִנֹּ֑עַר <milestone type="line" n="45"/>נָשָׂ֖אתִי אֵמֶ֣יךָ אָפֽוּנָה</verse>
+<verse osisID="Ps.88.17"><milestone type="line" n="46"/>עָ֭לַי עָבְר֣וּ חֲרוֹנֶ֑יךָ <milestone type="line" n="47"/>בִּ֝עוּתֶ֗יךָ צִמְּתוּתֻֽנִי</verse>
+<verse osisID="Ps.88.18"><milestone type="line" n="48"/>סַבּ֣וּנִי כַ֭מַּיִם כָּל־הַיּ֑וֹם <milestone type="line" n="49"/>הִקִּ֖יפוּ עָלַ֣י יָֽחַד</verse>
+<verse osisID="Ps.88.19"><milestone type="line" n="50"/>הִרְחַ֣קְתָּ מִ֭מֶּנִּי <milestone type="line" n="51"/>אֹהֵ֣ב וָרֵ֑עַ מְֽיֻדָּעַ֥י מַחְשָֽׁךְ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

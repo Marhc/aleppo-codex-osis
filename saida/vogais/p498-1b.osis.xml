@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p498-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.48">
+<verse osisID="Ps.48.1"><milestone type="line" n="36"/>שִׁיר <seg type="x-duvidosa">מִזְמוֹר</seg> לִבְנֵי קֹרַח</verse>
+<verse osisID="Ps.48.2"><milestone type="line" n="37"/>גָּדוֹל יְהוָה וּמְהֻלָּל מְאֹד <milestone type="line" n="38"/>בְּעִיר אֱלֹהֵינוּ <milestone type="line" n="39"/>הַר קָדְשׁוֹ</verse>
+<verse osisID="Ps.48.3"><milestone type="line" n="40"/>יְפֵה נוֹף מְשׂוֹשׂ כָּל הָאָרֶץ <milestone type="line" n="41"/>הַר צִיּוֹן יַרְכְּתֵי צָפוֹן <milestone type="line" n="42"/>קִרְיַת מֶלֶךְ רָב</verse>
+<verse osisID="Ps.48.4"><milestone type="line" n="43"/>אֱלֹהִים בְּאַרְמְנוֹתֶיהָ <milestone type="line" n="44"/>נוֹדַע לְמִשְׂגָּב</verse>
+<verse osisID="Ps.48.5"><milestone type="line" n="45"/>כִּי הִנֵּה הַמְּלָכִים <milestone type="line" n="46"/>נוֹעֲדוּ עָבְרוּ יַחְדָּו</verse>
+<verse osisID="Ps.48.6"><milestone type="line" n="47"/>הֵמָּה רָאוּ כֵּן תָּמָהוּ <milestone type="line" n="48"/>נִבְהֲלוּ נֶחְפָּזוּ</verse>
+<verse osisID="Ps.48.7"><milestone type="line" n="49"/>רְעָדָה אֲחָזָתַם שָׁם <milestone type="line" n="50"/>חִיל <seg type="x-duvidosa">כַּיּוֹלֵדָה</seg></verse>
+<verse osisID="Ps.48.8"><milestone type="line" n="51"/>בְּרוּחַ קָדִים <milestone type="line" n="52"/>תְּשַׁבֵּר אֳנִיּוֹת תַּרְשִׁישׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

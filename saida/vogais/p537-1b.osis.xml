@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p537-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.138">
+<verse osisID="Ps.138.1"><milestone type="line" n="17"/>לְדָוִד אוֹדְךָ בְכָל לִבִּי <milestone type="line" n="18"/>נֶגֶד אֱלֹהִים אֲזַמְּרֶךָּ</verse>
+<verse osisID="Ps.138.2"><milestone type="line" n="19"/>אֶשְׁתַּחֲוֶה אֶל <seg type="x-duvidosa">הֵיכַל</seg> <milestone type="line" n="20"/>קָדְשְׁךָ וְאוֹדֶה אֶת שְׁמֶךָ <milestone type="line" n="21"/>עַל חַסְדְּךָ וְעַל אֲמִתֶּךָ <milestone type="line" n="22"/>כִּי הִגְדַּלְתָּ עַל כָּל <milestone type="line" n="23"/>שִׁמְךָ אִמְרָתֶךָ</verse>
+<verse osisID="Ps.138.3"><milestone type="line" n="24"/>בְּיוֹם קָרָאתִי וַתַּעֲנֵנִי <milestone type="line" n="25"/>תַּרְהִבֵנִי בְנַפְשִׁי עֹז</verse>
+<verse osisID="Ps.138.4"><milestone type="line" n="26"/>יוֹדוּךָ יְהוָה <milestone type="line" n="27"/>כָּל מַלְכֵי אָרֶץ <milestone type="line" n="28"/>כִּי שָׁמְעוּ אִמְרֵי פִיךָ</verse>
+<verse osisID="Ps.138.5"><milestone type="line" n="29"/>וְיָשִׁירוּ בְּדַרְכֵי יְהוָה <milestone type="line" n="30"/>כִּי גָדוֹל כְּבוֹד יְהוָה</verse>
+<verse osisID="Ps.138.6"><milestone type="line" n="31"/>כִּי רָם <milestone type="line" n="32"/>יְהוָה וְשָׁפָל יִרְאֶה <milestone type="line" n="33"/>וְגָבֹהַּ <milestone type="line" n="34"/>מִמֶּרְחָק יְיֵדָע</verse>
+<verse osisID="Ps.138.7"><milestone type="line" n="35"/>אִם אֵלֵךְ בְּקֶרֶב צָרָה <milestone type="line" n="36"/>תְּחַיֵּנִי עַל אַף אֹיְבַי <milestone type="line" n="37"/>תִּשְׁלַח יָדֶךָ <milestone type="line" n="38"/>וְתוֹשִׁיעֵנִי יְמִינֶךָ</verse>
+<verse osisID="Ps.138.8"><milestone type="line" n="39"/>יְהוָה יִגְמֹר בַּעֲדִי <milestone type="line" n="40"/>יְהוָה חַסְדְּךָ <milestone type="line" n="41"/>לְעוֹלָם מַעֲשֵׂי יָדֶיךָ אַל תֶּרֶף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

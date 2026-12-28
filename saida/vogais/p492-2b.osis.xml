@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p492-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.35">
+<verse osisID="Ps.35.1"><milestone type="line" n="17"/>לְדָוִד רִיבָה יְהוָה <milestone type="line" n="18"/>אֶת יְרִיבַי לְחַם אֶת לֹחֲמָי</verse>
+<verse osisID="Ps.35.2"><milestone type="line" n="19"/>הַחֲזֵק מָגֵן וְצִנָּה <milestone type="line" n="20"/>וְקוּמָה בְּעֶזְרָתִי</verse>
+<verse osisID="Ps.35.3"><milestone type="line" n="21"/>וְהָרֵק חֲנִית וּסְגֹר <milestone type="line" n="22"/>לִקְרַאת רֹדְפָי אֱמֹר לְנַפְשִׁי <milestone type="line" n="23"/>יְשֻׁעָתֵךְ אָנִי</verse>
+<verse osisID="Ps.35.4"><milestone type="line" n="24"/>יֵבֹשׁוּ וְיִכָּלְמוּ מְבַקְשֵׁי נַפְשִׁי <milestone type="line" n="25"/>יִסֹּגוּ אָחוֹר וְיַחְ<milestone type="line" n="26"/>פְּרוּ חֹשְׁבֵי רָעָתִי</verse>
+<verse osisID="Ps.35.5">יִהְיוּ כְּמֹץ <milestone type="line" n="27"/>לִפְנֵי רוּחַ <milestone type="line" n="28"/>וּמַלְאַךְ יְהוָה דּוֹחֶה</verse>
+<verse osisID="Ps.35.6"><milestone type="line" n="29"/>יְהִי דַרְכָּם חֹשֶׁךְ <seg type="x-duvidosa">וַחֲלַקְלַקּוֹת</seg> <milestone type="line" n="30"/>וּמַלְאַךְ יְהוָה רֹדְפָם</verse>
+<verse osisID="Ps.35.7"><milestone type="line" n="31"/>כִּי חִנָּם טָמְנוּ לִי שַׁחַת <milestone type="line" n="32"/>רִשְׁתָּם חִנָּם חָפְרוּ לְנַפְשִׁי</verse>
+<verse osisID="Ps.35.8"><milestone type="line" n="33"/>תְּבוֹאֵהוּ שׁוֹאָה לֹא יֵדָע <milestone type="line" n="34"/>וְרִשְׁתּוֹ אֲשֶׁר טָמַן <milestone type="line" n="35"/>תִּלְכְּדוֹ בְּשׁוֹאָה יִפָּל בָּהּ</verse>
+<verse osisID="Ps.35.9"><milestone type="line" n="36"/>וְנַפְשִׁי תָּגִיל בַּיהוָה <milestone type="line" n="37"/><seg type="x-duvidosa">תָּשִׂישׂ</seg> בִּישׁוּעָתוֹ</verse>
+<verse osisID="Ps.35.10"><milestone type="line" n="38"/>כָּל עַצְמוֹתַי תֹּאמַרְנָה <milestone type="line" n="39"/>יְהוָה מִי <seg type="x-duvidosa">כָמוֹךָ</seg> <milestone type="line" n="40"/>מַצִּיל עָנִי מֵחָזָק מִמֶּנּוּ <milestone type="line" n="41"/>וְעָנִי וְאֶבְיוֹן <seg type="x-duvidosa">מִגֹּזְלוֹ</seg></verse>
+<verse osisID="Ps.35.11"><milestone type="line" n="42"/>יְקוּמוּן עֵדֵי חָמָס <milestone type="line" n="43"/>אֲשֶׁר <seg type="x-duvidosa">לֹא</seg> יָדַעְתִּי <milestone type="line" n="44"/>יִשְׁאָלוּנִי</verse>
+<verse osisID="Ps.35.12">יְשַׁלְּמוּנִי רָעָה <milestone type="line" n="45"/>תַּחַת טוֹבָה שְׁכוֹל לְנַפְשִׁי</verse>
+<verse osisID="Ps.35.13"><milestone type="line" n="46"/>וַאֲנִי בַּחֲלוֹתָם <milestone type="line" n="47"/><seg type="x-duvidosa">לְבוּשִׁי</seg> שָׂק <milestone type="line" n="48"/>עִנֵּיתִי בַצּוֹם נַפְשִׁי וּתְפִלָּתִי <milestone type="line" n="49"/>עַל חֵיקִי תָשׁוּב</verse>
+<verse osisID="Ps.35.14"><milestone type="line" n="50"/>כְּרֵעַ כְּאָח לִי הִתְהַלָּכְתִּי <milestone type="line" n="51"/>כַּאֲבֶל אֵם קֹדֵר שַׁחוֹתִי</verse>
+<verse osisID="Ps.35.15"><milestone type="line" n="52"/>וּבְצַלְעִי שָׂמְחוּ <milestone type="line" n="53"/><seg type="x-duvidosa">וְנֶאֱסָפוּ</seg> נֶאֶסְפוּ עָלַי נֵכִים וְלֹא <milestone type="line" n="54"/>יָדַעְתִּי קָרְעוּ <seg type="x-duvidosa">וְלֹא</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

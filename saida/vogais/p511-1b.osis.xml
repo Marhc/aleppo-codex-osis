@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p511-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.78">
+<verse osisID="Ps.78.1"><milestone type="line" n="15"/>מַשְׂכִּיל לְאָסָף <milestone type="line" n="16"/>הַאֲזִינָה עַמִּי תּוֹרָתִי <milestone type="line" n="17"/>הַטּוּ אָזְנְכֶם לְאִמְרֵי פִי</verse>
+<verse osisID="Ps.78.2"><milestone type="line" n="18"/>אֶפְתְּחָה בְמָשָׁל פִּי <milestone type="line" n="19"/>אַבִּיעָה חִידוֹת מִנִּי קֶדֶם</verse>
+<verse osisID="Ps.78.3"><milestone type="line" n="20"/>אֲשֶׁר שָׁמַעְנוּ וַנֵּדָעֵם <milestone type="line" n="21"/>וַאֲבוֹתֵינוּ <seg type="x-duvidosa">סִפְּרוּ</seg> לָנוּ</verse>
+<verse osisID="Ps.78.4"><milestone type="line" n="22"/>לֹא נְכַחֵד <seg type="x-duvidosa">מִבְּנֵיהֶם</seg> <milestone type="line" n="23"/>לְדוֹר אַחֲרוֹן <milestone type="line" n="24"/>מְסַפְּרִים תְּהִלּוֹת יְהוָה <milestone type="line" n="25"/>וֶעֱזוּזוֹ <seg type="x-duvidosa">וְנִפְלְאוֹתָיו</seg> <milestone type="line" n="26"/>אֲשֶׁר עָשָׂה</verse>
+<verse osisID="Ps.78.5"><milestone type="line" n="27"/>וַיָּקֶם עֵדוּת בְּיַעֲקֹב וְתוֹרָה <milestone type="line" n="28"/>שָׂם בְּיִשְׂרָאֵל <milestone type="line" n="29"/>אֲשֶׁר <seg type="x-duvidosa">צִוָּה</seg> אֶת אֲבוֹתֵינוּ <milestone type="line" n="30"/>לְהוֹדִיעָם לִבְנֵיהֶם</verse>
+<verse osisID="Ps.78.6"><milestone type="line" n="31"/>לְמַעַן יֵדְעוּ דּוֹר <milestone type="line" n="32"/>אַחֲרוֹן בָּנִים יִוָּלֵדוּ <milestone type="line" n="33"/>יָקֻמוּ וִיסַפְּרוּ לִבְנֵיהֶם</verse>
+<verse osisID="Ps.78.7"><milestone type="line" n="34"/>וְיָשִׂימוּ <seg type="x-duvidosa">בֵאלֹהִים</seg> כִּסְלָם <milestone type="line" n="35"/>וְלֹא יִשְׁכְּחוּ <milestone type="line" n="36"/>מַעַלְלֵי אֵל <milestone type="line" n="37"/>וּמִצְוֺתָיו יִנְצֹרוּ</verse>
+<verse osisID="Ps.78.8"><milestone type="line" n="38"/>וְלֹא יִהְיוּ כַּאֲבוֹתָם <milestone type="line" n="39"/>דּוֹר סוֹרֵר וּמֹרֶה <milestone type="line" n="40"/>דּוֹר לֹא הֵכִין לִבּוֹ <milestone type="line" n="41"/><seg type="x-duvidosa">וְלֹא</seg> נֶאֶמְנָה אֶת אֵל רוּחוֹ</verse>
+<verse osisID="Ps.78.9"><milestone type="line" n="42"/>בְּנֵי אֶפְרַיִם נוֹשְׁקֵי <seg type="x-duvidosa">רוֹמֵי</seg> קָשֶׁת <milestone type="line" n="43"/>הָפְכוּ בְּיוֹם קְרָב</verse>
+<verse osisID="Ps.78.10"><milestone type="line" n="44"/>לֹא שָׁמְרוּ בְּרִית אֱלֹהִים <milestone type="line" n="45"/>וּבְתוֹרָתוֹ מֵאֲנוּ לָלֶכֶת</verse>
+<verse osisID="Ps.78.11"><milestone type="line" n="46"/>וַיִּשְׁכְּחוּ עֲלִילוֹתָיו <milestone type="line" n="47"/>וְנִפְלְאוֹתָיו אֲשֶׁר הֶרְאָם</verse>
+<verse osisID="Ps.78.12"><milestone type="line" n="48"/>נֶגֶד אֲבוֹתָם עָשָׂה פֶלֶא <milestone type="line" n="49"/>בְּאֶרֶץ מִצְרַיִם שְׂדֵה צֹעַן</verse>
+<verse osisID="Ps.78.13"><milestone type="line" n="50"/><seg type="x-duvidosa">בָּקַע</seg> <seg type="x-duvidosa">יָם</seg> <seg type="x-duvidosa">וַיַּעֲבִירֵם</seg> <milestone type="line" n="51"/>וַיַּצֶּב מַיִם כְּמוֹ נֵד</verse>
+<verse osisID="Ps.78.14"><milestone type="line" n="52"/>וַיַּנְחֵם בֶּעָנָן יוֹמָם <milestone type="line" n="53"/>וְכָל הַלַּיְלָה בְּאוֹר אֵשׁ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

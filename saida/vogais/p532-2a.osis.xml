@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p532-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.147"><milestone type="line" n="1"/>קִדַּמְתִּי בַנֶּשֶׁף וָאֲשַׁוֵּעָה <milestone type="line" n="2"/><seg type="x-ketiv">לִדְבָרְיךָ</seg><note type="variant" subType="x-incerta"><catchWord>לדבריך</catchWord><rdg type="x-qere-sem-nota"/></note> יִחָלְתִּי</verse>
+<verse osisID="Ps.119.148"><milestone type="line" n="3"/>קִדְּמוּ עֵינַי אַשְׁמֻרוֹת <milestone type="line" n="4"/>לָשִׂיחַ בְּאִמְרָתֶךָ</verse>
+<verse osisID="Ps.119.149"><milestone type="line" n="5"/>קוֹלִי שִׁמְעָה כְחַסְדֶּךָ יְהוָה <milestone type="line" n="6"/>כְּמִשְׁפָּטֶךָ חַיֵּנִי</verse>
+<verse osisID="Ps.119.150"><milestone type="line" n="7"/>קָרְבוּ רֹדְפֵי זִמָּה <milestone type="line" n="8"/>מִתּוֹרָתְךָ רָחָקוּ</verse>
+<verse osisID="Ps.119.151"><milestone type="line" n="9"/>קָרוֹב אַתָּה יְהוָה <milestone type="line" n="10"/>וְכָל מִצְוֺתֶיךָ אֱמֶת</verse>
+<verse osisID="Ps.119.152"><milestone type="line" n="11"/>קֶדֶם יָדַעְתִּי מֵעֵדֹתֶיךָ כִּי <milestone type="line" n="12"/>לְעוֹלָם יְסַדְתָּם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

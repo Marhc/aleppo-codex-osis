@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p514-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.84">
+<verse osisID="Ps.84.1"><milestone type="line" n="24"/>למנצח על הגתית <milestone type="line" n="25"/>לבני קרח מזמור</verse>
+<verse osisID="Ps.84.2"><milestone type="line" n="26"/>מה ידידות משכנותיך <milestone type="line" n="27"/>יהוה צבאות</verse>
+<verse osisID="Ps.84.3"><milestone type="line" n="28"/>נכספה וגם כלתה <milestone type="line" n="29"/>נפשי לחצרות יהוה <milestone type="line" n="30"/>לבי ובשרי ירננו אל אל חי</verse>
+<verse osisID="Ps.84.4"><milestone type="line" n="31"/>גם <seg type="x-duvidosa">צפור</seg> <milestone type="line" n="32"/><seg type="x-duvidosa">מצאה</seg> בית ודרור קן לה <milestone type="line" n="33"/>אשר שתה <milestone type="line" n="34"/>אפרחיה את מזבחותיך <milestone type="line" n="35"/>יהוה צבאות <milestone type="line" n="36"/>מלכי ואלהי</verse>
+<verse osisID="Ps.84.5"><milestone type="line" n="37"/>אשרי יושבי ביתך <milestone type="line" n="38"/>עוד <seg type="x-duvidosa">יהללוך</seg> סלה</verse>
+<verse osisID="Ps.84.6"><milestone type="line" n="39"/>אשרי אדם <seg type="x-duvidosa">עוז</seg> <milestone type="line" n="40"/><seg type="x-duvidosa">לו</seg> בך מסלות בלבבם</verse>
+<verse osisID="Ps.84.7"><milestone type="line" n="41"/>עברי בעמק הבכא <milestone type="line" n="42"/>מעין ישיתוהו <milestone type="line" n="43"/>גם ברכות יעטה מורה</verse>
+<verse osisID="Ps.84.8"><milestone type="line" n="44"/>ילכו מחיל אל חיל <milestone type="line" n="45"/>יראה אל אלהים <seg type="x-duvidosa">בציון</seg></verse>
+<verse osisID="Ps.84.9"><milestone type="line" n="46"/>יהוה אלהים צבאות <milestone type="line" n="47"/>שמעה תפלתי <milestone type="line" n="48"/><seg type="x-duvidosa">האזינה</seg> אלהי יעקב סלה</verse>
+<verse osisID="Ps.84.10"><milestone type="line" n="49"/>מגננו ראה <milestone type="line" n="50"/>אלהים והבט פני משיחך</verse>
+<verse osisID="Ps.84.11"><milestone type="line" n="51"/>כי טוב יום <milestone type="line" n="52"/>בחצריך מאלף <milestone type="line" n="53"/>בחרתי הסתופף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

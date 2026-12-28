@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p527-2c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.113">
+<verse osisID="Ps.113.1"><milestone type="line" n="29"/><seg type="x-duvidosa">הַ֭לֲלוּ</seg> עַבְדֵ֣י יְהוָ֑ה <milestone type="line" n="30"/><seg type="x-duvidosa">הַ֝לֲל֗וּ</seg> אֶת־שֵׁ֥ם יְהוָֽה</verse>
+<verse osisID="Ps.113.2"><milestone type="line" n="31"/>יְהִ֤י שֵׁ֣ם יְהוָ֣ה מְבֹרָ֑ךְ <milestone type="line" n="32"/>מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם</verse>
+<verse osisID="Ps.113.3"><milestone type="line" n="33"/>מִמִּזְרַח־שֶׁ֥מֶשׁ עַד <milestone type="line" n="34"/>מְ־בוֹא֑וֹ מְ֝הֻלָּ֗ל שֵׁ֣ם יְהוָֽה</verse>
+<verse osisID="Ps.113.4"><milestone type="line" n="35"/>רָ֖ם עַל־כָּל־גּוֹיִ֥ם׀ יְהוָ֑ה <milestone type="line" n="36"/>עַ֖ל הַשָּׁמַ֣יִם כְּבוֹדֽוֹ</verse>
+<verse osisID="Ps.113.5"><milestone type="line" n="37"/>מִ֭י כַּיהוָ֣ה אֱלֹהֵ֑ינוּ <milestone type="line" n="38"/>הַֽמַּגְבִּיהִ֥י לָשָֽׁבֶת</verse>
+<verse osisID="Ps.113.6"><milestone type="line" n="39"/>הַֽמַּשְׁפִּילִ֥י לִרְא֑וֹת <milestone type="line" n="40"/>בַּשָּׁמַ֥יִם וּבָאָֽרֶץ</verse>
+<verse osisID="Ps.113.7"><milestone type="line" n="41"/><seg type="x-duvidosa">מְקִֽימִ֣י</seg> מֵעָפָ֣ר דָּ֑ל <milestone type="line" n="42"/><seg type="x-duvidosa">מֵ֝אַשְׁפֹּ֗ת</seg> יָרִ֥ים אֶבְיֽוֹן</verse>
+<verse osisID="Ps.113.8"><milestone type="line" n="43"/>לְהוֹשִׁיבִ֥י עִם־נְדִיבִ֑ים <milestone type="line" n="44"/>עִ֗֝ם נְדִיבֵ֥י עַמּֽוֹ</verse>
+<verse osisID="Ps.113.9"><milestone type="line" n="45"/>מֽוֹשִׁיבִ֨י׀ עֲקֶ֬רֶת הַבַּ֗יִת <milestone type="line" n="46"/><seg type="x-duvidosa">אֵֽם־</seg>הַבָּנִ֥ים <seg type="x-duvidosa">שְׂמֵחָ֗ה</seg> <seg type="x-duvidosa">הַֽלְלוּ־</seg><seg type="x-duvidosa">יָֽהּ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p508-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.72">
+<verse osisID="Ps.72.1"><milestone type="line" n="25"/><seg type="x-duvidosa">לשלמה</seg> אלהים <milestone type="line" n="26"/>משפטיך למלך <milestone type="line" n="27"/>תן וצדקתך לבן מלך</verse>
+<verse osisID="Ps.72.2"><milestone type="line" n="28"/>ידין עמך בצדק <milestone type="line" n="29"/>וענייך במשפט</verse>
+<verse osisID="Ps.72.3"><milestone type="line" n="30"/>ישאו הרים שלום <milestone type="line" n="31"/>לעם וגבעות בצדקה</verse>
+<verse osisID="Ps.72.4"><milestone type="line" n="32"/>ישפט עניי <milestone type="line" n="33"/>עם יושיע לבני אביון <milestone type="line" n="34"/><seg type="x-duvidosa">וידכא</seg> עושק</verse>
+<verse osisID="Ps.72.5"><milestone type="line" n="35"/>ייראוך עם שמש <milestone type="line" n="36"/>ולפני ירח דור <milestone type="line" n="37"/>דורים</verse>
+<verse osisID="Ps.72.6">ירד כמטר על גז <milestone type="line" n="38"/>כרביבים <milestone type="line" n="39"/>זרזיף ארץ</verse>
+<verse osisID="Ps.72.7"><milestone type="line" n="40"/>יפרח בימיו צדיק <milestone type="line" n="41"/>ורב שלום עד בלי ירח</verse>
+<verse osisID="Ps.72.8"><milestone type="line" n="42"/>וירד מים <milestone type="line" n="43"/>עד ים ומנהר <milestone type="line" n="44"/>עד <seg type="x-duvidosa">אפסי</seg> ארץ</verse>
+<verse osisID="Ps.72.9">לפניו <milestone type="line" n="45"/>יכרעו ציים <milestone type="line" n="46"/>ואיביו עפר ילחכו</verse>
+<verse osisID="Ps.72.10"><milestone type="line" n="47"/>מלכי תרשיש ואיים <milestone type="line" n="48"/>מנחה ישיבו <milestone type="line" n="49"/>מלכי שבא וסבא <milestone type="line" n="50"/>אשכר יקריבו</verse>
+<verse osisID="Ps.72.11"><milestone type="line" n="51"/>וישתחוו לו כל מלכים <milestone type="line" n="52"/>כל גוים <milestone type="line" n="53"/>יעבדוהו</verse>
+<verse osisID="Ps.72.12"><milestone type="line" n="54"/>כי יציל אביון משוע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p509-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.74">
+<verse osisID="Ps.74.1"><milestone type="line" n="45"/>מַשְׂכִּיל לְאָסָף <milestone type="line" n="46"/>לָמָה אֱלֹהִים זָנַחְתָּ לָנֶצַח <milestone type="line" n="47"/>יֶעְשַׁן אַפְּךָ <milestone type="line" n="48"/>בְּצֹאן מַרְעִיתֶךָ</verse>
+<verse osisID="Ps.74.2"><milestone type="line" n="49"/>זְכֹר עֲדָתְךָ <milestone type="line" n="50"/>קָנִיתָ קֶּדֶם <milestone type="line" n="51"/>גָּאַלְתָּ שֵׁבֶט נַחֲלָתֶךָ <milestone type="line" n="52"/>הַר צִיּוֹן זֶה שָׁכַנְתָּ בּוֹ</verse>
+<verse osisID="Ps.74.3"><milestone type="line" n="53"/>הָרִימָה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

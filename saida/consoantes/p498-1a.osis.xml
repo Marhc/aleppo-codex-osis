@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p498-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.46">
+<verse osisID="Ps.46.9"><milestone type="line" n="1"/>לכו חזו מפעלות יהוה <milestone type="line" n="2"/>אשר שם שמות בארץ</verse>
+<verse osisID="Ps.46.10"><milestone type="line" n="3"/>משבית מלחמות <milestone type="line" n="4"/>עד קצה הארץ קשת ישבר <milestone type="line" n="5"/>וקצץ חנית <milestone type="line" n="6"/>עגלות ישרף באש</verse>
+<verse osisID="Ps.46.11"><milestone type="line" n="7"/>הרפו ודעו <milestone type="line" n="8"/><seg type="x-duvidosa">כי</seg> אנכי אלהים <milestone type="line" n="9"/>ארום בגוים ארום <milestone type="line" n="10"/>בארץ</verse>
+<verse osisID="Ps.46.12">יהוה צבאות עמנו <milestone type="line" n="11"/>משגב <seg type="x-duvidosa">לנו</seg> <milestone type="line" n="12"/><seg type="x-duvidosa">אלהי</seg> יעקב סלה</verse>
+</chapter>
+<chapter osisID="Ps.47">
+<verse osisID="Ps.47.1"><milestone type="line" n="13"/>למנצח לבני קרח מזמור</verse>
+<verse osisID="Ps.47.2"><milestone type="line" n="14"/>כל העמים תקעו כף <milestone type="line" n="15"/>הריעו לאלהים בקול רנה</verse>
+<verse osisID="Ps.47.3"><milestone type="line" n="16"/>כי יהוה עליון נורא <milestone type="line" n="17"/>מלך <seg type="x-duvidosa">גדול</seg> על כל הארץ</verse>
+<verse osisID="Ps.47.4"><milestone type="line" n="18"/>ידבר עמים תחתינו <milestone type="line" n="19"/>ולאמים תחת רגלינו</verse>
+<verse osisID="Ps.47.5"><milestone type="line" n="20"/>יבחר לנו את נחלתנו <milestone type="line" n="21"/>את גאון יעקב <milestone type="line" n="22"/>אשר אהב סלה</verse>
+<verse osisID="Ps.47.6"><milestone type="line" n="23"/>עלה אלהים בתרועה <milestone type="line" n="24"/>יהוה בקול שופר</verse>
+<verse osisID="Ps.47.7"><milestone type="line" n="25"/>זמרו אלהים זמרו <milestone type="line" n="26"/>זמרו למלכנו זמרו</verse>
+<verse osisID="Ps.47.8"><milestone type="line" n="27"/>כי מלך כל הארץ <milestone type="line" n="28"/>אלהים זמרו משכיל</verse>
+<verse osisID="Ps.47.9">מלך <milestone type="line" n="29"/>אלהים על <seg type="x-duvidosa">גוים</seg> <milestone type="line" n="30"/>אלהים ישב על כסא קדשו</verse>
+<verse osisID="Ps.47.10"><milestone type="line" n="31"/><seg type="x-duvidosa">נדיבי</seg> עמים <milestone type="line" n="32"/>נאספו עם אלהי אברהם <milestone type="line" n="33"/>כי לאלהים <milestone type="line" n="34"/>מגני ארץ <milestone type="line" n="35"/>מאד נעלה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

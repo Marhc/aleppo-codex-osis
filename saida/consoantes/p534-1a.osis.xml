@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p534-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.124">
+<verse osisID="Ps.124.6"><milestone type="line" n="1"/>ברוך יהוה <milestone type="line" n="2"/>שלא נתננו טרף לשניהם</verse>
+<verse osisID="Ps.124.7"><milestone type="line" n="3"/>נפשנו כצפור נמלטה <milestone type="line" n="4"/>מפח יוקשים הפח <milestone type="line" n="5"/>נשבר ואנחנו נמלטנו</verse>
+<verse osisID="Ps.124.8"><milestone type="line" n="6"/>עזרנו <milestone type="line" n="7"/>בשם יהוה <milestone type="line" n="8"/>עשה שמים וארץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

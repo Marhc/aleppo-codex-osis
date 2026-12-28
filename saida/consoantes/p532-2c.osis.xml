@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p532-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.161"><milestone type="line" n="32"/>שרים רדפוני חנם <milestone type="line" n="33"/><seg type="x-ketiv">ומדבריך</seg><note type="variant" subType="x-incerta"><catchWord>ומדבריך</catchWord><rdg type="x-qere-sem-nota"/></note> פחד לבי</verse>
+<verse osisID="Ps.119.162"><milestone type="line" n="34"/>שש אנכי על אמרתך <milestone type="line" n="35"/>כמוצא שלל רב</verse>
+<verse osisID="Ps.119.163"><milestone type="line" n="36"/>שקר שנאתי ואתעבה <milestone type="line" n="37"/>תורתך אהבתי</verse>
+<verse osisID="Ps.119.164"><milestone type="line" n="38"/>שבע ביום הללתיך <milestone type="line" n="39"/>על משפטי צדקך</verse>
+<verse osisID="Ps.119.165"><milestone type="line" n="40"/>שלום רב לאהבי תורתך <milestone type="line" n="41"/>ואין למו מכשול</verse>
+<verse osisID="Ps.119.166"><milestone type="line" n="42"/>שברתי לישועתך יהוה <milestone type="line" n="43"/>ומצותיך <seg type="x-duvidosa">עשי<milestone type="line" n="44"/>תי</seg></verse>
+<verse osisID="Ps.119.167">שמרה נפשי עדתיך <milestone type="line" n="45"/>ואהבם מאד</verse>
+<verse osisID="Ps.119.168"><milestone type="line" n="46"/>שמרתי פקודיך ועדתיך <milestone type="line" n="47"/>כי כל דרכי <seg type="x-duvidosa">נגדך</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

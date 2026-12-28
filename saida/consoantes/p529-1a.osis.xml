@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p529-1a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.118">
+<verse osisID="Ps.118.2"><milestone type="line" n="1"/><seg type="x-duvidosa">יאמר</seg> נא ישראל <milestone type="line" n="2"/>כי לעולם חסדו</verse>
+<verse osisID="Ps.118.3"><milestone type="line" n="3"/><seg type="x-duvidosa">יאמרו</seg> נא בית אהרן <milestone type="line" n="4"/>כי לעולם חסדו</verse>
+<verse osisID="Ps.118.4"><milestone type="line" n="5"/><seg type="x-duvidosa">יאמרו</seg> נא יראי יהוה <milestone type="line" n="6"/>כי לעולם חסדו</verse>
+<verse osisID="Ps.118.5"><milestone type="line" n="7"/>מן המצר קראתי יה <milestone type="line" n="8"/>ענני במרחב יה</verse>
+<verse osisID="Ps.118.6"><milestone type="line" n="9"/>יהוה לי לא אירא <milestone type="line" n="10"/>מה יעשה לי אדם</verse>
+<verse osisID="Ps.118.7"><milestone type="line" n="11"/>יהוה לי בעזרי <milestone type="line" n="12"/>ואני אראה בשנאי</verse>
+<verse osisID="Ps.118.8"><milestone type="line" n="13"/>טוב לחסות ביהוה <milestone type="line" n="14"/>מבטח באדם</verse>
+<verse osisID="Ps.118.9"><milestone type="line" n="15"/>טוב לחסות ביהוה <milestone type="line" n="16"/>מבטח בנדיבים</verse>
+<verse osisID="Ps.118.10"><milestone type="line" n="17"/>כל גוים סבבוני <milestone type="line" n="18"/><seg type="x-duvidosa">בשם</seg> יהוה כי אמילם</verse>
+<verse osisID="Ps.118.11"><milestone type="line" n="19"/>סבוני גם סבבוני <milestone type="line" n="20"/>בשם יהוה כי אמילם</verse>
+<verse osisID="Ps.118.12"><milestone type="line" n="21"/>סבוני כדבורים <milestone type="line" n="22"/>דעכו כאש קוצים <milestone type="line" n="23"/>בשם יהוה כי אמילם</verse>
+<verse osisID="Ps.118.13"><milestone type="line" n="24"/>דחה <seg type="x-duvidosa">דחיתני</seg> לנפל <milestone type="line" n="25"/><seg type="x-duvidosa">ויהוה</seg> עזרני</verse>
+<verse osisID="Ps.118.14"><milestone type="line" n="26"/>עזי וזמרת יה ויהי לי <seg type="x-duvidosa">לישועה</seg></verse>
+<verse osisID="Ps.118.15"><milestone type="line" n="27"/>קול רנה <seg type="x-duvidosa">וישועה</seg> <milestone type="line" n="28"/>באהלי צדיקים <milestone type="line" n="29"/>ימין <seg type="x-duvidosa">יהוה</seg> עשה חיל</verse>
+<verse osisID="Ps.118.16"><milestone type="line" n="30"/>ימין יהוה רוממה <milestone type="line" n="31"/>ימין <seg type="x-duvidosa">יהוה</seg> עשה חיל</verse>
+<verse osisID="Ps.118.17"><milestone type="line" n="32"/>לא אמות <seg type="x-duvidosa">כי</seg> אחיה <milestone type="line" n="33"/>ואספר מעשי יה</verse>
+<verse osisID="Ps.118.18"><milestone type="line" n="34"/>יסר יסרני יה <milestone type="line" n="35"/>ולמות לא נתנני</verse>
+<verse osisID="Ps.118.19"><milestone type="line" n="36"/>פתחו לי שערי צדק <milestone type="line" n="37"/><seg type="x-duvidosa">אבא</seg> <seg type="x-duvidosa">בם</seg> אודה יה</verse>
+<verse osisID="Ps.118.20"><milestone type="line" n="38"/>זה השער ליהוה <milestone type="line" n="39"/>צדיקים יבאו בו</verse>
+<verse osisID="Ps.118.21"><milestone type="line" n="40"/>אודך כי עניתני <milestone type="line" n="41"/>ותהי לי <seg type="x-duvidosa">לישועה</seg></verse>
+<verse osisID="Ps.118.22"><milestone type="line" n="42"/>אבן מאסו הבונים <milestone type="line" n="43"/>היתה לראש פנה</verse>
+<verse osisID="Ps.118.23"><milestone type="line" n="44"/>מאת יהוה <milestone type="line" n="45"/>היתה זאת <milestone type="line" n="46"/>היא נפלאת בעינינו</verse>
+<verse osisID="Ps.118.24"><milestone type="line" n="47"/>זה היום עשה יהוה <milestone type="line" n="48"/>נגילה ונשמחה בו</verse>
+<verse osisID="Ps.118.25"><milestone type="line" n="49"/>אנא יהוה <seg type="x-duvidosa">הושיעה</seg> נא <milestone type="line" n="50"/>אנא יהוה <milestone type="line" n="51"/><seg type="x-duvidosa">הצליחה</seg> נא</verse>
+<verse osisID="Ps.118.26"><milestone type="line" n="52"/>ברוך הבא בשם יהוה <milestone type="line" n="53"/>ברכנוכם מבית יהוה</verse>
+<verse osisID="Ps.118.27"><milestone type="line" n="54"/>אל יהוה ויאר לנו <milestone type="line" n="55"/>אסרו חג בעבתים <milestone type="line" n="56"/>עד קרנות המזבח</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

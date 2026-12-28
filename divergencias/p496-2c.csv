@@ -1,0 +1,35 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+7f1024b43a,leitura,acentos,27,לַמְנַ[צֵּ֬]חַ,צֵּ֬,צֵּ֥,צֵּ֬,,certeza
+91a6870c0d,leitura,acentos,27,[קֹ]רַ֬ח,קֹ,קֹ֬,קֹ֬,,certeza
+dc5be66f23,leitura,acentos,27,קֹ[רַ֬]ח,רַ֬,רַ,רַ,,certeza
+5e912ec1a7,conferir,,28,[אֱ]לֹהִ֤ים׀,אֱ,אֱ,אֱ,,certeza
+c815b75a55,conferir,,28,שָׁמַ֗[עְ]נוּ,עְ,עְ,עְ,,certeza
+aec99d5268,conferir,,29,[אֲ]בוֹתֵ֥ינוּ,אֲ,אֲ,אֲ,,certeza
+9f833046a5,variante?,acentos,30,[בִ֜]ימֵיהֶ֗ם,בִ֜,בִ֜,בִֽ֝,,certeza
+08ffca4f0c,variante?,acentos,32,יָדְ[ךָ֨],ךָ֨,ךָ֨,ךָ֡,,certeza
+61382a8e36,variante?,consoantes,33,וַתִּטָּעֵ֑[י],י,י,ם,,certeza
+693f072523,leitura,acentos,35,[לֹ֤]א,לֹ֤,לֹ֣,לֹ֪,,certeza
+d134dc2945,variante?,acentos,35,בְחַרְ[בָּ֬]ם,בָּ֬,בָּ֬,בָּ֡,,certeza
+fc3298e759,leitura,acentos,36,וּזְרוֹעָ[ם֘],ם֘,ם,ם֮,,certeza
+0c8dc62de4,leitura,acentos,37,[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza
+7426b679c2,variante?,vogais,37,הוֹ[שֵׁ֪]יעָ֫ה,שֵׁ֪,שֵׁ֪,שִׁ֪,,certeza
+54fa69a123,leitura,acentos,37,הוֹשֵׁ֪י[עָ֫]ה,עָ֫,עָ֬,עָ֫,,certeza
+0164daac6c,variante?,acentos,38,יְ[מִ]ינְךָ֣,מִ,מִ,מִֽ,,certeza
+b53ca53059,variante?,vogais,38,וּ֖זְר[וְ]עֲךָ,וְ,וְ,וֹ,,certeza
+7325ea93f2,conferir,,38,וּ֖זְרוְ[עֲ]ךָ,עֲ,עֲ,עֲ,,certeza
+d024312b5a,conferir,,41,[אֱ]לֹהִ֑ים,אֱ,אֱ,אֱ,,certeza
+a84b2c0543,leitura,vogais acentos,41,[צַ֜]וֵּ֗ה,צַ֜,צ֗֜,צַ֝,,certeza
+abb5ed40fa,leitura,vogais acentos,41,צַ֜[וֵּ֗]ה,וֵּ֗,וּ,וֵּ֗,,certeza
+3495eb0c56,conferir,,41,יַ[עֲ]קֹ֥ב,עֲ,עֲ,עֲ,,certeza
+681fab7b13,leitura,vogais,42,נְנַ[גֵּ֑]חַ,גֵּ֑,גָּ֑,גֵּ֑,,certeza
+28a3c4f949,leitura,consoantes,42,נְנַגֵּ֑[חַ],חַ,ה,חַ,,certeza
+5273a96a82,leitura,vogais,44,אֶ[בְ]טָ֑ח,בְ,בְּ,בְ,,certeza
+e81e6eb9ff,conferir,,46,ה֖וֹשַׁ[עְ]תָּנוּ,עְ,עְ,עְ,,certeza
+1c7efa717e,leitura,vogais,47,[הֱ]בִישׁ֥וֹתָ,הֱ,הֶ,הֱ,,certeza
+388b69d494,variante?,acentos,48,[בֵּ֖]אלֹהִ֗ים,בֵּ֖,בֵּ֖,בֵּֽ֭,,certeza
+630a19c661,variante?,acentos,48,בֵּ֖אלֹ[הִ֗]ים,הִ֗,הִ֗,הִ,,certeza
+914ff71356,variante?,acentos,48,הִ[לַּ֣]לְנוּ,לַּ֣,לַּ֣,לַּ,,certeza
+bf71f0f8fa,variante?,acentos,48,הִלַּ֣[לְ]נוּ,לְ,לְ,לְ֣,,certeza
+ba9acce9a1,leitura,acentos,49,וְשִׁמְ[ךָ֘׀],ךָ֘׀,ךָ׀,ךָ֓׀,,certeza
+bad02da882,conferir,,51,זָ֖נַ[חְ]תָּ,חְ,חְ,חְ,,certeza
+afc7ff71d0,leitura,acentos,52,וְ[לֹ]א־,לֹ,לֹ֥,לֹ,,certeza

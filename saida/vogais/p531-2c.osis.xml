@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p531-2c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.113"><milestone type="line" n="33"/>סֵעֲפִים שָׂנֵאתִי <milestone type="line" n="34"/>וְתוֹרָתְךָ אָהָבְתִּי</verse>
+<verse osisID="Ps.119.114"><milestone type="line" n="35"/>סִתְרִי וּמָגִנִּי אָתָּה <milestone type="line" n="36"/>לִדְבָרְךָ יִחָלְתִּי</verse>
+<verse osisID="Ps.119.115"><milestone type="line" n="37"/><seg type="x-duvidosa">סוּרוּ</seg> מִמֶּנִּי מְרֵעִים <milestone type="line" n="38"/>וְאֶצְּרָה מִצְוֺת אֱלֹהָי</verse>
+<verse osisID="Ps.119.116"><milestone type="line" n="39"/>סָמְכֵנִי כְאִמְרָתְךָ וְאֶ<milestone type="line" n="40"/>חְיֶה וְאַל תְּבִישֵׁנִי מִשִּׂבְרִי</verse>
+<verse osisID="Ps.119.117"><milestone type="line" n="41"/>סְעָדֵנִי וְאִוָּשֵׁעָה <milestone type="line" n="42"/>וְאֶשְׁעָה בְחֻקֶּיךָ תָמִיד</verse>
+<verse osisID="Ps.119.118"><milestone type="line" n="43"/>סָלִיתָ כָּל שׁוֹגִים <seg type="x-duvidosa">מֵחֻקֶּיךָ</seg> <milestone type="line" n="44"/>כִּי <seg type="x-duvidosa">שֶׁקֶר</seg> תַּרְמִיתָם</verse>
+<verse osisID="Ps.119.119"><milestone type="line" n="45"/>סִגִים הִשְׁבַּתָּ כָל <milestone type="line" n="46"/>רִשְׁעֵי אָרֶץ לָכֵן אָהַבְתִּי <seg type="x-duvidosa">עֵדֹתֶיךָ</seg></verse>
+<verse osisID="Ps.119.120"><milestone type="line" n="47"/>סָמַר מִפַּחְדְּךָ בְשָׂרִי <milestone type="line" n="48"/><seg type="x-duvidosa">וּמִמִּשְׁפָּטֶיךָ</seg> יָרֵאתִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

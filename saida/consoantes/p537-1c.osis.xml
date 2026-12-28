@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p537-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.139">
+<verse osisID="Ps.139.1"><milestone type="line" n="42"/>למנצח לדוד מזמור <milestone type="line" n="43"/>יהוה חקרתני ותדע</verse>
+<verse osisID="Ps.139.2"><milestone type="line" n="44"/>אתה ידעת <milestone type="line" n="45"/>שבתי וקומי <milestone type="line" n="46"/>בנתה לרעי מרחוק</verse>
+<verse osisID="Ps.139.3"><milestone type="line" n="47"/>ארחי ורבעי זרית <milestone type="line" n="48"/>וכל דרכי הסכנתה</verse>
+<verse osisID="Ps.139.4"><milestone type="line" n="49"/>כי אין מלה בלשוני <milestone type="line" n="50"/>הן יהוה ידעת כלה</verse>
+<verse osisID="Ps.139.5"><milestone type="line" n="51"/>אחור <seg type="x-duvidosa">וקדם</seg> צרתני <milestone type="line" n="52"/>ותשת עלי כפכה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

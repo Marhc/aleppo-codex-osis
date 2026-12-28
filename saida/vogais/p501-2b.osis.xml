@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p501-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.57">
+<verse osisID="Ps.57.1"><milestone type="line" n="33"/>לַמְנַצֵּחַ אַל תַּשְׁחֵת <milestone type="line" n="34"/>לְדָוִד מִכְתָּם <milestone type="line" n="35"/>בְּבָרְחוֹ <milestone type="line" n="36"/>מִפְּנֵי שָׁאוּל <seg type="x-duvidosa">בַּמְּעָרָה</seg></verse>
+<verse osisID="Ps.57.2"><milestone type="line" n="37"/>חָנֵּנִי אֱלֹהִים <milestone type="line" n="38"/>חָנֵּנִי כִּי בְךָ חָסָיָה נַפְשִׁי <milestone type="line" n="39"/>וּבְצֵל כְּנָפֶיךָ <milestone type="line" n="40"/>אֶחְסֶה עַד יַעֲבֹר הַוּוֹת</verse>
+<verse osisID="Ps.57.3"><milestone type="line" n="41"/>אֶקְרָא לֵאלֹהִים <milestone type="line" n="42"/><seg type="x-duvidosa">עֶלְיוֹן</seg> לָאֵל גֹּמֵר עָלָי</verse>
+<verse osisID="Ps.57.4"><milestone type="line" n="43"/>יִשְׁלַח מִשָּׁמַיִם <milestone type="line" n="44"/>וְיוֹשִׁיעֵנִי חֵרֵף שֹׁאֲפִי סֶלָה <milestone type="line" n="45"/>יִשְׁלַח אֱלֹהִים <milestone type="line" n="46"/>חַסְדּוֹ וַאֲמִתּוֹ</verse>
+<verse osisID="Ps.57.5"><milestone type="line" n="47"/>נַפְשִׁי בְּתוֹךְ לְבָאִם <milestone type="line" n="48"/>אֶשְׁכְּבָה לֹהֲטִים <milestone type="line" n="49"/>בְּנֵי אָדָם שִׁנֵּיהֶם <milestone type="line" n="50"/>חֲנִית וְחִצִּים <milestone type="line" n="51"/><seg type="x-duvidosa">וּלְשׁוֹנָם</seg> חֶרֶב חַדָּה</verse>
+<verse osisID="Ps.57.6"><milestone type="line" n="52"/>רוּמָה עַל הַשָּׁמַיִם אֱלֹהִים <milestone type="line" n="53"/>עַל כָּל <milestone type="line" n="54"/>הָאָרֶץ כְּבוֹדֶךָ</verse>
+<verse osisID="Ps.57.7"><milestone type="line" n="55"/>רֶשֶׁת הֵכִינוּ לִפְעָמַי <seg type="x-duvidosa">כָּפַף</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

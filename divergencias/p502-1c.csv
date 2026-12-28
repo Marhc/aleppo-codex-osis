@@ -1,0 +1,21 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+e714625012,leitura,vogais acentos,44,תַּשְׁחֵ[ת֘],ת֘,תַ֫,ת֮,,certeza
+f750c106aa,variante?,vogais,44,לְדָ[וֶ֪]ד,וֶ֪,וֶ֪,וִ֪,,certeza
+6a26b3f505,leitura,consoantes,44,לְדָוֶ֪[ד],ד,ר,ד,,certeza
+d10a52ec61,leitura,acentos,46,[שָׁ]א֑וּל,שָׁ,שָׁ֗,שָׁ,,certeza
+a359d59ddf,leitura,acentos,46,וַ֥יִּשְׁמְ[ר]וּ,ר,ר֥,ר֥,,certeza
+d9c6a977ac,conferir,,47,לַ[הֲ]מִית֥וֹ,הֲ,הֲ,הֲ,,certeza
+6780b9536b,leitura,vogais,48,מֵ[אֹ]כְ֥י׀,אֹ,א,אֹ,,certeza
+7333735b87,leitura,consoantes,48,מֵאֹ[כְ֥]י׀,כְ֥,אֲ֥,יְבַ֥,,certeza
+b1de73b67c,leitura,consoantes,48,[]אֱלֹהָ֑יהָ֑,,וְ,,,certeza
+b36ad78111,conferir,,48,[אֱ]לֹהָ֑יהָ֑,אֱ,אֱ,אֱ,,certeza
+39b56ffeb1,leitura,consoantes,49,אֱלֹהָ֑י[הָ֑],הָ֑,להָ֑י,,,certeza
+eaff9b1824,variante?,vogais acentos,49,[מִ֥]מִּתְקוֹמְמַ֥י,מִ֥,מִ֥,מִּ,,certeza
+32fbdae8d2,variante?,vogais,49,מִ֥[מִּ]תְקוֹמְמַ֥י,מִּ,מִּ,מִ,,certeza
+848b8a6dae,leitura,consoantes,49,תְּשַׂ[וְּ]בֵ֥נִי,וְּ,גְּ,גְּ,,certeza
+d0e5e5f9ed,variante?,acentos,50,הַ֖צִּי[לֵ֗]נִי,לֵ֗,לֵ֗,לֵ,,certeza
+1cf1a1e957,leitura,vogais,50,[מֶ]כֹּ֣עֲלֵי,מֶ,מֻ,מִ,,certeza
+f4db263483,leitura,consoantes,50,מֶ[כֹּ֣]עֲלֵי,כֹּ֣,פֹּ֣,פֹּ֣,,certeza
+5f3a9c0aba,conferir,,50,מֶכֹּ֣[עֲ]לֵי,עֲ,עֲ,עֲ,,certeza
+d6013d7b92,leitura,consoantes,51,דָ֜מִ֗י[ם],ם,ה,ם,,certeza
+32da5fdc5f,variante?,consoantes,51,הוֹשִׁיעֵ֥[]י,,,נִ,,certeza

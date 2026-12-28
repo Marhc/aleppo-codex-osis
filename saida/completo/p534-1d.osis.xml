@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p534-1d (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.127">
+<verse osisID="Ps.127.1"><milestone type="line" n="43"/>שִׁ֥יר הַֽמַּעֲל֗וֹת לִשְׁלֹ֫מֹ֥ה <milestone type="line" n="44"/>אִם־יְהוָ֤ה׀ לֹא־יִבְנֶ֬ה בַ֗יִת <milestone type="line" n="45"/>שָׁ֤וְא׀ עָמְל֣וּ בוֹנָ֣יו <milestone type="line" n="46"/>בּ֑וֹ אִם־יְהוָ֥ה <seg type="x-duvidosa">לֹא־</seg>יִשְׁמָר־עִ֗֝יר <milestone type="line" n="47"/>שָׁ֤וְא׀ שָׁקַ֬ד שׁוֹמֵֽר</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

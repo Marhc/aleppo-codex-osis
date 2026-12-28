@@ -1,0 +1,31 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+f99b4613f4,leitura,acentos,20,[שִׁ֥]ירמַ֥טַּעֲל֗וֹת,שִׁ֥,שִׁ֪,שִׁ֥,,certeza
+cd6c10991d,leitura,consoantes,20,שִׁ֥יר[מַ֥טַּ]עֲל֗וֹת,מַ֥טַּ,הַ֥טַּ,הַֽמַּֽ,,certeza
+8f067e167c,conferir,,20,שִׁ֥ירמַ֥טַּ[עֲ]ל֗וֹת,עֲ,עֲ,עֲ,,certeza
+8ff7db053e,leitura,consoantes,21,לְדָ֫וִ֥ד[וְ]הָֹ֤׀ה־לֹשנָמַ֣ת,וְ,יְ,יְהוָ֤,,certeza
+bf3e0af0bb,leitura,vogais acentos,21,לְדָ֫וִ֥דוְ[הָֹ֤׀]ה־לֹשנָמַ֣ת,הָֹ֤׀,הֹ׀,ה׀,,certeza
+7c4487cf42,leitura,consoantes,21,לְדָ֫וִ֥דוְהָֹ֤׀[]ה־לֹשנָמַ֣ת,,מָ֤זֹ,לֹא־גָבַ֣,,certeza
+ded489e8f2,variante?,vogais acentos,21,לְדָ֫וִ֥דוְהָֹ֤׀[ה־]לֹשנָמַ֣ת,ה־,ה־,הּ,,certeza
+c11a7b3bb5,leitura,consoantes,21,לְדָ֫וִ֥דוְהָֹ֤׀ה־[לֹשנָמַ֣ת],לֹשנָמַ֣ת,יאנָבַ֣י,,,certeza
+5b96c35305,variante?,consoantes,22,עֵינַ֑[ל],ל,ל,י,,certeza
+ebc02bc22e,leitura,acentos,23,[הִ֥]לַּכְתִּי׀,הִ֥,הִ,הִ,,certeza
+e74af73fe2,leitura,acentos,23,הִ֥[לַּ]כְתִּי׀,לַּ,לַּ֫,לַּ֓,,certeza
+e3d9de22fa,leitura,consoantes,24,מִמֶּ֥[כִּי],כִּי,נִּ,נִּי,,certeza
+0be49c36bd,leitura,consoantes,25,שִׁ[הִּ֡]תִי׀,הִּ֡,הִּ֫,וִּ֨י,,certeza
+fc3f413376,leitura,consoantes,25,[גְדוֹ]מַ֗מְתִּי,גְדוֹ,וְ,וְדוֹ,,certeza
+7630335a0f,leitura,acentos,26,גְדוֹ[מַ֗]מְתִּי,מַ֗,מַ,מַ֗,,certeza
+4ce333c0eb,variante?,acentos,26,[נַ]פְשִׁ֥י,נַ,נַ,נַ֫,,certeza
+8d78b4bd83,leitura,consoantes,26,[כְּ֖נָב]לֶ,כְּ֖נָב,בְּ֖נָב,כְּ֭גָמֻ,,certeza
+d2aaf30bf1,leitura,vogais,26,כְּ֖נָב[לֶ],לֶ,לְ,ל,,certeza
+69fe960b7f,leitura,consoantes,26,[צֲ]לֵ֣י,צֲ,יְיַ,עֲ,,certeza
+1e47e60d2f,leitura,consoantes,26,[אִ]מּ֑וֹ,אִ,יִ,אִ,,certeza
+be5d531a29,leitura,consoantes,27,[בַּפָּ]מֻל,בַּפָּ,כַּגָּ֑,כַּגָּ,,certeza
+c10fbad6f5,variante?,acentos,27,בַּפָּ[מֻ]ל,מֻ,מֻ,מֻ֖,,certeza
+aac71139f4,leitura,vogais acentos,27,בַּפָּמֻ[ל],ל,לִ֖,ל,,certeza
+2c6d4d9140,leitura,consoantes,27,[]עָלַ֣י,,י,,,certeza
+d2f00de388,leitura,consoantes,27,נַפְ[אִׁ֥]י,אִׁ֥,שִ֥,שִֽׁ,,certeza
+d2800a2b71,leitura,consoantes,27,נַפְאִׁ֥י[],,י,,,certeza
+44db95f10b,variante?,vogais,29,[אֵ]ל־,אֵ,אֵ,אֶ,,certeza
+1cebdf88a0,leitura,vogais acentos,29,יְ[הֹ]וָ֑ח,הֹ,הָ֑,ה,,certeza
+0ab8d75426,leitura,consoantes,29,יְהֹ[וָ֑ח],וָ֑ח,ה,וָ֑ה,,certeza
+007ad5b3a9,variante?,acentos,30,[מֵ֜]עַתָּ֗ה,מֵ֜,מֵ֜,מֵֽ֝,,certeza

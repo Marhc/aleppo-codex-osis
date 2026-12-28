@@ -1,0 +1,25 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+3c7d3a3413,leitura,acentos,29,[לַ]יהֹוָ֨ה׀,לַ,לַ֥,לַֽ,,certeza
+5cd021f6ef,leitura,vogais,29,לַי[הֹ]וָ֨ה׀,הֹ,ה,ה,,certeza
+14ce36a118,leitura,acentos,29,לַיהֹ[וָ֨]ה׀,וָ֨,וָ֜,וָ֨,,certeza
+5a7954ab7e,variante?,acentos,32,הוֹ[שִׁ]יעָה־,שִׁ,שִׁ,שִֽׁ,,certeza
+8b467c50c9,leitura,vogais,34,יְ֖[הֹ]וָה,הֹ,ה,ה,,certeza
+f6d76b3ed1,leitura,vogais,37,[וְ֥]אֱמוּנָתוֹ֘,וְ֥,וֶ֥,וֶֽ,,certeza
+73ef5ba0ff,variante?,acentos,37,וְ֥[אֱ]מוּנָתוֹ֘,אֱ,אֱ,אֱֽ,,certeza
+3dd0a8efe6,leitura,vogais,37,לְבֵ֪[יֶ]ת,יֶ,י,י,,certeza
+acdaa1db88,conferir,,40,[אֱ]לֹהֵ֥ינוּ,אֱ,אֱ,אֱ,,certeza
+972029ded6,variante?,acentos,40,[לַ֖]יהֹוָה,לַ֖,לַ֖,לַֽ֭,,certeza
+8a16702966,leitura,vogais,40,לַ֖י[הֹ]וָה,הֹ,ה,ה,,certeza
+7c21127e54,leitura,vogais,44,לַי[הֹ]וָ֣ה,הֹ,ה,ה,,certeza
+ac621c6248,conferir,,46,בַּ֖[חֲ]צֹ֣צְרוֹת,חֲ,חֲ,חֲ,,certeza
+3f4cdb0e56,leitura,acentos,48,הַ[מֶּ֑]לֶךְ,מֶּ֑,מֶּ֥,מֶּ֬,,certeza
+bc68e624df,leitura,vogais,48,יְ[הֹ]וָ֥ה,הֹ,ה,ה,,certeza
+1e82481609,leitura,consoantes,50,וְיֹ֣שְׁבֵ[וּ],וּ,י,י,,certeza
+512c396c94,conferir,,51,יִמְ[חֲ]אוּ־,חֲ,חֲ,חֲ,,certeza
+5c9a177baa,leitura,acentos,52,[יְ]רַנֵּנ֥וּ,יְ,יְ֜,יְ,,certeza
+29eca68996,variante?,acentos,52,יְרַ[נֵּ]נ֥וּ,נֵּ,נֵּ,נֵּֽ,,certeza
+86f9cd77e6,leitura,acentos,52,יְרַנֵּ[נ֥]וּ,נ֥,נ,נ,,certeza
+a349a5cb8b,variante?,acentos,53,לִ֥[פְ]נֵי־,פְ,פְ,פְֽ,,certeza
+bea26061bf,leitura,vogais,53,יְ[הֹ]וָ֗ה,הֹ,ה,ה,,certeza
+dc289b3f41,leitura,acentos,53,בָ[א֘],א֘,א,א֮,,certeza
+5b1ce8392b,leitura,vogais acentos,54,לִשְׁ[פֶּ֗]ט,פֶּ֗,פֹּ֪,פֹּ֪,,certeza

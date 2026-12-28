@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p504-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.64">
+<verse osisID="Ps.64.1"><milestone type="line" n="18"/>למנצח מזמור לדוד</verse>
+<verse osisID="Ps.64.2"><milestone type="line" n="19"/>שמע אלהים קולי בשיחי <milestone type="line" n="20"/>מפחד <milestone type="line" n="21"/>אויב תצר חיי</verse>
+<verse osisID="Ps.64.3"><milestone type="line" n="22"/>תסתירני מסוד מרעים <milestone type="line" n="23"/>מרגשת פעלי און</verse>
+<verse osisID="Ps.64.4"><milestone type="line" n="24"/>אשר שננו כחרב <milestone type="line" n="25"/>לשונם דרכו חצם דבר מר</verse>
+<verse osisID="Ps.64.5"><milestone type="line" n="26"/><seg type="x-duvidosa">לירות</seg> <milestone type="line" n="27"/>במסתרים תם <milestone type="line" n="28"/>פתאם ירהו ולא ייראו</verse>
+<verse osisID="Ps.64.6"><milestone type="line" n="29"/>יחזקו למו דבר רע יספרו <milestone type="line" n="30"/>לטמון <milestone type="line" n="31"/>מוקשים <milestone type="line" n="32"/>אמרו מי יראה למו</verse>
+<verse osisID="Ps.64.7"><milestone type="line" n="33"/>יחפשו עולת <milestone type="line" n="34"/>תמנו חפש מחפש <milestone type="line" n="35"/>וקרב איש ולב עמק</verse>
+<verse osisID="Ps.64.8"><milestone type="line" n="36"/>וירם אלהים <milestone type="line" n="37"/>חץ פתאום <seg type="x-duvidosa">היו</seg> מכותם</verse>
+<verse osisID="Ps.64.9"><milestone type="line" n="38"/>ויכשילוהו <milestone type="line" n="39"/>עלימו לשונם <milestone type="line" n="40"/><seg type="x-duvidosa">יתנדדו</seg> כל ראה בם</verse>
+<verse osisID="Ps.64.10"><milestone type="line" n="41"/>וייראו כל אדם <milestone type="line" n="42"/><seg type="x-duvidosa">ויגידו</seg> פעל אלהים <milestone type="line" n="43"/>ומעשהו השכילו</verse>
+<verse osisID="Ps.64.11"><milestone type="line" n="44"/>ישמח <milestone type="line" n="45"/>צדיק ביהוה <milestone type="line" n="46"/>וחסה בו <seg type="x-duvidosa">ויתהללו</seg> כל ישרי לב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

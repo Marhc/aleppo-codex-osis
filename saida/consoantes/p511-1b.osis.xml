@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p511-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.78">
+<verse osisID="Ps.78.1"><milestone type="line" n="15"/>משכיל לאסף <milestone type="line" n="16"/>האזינה עמי תורתי <milestone type="line" n="17"/>הטו אזנכם לאמרי פי</verse>
+<verse osisID="Ps.78.2"><milestone type="line" n="18"/>אפתחה במשל פי <milestone type="line" n="19"/>אביעה חידות מני קדם</verse>
+<verse osisID="Ps.78.3"><milestone type="line" n="20"/>אשר שמענו ונדעם <milestone type="line" n="21"/>ואבותינו <seg type="x-duvidosa">ספרו</seg> לנו</verse>
+<verse osisID="Ps.78.4"><milestone type="line" n="22"/>לא נכחד <seg type="x-duvidosa">מבניהם</seg> <milestone type="line" n="23"/>לדור אחרון <milestone type="line" n="24"/>מספרים תהלות יהוה <milestone type="line" n="25"/>ועזוזו <seg type="x-duvidosa">ונפלאותיו</seg> <milestone type="line" n="26"/>אשר עשה</verse>
+<verse osisID="Ps.78.5"><milestone type="line" n="27"/>ויקם עדות ביעקב ותורה <milestone type="line" n="28"/>שם בישראל <milestone type="line" n="29"/>אשר <seg type="x-duvidosa">צוה</seg> את אבותינו <milestone type="line" n="30"/>להודיעם לבניהם</verse>
+<verse osisID="Ps.78.6"><milestone type="line" n="31"/>למען ידעו דור <milestone type="line" n="32"/>אחרון בנים יולדו <milestone type="line" n="33"/>יקמו ויספרו לבניהם</verse>
+<verse osisID="Ps.78.7"><milestone type="line" n="34"/>וישימו <seg type="x-duvidosa">באלהים</seg> כסלם <milestone type="line" n="35"/>ולא ישכחו <milestone type="line" n="36"/>מעללי אל <milestone type="line" n="37"/>ומצותיו ינצרו</verse>
+<verse osisID="Ps.78.8"><milestone type="line" n="38"/>ולא יהיו כאבותם <milestone type="line" n="39"/>דור סורר ומרה <milestone type="line" n="40"/>דור לא הכין לבו <milestone type="line" n="41"/><seg type="x-duvidosa">ולא</seg> נאמנה את אל רוחו</verse>
+<verse osisID="Ps.78.9"><milestone type="line" n="42"/>בני אפרים נושקי <seg type="x-duvidosa">רומי</seg> קשת <milestone type="line" n="43"/>הפכו ביום קרב</verse>
+<verse osisID="Ps.78.10"><milestone type="line" n="44"/>לא שמרו ברית אלהים <milestone type="line" n="45"/>ובתורתו מאנו ללכת</verse>
+<verse osisID="Ps.78.11"><milestone type="line" n="46"/>וישכחו עלילותיו <milestone type="line" n="47"/>ונפלאותיו אשר הראם</verse>
+<verse osisID="Ps.78.12"><milestone type="line" n="48"/>נגד אבותם עשה פלא <milestone type="line" n="49"/>בארץ מצרים שדה צען</verse>
+<verse osisID="Ps.78.13"><milestone type="line" n="50"/><seg type="x-duvidosa">בקע</seg> <seg type="x-duvidosa">ים</seg> <seg type="x-duvidosa">ויעבירם</seg> <milestone type="line" n="51"/>ויצב מים כמו נד</verse>
+<verse osisID="Ps.78.14"><milestone type="line" n="52"/>וינחם בענן יומם <milestone type="line" n="53"/>וכל הלילה באור אש</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

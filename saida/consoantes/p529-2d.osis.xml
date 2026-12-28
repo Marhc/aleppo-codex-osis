@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p529-2d (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.17"><milestone type="line" n="37"/>גמל על עבדך אחיה <milestone type="line" n="38"/>ואשמרה דברך</verse>
+<verse osisID="Ps.119.18"><milestone type="line" n="39"/>גל עיני ואביטה <milestone type="line" n="40"/>נפלאות מתורתך</verse>
+<verse osisID="Ps.119.19"><milestone type="line" n="41"/>גר אנכי בארץ <milestone type="line" n="42"/>אל תסתר ממני מצותיך</verse>
+<verse osisID="Ps.119.20"><milestone type="line" n="43"/><seg type="x-duvidosa">גרסה</seg> נפשי <seg type="x-duvidosa">לתאבה</seg> <seg type="x-duvidosa">אל</seg> מ<milestone type="line" n="44"/>שפטיך בכל עת</verse>
+<verse osisID="Ps.119.21"><milestone type="line" n="45"/><seg type="x-duvidosa">גערת</seg> זדים ארורים <milestone type="line" n="46"/><seg type="x-duvidosa">השגים</seg> ממצותיך</verse>
+<verse osisID="Ps.119.22"><milestone type="line" n="47"/>גל <seg type="x-duvidosa">מעלי</seg> חרפה ובוז <milestone type="line" n="48"/>כי עדתיך נצרתי</verse>
+<verse osisID="Ps.119.23"><milestone type="line" n="49"/>גם ישבו שרים בי נדברו <milestone type="line" n="50"/>עבדך ישיח בחקיך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

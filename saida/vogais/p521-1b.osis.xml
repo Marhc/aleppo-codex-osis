@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p521-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.102">
+<verse osisID="Ps.102.1"><milestone type="line" n="21"/>תְּפִלָּה לְעָנִי כִי יַעֲטֹף <milestone type="line" n="22"/>וְלִפְנֵי יְהוָה יִשְׁפֹּךְ <milestone type="line" n="23"/>שִׂיחוֹ</verse>
+<verse osisID="Ps.102.2">יְהוָה שִׁמְעָה <milestone type="line" n="24"/>תְפִלָּתִי וְשַׁוְעָתִי <milestone type="line" n="25"/>אֵלֶיךָ תָבוֹא</verse>
+<verse osisID="Ps.102.3"><milestone type="line" n="26"/>אַל תַּסְתֵּר פָּנֶיךָ מִמֶּנִּי <milestone type="line" n="27"/>בְּיוֹם צַר לִי <milestone type="line" n="28"/>הַטֵּה אֵלַי אָזְנֶךָ בְּיוֹם <milestone type="line" n="29"/>אֶקְרָא מַהֵר עֲנֵנִי</verse>
+<verse osisID="Ps.102.4"><milestone type="line" n="30"/>כִּי כָלוּ בְעָשָׁן יָמָי <milestone type="line" n="31"/>וְעַצְמוֹתַי כְּמוֹ קֵד נִחָרוּ</verse>
+<verse osisID="Ps.102.5"><milestone type="line" n="32"/>הוּכָּה <seg type="x-duvidosa">כָעֵשֶׂב</seg> <milestone type="line" n="33"/>וַיִּבַשׁ לִבִּי כִּי שָׁכַחְתִּי מֵאֲכֹל <milestone type="line" n="34"/>לַחְמִי</verse>
+<verse osisID="Ps.102.6">מִקּוֹל <milestone type="line" n="35"/>אַנְחָתִי דָּבְקָה עַצְמִי <milestone type="line" n="36"/>לִבְשָׂרִי</verse>
+<verse osisID="Ps.102.7"><milestone type="line" n="37"/>דָּמִיתִי <milestone type="line" n="38"/>לִקְאַת מִדְבָּר <milestone type="line" n="39"/>הָיִיתִי כְּכוֹס חֳרָבוֹת</verse>
+<verse osisID="Ps.102.8"><milestone type="line" n="40"/>שָׁקַדְתִּי וָאֶהְיֶה <milestone type="line" n="41"/>כְּצִפּוֹר בּוֹדֵד עַל גָּג</verse>
+<verse osisID="Ps.102.9"><milestone type="line" n="42"/>כָּל הַיּוֹם חֵרְפוּנִי אוֹיְבָי <milestone type="line" n="43"/>מְהוֹלָלַי בִּי נִשְׁבָּעוּ</verse>
+<verse osisID="Ps.102.10"><milestone type="line" n="44"/>כִּי אֵפֶר כַּלֶּחֶם אָכָלְתִּי <milestone type="line" n="45"/>וְשִׁקֻּוַי בִּבְכִי מָסָכְתִּי</verse>
+<verse osisID="Ps.102.11"><milestone type="line" n="46"/>מִפְּנֵי <seg type="x-duvidosa">זַעַמְךָ</seg> וְקִצְפֶּךָ <milestone type="line" n="47"/>כִּי נְשָׂאתַנִי וַתַּשְׁלִיכֵנִי</verse>
+<verse osisID="Ps.102.12"><milestone type="line" n="48"/>יָמַי כְּצֵל נָטוּי <milestone type="line" n="49"/>וַאֲנִי כָּעֵשֶׂב אִיבָשׁ</verse>
+<verse osisID="Ps.102.13"><milestone type="line" n="50"/>וְאַתָּה יְהוָה לְעוֹלָם תֵּשֵׁב <milestone type="line" n="51"/>וְזִכְרְךָ לְדֹר וָדֹר</verse>
+<verse osisID="Ps.102.14"><milestone type="line" n="52"/>אַתָּה תָקוּם תְּרַחֵם צִיּוֹן <milestone type="line" n="53"/>כִּי עֵת <seg type="x-duvidosa">לְחֶנְנָהּ</seg> <milestone type="line" n="54"/>כִּי בָא מוֹעֵד</verse>
+<verse osisID="Ps.102.15"><milestone type="line" n="55"/>כִּי רָצוּ עֲבָדֶיךָ אֶת אֲבָנֶיהָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,34 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+28199f643c,leitura,consoantes,1,[יִ]קְנָ֨ה׀,יִ,זִ,זִ,,certeza
+2669da57d4,conferir,,2,[אֱ]לֹהִ֪ים,אֱ,אֱ,אֱ,,certeza
+90c518f7b7,leitura,acentos,2,אֱלֹ[הִ֪]ים,הִ֪,הִ֛,הִ֪,,certeza
+31ea5a60d3,leitura,vogais,2,אֱלֹהִ֪[י]ם,י,יִ,י,,certeza
+41c05901ec,variante?,acentos,2,[תַּ֫]עַזְבֵ֥נִי,תַּ֫,תַּ֫,תַּ,,certeza
+acd65b3cf5,variante?,acentos,2,תַּ֫[עַ]זְבֵ֥נִי,עַ,עַ,עַ֫,,certeza
+1db2a86a30,conferir,,3,זְרוֹ[עֲ]ךָ֣,עֲ,עֲ,עֲ,,certeza
+15c5ad1c0b,leitura,consoantes,5,וְ[צִד]קָתְךָ֥,צִד,רְ,צִדְ,,certeza
+40d8948acb,conferir,,6,[אֱ]לֹהִ֗ים,אֱ,אֱ,אֱ,,certeza
+01afedee0f,conferir,,7,[אֲ]שֶׁר־,אֲ,אֲ,אֲ,,certeza
+13677b3668,conferir,,8,[אֱ֜]לֹהִ֗ים,אֱ֜,אֱ֜,אֱ֝,,certeza
+7478528e8e,conferir,,9,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
+630d3d4050,leitura,consoantes,9,הִרְאִיתַ֨נִ[י׀],י׀,וּ,ו׀,,certeza
+717372af0a,variante?,consoantes,11,תְּחַ[]יֵּ֑נִו,,,יֵּ֑,,certeza
+703b74f760,variante?,vogais acentos,11,תְּחַ[יֵּ֑]נִו,יֵּ֑,יֵּ֑,י,,certeza
+56566319a2,conferir,,13,תַּ[עֲ]לֵ֥נִי,עֲ,עֲ,עֲ,,certeza
+46aaac3063,conferir,,14,תְּ֥נַ[חֲ]מֵ֥נִי,חֲ,חֲ,חֲ,,certeza
+72f8fd96c5,conferir,,15,[אֲ]נִ֤י׀,אֲ,אֲ,אֲ,,certeza
+ff87c47a48,variante?,acentos,15,נֶבֶ[ל],ל,ל,ל֮,,certeza
+25cf5317aa,conferir,,16,[אֲ]מִתְּךָ֣,אֲ,אֲ,אֲ,,certeza
+ef49966418,variante?,acentos,16,אֲמִתְּ[ךָ֣],ךָ֣,ךָ֣,ךָ֪,,certeza
+041c567964,conferir,,16,[אֱ]לֹהָ֥י,אֱ,אֱ,אֱ,,certeza
+542fa995f1,variante?,acentos,16,אֱ[לֹ]הָ֥י,לֹ,לֹ,לֹ֫,,certeza
+089fa2dfbd,conferir,,17,[אֲ]זַמְּרָ֣ה,אֲ,אֲ,אֲ,,certeza
+7556751ed9,variante?,acentos,19,תְּרַנֵּ֣[נָּ]ה,נָּ,נָּ,נָּ֣,,certeza
+794e0d752d,variante?,consoantes,19,[בִּ֣]י,בִּ֣,בִּ֣,כִּ֣,,certeza
+7252931fa7,conferir,,20,[אֲ]זַמְּרָה־,אֲ,אֲ,אֲ,,certeza
+8b14b08521,conferir,,20,[אֲ]שֶׁ֣ר,אֲ,אֲ,אֲ,,certeza
+ecaf4b304c,conferir,,22,תֶּ[הְ]גֶּ֣ה,הְ,הְ,הְ,,certeza
+e604c926b9,leitura,acentos,23,[כִּ]י־,כִּ,כִּ֥,כִּ,,certeza
+40ce03865f,leitura,acentos,24,[כִ]י־,כִ,כִ֥,כִֽ,,certeza
+9e976a647a,qere esperado,qere,9,הִרְאִיתַ֨נִי׀,sem nota,sem nota,הראיתני,,revisar
+f7ef93465a,qere esperado,qere,11,תְּחַיֵּ֑נִו,sem nota,sem nota,תחייני,,revisar

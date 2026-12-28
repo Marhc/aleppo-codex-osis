@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p540-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.147">
+<verse osisID="Ps.147.1"><milestone type="line" n="27"/><seg type="x-duvidosa">כי</seg> טוב זמרה אלהינו <milestone type="line" n="28"/>כי <seg type="x-duvidosa">נעים</seg> נאוה תהלה</verse>
+<verse osisID="Ps.147.2"><milestone type="line" n="29"/>בונה <seg type="x-duvidosa">ירושלם</seg> <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="30"/>נדחי ישראל יכנס</verse>
+<verse osisID="Ps.147.3"><milestone type="line" n="31"/>הרפא לשבורי לב <milestone type="line" n="32"/>ומחבש לעצבותם</verse>
+<verse osisID="Ps.147.4"><milestone type="line" n="33"/>מונה מספר לכוכבים <milestone type="line" n="34"/>לכלם שמות יקרא</verse>
+<verse osisID="Ps.147.5"><milestone type="line" n="35"/>גדול אדונינו ורב כח <milestone type="line" n="36"/>לתבונתו אין מספר</verse>
+<verse osisID="Ps.147.6"><milestone type="line" n="37"/>מעודד ענוים יהוה <milestone type="line" n="38"/>משפיל <milestone type="line" n="39"/>רשעים עדי ארץ</verse>
+<verse osisID="Ps.147.7"><milestone type="line" n="40"/>ענו <seg type="x-duvidosa">ליהוה</seg> בתודה <milestone type="line" n="41"/>זמרו לאלהינו בכנור</verse>
+<verse osisID="Ps.147.8"><milestone type="line" n="42"/><seg type="x-duvidosa">המכסה</seg> שמים <milestone type="line" n="43"/>בעבים המכין לארץ <milestone type="line" n="44"/>מטר המצמיח הרים חציר</verse>
+<verse osisID="Ps.147.9"><milestone type="line" n="45"/>נותן לבהמה לחמה <milestone type="line" n="46"/>לבני ערב אשר יקראו</verse>
+<verse osisID="Ps.147.10"><milestone type="line" n="47"/>לא בגבורת הסוס יחפץ <milestone type="line" n="48"/>לא בשוקי האיש <seg type="x-duvidosa">ירצה</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

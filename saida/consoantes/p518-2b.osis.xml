@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p518-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.93">
+<verse osisID="Ps.93.1"><milestone type="line" n="31"/>יהוה <seg type="x-duvidosa">מלך</seg> <seg type="x-duvidosa">גאות</seg> לבש <milestone type="line" n="32"/>לבש יהוה עז התאזר <milestone type="line" n="33"/>אף תכון תבל בל תמו</verse>
+<verse osisID="Ps.93.2"><seg type="x-duvidosa">נ<milestone type="line" n="34"/>נבון</seg> כסאך <seg type="x-duvidosa">מאז</seg> <milestone type="line" n="35"/><seg type="x-duvidosa">מעולם</seg> אתה</verse>
+<verse osisID="Ps.93.3"><milestone type="line" n="36"/><seg type="x-duvidosa">נשאונ</seg> <seg type="x-duvidosa">הרות</seg> יהוה <milestone type="line" n="37"/>נשאו נהרות קולם <milestone type="line" n="38"/>ישאו נהרות דכים</verse>
+<verse osisID="Ps.93.4"><milestone type="line" n="39"/><seg type="x-duvidosa">מקלות</seg> מים רבים <milestone type="line" n="40"/>אדירים <seg type="x-duvidosa">משברי</seg> <seg type="x-duvidosa">ים</seg> <milestone type="line" n="41"/>אדיר במרום יהוה</verse>
+<verse osisID="Ps.93.5"><milestone type="line" n="42"/>עדתיך נאמנו <seg type="x-duvidosa">מאד</seg> <milestone type="line" n="43"/>לביתך נאוה קדש <milestone type="line" n="44"/>יהוה לארך ימים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

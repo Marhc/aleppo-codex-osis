@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p499-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.50">
+<verse osisID="Ps.50.1"><milestone type="line" n="17"/>אל אלהים יהוה <milestone type="line" n="18"/>דבר ויקרא ארץ <milestone type="line" n="19"/>ממזרח שמש עד מבאו</verse>
+<verse osisID="Ps.50.2"><milestone type="line" n="20"/>מציון מכלל <seg type="x-duvidosa">יפי</seg> <milestone type="line" n="21"/>אלהים הופיע</verse>
+<verse osisID="Ps.50.3"><milestone type="line" n="22"/>יבא אלהינו ואל יחרש <milestone type="line" n="23"/>אש לפניו תאכל <milestone type="line" n="24"/>וסביביו נשערה מאד</verse>
+<verse osisID="Ps.50.4"><milestone type="line" n="25"/>יקרא אל השמים מעל <milestone type="line" n="26"/>ואל הארץ לדין עמו</verse>
+<verse osisID="Ps.50.5"><milestone type="line" n="27"/>אספו לי חסידי <milestone type="line" n="28"/>כרתי בריתי עלי זבח</verse>
+<verse osisID="Ps.50.6"><milestone type="line" n="29"/>ויגידו שמים צדקו <milestone type="line" n="30"/>כי <seg type="x-duvidosa">אלהים</seg> שפט <milestone type="line" n="31"/>הוא סלה</verse>
+<verse osisID="Ps.50.7"><milestone type="line" n="32"/>שמעה עמי ואדברה <milestone type="line" n="33"/>ישראל ואעידה בך <milestone type="line" n="34"/>אלהים אלהיך אנכי</verse>
+<verse osisID="Ps.50.8"><milestone type="line" n="35"/>לא על זבחיך <milestone type="line" n="36"/>אוכיחך ועולתיך לנגדי תמיד</verse>
+<verse osisID="Ps.50.9"><milestone type="line" n="37"/>לא אקח מביתך פר <milestone type="line" n="38"/>ממכלאתיך עתודים</verse>
+<verse osisID="Ps.50.10"><milestone type="line" n="39"/>כי לי כל חיתו יער <milestone type="line" n="40"/>בהמות בהררי אלף</verse>
+<verse osisID="Ps.50.11"><milestone type="line" n="41"/>ידעתי כל עוף הרים <milestone type="line" n="42"/>וזיז שדי עמדי</verse>
+<verse osisID="Ps.50.12"><milestone type="line" n="43"/>אם ארעב לא <milestone type="line" n="44"/>אמר <seg type="x-duvidosa">לך</seg> כי לי תבל ומלאה</verse>
+<verse osisID="Ps.50.13"><milestone type="line" n="45"/>האוכל בשר אבירים <milestone type="line" n="46"/>ודם עתודים אשתה</verse>
+<verse osisID="Ps.50.14"><milestone type="line" n="47"/>זבח לאלהים תודה <milestone type="line" n="48"/>ושלם לעליון נדריך</verse>
+<verse osisID="Ps.50.15"><milestone type="line" n="49"/>וקראני ביום צרה <milestone type="line" n="50"/>אחלצך ותכבדני</verse>
+<verse osisID="Ps.50.16"><milestone type="line" n="51"/>ולרשע אמר אלהים <milestone type="line" n="52"/>מה לך לספר חקי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

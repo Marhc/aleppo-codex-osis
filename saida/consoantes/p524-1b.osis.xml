@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p524-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.106">
+<verse osisID="Ps.106.1"><milestone type="line" n="3"/>הודו ליהוה כי טוב <milestone type="line" n="4"/>כי לעולם חסדו</verse>
+<verse osisID="Ps.106.2"><milestone type="line" n="5"/>מי ימלל גבורות יהוה <milestone type="line" n="6"/>ישמיע כל תהלתו</verse>
+<verse osisID="Ps.106.3"><milestone type="line" n="7"/>אשרי שמרי משפט <milestone type="line" n="8"/>עשה צדקה בכל עת</verse>
+<verse osisID="Ps.106.4"><milestone type="line" n="9"/>זכרני יהוה ברצון עמך <milestone type="line" n="10"/>פקדני בישועתך</verse>
+<verse osisID="Ps.106.5"><milestone type="line" n="11"/>לראות בטובת בחיריך <milestone type="line" n="12"/>לשמח בשמחת <milestone type="line" n="13"/>גויך להתהלל עם נחלתך</verse>
+<verse osisID="Ps.106.6"><milestone type="line" n="14"/>חטאנו עם <milestone type="line" n="15"/>אבותינו העוינו הרשענו</verse>
+<verse osisID="Ps.106.7"><milestone type="line" n="16"/>אבותינו <milestone type="line" n="17"/>במצרים לא השכילו <milestone type="line" n="18"/>נפלאותיך <milestone type="line" n="19"/>לא זכרו את רב חסדיך <milestone type="line" n="20"/>וימרו על <milestone type="line" n="21"/>ים בים סוף</verse>
+<verse osisID="Ps.106.8"><milestone type="line" n="22"/><seg type="x-duvidosa">ויושיעם</seg> למען שמו <milestone type="line" n="23"/>להודיע את גבורתו</verse>
+<verse osisID="Ps.106.9"><milestone type="line" n="24"/>ויגער בים סוף <milestone type="line" n="25"/>ויחרב <milestone type="line" n="26"/>ויוליכם <milestone type="line" n="27"/>בתהמות כמדבר</verse>
+<verse osisID="Ps.106.10"><milestone type="line" n="28"/><seg type="x-duvidosa">ויושיעם</seg> מיד שונא <milestone type="line" n="29"/>ויגאלם מיד אויב</verse>
+<verse osisID="Ps.106.11"><milestone type="line" n="30"/>ויכסו מים צריהם <milestone type="line" n="31"/>אחד מהם לא נותר</verse>
+<verse osisID="Ps.106.12"><milestone type="line" n="32"/>ויאמינו בדבריו <milestone type="line" n="33"/>ישירו תהלתו</verse>
+<verse osisID="Ps.106.13"><milestone type="line" n="34"/>מהרו שכחו מעשיו <milestone type="line" n="35"/>לא חכו לעצתו</verse>
+<verse osisID="Ps.106.14"><milestone type="line" n="36"/>ויתאוו תאוה במדבר <milestone type="line" n="37"/>וינסו אל <milestone type="line" n="38"/><seg type="x-duvidosa">בישימון</seg></verse>
+<verse osisID="Ps.106.15"><milestone type="line" n="39"/>ויתן להם שאלתם <milestone type="line" n="40"/>וישלח רזון בנפשם</verse>
+<verse osisID="Ps.106.16"><milestone type="line" n="41"/>ויקנאו למשה <milestone type="line" n="42"/>במחנה לאהרן <milestone type="line" n="43"/>קדוש יהוה</verse>
+<verse osisID="Ps.106.17">תפתח ארץ <milestone type="line" n="44"/>ותבלע דתן <milestone type="line" n="45"/>ותכס על עדת אבירם</verse>
+<verse osisID="Ps.106.18"><milestone type="line" n="46"/>ותבער אש בעדתם <milestone type="line" n="47"/>להבה תלהט <milestone type="line" n="48"/>רשעים</verse>
+<verse osisID="Ps.106.19"><milestone type="line" n="49"/>יעשו עגל בחרב <milestone type="line" n="50"/><seg type="x-duvidosa">וישתחוו</seg> <milestone type="line" n="51"/>למסכה</verse>
+<verse osisID="Ps.106.20"><milestone type="line" n="52"/>וימירו את כבודם <milestone type="line" n="53"/>בתבנית שור אכל עשב</verse>
+<verse osisID="Ps.106.21"><milestone type="line" n="54"/>שכחו אל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

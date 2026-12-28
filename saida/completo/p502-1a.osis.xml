@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p502-1a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.57">
+<verse osisID="Ps.57.7"><milestone type="line" n="1"/>נַ֫פְשִׁ֥י כָּר֣וּ לְפָנַ֣י שִׁיחָ֑ה <milestone type="line" n="2"/>נָפְל֖וּ בְתוֹכָ֣הּ סֶֽלָה</verse>
+<verse osisID="Ps.57.8"><milestone type="line" n="3"/>נָ֘כ֤וֹן לִבִּ֣י אֱ֭לֹהִים נָכ֣וֹן לִבִּ֑י <milestone type="line" n="4"/>אָ֝שִׁ֗ירָה וַאֲזַמֵּֽרָה</verse>
+<verse osisID="Ps.57.9"><milestone type="line" n="5"/>ע֤וּרָה כְבוֹדִ֗י ע֭וּרָֽה הַנֵּ֥בֶל <milestone type="line" n="6"/>וְכִנּ֗וֹר אָעִ֥ירָה שָּֽׁחַר</verse>
+<verse osisID="Ps.57.10"><milestone type="line" n="7"/>אוֹדְךָ֖ בָעַמִּ֥ים׀ אֲדֹנָ֑י <milestone type="line" n="8"/>אֲ֝זַמֶּרְךָ֗ <seg type="x-duvidosa">בַּלְ־</seg>אֻמִּֽים</verse>
+<verse osisID="Ps.57.11"><milestone type="line" n="9"/>כִּֽי־גָדֹ֣ל עַד־שָׁמַ֣יִם חַסְדֶּ֑ךָ וְֽעַד־<milestone type="line" n="10"/>שְׁחָקִ֥ים אֲמִתֶּֽךָ</verse>
+<verse osisID="Ps.57.12"><milestone type="line" n="11"/>ר֣וּמָה עַל־שָׁמַ֣יִם אֱלֹהִ֑ים <milestone type="line" n="12"/>עַ֖ל כָּל־הָאָ֣רֶץ כְּבוֹדֶֽךָ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

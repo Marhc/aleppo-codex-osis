@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p533-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.120">
+<verse osisID="Ps.120.1"><milestone type="line" n="15"/>שיר המעלות <milestone type="line" n="16"/>אל יהוה בצרתה לי <milestone type="line" n="17"/>קראתי ויענני</verse>
+<verse osisID="Ps.120.2"><milestone type="line" n="18"/>יהוה הצילה נפשי משפת <milestone type="line" n="19"/>שקר מלשון רמיה</verse>
+<verse osisID="Ps.120.3"><milestone type="line" n="20"/>מה יתן לך ומה יסיף לך <milestone type="line" n="21"/>לשון רמיה</verse>
+<verse osisID="Ps.120.4"><milestone type="line" n="22"/>חצי גבור שנונים <milestone type="line" n="23"/>עם גחלי רתמים</verse>
+<verse osisID="Ps.120.5"><milestone type="line" n="24"/>אויה לי כי גרתי משך <milestone type="line" n="25"/>שכנתי עם <milestone type="line" n="26"/>אהלי קדר</verse>
+<verse osisID="Ps.120.6"><milestone type="line" n="27"/>רבת שכנה לה נפשי <milestone type="line" n="28"/>עם שונא שלום</verse>
+<verse osisID="Ps.120.7"><milestone type="line" n="29"/>אני שלום <milestone type="line" n="30"/>וכי אדבר <milestone type="line" n="31"/>המה למלחמה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

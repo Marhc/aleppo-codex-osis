@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p501-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.57">
+<verse osisID="Ps.57.1"><milestone type="line" n="33"/>למנצח אל תשחת <milestone type="line" n="34"/>לדוד מכתם <milestone type="line" n="35"/>בברחו <milestone type="line" n="36"/>מפני שאול <seg type="x-duvidosa">במערה</seg></verse>
+<verse osisID="Ps.57.2"><milestone type="line" n="37"/>חנני אלהים <milestone type="line" n="38"/>חנני כי בך חסיה נפשי <milestone type="line" n="39"/>ובצל כנפיך <milestone type="line" n="40"/>אחסה עד יעבר הוות</verse>
+<verse osisID="Ps.57.3"><milestone type="line" n="41"/>אקרא לאלהים <milestone type="line" n="42"/><seg type="x-duvidosa">עליון</seg> לאל גמר עלי</verse>
+<verse osisID="Ps.57.4"><milestone type="line" n="43"/>ישלח משמים <milestone type="line" n="44"/>ויושיעני חרף שאפי סלה <milestone type="line" n="45"/>ישלח אלהים <milestone type="line" n="46"/>חסדו ואמתו</verse>
+<verse osisID="Ps.57.5"><milestone type="line" n="47"/>נפשי בתוך לבאם <milestone type="line" n="48"/>אשכבה להטים <milestone type="line" n="49"/>בני אדם שניהם <milestone type="line" n="50"/>חנית וחצים <milestone type="line" n="51"/><seg type="x-duvidosa">ולשונם</seg> חרב חדה</verse>
+<verse osisID="Ps.57.6"><milestone type="line" n="52"/>רומה על השמים אלהים <milestone type="line" n="53"/>על כל <milestone type="line" n="54"/>הארץ כבודך</verse>
+<verse osisID="Ps.57.7"><milestone type="line" n="55"/>רשת הכינו לפעמי <seg type="x-duvidosa">כפף</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

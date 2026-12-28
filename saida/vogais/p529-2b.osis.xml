@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p529-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.1"><milestone type="line" n="5"/>אַשְׁרֵי תְמִימֵי דָרֶךְ <milestone type="line" n="6"/>הַהֹלְכִים בְּתוֹרַת יְהוָה</verse>
+<verse osisID="Ps.119.2"><milestone type="line" n="7"/>אַשְׁרֵי נֹצְרֵי עֵדֹתָיו <milestone type="line" n="8"/>בְּכָל לֵב יִדְרְשׁוּהוּ</verse>
+<verse osisID="Ps.119.3"><milestone type="line" n="9"/>אַף לֹא פָעֲלוּ עַוְלָה <milestone type="line" n="10"/>בִּדְרָכָיו הָלָכוּ</verse>
+<verse osisID="Ps.119.4"><milestone type="line" n="11"/>אַתָּה צִוִּיתָה פִקֻּדֶיךָ <milestone type="line" n="12"/>לִשְׁמֹר מְאֹד</verse>
+<verse osisID="Ps.119.5"><milestone type="line" n="13"/>אַחֲלַי יִכֹּנוּ דְרָכָי <milestone type="line" n="14"/>לִשְׁמֹר חֻקֶּיךָ</verse>
+<verse osisID="Ps.119.6"><milestone type="line" n="15"/>אָז לֹא אֵבוֹשׁ <milestone type="line" n="16"/>בְּהַבִּיטִי אֶל כָּל מִצְוֺתֶיךָ</verse>
+<verse osisID="Ps.119.7"><milestone type="line" n="17"/>אוֹדְךָ בְּיֹשֶׁר לֵבָב <milestone type="line" n="18"/>בְּלָמְדִי מִשְׁפְּטֵי צִדְקֶךָ</verse>
+<verse osisID="Ps.119.8"><milestone type="line" n="19"/>אֶת חֻקֶּיךָ אֶשְׁמֹר <milestone type="line" n="20"/>אַל תַּעַזְבֵנִי עַד מְאֹד</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

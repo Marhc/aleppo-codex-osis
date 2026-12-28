@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+4bbbd64477,apontado,,19,הַ֥[לְ]לוּ־,לְ,לְ,לְ,,certeza
+051d4d42e1,leitura,acentos,20,[הַ֜]לְל֗וּהוּ,הַ֜,הַ֥֜,הַֽ֝,,certeza
+7e32ff10d4,leitura,vogais,20,בִּרְ[קְ֥]יַע,קְ֥,קִ֥,קִ֥,,certeza
+d6e2899323,variante?,vogais,20,בִּרְקְ֥[יַ]ע,יַ,יַ,י,,certeza
+f9bd075e6d,variante?,vogais,20,בִּרְקְ֥יַ[ע],ע,ע,עַ,,certeza
+49259cb4be,leitura,vogais acentos,20,עֻ[ז֥]וֹ,ז֥,ז,זּֽ,,certeza
+1a5a379a27,variante?,acentos,21,[הַ]לְל֥וּהוּ,הַ,הַ,הַֽ,,certeza
+478fe25a1a,apontado,,21,הַ[לְ]ל֥וּהוּ,לְ,לְ,לְ,,certeza
+9995ce9fed,variante?,acentos,22,[הַ֜]לְל֗וּהוּ,הַ֜,הַ֜,הַֽ֝,,certeza
+c74b63bf59,apontado,,22,הַ֜[לְ]ל֗וּהוּ,לְ,לְ,לְ,,certeza
+3a0bf2c141,variante?,acentos,23,[הַ֖]לְלוּהוּ,הַ֖,הַ֖,הַֽ֭,,certeza
+1ad5ca24d0,apontado,,23,הַ֖[לְ]לוּהוּ,לְ,לְ,לְ,,certeza
+07e2509a6d,variante?,acentos,24,[הַ֜]לְל֗וּהוּ,הַ֜,הַ֜,הַֽ֝,,certeza
+e388a65b89,apontado,,24,הַ֜[לְ]ל֗וּהוּ,לְ,לְ,לְ,,certeza
+cb89c7ac1b,variante?,acentos,25,[הַ֖]לְלוּהוּ,הַ֖,הַ֖,הַֽ֭,,certeza
+55c20f8f8c,apontado,,25,הַ֖[לְ]לוּהוּ,לְ,לְ,לְ,,certeza
+3e2c6975d8,variante?,vogais,25,[בְּ]תֹ֣ף,בְּ,בְּ,בְ,,certeza
+e8873c8823,leitura,vogais acentos,26,[הַ֥֜]לְל֗וּהוּ,הַ֥֜,הֲ֜,הַֽ֝,,certeza
+d460f2b845,apontado,,26,הַ֥֜[לְ]ל֗וּהוּ,לְ,לְ,לְ,,certeza
+9e5169e9b3,variante?,vogais,26,וְ[עֻ]גָ֥ב,עֻ,עֻ,ע,,certeza
+8d1ebe0099,variante?,consoantes,26,וְעֻ[]גָ֥ב,,,וּ,,certeza
+4bca740bd4,variante?,acentos,27,[הַ]לְל֥וּהוּ,הַ,הַ,הַֽ,,certeza
+87621fbb02,apontado,,27,הַ[לְ]ל֥וּהוּ,לְ,לְ,לְ,,certeza
+b34464c2dd,leitura,acentos,27,שָׁ֑מַ[ע֥֜]לְל֗וּהוּ,ע֥֜,ע,ע,,certeza
+7013b745c9,leitura,consoantes,27,שָׁ֑מַע֥֜[],,הַ֗֜,הַֽ֝,,certeza
+cac7b875a8,apontado,,28,שָׁ֑מַע֥֜[לְ]ל֗וּהוּ,לְ,לְ,לְ,,certeza
+0668ef53fe,leitura,vogais,28,בְּ֥צִ[ל]צְלֵ֥י,ל,לְ,לְ,,certeza
+3fd1add0c8,leitura,consoantes,28,תְרוּעָ֥[ם],ם,הם,ה,,certeza
+ca3c65fc0a,leitura,acentos,29,[יָ֗]הּ,יָ֗,יָ,יָ֗,,certeza
+994f9c4b24,apontado,,30,הַ֥[לְ]לוּ־,לְ,לְ,לְ,,certeza
+14838ebd17,leitura,consoantes,31,יָ֥הּ[טסִכמםהַפְּסוֹאפַּםחִמִטְמִיתוּעֹשֹרםּשֹׁבֹעה],טסִכמםהַפְּסוֹאפַּםחִמִטְמִיתוּעֹשֹרםּשֹׁבֹעה,סְּכוּםחַ֣פַּסּ֬וֹאֻצַּםוּחָ֥נַּסנבֵּבּוֹתוּרוּשֹּבֹּעָ֗ה,,,certeza

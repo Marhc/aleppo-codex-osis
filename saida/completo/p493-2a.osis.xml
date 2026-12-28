@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p493-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.36">
+<verse osisID="Ps.36.10"><milestone type="line" n="1"/>כִּֽי־עִ֭מְּךָ מְק֣וֹר חַיִּ֑ים <milestone type="line" n="2"/>בְּ֝אוֹרְךָ֗ נִרְאֶה־אֽוֹר</verse>
+<verse osisID="Ps.36.11"><milestone type="line" n="3"/>מְשֹׁ֣ךְ חַ֭סְדְּךָ לְיֹדְעֶ֑יךָ <milestone type="line" n="4"/>וְ֝צִדְקָתְךָ֗ לְיִשְׁרֵי־לֵֽב</verse>
+<verse osisID="Ps.36.12"><milestone type="line" n="5"/>אַל־תְּ֭בוֹאֵנִי רֶ֣גֶל גַּאֲוָ֑ה <milestone type="line" n="6"/>וְיַד־רְ֝שָׁעִ֗ים אַל־תְּנִדֵֽנִי</verse>
+<verse osisID="Ps.36.13"><milestone type="line" n="7"/>שָׁ֣ם נָ֭פְלוּ פֹּ֣עֲלֵי אָ֑וֶן <milestone type="line" n="8"/>דֹּ֝ח֗וּ וְלֹא־יָ֥כְלוּ קֽוּם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p521-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.102">
+<verse osisID="Ps.102.15"><milestone type="line" n="1"/>ואת עפרה יחננו</verse>
+<verse osisID="Ps.102.16"><milestone type="line" n="2"/>וייראו גוים את שם <milestone type="line" n="3"/>יהוה וכל מלכי הארץ <milestone type="line" n="4"/>את כבודך</verse>
+<verse osisID="Ps.102.17">כי בנה <milestone type="line" n="5"/>יהוה ציון נראה בכבודו</verse>
+<verse osisID="Ps.102.18"><milestone type="line" n="6"/>פנה אל תפלת <milestone type="line" n="7"/>הערער ולא בזה <milestone type="line" n="8"/>את תפלתם</verse>
+<verse osisID="Ps.102.19"><milestone type="line" n="9"/>תכתב זאת לדור אחרון <milestone type="line" n="10"/>ועם נברא <milestone type="line" n="11"/>יהלל יה</verse>
+<verse osisID="Ps.102.20"><milestone type="line" n="12"/>כי השקיף ממרום קדשו <milestone type="line" n="13"/>יהוה משמים אל ארץ <milestone type="line" n="14"/>הביט</verse>
+<verse osisID="Ps.102.21">לשמע <milestone type="line" n="15"/>אנקת אסיר <milestone type="line" n="16"/>לפתח בני תמותה</verse>
+<verse osisID="Ps.102.22"><milestone type="line" n="17"/>לספר בציון שם יהוה ות<milestone type="line" n="18"/>הלתו בירושלם</verse>
+<verse osisID="Ps.102.23"><milestone type="line" n="19"/>בהקבץ עמים יחדו <milestone type="line" n="20"/>וממלכות <milestone type="line" n="21"/>לעבד את יהוה</verse>
+<verse osisID="Ps.102.24"><milestone type="line" n="22"/>ענה בדרך <seg type="x-ketiv"><seg type="x-duvidosa">כחו</seg></seg><note type="variant" subType="x-incerta"><catchWord>כחו</catchWord><rdg type="x-qere-sem-nota"/></note> קצר ימי</verse>
+<verse osisID="Ps.102.25"><milestone type="line" n="23"/>אמר אלי אל תעלני <milestone type="line" n="24"/>בחצי ימי <milestone type="line" n="25"/>בדור דורים שנותיך</verse>
+<verse osisID="Ps.102.26"><milestone type="line" n="26"/>לפנים הארץ <seg type="x-duvidosa">יסדת</seg> <milestone type="line" n="27"/>ומעשה ידיך שמים</verse>
+<verse osisID="Ps.102.27"><milestone type="line" n="28"/>המה יאבדו <milestone type="line" n="29"/>ואתה <seg type="x-duvidosa">תעמד</seg> <milestone type="line" n="30"/>וכלם כבגד יבלו <milestone type="line" n="31"/>כלבוש תחליפם ויחלפו</verse>
+<verse osisID="Ps.102.28"><milestone type="line" n="32"/>ואתה הוא <milestone type="line" n="33"/>ושנותיך לא יתמו</verse>
+<verse osisID="Ps.102.29"><milestone type="line" n="34"/>בני עבדיך ישכונו <milestone type="line" n="35"/>וזרעם לפניך יכון</verse>
+</chapter>
+<chapter osisID="Ps.103">
+<verse osisID="Ps.103.1"><milestone type="line" n="37"/>לדוד <seg type="x-duvidosa">ברכי</seg> נפשי את יהוה <milestone type="line" n="38"/>וכל קרבי <milestone type="line" n="39"/>את שם קדשו</verse>
+<verse osisID="Ps.103.2"><milestone type="line" n="40"/><seg type="x-duvidosa">ברכי</seg> נפשי את יהוה <milestone type="line" n="41"/>ואל תשכחי כל גמוליו</verse>
+<verse osisID="Ps.103.3"><milestone type="line" n="42"/>הסלח לכל עונכי <milestone type="line" n="43"/>הרפא לכל <seg type="x-duvidosa">תחלאיכי</seg></verse>
+<verse osisID="Ps.103.4"><milestone type="line" n="44"/>הגואל משחת <seg type="x-duvidosa">חייכי</seg> <milestone type="line" n="45"/>המעטרכי חסד ורחמים</verse>
+<verse osisID="Ps.103.5"><milestone type="line" n="46"/><seg type="x-duvidosa">המשביע</seg> בטוב <milestone type="line" n="47"/>עדיך תתחדש <milestone type="line" n="48"/>כנשר נעוריכי</verse>
+<verse osisID="Ps.103.6">עשה צדקות <milestone type="line" n="49"/>יהוה ומשפטים <milestone type="line" n="50"/>לכל עשוקים</verse>
+<verse osisID="Ps.103.7">יודיע דרכיו <milestone type="line" n="51"/>למשה לבני ישראל <milestone type="line" n="52"/><seg type="x-duvidosa">עלילותיו</seg></verse>
+<verse osisID="Ps.103.8">רחום וחנון <milestone type="line" n="53"/>יהוה ארך אפים ורב חסד</verse>
+<verse osisID="Ps.103.9"><milestone type="line" n="54"/><seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">לנצח</seg> יריב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p532-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.137"><milestone type="line" n="31"/>צדיק אתה יהוה <milestone type="line" n="32"/>וישר משפטיך</verse>
+<verse osisID="Ps.119.138"><milestone type="line" n="33"/>צוית צדק עדתיך <milestone type="line" n="34"/>ואמונה מאד</verse>
+<verse osisID="Ps.119.139"><milestone type="line" n="35"/>צמתתני קנאתי <milestone type="line" n="36"/>כי שכחו דבריך צרי</verse>
+<verse osisID="Ps.119.140"><milestone type="line" n="37"/>צרופה אמרתך מאד <milestone type="line" n="38"/>ועבדך אהבה</verse>
+<verse osisID="Ps.119.141"><milestone type="line" n="39"/>צעיר אנכי ונבזה <milestone type="line" n="40"/>פקדיך לא שכחתי</verse>
+<verse osisID="Ps.119.142"><milestone type="line" n="41"/>צדקתך צדק לעולם <milestone type="line" n="42"/>ותורתך אמת</verse>
+<verse osisID="Ps.119.143"><milestone type="line" n="43"/>צר ומצוק מצאוני <milestone type="line" n="44"/>מצותיך שעשעי</verse>
+<verse osisID="Ps.119.144"><milestone type="line" n="45"/>צדק עדותיך לעולם <milestone type="line" n="46"/>הבינני ואחיה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

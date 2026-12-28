@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p519-2a (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.95">
+<verse osisID="Ps.95.7"><milestone type="line" n="1"/>וַאֲנַ֤חְנוּ עַ֣ם <milestone type="line" n="2"/>מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ <milestone type="line" n="3"/>הַ֝יּ֗וֹם <milestone type="line" n="4"/>אִֽם־בְּקֹל֥וֹ תִשְׁמָֽעוּ</verse>
+<verse osisID="Ps.95.8"><milestone type="line" n="5"/>אַל־תַּקְשׁ֣וּ לְ֭בַבְכֶם <milestone type="line" n="6"/>כִּמְרִיבָ֑ה כְּי֥וֹם <milestone type="line" n="7"/>מַ֝סָּ֗ה בַּמִּדְבָּֽר</verse>
+<verse osisID="Ps.95.9">אֲשֶׁ֣ר נִ֭סּוּנִי <milestone type="line" n="8"/><seg type="x-duvidosa">אֲבוֹתֵיכֶ֑ם</seg> <milestone type="line" n="9"/>בְּ֝חָנ֗וּנִי גַּם־רָא֥וּ פָעֳלִֽי</verse>
+<verse osisID="Ps.95.10"><milestone type="line" n="10"/>אַרְבָּ֘עִ֤ים שָׁנָ֨ה׀ אָ֘ק֤וּט בְּד֗וֹר <milestone type="line" n="11"/>וָאֹמַ֗ר <milestone type="line" n="12"/>עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם <milestone type="line" n="13"/>וְ֝הֵ֗ם לֹא־יָדְע֥וּ דְרָכָֽי</verse>
+<verse osisID="Ps.95.11"><milestone type="line" n="14"/>אֲשֶׁר־נִשְׁבַּ֥עְתִּי בְאַפִּ֑י <milestone type="line" n="15"/>אִם־יְ֝בֹא֗וּן אֶל־מְנוּחָתִֽי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

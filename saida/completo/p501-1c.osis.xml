@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p501-1c (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.56">
+<verse osisID="Ps.56.1"><milestone type="line" n="50"/>לַמְנַצֵּ֤חַ׀ עַל־י֬וֹנַת אֵ֣לֶם רְ֭חֹקִים <milestone type="line" n="51"/>לְדָוִ֣ד מִכְתָּ֑ם <milestone type="line" n="52"/><seg type="x-duvidosa">בֶּאֱחֹ֨ז</seg> <seg type="x-duvidosa">את֖וֹ</seg> פְלִשְׁתִּ֣ים בְּגַֽת</verse>
+<verse osisID="Ps.56.2"><milestone type="line" n="53"/>חָנֵּ֣נִי אֱ֭לֹהִים <milestone type="line" n="54"/>כִּֽי־שְׁאָפַ֣נִי אֱנ֑וֹשׁ <milestone type="line" n="55"/>כָּל־הַ֝יּ֗וֹם לֹחֵ֥ם יִלְחָצֵֽנִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

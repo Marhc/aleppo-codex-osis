@@ -1,0 +1,73 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+45091a85b1,leitura,acentos,31,[שִׁ]יר,שִׁ,שִׁ֗,שִׁ֗,,certeza
+194d526ef4,variante?,consoantes,31,[מַ֥]מַּעֲל֥וֹת,מַ֥,מַ֥,הַֽ,,certeza
+f245fec15e,variante?,acentos,31,מַ֥[מַּ]עֲל֥וֹת,מַּ,מַּ,מַּ֫,,certeza
+1994964fe2,conferir,,31,מַ֥מַּ[עֲ]ל֥וֹת,עֲ,עֲ,עֲ,,certeza
+d7d98d739f,leitura,consoantes,32,[זְ]וֹר־,זְ,וְמ,זְכ,,certeza
+387ae39085,leitura,vogais,32,יְ[הֹ]וָ֥ם,הֹ,ה,ה,,certeza
+e7ce464ff2,leitura,consoantes,32,יְהֹוָ֥[ם],ם,ה,ה,,certeza
+e4f04139c4,leitura,consoantes,32,לְדָוִ֑[ד],ד,ל,ד,,certeza
+612a1bf1eb,variante?,acentos,33,[אֵ֗֜]ת,אֵ֗֜,אֵ֗֜,אֵ֝,,certeza
+62930a9e4d,conferir,,34,[אֲ]מֵ֣ל,אֲ,אֲ,אֲ,,certeza
+50746deb06,leitura,consoantes,34,אֲ[מֵ֣ליִ֖]שְבַּע,מֵ֣ליִ֖,מֵ֣ייָ,שֶׁ֣רנִ֭,,certeza
+d717fc4662,leitura,vogais acentos,34,יִ֖[שְ]בַּע,שְ,שׂ֖,שְׁ,,certeza
+c33e04f874,leitura,consoantes,34,יִ֖שְבַּ[ע],ע,,ע,,certeza
+b070742cd3,leitura,acentos,34,[לַ֥]יָ֑הוּ,לַ֥,לַ,לַ,,certeza
+c8c1e2081e,leitura,vogais acentos,34,לַ֥[יָ֑]הוּ,יָ֑,י,י,,certeza
+ccbdec6c10,leitura,consoantes,34,לַ֥יָ֑[הוּ],הוּ,יָזִ֑י,הוָ֑ה,,certeza
+201463e25b,conferir,,35,לַ[אֲ]בִ֥יר,אֲ,אֲ,אֲ,,certeza
+ca1949c4ba,conferir,,35,יַ[עֲ]לֹ֥ב,עֲ,עֲ,עֲ,,certeza
+85491a1aa6,leitura,consoantes,35,יַעֲ[לֹ֥]ב,לֹ֥,חֹ֥,קֹֽ,,certeza
+baffe538f2,leitura,consoantes,36,אִ[אָ֖־אֹ],אָ֖־אֹ,וָ֖נֹ,ם־,,certeza
+f78ba05214,variante?,vogais acentos,36,[א]בְּאֹ֣,א,א,אָ֭,,certeza
+4bd1355610,leitura,vogais,36,א[בְּ]אֹ֣,בְּ,בְ,בֹ,,certeza
+2e219b2782,variante?,vogais acentos,36,אבְּ[אֹ֣],אֹ֣,אֹ֣,א,,certeza
+cc1505234e,leitura,consoantes,36,[זהֶל],זהֶל,זֶד,בְּאֹ֣הֶל,,certeza
+8d87d756ce,leitura,acentos,37,[אֶ֜]עֱלֶ֗ה,אֶ֜,אֶ֥,אֶ֝,,certeza
+7f42000532,conferir,,37,אֶ֜[עֱ]לֶ֗ה,עֱ,עֱ,עֱ,,certeza
+e5aa268baf,leitura,acentos,37,אֶ֜עֱ[לֶ֗]ה,לֶ֗,לֶ,לֶ֗,,certeza
+9f72e0e860,leitura,consoantes,38,[עַלֶ֥־ךֶ],עַלֶ֥־ךֶ,קֶ֥ש,עַל־עֶ֥רֶשׂ,,certeza
+e3f6b2ef8a,leitura,consoantes,39,לְעֵי[בָ֑ל],בָ֑ל,בָ֑ר,נָ֑ילְֽעַפְעַפַּ֥יתְּנוּמָֽה,,certeza
+893b4ac041,leitura,consoantes,40,אֶמְ[צָ֣]א,צָ֣,אָ֣,צָ֣,,certeza
+4a5015e838,leitura,consoantes,40,[לַו]הוָ֑ה,לַו,יַיוָ֑,לַי,,certeza
+19cfe9c538,leitura,consoantes,40,לַוה[וָ֑ה],וָ֑ה,,וָ֑ה,,certeza
+8bbaeb18cb,leitura,vogais,41,[מִ֜]שׁנָּ֗וֹת,מִ֜,מְ֜,מִ֝,,certeza
+ca8e81741d,leitura,vogais,41,מִ֜[שׁ]נָּ֗וֹת,שׁ,שֹׁ,שְׁ,,certeza
+ad2a99639c,leitura,consoantes,41,מִ֜שׁ[]נָּ֗וֹת,,וָּ,כָּ,,certeza
+bf3c61ebc3,leitura,vogais,41,מִ֜שׁ[נָּ֗]וֹת,נָּ֗,נ֗,נ֗,,certeza
+25540a7647,conferir,,41,לַ[אֲ]דִ֥יר,אֲ,אֲ,אֲ,,certeza
+428ac781a9,leitura,consoantes,41,לַאֲ[דִ֥]יר,דִ֥,בִ֥,בִ֥,,certeza
+a0bc05edd0,leitura,consoantes,42,יַ[אֲ]קֹ֥ב,אֲ,עֲ,עֲ,,certeza
+149801a0fe,leitura,consoantes,42,הִ[זֵּ֥ת־],זֵּ֥ת־,נֵּ֥ה,נֵּֽה־,,certeza
+399ef701d1,variante?,vogais,42,[שְ]מַעֲעִ֥יָ,שְ,שְ,שְׁ,,certeza
+681db3c8cd,variante?,acentos,42,שְ[מַ]עֲעִ֥יָ,מַ,מַ,מַֽ,,certeza
+cab73756fe,leitura,consoantes,42,שְמַ[עֲעִ֥יָבְאֶפְכָ֑וָי]ה,עֲעִ֥יָבְאֶפְכָ֑וָי,אֲיַ֥י,עֲנ֥וּהָבְאֶפְרָ֑תָ,,certeza
+4ba04546e0,leitura,vogais,42,בְאֶפְכָ֑וָי[ה],ה,הָ,ה,,certeza
+bf5b1397c5,leitura,consoantes,43,[מְ֜מָדמ]הָ,מְ֜מָדמ,בְעֶבְרָ֑תָה,מְ֝צָאנ֗וּ,,certeza
+286d635ed0,leitura,vogais acentos,43,מְ֜מָדמ[הָ],הָ,הְ֜,הָ,,certeza
+18f6bf351d,leitura,consoantes,43,[]בִּשְׂרֵי־,,אָאאְתָ,,,certeza
+94884b32c9,leitura,vogais,43,בִּ[שְׂ]רֵי־,שְׂ,ש,שְׂ,,certeza
+bcedfe9dcd,leitura,consoantes,43,בִּשְׂ[רֵ]י־,רֵ,עְֵׂ֗ר,דֵ,,certeza
+00df42b43b,leitura,consoantes,44,יָ֥עַר[עְָנָ]ב֥וָֹה,עְָנָ,וָ,נָ,,certeza
+72e148fa47,leitura,vogais,44,נָב֥[וָֹ]ה,וָֹ,וֹ,וֹ,,certeza
+2564359db7,leitura,consoantes,44,נָב֥וָֹ[]ה,,רָ,אָ,,certeza
+91d62b1c7b,leitura,consoantes,44,לְמִשְׁ[בְּ]נוֹתָ֑יו,בְּ,גְּ,כְּ,,certeza
+7523c1a894,leitura,vogais,45,[נְֹ֜]שְׁוַּחֲזֶ֗ה,נְֹ֜,נִ֜,נִ֝,,certeza
+c3f6bbc11d,leitura,consoantes,45,נְֹ֜שְׁ[וַּחֲזֶ֗]ה,וַּחֲזֶ֗,מַּחֲזֶ֗,תַּחֲוֶ֗,,certeza
+8e5e933da6,conferir,,45,לַ[הֲ]דֹ֥ט,הֲ,הֲ,הֲ,,certeza
+2018d3ade5,leitura,consoantes,45,לַהֲ[דֹ֥ט],דֹ֥ט,זֹ֥ם,דֹ֥ם,,certeza
+9737d8adaf,leitura,consoantes,45,רַ[וְ]לָ֥יו,וְ,גְ,גְ,,certeza
+4790a213f0,leitura,vogais,46,יְ֖[הֹ]וָה,הֹ,ה,ה,,certeza
+57bc2212c4,variante?,consoantes,46,לִמְנוּחָ[הֶ֑]ךָ,הֶ֑,הֶ֑,תֶ֑,,certeza
+8485e92214,leitura,consoantes,47,[]אַ,,תַתָּוַ,,,certeza
+64e0fb091a,leitura,vogais acentos,47,[אַ],אַ,אֲ,אַ֝,,certeza
+c569ae3ea1,leitura,consoantes,47,[]וָּ֗הַאֲל֥וֹן,,ר֥,תָּ֗ה,,certeza
+01a2a81aa1,leitura,vogais acentos,47,[וָּ֗]הַאֲל֥וֹן,וָּ֗,וֹ,וַ,,certeza
+cacc17170e,leitura,consoantes,47,וָּ֗[הַאֲל֥וֹןעֻוֶּ֥]ךָ,הַאֲל֥וֹןעֻוֶּ֥,יֻיֶּ֥,אֲר֥וֹןעֻזֶּֽ,,certeza
+291c1feee8,leitura,consoantes,48,כֹּ[אֲ]נֶ֥יךָ,אֲ,ואֲ,הֲ,,certeza
+b5ed53639a,leitura,consoantes,48,[עֶ֑]דֶק,עֶ֑,אֶ֑,צֶ֑,,certeza
+00ff14ba99,leitura,consoantes,49,[וַיֲ]סִידֶ֥יךָ,וַיֲ,יַ֥יֲ,וַחֲ,,certeza
+09f6fae24b,leitura,consoantes,49,[ןְרַבֵּ֥]נוּ,ןְרַבֵּ֥,יְזַנֵּ֥,יְרַנֵּֽ,,certeza
+6294b3b70d,conferir,,50,בַּ֖[עֲ]בוּר,עֲ,עֲ,עֲ,,certeza
+2ce4924d0b,leitura,consoantes,50,דָּ[יִ֣]ד,יִ֣,נִ֣,וִ֣,,certeza
+40e067b8d3,leitura,consoantes,50,[עַ]בְדֶּ֑ךָ,עַ,אַ,עַ,,certeza

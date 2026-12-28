@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p531-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.105"><milestone type="line" n="17"/>נֵר לְרַגְלִי דְבָרֶךָ <milestone type="line" n="18"/>וְאוֹר לִנְתִיבָתִי</verse>
+<verse osisID="Ps.119.106"><milestone type="line" n="19"/>נִשְׁבַּעְתִּי וָאֲקַיֵּמָה <seg type="x-duvidosa">לִשְׁמֹר</seg> <milestone type="line" n="20"/>מִשְׁפְּטֵי צִדְקֶךָ</verse>
+<verse osisID="Ps.119.107"><milestone type="line" n="21"/>נַעֲנֵיתִי עַד מְאֹד <milestone type="line" n="22"/>יְהוָה חַיֵּנִי כִדְבָרֶךָ</verse>
+<verse osisID="Ps.119.108"><milestone type="line" n="23"/>נִדְבוֹת <seg type="x-duvidosa">פִּי</seg> <seg type="x-duvidosa">רְצֵה</seg> <seg type="x-duvidosa">נָא<milestone type="line" n="24"/>יְהוָה</seg> וּמִשְׁפָּטֶיךָ לַמְּדֵנִי</verse>
+<verse osisID="Ps.119.109"><milestone type="line" n="25"/>נַפְשִׁי בְכַפִּי תָמִיד <milestone type="line" n="26"/>וְתוֹרָתְךָ לֹא שָׁכָחְתִּי</verse>
+<verse osisID="Ps.119.110"><milestone type="line" n="27"/>נָתְנוּ רְשָׁעִים פַּח <milestone type="line" n="28"/>לִי וּמִפִּקּוּדֶיךָ לֹא תָעִיתִי</verse>
+<verse osisID="Ps.119.111"><milestone type="line" n="29"/>נָחַלְתִּי עֵדְוֺתֶיךָ <milestone type="line" n="30"/>לְעוֹלָם כִּי שְׂשׂוֹן לִבִּי הֵמָּה</verse>
+<verse osisID="Ps.119.112"><milestone type="line" n="31"/>נָטִיתִי לִבִּי לַעֲשׂוֹת חֻקֶּיךָ <milestone type="line" n="32"/>לְעוֹלָם עֵקֶב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

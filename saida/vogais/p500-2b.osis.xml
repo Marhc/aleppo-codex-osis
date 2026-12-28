@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p500-2b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.54">
+<verse osisID="Ps.54.1"><milestone type="line" n="21"/>לַמְנַצֵּחַ <seg type="x-duvidosa">בִּנְגִי<milestone type="line" n="22"/>נִינֹת</seg> מַשְׂכִּיל לְדָוִד</verse>
+<verse osisID="Ps.54.2"><milestone type="line" n="23"/><seg type="x-duvidosa">בְּבֹוֹא</seg> הַזִּיפִים <milestone type="line" n="24"/>וַיֹּאמְרוּ לְשָׁאוּל הֲלֹא דָוִד <milestone type="line" n="25"/>מִסְתַּתֵּר עִמָּנוּ</verse>
+<verse osisID="Ps.54.3"><milestone type="line" n="26"/>אֱלֹהִים בְּשִׁמְךָ <seg type="x-duvidosa">הוֹשִׁיעֵנִי</seg> <milestone type="line" n="27"/>וּבִגְבוּרָתְךָ תְדִינֵנִי</verse>
+<verse osisID="Ps.54.4"><milestone type="line" n="28"/>אֱלֹהִים שְׁמַע תְּפִלָּתִי <milestone type="line" n="29"/>הַאֲזִינָה לְאִמְרֵי פִי</verse>
+<verse osisID="Ps.54.5"><milestone type="line" n="30"/>כִּי זָרִים קָמוּ עָלַי <milestone type="line" n="31"/>וְעָרִיצִים בִּקְשׁוּ נַפְשִׁי <milestone type="line" n="32"/>לֹא <seg type="x-duvidosa">שָׂמוּ</seg> אֱלֹהִים <seg type="x-duvidosa">לְנֶגְדָּם</seg> <milestone type="line" n="33"/>סֶלָה</verse>
+<verse osisID="Ps.54.6">הִנֵּה אֱלֹהִים עֹזֵר לִי <milestone type="line" n="34"/>אֲדֹנָי בְּסֹמְכֵי נַפְשִׁי</verse>
+<verse osisID="Ps.54.7"><milestone type="line" n="35"/><seg type="x-ketiv">יָשִׁוב</seg><note type="variant" subType="x-incerta"><catchWord>ישוב</catchWord><rdg type="x-qere-sem-nota"/></note> הָרַע לְשֹׁרְרָי <milestone type="line" n="36"/>בַּאֲמִתְּךָ הַצְמִיתֵם</verse>
+<verse osisID="Ps.54.8"><milestone type="line" n="37"/>בִּנְדָבָה אֶזְבְּחָה לָּךְ <milestone type="line" n="38"/>אוֹדֶה שִּׁמְךָ יְהוָה כִּי טוֹב</verse>
+<verse osisID="Ps.54.9"><milestone type="line" n="39"/>כִּי מִכָּל צָרָה הִצִּילָנִי <milestone type="line" n="40"/>וּבְאֹיְבַי רָאֲתָה עֵינִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

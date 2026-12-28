@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p535-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.134">
+<verse osisID="Ps.134.1"><milestone type="line" n="33"/>הנה <seg type="x-duvidosa">ברכו</seg> את יהוה <milestone type="line" n="34"/>כל עבדי יהוה <milestone type="line" n="35"/>העמדים בבית יהוה בלילות</verse>
+<verse osisID="Ps.134.2"><milestone type="line" n="36"/><seg type="x-duvidosa">שאו</seg> <seg type="x-duvidosa">ידכם</seg> קדש <seg type="x-duvidosa">וברכו</seg> <seg type="x-duvidosa">אתיהוה</seg></verse>
+<verse osisID="Ps.134.3"><milestone type="line" n="37"/><seg type="x-duvidosa">יברכך</seg> <seg type="x-duvidosa">יהוה</seg> מציון <milestone type="line" n="38"/>עשה שמים <seg type="x-duvidosa">וארץ</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

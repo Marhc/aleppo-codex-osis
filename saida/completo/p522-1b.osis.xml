@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p522-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.104">
+<verse osisID="Ps.104.1"><milestone type="line" n="33"/><seg type="x-duvidosa">בָּרֲַכִ֥י</seg> נַפְשִׁ֗י אֶת־יְהוָ֥ה <milestone type="line" n="34"/>יְהוָ֣ה אֱ֭לֹהַי גָּדַ֣לְתָּ <milestone type="line" n="35"/>מְּאֹ֑ד ה֭וֹד וְהָדָ֣ר לָבָֽשְׁתָּ</verse>
+<verse osisID="Ps.104.2">עֹֽטֶ<milestone type="line" n="36"/>ה־א֭־וֹר כַּשַּׂלְמָ֑ה <milestone type="line" n="37"/>נוֹטֶ֥ה שָׁ֝מַ֗יִם כַּיְרִיעָֽה</verse>
+<verse osisID="Ps.104.3"><milestone type="line" n="38"/><seg type="x-duvidosa">הַ֥מֲקָרֶֽה</seg> בַמַּ֗יִם <milestone type="line" n="39"/><seg type="x-duvidosa">עֲֽלִיּ֫וֹתָ֥יו</seg> הַשָּׂם־עָבִ֥ים <milestone type="line" n="40"/>רְכוּב֑וֹ <seg type="x-duvidosa">הַֽ֝מֲהַלֵּ֗ךְ</seg> עַל־<milestone type="line" n="41"/>כַּנְפֵי־רֽוּחַ</verse>
+<verse osisID="Ps.104.4"><milestone type="line" n="42"/>עֹשֶׂ֣ה מַלְאָכָ֣יו רוּח֑וֹת <milestone type="line" n="43"/>מְ֝שָׁרְתָ֗יו אֵ֣שׁ לֹהֵֽט</verse>
+<verse osisID="Ps.104.5"><milestone type="line" n="44"/>יָֽסַד־אֶ֭רֶץ עַל־<milestone type="line" n="45"/>מְכוֹנֶ֑יהָ בַּל־תִּ֝מּ֗וֹט <milestone type="line" n="46"/>עוֹלָ֥ם וָעֶֽד</verse>
+<verse osisID="Ps.104.6"><milestone type="line" n="47"/>תְּ֭הוֹם כַּלְּב֣וּשׁ כִּסִּית֑וֹ <milestone type="line" n="48"/>עַל־הָ֝רִ֗ים <seg type="x-duvidosa">יַֽעַמְדוּ־</seg><milestone type="line" n="49"/>מָֽיִם</verse>
+<verse osisID="Ps.104.7"><seg type="x-duvidosa">מִן־</seg>גַּעֲרָ֣תְךָ֣ יְנוּס֑וּן <milestone type="line" n="50"/>מִן־ק֥וֹל רַ֝עַמְךָ֗ <milestone type="line" n="51"/>יֵחָפֵזֽוּן</verse>
+<verse osisID="Ps.104.8"><milestone type="line" n="52"/>יַעֲל֣וּ הָ֭רִים יֵרְד֣וּ בְקָע֑וֹת <milestone type="line" n="53"/>אֶל־מְ֝ק֗וֹם זֶ֤ה׀ <seg type="x-duvidosa">יָסַ֬דְתָּ</seg> לָהֶֽם</verse>
+<verse osisID="Ps.104.9"><milestone type="line" n="54"/>גְּֽבוּל־שַׂ֭מְתָּ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

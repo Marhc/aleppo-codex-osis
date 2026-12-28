@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p530-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.33"><milestone type="line" n="19"/>הוֹרֵנִי <seg type="x-duvidosa">יְהוָה</seg> דֶּרֶךְ חֻקֶּיךָ <milestone type="line" n="20"/>וְאֶצְּרֶנָּה עֵקֶב</verse>
+<verse osisID="Ps.119.34"><milestone type="line" n="21"/>הֲבִינֵנִי וְאֶצְּרָה תוֹרָתֶךָ <milestone type="line" n="22"/><seg type="x-duvidosa">וְאֶשְׁמְרֶנָּה</seg> בְכָל לֵב</verse>
+<verse osisID="Ps.119.35"><milestone type="line" n="23"/>הַדְרִיכֵנִי בִּנְתִיב מִצְוֺתֶיךָ <milestone type="line" n="24"/>כִּי בוֹ חָפָצְתִּי</verse>
+<verse osisID="Ps.119.36"><milestone type="line" n="25"/>הַט לִבִּי אֶל עֵדְוֺתֶיךָ <milestone type="line" n="26"/>וְאַל אֶל בָּצַע</verse>
+<verse osisID="Ps.119.37"><milestone type="line" n="27"/>הַעֲבֵר עֵינַי מֵרְאוֹת שָׁוְא <milestone type="line" n="28"/>בִּדְרָכֶךָ חַיֵּנִי</verse>
+<verse osisID="Ps.119.38"><milestone type="line" n="29"/>הָקֵם לְעַבְדְּךָ אִמְרָתֶךָ <milestone type="line" n="30"/>אֲשֶׁר לְיִרְאָתֶךָ</verse>
+<verse osisID="Ps.119.39"><milestone type="line" n="31"/>הַעֲבֵר חֶרְפָּתִי אֲשֶׁר יָגֹרְתִּי כִּי <milestone type="line" n="32"/>מִשְׁפָּטֶיךָ טוֹבִים</verse>
+<verse osisID="Ps.119.40"><milestone type="line" n="33"/>הִנֵּה תָּאַבְתִּי לְפִקֻּדֶיךָ <milestone type="line" n="34"/>בְּצִדְקָתְךָ <seg type="x-duvidosa">חַינִי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p532-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.137"><milestone type="line" n="31"/>צַדִּיק אַתָּה יְהוָה <milestone type="line" n="32"/>וְיָשָׁר מִשְׁפָּטֶיךָ</verse>
+<verse osisID="Ps.119.138"><milestone type="line" n="33"/>צִוִּיתָ צֶדֶק עֵדֹתֶיךָ <milestone type="line" n="34"/>וֶאֱמוּנָה מְאֹד</verse>
+<verse osisID="Ps.119.139"><milestone type="line" n="35"/>צִמְּתַתְנִי קִנְאָתִי <milestone type="line" n="36"/>כִּי שָׁכְחוּ דְבָרֶיךָ צָרָי</verse>
+<verse osisID="Ps.119.140"><milestone type="line" n="37"/>צְרוּפָה אִמְרָתְךָ מְאֹד <milestone type="line" n="38"/>וְעַבְדְּךָ אֲהֵבָהּ</verse>
+<verse osisID="Ps.119.141"><milestone type="line" n="39"/>צָעִיר אָנֹכִי וְנִבְזֶה <milestone type="line" n="40"/>פִּקֻּדֶיךָ לֹא שָׁכָחְתִּי</verse>
+<verse osisID="Ps.119.142"><milestone type="line" n="41"/>צִדְקָתְךָ צֶדֶק לְעוֹלָם <milestone type="line" n="42"/>וְתוֹרָתְךָ אֱמֶת</verse>
+<verse osisID="Ps.119.143"><milestone type="line" n="43"/>צַר וּמָצוֹק מְצָאוּנִי <milestone type="line" n="44"/>מִצְוֺתֶיךָ שַׁעֲשֻׁעָי</verse>
+<verse osisID="Ps.119.144"><milestone type="line" n="45"/>צֶדֶק עֵדְוֺתֶיךָ לְעוֹלָם <milestone type="line" n="46"/>הֲבִינֵנִי וְאֶחְיֶה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

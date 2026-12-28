@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p533-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.123">
+<verse osisID="Ps.123.1"><milestone type="line" n="24"/>שיר המעלות <milestone type="line" n="25"/>אליך נשאתי את עיני <milestone type="line" n="26"/>הישבי בשמים</verse>
+<verse osisID="Ps.123.2"><milestone type="line" n="27"/>הנה <seg type="x-duvidosa">כעיני</seg> עבדים <milestone type="line" n="28"/>אל יד אדוניהם <milestone type="line" n="29"/>כעיני שפחה אל יד גברתה <milestone type="line" n="30"/>כן עינינו <milestone type="line" n="31"/>אל יהוה אלהינו <milestone type="line" n="32"/>עד שיחננו</verse>
+<verse osisID="Ps.123.3"><milestone type="line" n="33"/>חננו יהוה חננו <milestone type="line" n="34"/>כי רב שבענו בוז</verse>
+<verse osisID="Ps.123.4"><milestone type="line" n="35"/>רבת שבעה לה נפשנו <milestone type="line" n="36"/>הלעג <milestone type="line" n="37"/>השאננים <milestone type="line" n="38"/>הבוז לגאיונים</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

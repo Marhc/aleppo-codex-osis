@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p535-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.132">
+<verse osisID="Ps.132.10"><milestone type="line" n="1"/>אל תשב פני משיחך</verse>
+<verse osisID="Ps.132.11"><milestone type="line" n="2"/>נשבע יהוה <milestone type="line" n="3"/>לדוד <seg type="x-duvidosa">אמת</seg> לא ישוב <milestone type="line" n="4"/>ממנה מפרי בטנך <milestone type="line" n="5"/>אשית לכסא לך</verse>
+<verse osisID="Ps.132.12"><milestone type="line" n="6"/>אם ישמרו בניך בריתי <milestone type="line" n="7"/>ועדתי זו אלמדם <milestone type="line" n="8"/>גם בניהם עדי עד <milestone type="line" n="9"/>ישבו לכסא לך</verse>
+<verse osisID="Ps.132.13"><milestone type="line" n="10"/>כי בחר יהוה <seg type="x-duvidosa">בציוו<milestone type="line" n="11"/>אניו</seg> <seg type="x-duvidosa">למושב</seg> <seg type="x-duvidosa">לו</seg></verse>
+<verse osisID="Ps.132.14"><milestone type="line" n="12"/>זאת מנוחתי עדי עד <milestone type="line" n="13"/><seg type="x-duvidosa">פה</seg> אשב כי אותיה</verse>
+<verse osisID="Ps.132.15"><milestone type="line" n="14"/>צידה ברך אברך <milestone type="line" n="15"/>אביוניה אשביע לחם</verse>
+<verse osisID="Ps.132.16"><milestone type="line" n="16"/>וכהניה <milestone type="line" n="17"/>אלביש ישע <milestone type="line" n="18"/>וחסידיה רנן ירננו</verse>
+<verse osisID="Ps.132.17"><milestone type="line" n="19"/>שם אצמיח קרן לדוד <milestone type="line" n="20"/>ערכתי נר למשיחי</verse>
+<verse osisID="Ps.132.18"><milestone type="line" n="21"/>אויביו אלביש בשת <milestone type="line" n="22"/>ועליו יציץ נזרו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

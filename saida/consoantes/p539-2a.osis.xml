@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p539-2a (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.144">
+<verse osisID="Ps.144.12"><milestone type="line" n="1"/>מחטבות תבנית היכל</verse>
+<verse osisID="Ps.144.13"><milestone type="line" n="2"/>מזוינו מלאים <milestone type="line" n="3"/>מפיקים מזן אל זן <milestone type="line" n="4"/>צאוננו מאליפות <milestone type="line" n="5"/>מרבבות בחוצותינו</verse>
+<verse osisID="Ps.144.14"><milestone type="line" n="6"/>אלופינו מסבלים <milestone type="line" n="7"/>אין פרץ ואין <milestone type="line" n="8"/>יוצאת ואין צוחה ברחבתינו</verse>
+<verse osisID="Ps.144.15"><milestone type="line" n="9"/>אשרי העם שככה לו <milestone type="line" n="10"/>אשרי העם <seg type="x-duvidosa">שיהוה</seg> אלהיו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

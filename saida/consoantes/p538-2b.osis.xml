@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p538-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.143">
+<verse osisID="Ps.143.1"><milestone type="line" n="36"/>מזמור לדוד <milestone type="line" n="37"/>יהוה שמע תפלתי <milestone type="line" n="38"/>האזינה אל תחנוני <milestone type="line" n="39"/>באמנתך <seg type="x-duvidosa">עני<milestone type="line" n="40"/>ני</seg> בצדקתך</verse>
+<verse osisID="Ps.143.2">ואל תבוא <milestone type="line" n="41"/>במשפט את עבדך <milestone type="line" n="42"/>כי <seg type="x-duvidosa">לא</seg> יצדק <milestone type="line" n="43"/><seg type="x-duvidosa">לפניך</seg> כל חי</verse>
+<verse osisID="Ps.143.3"><milestone type="line" n="44"/>כי רדף אויב נפשי <milestone type="line" n="45"/>דכא <milestone type="line" n="46"/>לארץ חיתי <milestone type="line" n="47"/><seg type="x-duvidosa">הושיבני</seg> במחשכים כמתי <milestone type="line" n="48"/>עולם</verse>
+<verse osisID="Ps.143.4">ותתעטף ע<milestone type="line" n="49"/>לי רוחי בתוכי <seg type="x-duvidosa">ישתומם</seg> לבי</verse>
+<verse osisID="Ps.143.5"><milestone type="line" n="50"/>זכרתי ימים מקדם <milestone type="line" n="51"/>הגיתי בכל פעלך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

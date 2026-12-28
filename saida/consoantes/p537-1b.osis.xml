@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p537-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.138">
+<verse osisID="Ps.138.1"><milestone type="line" n="17"/>לדוד אודך בכל לבי <milestone type="line" n="18"/>נגד אלהים אזמרך</verse>
+<verse osisID="Ps.138.2"><milestone type="line" n="19"/>אשתחוה אל <seg type="x-duvidosa">היכל</seg> <milestone type="line" n="20"/>קדשך ואודה את שמך <milestone type="line" n="21"/>על חסדך ועל אמתך <milestone type="line" n="22"/>כי הגדלת על כל <milestone type="line" n="23"/>שמך אמרתך</verse>
+<verse osisID="Ps.138.3"><milestone type="line" n="24"/>ביום קראתי ותענני <milestone type="line" n="25"/>תרהבני בנפשי עז</verse>
+<verse osisID="Ps.138.4"><milestone type="line" n="26"/>יודוך יהוה <milestone type="line" n="27"/>כל מלכי ארץ <milestone type="line" n="28"/>כי שמעו אמרי פיך</verse>
+<verse osisID="Ps.138.5"><milestone type="line" n="29"/>וישירו בדרכי יהוה <milestone type="line" n="30"/>כי גדול כבוד יהוה</verse>
+<verse osisID="Ps.138.6"><milestone type="line" n="31"/>כי רם <milestone type="line" n="32"/>יהוה ושפל יראה <milestone type="line" n="33"/>וגבה <milestone type="line" n="34"/>ממרחק יידע</verse>
+<verse osisID="Ps.138.7"><milestone type="line" n="35"/>אם אלך בקרב צרה <milestone type="line" n="36"/>תחיני על אף איבי <milestone type="line" n="37"/>תשלח ידך <milestone type="line" n="38"/>ותושיעני ימינך</verse>
+<verse osisID="Ps.138.8"><milestone type="line" n="39"/>יהוה יגמר בעדי <milestone type="line" n="40"/>יהוה חסדך <milestone type="line" n="41"/>לעולם מעשי ידיך אל תרף</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

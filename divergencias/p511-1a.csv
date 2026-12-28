@@ -1,0 +1,13 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+49e215bbd5,leitura,acentos,1,[אֱ֥]לֹהִ֗ים,אֱ֥,אֱ,אֱֽ,,certeza
+1db56cf3e3,leitura,consoantes,3,יִרְגְּ[ז֥]וּ,ז֥,י֥,ז֥,,certeza
+cc6b1283f7,leitura,consoantes,5,נָתְנ֣[וּ],וּ,י,וּ,,certeza
+042f5dc3d2,conferir,,6,[חֲ֜]צָצֶ֗יךָ,חֲ֜,חֲ֜,חֲ֝,,certeza
+9fe1c4bdca,leitura,acentos,7,[רַ]עַמְךָ֨׀,רַ,רַ֥,רַ,,certeza
+10a5fe4e2a,variante?,acentos,10,[וּ֥]שְׁבִילְיךָ,וּ֥,וּ֥,וּֽ֭,,certeza
+ac1bddb7aa,variante?,acentos,10,וּ֥שְׁ[בִ]ילְיךָ,בִ,בִ,בִֽ,,certeza
+f72783fe22,leitura,vogais,10,וּ֥שְׁבִי[לְ]יךָ,לְ,לִ,לְ,,certeza
+2a7157fb9d,conferir,,14,וְאַ[הֲ]ר֥ןֹ,הֲ,הֲ,הֲ,,certeza
+bfaf2a42d7,leitura,vogais,14,וְאַהֲ[ר֥]ןֹ,ר֥,רֹ֥,רֹֽ,,certeza
+593d719cb1,leitura,vogais,14,וְאַהֲר֥[ןֹ],ןֹ,ן,ן,,certeza
+22d14a7d05,qere esperado,qere,10,וּ֥שְׁבִילְיךָ,sem nota,sem nota,ושבילך,,revisar

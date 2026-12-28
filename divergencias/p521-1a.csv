@@ -1,0 +1,16 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+0eb64e085a,leitura,acentos,1,[לֹ֥]א־,לֹ֥,לֹ,לֹֽ,,certeza
+805bd62409,leitura,acentos,1,עֵי[נַ֗]י,נַ֗,נַ,נַ֗,,certeza
+ba53a270f7,conferir,,2,[עֲ]שֹׂ֥ה־,עֲ,עֲ,עֲ,,certeza
+a0fb142695,leitura,vogais,4,[עִ֖]קֵּשׁ,עִ֖,עֵ֖,עִ֭,,certeza
+7dea745da5,leitura,acentos,5,[רָ֗]ע,רָ֗,רָ֗֜,רָ֗֝,,certeza
+e7a37e28e4,leitura,acentos,6,מְלָושְׁ[נִ]י,נִ,נִ֥,נִ֬,,certeza
+2b1255342e,leitura,acentos,7,אוֹ[ת֑]וֹ,ת֑,ת֪,ת֪,,certeza
+e184e48a65,leitura,acentos,11,לָ[שֶׁ֣]בֶת,שֶׁ֣,שֶׁ֪,שֶׁ֪,,certeza
+b7c0a3a195,leitura,acentos,14,[לֹ֥]א־,לֹ֥,לֹ,לֹֽ,,certeza
+967b80a072,leitura,acentos,16,[לֹ]א־,לֹ,לֹ֥,לֹֽ,,certeza
+8e0909b5ed,variante?,consoantes,16,עֵינָ֥[ה],ה,ה,י,,certeza
+fd2bf13d4b,leitura,acentos,19,[מֵ]עִיר־,מֵ,מֵ֥,מֵֽ,,certeza
+efd5f73048,leitura,vogais,19,יְ֜[הֹ]וָ֗ה,הֹ,ה,ה,,certeza
+6ff5161804,conferir,,20,פֹּ֥[עֲ]לֵי,עֲ,עֲ,עֲ,,certeza
+09a7eca072,qere esperado,qere,6,מְלָושְׁנִי,sem nota,sem nota,מלשני,,revisar

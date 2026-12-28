@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p512-2a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.78">
+<verse osisID="Ps.78.60"><milestone type="line" n="1"/>אֹהֶל שִׁכֵּן בָּאָדָם</verse>
+<verse osisID="Ps.78.61"><milestone type="line" n="2"/>וַיִּתֵּן לַשְּׁבִי עֻזּוֹ <milestone type="line" n="3"/>וְתִפְאַרְתּוֹ בְיַד צָר</verse>
+<verse osisID="Ps.78.62"><milestone type="line" n="4"/>וַיַּסְגֵּר לַחֶרֶב עַמּוֹ <milestone type="line" n="5"/>וּבְנַחֲלָתוֹ הִתְעַבָּר</verse>
+<verse osisID="Ps.78.63"><milestone type="line" n="6"/>בַּחוּרָיו אָכְלָה אֵשׁ <milestone type="line" n="7"/>וּבְתוּלֹתָיו לֹא הוּלָּלוּ</verse>
+<verse osisID="Ps.78.64"><milestone type="line" n="8"/>כֹּהֲנָיו בַּחֶרֶב נָפָלוּ <milestone type="line" n="9"/>וְאַלְמְנֹתָיו לֹא תִבְכֶּינָה</verse>
+<verse osisID="Ps.78.65"><milestone type="line" n="10"/>וַיִּקַץ כְּיָשֵׁן אֲדֹנָי <milestone type="line" n="11"/>כְּגִבּוֹר מִתְרוֹנֵן מִיָּיִן</verse>
+<verse osisID="Ps.78.66"><milestone type="line" n="12"/>וַיַּךְ צָרָיו אָחוֹר <milestone type="line" n="13"/>חֶרְפַּת עוֹלָם נָתַן לָמוֹ</verse>
+<verse osisID="Ps.78.67"><milestone type="line" n="14"/>וַיִּמְאַס בְּאֹהֶל <milestone type="line" n="15"/>יוֹסֵף וּבְשֵׁבֶט אֶפְרַיִם <milestone type="line" n="16"/>לֹא בָחָר</verse>
+<verse osisID="Ps.78.68"><milestone type="line" n="17"/>וַיִּבְחַר אֶת שֵׁבֶט יְהוּדָה <milestone type="line" n="18"/>אֶת הַר צִיּוֹן <milestone type="line" n="19"/>אֲשֶׁר אָהֵב</verse>
+<verse osisID="Ps.78.69"><milestone type="line" n="20"/>וַיִּבֶן <seg type="x-duvidosa">כְּמוֹ</seg> רָמִים מִקְדָּשׁוֹ <milestone type="line" n="21"/>כְּאֶרֶץ יְסָדָהּ לְעוֹלָם</verse>
+<verse osisID="Ps.78.70"><milestone type="line" n="22"/>וַיִּבְחַר בְּדָוִד עַבְדּוֹ <milestone type="line" n="23"/>וַיִּקָּחֵהוּ מִמִּכְלְאֹת צֹאן</verse>
+<verse osisID="Ps.78.71"><milestone type="line" n="24"/>מֵאַחַר <milestone type="line" n="25"/>עָלוֹת הֱבִיאוֹ <milestone type="line" n="26"/>לִרְעוֹת בְּיַעֲקֹב עַמּוֹ <milestone type="line" n="27"/>וּבְיִשְׂרָאֵל נַחֲלָתוֹ</verse>
+<verse osisID="Ps.78.72"><milestone type="line" n="28"/>וַיִּרְעֵם <milestone type="line" n="29"/>כְּתֹם לְבָבוֹ <milestone type="line" n="30"/>וּבִתְבוּנוֹת כַּפָּיו יַנְחֵם</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

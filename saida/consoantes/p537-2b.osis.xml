@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p537-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.140">
+<verse osisID="Ps.140.1"><milestone type="line" n="49"/>למנצח מזמור לדוד</verse>
+<verse osisID="Ps.140.2"><milestone type="line" n="50"/>חלצני יהוה מאדם רע <milestone type="line" n="51"/>מאיש <milestone type="line" n="52"/>חמסים תנצרני</verse>
+<verse osisID="Ps.140.3"><milestone type="line" n="53"/>אשר חשבו רעות בלב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

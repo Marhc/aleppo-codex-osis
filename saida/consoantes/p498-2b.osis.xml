@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p498-2b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.49">
+<verse osisID="Ps.49.1"><milestone type="line" n="20"/>למנצח לבני <seg type="x-duvidosa">קרח</seg> מזמור</verse>
+<verse osisID="Ps.49.2"><milestone type="line" n="21"/>שמעו זאת כל העמים <milestone type="line" n="22"/>האזינו כל ישבי <milestone type="line" n="23"/>חלד</verse>
+<verse osisID="Ps.49.3">גם בני אדם <milestone type="line" n="24"/>גם בני איש יחד <milestone type="line" n="25"/>עשיר ואביון</verse>
+<verse osisID="Ps.49.4"><milestone type="line" n="26"/>פי ידבר חכמות <milestone type="line" n="27"/>והגות לבי תבונות</verse>
+<verse osisID="Ps.49.5"><milestone type="line" n="28"/>אטה למשל אזני <milestone type="line" n="29"/>אפתח בכנור חידתי</verse>
+<verse osisID="Ps.49.6"><milestone type="line" n="30"/>למה אירא בימי רע <milestone type="line" n="31"/>עון עקבי יסובני</verse>
+<verse osisID="Ps.49.7"><milestone type="line" n="32"/>הבטחים על חילם <milestone type="line" n="33"/>וברב עשרם יתהללו</verse>
+<verse osisID="Ps.49.8"><milestone type="line" n="34"/>אח לא פדה יפדה <milestone type="line" n="35"/>איש לא יתן לאלהים <milestone type="line" n="36"/>כפרו</verse>
+<verse osisID="Ps.49.9">ויקר פדיון נפשם <milestone type="line" n="37"/>וחדל לעולם</verse>
+<verse osisID="Ps.49.10"><milestone type="line" n="38"/>ויחי עוד לנצח <milestone type="line" n="39"/>לא יראה השחת</verse>
+<verse osisID="Ps.49.11"><milestone type="line" n="40"/>כי יראה חכמים <milestone type="line" n="41"/>ימותו יחד <milestone type="line" n="42"/>כסיל ובער יאבדו <milestone type="line" n="43"/>ועזבו <milestone type="line" n="44"/>לאחרים חילם</verse>
+<verse osisID="Ps.49.12"><milestone type="line" n="45"/>קרבם בתימו לעולם <milestone type="line" n="46"/>משכנתם <seg type="x-duvidosa">לדר</seg> ודר <milestone type="line" n="47"/>קראו בשמותם <milestone type="line" n="48"/>עלי אדמות</verse>
+<verse osisID="Ps.49.13"><milestone type="line" n="49"/>ואדם ביקר בל ילין <milestone type="line" n="50"/>נמשל <seg type="x-duvidosa">כבהמות</seg> נדמו</verse>
+<verse osisID="Ps.49.14"><milestone type="line" n="51"/>זה דרכם כסל למו <milestone type="line" n="52"/><seg type="x-duvidosa">ואחריהם</seg> בפיהם ירצו סלה</verse>
+<verse osisID="Ps.49.15"><milestone type="line" n="53"/>כצאן לשאו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

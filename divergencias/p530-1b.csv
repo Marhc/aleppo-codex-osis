@@ -1,0 +1,14 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+940ef980f6,variante?,acentos,3,[דָּ]בְקָ֣ה,דָּ,דָּ,דָּֽ,,certeza
+b3966a72f4,conferir,,5,וַ֥תַּ[עֲ]נֵ֗נִי,עֲ,עֲ,עֲ,,certeza
+8f373543a2,leitura,acentos,7,[דֶּ]רֶךְ־,דֶּ,דֶּ֣,דֶּֽ,,certeza
+8b94945e2c,conferir,,7,[הֲ]בִינֵ֑נִי,הֲ,הֲ,הֲ,,certeza
+80e1f8950a,leitura,consoantes,10,קַ֜[יְ]מֵ֗נִי,יְ,זְ,יְּ,,certeza
+035aadf281,leitura,acentos,12,וְ֥תוֹרָתְ[ךָ֥],ךָ֥,ךָ,ךָ֥,,certeza
+c937b2a742,leitura,consoantes,12,[סַ֫]נֵּ֥נִי,סַ֫,סַ,חָ,,certeza
+9b09aab660,conferir,,13,[אֱ]מוּנָ֥ה,אֱ,אֱ,אֱ,,certeza
+221f6b28e9,variante?,acentos,15,בְ[עֵ]דְוֹתֶ֑יךָ,עֵ,עֵ,עֵֽ,,certeza
+6f66a92c0f,leitura,vogais,15,יְ֜[הֹ]וָ֔ה,הֹ,ה,ה,,certeza
+500d13005f,leitura,acentos,15,יְ֜הֹ[וָ֔]ה,וָ֔,וָ֗,וָ֗,,certeza
+cce801ef7c,variante?,consoantes,17,דֶּ֥[דֶ]ךְ־,דֶ,דֶ,רֶ,,certeza
+da0eed2c80,variante?,consoantes,17,מִצְ[יֹ]תֶ֥יךָ,יֹ,יֹ,וֺ,,certeza

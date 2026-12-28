@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p533-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.120">
+<verse osisID="Ps.120.1"><milestone type="line" n="15"/>שִׁ֗יר הַֽמַּ֫עֲל֥וֹת <milestone type="line" n="16"/>אֶל־יְ֭הוָה בַּצָּרָ֣תָה לִּ֑י <milestone type="line" n="17"/>קָ֝רָ֗אתִי וַֽיַּעֲנֵֽנִי</verse>
+<verse osisID="Ps.120.2"><milestone type="line" n="18"/>יְֽהוָ֗ה הַצִּ֣ילָה נַ֭פְשִׁי מִשְּׂפַת־<milestone type="line" n="19"/>שֶׁ֑קֶר מִלָּשׁ֥וֹן רְמִיָּֽה</verse>
+<verse osisID="Ps.120.3"><milestone type="line" n="20"/>מַה־יִּתֵּ֣ן לְ֭ךָ וּמַה־יֹּסִ֥יף לָ֗ךְ <milestone type="line" n="21"/>לָשׁ֥וֹן רְמִיָּֽה</verse>
+<verse osisID="Ps.120.4"><milestone type="line" n="22"/>חִצֵּ֣י גִבּ֣וֹר שְׁנוּנִ֑ים <milestone type="line" n="23"/>עִ֗֝ם גַּחֲלֵ֥י רְתָמִֽים</verse>
+<verse osisID="Ps.120.5"><milestone type="line" n="24"/>אֽוֹיָה־לִ֭י כִּי־גַ֣רְתִּי מֶ֑שֶׁךְ <milestone type="line" n="25"/>שָׁ֝כַ֗נְתִּי עִֽם־<milestone type="line" n="26"/>אָהֳלֵ֥י קֵדָֽר</verse>
+<verse osisID="Ps.120.6"><milestone type="line" n="27"/>רַ֭בַּת שָֽׁכְנָה־לָּ֣הּ נַפְשִׁ֑י <milestone type="line" n="28"/>עִ֗֝ם שׂוֹנֵ֥א שָׁלֽוֹם</verse>
+<verse osisID="Ps.120.7"><milestone type="line" n="29"/>אֲֽנִי־שָׁ֭לוֹם <milestone type="line" n="30"/>וְכִ֣י אֲדַבֵּ֑ר <milestone type="line" n="31"/>הֵ֗֝מָּה לַמִּלְחָמָֽה</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

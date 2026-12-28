@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p515-1c (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.86">
+<verse osisID="Ps.86.1"><milestone type="line" n="40"/>הַטֵּה יְהוָה אָזְנְךָ עֲנֵנִי <milestone type="line" n="41"/>כִּי עָנִי וְאֶבְיוֹן אָנִי</verse>
+<verse osisID="Ps.86.2"><milestone type="line" n="42"/>שָׁמְרָה נַפְשִׁי כִּי חָסִיד אָנִי <milestone type="line" n="43"/>הוֹשַׁע עַבְדְּךָ <milestone type="line" n="44"/>אַתָּה אֱלֹהַי הַבּוֹטֵחַ אֵלֶיךָ</verse>
+<verse osisID="Ps.86.3"><milestone type="line" n="45"/>חָנֵּנִי אֲדֹנָי <milestone type="line" n="46"/>כִּי אֵלֶיךָ אֶקְרָא כָּל הַיּוֹם</verse>
+<verse osisID="Ps.86.4"><milestone type="line" n="47"/>שַׂמֵּחַ נֶפֶשׁ עַבְדֶּךָ <milestone type="line" n="48"/>כִּי <seg type="x-duvidosa">אֵלֶיךָ</seg> אֲדֹנָי נַפְשִׁי אֶשָּׂא</verse>
+<verse osisID="Ps.86.5"><milestone type="line" n="49"/>כִּי אַתָּה אֲדֹנָי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

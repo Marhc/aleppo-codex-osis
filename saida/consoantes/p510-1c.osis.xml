@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p510-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.76">
+<verse osisID="Ps.76.1"><milestone type="line" n="33"/>למנצח בנ<milestone type="line" n="34"/>גינת מזמור לאסף שיר</verse>
+<verse osisID="Ps.76.2"><milestone type="line" n="35"/>נודע ביהודה אלהים <milestone type="line" n="36"/><seg type="x-duvidosa">בישראל</seg> <milestone type="line" n="37"/>גדול שמו</verse>
+<verse osisID="Ps.76.3"><milestone type="line" n="38"/>ויהי בשלם <seg type="x-duvidosa">סכו</seg> <milestone type="line" n="39"/>ומעונתו בציון</verse>
+<verse osisID="Ps.76.4"><milestone type="line" n="40"/>שמה שבר רשפי <milestone type="line" n="41"/>קשת מגן וחרב <milestone type="line" n="42"/><seg type="x-duvidosa">ומלחמה</seg> סלה</verse>
+<verse osisID="Ps.76.5">נאור <milestone type="line" n="43"/>אתה אדיר מהררי טרף</verse>
+<verse osisID="Ps.76.6"><milestone type="line" n="44"/><seg type="x-duvidosa">אשתוללו</seg> <milestone type="line" n="45"/>אבירי לב נמו שנתם <milestone type="line" n="46"/><seg type="x-duvidosa">ולא</seg> <seg type="x-duvidosa">מצאו</seg> כל <milestone type="line" n="47"/>אנשי חיל ידיהם</verse>
+<verse osisID="Ps.76.7"><milestone type="line" n="48"/>מגערתך <milestone type="line" n="49"/>אלהי יעקב <milestone type="line" n="50"/>נרדם <seg type="x-duvidosa">ורכ</seg> <seg type="x-duvidosa">בוסוס</seg></verse>
+<verse osisID="Ps.76.8"><milestone type="line" n="51"/>אתה נורא אתה <milestone type="line" n="52"/>ומי יעמד לפניך מאז</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

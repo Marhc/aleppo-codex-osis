@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p507-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.70">
+<verse osisID="Ps.70.1"><milestone type="line" n="45"/>למנצח לדוד להזכיר</verse>
+<verse osisID="Ps.70.2"><milestone type="line" n="46"/>אלהים להצילני <milestone type="line" n="47"/>יהוה לעזרתי חושה</verse>
+<verse osisID="Ps.70.3"><milestone type="line" n="48"/>יבשו ויחפרו <milestone type="line" n="49"/>מבקשי נפשי <milestone type="line" n="50"/>יסגו אחור ויכלמו <milestone type="line" n="51"/>חפצי רעתי</verse>
+<verse osisID="Ps.70.4"><milestone type="line" n="52"/>ישובו על עקב בשתם <milestone type="line" n="53"/>האמרים האח האח</verse>
+<verse osisID="Ps.70.5"><milestone type="line" n="54"/>ישישו וישמחו</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

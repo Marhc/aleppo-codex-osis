@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p530-1d (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.119">
+<verse osisID="Ps.119.41"><milestone type="line" n="35"/><seg type="x-duvidosa">ויבאני</seg> חסדך יהוה <milestone type="line" n="36"/>תשועתך כאמרתך</verse>
+<verse osisID="Ps.119.42"><milestone type="line" n="37"/><seg type="x-duvidosa">ואענה</seg> <seg type="x-duvidosa">חרפי</seg> דבר <milestone type="line" n="38"/>כי <seg type="x-duvidosa">בטחתי</seg> בדברך</verse>
+<verse osisID="Ps.119.43"><milestone type="line" n="39"/>ואל <seg type="x-duvidosa">תצל</seg> מפי דבר אמת <milestone type="line" n="40"/>עד מאד <seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">למשפטך</seg> יחלתי</verse>
+<verse osisID="Ps.119.44"><milestone type="line" n="41"/>ואשמרה תורתך תמיד <milestone type="line" n="42"/>לעולם <seg type="x-duvidosa">ועד</seg></verse>
+<verse osisID="Ps.119.45"><milestone type="line" n="43"/>ואתהלכה ברחבה <milestone type="line" n="44"/>כי פקדיך דרשתי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

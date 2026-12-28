@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p514-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.83">
+<verse osisID="Ps.83.1"><milestone type="line" n="30"/>שיר מזמור לאסף</verse>
+<verse osisID="Ps.83.2"><milestone type="line" n="31"/>אלהים אל <seg type="x-duvidosa">דמי</seg> לך <milestone type="line" n="32"/>אל תחרש ואל <milestone type="line" n="33"/>תשקט אל</verse>
+<verse osisID="Ps.83.3"><milestone type="line" n="34"/>כי הנה אויביך יהמיון <milestone type="line" n="35"/>ומשנאיך נשאו ראש</verse>
+<verse osisID="Ps.83.4"><milestone type="line" n="36"/>על עמך <milestone type="line" n="37"/>יערימו סוד <milestone type="line" n="38"/>ויתיעצו על צפוניך</verse>
+<verse osisID="Ps.83.5"><milestone type="line" n="39"/><seg type="x-duvidosa">אמרו</seg> לכו ונכחידם מגוי <milestone type="line" n="40"/>ולא יזכר <milestone type="line" n="41"/>שם ישראל עוד</verse>
+<verse osisID="Ps.83.6"><milestone type="line" n="42"/>כי <seg type="x-duvidosa">נועצו</seg> לב יחדו <milestone type="line" n="43"/>עליך ברית יכרתו</verse>
+<verse osisID="Ps.83.7"><milestone type="line" n="44"/>אהלי אדום <milestone type="line" n="45"/>וישמעאלים <milestone type="line" n="46"/>מואב והגרים</verse>
+<verse osisID="Ps.83.8"><milestone type="line" n="47"/>גבל ועמון ועמלק <milestone type="line" n="48"/>פלשת עם ישבי צור</verse>
+<verse osisID="Ps.83.9"><milestone type="line" n="49"/>גם אשור נלוה עמם <milestone type="line" n="50"/><seg type="x-duvidosa">היו</seg> זרוע</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

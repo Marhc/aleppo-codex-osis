@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p538-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.141">
+<verse osisID="Ps.141.1"><milestone type="line" n="33"/>מזמור לדוד <milestone type="line" n="34"/>יהוה קראתיך חושה לי <milestone type="line" n="35"/>האזינה קולי <milestone type="line" n="36"/>בקראי לך</verse>
+<verse osisID="Ps.141.2"><milestone type="line" n="37"/>תכון תפלתי קטרת לפניך <milestone type="line" n="38"/>משאת כפי <milestone type="line" n="39"/>מנחת ערב</verse>
+<verse osisID="Ps.141.3">שיתה יהוה שמרה <milestone type="line" n="40"/>לפי נצרה על דל שפתי</verse>
+<verse osisID="Ps.141.4"><milestone type="line" n="41"/>אל תט לבי <milestone type="line" n="42"/><seg type="x-duvidosa">לדבר</seg> רע להתעולל <milestone type="line" n="43"/>עללות ברשע את <milestone type="line" n="44"/>אישים <seg type="x-duvidosa">פעלי</seg> און <milestone type="line" n="45"/>ובל אלחם במנעמיהם</verse>
+<verse osisID="Ps.141.5"><milestone type="line" n="46"/>יהלמני צדיק חסד ויו<milestone type="line" n="47"/>כיחני שמן ראש <milestone type="line" n="48"/>אל יני ראשי <milestone type="line" n="49"/>כי עוד ותפלתי ברעותיהם</verse>
+<verse osisID="Ps.141.6"><milestone type="line" n="50"/>נשמטו בידי סלע שפטיהם <milestone type="line" n="51"/>ושמעו <milestone type="line" n="52"/>אמרי כי נעמו</verse>
+<verse osisID="Ps.141.7"><milestone type="line" n="53"/>כמו פלח ובקע בארץ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

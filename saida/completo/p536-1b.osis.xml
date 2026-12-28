@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p536-1b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.136">
+<verse osisID="Ps.136.1"><milestone type="line" n="47"/>הוֹד֣וּ לַיהוָ֣ה כִּי־ט֑וֹב <milestone type="line" n="48"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+<verse osisID="Ps.136.2"><milestone type="line" n="49"/>ה֭וֹדוּ לֵאלֹהֵ֣י הָאֱלֹהִ֑ים <milestone type="line" n="50"/><seg type="x-duvidosa">כִּ֖י</seg> לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+<verse osisID="Ps.136.3"><milestone type="line" n="51"/>ה֭וֹדוּ לַאֲדֹנֵ֣י הָאֲדֹנִ֑ים <milestone type="line" n="52"/>כִּ֖י <seg type="x-duvidosa">לְעֹלָ֣ם</seg> חַסְדּֽוֹ</verse>
+<verse osisID="Ps.136.4"><milestone type="line" n="53"/>לְעֹ֘שֵׂ֤ה נִפְלָא֣וֹת <milestone type="line" n="54"/>גְּדֹל֣וֹת לְבַדּ֑וֹ כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

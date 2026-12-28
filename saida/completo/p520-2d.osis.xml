@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p520-2d (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.101">
+<verse osisID="Ps.101.1"><milestone type="line" n="48"/>לְדָוִ֗ד מִ֫זְמ֥וֹר <milestone type="line" n="49"/>חֶֽסֶד־וּמִשְׁפָּ֥ט אָשִׁ֑ירָה לְךָ֖ <milestone type="line" n="50"/>יְהוָ֣ה אֲזַמֵּֽרָה</verse>
+<verse osisID="Ps.101.2"><milestone type="line" n="51"/>אַשְׂכִּ֤ילָה׀ בְּדֶ֬רֶךְ תָּמִ֗ים <milestone type="line" n="52"/>מָ֭תַי תָּב֣וֹא אֵלָ֑י <milestone type="line" n="53"/>אֶתְהַלֵּ֥ךְ בְּתָם־לְ֝בָבִ֗י בְּקֶ֣רֶב <seg type="x-duvidosa">בֵּיתִֽי</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

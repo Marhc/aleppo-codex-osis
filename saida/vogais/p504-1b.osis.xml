@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p504-1b (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.64">
+<verse osisID="Ps.64.1"><milestone type="line" n="18"/>לַמְנַצֵּחַ מִזְמוֹר לְדָוִד</verse>
+<verse osisID="Ps.64.2"><milestone type="line" n="19"/>שְׁמַע אֱלֹהִים קוֹלִי בְשִׂיחִי <milestone type="line" n="20"/>מִפַּחַד <milestone type="line" n="21"/>אוֹיֵב תִּצֹּר חַיָּי</verse>
+<verse osisID="Ps.64.3"><milestone type="line" n="22"/>תַּסְתִּירֵנִי מִסּוֹד מְרֵעִים <milestone type="line" n="23"/>מֵרִגְשַׁת פֹּעֲלֵי אָוֶן</verse>
+<verse osisID="Ps.64.4"><milestone type="line" n="24"/>אֲשֶׁר שָׁנְנוּ כַחֶרֶב <milestone type="line" n="25"/>לְשׁוֹנָם דָּרְכוּ חִצָּם דָּבָר מָר</verse>
+<verse osisID="Ps.64.5"><milestone type="line" n="26"/><seg type="x-duvidosa">לִירוֹת</seg> <milestone type="line" n="27"/>בַּמִּסְתָּרִים תָּם <milestone type="line" n="28"/>פִּתְאֹם יֹרֻהוּ וְלֹא יִירָאוּ</verse>
+<verse osisID="Ps.64.6"><milestone type="line" n="29"/>יְחַזְּקוּ לָמוֹ דָּבָר רָע יְסַפְּרוּ <milestone type="line" n="30"/>לִטְמוֹן <milestone type="line" n="31"/>מוֹקְשִׁים <milestone type="line" n="32"/>אָמְרוּ מִי יִרְאֶה לָּמוֹ</verse>
+<verse osisID="Ps.64.7"><milestone type="line" n="33"/>יַחְפְּשׂוּ עוֹלֹת <milestone type="line" n="34"/>תַּמְנוּ חֵפֶשׂ מְחֻפָּשׂ <milestone type="line" n="35"/>וְקֶרֶב אִישׁ וְלֵב עָמֹק</verse>
+<verse osisID="Ps.64.8"><milestone type="line" n="36"/>וַיֹּרֵם אֱלֹהִים <milestone type="line" n="37"/>חֵץ פִּתְאוֹם <seg type="x-duvidosa">הָיוּ</seg> מַכּוֹתָם</verse>
+<verse osisID="Ps.64.9"><milestone type="line" n="38"/>וַיַּכְשִׁילוּהוּ <milestone type="line" n="39"/>עָלֵימוֹ לְשׁוֹנָם <milestone type="line" n="40"/><seg type="x-duvidosa">יִתְנֹדֲדוּ</seg> כָּל רֹאֵה בָם</verse>
+<verse osisID="Ps.64.10"><milestone type="line" n="41"/>וַיִּירְאוּ כָּל אָדָם <milestone type="line" n="42"/><seg type="x-duvidosa">וַיַּגִּידוּ</seg> פֹּעַל אֱלֹהִים <milestone type="line" n="43"/>וּמַעֲשֵׂהוּ הִשְׂכִּילוּ</verse>
+<verse osisID="Ps.64.11"><milestone type="line" n="44"/>יִשְׂמַח <milestone type="line" n="45"/>צַדִּיק בַּיהוָה <milestone type="line" n="46"/>וְחָסָה בוֹ <seg type="x-duvidosa">וְיִתְהַלֲלוּ</seg> כָּל יִשְׁרֵי לֵב</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
