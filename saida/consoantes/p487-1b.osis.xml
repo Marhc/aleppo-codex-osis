@@ -3,24 +3,24 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p487-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.9">
-<verse osisID="Ps.9.1"><milestone type="line" n="24"/>למנצח <seg type="x-duvidosa">עלמות</seg> לבן <milestone type="line" n="25"/>מזמור לדוד</verse>
+<verse osisID="Ps.9.1"><milestone type="line" n="24"/>למנצח עלמות לבן <milestone type="line" n="25"/>מזמור לדוד</verse>
 <verse osisID="Ps.9.2"><milestone type="line" n="26"/>אודה יהוה בכל לבי <milestone type="line" n="27"/>אספרה כל נפלאותיך</verse>
 <verse osisID="Ps.9.3"><milestone type="line" n="28"/>אשמחה ואעלצה בך <milestone type="line" n="29"/>אזמרה שמך עליון</verse>
 <verse osisID="Ps.9.4"><milestone type="line" n="30"/>בשוב אויבי אחור <milestone type="line" n="31"/>יכשלו ויאבדו מפניך</verse>
 <verse osisID="Ps.9.5"><milestone type="line" n="32"/>כי עשית משפטי ודיני ישבת <milestone type="line" n="33"/>לכסא שופט צדק</verse>
-<verse osisID="Ps.9.6"><milestone type="line" n="34"/>גערת <seg type="x-duvidosa">גוים</seg> אבדת רשע <milestone type="line" n="35"/>שמם מחית לעולם <seg type="x-duvidosa">ועד</seg></verse>
+<verse osisID="Ps.9.6"><milestone type="line" n="34"/>גערת גוים אבדת רשע <milestone type="line" n="35"/>שמם מחית לעולם ועד</verse>
 <verse osisID="Ps.9.7"><milestone type="line" n="36"/>האויב תמו חרבות לנצח <milestone type="line" n="37"/>וערים נתשת <milestone type="line" n="38"/>אבד זכרם המה</verse>
 <verse osisID="Ps.9.8"><milestone type="line" n="39"/>ויהוה לעולם ישב <milestone type="line" n="40"/>כונן למשפט כסאו</verse>
 <verse osisID="Ps.9.9"><milestone type="line" n="41"/>והוא ישפט תבל בצדק <milestone type="line" n="42"/>ידין לאמים במישרים</verse>
-<verse osisID="Ps.9.10"><milestone type="line" n="43"/>ויהי יהוה משגב לדך <milestone type="line" n="44"/>משגב <seg type="x-duvidosa">לעתות</seg> בצרה</verse>
-<verse osisID="Ps.9.11"><milestone type="line" n="45"/>ויבטחו בך יודעי שמך <milestone type="line" n="46"/>כי לא עזבת <seg type="x-duvidosa">דרשיך</seg> יהוה</verse>
-<verse osisID="Ps.9.12"><milestone type="line" n="47"/>זמרו ליהוה ישב <seg type="x-duvidosa">ציו<milestone type="line" n="48"/>ן</seg> הגידו בעמים עלילותיו</verse>
-<verse osisID="Ps.9.13"><milestone type="line" n="49"/>כי דרש דמים <milestone type="line" n="50"/>אותם זכר לא <seg type="x-duvidosa">שכח</seg> <milestone type="line" n="51"/><seg type="x-duvidosa">כעקת</seg> <seg type="x-ketiv"><seg type="x-duvidosa">עניים</seg></seg><note type="variant" subType="x-incerta"><catchWord>עניים</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
-<verse osisID="Ps.9.14"><milestone type="line" n="52"/><seg type="x-duvidosa">חננני</seg> יהוה ראה עניי <milestone type="line" n="53"/><seg type="x-duvidosa">משנאי</seg> <seg type="x-duvidosa">מרוממי</seg> משערי מות</verse>
+<verse osisID="Ps.9.10"><milestone type="line" n="43"/>ויהי יהוה משגב לדך <milestone type="line" n="44"/>משגב לעתות<note type="x-leitura" xml:lang="pt">Uma mancha cobre o pé do acento e lhe dá a forma de um munaḥ; transcrevemos como merkha, porque só se vê com segurança o traço vertical. Leningrado: לְעִתּ֥וֹת.</note><note type="x-leitura" xml:lang="en">A stain covers the foot of the accent and gives it the shape of a munaḥ; we transcribe it as merkha, because only the vertical stroke can be seen with certainty. Leningrad: לְעִתּ֥וֹת.</note> בצרה</verse>
+<verse osisID="Ps.9.11"><milestone type="line" n="45"/>ויבטחו בך יודעי שמך <milestone type="line" n="46"/>כי לא עזבת דרשיך יהוה</verse>
+<verse osisID="Ps.9.12"><milestone type="line" n="47"/>זמרו ליהוה ישב ציו<milestone type="line" n="48"/>ן הגידו בעמים עלילותיו</verse>
+<verse osisID="Ps.9.13"><milestone type="line" n="49"/>כי דרש דמים <milestone type="line" n="50"/>אותם זכר לא שכח <milestone type="line" n="51"/>צעקת <seg type="x-ketiv">עניים</seg><note type="variant"><catchWord>עניים</catchWord><rdg type="x-qere">ענוים</rdg></note></verse>
+<verse osisID="Ps.9.14"><milestone type="line" n="52"/>חננני יהוה ראה עניי <milestone type="line" n="53"/>משנאי מרוממי משערי מות</verse>
 </chapter>
 </div>
 </osisText>

@@ -3,17 +3,17 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p488-2c (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.14">
 <verse osisID="Ps.14.1"><milestone type="line" n="30"/>לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד <milestone type="line" n="31"/>אָ֘מַ֤ר נָבָ֣ל בְּ֭לִבּוֹ אֵ֣ין אֱלֹהִ֑ים <milestone type="line" n="32"/>הִֽשְׁחִ֗יתוּ הִֽתְעִ֥יבוּ <milestone type="line" n="33"/>עֲלִילָ֗ה אֵ֣ין עֹֽשֵׂה־טֽוֹב</verse>
-<verse osisID="Ps.14.2"><milestone type="line" n="34"/>יְֽהוָ֗ה מִשָּׁמַיִם֮ <milestone type="line" n="35"/>הִשְׁקִ֪יף עַֽל־בְּנֵי־אָ֫דָ֥ם <milestone type="line" n="36"/>לִ֭רְאוֹת הֲיֵ֣שׁ מַשְׂכִּ֑יל <milestone type="line" n="37"/><seg type="x-duvidosa">דֹּ֝רֵ֗שׁ</seg> אֶת־<seg type="x-duvidosa">אֱלֹהִֽים</seg></verse>
+<verse osisID="Ps.14.2"><milestone type="line" n="34"/>יְֽהוָ֗ה מִשָּׁמַיִם֮ <milestone type="line" n="35"/>הִשְׁקִ֪יף עַֽל־בְּנֵי־אָ֫דָ֥ם <milestone type="line" n="36"/>לִ֭רְאוֹת הֲיֵ֣שׁ מַשְׂכִּ֑יל <milestone type="line" n="37"/>דֹּ֝רֵ֗שׁ אֶת־אֱלֹהִֽים<note type="x-leitura" xml:lang="pt">Um traço horizontal encosta no acento e lhe dá a forma de um munaḥ; transcrevemos como silluq, porque é a última palavra do versículo. Leningrado: אֱלֹהִֽים.</note><note type="x-leitura" xml:lang="en">A horizontal stroke touches the accent and gives it the shape of a munaḥ; we transcribe it as silluq, because this is the last word of the verse. Leningrad: אֱלֹהִֽים.</note></verse>
 <verse osisID="Ps.14.3"><milestone type="line" n="38"/>הַכֹּ֥ל סָר֮ יַחְדָּ֪ו נֶ֫אֱלָ֥חוּ <milestone type="line" n="39"/>אֵ֤ין עֹֽשֵׂה־ט֑וֹב <milestone type="line" n="40"/>אֵ֗֝ין גַּם־אֶחָֽד</verse>
 <verse osisID="Ps.14.4"><milestone type="line" n="41"/>הֲלֹ֥א יָדְעוּ֮ כָּל־פֹּ֪עֲלֵ֫י אָ֥וֶן <milestone type="line" n="42"/>אֹכְלֵ֣י עַ֭מִּי אָ֣כְלוּ לֶ֑חֶם <milestone type="line" n="43"/>יְ֝הוָ֗ה לֹ֣א קָרָֽאוּ</verse>
 <verse osisID="Ps.14.5"><milestone type="line" n="44"/>שָׁ֤ם׀ פָּ֣חֲדוּ פָ֑חַד כִּֽי־אֱ֝לֹהִ֗ים <milestone type="line" n="45"/>בְּד֣וֹר צַדִּֽיק</verse>
 <verse osisID="Ps.14.6"><milestone type="line" n="46"/>עֲצַת־עָנִ֥י תָבִ֑ישׁוּ <milestone type="line" n="47"/>כִּ֖י יְהוָ֣ה מַחְסֵֽהוּ</verse>
-<verse osisID="Ps.14.7"><milestone type="line" n="48"/>מִ֥י יִתֵּ֣ן מִצִּיּוֹן֮ יְשׁוּעַ֪ת יִשְׂרָ֫אֵ֥ל <milestone type="line" n="49"/>בְּשׁ֣וּב יְ֭הוָה שְׁב֣וּת עַמּ֑וֹ <milestone type="line" n="50"/>יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח <seg type="x-duvidosa">יִשְׂרָאֵ֥ל</seg></verse>
+<verse osisID="Ps.14.7"><milestone type="line" n="48"/>מִ֥י יִתֵּ֣ן מִצִּיּוֹן֮ יְשׁוּעַ֪ת יִשְׂרָ֫אֵ֥ל <milestone type="line" n="49"/>בְּשׁ֣וּב יְ֭הוָה שְׁב֣וּת עַמּ֑וֹ <milestone type="line" n="50"/>יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָאֵֽל</verse>
 </chapter>
 </div>
 </osisText>

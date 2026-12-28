@@ -1854,7 +1854,7 @@ def pagina_livro(livro, ev=None, primeira=False):
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
     amostra = set()
     if primeira:
-        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if (d.get('_segue_a') or d.get('_prosa') == 'nome') and d['id'] not in decisoes(n)]
+        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a') or d.get('_prosa') == 'nome']
         amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
     for n in livro['colunas'].split():
         col = cols[n]
@@ -1867,7 +1867,7 @@ def pagina_livro(livro, ev=None, primeira=False):
         if primeira and arranjo(col).get('prosa'):          # nos poéticos vai só o que ficou abaixo da marca e ninguém decidiu ainda
             quais = {d['id'] for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'] and d['id'] not in dec}
         if primeira:                                        # uma amostra do que a regra decidiu, para ela continuar sendo conferida
-            quais |= {d['id'] for d in div if d['id'] in amostra}
+            quais |= {d['id'] for d in div if d['id'] in amostra and d['id'] not in dec}
         for d in div:
             if d['tipo'] == 'lacuna' or d['id'] not in quais:
                 continue
@@ -1894,6 +1894,8 @@ def pagina_livro(livro, ev=None, primeira=False):
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i1), 'a': a, 'b': b, 'o': sorted(ops.values(), key=lambda o: sha256((d['id'] + o[0]).encode())),
                           'f': url, 'w': int(col['largura']), 'r': r_, 'h': h, 'l': l, **({'s': [{'r': x, 'l': z} for x, _, z in mais]} if mais else {})})
         for d in divergencias_qere(col, dados)[1]:
+            if primeira and d['id'] in dec:
+                continue
             i = d['_ch'][0]
             r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
             m0, m1 = max(0, int(col['margem_x']) - 160), int(col['margem_x']) + int(col['margem_l'])      # a nota pode começar antes da margem medida

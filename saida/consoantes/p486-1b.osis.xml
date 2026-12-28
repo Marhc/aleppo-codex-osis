@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p486-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.5">
@@ -12,7 +12,7 @@
 <verse osisID="Ps.5.3"><milestone type="line" n="16"/>הקשיבה לקול <milestone type="line" n="17"/>שועי<note type="x-leitura" xml:lang="pt">Há uma mancha ao lado do ponto, e o sinal pode parecer um tsere; transcrevemos como ḥiriq, porque a mancha é menor e de outra cor. Leningrado: שַׁוְעִ֗י.</note><note type="x-leitura" xml:lang="en">There is a stain beside the dot, and the sign may look like a tsere; we transcribe it as ḥiriq, because the stain is smaller and of another colour. Leningrad: שַׁוְעִ֗י.</note> מלכי ואלהי כי אליך אתפלל</verse>
 <verse osisID="Ps.5.4"><milestone type="line" n="18"/>יהוה בקר תשמע קולי <milestone type="line" n="19"/>בקר אערך לך ואצפה</verse>
 <verse osisID="Ps.5.5"><milestone type="line" n="20"/>כי לא אל חפץ רשע אתה <milestone type="line" n="21"/>לא יגרך רע</verse>
-<verse osisID="Ps.5.6"><milestone type="line" n="22"/>לא יתיצבו הוללים <milestone type="line" n="23"/>לנ<milestone type="line" n="22"/>גד <milestone type="line" n="23"/><seg type="x-duvidosa">עיניך</seg> שנאת כל פעלי און</verse>
+<verse osisID="Ps.5.6"><milestone type="line" n="22"/>לא יתיצבו הוללים <milestone type="line" n="23"/>לנ<milestone type="line" n="22"/>גד <milestone type="line" n="23"/>עיניך שנאת כל פעלי און</verse>
 <verse osisID="Ps.5.7"><milestone type="line" n="24"/>תאבד דברי כזב <milestone type="line" n="25"/>איש דמים ומרמה יתעב יהוה</verse>
 <verse osisID="Ps.5.8"><milestone type="line" n="26"/>ואני ברב חסדך <milestone type="line" n="27"/>אבוא ביתך אשתחוה <milestone type="line" n="28"/>אל היכל קדשך ביראתך</verse>
 <verse osisID="Ps.5.9"><milestone type="line" n="29"/>יהוה נחני בצדקתך <milestone type="line" n="30"/>למען שוררי <seg type="x-ketiv">הו<milestone type="line" n="31"/>שר</seg><note type="variant"><catchWord>הושר</catchWord><rdg type="x-qere">הישר</rdg></note> לפני דרכך</verse>

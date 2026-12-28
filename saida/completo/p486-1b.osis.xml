@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p486-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.5">
@@ -12,7 +12,7 @@
 <verse osisID="Ps.5.3"><milestone type="line" n="16"/>הַקְשִׁ֤יבָה׀ לְק֬וֹל <milestone type="line" n="17"/>שַׁוְעִ֗י<note type="x-leitura" xml:lang="pt">Há uma mancha ao lado do ponto, e o sinal pode parecer um tsere; transcrevemos como ḥiriq, porque a mancha é menor e de outra cor. Leningrado: שַׁוְעִ֗י.</note><note type="x-leitura" xml:lang="en">There is a stain beside the dot, and the sign may look like a tsere; we transcribe it as ḥiriq, because the stain is smaller and of another colour. Leningrad: שַׁוְעִ֗י.</note> מַלְכִּ֥י וֵאלֹהָ֑י כִּֽי־אֵ֝לֶ֗יךָ אֶתְפַּלָּֽל</verse>
 <verse osisID="Ps.5.4"><milestone type="line" n="18"/>יְֽהוָ֗ה בֹּ֭קֶר תִּשְׁמַ֣ע קוֹלִ֑י <milestone type="line" n="19"/>בֹּ֥קֶר אֶעֱרָךְ־לְ֝ךָ֗ וַאֲצַפֶּֽה</verse>
 <verse osisID="Ps.5.5"><milestone type="line" n="20"/>כִּ֤י׀ לֹ֤א אֵֽל־חָפֵ֘ץ רֶ֥שַׁע׀ אָ֑תָּה <milestone type="line" n="21"/>לֹ֖א יְגֻרְךָ֣ רָֽע</verse>
-<verse osisID="Ps.5.6"><milestone type="line" n="22"/>לֹֽא־יִתְיַצְּב֣וּ ה֭וֹלֲלִים <milestone type="line" n="23"/>לְנֶ֣<milestone type="line" n="22"/>גֶד <milestone type="line" n="23"/><seg type="x-duvidosa">עֵינֶ֑יךָ</seg> שָׂ֝נֵ֗אתָ כָּל־פֹּ֥עֲלֵי אָֽוֶן</verse>
+<verse osisID="Ps.5.6"><milestone type="line" n="22"/>לֹֽא־יִתְיַצְּב֣וּ ה֭וֹלֲלִים <milestone type="line" n="23"/>לְנֶ֣<milestone type="line" n="22"/>גֶד <milestone type="line" n="23"/>עֵינֶ֑יךָ שָׂ֝נֵ֗אתָ כָּל־פֹּ֥עֲלֵי אָֽוֶן</verse>
 <verse osisID="Ps.5.7"><milestone type="line" n="24"/>תְּאַבֵּד֮ דֹּבְרֵ֪י כָ֫זָ֥ב <milestone type="line" n="25"/>אִישׁ־דָּמִ֥ים וּמִרְמָ֗ה יְתָ֘עֵ֥ב׀ יְהוָֽה</verse>
 <verse osisID="Ps.5.8"><milestone type="line" n="26"/>וַאֲנִ֗י בְּרֹ֣ב חַ֭סְדְּךָ <milestone type="line" n="27"/>אָב֣וֹא בֵיתֶ֑ךָ אֶשְׁתַּחֲוֶ֥ה <milestone type="line" n="28"/>אֶל־הֵֽיכַל־קָ֝דְשְׁךָ֗ בְּיִרְאָתֶֽךָ</verse>
 <verse osisID="Ps.5.9"><milestone type="line" n="29"/>יְהוָ֤ה׀ נְחֵ֬נִי בְצִדְקָתֶ֗ךָ <milestone type="line" n="30"/>לְמַ֥עַן שׁוֹרְרָ֑י <seg type="x-ketiv">הַו<milestone type="line" n="31"/>שַׁ֖ר</seg><note type="variant"><catchWord>הושר</catchWord><rdg type="x-qere">הישר</rdg></note> לְפָנַ֣י דַּרְכֶּֽךָ</verse>

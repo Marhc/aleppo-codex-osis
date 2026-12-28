@@ -3,14 +3,14 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p488-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.12">
-<verse osisID="Ps.12.6"><milestone type="line" n="1"/>יאמר יהוה אשית בישע <milestone type="line" n="2"/><seg type="x-duvidosa">יפיח</seg> לו</verse>
-<verse osisID="Ps.12.7"><milestone type="line" n="3"/><seg type="x-duvidosa">אמרות</seg> <milestone type="line" n="4"/>יהוה אמרות טהרות <milestone type="line" n="5"/>כסף צרוף <milestone type="line" n="6"/>בעליל לארץ <milestone type="line" n="7"/>מזקק שבעתים</verse>
+<verse osisID="Ps.12.6"><milestone type="line" n="1"/>יאמר יהוה אשית בישע <milestone type="line" n="2"/>יפיח לו</verse>
+<verse osisID="Ps.12.7"><milestone type="line" n="3"/>אמרות <milestone type="line" n="4"/>יהוה אמרות טהרות <milestone type="line" n="5"/>כסף צרוף <milestone type="line" n="6"/>בעליל לארץ <milestone type="line" n="7"/>מזקק שבעתים</verse>
 <verse osisID="Ps.12.8"><milestone type="line" n="8"/>אתה יהוה תשמרם <milestone type="line" n="9"/>תצרנו מן הדור <milestone type="line" n="10"/>זו לעולם</verse>
-<verse osisID="Ps.12.9">סביב רשעים <milestone type="line" n="11"/>יתהלכון כרם זלות לבני <seg type="x-duvidosa">אדם</seg></verse>
+<verse osisID="Ps.12.9">סביב רשעים <milestone type="line" n="11"/>יתהלכון כרם זלות לבני אדם</verse>
 </chapter>
 </div>
 </osisText>

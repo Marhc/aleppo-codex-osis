@@ -3,24 +3,24 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p487-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.9">
-<verse osisID="Ps.9.1"><milestone type="line" n="24"/>לַמְנַצֵּחַ <seg type="x-duvidosa">עַלמוּת</seg> לַבֵּן <milestone type="line" n="25"/>מִזְמוֹר לְדָוִד</verse>
+<verse osisID="Ps.9.1"><milestone type="line" n="24"/>לַמְנַצֵּחַ עַלמוּת לַבֵּן <milestone type="line" n="25"/>מִזְמוֹר לְדָוִד</verse>
 <verse osisID="Ps.9.2"><milestone type="line" n="26"/>אוֹדֶה יְהוָה בְּכָל לִבִּי <milestone type="line" n="27"/>אֲסַפְּרָה כָּל נִפְלְאוֹתֶיךָ</verse>
 <verse osisID="Ps.9.3"><milestone type="line" n="28"/>אֶשְׂמְחָה וְאֶעֶלְצָה בָךְ <milestone type="line" n="29"/>אֲזַמְּרָה שִׁמְךָ עֶלְיוֹן</verse>
 <verse osisID="Ps.9.4"><milestone type="line" n="30"/>בְּשׁוּב אוֹיְבַי אָחוֹר <milestone type="line" n="31"/>יִכָּשְׁלוּ וְיֹאבְדוּ מִפָּנֶיךָ</verse>
 <verse osisID="Ps.9.5"><milestone type="line" n="32"/>כִּי עָשִׂיתָ מִשְׁפָּטִי וְדִינִי יָשַׁבְתָּ <milestone type="line" n="33"/>לְכִסֵּא שׁוֹפֵט צֶדֶק</verse>
-<verse osisID="Ps.9.6"><milestone type="line" n="34"/>גָּעַרְתָּ <seg type="x-duvidosa">גוֹיִם</seg> אִבַּדְתָּ רָשָׁע <milestone type="line" n="35"/>שְׁמָם מָחִיתָ לְעוֹלָם <seg type="x-duvidosa">וָעֶד</seg></verse>
+<verse osisID="Ps.9.6"><milestone type="line" n="34"/>גָּעַרְתָּ גוֹיִם אִבַּדְתָּ רָשָׁע <milestone type="line" n="35"/>שְׁמָם מָחִיתָ לְעוֹלָם וָעֶד</verse>
 <verse osisID="Ps.9.7"><milestone type="line" n="36"/>הָאוֹיֵב תַּמּוּ חֳרָבוֹת לָנֶצַח <milestone type="line" n="37"/>וְעָרִים נָתַשְׁתָּ <milestone type="line" n="38"/>אָבַד זִכְרָם הֵמָּה</verse>
 <verse osisID="Ps.9.8"><milestone type="line" n="39"/>וַיהוָה לְעוֹלָם יֵשֵׁב <milestone type="line" n="40"/>כּוֹנֵן לַמִּשְׁפָּט כִּסְאוֹ</verse>
 <verse osisID="Ps.9.9"><milestone type="line" n="41"/>וְהוּא יִשְׁפֹּט תֵּבֵל בְּצֶדֶק <milestone type="line" n="42"/>יָדִין לְאֻמִּים בְּמֵישָׁרִים</verse>
-<verse osisID="Ps.9.10"><milestone type="line" n="43"/>וִיהִי יְהוָה מִשְׂגָּב לַדָּךְ <milestone type="line" n="44"/>מִשְׂגָּב <seg type="x-duvidosa">לְעִתּוֹת</seg> בַּצָּרָה</verse>
-<verse osisID="Ps.9.11"><milestone type="line" n="45"/>וְיִבְטְחוּ בְךָ יוֹדְעֵי שְׁמֶךָ <milestone type="line" n="46"/>כִּי לֹא עָזַבְתָּ <seg type="x-duvidosa">דֹרְשֶׁיךָ</seg> יְהוָה</verse>
-<verse osisID="Ps.9.12"><milestone type="line" n="47"/>זַמְּרוּ לַיהוָה יֹשֵׁב <seg type="x-duvidosa">צִיּוֹ<milestone type="line" n="48"/>ן</seg> הַגִּידוּ בָעַמִּים עֲלִילוֹתָיו</verse>
-<verse osisID="Ps.9.13"><milestone type="line" n="49"/>כִּי דֹרֵשׁ דָּמִים <milestone type="line" n="50"/>אוֹתָם זָכָר לֹא <seg type="x-duvidosa">שָׁכַח</seg> <milestone type="line" n="51"/><seg type="x-duvidosa">כַעֲקַת</seg> <seg type="x-ketiv"><seg type="x-duvidosa">עֲנָיִים</seg></seg><note type="variant" subType="x-incerta"><catchWord>עניים</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
-<verse osisID="Ps.9.14"><milestone type="line" n="52"/><seg type="x-duvidosa">חָנֲנֵנִי</seg> יְהוָה רְאֵה עָנְיִי <milestone type="line" n="53"/><seg type="x-duvidosa">מִשֹּׂנְאָי</seg> <seg type="x-duvidosa">מְרוֹמֲמִי</seg> מִשַּׁעֲרֵי מָוֶת</verse>
+<verse osisID="Ps.9.10"><milestone type="line" n="43"/>וִיהִי יְהוָה מִשְׂגָּב לַדָּךְ <milestone type="line" n="44"/>מִשְׂגָּב לְעִתּוֹת<note type="x-leitura" xml:lang="pt">Uma mancha cobre o pé do acento e lhe dá a forma de um munaḥ; transcrevemos como merkha, porque só se vê com segurança o traço vertical. Leningrado: לְעִתּ֥וֹת.</note><note type="x-leitura" xml:lang="en">A stain covers the foot of the accent and gives it the shape of a munaḥ; we transcribe it as merkha, because only the vertical stroke can be seen with certainty. Leningrad: לְעִתּ֥וֹת.</note> בַּצָּרָה</verse>
+<verse osisID="Ps.9.11"><milestone type="line" n="45"/>וְיִבְטְחוּ בְךָ יוֹדְעֵי שְׁמֶךָ <milestone type="line" n="46"/>כִּי לֹא עָזַבְתָּ דֹרְשֶׁיךָ יְהוָה</verse>
+<verse osisID="Ps.9.12"><milestone type="line" n="47"/>זַמְּרוּ לַיהוָה יֹשֵׁב צִיּוֹ<milestone type="line" n="48"/>ן הַגִּידוּ בָעַמִּים עֲלִילוֹתָיו</verse>
+<verse osisID="Ps.9.13"><milestone type="line" n="49"/>כִּי דֹרֵשׁ דָּמִים <milestone type="line" n="50"/>אוֹתָם זָכָר לֹא שָׁכַח <milestone type="line" n="51"/>צַעֲקַת <seg type="x-ketiv">עֲנָיִים</seg><note type="variant"><catchWord>עניים</catchWord><rdg type="x-qere">ענוים</rdg></note></verse>
+<verse osisID="Ps.9.14"><milestone type="line" n="52"/>חָנֲנֵנִי יְהוָה רְאֵה עָנְיִי <milestone type="line" n="53"/>מִשֹּׂנְאָי מְרוֹמֲמִי מִשַּׁעֲרֵי מָוֶת</verse>
 </chapter>
 </div>
 </osisText>

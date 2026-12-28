@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p488-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.10">
-<verse osisID="Ps.10.14"><milestone type="line" n="1"/>תביט לתת בידך <milestone type="line" n="2"/>עליך יעזב <seg type="x-duvidosa">חלכה</seg> <milestone type="line" n="3"/>יתום אתה היית עוזר</verse>
-<verse osisID="Ps.10.15"><milestone type="line" n="4"/>שבר זרוע רשע <milestone type="line" n="5"/>ורע תדרוש רשעו בל <seg type="x-duvidosa">ת<milestone type="line" n="6"/>מצא</seg></verse>
+<verse osisID="Ps.10.14"><milestone type="line" n="1"/>תביט לתת בידך <milestone type="line" n="2"/>עליך יעזב חלכה <milestone type="line" n="3"/>יתום אתה היית עוזר</verse>
+<verse osisID="Ps.10.15"><milestone type="line" n="4"/>שבר זרוע רשע <milestone type="line" n="5"/>ורע תדרוש רשעו בל ת<milestone type="line" n="6"/>מצא</verse>
 <verse osisID="Ps.10.16">יהוה מלך <milestone type="line" n="7"/>עולם ועד אבדו גוים <milestone type="line" n="8"/>מארצו</verse>
-<verse osisID="Ps.10.17"><seg type="x-duvidosa">תאות</seg> ענוים <milestone type="line" n="9"/>שמעת יהוה <milestone type="line" n="10"/>תכין לבם תקשיב אזנך</verse>
+<verse osisID="Ps.10.17">תאות ענוים <milestone type="line" n="9"/>שמעת יהוה <milestone type="line" n="10"/>תכין לבם תקשיב אזנך</verse>
 <verse osisID="Ps.10.18"><milestone type="line" n="11"/>לשפט יתום ודך בל יוסיף <milestone type="line" n="12"/>עוד לערץ אנוש <milestone type="line" n="13"/>מן הארץ</verse>
 </chapter>
 <chapter osisID="Ps.11">
-<verse osisID="Ps.11.1"><milestone type="line" n="14"/>למנצח לדוד <milestone type="line" n="15"/>ביהוה חסיתי <milestone type="line" n="16"/>איך תאמרו לנפשי <milestone type="line" n="17"/><seg type="x-ketiv">נודו</seg><note type="variant" subType="x-incerta"><catchWord>נודו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="18"/>הרכם צפור</verse>
+<verse osisID="Ps.11.1"><milestone type="line" n="14"/>למנצח לדוד <milestone type="line" n="15"/>ביהוה חסיתי <milestone type="line" n="16"/>איך תאמרו לנפשי <milestone type="line" n="17"/><seg type="x-ketiv">נודו</seg><note type="variant"><catchWord>נודו</catchWord><rdg type="x-qere">נודי</rdg></note> <milestone type="line" n="18"/>הרכם צפור</verse>
 <verse osisID="Ps.11.2"><milestone type="line" n="19"/>כי הנה הרשעים ידרכון <milestone type="line" n="20"/>קשת כוננו חצם על יתר <milestone type="line" n="21"/>לירות במו אפל <milestone type="line" n="22"/>לישרי לב</verse>
 <verse osisID="Ps.11.3"><milestone type="line" n="23"/>כי השתות יהרסון <milestone type="line" n="24"/>צדיק מה פעל</verse>
 <verse osisID="Ps.11.4"><milestone type="line" n="25"/>יהוה בהיכל קדשו <milestone type="line" n="26"/>יהוה בשמים כסאו <milestone type="line" n="27"/>עיניו יחזו <milestone type="line" n="28"/>עפעפיו יבחנו בני אדם</verse>
