@@ -8,7 +8,7 @@
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.21">
 <verse osisID="Ezek.21.28"><milestone type="line" n="2"/>מזכיר עון <seg type="x-duvidosa">להתפש</seg></verse>
-<verse osisID="Ezek.21.29"><milestone type="line" n="3"/>לכן כה <seg type="x-duvidosa">אמר</seg> <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="4"/>יהוה <seg type="x-duvidosa">יען</seg> הזכרכם עונכם <milestone type="line" n="5"/>בהגלות פשעיכם להראות <milestone type="line" n="6"/>חטאותיכם בכל עלילותיכם <milestone type="line" n="7"/>יען הזכרכם בכף תתפשו</verse>
+<verse osisID="Ezek.21.29"><milestone type="line" n="3"/>לכן כה <seg type="x-duvidosa">אמר</seg> אדני <milestone type="line" n="4"/>יהוה <seg type="x-duvidosa">יען</seg> הזכרכם עונכם <milestone type="line" n="5"/>בהגלות פשעיכם להראות <milestone type="line" n="6"/>חטאותיכם בכל עלילותיכם <milestone type="line" n="7"/>יען הזכרכם בכף תתפשו</verse>
 </chapter>
 </div>
 </osisText>

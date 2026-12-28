@@ -8,7 +8,7 @@
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.3">
 <verse osisID="1Chr.3.20"><milestone type="line" n="1"/>י֥וּשַׁב חֶ֖סֶד חָמֵֽשׁ</verse>
-<verse osisID="1Chr.3.21">וּבֶן־<seg type="x-duvidosa">חֲנַנְָ֖יָ֖ה</seg> <milestone type="line" n="2"/>פְּלַטְיָ֣ה <seg type="x-duvidosa">וִישַֽׁעְיָ֑ה</seg> בְּנֵ֤י רְפָיָה֙ <milestone type="line" n="3"/>בְּנֵ֣י אַרְנָ֔ן בְּנֵ֥י עֹבַדְיָ֖ה בְּנֵ֥י <milestone type="line" n="4"/><seg type="x-duvidosa">שְׁכַנְיָֽה</seg></verse>
+<verse osisID="1Chr.3.21">וּבֶן־<seg type="x-duvidosa">חֲנַנְָ֖יָ֖ה</seg> <milestone type="line" n="2"/>פְּלַטְיָ֣ה <seg type="x-duvidosa">וִישַֽׁעֳיָ֑ה</seg> בְּנֵ֤י רְפָיָה֙ <milestone type="line" n="3"/>בְּנֵ֣י אַרְנָ֔ן בְּנֵ֥י עֹבַדְיָ֖ה בְּנֵ֥י <milestone type="line" n="4"/><seg type="x-duvidosa">שְׁכַנְיָֽה</seg></verse>
 <verse osisID="1Chr.3.22">וּבְנֵ֥י שְׁכַנְיָ֖ה <seg type="x-duvidosa">שְׁמַעְיָ֑ה</seg> <milestone type="line" n="5"/>וּבְנֵ֣י <seg type="x-duvidosa">שְׁמַעְיָ֗ה</seg> חַטּ֡וּשׁ וְ֠יִגְאָל <milestone type="line" n="6"/>וּבָרִ֧יחַ וּנְעַרְיָ֛ה וְשָׁפָ֖ט שִׁשָּֽׁה</verse>
 <verse osisID="1Chr.3.23"><milestone type="line" n="7"/>וּבֶן־נְעַרְיָ֗ה אֶלְיוֹעֵינַ֧י וְחִזְקִיָּ֛ה <milestone type="line" n="8"/>וְעַזְרִיקָ֖ם שְׁלֹשָֽׁה</verse>
 <verse osisID="1Chr.3.24"><milestone type="line" n="9"/>וּבְנֵ֣י אֶלְיוֹעֵינַ֗י <milestone type="line" n="10"/><seg type="x-ketiv"><seg type="x-duvidosa">הדיָ֡והוֹ</seg></seg><note type="variant" subType="x-incerta"><catchWord>הדיוהו</catchWord><rdg type="x-qere-sem-nota"/></note> וְאֶלְיָשִׁ֡יב וּפְלָיָ֡ה <milestone type="line" n="11"/>וְ֠עַקּוּב וְיוֹחָנָ֧ן וּדְלָיָ֛ה וַעֲנָ֖נִי <milestone type="line" n="12"/>שִׁבְעָֽה</verse>

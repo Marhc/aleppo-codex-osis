@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.11">
-<verse osisID="Isa.11.11"><milestone type="line" n="27"/>וְהָיָה בַּיּוֹם הַהוּא יוֹסִיף אֲדֹנָי</verse>
+<verse osisID="Isa.11.11"><milestone type="line" n="27"/>וְהָיָה בַּיּוֹם הַהוּא יוֹסִיף אֲדנָי</verse>
 </chapter>
 </div>
 </osisText>
