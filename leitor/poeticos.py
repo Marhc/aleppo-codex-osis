@@ -80,6 +80,26 @@ def juntar(pasta):
         shutil.copy(p, A.P('pesos'))
 
 
+def pontas(lidas, onde, texto):
+    """Recupera as linhas gastas do começo e do fim da coluna: ficam se metade das letras bate, em ordem, com o texto que devia vir ali. A Massorá não bate."""
+    from difflib import SequenceMatcher
+    onde, bons = list(onde), [i for i, o in enumerate(onde) if o]
+    if not bons:
+        return onde
+    for passo, i, p in ((1, bons[-1] + 1, onde[bons[-1]][1]), (-1, bons[0] - 1, onde[bons[0]][0])):
+        while 0 <= i < len(lidas):
+            t, folga = lidas[i], len(lidas[i]) // 2 + 6
+            x = max(0, p if passo > 0 else p - len(t) - folga)
+            janela = texto[x:p + len(t) + folga] if passo > 0 else texto[x:p]
+            b = [m for m in SequenceMatcher(None, t, janela, autojunk=False).get_matching_blocks() if m.size]
+            if len(t) < 3 or sum(m.size for m in b) < .5 * len(t):
+                break
+            q = (x + b[0].b, x + b[-1].b + b[-1].size)
+            onde[i], p = q, q[1] if passo > 0 else q[0]
+            i += passo
+    return onde
+
+
 def main(paginas):
     import cv2
     import pagina as P, testar as T, treinar as R
@@ -106,14 +126,14 @@ def main(paginas):
         im = cv2.imread(foto)
         alt, larg = im.shape[:2]
         achadas = [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in P.segmentar(im, True, nome=n, duas=True)]
-        ls = codice.so_texto(codice.ajustar(achadas, {n: foto}, ajuste))
+        ls = codice.ajustar(achadas, {n: foto}, ajuste)     # com as linhas da Massorá: só se sabe que não são texto depois de lê-las
         novas, avisos = [], []
         for c in (1, 2):
             qs = [q for q in ls if q['coluna'] == c]
             lidas = [''.join(x for x in t if 'א' <= x <= 'ת') for t in leitor(foto, qs, R.CIMA, R.BAIXO)] if qs else []
             qs, lidas = [q for q, t in zip(qs, lidas) if t], [t for t in lidas if t]
             quem = lambda o: G.versiculos(o[0], o[1], versos, len(texto))[0]
-            onde = [o if o and quem(o).split('.')[0] in G.POETICOS and quem(o).split('.')[0] not in prontos else None for o in G.localizar(lidas, texto, indice)]
+            onde = [o if o and quem(o).split('.')[0] in G.POETICOS and quem(o).split('.')[0] not in prontos else None for o in pontas(lidas, G.localizar(lidas, texto, indice), texto)]
             print(n, c, 'pedaços', len(qs), 'fora do texto', [t for t, o in zip(lidas, onde) if not o], flush=True)
             ys = sorted({round(codice.meio(q)) for q in qs})
             passo = sorted(b - a for a, b in zip(ys, ys[1:]) if b - a > 60)
