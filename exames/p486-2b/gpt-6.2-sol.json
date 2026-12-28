@@ -1,0 +1,10 @@
+{
+ "examinador": "gpt-6.2-sol",
+ "modelo": "gpt-6.2-sol",
+ "data": "2026-12-28",
+ "instrucao": "5706759d4c8afac83887c64a74a842b83239822181303412ca9dc3f74b8ae1e1",
+ "parametros": {
+  "reasoning_effort": "low"
+ },
+ "sha256": "5554a8d775f298493ab96e4926f5458231e0ba21b3c41d19e830b629d000bb46"
+}
