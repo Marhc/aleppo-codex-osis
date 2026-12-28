@@ -7,8 +7,8 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.5">
-<verse osisID="1Chr.5.27"><milestone type="line" n="23"/>בְּנֵ֖י לֵוִ֑י גֵּרְשׁ֕וֹן <seg type="x-duvidosa">קְהָ֖ת</seg> וּמְרָרִֽי</verse>
-<verse osisID="1Chr.5.28"><milestone type="line" n="24"/>וּבְנֵ֖י <seg type="x-duvidosa">קְהָ֑ת</seg> עַמְרָ֣ם יִצְהָ֔ר <milestone type="line" n="25"/>וְחֶבְר֖וֹן וְעֻזִּיאֵֽל</verse>
+<verse osisID="1Chr.5.27"><milestone type="line" n="23"/>בְּנֵ֖י לֵוִ֑י גֵּרְשׁ֕וֹן קֲהָ֖ת וּמְרָרִֽי</verse>
+<verse osisID="1Chr.5.28"><milestone type="line" n="24"/>וּבְנֵ֖י קֳהָ֑ת עַמְרָ֣ם יִצְהָ֔ר <milestone type="line" n="25"/>וְחֶבְר֖וֹן וְעֻזִּיאֵֽל</verse>
 <verse osisID="1Chr.5.29"><milestone type="line" n="26"/>וּבְנֵ֣י עַמְרָ֔ם אַהֲרֹ֥ן <milestone type="line" n="27"/>וּמֹשֶׁ֖ה וּמִרְיָ֑ם וּבְנֵ֣י</verse>
 </chapter>
 </div>

@@ -335,6 +335,7 @@ def preparar(metade, pasta):
             por[x['pagina']].append(x)
         else:
             outra.add(x['pagina'])
+    de_salmos = [n for n in sorted(por, key=int) if n not in outra and all(x['livro'] == 'Ps' for x in por[n])]
     listas = {'treino': [], 'validacao': []}
     for k, n in enumerate(sorted(por, key=int)):
         if n in outra:                                      # página dividida entre as metades: fora das duas
@@ -354,7 +355,9 @@ def preparar(metade, pasta):
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15">'
                     f'<Page imageFilename="{n}.jpg" imageWidth="{w}" imageHeight="{h}"><TextRegion id="r"><Coords points="0,0 {w},0 {w},{h} 0,{h}"/>\n{t}'
                     '</TextRegion></Page></PcGts>\n')
-        listas['validacao' if k % VALIDA == 8 else 'treino'].append(xml)
+        # quem parte de jp já viu Jó e Provérbios: só páginas de Salmos dizem se ele aprendeu
+        valida = n in de_salmos[4::8] if metade.split('-')[0] in SALMOS else k % VALIDA == 8
+        listas['validacao' if valida else 'treino'].append(xml)
     for k, v in listas.items():
         print(k, len(v), 'páginas', flush=True)
         with open(os.path.join(pasta, k + '.lst'), 'w') as f:

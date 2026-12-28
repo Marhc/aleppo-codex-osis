@@ -545,7 +545,8 @@ def divergencias_qere(col, dados=None):
     A, B, C, dono, ab, ac, qeres = dados or preparar(col)
     so_controle = arranjo(col).get('margem') == 'qere do controle'
     junto = so_controle or continua(col['coluna'], 'B')    # sem palavras em B, a nota se ancora nas de A
-    ma, mb = ({}, {}) if so_controle else (margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B))
+    # sem leitura completa da margem, A-margem.txt traz só o qere achado nela que o controle não tem
+    ma, mb = (margem(col['coluna'], 'A', A) or {}, {}) if so_controle else (margem(col['coluna'], 'A', A), margem(col['coluna'], 'B', A if junto else B))
     if ma is None or mb is None:
         return {}, [], False
     ps = palavras(A)
@@ -585,6 +586,84 @@ def apontados(coluna, S):
         if len(achadas) != 1 or not 1 <= int(x['letra']) <= len(x['palavra']):
             raise SystemExit(f'apontados.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} (letra {x["letra"]}) não se acha uma única vez')
         out.add(achadas[0] + int(x['letra']) - 1)
+    return out
+
+
+def outra_leitura(col, d):
+    """Uma segunda opção para o ponto em que leituras e controle concordam: com uma opção só, a página empurraria a resposta.
+
+    A de apontados.csv, que diz o que a foto deixa em dúvida; num ḥatef, a vogal sem o sheva."""
+    S = preparar(col)[0]
+    for x in ler_csv(P('apontados.csv')):
+        if x['coluna'] == col['coluna'] and d['_i'][0] in apontados(col['coluna'], S) and x['linha'] == d['linha'] and x.get('outra') and x['outra'][0] == S[d['_i'][0]]['c']:
+            return x['outra']
+    return d['A'].translate({0x5b1: 0x5b6, 0x5b2: 0x5b7, 0x5b3: 0x5b8}) if d['A'] else ''
+
+
+def lugares_divisao(coluna):
+    """[{id, linha, palavra, sinal, nota, nota_en, votos}]: onde uma pessoa conferiu na foto se há maqqef depois da palavra (divisao.csv).
+
+    Os outros revisores respondem em decisoes/COLUNA/divisao/REVISOR.csv, com "maqqef" ou "espaço". Vale o primeiro, até o reexame dele."""
+    pasta, votos, out = P('decisoes', coluna, 'divisao'), {}, []
+    for arq in sorted(os.listdir(pasta)) if os.path.isdir(pasta) else []:
+        for d in ler_csv(os.path.join(pasta, arq)):
+            if d['decisao'] not in SINAIS_DIVISAO:
+                raise SystemExit(f'{coluna}/divisao/{arq}: a decisão é "maqqef" ou "espaço"')
+            votos.setdefault(d['id'], {})[arq[:-4]] = d['decisao']
+    for x in ler_csv(P('divisao.csv')):
+        if x['coluna'] == coluna:
+            if x['sinal'] not in SINAIS_DIVISAO:
+                raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: o sinal é "maqqef" ou "espaço"')
+            i = sha256(f'maqqef {coluna} {x["linha"]} {x["palavra"]}'.encode())[:10]
+            out.append(dict(x, id=i, votos={'revisor-1': x['sinal'], **votos.pop(i, {})}))
+    if votos:
+        raise SystemExit(f'{coluna}/divisao: decisões sem lugar em divisao.csv: {", ".join(sorted(votos))}')
+    return out
+
+
+SINAIS_DIVISAO = ('maqqef', 'espaço')
+
+
+def acha_palavra(coluna, sinais, x):
+    """(início, fim) da palavra de divisao.csv, que tem de estar uma única vez naquela linha."""
+    achadas = [(a, b) for a, b in palavras(sinais) if sinais[a]['linha'] == x['linha'] and ''.join(s['c'] for s in sinais[a:b]) == x['palavra']]
+    if not achadas:                     # a leitura crua pode trazer uma letra que depois se corrigiu
+        achadas = [(a, b) for a, b in palavras(sinais) if sinais[a]['linha'] == x['linha'] and b - a == len(x['palavra']) and sum(s['c'] != c for s, c in zip(sinais[a:b], x['palavra'])) == 1]
+    if len(achadas) != 1:
+        raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} não se acha uma única vez')
+    return achadas[0]
+
+
+def divisao(coluna, final, completa=lambda x, k: x):
+    """Põe ou tira o maqqef onde uma pessoa viu na foto o contrário do controle.
+
+    Sem o maqqef, a palavra passa a ter acento próprio: o traço sob a tônica, que o controle conta como gaʿya, é merkha."""
+    for x in lugares_divisao(coluna):
+        a, b = acha_palavra(coluna, final, x)
+        sinal = x['votos'].get('desempate', x['sinal'])
+        if x['nota'] and sinal == x['sinal']:
+            final[b - 1]['notas'] = final[b - 1].get('notas', []) + [completa((x['nota'], x['nota_en']), b - 1)]
+        tinha = '\u05be' in final[b - 1]['s']
+        if sinal == 'maqqef':
+            final[b - 1]['s'] = final[b - 1]['s'] | {'\u05be'}
+            continue
+        final[b - 1]['s'] = final[b - 1]['s'] - {'\u05be'}
+        traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
+        if tinha and len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
+            final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+
+
+def pendencias_divisao(coluna):
+    """[(id, motivo)] dos maqqef que ainda não têm um segundo revisor de acordo."""
+    out = []
+    for x in lugares_divisao(coluna):
+        v = x['votos']
+        outros = [t for r, t in v.items() if r not in ('revisor-1', 'desempate')]
+        vale = v.get('desempate', x['sinal'])
+        if vale in outros and ('desempate' in v or set(outros) == {vale}):
+            continue
+        contra = sum(t != x['sinal'] for t in outros)
+        out.append((x['id'], MAIORIA if contra > 1 and contra > len(outros) - contra + 1 and 'desempate' not in v else DISCORDA if contra else 'falta um segundo revisor'))
     return out
 
 
@@ -856,6 +935,28 @@ def certezas(col, div):
     return out
 
 
+# Onde o leitor A, contra o B e o controle, já se mostrou certo: 57 de 58 pontos que uma pessoa decidiu pela foto (27/12/2026).
+SEGUE_A = .98
+AMOSTRA_A = 6                                             # quantos deles vão à primeira revisão de cada livro
+
+
+def segue_a(d):
+    """O ponto é um dos três em que Leningrado e o leitor treinado com ele têm hábito diferente do de Alepo? O Nome com ḥolam no he,
+    אדנָי sem ḥolam, e ḥatef onde o controle tem sheva. O contrário, A com sheva e o controle com ḥatef, não entra: ali A errou."""
+    if d['camadas'] == 'qere' or '[' not in d['contexto']:
+        return False
+    a, k = (ler_sinais('' if t in ('', '∅') else t) for t in (d['A'], d['controle']))
+    if len(a) != 1 or len(k) != 1 or a[0]['c'] != k[0]['c'] or a[0]['duvida']:
+        return False
+    a, k, c, (antes, depois) = a[0]['s'], k[0]['s'], a[0]['c'], re.fullmatch(r'(.*?)\[.*\](.*)', d['contexto'], re.S).groups()
+    so = lambda t: ''.join(x for x in t if 'א' <= x <= 'ת')
+    if '\u05b9' in a and '\u05b9' not in k:
+        return c == 'ה' and so(antes).endswith('י') and so(depois) == 'וה'
+    if '\u05b9' in k and '\u05b9' not in a:
+        return c == 'ד' and so(antes).endswith('א') and so(depois) == 'ני' and '\u05b8' in depois.split('י')[0]
+    return bool(a & (SHEVAS - {'\u05b0'})) and '\u05b0' in k
+
+
 def triar(col, div, ev=None):
     """Preenche 'classe', 'triagem' e o valor aceito em cada divergência."""
     t = arranjo(col).get('triagem')
@@ -864,6 +965,9 @@ def triar(col, div, ev=None):
     for d in div:
         if cz is not None and d['camadas'] != 'qere' and d['tipo'] != 'lacuna':
             valor, p, pe, pl = cz[d['id']]
+            d['_segue_a'] = segue_a(d)
+            if d['_segue_a']:
+                valor, p = d['A'], max(p, SEGUE_A) if valor == d['A'] else SEGUE_A
             d.update(classe='', _valor=valor, triagem='certeza', certeza=p, certeza_exame=pe, certeza_leitores=pl, _marca=arranjo(col)['certeza']['marca'])
             continue
         cl, valor = classificar(d, col, ex)
@@ -995,7 +1099,8 @@ def _resolver(col, ev=None):
     A, B, C, dono, ab, ac, _ = dados
     div, dec = triar(col, divergencias(col, dados), ev), decisoes(col['coluna'])
     # no arranjo sem revisor: uma pessoa já decidiu todos os pontos abaixo da marca desta coluna (ou não havia nenhum)?
-    visto = os.path.isdir(P('decisoes', col['coluna'])) and all(d['id'] in dec for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'])
+    pasta = P('decisoes', col['coluna'])
+    visto = os.path.isdir(pasta) and any(x.endswith('.csv') for x in os.listdir(pasta)) and all(d['id'] in dec for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'])
     for d in div:
         d['_visto'] = visto
     notas, divq, lida = divergencias_qere(col, dados)
@@ -1054,6 +1159,10 @@ def _resolver(col, ev=None):
         if len(novo) < len(velho) and any(s['novo'] for s in velho[len(novo):]) and pos < len(A):
             A[pos] = dict(A[pos], novo=True)
     final += A[pos:]
+    # no nome divino, o ponto do ḥolam fica entre o he e o vav: se o vav já tem vogal, o ponto é do he
+    for h, v in zip(final, final[1:]):
+        if h['c'] == 'ה' and v['c'] == 'ו' and '\u05b9' in v['s'] and v['s'] & VOGAIS - {'\u05b9', '\u05bc'}:
+            h['s'], v['s'] = h['s'] | {'\u05b9'}, v['s'] - {'\u05b9'}
     for lin, x in releituras(col['coluna']).items():
         na = [i for i, s in enumerate(A) if s['linha'] == lin]
         i = max((i for i in na if A[i]['duvida']), default=None)
@@ -1076,8 +1185,12 @@ def _resolver(col, ev=None):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
+    divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
         nivel = 2 if visto else 1
+    falta = pendencias_divisao(col['coluna'])
+    if falta:
+        nivel, pend = min(nivel, 3), pend + falta
     return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
 
 
@@ -1488,6 +1601,7 @@ def notas_livro(osisid):
            'provisorio': ('um revisor humano decidiu todos os pontos apontados; falta um segundo revisor', 'one human reviewer decided every flagged point; a second reviewer is still needed'),
            'revisto': ('dois revisores independentes concordam em todos os pontos, ou uma terceira pessoa desempatou', 'two independent reviewers agree on every flagged point, or a third person settled it')}[nivel]
     onde = lambda: ', '.join(dict.fromkeys(v.split('.', 1)[1].replace('.', ':') for v in q['duvidas']))
+    sem_nota = any(any(s['duvida'] for s in m[0][a:b]) and not any(s.get('notas') for s in m[0][a:b]) for a, b in palavras(m[0]))
     mudou = lambda campo, titulo: f'\n- {titulo}: {livro[campo]}' if livro.get(campo) else ''
     print(f"""**Situação: {POR_EXTENSO.get(nivel, nivel)}** ({diz[0]}).
 **Status: {en}** ({diz[1]}).
@@ -1497,7 +1611,7 @@ def notas_livro(osisid):
 {livro['nome'] + (', em tudo o que resta dele, transcrito' if any(q['corte']) else ', inteiro, transcrito')} das fotografias do Códice de Alepo: {q['versiculos']} versículos, {q['palavras']} palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
-{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto, com nota' if q['duvidas'] else ''}.
+{'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto' + ('' if sem_nota else ', com nota') if q['duvidas'] else ''}.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
@@ -1507,7 +1621,7 @@ def notas_livro(osisid):
 {'All that survives of ' + livro['nome_en'] if any(q['corte']) else livro['nome_en'] + ', complete'}, transcribed from photographs of the Aleppo Codex: {q['versiculos']} verses, {q['palavras']} words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
-{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text, with a note' if q['duvidas'] else ''}.
+{'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text' + ('' if sem_nota else ', with a note') if q['duvidas'] else ''}.
 - Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
 - {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
@@ -1630,6 +1744,10 @@ def pagina_livro(livro, ev=None, primeira=False):
     F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
     v = lambda t: [(s['c'], forma(s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t)]
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
+    amostra = set()
+    if primeira:
+        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a')]
+        amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
     for n in livro['colunas'].split():
         col = cols[n]
         dados = preparar(col)
@@ -1638,13 +1756,15 @@ def pagina_livro(livro, ev=None, primeira=False):
         verso = lambda i: dono[min(projetar(inverter(ac), min(i, len(S) - 1)), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
         div = triar(col, divergencias(col, dados), ev)
         quais = duvidosos(col, dados, div, dec, v)
+        if primeira:                                        # uma amostra do que a regra decidiu, para ela continuar sendo conferida
+            quais |= {d['id'] for d in div if d.get('_segue_a') and d['id'] in amostra}
         for d in div:
             if d['tipo'] == 'lacuna' or d['id'] not in quais:
                 continue
             i1, i2 = d['_i']
             fim = ''.join(sorted(ler_sinais(d['A'])[-1]['s'] & F)) if d['A'] else ''
             ops = {}
-            for t in (d['A'], d['B'], d['controle']):
+            for t in (d['A'], d['B'], d['controle']) if len({str(v(t)) for t in (d['A'], d['B'], d['controle'])}) > 1 else (d['A'], outra_leitura(col, d)):
                 m = limpa(t)
                 if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
                     g = ler_sinais(m)
@@ -1667,12 +1787,23 @@ def pagina_livro(livro, ev=None, primeira=False):
         for d in divergencias_qere(col, dados)[1]:
             i = d['_ch'][0]
             r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
-            m0, m1 = int(col['margem_x']), int(col['margem_x']) + int(col['margem_l'])
+            m0, m1 = max(0, int(col['margem_x']) - 160), int(col['margem_x']) + int(col['margem_l'])      # a nota pode começar antes da margem medida
             if int(col['x']) < .2 * int(col['largura']):       # a terceira coluna tem notas também na margem de fora, à esquerda
                 m0 = 0
             ops = {d['controle'], d['contexto'] and ''.join(x for x in d['contexto'] if 'א' <= x <= 'ת'), SEM_NOTA, ILEGIVEL}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
-                          'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1]})
+                          'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1],
+                          'e': [m0, int(col['x']) + 260]})      # a margem da esquerda, que também traz qere
+        for x in () if primeira else lugares_divisao(n):         # há maqqef? o retângulo vai da última letra da palavra à primeira da seguinte
+            a, b = acha_palavra(n, S, x)
+            r_, h, l = caixa(col, S, onde, x['linha'], b - 1, b)
+            if b < len(S) and S[b]['linha'] == x['linha']:
+                esq = caixa(col, S, onde, x['linha'], b, b + 1)[0][0]
+            else:
+                esq = max(0, r_[0] - 110)
+            seg = next((q for q in palavras(S) if q[0] == b), None)
+            itens.append({'k': f'{n}:{x["id"]}', 'v': verso(b - 1), 'm': 1, 'a': limpa(''.join(map(grupo, S[a:b]))) if ''.join(s['c'] for s in S[a:b]) == x['palavra'] else x['palavra'], 'b': limpa(''.join(map(grupo, S[slice(*seg)]))) if seg else '',
+                          'o': [('\u05be', 'maqqef'), (' ', 'espaço')], 'f': url, 'w': int(col['largura']), 'r': [esq, *r_[1:]], 'h': h, 'l': l})
     dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens, **({'primeira': 1} if primeira else {})}
     with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
         t = f.read()
@@ -1714,6 +1845,12 @@ def reexames(livro):
     for n in livro['colunas'].split():
         col, dec = cols[n], decisoes(n)
         falta = {p[0] for p in resolver(col)[3] if p[1] == MAIORIA}
+        for x in lugares_divisao(n):
+            if x['id'] in falta:
+                S, dono, ac = (preparar(col)[k] for k in (0, 3, 5))
+                v = dono[min(projetar(inverter(ac), acha_palavra(n, S, x)[0]), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
+                contra = next(t for t in SINAIS_DIVISAO if t != x['sinal'])
+                out.append((f'{n}:{x["id"]}', v, x['palavra'], x['sinal'], contra, sum(t == contra for t in x['votos'].values())))
         if not falta:
             continue
         dados = preparar(col)
@@ -1774,12 +1911,15 @@ def importar(caminho, login, conferir=False, reexame=False):
             cegos.append(ha[k]['v'])
         else:
             try:                                            # recusa o que não é leitura
-                valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)
+                if ha[k].get('m'):
+                    assert t in SINAIS_DIVISAO
+                else:
+                    valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)
             except (SystemExit, Exception):
                 ruins.append(ha[k]['v'])
                 continue
             c, i = k.split(':')
-            por.setdefault(c, []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
+            por.setdefault(c + ('/divisao' if ha[k].get('m') else ''), []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
     n = sum(map(len, por.values()))
     for c, ls in por.items() if not conferir else ():
         s = io.StringIO()
@@ -1963,6 +2103,8 @@ def registrar(nome, letra, leitor, versao, instrucao=None, **extra):
         raise SystemExit('uso: registrar COLUNA A|B|A-margem|B-margem LEITOR VERSAO')
     guia = 'margem.md' if 'margem' in letra else 'leitura.md'
     S = leitura(nome, 'A' if 'margem' in letra and continua(nome, letra[0]) else letra[0])
+    if guia == 'margem.md' and continua(nome, 'A'):          # leitura sem espaços: as palavras vêm do controle
+        S = preparar(col)[0]
     if not S or guia == 'margem.md' and margem(nome, letra[0], S) is None:
         raise SystemExit('a leitura está vazia; se a margem não traz qere, escreva "nenhuma"')
     if os.path.exists(P('leituras', nome, letra + '.json')):

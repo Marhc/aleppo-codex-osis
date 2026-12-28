@@ -8,8 +8,8 @@
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.34">
 <verse osisID="Ezek.34.29"><milestone type="line" n="1"/>כְּלִמַּ֥ת הַגּוֹיִֽם</verse>
-<verse osisID="Ezek.34.30">וְיָדְע֗וּ כִּ֣י אֲנִ֧י <milestone type="line" n="2"/>יְהוָ֛ה אֱלֹהֵיהֶ֖ם אִתָּ֑ם וְהֵ֗מָּה <milestone type="line" n="3"/>עַמִּי֙ בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם <seg type="x-duvidosa">אֲדֹנָ֥י</seg> <milestone type="line" n="4"/>יְהוִֽה</verse>
-<verse osisID="Ezek.34.31">וְאַתֵּ֥ן צֹאנִ֛י צֹ֥אן <milestone type="line" n="5"/>מַרְעִיתִ֖י אָדָ֣ם אַתֶּ֑ם אֲנִי֙ <milestone type="line" n="6"/>אֱלֹ֣הֵיכֶ֔ם נְאֻ֖ם <seg type="x-duvidosa">אֲדֹנָ֥י</seg> <seg type="x-duvidosa">יְהוִֽה</seg></verse>
+<verse osisID="Ezek.34.30">וְיָדְע֗וּ כִּ֣י אֲנִ֧י <milestone type="line" n="2"/>יְהוָ֛ה אֱלֹהֵיהֶ֖ם אִתָּ֑ם וְהֵ֗מָּה <milestone type="line" n="3"/>עַמִּי֙ בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדנָ֥י <milestone type="line" n="4"/>יְהֹוִֽה</verse>
+<verse osisID="Ezek.34.31">וְאַתֵּ֥ן צֹאנִ֛י צֹ֥אן <milestone type="line" n="5"/>מַרְעִיתִ֖י אָדָ֣ם אַתֶּ֑ם אֲנִי֙ <milestone type="line" n="6"/>אֱלֹ֣הֵיכֶ֔ם נְאֻ֖ם אֲדנָ֥י <seg type="x-duvidosa">יְהוִֽה</seg></verse>
 </chapter>
 </div>
 </osisText>

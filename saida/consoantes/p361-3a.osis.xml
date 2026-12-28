@@ -8,8 +8,8 @@
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.34">
 <verse osisID="Ezek.34.29"><milestone type="line" n="1"/>כלמת הגוים</verse>
-<verse osisID="Ezek.34.30">וידעו כי אני <milestone type="line" n="2"/>יהוה אלהיהם אתם והמה <milestone type="line" n="3"/>עמי בית ישראל נאם <seg type="x-duvidosa">אדני</seg> <milestone type="line" n="4"/>יהוה</verse>
-<verse osisID="Ezek.34.31">ואתן צאני צאן <milestone type="line" n="5"/>מרעיתי אדם אתם אני <milestone type="line" n="6"/>אלהיכם נאם <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Ezek.34.30">וידעו כי אני <milestone type="line" n="2"/>יהוה אלהיהם אתם והמה <milestone type="line" n="3"/>עמי בית ישראל נאם אדני <milestone type="line" n="4"/>יהוה</verse>
+<verse osisID="Ezek.34.31">ואתן צאני צאן <milestone type="line" n="5"/>מרעיתי אדם אתם אני <milestone type="line" n="6"/>אלהיכם נאם אדני <seg type="x-duvidosa">יהוה</seg></verse>
 </chapter>
 </div>
 </osisText>

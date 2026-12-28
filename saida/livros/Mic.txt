@@ -10,7 +10,7 @@ Mic 5:3	וְעָמַ֗ד וְרָעָה֙ בְּעֹ֣ז יְהוָ֔ה בִּג
 Mic 5:4	וְהָיָ֥ה זֶ֖ה שָׁל֑וֹם אַשּׁ֣וּר׀ כִּֽי־יָב֣וֹא בְאַרְצֵ֗נוּ וְכִ֤י יִדְרֹךְ֙ בְּאַרְמְנוֹתֵ֔ינוּ וַהֲקֵמֹ֤נוּ עָלָיו֙ שִׁבְעָ֣ה רֹעִ֔ים וּשְׁמֹנָ֖ה נְסִיכֵ֥י אָדָֽם
 Mic 5:5	וְרָע֞וּ אֶת־אֶ֤רֶץ אַשּׁוּר֙ בַּחֶ֔רֶב וְאֶת־אֶ֥רֶץ נִמְרֹ֖ד בִּפְתָחֶ֑יהָ וְהִצִּיל֙ מֵֽאַשּׁ֔וּר כִּֽי־יָב֣וֹא בְאַרְצֵ֔נוּ וְכִ֥י יִדְרֹ֖ךְ בִּגְבוּלֵֽנוּ
 Mic 5:6	וְהָיָ֣ה׀ שְׁאֵרִ֣ית יַעֲקֹ֗ב בְּקֶ֨רֶב֙ עַמִּ֣ים רַבִּ֔ים כְּטַל֙ מֵאֵ֣ת יְהוָ֔ה כִּרְבִיבִ֖ים עֲלֵי־עֵ֑שֶׂב אֲשֶׁ֤ר לֹֽא־יְקַוֶּה֙ לְאִ֔ישׁ וְלֹ֥א יְיַחֵ֖ל לִבְנֵ֥י אָדָֽם
-Mic 5:7	וְהָיָה֩ שְׁאֵרִ֨ית יַעֲקֹ֜ב בַּגּוֹיִ֗ם בְּקֶ֨רֶב֙ עַמִּ֣ים רַבִּ֔ים כְּאַרְיֵה֙ בְּבַהֲמ֣וֹת יַ֔עַר כִּכְפִ֖יר בְּעֶדְרֵי צֹ֑אן אֲשֶׁ֧ר אִם עָבַ֛ר וְרָמַ֥ס וְטָרַ֖ף וְאֵ֥ין מַצִּֽיל
+Mic 5:7	וְהָיָה֩ שְׁאֵרִ֨ית יַעֲקֹ֜ב בַּגּוֹיִ֗ם בְּקֶ֨רֶב֙ עַמִּ֣ים רַבִּ֔ים כְּאַרְיֵה֙ בְּבַהֲמ֣וֹת יַ֔עַר כִּכְפִ֖יר בְּעֶדְרֵי־צֹ֑אן אֲשֶׁ֧ר אִם עָבַ֛ר וְרָמַ֥ס וְטָרַ֖ף וְאֵ֥ין מַצִּֽיל
 Mic 5:8	תָּרֹ֥ם יָדְךָ֖ עַל־צָרֶ֑יךָ וְכָל־אֹיְבֶ֖יךָ יִכָּרֵֽתוּ
 Mic 5:9	וְהָיָ֤ה בַיּוֹם־הַהוּא֙ נְאֻם־יְהוָ֔ה וְהִכְרַתִּ֥י סוּסֶ֖יךָ מִקִּרְבֶּ֑ךָ וְהַאֲבַדְתִּ֖י מַרְכְּבֹתֶֽיךָ
 Mic 5:10	וְהִכְרַתִּ֖י עָרֵ֣י אַרְצֶ֑ךָ וְהָרַסְתִּ֖י כָּל־מִבְצָרֶֽיךָ
@@ -56,8 +56,10 @@ Mic 7:19	יָשׁ֣וּב יְרַחֲמֵ֔נוּ יִכְבֹּ֖שׁ עֲוֺ
 Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְאַבְרָהָ֑ם אֲשֶׁר־נִשְׁבַּ֥עְתָּ לַאֲבֹתֵ֖ינוּ מִ֥ימֵי קֶֽדֶם
 
 # Notas / Notes
+# Mic 5:2 בְּנֵ֥י: Entre esta palavra e a seguinte há um resto de tinta castanha, que pode parecer um maqqef apagado; transcrevemos sem ele. Leningrado: בְּנֵ֥י. / Between this word and the next there is a remnant of brown ink, which may look like a faded maqqef; we transcribe without it. Leningrad: בְּנֵ֥י.
 # Mic 5:3 וְישָׁ[..]: A linha está muito borrada, e as duas letras depois do shin não se leem. O yod está sem sinais legíveis. Leningrado: וְיָשָׁ֕בוּ. / The line is badly blurred, and the two letters after the shin cannot be read. No signs are legible on the yod. Leningrad: וְיָשָׁ֕בוּ.
+# Mic 5:7 אִם: Um fio de tinta liga esta palavra à seguinte e pode parecer um maqqef; transcrevemos sem ele. Leningrado: אִם. / A thread of ink joins this word to the next and may look like a maqqef; we transcribe without it. Leningrad: אִם.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
-# Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere. Leningrad: כִּ֣י.
+# Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere; transcrevemos como ḥireq, porque o segundo ponto é de outra cor. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere; we transcribe it as ḥireq, because the second dot is of another colour. Leningrad: כִּ֣י.
 # Mic 6:15 וְלא־: Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא. / No ḥolam is visible in the word. Leningrad: וְלֹא.
 # Mic 7:3 כַּפַ֨יִם֙: Nenhum daguesh se distingue no pe. Leningrado: כַּפַּ֨יִם֙. / No dagesh can be made out in the pe. Leningrad: כַּפַּ֨יִם֙.

@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p393-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Amos">
 <chapter osisID="Amos.5">
 <verse osisID="Amos.5.19"><milestone type="line" n="1"/>איש מפני הארי ופגעו הדב <milestone type="line" n="2"/>ובא הבית וסמך ידו על הקיר <milestone type="line" n="3"/>ונשכו הנחש</verse>
-<verse osisID="Amos.5.20">הלא חשך יום <milestone type="line" n="4"/>יהוה ולא אור ואפל ולא <milestone type="line" n="5"/><seg type="x-duvidosa">נגה</seg> לו</verse>
+<verse osisID="Amos.5.20">הלא חשך יום <milestone type="line" n="4"/>יהוה ולא אור ואפל ולא <milestone type="line" n="5"/>נגה<note type="x-leitura" xml:lang="pt">O traço sob o guímel é inclinado e pode parecer um tipeḥa; transcrevemos como gaʿya, porque o acento da palavra já está no nun. Leningrado: נֹ֥גַֽהּ.</note><note type="x-leitura" xml:lang="en">The stroke under the gimel is slanted and may look like a ṭipeḥa; we transcribe it as gaʿya, because the accent of the word is already on the nun. Leningrad: נֹ֥גַֽהּ.</note> לו</verse>
 <verse osisID="Amos.5.21">שנאתי מאסתי <milestone type="line" n="6"/>חגיכם ולא אריח בעצרתיכם</verse>
 <verse osisID="Amos.5.22"><milestone type="line" n="7"/>כי אם תעלו לי עלות <milestone type="line" n="8"/>ומנחתיכם לא ארצה ושלם <milestone type="line" n="9"/>מריאיכם לא אביט</verse>
 <verse osisID="Amos.5.23">הסר <milestone type="line" n="10"/>מעלי המון שריך וזמרת <milestone type="line" n="11"/>נבליך לא אשמע</verse>
@@ -19,8 +19,8 @@
 </chapter>
 <chapter osisID="Amos.6">
 <verse osisID="Amos.6.1"><milestone type="line" n="21"/>הוי השאננים בציון והבטחים <milestone type="line" n="22"/>בהר שמרון נקבי ראשית <milestone type="line" n="23"/>הגוים ובאו להם בית ישראל</verse>
-<verse osisID="Amos.6.2"><milestone type="line" n="24"/>עברו כלנה <seg type="x-duvidosa">וראו</seg> ולכו משם <milestone type="line" n="25"/>חמת רבה ורדו גת <seg type="x-duvidosa">פלשתים</seg> <milestone type="line" n="26"/>הטובים מן הממלכות האלה <milestone type="line" n="27"/>אם רב גבולם מגבלכם</verse>
-<verse osisID="Amos.6.3"><milestone type="line" n="28"/><seg type="x-duvidosa">המנדים</seg> ליום רע <seg type="x-duvidosa">ותגישון</seg></verse>
+<verse osisID="Amos.6.2"><milestone type="line" n="24"/>עברו כלנה <seg type="x-duvidosa">וראו</seg><note type="x-leitura" xml:lang="pt">Os dois pontos sobre o alef estão borrados e podem parecer um qadma; transcrevemos como zaqef, porque ainda se distinguem os dois. Leningrado: וּרְא֔וּ.</note><note type="x-leitura" xml:lang="en">The two dots above the alef are blurred and may look like a qadma; we transcribe them as zaqef, because the two can still be told apart. Leningrad: וּרְא֔וּ.</note> ולכו משם <milestone type="line" n="25"/>חמת רבה ורדו גת פלשתים <milestone type="line" n="26"/>הטובים מן הממלכות האלה <milestone type="line" n="27"/>אם רב גבולם מגבלכם</verse>
+<verse osisID="Amos.6.3"><milestone type="line" n="28"/>המנדים ליום רע ותגשון</verse>
 </chapter>
 </div>
 </osisText>

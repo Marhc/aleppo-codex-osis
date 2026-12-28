@@ -8,7 +8,7 @@
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.23">
 <verse osisID="Isa.23.8"><milestone type="line" n="1"/>נִכְבַּדֵּי־אָֽרֶץ</verse>
-<verse osisID="Isa.23.9">יְהוָ֥ה <seg type="x-duvidosa">צְבָא֖וֹת</seg> <milestone type="line" n="2"/>יְעָצָ֑הּ <seg type="x-duvidosa">לְחַלֵּל֙</seg> גְּא֣וֹן כָּל־<seg type="x-duvidosa">צְבִ֔י</seg> <milestone type="line" n="3"/>לְהָקֵ֖ל כָּל־נִכְבַּדֵּי־אָֽרֶץ</verse>
+<verse osisID="Isa.23.9">יְהוָ֥ה צֲבָא֖וֹת <milestone type="line" n="2"/>יְעָצָ֑הּ <seg type="x-duvidosa">לְחַלֵּל֙</seg> גְּא֣וֹן כָּל־<seg type="x-duvidosa">צְבִ֔י</seg> <milestone type="line" n="3"/>לְהָקֵ֖ל כָּל־נִכְבַּדֵּי־אָֽרֶץ</verse>
 <verse osisID="Isa.23.10"><milestone type="line" n="4"/>עִבְרִ֥י אַרְצֵ֖ךְ כַּיְאֹ֑ר בַּת־<milestone type="line" n="5"/>תַּרְשִׁ֕ישׁ אֵ֖ין מֵ֥זַח עֽוֹד</verse>
 <verse osisID="Isa.23.11">יָדוֹ֙ <milestone type="line" n="6"/>נָטָ֣ה עַל־הַיָּ֔ם הִרְגִּ֖יז מַמְלָכ֑וֹת <milestone type="line" n="7"/>יְהוָה֙ צִוָּ֣ה אֶל־כְּנַ֔עַן לַשְׁמִ֖ד <milestone type="line" n="8"/>מָעֻזְנֶֽיהָ</verse>
 <verse osisID="Isa.23.12">וַיֹּ֕אמֶר <seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">תוֹסִ֥יפִי</seg> <milestone type="line" n="9"/>ע֖וֹד לַעְל֑וֹז הַֽמְעֻשָּׁקָ֞ה <milestone type="line" n="10"/>בְּתוּלַ֣ת בַּת־צִיד֗וֹן <seg type="x-ketiv">כִּתִּיים֙</seg><note type="variant" subType="x-incerta"><catchWord>כתיים</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/><seg type="x-duvidosa">ק֣וּמִי</seg> עֲבֹ֔רִי גַּם־שָׁ֖ם לֹא־<milestone type="line" n="12"/><seg type="x-duvidosa">יָנ֥וּחַ</seg> לָֽךְ</verse>

@@ -48,7 +48,7 @@ Joel 2:21	אַל־תִּֽירְאִ֖י אֲדָמָ֑ה גִּ֣ילִי וּ�
 Joel 2:22	אַל־תִּֽירְאוּ֙ בַּהֲמ֣וֹת שָׂדַ֔י כִּ֥י דָשְׁא֖וּ נְא֣וֹת מִדְבָּ֑ר כִּי־עֵץ֙ נָשָׂ֣א פִרְי֔וֹ תְּאֵנָ֥ה וָגֶ֖פֶן נָתְנ֥וּ חֵילָֽם
 Joel 2:23	וּבְנֵ֣י צִיּ֗וֹן גִּ֤ילוּ וְשִׂמְחוּ֙ בַּיהוָ֣ה אֱלֹהֵיכֶ֔ם כִּֽי־נָתַ֥ן לָכֶ֛ם אֶת־הַמּוֹרֶ֖ה לִצְדָקָ֑ה וַיּ֣וֹרֶד לָכֶ֗ם גֶּ֛שֶׁם מוֹרֶ֥ה וּמַלְק֖וֹשׁ בָּרִאשֽׁוֹן
 Joel 2:24	וּמָלְא֥וּ הַגֳּרָנ֖וֹת בָּ֑ר וְהֵשִׁ֥יקוּ הַיְקָבִ֖ים תִּיר֥וֹשׁ וְיִצְהָֽר
-Joel 2:25	וְשִׁלַּמְתִּ֤י לָכֶם֙[?] אֶת־הַשָּׁנִ֔ים אֲשֶׁר֙ [..]ל הָאַרְבֶּ֔ה הַיֶּ֖לֶק וְהֶחָסִ֣יל וְהַגָּזָ֑ם חֵילִי֙ הַגָּד֔וֹל אֲשֶׁ֥ר שִׁלַּ֖חְתִּי בָּכֶֽם
+Joel 2:25	וְשִׁלַּמְתִּ֤י לָכֶם֙[?] אֶת הַשָּׁנִ֔ים אֲשֶׁר֙ [..]ל הָאַרְבֶּ֔ה הַיֶּ֖לֶק וְהֶחָסִ֣יל וְהַגָּזָ֑ם חֵילִי֙ הַגָּד֔וֹל אֲשֶׁ֥ר שִׁלַּ֖חְתִּי בָּכֶֽם
 Joel 2:26	וַאֲכַלְתֶּ֤ם אָכוֹל֙ וְשָׂב֔וֹעַ וְהִלַּלְתֶּ֗ם[?] אֶת־שֵׁ֤ם יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־עָשָׂ֥ה עִמָּכֶ֖ם לְהַפְלִ֑יא וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם
 Joel 2:27	וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָאֵל֙ אָ֔נִי וַאֲנִ֛י יְהוָ֥ה אֱלֹהֵיכֶ֖ם וְאֵ֣ין ע֑וֹד וְלֹא־יֵבֹ֥שׁוּ עַמִּ֖י לְעוֹלָֽם
 Joel 3:1	וְהָיָ֣ה אַחֲרֵי־כֵ֗ן אֶשְׁפּ֤וֹךְ אֶת־רוּחִי֙ עַל־כָּל־בָּשָׂ֔ר וְנִבְּא֖וּ בְּנֵיכֶ֣ם וּבְנוֹתֵיכֶ֑ם זִקְנֵיכֶם֙ חֲלֹמ֣וֹת יַחֲלֹמ֔וּן בַּח֣וּרֵיכֶ֔ם חֶזְיֹנ֖וֹת יִרְאֽוּ
@@ -59,7 +59,7 @@ Joel 3:5	וְהָיָ֗ה כֹּ֧ל אֲשֶׁר־יִקְרָ֛א בְּשֵׁ
 Joel 4:1	כִּ֗י הִנֵּ֛ה בַּיָּמִ֥ים הָהֵ֖מָּה וּבָעֵ֣ת הַהִ֑יא אֲשֶׁ֥ר אָשִׁ֛וב אֶת־שְׁב֥וּת יְהוּדָ֖ה וִירוּשָׁלִָֽם
 Joel 4:2	וְקִבַּצְתִּי֙ אֶת־כָּל־הַגּוֹיִ֔ם וְה֣וֹרַדְתִּ֔ים אֶל־עֵ֖מֶק יְהוֹשָׁפָ֑ט וְנִשְׁפַּטְתִּ֨י עִמָּ֜ם שָׁ֗ם עַל־עַמִּ֨י וְנַחֲלָתִ֤י יִשְׂרָאֵל֙ אֲשֶׁ֣ר פִּזְּר֣וּ בַגּוֹיִ֔ם וְאֶת־אַרְצִ֖י חִלֵּֽקוּ
 Joel 4:3	וְאֶל־עַמִּ֖י יַדּ֣וּ גוֹרָ֑ל וַ֥יִּתְּנ֤וּ הַיֶּ֨לֶד֙ בַּזּוֹנָ֔ה וְהַיַּלְדָּ֛ה מָכְר֥וּ בַיַּ֖יִן וַיִּשְׁתּֽוּ
-Joel 4:4	וְ֠גַם מָה־אַתֶּ֥ם לִי֙ צֹ֣ר וְצִיד֔וֹן וְכֹ֖ל גְּלִיל֣וֹת פְּלָ֑שֶׁת הַגְּמ֗וּל אַתֶּם֙ מְשַׁלְּמִ֣ים עָלָ֔י וְאִם־גֹּמְלִ֤ים אַתֶּם֙ עָלַ֔י קַ֣ל מְהֵרָ֔ה אָשִׁ֥יב גְּמֻלְכֶ֖ם בְּרֹאשְׁכֶֽם
+Joel 4:4	וְ֠גַם מָה־אַתֶּ֥ם לִי֙ צֹ֣ר וְצִיד֔וֹן וְכֹ֖ל גְּלִיל֣וֹת פְּלָ֑שֶׁת הַגְּמ֗וּל אַתֶּם֙ מְשַׁלְּמִ֣ים עָלָ֔י וְאִם־גֹּמְלִ֤ים אַתֶּם֙ עָלַ֔י קַ֣ל מְהֵרָ֔ה אָשִׁ֥יב גְּמֻֽלְכֶ֖ם בְּרֹאשְׁכֶֽם
 Joel 4:5	אֲשֶׁר־כַּסְפִּ֥י וּזְהָבִ֖י לְקַחְתֶּ֑ם וּמַֽחֲמַדַּי֙ הַטֹּבִ֔ים הֲבֵאתֶ֖ם לְהֵיכְלֵיכֶֽם
 Joel 4:6	וּבְנֵ֤י יְהוּדָה֙ וּבְנֵ֣י יְרוּשָׁלִַ֔ם מְכַרְתֶּ֖ם לִבְנֵ֣י הַיְּוָנִ֑ים לְמַ֥עַן הַרְחִיקָ֖ם מֵעַ֥ל גְּבוּלָֽם
 Joel 4:7	הִנְנִ֣י מְעִירָ֔ם מִ֨ן־הַמָּק֔וֹם אֲשֶׁר־מְכַרְתֶּ֥ם אֹתָ֖ם שָׁ֑מָּה וַהֲשִׁבֹתִ֥י גְמֻ֥לְכֶ֖ם בְּרֹאשְׁכֶֽם
@@ -80,8 +80,8 @@ Joel 4:21	וְנִקֵּ֖יתִי דָּמָ֣ם לֹֽא־נִקֵּ֑יתִי
 
 # Notas / Notes
 # Joel 2:2 וַאֲפֵלָ֗ה: Dentro do lamed há um ponto castanho, da cor das manchas em volta; pode ser um daguesh. Omitido nesta transcrição. Leningrado: וַאֲפֵלָ֗ה. / Inside the lamed there is a brown dot, the colour of the stains around it; it may be a dagesh. Omitted in this transcription. Leningrad: וַאֲפֵלָ֗ה.
-# Joel 2:20 הַצְּפוֹנִ֞י: O vav e o nun têm os topos unidos por uma mancha e, juntos, parecem um tav. Leningrado: הַצְּפוֹנִ֞י. / The tops of the vav and the nun are joined by a stain, and together they look like a tav. Leningrad: הַצְּפוֹנִ֞י.
-# Joel 2:20 בָאְשׁ֗וֹ: A primeira letra pode parecer um kaf. Leningrado: בָאְשׁ֗וֹ. / The first letter may look like a kaf. Leningrad: בָאְשׁ֗וֹ.
+# Joel 2:20 הַצְּפוֹנִ֞י: O vav e o nun têm os topos unidos por uma mancha e, juntos, parecem um tav; transcrevemos como vav e nun, porque é a mancha que une as duas letras. Leningrado: הַצְּפוֹנִ֞י. / The tops of the vav and the nun are joined by a stain, and together they look like a tav; we transcribe them as vav and nun, because it is the stain that joins the two letters. Leningrad: הַצְּפוֹנִ֞י.
+# Joel 2:20 בָאְשׁ֗וֹ: A primeira letra pode parecer um kaf; transcrevemos como bet, porque com kaf a palavra não existiria. Leningrado: בָאְשׁ֗וֹ. / The first letter may look like a kaf; we transcribe it as bet, because with kaf the word would not exist. Leningrad: בָאְשׁ֗וֹ.
 # Joel 2:25 לָכֶם֙: Uma mancha cobre o lugar do sinal sob o lamed; vê-se nela a sombra de um qamats. Leningrado: לָכֶם֙. / A stain covers the place of the sign under the lamed; the shadow of a qamats is visible in it. Leningrad: לָכֶם֙.
 # Joel 2:25 [..]ל: Uma mancha cobre as duas primeiras letras, que não se leem. Leningrado: אָכַ֣ל. / A stain covers the first two letters, which cannot be read. Leningrad: אָכַ֣ל.
 # Joel 2:26 וְהִלַּלְתֶּ֗ם: A forma do acento sobre o tav é incerta; transcrito como revia. Leningrado: וְהִלַּלְתֶּ֗ם. / The shape of the accent above the tav is uncertain; transcribed as revia. Leningrad: וְהִלַּלְתֶּ֗ם.

@@ -1,11 +1,17 @@
 name: verificar
-on: [push, pull_request]
+# a cada envio, no Python novo; uma vez por semana, ou à mão, no 3.9, o mais antigo que o README promete aceitar
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
 jobs:
   verificar:
     runs-on: ubuntu-24.04
     strategy:
       matrix:
-        python: ['3.9', '3.13']
+        python: ${{ fromJSON((github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '["3.9"]' || '["3.13"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

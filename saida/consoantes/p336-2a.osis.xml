@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.13">
-<verse osisID="Ezek.13.16"><milestone type="line" n="1"/>ואין שלם נאם <seg type="x-duvidosa">אדני</seg> <seg type="x-duvidosa">יהוה</seg></verse>
+<verse osisID="Ezek.13.16"><milestone type="line" n="1"/>ואין שלם נאם אדני <seg type="x-duvidosa">יהוה</seg></verse>
 </chapter>
 </div>
 </osisText>

@@ -1,38 +1,33 @@
 name: publicar-modelo
+# publica os modelos de leitor/publicar.csv que ainda não têm versão em Releases. Só o proprietário a dispara
 on:
   workflow_dispatch:
     inputs:
-      execucao:
-        description: número da execução de treinar-leitor ou treinar-codice que produziu o modelo
-        required: true
-      artefato:
-        description: nome do artefato com o modelo
-        default: alepo-leitor
       versao:
-        description: etiqueta da versão, por exemplo leitor-v1
-        required: true
-      notas:
-        description: arquivo com a licença e as fontes deste modelo
-        required: true
-        default: leitor/MODELO.md
+        description: uma versão da lista leitor/publicar.csv; vazio publica todas as que faltam
 permissions:
   contents: write
   actions: read
+concurrency: publicar-modelo
 jobs:
   publicar:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: ${{ inputs.artefato }}
-          path: modelo
-          run-id: ${{ inputs.execucao }}
-          github-token: ${{ github.token }}
       - env:
           GH_TOKEN: ${{ github.token }}
-          VERSAO: ${{ inputs.versao }}
-          NOTAS: ${{ inputs.notas }}
+          SO: ${{ inputs.versao }}
         run: |
-          arq=$(find modelo -name '*.safetensors'); sha256sum "$arq"
-          gh release create "$VERSAO" "$arq" --title "Leitor de Alepo ($VERSAO)" --notes-file "$NOTAS"
+          set -euo pipefail
+          achou=
+          while IFS=, read -r versao execucao artefato sha notas; do
+            if [ -n "$SO" ] && [ "$SO" != "$versao" ]; then continue; fi
+            achou=1
+            if gh release view "$versao" > /dev/null 2>&1; then echo "$versao já publicada"; continue; fi
+            gh run download "$execucao" -n "$artefato" -D "modelo/$versao"
+            arq="modelo/$versao/$artefato.safetensors"
+            echo "$sha  $arq" | sha256sum -c -
+            gh release create "$versao" "$arq" --title "Leitor de Alepo ($versao)" --notes-file "$notas" --latest=false
+            echo "$versao publicada" >> "$GITHUB_STEP_SUMMARY"
+          done < <(tail -n +2 leitor/publicar.csv)
+          [ -n "$achou" ] || { echo "$SO não está em leitor/publicar.csv"; exit 1; }

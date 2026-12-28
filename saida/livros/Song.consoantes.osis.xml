@@ -32,7 +32,7 @@
 <verse osisID="Song.2.4">הביאני <milestone type="line" n="15"/>אל בית היין ודגלו עלי <milestone type="line" n="16"/>אהבה</verse>
 <verse osisID="Song.2.5">סמכוני באשישות <milestone type="line" n="17"/>רפדוני בתפוחים כי חולת <milestone type="line" n="18"/>אהבה אני</verse>
 <verse osisID="Song.2.6">שמאלו תחת <milestone type="line" n="19"/>לראשי וימינו תחבקני</verse>
-<verse osisID="Song.2.7"><milestone type="line" n="20"/>השבעתי אתכם בנות <milestone type="line" n="21"/><seg type="x-duvidosa">ירושלם</seg> בצבאות או באילות <milestone type="line" n="22"/>השדה אם תעירו ואם <milestone type="line" n="23"/><seg type="x-duvidosa">תעוררו</seg> את האהבה עד <milestone type="line" n="24"/>שתחפץ</verse>
+<verse osisID="Song.2.7"><milestone type="line" n="20"/>השבעתי אתכם בנות <milestone type="line" n="21"/><seg type="x-duvidosa">ירושלם</seg> בצבאות או באילות <milestone type="line" n="22"/>השדה אם תעירו ואם <milestone type="line" n="23"/>תעוררו את האהבה עד <milestone type="line" n="24"/>שתחפץ</verse>
 <verse osisID="Song.2.8">קול דודי <seg type="x-duvidosa">הנה</seg> זה <milestone type="line" n="25"/>בא <seg type="x-duvidosa">מדלג</seg> על <seg type="x-duvidosa">ההרים</seg> <seg type="x-duvidosa">מקפץ</seg> <milestone type="line" n="26"/>על הגבעות</verse>
 <verse osisID="Song.2.9">דומה דודי לצבי <milestone type="line" n="27"/>או לעפר האילים הנה זה <milestone type="line" n="28"/>עומד אחר כתלנו משגיח <milestone type="column" n="590.2"/><milestone type="line" n="1"/>מן <seg type="x-duvidosa">החלנות</seg> מציץ מן <milestone type="line" n="2"/>החרכים</verse>
 <verse osisID="Song.2.10">ענה דודי ואמר <milestone type="line" n="3"/>לי קומי לך רעיתי יפתי <milestone type="line" n="4"/>ולכי לך</verse>
@@ -46,10 +46,10 @@
 </chapter>
 <chapter osisID="Song.3">
 <verse osisID="Song.3.1">על משכבי <milestone type="line" n="25"/>בלילות בקשתי את <seg type="x-duvidosa">שאהבה</seg> <milestone type="line" n="26"/>נפשי בקשתיו ולא מצאתיו</verse>
-<verse osisID="Song.3.2"><milestone type="line" n="27"/>אקומה נא <seg type="x-duvidosa">ואסובבה</seg> בעיר <milestone type="line" n="28"/>בשוקים וברחבות אבקשה <milestone type="column" n="590.3"/><milestone type="line" n="1"/>את <seg type="x-duvidosa">שאהבה</seg> נפשי בקשתיו <milestone type="line" n="2"/>ולא מצאתיו</verse>
-<verse osisID="Song.3.3">מצאוני <milestone type="line" n="3"/>השמרים <seg type="x-duvidosa">הסבבים</seg> בעיר <milestone type="line" n="4"/>את <seg type="x-duvidosa">שאהבה</seg> נפשי ראיתם</verse>
+<verse osisID="Song.3.2"><milestone type="line" n="27"/>אקומה נא ואסובבה בעיר <milestone type="line" n="28"/>בשוקים וברחבות אבקשה <milestone type="column" n="590.3"/><milestone type="line" n="1"/>את <seg type="x-duvidosa">שאהבה</seg> נפשי בקשתיו <milestone type="line" n="2"/>ולא מצאתיו</verse>
+<verse osisID="Song.3.3">מצאוני <milestone type="line" n="3"/>השמרים הסבבים בעיר <milestone type="line" n="4"/>את <seg type="x-duvidosa">שאהבה</seg> נפשי ראיתם</verse>
 <verse osisID="Song.3.4"><milestone type="line" n="5"/>כמעט שעברתי מהם עד <milestone type="line" n="6"/>שמצאתי את <seg type="x-duvidosa">שאהבה</seg> <milestone type="line" n="7"/>נפשי אחזתיו ולא ארפנו <milestone type="line" n="8"/>עד שהביאתיו אל בית <milestone type="line" n="9"/>אמי ואל חדר הורתי</verse>
-<verse osisID="Song.3.5"><milestone type="line" n="10"/>השבעתי אתכם בנות <milestone type="line" n="11"/><seg type="x-duvidosa">ירושלם</seg> בצבאות או <milestone type="line" n="12"/>באילות השדה אם תעירו <milestone type="line" n="13"/><seg type="x-duvidosa">ואם</seg> <seg type="x-duvidosa">תעוררו</seg> את האהבה <milestone type="line" n="14"/>עד שתחפץ</verse>
+<verse osisID="Song.3.5"><milestone type="line" n="10"/>השבעתי אתכם בנות <milestone type="line" n="11"/><seg type="x-duvidosa">ירושלם</seg> בצבאות או <milestone type="line" n="12"/>באילות השדה אם תעירו <milestone type="line" n="13"/><seg type="x-duvidosa">ואם</seg> תעוררו את האהבה <milestone type="line" n="14"/>עד שתחפץ</verse>
 <verse osisID="Song.3.6">מי <milestone type="line" n="15"/>זאת עלה מן המדבר <milestone type="line" n="16"/>כתימרות עשן <seg type="x-duvidosa">מקטרת</seg> <milestone type="line" n="17"/><seg type="x-duvidosa">מור</seg> ולבונה מכל אבקת <milestone type="line" n="18"/>רוכל</verse>
 <verse osisID="Song.3.7">הנה מטתו שלשלמה <milestone type="line" n="19"/>ששים גברים סביב לה <milestone type="line" n="20"/>מגברי ישראל</verse>
 <verse osisID="Song.3.8"><seg type="x-duvidosa">כלם</seg> אחזי <milestone type="line" n="21"/>חרב מלמדי מלחמה איש <milestone type="line" n="22"/>חרבו על ירכו מפחד <seg type="x-duvidosa">בלילות</seg></verse>

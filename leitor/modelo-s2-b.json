@@ -1,0 +1,7 @@
+{
+ "arquivo": "codice-s2-b.safetensors",
+ "versao": "leitor-s2-b-v1",
+ "url": "https://github.com/Marhc/aleppo-codex-osis/releases/download/leitor-s2-b-v1/codice-s2-b.safetensors",
+ "sha256": "aca398a27732ef3414f79eb7e911a187f8be7553625f188704cd92417f5c2dff",
+ "treinado_com": "leningrado"
+}

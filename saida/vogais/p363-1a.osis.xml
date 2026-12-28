@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.36">
-<verse osisID="Ezek.36.15"><milestone type="line" n="1"/>אֵלַיִךְ עוֹד כְּלִמַּת הַגּוֹיִם <milestone type="line" n="2"/>וְחֶרְפַּת עַמִּים לֹא תִשְׂאִי עוֹד <milestone type="line" n="3"/><seg type="x-ketiv"><seg type="x-duvidosa">וְגוֹיַךְ</seg></seg><note type="variant" subType="x-incerta"><catchWord>וגויך</catchWord><rdg type="x-qere-sem-nota"/></note> לֹא תַכְשִׁלִי עוֹד נְאֻם <milestone type="line" n="4"/><seg type="x-duvidosa">אֲדֹנָי</seg> <seg type="x-duvidosa">יְהוִה</seg></verse>
+<verse osisID="Ezek.36.15"><milestone type="line" n="1"/>אֵלַיִךְ עוֹד כְּלִמַּת הַגּוֹיִם <milestone type="line" n="2"/>וְחֶרְפַּת עַמִּים לֹא תִשְׂאִי עוֹד <milestone type="line" n="3"/><seg type="x-ketiv"><seg type="x-duvidosa">וְגוֹיַךְ</seg></seg><note type="variant" subType="x-incerta"><catchWord>וגויך</catchWord><rdg type="x-qere-sem-nota"/></note> לֹא תַכְשִׁלִי עוֹד נְאֻם <milestone type="line" n="4"/>אֲדנָי <seg type="x-duvidosa">יְהוִה</seg></verse>
 <verse osisID="Ezek.36.16"><milestone type="line" n="5"/>וַיְהִי דְבַר יְהוָה אֵלַי לֵאמֹר</verse>
 <verse osisID="Ezek.36.17"><milestone type="line" n="6"/>בֶּן אָדָם בֵּית יִשְׂרָאֵל יֹשְׁבִים <milestone type="line" n="7"/>עַל אַדְמָתָם וַיְטַמְּאוּ אוֹתָהּ <milestone type="line" n="8"/>בְּדַרְכָּם וּבַעֲלִילוֹתָם כְּטֻמְאַת <milestone type="line" n="9"/>הַנִּדָּה הָיְתָה דַרְכָּם לְפָנָי</verse>
 <verse osisID="Ezek.36.18"><milestone type="line" n="10"/>וָאֶשְׁפֹּךְ חֲמָתִי עֲלֵיהֶם עַל <milestone type="line" n="11"/>הַדָּם אֲשֶׁר שָׁפְכוּ עַל הָאָרֶץ <milestone type="line" n="12"/>וּבְגִלּוּלֵיהֶם טִמְּאוּהָ</verse>
