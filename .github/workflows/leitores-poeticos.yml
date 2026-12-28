@@ -38,10 +38,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for n in $PAGINAS; do
             case "$n" in ''|*[!0-9]*) echo "página inválida"; exit 1;; esac
-            python leitor/poeticos.py "$n"
+            grep "^p$n-" colunas.csv | grep -q ",salmos$" || python leitor/poeticos.py "$n"
             for c in $(grep "^p$n-" colunas.csv | grep ",salmos$" | cut -d, -f1); do
               read -r a b <<< "$(python leitor/poeticos.py --leitores "$c")"
-              python aleppo.py ler "$c" A "$a" > /dev/null; python aleppo.py ler "$c" B "$b" > /dev/null
+              [ -e "leituras/$c/A.json" ] || python aleppo.py ler "$c" A "$a" > /dev/null
+              [ -e "leituras/$c/B.json" ] || python aleppo.py ler "$c" B "$b" > /dev/null
+              [ -e "leituras/$c/prosa.json" ] || python leitor/poeticos.py --prosa "$c"
               python leitor/pesar.py "$c"
             done
             python aleppo.py verificar --entradas

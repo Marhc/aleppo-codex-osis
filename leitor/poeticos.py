@@ -2,6 +2,7 @@
 """Registra em colunas.csv as páginas dos livros poéticos: duas colunas largas, em que cada linha tem duas metades com um vão entre elas.
 
     poeticos.py PÁGINA [PÁGINA ...]     número da página no PDF do Commons
+    poeticos.py --prosa COLUNA          lê a coluna também com os leitores de prosa, para o ḥatef e o ḥolam do Nome
     poeticos.py --leitores COLUNA       que leitores A e B usar: os que não treinaram com o texto da coluna
 
 Cada metade de linha conta como uma linha, na ordem do texto, e o lugar dela na foto fica em lugares.csv. A coluna se divide onde começa
@@ -30,6 +31,20 @@ def leitores(coluna):
     if len(m) != 1:
         raise SystemExit(f'{coluna}: passa de uma metade para a outra')
     return [f'kraken-{min(m)}-{x}' for x in 'ab']
+
+
+def prosa(coluna):
+    """Lê a coluna também com os dois leitores de prosa: aleppo.py só os ouve no ḥatef e no ḥolam do Nome (veja prosa())."""
+    import executar, ler, testar as T, treinar as R
+    col, pasta, out = next(c for c in A.colunas() if c['coluna'] == coluna), A.P('trabalho'), {}
+    foto = executar.baixar_foto(col, pasta)
+    ls = ler.linhas(foto, col)
+    for ficha in ('modelo-codice-1.json', 'modelo-codice-2.json'):
+        with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
+            m = json.load(f)
+        lidas = R.leitor(T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256']))(foto, ls, R.CIMA, R.BAIXO)
+        out[m['versao']] = {q['linha']: ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) for q, t in zip(ls, lidas)}
+    A.gravar(A.P('leituras', coluna, 'prosa.json'), json.dumps({'imagem_hash': col['imagem_hash'], 'leituras': out}, ensure_ascii=False, indent=1) + '\n')
 
 
 def main(paginas):
@@ -118,4 +133,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])
+    prosa(sys.argv[2]) if sys.argv[1] == '--prosa' else print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])

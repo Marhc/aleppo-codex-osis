@@ -667,6 +667,59 @@ def pendencias_divisao(coluna):
     return out
 
 
+def prosa(col, S):
+    """{letra de A: sinais} em que os dois leitores de prosa, treinados com o near-Aleppo, viram um ḥatef, ou o ḥolam do Nome no he.
+
+    Os leitores dos livros poéticos aprenderam de outros textos dois hábitos que não são do códice: o ḥolam em todo Nome (MAM) e o sheva
+    simples onde Alepo põe ḥatef (Leningrado). Nisso, e só nisso, ouvem-se os de prosa (leituras/COLUNA/prosa.json)."""
+    p = P('leituras', col['coluna'], 'prosa.json')
+    if not arranjo(col).get('prosa') or not os.path.exists(p):
+        return {}
+    with open(p, encoding='utf-8') as f:
+        lidas = json.load(f)['leituras']
+    ver, reta = [], str.maketrans('ךםןףץ', 'כמנפצ')
+    for t in lidas.values():
+        x = {}
+        for linha, texto in t.items():
+            ks = [i for i, s in enumerate(S) if s['linha'] == linha]
+            T = ler_sinais(texto) if texto else []
+            junta = lambda q: ''.join(s['c'] for s in q).translate(reta)
+            for op, i1, i2, j1, j2 in alinhar(junta(S[i] for i in ks), junta(T)):
+                if op == 'equal' or i2 - i1 == j2 - j1:     # uma letra trocada por outra parecida ainda diz que sinal está ali
+                    x.update((ks[i1 + z], (T[j1 + z]['s'], op == 'equal')) for z in range(i2 - i1))
+        ver.append(x)
+    hatef, tudo, out = SHEVAS - {'\u05b0'}, ''.join(s['c'] for s in S), {}
+    certas = {i for x in ver for i, (_, igual) in x.items() if igual}
+    ver = [{i: q for i, (q, _) in x.items()} for x in ver]
+    for i in set(ver[0]) & set(ver[1]) & certas:
+        if tudo[i - 1:i + 3] == 'יהוה' and i:
+            if all('\u05b9' in x[i] for x in ver):
+                out[i] = {'\u05b9'}
+        elif ver[0][i] & hatef and ver[0][i] & hatef == ver[1][i] & hatef and not S[i]['s'] & hatef:
+            out[i] = ver[0][i] & hatef
+    return out
+
+
+def ouvir_prosa(col, div):
+    """Nos pontos em que os leitores de prosa sabem mais, troca o valor aceito. O Nome fica sem ḥolam, salvo se os dois o viram."""
+    S = preparar(col)[0]
+    ps = prosa(col, S)
+    for d in div:
+        if d['camadas'] == 'qere' or d['tipo'] == 'lacuna' or d['_i'][1] - d['_i'][0] != 1:
+            continue
+        i, a = d['_i'][0], ler_sinais(d['A'])
+        nome = i and ''.join(s['c'] for s in S[i - 1:i + 3]) == 'יהוה'
+        if nome and '\u05b9' in a[0]['s'] and i not in ps:
+            a[0]['s'] -= {'\u05b9'}
+            d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_NOME, _prosa='nome')
+        elif i in ps and not nome:
+            a[0]['s'] = a[0]['s'] - SHEVAS | ps[i]
+            d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_HATEF, _prosa='hatef')
+
+
+PROSA_NOME, PROSA_HATEF = .9, .6      # o ḥatef vai todo a revisão, até haver bastantes respostas; do Nome vai uma amostra
+
+
 def divergencias(col, dados=None):
     A, B, C, dono, ab, ac, _ = dados or preparar(col)
     trechos = sorted((i1, i2) for ops in (ab, ac) for op, i1, i2, _, _ in ops if op != 'equal')
@@ -701,6 +754,7 @@ def divergencias(col, dados=None):
     cobertos = {i for i1, i2, *_ in itens for i in range(i1, i2)}
     if marcados & cobertos:
         raise SystemExit(f'{col["coluna"]}: apontados.csv traz letra que já é ponto de revisão')
+    marcados |= {i for i, x in prosa(col, A).items() if x != {'\u05b9'}} - cobertos
     itens += [(i, i + 1, [A[i]], [B[pb[i]]], [C[pc[i]]], []) for i in marcados]
     out = []
     for i1, i2, a, b, c, cam in sorted(itens, key=lambda x: x[:2]):
@@ -965,7 +1019,7 @@ def triar(col, div, ev=None):
     for d in div:
         if cz is not None and d['camadas'] != 'qere' and d['tipo'] != 'lacuna':
             valor, p, pe, pl = cz[d['id']]
-            d['_segue_a'] = segue_a(d)
+            d['_segue_a'] = not arranjo(col).get('prosa') and segue_a(d)
             if d['_segue_a']:
                 valor, p = d['A'], max(p, SEGUE_A) if valor == d['A'] else SEGUE_A
             d.update(classe='', _valor=valor, triagem='certeza', certeza=p, certeza_exame=pe, certeza_leitores=pl, _marca=arranjo(col)['certeza']['marca'])
@@ -975,6 +1029,8 @@ def triar(col, div, ev=None):
         solta = bool(t and cl and n and limite(falhas, n) <= t['limite'])
         sorteio = int(sha256(f'{t["semente"]}|{d["id"]}'.encode())[:8], 16) / 2 ** 32 if t else 0
         d.update(classe=cl or '', _valor=valor, triagem='' if d['tipo'] == 'lacuna' else 'revisar' if not solta else 'amostra' if sorteio < t['amostra'] else 'regra')
+    if cz is not None and arranjo(col).get('prosa'):
+        ouvir_prosa(col, div)
     return div
 
 
@@ -1747,7 +1803,7 @@ def pagina_livro(livro, ev=None, primeira=False):
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
     amostra = set()
     if primeira:
-        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a')]
+        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a') or d.get('_prosa') == 'nome']
         amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
     for n in livro['colunas'].split():
         col = cols[n]
@@ -1758,14 +1814,14 @@ def pagina_livro(livro, ev=None, primeira=False):
         div = triar(col, divergencias(col, dados), ev)
         quais = duvidosos(col, dados, div, dec, v)
         if primeira:                                        # uma amostra do que a regra decidiu, para ela continuar sendo conferida
-            quais |= {d['id'] for d in div if d.get('_segue_a') and d['id'] in amostra}
+            quais |= {d['id'] for d in div if d['id'] in amostra}
         for d in div:
             if d['tipo'] == 'lacuna' or d['id'] not in quais:
                 continue
             i1, i2 = d['_i']
             fim = ''.join(sorted(ler_sinais(d['A'])[-1]['s'] & F)) if d['A'] else ''
             ops = {}
-            for t in (d['A'], d['B'], d['controle']) if len({str(v(t)) for t in (d['A'], d['B'], d['controle'])}) > 1 else (d['A'], outra_leitura(col, d)):
+            for t in (d['A'], d['B'], d['controle'], d['_valor']) if d.get('_prosa') else (d['A'], d['B'], d['controle']) if len({str(v(t)) for t in (d['A'], d['B'], d['controle'])}) > 1 else (d['A'], outra_leitura(col, d)):
                 m = limpa(t)
                 if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
                     g = ler_sinais(m)
