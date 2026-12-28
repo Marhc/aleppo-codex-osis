@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p487-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.10">
@@ -16,8 +16,8 @@
 <verse osisID="Ps.10.7">אלה פיהו מלא <milestone type="line" n="35"/>ומרמות ותך <milestone type="line" n="36"/>תחת לשונו עמל ואון</verse>
 <verse osisID="Ps.10.8"><milestone type="line" n="37"/>ישב במארב חצרים <milestone type="line" n="38"/>במסתרים יהרג נקי <milestone type="line" n="39"/>עיניו לחלכה יצפנו</verse>
 <verse osisID="Ps.10.9"><milestone type="line" n="40"/>יארב במסתר <milestone type="line" n="41"/>כאריה בסכה <milestone type="line" n="42"/>יארב לחטוף עני <milestone type="line" n="43"/>יחטף עני במשכו ברשתו</verse>
-<verse osisID="Ps.10.10"><milestone type="line" n="44"/><seg type="x-ketiv">ודכה</seg><note type="variant"><catchWord>ודכה</catchWord><rdg type="x-qere">ידכה</rdg></note> ישח <milestone type="line" n="45"/>ונפל בעצומיו <seg type="x-ketiv">חלכאים</seg><note type="variant" subType="x-incerta"><catchWord>חלכאים</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
-<verse osisID="Ps.10.11"><milestone type="line" n="46"/>אמר בלבו <milestone type="line" n="47"/>שכח אל הסתיר <seg type="x-duvidosa">פניו</seg> <milestone type="line" n="48"/><seg type="x-duvidosa">כל</seg> ראה לנצח</verse>
+<verse osisID="Ps.10.10"><milestone type="line" n="44"/><seg type="x-ketiv">ודכה</seg><note type="variant"><catchWord>ודכה</catchWord><rdg type="x-qere">ידכה</rdg></note> ישח <milestone type="line" n="45"/>ונפל בעצומיו <seg type="x-ketiv">חלכאים</seg><note type="variant"><catchWord>חלכאים</catchWord><rdg type="x-qere">חיל כאים</rdg></note></verse>
+<verse osisID="Ps.10.11"><milestone type="line" n="46"/>אמר בלבו <milestone type="line" n="47"/>שכח אל הסתיר פניו <milestone type="line" n="48"/>בל<note type="x-leitura" xml:lang="pt">A tinta está quase apagada, e não se distingue bem se a primeira letra de בל é bet ou kaf; transcrevemos como bet, porque com pataḥ a palavra só pode ser בל. Leningrado: פָּ֝נָ֗יו בַּל.</note><note type="x-leitura" xml:lang="en">The ink is almost gone, and it is hard to tell whether the first letter of בל is bet or kaf; we transcribe it as bet, because with pataḥ the word can only be בל. Leningrad: פָּ֝נָ֗יו בַּל.</note> ראה לנצח</verse>
 <verse osisID="Ps.10.12"><milestone type="line" n="49"/>קומה יהוה אל נשא ידך <milestone type="line" n="50"/>אל תשכח <seg type="x-ketiv">עניים</seg><note type="variant"><catchWord>עניים</catchWord><rdg type="x-qere">ענוים</rdg></note></verse>
 <verse osisID="Ps.10.13"><milestone type="line" n="51"/>על מה נאץ רשע אלהים <milestone type="line" n="52"/>אמר בלבו <milestone type="line" n="53"/>לא תדרש</verse>
 <verse osisID="Ps.10.14"><milestone type="line" n="54"/>ראתה כי אתה עמל</verse>
