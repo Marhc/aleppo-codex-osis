@@ -7,24 +7,24 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.7">
-<verse osisID="Ps.7.1"><milestone type="line" n="15"/>שגיון לדוד אשר שר <milestone type="line" n="16"/><seg type="x-duvidosa">ליהוה</seg> על דברי <seg type="x-duvidosa">כוש</seg> בן ימיני</verse>
-<verse osisID="Ps.7.2"><milestone type="line" n="17"/>יהוה אלהי בך ח<milestone type="line" n="18"/>סיתי הושיעני מכל רדפי <seg type="x-duvidosa">והצילני</seg></verse>
+<verse osisID="Ps.7.1"><milestone type="line" n="15"/>שגיון לדוד אשר שר <milestone type="line" n="16"/>ליהוה על דברי <seg type="x-duvidosa">כוש</seg><note type="x-leitura" xml:lang="pt">Um borrão sobre o kaf cobre o acento, que não se consegue ler. Leningrado: כ֗֝וּשׁ.</note><note type="x-leitura" xml:lang="en">A blot over the kaf covers the accent, which cannot be read. Leningrad: כ֗֝וּשׁ.</note> בן ימיני</verse>
+<verse osisID="Ps.7.2"><milestone type="line" n="17"/>יהוה אלהי בך ח<milestone type="line" n="18"/>סיתי הושיעני מכל רדפי והצילני</verse>
 <verse osisID="Ps.7.3"><milestone type="line" n="19"/>פן יטרף כאריה נפשי <milestone type="line" n="20"/>פרק ואין מציל</verse>
 <verse osisID="Ps.7.4"><milestone type="line" n="21"/>יהוה אלהי אם עשיתי זאת <milestone type="line" n="22"/>אם יש עול בכפי</verse>
 <verse osisID="Ps.7.5"><milestone type="line" n="23"/>אם גמלתי שולמי רע <milestone type="line" n="24"/>ואחלצה צוררי ריקם</verse>
-<verse osisID="Ps.7.6"><milestone type="line" n="25"/>ירדף אויב <seg type="x-duvidosa">נפשי</seg> <milestone type="line" n="26"/>וישג וירמס לארץ חיי <milestone type="line" n="27"/>וכבודי לעפר ישכן סלה</verse>
-<verse osisID="Ps.7.7"><milestone type="line" n="28"/>קומה יהוה <milestone type="line" n="29"/>באפך הנשא <seg type="x-duvidosa">בעברו<milestone type="line" n="30"/>וות</seg> <seg type="x-duvidosa">צוררי</seg> <milestone type="line" n="31"/>ועורה <seg type="x-duvidosa">אל<milestone type="line" n="32"/>י</seg> משפט צוית</verse>
-<verse osisID="Ps.7.8"><milestone type="line" n="33"/>ועדת לאמים <seg type="x-duvidosa">תסובבך</seg> <milestone type="line" n="34"/><seg type="x-duvidosa">ועליה</seg> למרום שובה</verse>
+<verse osisID="Ps.7.6"><milestone type="line" n="25"/>ירדף אויב נפשי<note type="x-leitura" xml:lang="pt">Uma mancha escura cobre parte do shin e do yod. Leningrado: נַפְשִׁ֡י.</note><note type="x-leitura" xml:lang="en">A dark stain covers part of the shin and the yod. Leningrad: נַפְשִׁ֡י.</note> <milestone type="line" n="26"/>וישג וירמס לארץ חיי <milestone type="line" n="27"/>וכבודי לעפר ישכן סלה</verse>
+<verse osisID="Ps.7.7"><milestone type="line" n="28"/>קומה יהוה <milestone type="line" n="29"/>באפך הנשא בעברו<milestone type="line" n="30"/>ת צוררי <milestone type="line" n="31"/>ועורה אל<milestone type="line" n="32"/>י משפט צוית</verse>
+<verse osisID="Ps.7.8"><milestone type="line" n="33"/>ועדת לאמים תסובבך <milestone type="line" n="34"/>ועליה<note type="x-leitura" xml:lang="pt">Um risco de tinta passa sobre as vogais do ayin e do lamed, que podem parecer um pataḥ e um ḥiriq; transcrevemos como qamats e segol, porque o risco cobre os outros pontos e esta é a forma regular da palavra. Leningrado: וְ֝עָלֶ֗יהָ.</note><note type="x-leitura" xml:lang="en">A stroke of ink runs over the vowels of the ayin and the lamed, which may look like a pataḥ and a ḥiriq; we transcribe them as qamats and segol, because the stroke covers the other dots and this is the regular form of the word. Leningrad: וְ֝עָלֶ֗יהָ.</note> למרום שובה</verse>
 <verse osisID="Ps.7.9"><milestone type="line" n="35"/>יהוה ידין עמים <milestone type="line" n="36"/>שפטני יהוה כצד<milestone type="line" n="37"/>קי וכתמי עלי</verse>
-<verse osisID="Ps.7.10">יגמר <seg type="x-duvidosa">נא</seg> רע <milestone type="line" n="38"/>רשעים ותכונן צדיק <milestone type="line" n="39"/><seg type="x-duvidosa">ובחן</seg> <seg type="x-duvidosa">לבות</seg> וכליות <milestone type="line" n="40"/>אלהים צדיק</verse>
+<verse osisID="Ps.7.10">יגמר נא רע <milestone type="line" n="38"/>רשעים ותכונן צדיק <milestone type="line" n="39"/>ובחן לבות<note type="x-leitura" xml:lang="pt">Há um só ponto acima da palavra, que pode parecer um revia; transcrevemos como ḥolam, porque está junto do vav, e na palavra seguinte se veem os dois pontos. Leningrado: לִ֭בּ֗וֹת.</note><note type="x-leitura" xml:lang="en">There is a single dot above the word, which may look like a revia; we transcribe it as ḥolam, because it is next to the vav, and in the following word both dots can be seen. Leningrad: לִ֭בּ֗וֹת.</note> וכליות <milestone type="line" n="40"/>אלהים צדיק</verse>
 <verse osisID="Ps.7.11"><milestone type="line" n="41"/>מגני על אלהים מושיע ישרי לב</verse>
 <verse osisID="Ps.7.12"><milestone type="line" n="42"/>אלהים שופט צדיק <milestone type="line" n="43"/>ואל זעם בכל יום</verse>
-<verse osisID="Ps.7.13"><milestone type="line" n="44"/>אם לא ישוב חרבו <seg type="x-duvidosa">ילטוש</seg> <milestone type="line" n="45"/>קשתו <seg type="x-duvidosa">דרך</seg> <seg type="x-duvidosa">ויכוננה</seg></verse>
-<verse osisID="Ps.7.14"><milestone type="line" n="46"/>ולו הכין כלי מות <milestone type="line" n="47"/><seg type="x-duvidosa">חציו</seg> לדלקים יפעל</verse>
+<verse osisID="Ps.7.13"><milestone type="line" n="44"/>אם לא ישוב חרבו ילטוש <milestone type="line" n="45"/>קשתו דרך ויכוננה</verse>
+<verse osisID="Ps.7.14"><milestone type="line" n="46"/>ולו הכין כלי מות <milestone type="line" n="47"/>חציו לדלקים יפעל</verse>
 <verse osisID="Ps.7.15"><milestone type="line" n="48"/>הנה יחבל און <milestone type="line" n="49"/>והרה עמל וילד שקר</verse>
-<verse osisID="Ps.7.16"><milestone type="line" n="50"/>בור כרה ויחפרהו <milestone type="line" n="51"/><seg type="x-duvidosa">ויפל</seg> בשחת יפעל</verse>
-<verse osisID="Ps.7.17"><milestone type="line" n="52"/>ישוב עמלו בראשו <milestone type="line" n="53"/>ועל <seg type="x-duvidosa">קדקדו</seg> חמסו ירד</verse>
-<verse osisID="Ps.7.18"><milestone type="line" n="54"/>אודה <seg type="x-duvidosa">יהוה</seg> כצדקו <milestone type="line" n="55"/>ואזמרה שם <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">ע</seg></verse>
+<verse osisID="Ps.7.16"><milestone type="line" n="50"/>בור כרה ויחפרהו <milestone type="line" n="51"/>ויפל בשחת יפעל</verse>
+<verse osisID="Ps.7.17"><milestone type="line" n="52"/>ישוב עמלו בראשו <milestone type="line" n="53"/>ועל קדקדו חמסו ירד</verse>
+<verse osisID="Ps.7.18"><milestone type="line" n="54"/>אודה יהוה כצדקו <milestone type="line" n="55"/>ואזמרה שם <seg type="x-duvidosa">יהוה</seg> <seg type="x-duvidosa">ע</seg></verse>
 </chapter>
 </div>
 </osisText>
