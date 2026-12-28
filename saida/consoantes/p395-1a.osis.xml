@@ -8,7 +8,7 @@
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
 <verse osisID="Mic.5.1"><milestone type="line" n="1"/>מימי עולם</verse>
-<verse osisID="Mic.5.2">לכן יתנם עד עת <milestone type="line" n="2"/>יולדה ילדה ויתר אחיו <milestone type="line" n="3"/>ישובון על בני ישראל</verse>
+<verse osisID="Mic.5.2">לכן יתנם עד עת <milestone type="line" n="2"/>יולדה ילדה ויתר אחיו <milestone type="line" n="3"/>ישובון על בני<note type="x-leitura" xml:lang="pt">Entre esta palavra e a seguinte há um resto de tinta castanha, que pode parecer um maqqef apagado; transcrevemos sem ele. Leningrado: בְּנֵ֥י.</note><note type="x-leitura" xml:lang="en">Between this word and the next there is a remnant of brown ink, which may look like a faded maqqef; we transcribe without it. Leningrad: בְּנֵ֥י.</note> ישראל</verse>
 <verse osisID="Mic.5.3"><milestone type="line" n="4"/>ועמד ורעה בעז יהוה</verse>
 </chapter>
 </div>

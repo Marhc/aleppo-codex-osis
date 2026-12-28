@@ -589,6 +589,28 @@ def apontados(coluna, S):
     return out
 
 
+def divisao(coluna, final, completa=lambda x, k: x):
+    """Põe ou tira o maqqef onde uma pessoa viu na foto o contrário do controle (divisao.csv: a palavra, só letras, antes do sinal).
+
+    Sem o maqqef, a palavra passa a ter acento próprio: o traço sob a tônica, que o controle conta como gaʿya, é merkha."""
+    for x in ler_csv(P('divisao.csv')):
+        if x['coluna'] != coluna:
+            continue
+        achadas = [(a, b) for a, b in palavras(final) if final[a]['linha'] == x['linha'] and ''.join(s['c'] for s in final[a:b]) == x['palavra']]
+        if len(achadas) != 1 or x['sinal'] not in ('maqqef', 'espaço'):
+            raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} não se acha uma única vez, ou o sinal não é "maqqef" nem "espaço"')
+        a, b = achadas[0]
+        if x['nota']:
+            final[b - 1]['notas'] = final[b - 1].get('notas', []) + [completa((x['nota'], x['nota_en']), b - 1)]
+        if x['sinal'] == 'maqqef':
+            final[b - 1]['s'] = final[b - 1]['s'] | {'\u05be'}
+            continue
+        final[b - 1]['s'] = final[b - 1]['s'] - {'\u05be'}
+        traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
+        if len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
+            final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+
+
 def divergencias(col, dados=None):
     A, B, C, dono, ab, ac, _ = dados or preparar(col)
     trechos = sorted((i1, i2) for ops in (ab, ac) for op, i1, i2, _, _ in ops if op != 'equal')
@@ -1106,6 +1128,7 @@ def _resolver(col, ev=None):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
+    divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
         nivel = 2 if visto else 1
     return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
