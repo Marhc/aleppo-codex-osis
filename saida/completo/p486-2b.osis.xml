@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.7">
-<verse osisID="Ps.7.1"><milestone type="line" n="15"/>שִׁגָּי֗וֹן לְדָ֫וִ֥ד אֲשֶׁר־שָׁ֥ר <milestone type="line" n="16"/><seg type="x-duvidosa">לַיהוָ֑ה</seg> עַל־דִּבְרֵי־<seg type="x-duvidosa">כ֗֝וּשׁ</seg> בֶּן־יְ־מִינִֽי</verse>
+<verse osisID="Ps.7.1"><milestone type="line" n="15"/>שִׁגָּי֗וֹן לְדָ֫וִ֥ד אֲשֶׁר־שָׁ֥ר <milestone type="line" n="16"/><seg type="x-duvidosa">לַיהוָ֑ה</seg> עַל־דִּבְרֵי־<seg type="x-duvidosa">כ֗֝וּשׁ</seg> בֶּן־יְמִינִֽי</verse>
 <verse osisID="Ps.7.2"><milestone type="line" n="17"/>יְהוָ֣ה אֱ֭לֹהַי בְּךָ֣ חָ<milestone type="line" n="18"/>סִ֑יתִי הוֹשִׁיעֵ֥נִי מִכָּל־רֹ֝דְפַ֗י <seg type="x-duvidosa">וְהַצִּילֵֽנִי</seg></verse>
 <verse osisID="Ps.7.3"><milestone type="line" n="19"/>פֶּן־יִטְרֹ֣ף כְּאַרְיֵ֣ה נַפְשִׁ֑י <milestone type="line" n="20"/>פֹּ֝רֵ֗ק וְאֵ֣ין מַצִּֽיל</verse>
 <verse osisID="Ps.7.4"><milestone type="line" n="21"/>יְהוָ֣ה אֱ֭לֹהַי אִם־עָשִׂ֣יתִי זֹ֑את <milestone type="line" n="22"/>אִֽם־יֶשׁ־עָ֥וֶל בְּכַפָּֽי</verse>
@@ -24,7 +24,7 @@
 <verse osisID="Ps.7.15"><milestone type="line" n="48"/>הִנֵּ֥ה יְחַבֶּל־אָ֑וֶן <milestone type="line" n="49"/>וְהָרָ֥ה עָ֝מָ֗ל וְיָ֣לַד שָֽׁקֶר</verse>
 <verse osisID="Ps.7.16"><milestone type="line" n="50"/>בּ֣וֹר כָּ֭רָה וַֽיַּחְפְּרֵ֑הוּ <milestone type="line" n="51"/><seg type="x-duvidosa">וַ֝יִּפֹּ֗ל</seg> בְּשַׁ֣חַת יִפְעָֽל</verse>
 <verse osisID="Ps.7.17"><milestone type="line" n="52"/>יָשׁ֣וּב עֲמָל֣וֹ בְרֹאשׁ֑וֹ <milestone type="line" n="53"/>וְעַ֥ל <seg type="x-duvidosa">קָ֝דְקֳד֗וֹ</seg> חֲמָס֥וֹ יֵרֵֽד</verse>
-<verse osisID="Ps.7.18"><milestone type="line" n="54"/>אוֹדֶ֣ה <seg type="x-duvidosa">יְהוָ֣ה</seg> כְּצִדְק֑וֹ <milestone type="line" n="55"/>וַ֝אֲזַמְּרָ֗ה שֵֽׁם־<seg type="x-duvidosa">יְהוָ֥העֶ</seg></verse>
+<verse osisID="Ps.7.18"><milestone type="line" n="54"/>אוֹדֶ֣ה <seg type="x-duvidosa">יְהוָ֣ה</seg> כְּצִדְק֑וֹ <milestone type="line" n="55"/>וַ֝אֲזַמְּרָ֗ה שֵֽׁם־<seg type="x-duvidosa">יְהוָ֥ה</seg> <seg type="x-duvidosa">עֶ</seg></verse>
 </chapter>
 </div>
 </osisText>

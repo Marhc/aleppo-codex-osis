@@ -3,7 +3,7 @@
 
 ## Português
 
-Zacarias, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: 74 versículos, 1164 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
+Zacarias, em tudo o que resta dele, transcrito das fotografias do Códice de Alepo: 74 versículos, 1165 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
 - Pontos decididos por pessoas: 66. Aceitos pela certeza calculada: 253.
 - Palavras de leitura incerta: 4 (10:5, 12:8, 12:13, 13:7). Estão marcadas no texto, com nota.
@@ -14,7 +14,7 @@ Zacarias, em tudo o que resta dele, transcrito das fotografias do Códice de Ale
 
 ## English
 
-All that survives of Zechariah, transcribed from photographs of the Aleppo Codex: 74 verses, 1164 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
+All that survives of Zechariah, transcribed from photographs of the Aleppo Codex: 74 verses, 1165 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
 - Points decided by people: 66. Accepted by the computed certainty: 253.
 - Words with an uncertain reading: 4 (10:5, 12:8, 12:13, 13:7). They are marked in the text, with a note.

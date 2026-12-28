@@ -1149,6 +1149,27 @@ def resolver(col, ev=None):
     return ([dict(s, s=set(s['s'])) for s in f], *resto)
 
 
+def divisao_do_controle(final, C, mapa):
+    """Refaz a divisão das palavras, o maqqef e o paseq pelo controle, de onde vêm: uma letra decidida, a mais ou a menos os tirava do lugar."""
+    onde, fins, antes = {j: i for i, j in mapa.items()}, {'\u05be', '\u05c0'}, -1
+    perdida = False
+    for a, b in palavras(C):
+        ks = [onde[j] for j in range(a, b) if j in onde]
+        if not ks:
+            perdida = True
+            continue
+        for k in range(ks[0], ks[-1] + 1):
+            final[k]['novo'], final[k]['s'] = not k and final[k]['novo'], final[k]['s'] - fins
+        if perdida and antes + 1 < ks[0]:       # no lugar da palavra que falta há outra coisa, uma lacuna por exemplo: é palavra à parte
+            final[antes + 1]['novo'] = antes >= 0
+            final[ks[0]]['novo'] = True
+        elif ks[0] and not any(final[k]['novo'] for k in range(antes + 1, ks[0])):
+            final[ks[0]]['novo'] = True
+        perdida = False
+        final[ks[-1]]['s'] = final[ks[-1]]['s'] | set().union(*(C[j]['s'] for j in range(a, b))) & fins
+        antes = ks[-1]
+
+
 def _resolver(col, ev=None):
     """Aplica as decisões. Devolve sinais finais, donos dos versículos, nível e pendências."""
     dados = preparar(col)
@@ -1241,6 +1262,7 @@ def _resolver(col, ev=None):
                     if x != y and FORMA.get(x, x) == FORMA.get(y, y) and x not in s['s']:
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
+    divisao_do_controle(final, C, mapa)
     divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
         nivel = 2 if visto else 1

@@ -60,6 +60,13 @@ class Livros(unittest.TestCase):
                 if os.path.isdir(os.path.dirname(p)) and not os.listdir(os.path.dirname(p)):
                     os.rmdir(os.path.dirname(p))
 
+    def test_divisao_do_controle(self):
+        sinais = lambda t: [{'c': c, 's': {'\u05be'} if q == '-' else set(), 'novo': n} for c, q, n in t]
+        C = sinais([('א', '', True), ('ב', '-', False), ('ג', '', True), ('ד', '', False)])
+        F = sinais([('א', '-', True), ('ב', '', False), ('ג', '', False), ('ד', '', True)])
+        A.divisao_do_controle(F, C, {i: i for i in range(4)})
+        self.assertEqual([(s['novo'], bool(s['s'])) for s in F], [(True, False), (False, True), (True, False), (False, False)])
+
 
 if __name__ == '__main__':
     unittest.main()

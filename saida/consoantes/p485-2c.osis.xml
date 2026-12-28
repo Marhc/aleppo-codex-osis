@@ -3,15 +3,15 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p485-2c (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.4">
 <verse osisID="Ps.4.1"><milestone type="line" n="20"/>למנצח בנגינות מזמור לדוד</verse>
 <verse osisID="Ps.4.2"><milestone type="line" n="21"/>בקראי ענני אלהי צדקי בצר הרחבת לי <milestone type="line" n="22"/>חנני ושמע תפלתי</verse>
-<verse osisID="Ps.4.3">בני איש <milestone type="line" n="23"/>עד מה כבודי לכלמה תאהבון ריק תבקשו <seg type="x-duvidosa">כזב</seg> סלה</verse>
+<verse osisID="Ps.4.3">בני איש <milestone type="line" n="23"/>עד מה כבודי לכלמה תאהבון ריק תבקשו כזב סלה</verse>
 <verse osisID="Ps.4.4"><milestone type="line" n="24"/>ודעו כי הפלה יהוה חסיד לו <milestone type="line" n="25"/>יהוה ישמע בקראי אליו</verse>
-<verse osisID="Ps.4.5">רגזו ואל <seg type="x-duvidosa">תחטאו</seg> <milestone type="line" n="26"/>אמרו בלבבכם על משכבכם ודמו סלה</verse>
+<verse osisID="Ps.4.5">רגזו ואל תחטאו<note type="x-leitura" xml:lang="pt">O vav não tem o ponto do shuruq. Leningrado: תֶּ֫חֱטָ֥אוּ.</note><note type="x-leitura" xml:lang="en">The vav lacks the dot of the shuruq. Leningrad: תֶּ֫חֱטָ֥אוּ.</note> <milestone type="line" n="26"/>אמרו בלבבכם על משכבכם ודמו סלה</verse>
 </chapter>
 </div>
 </osisText>
