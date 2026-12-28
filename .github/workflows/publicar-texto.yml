@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       livro: {description: 'código do livro, por exemplo Zeph; de livros.csv ou lido só por programas', required: true}
-      edicao: {description: 'número da edição, por exemplo 1', required: true, default: '1'}
+      edicao: {description: 'número da versão, por exemplo 1', required: true, default: '1'}
 permissions:
   contents: write
   issues: write

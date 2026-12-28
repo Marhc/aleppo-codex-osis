@@ -107,7 +107,7 @@ Rafe, Masoretic notes other than qere, circelli, and whether a gaʿya stands to 
 
 ## How to cite
 
-CC0 does not require credit, but please cite the edition you used. Each book and edition carries its citation in its release and at the top of its files. For the project as a whole:
+CC0 does not require credit, but please cite the version you used. Each book and version carries its citation in its release and at the top of its files. For the project as a whole:
 
 > Aleppo Codex: diplomatic transcription with vowels and accents. 2026. https://github.com/Marhc/aleppo-codex-osis
 

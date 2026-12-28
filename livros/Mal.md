@@ -9,7 +9,7 @@ Malaquias, inteiro, transcrito das fotografias do Códice de Alepo: 55 versícul
 - Palavras de leitura incerta: 10 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:7, 2:17, 3:1, 3:2). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 0.
 - Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. Uma IA percorreu as margens de Alepo em busca de notas de qere e não achou nenhuma; Leningrado também não traz. As outras notas da margem (massorá) não foram transcritas.
-- O que mudou desde a edição anterior: leituras que davam palavra inexistente ou sinal impossível na gramática foram conferidas de novo na foto. Em 1:8, o segundo וכי ficou sem daguesh; em 2:7, lê-se כהן. As notas de 1:10 e 2:7 foram reescritas.
+- O que mudou desde a versão anterior: leituras que davam palavra inexistente ou sinal impossível na gramática foram conferidas de novo na foto. Em 1:8, o segundo וכי ficou sem daguesh; em 2:7, lê-se כהן. As notas de 1:10 e 2:7 foram reescritas.
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -20,7 +20,7 @@ Malachi, complete, transcribed from photographs of the Aleppo Codex: 55 verses, 
 - Words with an uncertain reading: 10 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:7, 2:17, 3:1, 3:2). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 0.
 - Reading A by leitor-codice-1 and reading B by leitor-v2, two models trained on Aleppo; the least certain points first went through two general AIs. Word division, maqqef and paseq come from the Leningrad Codex, and the sof pasuq is not transcribed. An AI went through the margins of Aleppo looking for qere notes and found none; Leningrad has none either. The other marginal notes (Masorah) are not transcribed.
-- Changes since the previous edition: readings that gave a non-existent word or a grammatically impossible sign were checked again on the photograph. In 1:8 the second וכי has no dagesh; in 2:7 the reading is כהן. The notes at 1:10 and 2:7 were rewritten.
+- Changes since the previous version: readings that gave a non-existent word or a grammatically impossible sign were checked again on the photograph. In 1:8 the second וכי has no dagesh; in 2:7 the reading is כהן. The notes at 1:10 and 2:7 were rewritten.
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files

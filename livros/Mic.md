@@ -9,7 +9,7 @@ Miqueias, em tudo o que resta dele, transcrito das fotografias do Códice de Ale
 - Palavras de leitura incerta: 2 (5:11, 6:2). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 2. Versículos em folhas perdidas do códice: 1:1-4:14.
 - Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, menos em 5:7 (בעדרי־צאן), onde se leu na foto, e o sof pasuq não foi transcrito. O que resta do livro começa no meio de 5:1. Uma IA percorreu as margens e não achou qere; na página 396, a margem esquerda está em parte escondida pela encadernação. As notas da margem (massorá) não foram transcritas.
-- O que mudou desde a edição anterior: a divisão de palavras foi conferida na foto onde as edições digitais de Alepo e de Leningrado diferem: בעדרי־צאן (5:7) tem maqqef. As notas agora dizem como cada ponto foi transcrito.
+- O que mudou desde a versão anterior: a divisão de palavras foi conferida na foto onde as edições digitais de Alepo e de Leningrado diferem: בעדרי־צאן (5:7) tem maqqef. As notas agora dizem como cada ponto foi transcrito.
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -20,7 +20,7 @@ All that survives of Micah, transcribed from photographs of the Aleppo Codex: 50
 - Words with an uncertain reading: 2 (5:11, 6:2). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 2. Verses on lost leaves of the codex: 1:1-4:14.
 - Reading A by leitor-codice-1 and reading B by leitor-v2, two models trained on Aleppo. Word division, maqqef and paseq come from the Leningrad Codex, except at 5:7 (בעדרי־צאן), read on the photograph, and the sof pasuq is not transcribed. What survives of the book begins in the middle of 5:1. An AI went through the margins and found no qere; on page 396 the left margin is partly hidden by the binding. The marginal notes (Masorah) are not transcribed.
-- Changes since the previous edition: word division was checked on the photograph where the digital editions of Aleppo and Leningrad differ: בעדרי־צאן (5:7) has a maqqef. The notes now say how each point was transcribed.
+- Changes since the previous version: word division was checked on the photograph where the digital editions of Aleppo and Leningrad differ: בעדרי־צאן (5:7) has a maqqef. The notes now say how each point was transcribed.
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files

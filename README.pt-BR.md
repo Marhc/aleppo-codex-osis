@@ -56,7 +56,7 @@ python3 aleppo.py estado
 
 ## Como citar
 
-A CC0 não exige crédito, mas pedimos que cite a edição usada. Cada livro e edição traz a sua citação na publicação e no começo dos arquivos. Para o projeto inteiro:
+A CC0 não exige crédito, mas pedimos que cite a versão usada. Cada livro e versão traz a sua citação na publicação e no começo dos arquivos. Para o projeto inteiro:
 
 > Códice de Alepo: transcrição diplomática com vogais e acentos. 2026. https://github.com/Marhc/aleppo-codex-osis
 

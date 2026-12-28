@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: dataset
 title: "Aleppo Codex: diplomatic transcription with vowels and accents / Códice de Alepo: transcrição diplomática com vogais e acentos"
-message: "CC0 does not require credit, but please cite the edition you used: each book and edition has its own citation in Releases. / A CC0 não exige crédito, mas pedimos que cite a edição usada: cada livro e edição tem a sua citação em Releases."
+message: "CC0 does not require credit, but please cite the version you used: each book and version has its own citation in Releases. / A CC0 não exige crédito, mas pedimos que cite a versão usada: cada livro e versão tem a sua citação em Releases."
 authors:
   - name: "aleppo-codex-osis"
 url: "https://github.com/Marhc/aleppo-codex-osis"

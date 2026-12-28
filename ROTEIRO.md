@@ -2,7 +2,7 @@
 
 A sequência de verificações que usamos em cada livro, da leitura automática até depois de publicar. O que cada nível exige está em [METODO.md](METODO.md); as peças, em [ARRANJOS.md](ARRANJOS.md). `LIVRO` é o código OSIS (`Joel`, `1Chr`).
 
-## 1. Antes da primeira edição automática
+## 1. Antes da primeira versão automática
 
 - [ ] `python3 aleppo.py prontos` lista o livro: todas as páginas lidas, sem notas por refazer, pontos fracos já examinados.
 - [ ] `faltam` está vazio, ou cada versículo que falta tem explicação: folha perdida, ou versículo que o códice não traz (`OMITIDOS` em `aleppo.py`, como Js 21:36–37).
@@ -12,7 +12,7 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
   - tinta gasta: foto com o contraste tratado e, se preciso, `releituras.csv`, com nota onde não se vê.
 - [ ] Depois de mudar uma coluna, as notas dos leitores são refeitas (**repesar**) e os pontos novos, examinados.
 - [ ] `python3 leitor/medidas.py LIVRO` atualiza a precisão: near-Aleppo ou, onde ele falta, MAM; e Leningrado. Queda em relação à medida anterior se investiga antes de seguir.
-- [ ] Publicar: `publicar-texto` com o livro e a edição, ou a rotina automática.
+- [ ] Publicar: `publicar-texto` com o livro e a versão, ou a rotina automática.
 - [ ] Existe a issue "Primeira revisão (só o proprietário)", trancada e atribuída, com o número de pontos atual.
 
 ## 2. Primeira revisão humana
@@ -28,7 +28,7 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
 - [ ] O revisor recebe um PDF com **todas** as notas: foto, leitura, texto da nota e Leningrado. As fotos não entram no repositório.
 - [ ] Ele aprova ou muda cada nota. As mudanças são aplicadas e o PDF é refeito.
 
-## 3. Preparação da edição revista
+## 3. Preparação da versão revista
 
 - [ ] Refazer os textos do livro e `python3 aleppo.py notas LIVRO > livros/LIVRO.md`.
 - [ ] Ler no texto final cada versículo mudado, e conferir marcas [?], lacunas e notas.
@@ -38,13 +38,13 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
 - [ ] As notas dos outros livros já revistos não mudaram; se mudaram, saber por quê.
 - [ ] `python3 aleppo.py situacao LIVRO` dá o nível esperado.
 - [ ] A automação **verificar** passou na última versão. Nenhuma mudança em `.github/workflows` enquanto uma publicação está em curso.
-- [ ] O proprietário publica (`publicar-texto`): 1 para a primeira edição daquele nível, ou o número seguinte.
+- [ ] O proprietário publica (`publicar-texto`): 1 para a primeira versão daquele nível, ou o número seguinte.
 
 ## 4. Depois de publicar
 
-- [ ] A edição aparece em Releases com o nível, a precisão, os avisos, a citação e os arquivos certos.
-- [ ] A issue de primeira revisão se fechou (edição revista) ou existe com dados atuais (edição automática).
+- [ ] A versão aparece em Releases com o nível, a precisão, os avisos, a citação e os arquivos certos.
+- [ ] A issue de primeira revisão se fechou (versão revista) ou existe com dados atuais (versão automática).
 - [ ] A página de segunda revisão foi atualizada e abre com as fotos.
-- [ ] Existe a issue "Segunda revisão", com o número de pontos e o trecho. O `publicar-texto` a abre na primeira edição revista por uma pessoa, qualquer que seja o número dela.
+- [ ] Existe a issue "Segunda revisão", com o número de pontos e o trecho. O `publicar-texto` a abre na primeira versão revista por uma pessoa, qualquer que seja o número dela.
 - [ ] Resultado de segundo revisor: o robô confere, o proprietário aceita com `/aceitar CONTA`. Discordância não muda o texto nem baixa o nível; se dois concordam contra o primeiro, abre-se um "Reexame".
-- [ ] Defeito achado depois de publicar: corrigir a causa, procurar o mesmo defeito **em todos os livros**, criar uma trava que o impeça de voltar e publicar a edição seguinte.
+- [ ] Defeito achado depois de publicar: corrigir a causa, procurar o mesmo defeito **em todos os livros**, criar uma trava que o impeça de voltar e publicar a versão seguinte.

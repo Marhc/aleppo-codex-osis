@@ -25,7 +25,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   reexame LIVRO       lista esses pontos, no texto de uma issue
   livro LIVRO         refaz só os textos de um livro
   notas LIVRO         notas da publicação de um livro, em português e inglês
-  edicao LIVRO N PASTA   arquivos do livro com a citação da edição N no cabeçalho, e a citação para as notas
+  edicao LIVRO N PASTA   arquivos do livro com a citação da versão N no cabeçalho, e a citação para as notas
   situacao LIVRO      nível do livro, nas duas línguas
   formas TEXTO        refaz a lista de palavras de um texto de controle, usada na triagem
   cego IMAGEM PASTA   cria imagem alterada e gabarito (requer opencv-python-headless)
@@ -1143,7 +1143,7 @@ def _resolver(col, ev=None):
             base = velho[k] if k < len(velho) else {'novo': k > 0 and s['novo'] or len(novo) == len(d.get('_novo', ())) and d['_novo'][k], 'linha': d['linha']}
             final.append(dict(s, linha=base['linha'], novo=base['novo'], qere=base.get('qere', [])))
         mais = maioria({r: [] if t == '∅' else ler_sinais(t) for r, t in dec.get(d['id'], {}).items()}, igual)
-        if mais and final and not igual(novo, mais[0]):     # quem lê a edição sempre fica sabendo
+        if mais and final and not igual(novo, mais[0]):     # quem lê a transcrição sempre fica sabendo
             t = ''.join(grupo(dict(s, s=s['s'] - set(FINAIS))) for s in mais[0])
             aviso = (f'{mais[1]} revisores leram aqui {t}.', f'{mais[1]} reviewers read {t} here.') if t else (f'{mais[1]} revisores não leram letra nenhuma aqui.', f'{mais[1]} reviewers read no letter here.')
             final[-1]['notas'] = final[-1].get('notas', []) + [com_controle(aviso, col, C, projetar(inverter(ac), i1))]
@@ -1507,11 +1507,11 @@ def diferencas(livro):
 
 
 def edicao(livro, n, pasta):
-    """Copia para a pasta os arquivos do livro com a citação desta edição no cabeçalho, e escreve a citação para o texto da publicação."""
+    """Copia para a pasta os arquivos do livro com a citação desta versão no cabeçalho, e escreve a citação para o texto da publicação."""
     nivel, ano = montar(livro)[2], datetime.date.today().year
     url = f'{REPO}/releases/tag/texto-{livro["livro"]}-{SITUACAO[nivel]}-v{n}'
-    cita = [f'Códice de Alepo: {livro["nome"]}. Transcrição diplomática, situação: {POR_EXTENSO.get(nivel, nivel)}, edição {n}. {ano}. {url}',
-            f'Aleppo Codex: {livro["nome_en"]}. Diplomatic transcription, status: {SITUACAO[nivel]}, edition {n}. {ano}. {url}']
+    cita = [f'Códice de Alepo: {livro["nome"]}. Transcrição diplomática, situação: {POR_EXTENSO.get(nivel, nivel)}, versão {n}. {ano}. {url}',
+            f'Aleppo Codex: {livro["nome_en"]}. Diplomatic transcription, status: {SITUACAO[nivel]}, version {n}. {ano}. {url}']
     marca = {'txt': (f'# {DIREITOS}. {REPO}\n', ''.join(f'# {t}: {c}\n' for t, c in zip(('Como citar', 'How to cite'), cita))),
              'xml': (f'<rights>{DIREITOS}', f'. Como citar: {escape(cita[0])} / How to cite: {escape(cita[1])}')}
     os.makedirs(pasta, exist_ok=True)
@@ -1525,7 +1525,7 @@ def edicao(livro, n, pasta):
     print(f"""
 ## Como citar / How to cite
 
-A CC0 não exige crédito, mas pedimos que cite a edição usada. / CC0 does not require credit, but please cite the edition you used.
+A CC0 não exige crédito, mas pedimos que cite a versão usada. / CC0 does not require credit, but please cite the version you used.
 
 > {cita[0]}
 
@@ -1614,7 +1614,7 @@ def notas_livro(osisid):
 - Pontos decididos por pessoas: {q['decididos']}. {'Aceitos pela certeza calculada: ' + str(pela_certeza) if pela_certeza else 'Aceitos por regra: ' + str(q['regra'])}.
 {'- Pontos em que o segundo revisor discorda do primeiro: ' + str(q['discordam']) + '. Vale o primeiro até um desempate; a lista está em revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Palavras de leitura incerta: {len(q['duvidas'])}{' (' + onde() + '). Estão marcadas no texto' + ('' if sem_nota else ', com nota') if q['duvidas'] else ''}.
 - Letras perdidas nas folhas que restam: {q['lacunas']}.{' Versículos em folhas perdidas do códice: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
-- {livro['nota']}{mudou('mudou', 'O que mudou desde a edição anterior')}
+- {livro['nota']}{mudou('mudou', 'O que mudou desde a versão anterior')}
 - Só foram a revisão os pontos em que as leituras e o controle (Códice de Leningrado, OSHB/WLC) divergiam ou havia dúvida. Um erro em que todos coincidam pode ter passado.
 
 ## English
@@ -1624,7 +1624,7 @@ def notas_livro(osisid):
 - Points decided by people: {q['decididos']}. {'Accepted by the computed certainty: ' + str(pela_certeza) if pela_certeza else 'Accepted by rule: ' + str(q['regra'])}.
 {'- Points where the second reviewer disagrees with the first: ' + str(q['discordam']) + '. The first stands until a third person settles it; the list is in revisao/discordancias.csv.' + chr(10) if q['discordam'] else ''}- Words with an uncertain reading: {len(q['duvidas'])}{' (' + onde() + '). They are marked in the text' + ('' if sem_nota else ', with a note') if q['duvidas'] else ''}.
 - Letters lost in the surviving leaves: {q['lacunas']}.{' Verses on lost leaves of the codex: ' + livro['perdido'] + '.' if livro.get('perdido') else ''}
-- {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous edition')}
+- {livro['nota_en']}{mudou('mudou_en', 'Changes since the previous version')}
 - Only points where the readings and the control text (Leningrad Codex, OSHB/WLC) differed, or were in doubt, went to review. An error shared by all of them may have gone unnoticed.
 
 ## Arquivos / Files
@@ -1871,7 +1871,7 @@ def reexaminar(livro):
     """Texto da issue que chama o primeiro revisor a olhar de novo; nada, se não há o que reexaminar."""
     r = reexames(livro)
     if r:
-        print(f"""Em {len(r)} ponto(s) de {livro['nome']}, dois ou mais revisores concordam entre si contra a primeira leitura. Olhe a foto de novo na [página de reexame]({PAGINAS}{livro['livro']}.html?p={','.join(x[0].split(':')[1] for x in r)}) e cole o resultado aqui, num comentário. Mantenha a sua leitura, se continuar vendo o mesmo: ela vale, e a edição dirá em nota o que os outros leram. Se mudar para a deles, o ponto passa a revisto.
+        print(f"""Em {len(r)} ponto(s) de {livro['nome']}, dois ou mais revisores concordam entre si contra a primeira leitura. Olhe a foto de novo na [página de reexame]({PAGINAS}{livro['livro']}.html?p={','.join(x[0].split(':')[1] for x in r)}) e cole o resultado aqui, num comentário. Mantenha a sua leitura, se continuar vendo o mesmo: ela vale, e a transcrição dirá em nota o que os outros leram. Se mudar para a deles, o ponto passa a revisto.
 
 | Versículo | Palavra | Primeira leitura | Os outros | Quantos |
 |---|---|---|---|---|""")

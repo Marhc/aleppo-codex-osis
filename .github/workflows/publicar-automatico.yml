@@ -1,5 +1,5 @@
-# Publica sozinha a primeira edição automática de cada livro lido só por programas, quando ele cumpre o critério de "avisar" e não
-# parece faltar nenhuma linha na leitura. Só a primeira: as edições seguintes, e as revistas por uma pessoa, continuam com o proprietário,
+# Publica sozinha a primeira versão automática de cada livro lido só por programas, quando ele cumpre o critério de "avisar" e não
+# parece faltar nenhuma linha na leitura. Só a primeira: as versões seguintes, e as revistas por uma pessoa, continuam com o proprietário,
 # em publicar-texto. Só funciona se o proprietário ligar: Settings > Secrets and variables > Actions > Variables,
 # PUBLICAR_AUTOMATICO = sim. Apagar a variável desliga.
 name: publicar-automatico
