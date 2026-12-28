@@ -3,6 +3,7 @@
 
     poeticos.py PÁGINA [PÁGINA ...]     número da página no PDF do Commons
     poeticos.py --separar PÁGINA PASTA  copia o que é da página; --juntar PASTA o põe no projeto
+    poeticos.py --apagar PÁGINA ...     tira páginas do projeto, para relê-las
     poeticos.py --prosa COLUNA          lê a coluna também com os leitores de prosa, para o ḥatef e o ḥolam do Nome
     poeticos.py --leitores COLUNA       que leitores A e B usar: os que não treinaram com o texto da coluna
 
@@ -10,6 +11,7 @@ Cada metade de linha conta como uma linha, na ordem do texto, e o lugar dela na 
 outro livro, onde há linhas em branco e onde muda o leitor (Salmos 1 a 72 e 73 a 150). O controle só diz que versículos estão ali.
 """
 import collections, csv, json, os, re, sys
+from difflib import SequenceMatcher
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.dirname(AQUI), AQUI, os.path.join(os.path.dirname(AQUI), 'leitores')]
@@ -63,6 +65,23 @@ def separar(n, pasta):
         shutil.copy(A.P('pesos', c + '.json'), pasta)
 
 
+def apagar(paginas):
+    """Tira do projeto as páginas, para relê-las."""
+    import shutil
+    nomes = {c['coluna'] for c in A.colunas() if c['arranjo'] == ARRANJO and c['coluna'][1:].split('-')[0] in paginas}
+    if any(os.path.exists(A.P('decisoes', c)) for c in nomes):
+        raise SystemExit('há decisões de revisor nessas páginas')
+    cols, lug = A.colunas(), os.path.join(AQUI, 'lugares.csv')
+    G.escrever(A.P('colunas.csv'), list(cols[0]), [c for c in cols if c['coluna'] not in nomes])
+    G.escrever(lug, ['coluna', 'linha', 'x0', 'x1', 'topo', 'base', 'g'], [q for q in A.ler_csv(lug) if q['coluna'] not in nomes])
+    feitas = [dict(x, colunas=' '.join(c for c in x['colunas'].split() if c not in nomes), avisos='' if x['pagina'] in paginas else x['avisos']) for x in A.ler_csv(G.FEITAS)]
+    G.escrever(G.FEITAS, ['pagina', 'colunas', 'avisos'], [x for x in feitas if x['colunas'] or x['pagina'] not in paginas])
+    for c in nomes:
+        shutil.rmtree(A.P('leituras', c), ignore_errors=True)
+        if os.path.exists(A.P('pesos', c + '.json')):
+            os.unlink(A.P('pesos', c + '.json'))
+
+
 def juntar(pasta):
     import glob, shutil
     with open(os.path.join(pasta, 'tabelas.json'), encoding='utf-8') as f:
@@ -82,7 +101,6 @@ def juntar(pasta):
 
 def pontas(lidas, onde, texto):
     """Recupera as linhas gastas do começo e do fim da coluna: ficam se metade das letras bate, em ordem, com o texto que devia vir ali. A Massorá não bate."""
-    from difflib import SequenceMatcher
     onde, bons = list(onde), [i for i, o in enumerate(onde) if o]
     if not bons:
         return onde
@@ -138,14 +156,15 @@ def main(paginas):
             ys = sorted({round(codice.meio(q)) for q in qs})
             passo = sorted(b - a for a, b in zip(ys, ys[1:]) if b - a > 60)
             passo = passo[len(passo) // 2] if passo else 125
-            grupos = []
-            for q, o in zip(qs, onde):
+            grupos, lido = [], {}
+            for q, o, t in zip(qs, onde, lidas):
                 if not o:
                     continue
                 chave = quem(o).split('.')[0], metade(quem(o))
                 if not grupos or grupos[-1][0] != chave or codice.meio(q) - codice.meio(grupos[-1][1][-1][0]) > 1.7 * passo:
                     grupos.append((chave, []))
                 grupos[-1][1].append((q, o))
+                lido[id(q)] = t
             velhas = [x for x in cols if x['coluna'].startswith(f'p{n}-{c}')]
             k = max([int(x['linha_fim']) for x in velhas] or [0]) + 1
             letra = max([ord(x['coluna'][-1]) for x in velhas] or [96]) + 1
@@ -154,7 +173,9 @@ def main(paginas):
                 while b > tr[-1][1][0] + 1 and (quem((b - 1, b)).split('.')[0], metade(quem((b - 1, b)))) != chave:
                     b -= 1
                 ini, fim, pi, pf = G.versiculos(a, b, versos, len(texto))
-                if len(tr) < 3 or (ini.split('.')[0], metade(ini)) != (fim.split('.')[0], metade(fim)):
+                tudo = ''.join(lido[id(q)] for q, _ in tr)      # uma linha só, entre dois espaços em branco, também é texto; o resto de Massorá não bate
+                certas = sum(m.size for m in SequenceMatcher(None, tudo, texto[a:b], autojunk=False).get_matching_blocks())
+                if certas < .5 * len(tudo) or len(tudo) < 6 or (ini.split('.')[0], metade(ini)) != (fim.split('.')[0], metade(fim)):
                     avisos.append(f'p{n}-{c}: {len(tr)} pedaço(s) de {ini}-{fim} fora do registro')
                     continue
                 x0, x1 = min(q['x0'] for q, _ in tr), max(q['x1'] for q, _ in tr)
@@ -186,4 +207,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    separar(*sys.argv[2:4]) if sys.argv[1] == '--separar' else juntar(sys.argv[2]) if sys.argv[1] == '--juntar' else prosa(sys.argv[2]) if sys.argv[1] == '--prosa' else print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])
+    apagar(sys.argv[2:]) if sys.argv[1] == '--apagar' else separar(*sys.argv[2:4]) if sys.argv[1] == '--separar' else juntar(sys.argv[2]) if sys.argv[1] == '--juntar' else prosa(sys.argv[2]) if sys.argv[1] == '--prosa' else print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])
