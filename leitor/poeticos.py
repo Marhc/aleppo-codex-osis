@@ -69,7 +69,7 @@ def borda(ini, fim, pi, pf, versos):
     """O trecho começa ou acaba um salmo, ou uma estrofe do 119? Só ali o códice deixa uma linha sozinha entre espaços em branco."""
     (_, c1, v1), (livro, c2, v2) = ini.split('.'), fim.split('.')
     ultimo = f'{livro}.{c2}.{int(v2) + 1}' not in {v for _, v in versos}
-    return not pi and (v1 == '1' or c1 == '119' and int(v1) % 8 == 1) or not pf and (ultimo or c2 == '119' and int(v2) % 8 == 0)
+    return not pi and (v1 == '1' or c1 != c2 or c1 == '119' and int(v1) % 8 == 1) or not pf and (ultimo or c2 == '119' and int(v2) % 8 == 0)
 
 
 def apagar(paginas):
