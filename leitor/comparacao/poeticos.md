@@ -57,3 +57,20 @@ Mesmos 125 versículos. O treino parou cedo demais (o melhor ponto foi quase sem
 | s2-b | 96,60% | 8 | 18 | 22 |
 
 Entre parênteses, quantos há em Leningrado. Pontos em que A e B concordam contra o MAM: 61 em `jp`, 38 em `s1`, 34 em `s2`.
+
+## Segundo treino, com validação só em Salmos (28/12/2026)
+
+Mesmos 125 versículos. Nos acentos raros conta-se o que está no lugar certo, contra o MAM; por isso os números não são os da tabela de cima, que só contava quantos havia.
+
+| Leitor | Acerto | Antes | iluy (18) | galgal (26) | ole (37) | shalshelet (6) |
+|---|---|---|---|---|---|---|
+| jp-a | 97,44% | | 5 | 8 | 22 | 0 |
+| s1-a | 98,16% | 97,83% | 12 | 23 | 27 | 1 |
+| s2-a | 98,11% | 97,89% | 9 | 14 | 29 | 0 |
+| jp-b | 96,27% | | 2 | 4 | 10 | 0 |
+| s1-b | 97,06% | 96,92% | 8 | 18 | 24 | 1 |
+| s2-b | 96,89% | 96,60% | 5 | 19 | 23 | 0 |
+
+Pontos em que A e B divergem: 323 em `jp`, 285 em `s1` e em `s2`. Em que concordam contra o MAM: 61, 33 e 46 (no primeiro treino, 38 em `s1` e 34 em `s2`).
+Nos 60 pontos da calibração em que o revisor confirmou todos, os quatro acertam os 60. O `s1-a` é o da primeira etapa: a segunda não melhorou.
+O shalshelet, muito raro, quase nunca é lido: esses lugares dependem do controle e do revisor.
