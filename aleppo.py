@@ -857,6 +857,28 @@ def certezas(col, div):
     return out
 
 
+# Onde o leitor A, contra o B e o controle, já se mostrou certo: 57 de 58 pontos que uma pessoa decidiu pela foto (27/12/2026).
+SEGUE_A = .98
+AMOSTRA_A = 6                                             # quantos deles vão à primeira revisão de cada livro
+
+
+def segue_a(d):
+    """O ponto é um dos três em que Leningrado e o leitor treinado com ele têm hábito diferente do de Alepo? O Nome com ḥolam no he,
+    אדנָי sem ḥolam, e ḥatef onde o controle tem sheva. O contrário, A com sheva e o controle com ḥatef, não entra: ali A errou."""
+    if d['camadas'] == 'qere' or '[' not in d['contexto']:
+        return False
+    a, k = (ler_sinais('' if t in ('', '∅') else t) for t in (d['A'], d['controle']))
+    if len(a) != 1 or len(k) != 1 or a[0]['c'] != k[0]['c'] or a[0]['duvida']:
+        return False
+    a, k, c, (antes, depois) = a[0]['s'], k[0]['s'], a[0]['c'], re.fullmatch(r'(.*?)\[.*\](.*)', d['contexto'], re.S).groups()
+    so = lambda t: ''.join(x for x in t if 'א' <= x <= 'ת')
+    if '\u05b9' in a and '\u05b9' not in k:
+        return c == 'ה' and so(antes).endswith('י') and so(depois) == 'וה'
+    if '\u05b9' in k and '\u05b9' not in a:
+        return c == 'ד' and so(antes).endswith('א') and so(depois) == 'ני' and '\u05b8' in depois.split('י')[0]
+    return bool(a & (SHEVAS - {'\u05b0'})) and '\u05b0' in k
+
+
 def triar(col, div, ev=None):
     """Preenche 'classe', 'triagem' e o valor aceito em cada divergência."""
     t = arranjo(col).get('triagem')
@@ -865,6 +887,9 @@ def triar(col, div, ev=None):
     for d in div:
         if cz is not None and d['camadas'] != 'qere' and d['tipo'] != 'lacuna':
             valor, p, pe, pl = cz[d['id']]
+            d['_segue_a'] = segue_a(d)
+            if d['_segue_a']:
+                valor, p = d['A'], max(p, SEGUE_A) if valor == d['A'] else SEGUE_A
             d.update(classe='', _valor=valor, triagem='certeza', certeza=p, certeza_exame=pe, certeza_leitores=pl, _marca=arranjo(col)['certeza']['marca'])
             continue
         cl, valor = classificar(d, col, ex)
@@ -1636,6 +1661,10 @@ def pagina_livro(livro, ev=None, primeira=False):
     F, cols, itens = set(FINAIS), {c['coluna']: c for c in colunas()}, []
     v = lambda t: [(s['c'], forma(s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t)]
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
+    amostra = set()
+    if primeira:
+        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a')]
+        amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
     for n in livro['colunas'].split():
         col = cols[n]
         dados = preparar(col)
@@ -1644,6 +1673,8 @@ def pagina_livro(livro, ev=None, primeira=False):
         verso = lambda i: dono[min(projetar(inverter(ac), min(i, len(S) - 1)), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
         div = triar(col, divergencias(col, dados), ev)
         quais = duvidosos(col, dados, div, dec, v)
+        if primeira:                                        # uma amostra do que a regra decidiu, para ela continuar sendo conferida
+            quais |= {d['id'] for d in div if d.get('_segue_a') and d['id'] in amostra}
         for d in div:
             if d['tipo'] == 'lacuna' or d['id'] not in quais:
                 continue

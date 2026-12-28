@@ -5,7 +5,7 @@
 
 Malaquias, inteiro, transcrito das fotografias do Códice de Alepo: 55 versículos, 876 palavras (contando à parte as unidas por maqqef), com vogais, acentos e quebras de linha do manuscrito.
 
-- Pontos decididos por pessoas: 59. Aceitos pela certeza calculada: 252.
+- Pontos decididos por pessoas: 60. Aceitos pela certeza calculada: 251.
 - Palavras de leitura incerta: 10 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:7, 2:17, 3:1, 3:2). Estão marcadas no texto, com nota.
 - Letras perdidas nas folhas que restam: 0.
 - Leitura A do leitor-codice-1 e leitura B do leitor-v2, dois modelos treinados em Alepo; os pontos menos certos passaram antes por duas IAs gerais. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, e o sof pasuq não foi transcrito. Uma IA percorreu as margens de Alepo em busca de notas de qere e não achou nenhuma; Leningrado também não traz. As outras notas da margem (massorá) não foram transcritas.
@@ -16,7 +16,7 @@ Malaquias, inteiro, transcrito das fotografias do Códice de Alepo: 55 versícul
 
 Malachi, complete, transcribed from photographs of the Aleppo Codex: 55 verses, 876 words (those joined by maqqef counted apart), with vowels, accents and the manuscript's line breaks.
 
-- Points decided by people: 59. Accepted by the computed certainty: 252.
+- Points decided by people: 60. Accepted by the computed certainty: 251.
 - Words with an uncertain reading: 10 (1:4, 1:8, 1:10, 1:12, 1:13, 2:5, 2:7, 2:17, 3:1, 3:2). They are marked in the text, with a note.
 - Letters lost in the surviving leaves: 0.
 - Reading A by leitor-codice-1 and reading B by leitor-v2, two models trained on Aleppo; the least certain points first went through two general AIs. Word division, maqqef and paseq come from the Leningrad Codex, and the sof pasuq is not transcribed. An AI went through the margins of Aleppo looking for qere notes and found none; Leningrad has none either. The other marginal notes (Masorah) are not transcribed.

@@ -34,6 +34,7 @@ A sequência de verificações que usamos em cada livro, da leitura automática 
 - [ ] Ler no texto final cada versículo mudado, e conferir marcas [?], lacunas e notas.
 - [ ] `python3 leitor/medidas.py LIVRO` de novo.
 - [ ] **Conferência gramatical.** `python3 aleppo.py diferencas LIVRO` lista as palavras com letra ou vogal diferente de Leningrado, com nota ou sem ela. As que não existem, ou têm sinal impossível na gramática, voltam à foto e ao revisor. Se a foto permite a leitura possível, ela fica no texto, e a nota diz o que o sinal "pode parecer", como o transcrevemos ("transcrevemos como X") e, quando necessário, o motivo, tirado da foto ou da gramática, nunca "pelo sentido". Letra cortada por um traço não se transcreve; vai para a nota. Sinal que não se vê não se completa.
+- [ ] Listar as diferenças em que o texto é igual a Leningrado e difere do near-Aleppo (`leitor/medidas.py` só as conta): se seguem um padrão, é sinal de que o programa puxou o texto para Leningrado. Vão à foto, numa página de reexame; a decisão nunca vem do near-Aleppo.
 - [ ] As notas dos outros livros já revistos não mudaram; se mudaram, saber por quê.
 - [ ] `python3 aleppo.py situacao LIVRO` dá o nível esperado.
 - [ ] A automação **verificar** passou na última versão. Nenhuma mudança em `.github/workflows` enquanto uma publicação está em curso.
