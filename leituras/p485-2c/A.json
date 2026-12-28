@@ -1,0 +1,10 @@
+{
+ "leitor": "kraken-s1-a",
+ "versao": "leitor-s1-a-v1",
+ "data": "2026-12-28",
+ "instrucao": "leitor/modelo-s1-a.json sha256:45117bf7b5e7773d69c717ae167891b21a127931faee415cbb1a7d5143b65cb8",
+ "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:485",
+ "sha256_leitura": "7926e5eb471c2f82f52c08f32542d7d86b10ac95440041ff79db4f8c366b97fb",
+ "escrita_continua": true,
+ "treinado_com": "mam"
+}
