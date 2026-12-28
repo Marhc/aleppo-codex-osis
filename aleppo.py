@@ -589,26 +589,82 @@ def apontados(coluna, S):
     return out
 
 
+def outra_leitura(col, d):
+    """Uma segunda opção para o ponto em que leituras e controle concordam: com uma opção só, a página empurraria a resposta.
+
+    A de apontados.csv, que diz o que a foto deixa em dúvida; num ḥatef, a vogal sem o sheva."""
+    S = preparar(col)[0]
+    for x in ler_csv(P('apontados.csv')):
+        if x['coluna'] == col['coluna'] and d['_i'][0] in apontados(col['coluna'], S) and x['linha'] == d['linha'] and x.get('outra') and x['outra'][0] == S[d['_i'][0]]['c']:
+            return x['outra']
+    return d['A'].translate({0x5b1: 0x5b6, 0x5b2: 0x5b7, 0x5b3: 0x5b8}) if d['A'] else ''
+
+
+def lugares_divisao(coluna):
+    """[{id, linha, palavra, sinal, nota, nota_en, votos}]: onde uma pessoa conferiu na foto se há maqqef depois da palavra (divisao.csv).
+
+    Os outros revisores respondem em decisoes/COLUNA/divisao/REVISOR.csv, com "maqqef" ou "espaço". Vale o primeiro, até o reexame dele."""
+    pasta, votos, out = P('decisoes', coluna, 'divisao'), {}, []
+    for arq in sorted(os.listdir(pasta)) if os.path.isdir(pasta) else []:
+        for d in ler_csv(os.path.join(pasta, arq)):
+            if d['decisao'] not in SINAIS_DIVISAO:
+                raise SystemExit(f'{coluna}/divisao/{arq}: a decisão é "maqqef" ou "espaço"')
+            votos.setdefault(d['id'], {})[arq[:-4]] = d['decisao']
+    for x in ler_csv(P('divisao.csv')):
+        if x['coluna'] == coluna:
+            if x['sinal'] not in SINAIS_DIVISAO:
+                raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: o sinal é "maqqef" ou "espaço"')
+            i = sha256(f'maqqef {coluna} {x["linha"]} {x["palavra"]}'.encode())[:10]
+            out.append(dict(x, id=i, votos={'revisor-1': x['sinal'], **votos.pop(i, {})}))
+    if votos:
+        raise SystemExit(f'{coluna}/divisao: decisões sem lugar em divisao.csv: {", ".join(sorted(votos))}')
+    return out
+
+
+SINAIS_DIVISAO = ('maqqef', 'espaço')
+
+
+def acha_palavra(coluna, sinais, x):
+    """(início, fim) da palavra de divisao.csv, que tem de estar uma única vez naquela linha."""
+    achadas = [(a, b) for a, b in palavras(sinais) if sinais[a]['linha'] == x['linha'] and ''.join(s['c'] for s in sinais[a:b]) == x['palavra']]
+    if not achadas:                     # a leitura crua pode trazer uma letra que depois se corrigiu
+        achadas = [(a, b) for a, b in palavras(sinais) if sinais[a]['linha'] == x['linha'] and b - a == len(x['palavra']) and sum(s['c'] != c for s, c in zip(sinais[a:b], x['palavra'])) == 1]
+    if len(achadas) != 1:
+        raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} não se acha uma única vez')
+    return achadas[0]
+
+
 def divisao(coluna, final, completa=lambda x, k: x):
-    """Põe ou tira o maqqef onde uma pessoa viu na foto o contrário do controle (divisao.csv: a palavra, só letras, antes do sinal).
+    """Põe ou tira o maqqef onde uma pessoa viu na foto o contrário do controle.
 
     Sem o maqqef, a palavra passa a ter acento próprio: o traço sob a tônica, que o controle conta como gaʿya, é merkha."""
-    for x in ler_csv(P('divisao.csv')):
-        if x['coluna'] != coluna:
-            continue
-        achadas = [(a, b) for a, b in palavras(final) if final[a]['linha'] == x['linha'] and ''.join(s['c'] for s in final[a:b]) == x['palavra']]
-        if len(achadas) != 1 or x['sinal'] not in ('maqqef', 'espaço'):
-            raise SystemExit(f'divisao.csv: {coluna}, linha {x["linha"]}: {x["palavra"]} não se acha uma única vez, ou o sinal não é "maqqef" nem "espaço"')
-        a, b = achadas[0]
-        if x['nota']:
+    for x in lugares_divisao(coluna):
+        a, b = acha_palavra(coluna, final, x)
+        sinal = x['votos'].get('desempate', x['sinal'])
+        if x['nota'] and sinal == x['sinal']:
             final[b - 1]['notas'] = final[b - 1].get('notas', []) + [completa((x['nota'], x['nota_en']), b - 1)]
-        if x['sinal'] == 'maqqef':
+        tinha = '\u05be' in final[b - 1]['s']
+        if sinal == 'maqqef':
             final[b - 1]['s'] = final[b - 1]['s'] | {'\u05be'}
             continue
         final[b - 1]['s'] = final[b - 1]['s'] - {'\u05be'}
         traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
-        if len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
+        if tinha and len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
             final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+
+
+def pendencias_divisao(coluna):
+    """[(id, motivo)] dos maqqef que ainda não têm um segundo revisor de acordo."""
+    out = []
+    for x in lugares_divisao(coluna):
+        v = x['votos']
+        outros = [t for r, t in v.items() if r not in ('revisor-1', 'desempate')]
+        vale = v.get('desempate', x['sinal'])
+        if vale in outros and ('desempate' in v or set(outros) == {vale}):
+            continue
+        contra = sum(t != x['sinal'] for t in outros)
+        out.append((x['id'], MAIORIA if contra > 1 and contra > len(outros) - contra + 1 and 'desempate' not in v else DISCORDA if contra else 'falta um segundo revisor'))
+    return out
 
 
 def divergencias(col, dados=None):
@@ -1043,7 +1099,8 @@ def _resolver(col, ev=None):
     A, B, C, dono, ab, ac, _ = dados
     div, dec = triar(col, divergencias(col, dados), ev), decisoes(col['coluna'])
     # no arranjo sem revisor: uma pessoa já decidiu todos os pontos abaixo da marca desta coluna (ou não havia nenhum)?
-    visto = os.path.isdir(P('decisoes', col['coluna'])) and all(d['id'] in dec for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'])
+    pasta = P('decisoes', col['coluna'])
+    visto = os.path.isdir(pasta) and any(x.endswith('.csv') for x in os.listdir(pasta)) and all(d['id'] in dec for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'])
     for d in div:
         d['_visto'] = visto
     notas, divq, lida = divergencias_qere(col, dados)
@@ -1131,6 +1188,9 @@ def _resolver(col, ev=None):
     divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
         nivel = 2 if visto else 1
+    falta = pendencias_divisao(col['coluna'])
+    if falta:
+        nivel, pend = min(nivel, 3), pend + falta
     return final, donos, NIVEL[nivel], pend, sum(d['triagem'] == 'regra' and d['id'] not in dec for d in div)
 
 
@@ -1704,7 +1764,7 @@ def pagina_livro(livro, ev=None, primeira=False):
             i1, i2 = d['_i']
             fim = ''.join(sorted(ler_sinais(d['A'])[-1]['s'] & F)) if d['A'] else ''
             ops = {}
-            for t in (d['A'], d['B'], d['controle']):
+            for t in (d['A'], d['B'], d['controle']) if len({str(v(t)) for t in (d['A'], d['B'], d['controle'])}) > 1 else (d['A'], outra_leitura(col, d)):
                 m = limpa(t)
                 if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
                     g = ler_sinais(m)
@@ -1734,6 +1794,16 @@ def pagina_livro(livro, ev=None, primeira=False):
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i), 'q': 1, 'o': [(o, o) for o in sorted(ops, key=lambda o: sha256((d['id'] + o).encode()))],
                           'f': url, 'w': int(col['largura']), 'r': [int(col['x']) + int(col['l']) - 260, r_[1], m1, r_[3] + h], 'h': h, 'l': [m0, m1],
                           'e': [m0, int(col['x']) + 260]})      # a margem da esquerda, que também traz qere
+        for x in () if primeira else lugares_divisao(n):         # há maqqef? o retângulo vai da última letra da palavra à primeira da seguinte
+            a, b = acha_palavra(n, S, x)
+            r_, h, l = caixa(col, S, onde, x['linha'], b - 1, b)
+            if b < len(S) and S[b]['linha'] == x['linha']:
+                esq = caixa(col, S, onde, x['linha'], b, b + 1)[0][0]
+            else:
+                esq = max(0, r_[0] - 110)
+            seg = next((q for q in palavras(S) if q[0] == b), None)
+            itens.append({'k': f'{n}:{x["id"]}', 'v': verso(b - 1), 'm': 1, 'a': limpa(''.join(map(grupo, S[a:b]))) if ''.join(s['c'] for s in S[a:b]) == x['palavra'] else x['palavra'], 'b': limpa(''.join(map(grupo, S[slice(*seg)]))) if seg else '',
+                          'o': [('\u05be', 'maqqef'), (' ', 'espaço')], 'f': url, 'w': int(col['largura']), 'r': [esq, *r_[1:]], 'h': h, 'l': l})
     dados = {'livro': livro['livro'], 'nome': livro['nome'], 'nome_en': livro['nome_en'], 'issue': ISSUES + urllib.parse.quote(f'is:issue is:open in:title "Segunda revisão" {livro["nome"]}'), 'cod': sha256(json.dumps([(i['k'], i['o']) for i in itens]).encode())[:12], 'itens': itens, **({'primeira': 1} if primeira else {})}
     with open(P('revisao-livro.modelo.html'), encoding='utf-8') as f:
         t = f.read()
@@ -1775,6 +1845,12 @@ def reexames(livro):
     for n in livro['colunas'].split():
         col, dec = cols[n], decisoes(n)
         falta = {p[0] for p in resolver(col)[3] if p[1] == MAIORIA}
+        for x in lugares_divisao(n):
+            if x['id'] in falta:
+                S, dono, ac = (preparar(col)[k] for k in (0, 3, 5))
+                v = dono[min(projetar(inverter(ac), acha_palavra(n, S, x)[0]), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
+                contra = next(t for t in SINAIS_DIVISAO if t != x['sinal'])
+                out.append((f'{n}:{x["id"]}', v, x['palavra'], x['sinal'], contra, sum(t == contra for t in x['votos'].values())))
         if not falta:
             continue
         dados = preparar(col)
@@ -1835,12 +1911,15 @@ def importar(caminho, login, conferir=False, reexame=False):
             cegos.append(ha[k]['v'])
         else:
             try:                                            # recusa o que não é leitura
-                valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)
+                if ha[k].get('m'):
+                    assert t in SINAIS_DIVISAO
+                else:
+                    valor_qere(t, k) if ha[k].get('q') else t == '∅' or ler_sinais(t, k)
             except (SystemExit, Exception):
                 ruins.append(ha[k]['v'])
                 continue
             c, i = k.split(':')
-            por.setdefault(c, []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
+            por.setdefault(c + ('/divisao' if ha[k].get('m') else ''), []).append([i, t, ' '.join(v[1].split()) if len(v) > 1 else ''])
     n = sum(map(len, por.values()))
     for c, ls in por.items() if not conferir else ():
         s = io.StringIO()
