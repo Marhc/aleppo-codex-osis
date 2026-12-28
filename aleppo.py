@@ -1168,6 +1168,9 @@ def divisao_do_controle(final, C, mapa):
         perdida = False
         final[ks[-1]]['s'] = final[ks[-1]]['s'] | set().union(*(C[j]['s'] for j in range(a, b))) & fins
         antes = ks[-1]
+    if perdida and antes + 1 < len(final) and all(s['c'] == LACUNA for s in final[antes + 1:]):     # a coluna acaba numa palavra perdida
+        for k in range(antes + 1, len(final)):
+            final[k]['novo'] = k == antes + 1
 
 
 def _resolver(col, ev=None):

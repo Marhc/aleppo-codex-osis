@@ -66,6 +66,9 @@ class Livros(unittest.TestCase):
         F = sinais([('א', '-', True), ('ב', '', False), ('ג', '', False), ('ד', '', True)])
         A.divisao_do_controle(F, C, {i: i for i in range(4)})
         self.assertEqual([(s['novo'], bool(s['s'])) for s in F], [(True, False), (False, True), (True, False), (False, False)])
+        F = sinais([('א', '', True), ('ב', '', False), (A.LACUNA, '', False), (A.LACUNA, '', True)])      # a última palavra se perdeu
+        A.divisao_do_controle(F, C, {0: 0, 1: 1})
+        self.assertEqual([s['novo'] for s in F], [True, False, True, False])
 
 
 if __name__ == '__main__':
