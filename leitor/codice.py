@@ -257,6 +257,31 @@ def em_ordem(qs):
     return out
 
 
+def so_texto(qs):
+    """Tira de cada coluna as linhas da Massorá, em cima e embaixo: ficam longe do bloco do texto, onde o passo entre linhas é constante.
+
+    Vale o bloco com mais linhas; outro bloco grande (5 linhas ou mais) também fica, porque um livro pode começar depois de linhas em branco."""
+    out = []
+    for c in sorted({(q['pagina'], q['coluna']) for q in qs}):
+        filas = []
+        for q in sorted((q for q in qs if (q['pagina'], q['coluna']) == c), key=meio):
+            if filas and meio(q) - meio(filas[-1][0]) < .9 * (q['base'] - q['topo']):
+                filas[-1].append(q)
+            else:
+                filas.append([q])
+        ys = [sum(map(meio, f)) / len(f) for f in filas]
+        passos = sorted(b - a for a, b in zip(ys, ys[1:]))
+        passo = passos[len(passos) // 2] if passos else 0
+        grupos = [[0]]
+        for i in range(1, len(filas)):
+            if ys[i] - ys[i - 1] > 1.7 * passo:
+                grupos.append([])
+            grupos[-1].append(i)
+        maior = max(grupos, key=len)
+        out += [q for g in grupos if g is maior or len(g) >= 5 for i in g for q in filas[i]]
+    return sorted(out, key=lambda q: (q['pagina'], q['coluna'], q['linha']))
+
+
 def ler_poeticos(modelos, destino, faixa='485-488'):
     """Lê as páginas que ficaram fora dos treinos com os leitores de prosa em uso e com os modelos da pasta. Serve para medir; nada entra em leituras/."""
     import cv2
@@ -264,7 +289,7 @@ def ler_poeticos(modelos, destino, faixa='485-488'):
     import pagina, testar as T, treinar as R
     os.makedirs('trabalho', exist_ok=True)
     quem = {}
-    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json', 'modelo-ps-a.json', 'modelo-ps-b.json', 'modelo-jp-a.json', 'modelo-jp-b.json'):
+    for ficha in ('modelo.json', 'modelo-codice-1.json', 'modelo-codice-2.json', 'modelo-ps-a.json', 'modelo-ps-b.json', 'modelo-jp-a.json', 'modelo-jp-b.json', 'modelo-s1-a.json', 'modelo-s1-b.json', 'modelo-s2-a.json', 'modelo-s2-b.json'):
         with open(os.path.join(AQUI, ficha), encoding='utf-8') as f:
             m = json.load(f)
         quem[m['versao']] = T.baixar(m['url'], os.path.join('trabalho', m['arquivo']), 'sha256', m['sha256'])
@@ -275,7 +300,7 @@ def ler_poeticos(modelos, destino, faixa='485-488'):
         fotos[n] = os.path.join('trabalho', f'{n}.jpg')
         foto(pdf, n, 2 * LARGURA).save(fotos[n], quality=95)
         pedacos += [dict({k: v.item() if hasattr(v, 'item') else v for k, v in q.items()}, pagina=n) for q in pagina.segmentar(cv2.imread(fotos[n]), True, nome=n, duas=True)]
-    pedacos = ajustar(pedacos, fotos, quem['leitor-codice-1-v1'])
+    pedacos = so_texto(ajustar(pedacos, fotos, quem['leitor-jp-a-v1']))      # o de prosa ajusta pior: comparacao/poeticos.md
     leituras, lugares = {}, {}
     for nome, arq in quem.items():
         ler, leituras[nome], lugares[nome] = R.leitor(arq), [], []

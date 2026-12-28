@@ -74,3 +74,20 @@ Mesmos 125 versículos. Nos acentos raros conta-se o que está no lugar certo, c
 Pontos em que A e B divergem: 323 em `jp`, 285 em `s1` e em `s2`. Em que concordam contra o MAM: 61, 33 e 46 (no primeiro treino, 38 em `s1` e 34 em `s2`).
 Nos 60 pontos da calibração em que o revisor confirmou todos, os quatro acertam os 60. O `s1-a` é o da primeira etapa: a segunda não melhorou.
 O shalshelet, muito raro, quase nunca é lido: esses lugares dependem do controle e do revisor.
+
+## Recorte das linhas (28/12/2026)
+
+Letras de Salmos 1 a 14 (5.191) que faltam na leitura, conforme o modo de ajustar a altura e a inclinação de cada meia linha. Sinais: letras achadas cujos sinais diferem do MAM.
+
+| Ajuste | s1-a: faltam | sinais | s1-b: faltam | sinais |
+|---|---|---|---|---|
+| leitor de prosa (o de antes) | 76 | 154 | 82 | 278 |
+| **leitor `jp-a`** | **67** | **146** | **73** | **271** |
+| `jp-a`, com um segundo ajuste mais fino | 71 | 180 | 78 | 309 |
+| `jp-a`, mais fino e com pontas alargadas | 52 | 188 | 65 | 309 |
+
+Fica o ajuste por `jp-a`, sem o segundo: o ajuste fino acha mais letras, mas estraga vogais e acentos. Não entram na conta 28 letras de Salmos 9:15, que
+todos os leitores leram: eram as medidas que as deixavam de fora, por estarem na primeira linha de uma coluna. A perda que resta é de umas 3 a 5 letras em cerca de dez versículos,
+quase sempre na ponta de uma meia linha; Leningrado as tem, e por isso esses lugares aparecem como divergência e vão a exame.
+
+`so_texto` tira as linhas da Massorá de cima e de baixo pela distância até o bloco do texto. Nas quatro páginas, tirou 45 pedaços, todos de Massorá.
