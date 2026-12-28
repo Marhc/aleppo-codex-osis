@@ -1795,14 +1795,14 @@ def caixas(col, S, onde, linha, i1, i2):
     if i1 and S[i1 - 1]['linha'] != linha or i1 and i1 < len(S) and S[i1]['linha'] != S[i1 - 1]['linha']:
         ant, x = S[i1 - 1]['linha'], onde and onde[0].get(S[i1 - 1]['linha'])
         r, h, l = caixa(col, S, onde, ant, i1 - 1, i1)
-        if x:                                               # logo depois da última letra da linha
-            r = [r[0] - (r[2] - r[0]), r[1], r[0] + 16, r[3]]
+        if x:                                               # a última letra da linha e o espaço logo depois dela
+            r = [r[0] - round(.6 * h), r[1], r[2], r[3]]
             l = [min(l[0], r[0] - 40), l[1]]
         ls.append((r, h, l))
         if i1 < len(S):
             r, h, l = caixa(col, S, onde, S[i1]['linha'], i1, i1 + 1)
             if onde and onde[0].get(S[i1]['linha']):
-                r = [r[2] - 16, r[1], r[2] + (r[2] - r[0]), r[3]]
+                r = [r[0], r[1], r[2] + round(.6 * h), r[3]]
                 l = [l[0], max(l[1], r[2] + 40)]
             ls.append((r, h, l))
         return ls
