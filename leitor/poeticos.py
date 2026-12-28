@@ -65,6 +65,13 @@ def separar(n, pasta):
         shutil.copy(A.P('pesos', c + '.json'), pasta)
 
 
+def borda(ini, fim, pi, pf, versos):
+    """O trecho começa ou acaba um salmo, ou uma estrofe do 119? Só ali o códice deixa uma linha sozinha entre espaços em branco."""
+    (_, c1, v1), (livro, c2, v2) = ini.split('.'), fim.split('.')
+    ultimo = f'{livro}.{c2}.{int(v2) + 1}' not in {v for _, v in versos}
+    return not pi and (v1 == '1' or c1 == '119' and int(v1) % 8 == 1) or not pf and (ultimo or c2 == '119' and int(v2) % 8 == 0)
+
+
 def apagar(paginas):
     """Tira do projeto as páginas, para relê-las."""
     import shutil
@@ -175,7 +182,7 @@ def main(paginas):
                 ini, fim, pi, pf = G.versiculos(a, b, versos, len(texto))
                 tudo = ''.join(lido[id(q)] for q, _ in tr)      # uma linha só, entre dois espaços em branco, também é texto; o resto de Massorá não bate
                 certas = sum(m.size for m in SequenceMatcher(None, tudo, texto[a:b], autojunk=False).get_matching_blocks())
-                if certas < .5 * len(tudo) or len(tudo) < 6 or (ini.split('.')[0], metade(ini)) != (fim.split('.')[0], metade(fim)):
+                if certas < .5 * len(tudo) or len(tudo) < 6 or len(tr) < 3 and not borda(ini, fim, pi, pf, versos) or (ini.split('.')[0], metade(ini)) != (fim.split('.')[0], metade(fim)):
                     avisos.append(f'p{n}-{c}: {len(tr)} pedaço(s) de {ini}-{fim} fora do registro')
                     continue
                 x0, x1 = min(q['x0'] for q, _ in tr), max(q['x1'] for q, _ in tr)
