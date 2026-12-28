@@ -1309,11 +1309,12 @@ NOMES = {'Deut': ('Deuteronômio', 'Deuteronomy'), 'Josh': ('Josué', 'Joshua'),
          '1Chr': ('1 Crônicas', '1 Chronicles'), '2Chr': ('2 Crônicas', '2 Chronicles'), 'Ruth': ('Rute', 'Ruth'), 'Song': ('Cântico dos Cânticos', 'Song of Songs')}
 
 
-def livros_sozinhos():
-    """Livros que os leitores leram página a página, na ordem do códice. Podem ter buracos: folhas perdidas ou trechos não lidos."""
+def livros_sozinhos(preparo=False):
+    """Livros que os leitores leram página a página, na ordem do códice. Podem ter buracos: folhas perdidas ou trechos não lidos.
+    Os de arranjo em preparo só entram com preparo: não se avisa, não se publica e não se gera nada deles."""
     por, tem = {}, {x['livro'] for x in livros()}
     ordem = lambda c: (lambda m: (int(m[1]), int(m[2]), int(c['y'])))(re.match(r'p(\d+)-(\d)(\w)$', c['coluna']))
-    cols = [c for c in colunas() if re.match(r'p\d+-\d\w$', c['coluna']) and arranjo(c).get('certeza') and pronta(c)]
+    cols = [c for c in colunas() if re.match(r'p\d+-\d\w$', c['coluna']) and arranjo(c).get('certeza') and bool(arranjo(c).get('preparo')) <= preparo and pronta(c)]
     for c in sorted(cols, key=ordem):
         por.setdefault(c['inicio'].split('.')[0], []).append(c['coluna'])
     return [{'livro': l, 'nome': NOMES.get(l, (l, l))[0], 'nome_en': NOMES.get(l, (l, l))[1], 'colunas': ' '.join(ns), 'sozinho': '1',
@@ -2241,7 +2242,7 @@ def main(a):
         segunda(next(x for x in livros() if x['livro'] == r[0]))
     elif cmd == 'primeira' and len(r) == 1:
         os.makedirs(P('revisao', 'primeira'), exist_ok=True)
-        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos() + livros() if x['livro'] == r[0]), {}, True))
+        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos(True) + livros() if x['livro'] == r[0]), {}, True))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)

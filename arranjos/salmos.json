@@ -1,0 +1,11 @@
+{
+ "descricao": "Livros poéticos, em preparo. Como o arranjo sozinho, mas com os leitores dos livros poéticos, cada um para o texto que não viu, e ainda sem examinadores. Nada dele se publica enquanto estiver em preparo.",
+ "controle": "leningrado",
+ "margem": "qere do controle",
+ "certeza": {
+  "pesos": "arranjos/sozinho-pesos.json",
+  "marca": 0.9
+ },
+ "examinadores": {},
+ "preparo": true
+}

@@ -1,0 +1,16 @@
+{
+ "tipo": "programa",
+ "comando": [
+  "{python}",
+  "leitor/ler.py",
+  "{coluna}",
+  "{pasta}",
+  "{saida}",
+  "leitor/modelo-s2-b.json"
+ ],
+ "modelo": "leitor/modelo-s2-b.json",
+ "partes": [
+  "B"
+ ],
+ "escrita_continua": true
+}

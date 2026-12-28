@@ -48,16 +48,22 @@ def escolher(achadas, col):
     return out
 
 
-def main(nome, pasta, saida, qual='leitor/modelo.json'):
+def linhas(foto, col):
+    """As linhas da coluna na foto. Se o lugar delas está gravado, não é preciso procurá-las."""
     import cv2
     import pagina
+    gravado = any(q['coluna'] == col['coluna'] for q in A.ler_csv(os.path.join(AQUI, 'lugares.csv')))
+    return escolher([] if gravado else pagina.segmentar(cv2.imread(foto), True, True, col['coluna']), col)
+
+
+def main(nome, pasta, saida, qual='leitor/modelo.json'):
     col = next(c for c in A.colunas() if c['coluna'] == nome)
     os.makedirs(pasta, exist_ok=True)
     with open(os.path.join(os.path.dirname(AQUI), *qual.split('/')), encoding='utf-8') as f:
         m = json.load(f)
     modelo = os.environ.get('MODELO') or T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256'])
     foto = executar.baixar_foto(col, pasta)
-    ls = escolher(pagina.segmentar(cv2.imread(foto), True, True, nome), col)
+    ls = linhas(foto, col)
     lugares = []
     import realcar
     lidas = R.leitor(modelo)(realcar.preparada(foto, nome), ls, R.CIMA, R.BAIXO, lugares)

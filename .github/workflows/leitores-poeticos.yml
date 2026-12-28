@@ -1,0 +1,50 @@
+# Registra e lê páginas dos livros poéticos (leitor/poeticos.py), uma de cada vez, e grava no ramo em que roda. Ainda em preparo: só a
+# pedido, sem examinadores e sem publicar nada.
+name: leitores-poeticos
+on:
+  workflow_dispatch:
+    inputs:
+      paginas: {description: 'páginas do PDF, separadas por espaço', required: true, default: '485 486 487 488'}
+permissions:
+  contents: write
+concurrency: leitores-poeticos-${{ github.ref }}
+jobs:
+  ler:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      PAGINAS: ${{ inputs.paginas }}
+      RAMO: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet pillow
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install --quiet -r leitor/requisitos.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: controle-${{ hashFiles('textos/*.json', 'arranjos/sozinho.json') }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+          fail-on-cache-miss: true
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for n in $PAGINAS; do
+            case "$n" in ''|*[!0-9]*) echo "página inválida"; exit 1;; esac
+            python leitor/poeticos.py "$n"
+            for c in $(grep "^p$n-" colunas.csv | grep ",salmos$" | cut -d, -f1); do
+              read -r a b <<< "$(python leitor/poeticos.py --leitores "$c")"
+              python aleppo.py ler "$c" A "$a" > /dev/null; python aleppo.py ler "$c" B "$b" > /dev/null
+              python leitor/pesar.py "$c"
+            done
+            python aleppo.py verificar --entradas
+            git add colunas.csv paginas.csv leitor/lugares.csv leituras pesos; git commit -qm "Leituras da página $n (livros poéticos)"
+            for v in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin "$RAMO" && git push -q origin "HEAD:$RAMO" && break; [ "$v" = 8 ] && exit 1; sleep $((RANDOM % 8 + 2)); done
+          done
