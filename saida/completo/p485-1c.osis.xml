@@ -3,15 +3,15 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p485-1c (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linha curta, apagada ou de letras emendadas, achada depois das outras; a numeração segue a das linhas já registradas.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
-<chapter osisID="Ps.1">
-<verse osisID="Ps.1.5"><milestone type="line" n="19"/>עִים בַּמִּשְׁפָּ֑ט וְ֝חַטָּאִ֗ים בַּעֲדַ֥ת <seg type="x-duvidosa">צַדִּיקִֽים</seg></verse>
-<verse osisID="Ps.1.6"><milestone type="line" n="20"/><seg type="x-duvidosa">כִּֽי־</seg><seg type="x-duvidosa">יוֹדֵ֣עַ</seg> <seg type="x-duvidosa">יְ֭הוָה</seg> <seg type="x-duvidosa">דֶּ֣רֶךְ</seg> <seg type="x-duvidosa">צַדִּיקִ֑ים</seg> וְדֶ֖רֶךְ רְשָׁעִ֣ים תֹּאבֵֽד</verse>
-</chapter>
 <chapter osisID="Ps.2">
-<verse osisID="Ps.2.1"><milestone type="line" n="21"/><seg type="x-duvidosa">לָ֭מָּה</seg> <seg type="x-duvidosa">רָגְשׁ֣וּ</seg> <seg type="x-duvidosa">גוֹיִ֑ם</seg> <seg type="x-duvidosa">וּ֝לְאֻמִּ֗ים</seg> יֶהְגּוּ־רִֽיק</verse>
+<verse osisID="Ps.2.1"><milestone type="line" n="21"/>לָ֭מָּה רָגְשׁ֣וּ גוֹיִ֑ם וּ֝לְאֻמִּ֗ים יֶהְגּוּ־רִֽיק</verse>
+<verse osisID="Ps.2.2"><milestone type="line" n="22"/>יִ֥תְיַצְּב֨וּ׀ מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד <milestone type="line" n="23"/>עַל־<seg type="x-duvidosa">יְ֝הוָ֗ה</seg> וְעַל־מְשִׁיחֽוֹ</verse>
+<verse osisID="Ps.2.3"><seg type="x-duvidosa">נְֽ֭נַתְּקָה</seg> אֶת־מֽוֹסְרוֹתֵ֑ימוֹ <milestone type="line" n="24"/>וְנַשְׁלִ֖יכָה מִמֶּ֣נּוּ עֲבֹתֵֽימוֹ</verse>
+<verse osisID="Ps.2.4">יוֹשֵׁ֣ב בַּשָּׁמַ֣יִם יִשְׂחָ֑ק <milestone type="line" n="25"/><seg type="x-duvidosa">אֲ֝דֹנָ֗י</seg> יִלְעַג־לָֽמוֹ</verse>
+<verse osisID="Ps.2.5">אָ֤ז יְדַבֵּ֣ר אֵלֵ֣ימוֹ בְאַפּ֑וֹ</verse>
 </chapter>
 </div>
 </osisText>

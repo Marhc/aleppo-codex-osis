@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p488-2c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.14">
+<verse osisID="Ps.14.1"><milestone type="line" n="30"/>למנצח לדוד <milestone type="line" n="31"/>אמר נבל בלבו אין אלהים <milestone type="line" n="32"/>השחיתו התעיבו <milestone type="line" n="33"/>עלילה אין עשה טוב</verse>
+<verse osisID="Ps.14.2"><milestone type="line" n="34"/>יהוה משמים <milestone type="line" n="35"/>השקיף על בני אדם <milestone type="line" n="36"/>לראות היש משכיל <milestone type="line" n="37"/><seg type="x-duvidosa">דרש</seg> את <seg type="x-duvidosa">אלהים</seg></verse>
+<verse osisID="Ps.14.3"><milestone type="line" n="38"/>הכל סר יחדו נאלחו <milestone type="line" n="39"/>אין עשה טוב <milestone type="line" n="40"/>אין גם אחד</verse>
+<verse osisID="Ps.14.4"><milestone type="line" n="41"/>הלא ידעו כל פעלי און <milestone type="line" n="42"/>אכלי עמי אכלו לחם <milestone type="line" n="43"/>יהוה לא קראו</verse>
+<verse osisID="Ps.14.5"><milestone type="line" n="44"/>שם פחדו פחד כי אלהים <milestone type="line" n="45"/>בדור צדיק</verse>
+<verse osisID="Ps.14.6"><milestone type="line" n="46"/>עצת עני תבישו <milestone type="line" n="47"/>כי יהוה מחסהו</verse>
+<verse osisID="Ps.14.7"><milestone type="line" n="48"/>מי יתן מציון ישועת ישראל <milestone type="line" n="49"/>בשוב יהוה שבות עמו <milestone type="line" n="50"/>יגל יעקב ישמח <seg type="x-duvidosa">ישראל</seg></verse>
+</chapter>
+</div>
+</osisText>
+</osis>

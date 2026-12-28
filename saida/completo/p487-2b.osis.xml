@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p487-2b (completo)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.10">
+<verse osisID="Ps.10.1"><milestone type="line" n="19"/>לָמָ֣ה יְ֭הוָה <seg type="x-duvidosa">תַּעֲמֹ֣ד</seg> בְּרָח֑וֹק <milestone type="line" n="20"/>תַּ֝עְלִ֗ים לְעִתּ֥וֹת בַּצָּרָֽה</verse>
+<verse osisID="Ps.10.2"><milestone type="line" n="21"/>בְּגַאֲוַ֣ת רָ֭שָׁע יִדְלַ֣ק עָנִ֑י <milestone type="line" n="22"/>יִתָּפְשׂ֓וּ׀ בִּמְזִמּ֖וֹת <milestone type="line" n="23"/>ז֣וּ חָשָֽׁבוּ</verse>
+<verse osisID="Ps.10.3"><milestone type="line" n="24"/>כִּֽי־הִלֵּ֣ל רָ֭שָׁע עַל־תַּאֲוַ֣ת נַפְשׁ֑וֹ <milestone type="line" n="25"/>וּבֹצֵ֥עַ בֵּ֝רֵ֗ךְ נִ֘אֵ֥ץ׀ יְהוָֽה</verse>
+<verse osisID="Ps.10.4"><milestone type="line" n="26"/>רָשָׁ֗ע כְּגֹ֣בַהּ אַ֭פּוֹ <milestone type="line" n="27"/>בַּל־יִדְרֹ֑שׁ <milestone type="line" n="28"/>אֵ֥ין אֱ֝לֹהִ֗ים כָּל־מְזִמּוֹתָֽיו</verse>
+<verse osisID="Ps.10.5"><milestone type="line" n="29"/>יָ֘חִ֤ילוּ <seg type="x-ketiv">דְרָכָ֨ו׀</seg><note type="variant" subType="x-incerta"><catchWord>דרכו</catchWord><rdg type="x-qere-sem-nota"/></note> בְּכָל־עֵ֗ת <seg type="x-duvidosa">מָר֣וֹםי</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">משְׁפָּטֶיךָ</seg> מִנֶּגְדּ֑וֹ <milestone type="line" n="31"/>כָּל־<seg type="x-duvidosa">צ֝וֹרֲרָ֗יו</seg> יָפִ֥יחַ בָּהֶֽם</verse>
+<verse osisID="Ps.10.6"><milestone type="line" n="32"/>אָמַ֣ר בְּ֭לִבּוֹ בַּל־אֶמּ֑וֹט <milestone type="line" n="33"/>לְדֹ֥ר וָ֝דֹ֗ר אֲשֶׁ֣ר לֹֽא־<seg type="x-duvidosa">בְ<milestone type="line" n="34"/>רָ֑עִ</seg></verse>
+<verse osisID="Ps.10.7">אָלָ֤ה פִּ֣יהוּ מָ֭לֵא <milestone type="line" n="35"/>וּמִרְמ֣וֹת וָתֹ֑ךְ <milestone type="line" n="36"/>תַּ֥חַת לְ֝שׁוֹנ֗וֹ עָמָ֥ל וָאָֽוֶן</verse>
+<verse osisID="Ps.10.8"><milestone type="line" n="37"/>יֵשֵׁ֤ב׀ בְּמַאְרַ֬ב חֲצֵרִ֗ים <milestone type="line" n="38"/><seg type="x-duvidosa">בַּ֭מִּסְתָּרִים</seg> יַהֲרֹ֣ג נָקִ֑י <milestone type="line" n="39"/>עֵ֝ינָ֗יו לְֽחֵלְכָ֥ה יִצְפֹּֽנוּ</verse>
+<verse osisID="Ps.10.9"><milestone type="line" n="40"/>יֶאֱרֹ֬ב בַּמִּסְתָּ֨ר׀ <milestone type="line" n="41"/>כְּאַרְיֵ֬ה בְסֻכֹּ֗ה <milestone type="line" n="42"/>יֶ֭אֱרֹב לַחֲט֣וֹף עָנִ֑י <milestone type="line" n="43"/>יַחְטֹ֥ף עָ֝נִ֗י בְּמָשְׁכ֥וֹ בְרִשְׁתּֽוֹ</verse>
+<verse osisID="Ps.10.10"><milestone type="line" n="44"/><seg type="x-ketiv"><seg type="x-duvidosa">וִדְכֶּ֥ה</seg></seg><note type="variant" subType="x-incerta"><catchWord>ודכה</catchWord><rdg type="x-qere-sem-nota"/></note> יָשֹׁ֑חַ <milestone type="line" n="45"/>וְנָפַ֥ל בַּ֝עֲצוּמָ֗יו <seg type="x-ketiv">חֵ֣לכָּאִֽים</seg><note type="variant" subType="x-incerta"><catchWord>חלכאים</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ps.10.11"><milestone type="line" n="46"/>אָמַ֣ר בְּ֭לִבּוֹ <milestone type="line" n="47"/>שָׁ֣כַֽח אֵ֑ל הִסְתִּ֥יר <seg type="x-duvidosa">פָּ֝נָ֗יו</seg> <milestone type="line" n="48"/><seg type="x-duvidosa">כַּל־</seg>רָאָ֥ה לָנֶֽצַח</verse>
+<verse osisID="Ps.10.12"><milestone type="line" n="49"/>קוּמָ֤ה יְהוָ֗ה אֵ֭ל נְשָׂ֣א יָדֶ֑ךָ <milestone type="line" n="50"/>אַל־<seg type="x-duvidosa">תִּשְׁכַּ֥ח</seg> <seg type="x-ketiv"><seg type="x-duvidosa">עֲנָיים</seg></seg><note type="variant" subType="x-incerta"><catchWord>עניים</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ps.10.13"><milestone type="line" n="51"/>עַל־מֶ֤ה׀ נִאֵ֖ץ רָשָׁ֥ע׀ אֱלֹהִ֑ים <milestone type="line" n="52"/>אָמַ֥ר בְּ֝לִבּ֗וֹ <milestone type="line" n="53"/>לֹ֣א תִדְרֹֽשׁ</verse>
+<verse osisID="Ps.10.14"><milestone type="line" n="54"/>רָאִ֡תָה כִּי־אַתָּ֤ה׀ עָ֘מָ֤ל</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

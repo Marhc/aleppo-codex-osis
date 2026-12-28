@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p486-1c (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.6">
+<verse osisID="Ps.6.1"><milestone type="line" n="44"/><seg type="x-duvidosa">למנצח</seg> <seg type="x-duvidosa">בנגינות</seg> על השמינית <milestone type="line" n="45"/>מזמור לדוד</verse>
+<verse osisID="Ps.6.2"><milestone type="line" n="46"/>יהוה אל באפך תוכיחני <milestone type="line" n="47"/>ואל בחמתך תיסרני</verse>
+<verse osisID="Ps.6.3"><milestone type="line" n="48"/><seg type="x-duvidosa">חנני</seg> יהוה כי <seg type="x-duvidosa">אמייי<milestone type="line" n="49"/>לני</seg> רפאני יהוה כי נבהלו עצמי</verse>
+<verse osisID="Ps.6.4"><milestone type="line" n="50"/>ונפשי נבהלה מאד <milestone type="line" n="51"/><seg type="x-ketiv">ואת</seg><note type="variant" subType="x-incerta"><catchWord>ואת</catchWord><rdg type="x-qere-sem-nota"/></note> יהוה עד מתי</verse>
+<verse osisID="Ps.6.5"><milestone type="line" n="52"/>שובה <seg type="x-duvidosa">יה<milestone type="line" n="53"/>וה</seg> <seg type="x-duvidosa">חלצה</seg> נפשי <milestone type="line" n="54"/>הושיעני למען חסדך</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

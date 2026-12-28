@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p488-1b (consoantes)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.12">
+<verse osisID="Ps.12.1"><milestone type="line" n="38"/>למנצח על השמינית <milestone type="line" n="39"/>מזמור לדוד</verse>
+<verse osisID="Ps.12.2"><milestone type="line" n="40"/>הושיעה יהוה <seg type="x-duvidosa">כי</seg> גמר חסיד <milestone type="line" n="41"/>כי פסו אמונים <milestone type="line" n="42"/>מבני אדם</verse>
+<verse osisID="Ps.12.3"><milestone type="line" n="43"/>שוא ידברו איש את רעהו <milestone type="line" n="44"/>שפת חלקות <milestone type="line" n="45"/>בלב ולב ידברו</verse>
+<verse osisID="Ps.12.4"><milestone type="line" n="46"/>יכרת יהוה <milestone type="line" n="47"/>כל שפתי חלקות <milestone type="line" n="48"/>לשון <milestone type="line" n="49"/>מדברת גדלות</verse>
+<verse osisID="Ps.12.5"><milestone type="line" n="50"/>אשר אמרו ללשננו נגביר <milestone type="line" n="51"/>שפתינו אתנו <milestone type="line" n="52"/>מי אדון לנו</verse>
+<verse osisID="Ps.12.6"><milestone type="line" n="53"/>משד עניים <seg type="x-duvidosa">מאנקת</seg> <milestone type="line" n="54"/>אביונים עתה אקום</verse>
+</chapter>
+</div>
+</osisText>
+</osis>

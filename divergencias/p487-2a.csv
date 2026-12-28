@@ -1,0 +1,32 @@
+id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
+aa02b6eb3b,conferir,,1,[אֲ]סַפְּרָ֗ה,אֲ,אֲ,אֲ,,certeza
+41dc088b2a,variante?,acentos,2,בְּ[שַׁ]עֲדֵ֥י,שַׁ,שַׁ,שַֽׁ,,certeza
+66acca8f47,conferir,,2,בְּשַׁ[עֲ]דֵ֥י,עֲ,עֲ,עֲ,,certeza
+ff7498586b,leitura,consoantes,2,בְּשַׁעֲ[דֵ֥]י,דֵ֥,רֵ֥,רֵ֥,,certeza
+8deec1cc62,leitura,consoantes,2,[צִ]יּ֑וֹן,צִ,נִ,צִ,,certeza
+1ec7bc2621,leitura,consoantes,3,אָ֜[נִ֗]ילָה,נִ֗,גִ֗,גִ֗,,certeza
+472b2f75e9,leitura,acentos,3,[בִּ]ישׁוּעָתֶ֥ךָ,בִּ,בִּ֥,בִּ,,certeza
+fba5442669,leitura,consoantes,4,[ג֖]וֹיִם,ג֖,נ֖,ג֭,,certeza
+03e83fd497,variante?,consoantes,6,נ֤וֹ[רַ֨]ע׀,רַ֨,רַ֨,דַ֨,,certeza
+e0d2731ecc,leitura,vogais,6,יְ[הֹ]וָי֘,הֹ,ה,ה,,certeza
+44bbebc844,leitura,consoantes,6,יְהֹוָ[י֘],י֘,ד֨,ה֮,,certeza
+1bb30342c5,variante?,consoantes,8,כַּ֖פָּיו[]קֵ֖שׁ,,,נוֹ,,certeza
+4ce9a66fc9,leitura,acentos,8,כַּ֖פָּיו[קֵ֖]שׁ,קֵ֖,קֵ֥,קֵ֣,,certeza
+8733e2ccb5,leitura,acentos,8,הִ[גָּ֥]וֹן,גָּ֥,גָּ,גָּ,,certeza
+8d291f70dd,leitura,consoantes,8,הִגָּ֥[וֹן],וֹן,יֹ֥ת,י֥וֹן,,certeza
+799a8bfc41,conferir,,11,[אֱ]לֹהִ֥ים,אֱ,אֱ,אֱ,,certeza
+043fc0755c,conferir,,13,[עֲ֜]נִוִיִּ֗ם,עֲ֜,עֲ֜,עֲ֝,,certeza
+248e5a6b53,variante?,vogais,13,עֲ֜נִ[וִ]יִּ֗ם,וִ,וִ,ו,,certeza
+d65da070bb,variante?,vogais acentos,13,עֲ֜נִוִ[יִּ֗]ם,יִּ֗,יִּ֗,י,,certeza
+f40239d091,leitura,vogais,14,יְ֖[הֹ]וָה,הֹ,ה,ה,,certeza
+e630d190ae,conferir,,15,[אֱ]נ֑וֹשׁ,אֱ,אֱ,אֱ,,certeza
+c338fd9d2e,leitura,consoantes,15,אֱנ֑[וֹ]שׁ,וֹ,י,וֹ,,certeza
+367b5fd90c,leitura,vogais,17,יְ[הֹ]וָ֨ה׀,הֹ,ה,ה,,certeza
+dce20bf41d,variante?,consoantes,17,יֵ[רְ]ע֥וּ,רְ,רְ,דְ,,certeza
+6c7186e27c,leitura,consoantes,17,[גֹרֵ֥י]וֹיִ֑ם,גֹרֵ֥י,נוִי,ג,,certeza
+7ebf0b8b02,conferir,,18,[אֱ]נ֑וֹשׁ,אֱ,אֱ,אֱ,,certeza
+047925b937,variante?,acentos,18,אֱ[נ֑]וֹשׁ,נ֑,נ֑,נ֖,,certeza
+094ad81e27,leitura,acentos,18,[הֵ֣]מָּה,הֵ֣,הֵ֖,הֵ֣,,certeza
+ef725039e5,leitura,consoantes,18,[מֶּ֥]לָד,מֶּ֥,כֵּ֥,סֶּֽ,,certeza
+61122d9ede,leitura,consoantes,18,מֶּ֥לָ[ד],ד,ה,ה,,certeza
+63a30eec5b,qere esperado,qere,13,עֲ֜נִוִיִּ֗ם,sem nota,sem nota,עניים,,revisar

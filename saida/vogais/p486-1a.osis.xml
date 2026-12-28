@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
+<header><work osisWork="AleppoImg">
+<title>Códice de Alepo: p486-1a (vogais)</title>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
+<div type="book" osisID="Ps">
+<chapter osisID="Ps.4">
+<verse osisID="Ps.4.6"><milestone type="line" n="1"/>זִבְחוּ <seg type="x-duvidosa">זִבְחֵי</seg> צֶדֶק <milestone type="line" n="2"/>וּבִטְחוּ אֶל יְהוָה</verse>
+<verse osisID="Ps.4.7"><milestone type="line" n="3"/>רַבִּים אֹמְרִים מִי יַרְאֵנוּ טוֹב <milestone type="line" n="4"/>נְסָה עָלֵינוּ <milestone type="line" n="5"/>אוֹר פָּנֶיךָ יְהוָה</verse>
+<verse osisID="Ps.4.8"><milestone type="line" n="6"/>נָתַתָּה שִׂמְחָה בְלִבִּי <milestone type="line" n="7"/><seg type="x-duvidosa">מֵעֵת</seg> <milestone type="line" n="8"/>דְּגָנָם וְתִירוֹשָׁם רָבּוּ</verse>
+<verse osisID="Ps.4.9"><milestone type="line" n="9"/>בְּשָׁלוֹם <seg type="x-duvidosa">יַחְדָּו</seg> <milestone type="line" n="10"/>אֶשְׁכְּבָה וְאִישָׁן <milestone type="line" n="11"/>כִּי אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי</verse>
+</chapter>
+</div>
+</osisText>
+</osis>
