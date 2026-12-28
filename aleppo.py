@@ -1362,7 +1362,7 @@ NOMES = {'Deut': ('Deuteronômio', 'Deuteronomy'), 'Josh': ('Josué', 'Joshua'),
          '1Kgs': ('1 Reis', '1 Kings'), '2Kgs': ('2 Reis', '2 Kings'), 'Isa': ('Isaías', 'Isaiah'), 'Jer': ('Jeremias', 'Jeremiah'), 'Ezek': ('Ezequiel', 'Ezekiel'),
          'Hos': ('Oseias', 'Hosea'), 'Joel': ('Joel', 'Joel'), 'Amos': ('Amós', 'Amos'), 'Obad': ('Obadias', 'Obadiah'), 'Jonah': ('Jonas', 'Jonah'), 'Mic': ('Miqueias', 'Micah'),
          'Nah': ('Naum', 'Nahum'), 'Hab': ('Habacuque', 'Habakkuk'), 'Hag': ('Ageu', 'Haggai'), 'Zech': ('Zacarias', 'Zechariah'), 'Mal': ('Malaquias', 'Malachi'),
-         '1Chr': ('1 Crônicas', '1 Chronicles'), '2Chr': ('2 Crônicas', '2 Chronicles'), 'Ruth': ('Rute', 'Ruth'), 'Song': ('Cântico dos Cânticos', 'Song of Songs')}
+         '1Chr': ('1 Crônicas', '1 Chronicles'), '2Chr': ('2 Crônicas', '2 Chronicles'), 'Ruth': ('Rute', 'Ruth'), 'Song': ('Cântico dos Cânticos', 'Song of Songs'), 'Ps': ('Salmos', 'Psalms'), 'Job': ('Jó', 'Job'), 'Prov': ('Provérbios', 'Proverbs')}
 
 
 def livros_sozinhos(preparo=False):
@@ -1803,7 +1803,7 @@ def pagina_livro(livro, ev=None, primeira=False):
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
     amostra = set()
     if primeira:
-        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a') or d.get('_prosa') == 'nome']
+        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if (d.get('_segue_a') or d.get('_prosa') == 'nome') and d['id'] not in decisoes(n)]
         amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
     for n in livro['colunas'].split():
         col = cols[n]
@@ -1813,6 +1813,8 @@ def pagina_livro(livro, ev=None, primeira=False):
         verso = lambda i: dono[min(projetar(inverter(ac), min(i, len(S) - 1)), len(dono) - 1)].split('.', 1)[1].replace('.', ':')
         div = triar(col, divergencias(col, dados), ev)
         quais = duvidosos(col, dados, div, dec, v)
+        if primeira and arranjo(col).get('prosa'):          # nos poéticos vai só o que ficou abaixo da marca e ninguém decidiu ainda
+            quais = {d['id'] for d in div if d.get('triagem') == 'certeza' and d['certeza'] < d['_marca'] and d['id'] not in dec}
         if primeira:                                        # uma amostra do que a regra decidiu, para ela continuar sendo conferida
             quais |= {d['id'] for d in div if d['id'] in amostra}
         for d in div:

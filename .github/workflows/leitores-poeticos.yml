@@ -1,4 +1,4 @@
-# Registra e lê páginas dos livros poéticos (leitor/poeticos.py), uma de cada vez, e grava no ramo em que roda. Ainda em preparo: só a
+# Registra e lê páginas dos livros poéticos (leitor/poeticos.py), várias ao mesmo tempo, e grava no ramo em que roda. Ainda em preparo: só a
 # pedido, sem examinadores e sem publicar nada.
 name: leitores-poeticos
 on:
@@ -9,11 +9,35 @@ permissions:
   contents: write
 concurrency: leitores-poeticos-${{ github.ref }}
 jobs:
-  ler:
+  fila:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    outputs:
+      paginas: ${{ steps.f.outputs.paginas }}
+    steps:
+      - id: f
+        env:
+          PAGINAS: ${{ inputs.paginas }}
+        # "485 486" ou "489-560"
+        run: |
+          python3 - <<'E' >> "$GITHUB_OUTPUT"
+          import json, os, re
+          out = []
+          for x in os.environ['PAGINAS'].split():
+              m = re.fullmatch(r'(\d+)(?:-(\d+))?', x)
+              out += map(str, range(int(m[1]), int(m[2] or m[1]) + 1))
+          print('paginas=' + json.dumps(out))
+          E
+  ler:
+    needs: fila
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        pagina: ${{ fromJSON(needs.fila.outputs.paginas) }}
     env:
-      PAGINAS: ${{ inputs.paginas }}
+      PAGINA: ${{ matrix.pagina }}
       RAMO: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
@@ -34,19 +58,27 @@ jobs:
           key: codice-pdf
           fail-on-cache-miss: true
       - run: |
+          grep "^p$PAGINA-" colunas.csv | grep -q ",salmos$" || python leitor/poeticos.py "$PAGINA"
+          for c in $(grep "^p$PAGINA-" colunas.csv | grep ",salmos$" | cut -d, -f1); do
+            read -r a b <<< "$(python leitor/poeticos.py --leitores "$c")"
+            [ -e "leituras/$c/A.json" ] || python aleppo.py ler "$c" A "$a" > /dev/null
+            [ -e "leituras/$c/B.json" ] || python aleppo.py ler "$c" B "$b" > /dev/null
+            [ -e "leituras/$c/prosa.json" ] || python leitor/poeticos.py --prosa "$c"
+            python leitor/pesar.py "$c"
+          done
+          python aleppo.py verificar --entradas
+          python leitor/poeticos.py --separar "$PAGINA" /tmp/e
+      - name: entregar
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for n in $PAGINAS; do
-            case "$n" in ''|*[!0-9]*) echo "página inválida"; exit 1;; esac
-            grep "^p$n-" colunas.csv | grep -q ",salmos$" || python leitor/poeticos.py "$n"
-            for c in $(grep "^p$n-" colunas.csv | grep ",salmos$" | cut -d, -f1); do
-              read -r a b <<< "$(python leitor/poeticos.py --leitores "$c")"
-              [ -e "leituras/$c/A.json" ] || python aleppo.py ler "$c" A "$a" > /dev/null
-              [ -e "leituras/$c/B.json" ] || python aleppo.py ler "$c" B "$b" > /dev/null
-              [ -e "leituras/$c/prosa.json" ] || python leitor/poeticos.py --prosa "$c"
-              python leitor/pesar.py "$c"
-            done
-            python aleppo.py verificar --entradas
-            git add colunas.csv paginas.csv leitor/lugares.csv leituras pesos; git commit -qm "Leituras da página $n (livros poéticos)"
-            for v in 1 2 3 4 5 6 7 8; do git pull -q --rebase origin "$RAMO" && git push -q origin "HEAD:$RAMO" && break; [ "$v" = 8 ] && exit 1; sleep $((RANDOM % 8 + 2)); done
+          for v in $(seq 1 15); do
+            git fetch -q origin "$RAMO" && git reset -q --hard "origin/$RAMO"
+            python leitor/poeticos.py --juntar /tmp/e
+            git add colunas.csv paginas.csv leitor/lugares.csv leituras pesos
+            git diff --cached --quiet && break
+            git commit -qm "Leituras da página $PAGINA (livros poéticos)"
+            git push -q origin "HEAD:$RAMO" && break
+            [ "$v" = 15 ] && exit 1
+            sleep $((RANDOM % 15 + 2))
           done

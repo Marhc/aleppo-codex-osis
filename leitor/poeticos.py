@@ -2,6 +2,7 @@
 """Registra em colunas.csv as páginas dos livros poéticos: duas colunas largas, em que cada linha tem duas metades com um vão entre elas.
 
     poeticos.py PÁGINA [PÁGINA ...]     número da página no PDF do Commons
+    poeticos.py --separar PÁGINA PASTA  copia o que é da página; --juntar PASTA o põe no projeto
     poeticos.py --prosa COLUNA          lê a coluna também com os leitores de prosa, para o ḥatef e o ḥolam do Nome
     poeticos.py --leitores COLUNA       que leitores A e B usar: os que não treinaram com o texto da coluna
 
@@ -37,6 +38,7 @@ def prosa(coluna):
     """Lê a coluna também com os dois leitores de prosa: aleppo.py só os ouve no ḥatef e no ḥolam do Nome (veja prosa())."""
     import executar, ler, testar as T, treinar as R
     col, pasta, out = next(c for c in A.colunas() if c['coluna'] == coluna), A.P('trabalho'), {}
+    os.makedirs(pasta, exist_ok=True)
     foto = executar.baixar_foto(col, pasta)
     ls = ler.linhas(foto, col)
     for ficha in ('modelo-codice-1.json', 'modelo-codice-2.json'):
@@ -45,6 +47,37 @@ def prosa(coluna):
         lidas = R.leitor(T.baixar(m['url'], os.path.join(pasta, m['versao'] + '-' + m['arquivo']), 'sha256', m['sha256']))(foto, ls, R.CIMA, R.BAIXO)
         out[m['versao']] = {q['linha']: ''.join(A.grupo({'c': c, 's': s}) for c, s in R.grupos(t)) for q, t in zip(ls, lidas)}
     A.gravar(A.P('leituras', coluna, 'prosa.json'), json.dumps({'imagem_hash': col['imagem_hash'], 'leituras': out}, ensure_ascii=False, indent=1) + '\n')
+
+
+def separar(n, pasta):
+    """Copia para a pasta tudo o que é da página: assim várias páginas se leem ao mesmo tempo, e cada uma se junta ao que as outras já puseram."""
+    import shutil
+    nomes = [c['coluna'] for c in A.colunas() if c['coluna'].startswith(f'p{n}-') and c['arranjo'] == ARRANJO]
+    os.makedirs(pasta, exist_ok=True)
+    tab = {'colunas.csv': [c for c in A.colunas() if c['coluna'] in nomes], 'lugares.csv': [q for q in A.ler_csv(os.path.join(AQUI, 'lugares.csv')) if q['coluna'] in nomes],
+           'paginas.csv': [x for x in A.ler_csv(G.FEITAS) if x['pagina'] == n]}
+    with open(os.path.join(pasta, 'tabelas.json'), 'w', encoding='utf-8') as f:
+        json.dump(tab, f, ensure_ascii=False)
+    for c in nomes:
+        shutil.copytree(A.P('leituras', c), os.path.join(pasta, 'leituras', c), dirs_exist_ok=True)
+        shutil.copy(A.P('pesos', c + '.json'), pasta)
+
+
+def juntar(pasta):
+    import glob, shutil
+    with open(os.path.join(pasta, 'tabelas.json'), encoding='utf-8') as f:
+        tab = json.load(f)
+    nomes, cols = {c['coluna'] for c in tab['colunas.csv']}, A.colunas()
+    ha = {c['coluna'] for c in cols}
+    G.escrever(A.P('colunas.csv'), list(cols[0]), cols + [c for c in tab['colunas.csv'] if c['coluna'] not in ha])
+    lug = os.path.join(AQUI, 'lugares.csv')
+    G.escrever(lug, ['coluna', 'linha', 'x0', 'x1', 'topo', 'base', 'g'], [q for q in A.ler_csv(lug) if q['coluna'] not in nomes] + tab['lugares.csv'])
+    novas = {x['pagina']: x for x in tab['paginas.csv']}
+    velhas = [novas.pop(x['pagina'], x) for x in A.ler_csv(G.FEITAS)]
+    G.escrever(G.FEITAS, ['pagina', 'colunas', 'avisos'], velhas + list(novas.values()))
+    shutil.copytree(os.path.join(pasta, 'leituras'), A.P('leituras'), dirs_exist_ok=True)
+    for p in glob.glob(os.path.join(pasta, 'p*.json')):
+        shutil.copy(p, A.P('pesos'))
 
 
 def main(paginas):
@@ -133,4 +166,4 @@ def main(paginas):
 if __name__ == '__main__':
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
-    prosa(sys.argv[2]) if sys.argv[1] == '--prosa' else print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])
+    separar(*sys.argv[2:4]) if sys.argv[1] == '--separar' else juntar(sys.argv[2]) if sys.argv[1] == '--juntar' else prosa(sys.argv[2]) if sys.argv[1] == '--prosa' else print(*leitores(sys.argv[2])) if sys.argv[1] == '--leitores' else main(sys.argv[1:])
