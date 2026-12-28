@@ -1,0 +1,10 @@
+{
+ "leitor": "kraken-s2-b",
+ "versao": "leitor-s2-b-v1",
+ "data": "2026-12-28",
+ "instrucao": "leitor/modelo-s2-b.json sha256:aca398a27732ef3414f79eb7e911a187f8be7553625f188704cd92417f5c2dff",
+ "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:541",
+ "sha256_leitura": "7a16e184161f0101fdada411a4508b61687d8d6d93224502c6ee38ba04129341",
+ "escrita_continua": true,
+ "treinado_com": "leningrado"
+}
