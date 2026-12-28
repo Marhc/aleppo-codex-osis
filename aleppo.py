@@ -16,7 +16,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
-  primeira LIVRO      escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário
+  primeira LIVRO [DE-ATÉ]  escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário; DE-ATÉ: só estas páginas do PDF
   diferencas LIVRO    palavras do texto pronto com letra ou vogal diferente do controle, para a conferência gramatical
   segunda LIVRO       escreve a issue que chama um segundo revisor para o livro, em JSON
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
@@ -1779,8 +1779,34 @@ def caixa(col, S, onde, linha, i1, i2):
         f = min(antes[-1] + 1, len(xs)) if antes else 0
         z = xs[0] + 40 if not f else xs[-1] - 60 if f >= len(xs) else (xs[f - 1] + xs[f]) / 2
         esq, dir_ = z - 32, z + 32
+    esq, dir_ = esq + .1 * h, dir_ + .25 * h                # o leitor aponta um pouco à esquerda do meio da letra
     t = q['topo'] + q['g'] * ((esq + dir_) / 2 - q['x0'])
-    return [round(esq - 8), round(t - .95 * h), round(dir_ + 8), round(t + 2 * h)], round(h), [q['x0'], q['x1']]
+    r = [round(esq - 8), round(t - .9 * h), round(dir_ + 8), round(t + 1.95 * h)]
+    return r, round(h), [min(q['x0'], r[0]) - 40, max(q['x1'], r[2]) + 40]
+
+
+def caixas(col, S, onde, linha, i1, i2):
+    """Os lugares a mostrar, na ordem da leitura: um por linha, se o ponto passa de uma linha a outra; e, se a leitura A não tem a letra
+    e o ponto está no começo de uma linha, também o fim da linha anterior."""
+    if i1 < i2:
+        ls = list(dict.fromkeys(S[i]['linha'] for i in range(i1, i2)))
+        return [caixa(col, S, onde, l, *(lambda k: (k[0], k[-1] + 1))([i for i in range(i1, i2) if S[i]['linha'] == l])) for l in ls]
+    ls = []
+    if i1 and S[i1 - 1]['linha'] != linha or i1 and i1 < len(S) and S[i1]['linha'] != S[i1 - 1]['linha']:
+        ant, x = S[i1 - 1]['linha'], onde and onde[0].get(S[i1 - 1]['linha'])
+        r, h, l = caixa(col, S, onde, ant, i1 - 1, i1)
+        if x:                                               # logo depois da última letra da linha
+            r = [r[0] - (r[2] - r[0]), r[1], r[0] + 16, r[3]]
+            l = [min(l[0], r[0] - 40), l[1]]
+        ls.append((r, h, l))
+        if i1 < len(S):
+            r, h, l = caixa(col, S, onde, S[i1]['linha'], i1, i1 + 1)
+            if onde and onde[0].get(S[i1]['linha']):
+                r = [r[2] - 16, r[1], r[2] + (r[2] - r[0]), r[3]]
+                l = [l[0], max(l[1], r[2] + 40)]
+            ls.append((r, h, l))
+        return ls
+    return [caixa(col, S, onde, linha, i1, i2)]
 
 
 def foto(url):
@@ -1859,12 +1885,11 @@ def pagina_livro(livro, ev=None, primeira=False):
                 a += ' '
             if b and i2 < len(S) and S[i2]['novo']:
                 b = ' ' + b
-            r_, h, l = caixa(col, S, onde, d['linha'], i1, i2)
-            if i1 == i2 and nov and sum(nov) and len(nov) > 1 and (i1 == len(S) or S[i1]['linha'] != d['linha']):
-                passo = int(col['a']) / (int(col['linha_fim']) - int(col['linha_ini']) + 1)      # palavra solta: está no começo da linha de baixo
-                r_ = [l[1] - 420, round(r_[1] + passo), l[1] + 40, round(r_[3] + passo)]
+            (r_, h, l), *mais = caixas(col, S, onde, d['linha'], i1, i2)
+            if arranjo(col).get('prosa'):                   # no Nome, o ḥolam que o leitor A põe por hábito não aparece em volta do ponto
+                a, b = (re.sub('(י[\u0591-\u05c7]*ה[\u0591-\u05c7]*?)\u05b9(?=[\u0591-\u05c7]*ו)', r'\1', x) for x in (a, b))
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i1), 'a': a, 'b': b, 'o': sorted(ops.values(), key=lambda o: sha256((d['id'] + o[0]).encode())),
-                          'f': url, 'w': int(col['largura']), 'r': r_, 'h': h, 'l': l})
+                          'f': url, 'w': int(col['largura']), 'r': r_, 'h': h, 'l': l, **({'s': [{'r': x, 'l': z} for x, _, z in mais]} if mais else {})})
         for d in divergencias_qere(col, dados)[1]:
             i = d['_ch'][0]
             r_, h, _ = caixa(col, S, onde, d['linha'], i, i + 1)
@@ -2320,9 +2345,13 @@ def main(a):
         diferencas(r[0])
     elif cmd == 'segunda' and len(r) == 1:
         segunda(next(x for x in livros() if x['livro'] == r[0]))
-    elif cmd == 'primeira' and len(r) == 1:
+    elif cmd == 'primeira' and len(r) in (1, 2):
         os.makedirs(P('revisao', 'primeira'), exist_ok=True)
-        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(next(x for x in livros_sozinhos(True) + livros() if x['livro'] == r[0]), {}, True))
+        x = next(x for x in livros_sozinhos(True) + livros() if x['livro'] == r[0])
+        if r[1:]:                                           # só as colunas destas páginas do PDF: um lote de cada vez
+            de, ate = map(int, r[1].split('-'))
+            x = dict(x, colunas=' '.join(c for c in x['colunas'].split() if (m := re.match(r'p(\d+)-', c)) and de <= int(m[1]) <= ate))
+        gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(x, {}, True))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):
             gravar(caminho, texto)
