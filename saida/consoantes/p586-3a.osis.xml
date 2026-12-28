@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ruth">
 <chapter osisID="Ruth.1">
-<verse osisID="Ruth.1.17"><milestone type="line" n="1"/>אקבר כה יעשה יהוה לי<milestone type="line" n="2"/>כה יוסיף כי המות יפריד <milestone type="line" n="3"/>ביני ובינך</verse>
+<verse osisID="Ruth.1.17"><milestone type="line" n="1"/>אקבר כה יעשה יהוה לי <milestone type="line" n="2"/>כה יוסיף כי המות יפריד <milestone type="line" n="3"/>ביני ובינך</verse>
 <verse osisID="Ruth.1.18">ותרא כי מתאמצת <milestone type="line" n="4"/>היא ללכת אתה ותחדל <milestone type="line" n="5"/>לדבר אליה</verse>
 <verse osisID="Ruth.1.19">ותלכנה שתיהם <milestone type="line" n="6"/>עד <seg type="x-duvidosa">בואנה</seg> בית לחם ויהי <milestone type="line" n="7"/>כבואנה בית לחם ותהם כל <milestone type="line" n="8"/>העיר עליהן ותאמרנה <milestone type="line" n="9"/>הזאת נעמי</verse>
 <verse osisID="Ruth.1.20">ותאמר אליהן <milestone type="line" n="10"/>אל תקראנה לי נעמי <milestone type="line" n="11"/>קראן לי מרא <seg type="x-duvidosa">כי</seg> המר שדי <milestone type="line" n="12"/>לי מאד</verse>

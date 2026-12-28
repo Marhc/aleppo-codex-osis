@@ -8,7 +8,7 @@
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.9">
 <verse osisID="1Chr.9.34"><milestone type="line" n="1"/>הָאָבוֹת לַלְוִיִּם לְתֹלְדוֹתָם <milestone type="line" n="2"/>רָאשִׁים אֵלֶּה יָשְׁבוּ בִירוּשָׁלִָם</verse>
-<verse osisID="1Chr.9.35"><milestone type="line" n="3"/>וּבְגִבְעוֹן יָשְׁבוּ אֲבִי <seg type="x-ketiv"><seg type="x-duvidosa">גִבְעוֹן<milestone type="line" n="4"/>יְעִואֵל</seg></seg><note type="variant" subType="x-incerta"><catchWord>גבעוןיעואל</catchWord><rdg type="x-qere-sem-nota"/></note> וְשֵׁם אִשְׁתּוֹ מַעֲכָה</verse>
+<verse osisID="1Chr.9.35"><milestone type="line" n="3"/>וּבְגִבְעוֹן יָשְׁבוּ אֲבִי <seg type="x-ketiv">גִבְעוֹן</seg><note type="variant" subType="x-incerta"><catchWord>גבעון</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/><seg type="x-duvidosa">יְעִואֵל</seg> וְשֵׁם אִשְׁתּוֹ מַעֲכָה</verse>
 <verse osisID="1Chr.9.36"><milestone type="line" n="5"/>וּבְנוֹ הַבְּכוֹר עַבְדּוֹן וְצוּר <milestone type="line" n="6"/>וְקִישׁ וּבַעַל וְנֵר וְנָדָב</verse>
 <verse osisID="1Chr.9.37">וּגְדוֹר <milestone type="line" n="7"/>וְאַחְיוֹ וּזְכַרְיָה וּמִקְלוֹת</verse>
 <verse osisID="1Chr.9.38"><milestone type="line" n="8"/>וּמִקְלוֹת הוֹלִיד אֶת שִׁמְאָם <milestone type="line" n="9"/>וְאַף הֵם נֶגֶד אֲחֵיהֶם יָשְׁבוּ <milestone type="line" n="10"/>בִירוּשָׁלִַם עִם אֲחֵיהֶם</verse>

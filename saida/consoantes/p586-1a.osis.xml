@@ -14,7 +14,7 @@
 <verse osisID="Ruth.1.5">וימתו גם <milestone type="line" n="16"/>שניהם מחלון וכליון ותשאר <milestone type="line" n="17"/>האשה משני ילדיה <milestone type="line" n="18"/>ומאישה</verse>
 <verse osisID="Ruth.1.6">ותקם היא וכלתיה <milestone type="line" n="19"/>ותשב משדי מואב כי <milestone type="line" n="20"/>שמעה בשדה מואב כי <milestone type="line" n="21"/>פקד יהוה את עמו לתת <milestone type="line" n="22"/>להם לחם</verse>
 <verse osisID="Ruth.1.7">ותצא מן המקום <milestone type="line" n="23"/>אשר <seg type="x-duvidosa">היתה</seg> שמה ושתי <milestone type="line" n="24"/><seg type="x-duvidosa">כלותיה</seg> עמה ותלכנה בדרך <milestone type="line" n="25"/>לשוב אל ארץ יהודה</verse>
-<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>ותאמר נעמי לשתי כלתיה <milestone type="line" n="27"/>לכנה שבנה אשה לבית <seg type="x-ketiv">אמה<milestone type="line" n="28"/>עשה</seg><note type="variant" subType="x-incerta"><catchWord>אמהעשה</catchWord><rdg type="x-qere-sem-nota"/></note> יהוה עמכם חסד</verse>
+<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>ותאמר נעמי לשתי כלתיה <milestone type="line" n="27"/>לכנה שבנה אשה לבית <seg type="x-ketiv">אמה</seg><note type="variant" subType="x-incerta"><catchWord>אמה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="28"/>עשה יהוה עמכם חסד</verse>
 </chapter>
 </div>
 </osisText>

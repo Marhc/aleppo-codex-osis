@@ -18,8 +18,8 @@
 <verse osisID="1Chr.6.66">וְאֶת חֶשְׁבּוֹן וְאֶת <milestone type="line" n="23"/>מִגְרָשֶׁיהָ וְאֶת יַעְזֵיר וְאֶת <milestone type="line" n="24"/>מִגְרָשֶׁיהָ</verse>
 </chapter>
 <chapter osisID="1Chr.7">
-<verse osisID="1Chr.7.1">וְלִבְנֵי <milestone type="line" n="25"/><seg type="x-duvidosa">יִשָׂשכָר</seg> תּוֹלָע <seg type="x-duvidosa">וּפוּאָה</seg> <seg type="x-ketiv"><seg type="x-duvidosa">יָשׁי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישי</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">בוְ<milestone type="line" n="26"/>שִׁמֲרוֹן</seg> <seg type="x-duvidosa">אַרְדָּעָה</seg></verse>
-<verse osisID="1Chr.7.2"><seg type="x-duvidosa">וּבְיֵ</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">כלָקע</seg> <seg type="x-duvidosa">עֻזִּי</seg> <seg type="x-duvidosa">וּרְפָיָהוִ</seg> <seg type="x-duvidosa">ירִיאֵלוְ<milestone type="line" n="28"/>יַחְמַיוְיִבְשָׂם</seg> <seg type="x-duvidosa">וּשְׁמוּאֵל</seg></verse>
+<verse osisID="1Chr.7.1">וְלִבְנֵי <milestone type="line" n="25"/><seg type="x-duvidosa">יִשָׂשכָר</seg> תּוֹלָע <seg type="x-duvidosa">וּפוּאָה</seg> <seg type="x-ketiv"><seg type="x-duvidosa">יָשׁיב</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישיב</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">וְ<milestone type="line" n="26"/>שִׁמֲרוֹן</seg> <seg type="x-duvidosa">אַרְדָּעָה</seg></verse>
+<verse osisID="1Chr.7.2"><seg type="x-duvidosa">וּבְיֵ</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">כלָקע</seg> <seg type="x-duvidosa">עֻזִּי</seg> <seg type="x-duvidosa">וּרְפָיָה</seg> <seg type="x-duvidosa">וִירִיאֵל</seg> <seg type="x-duvidosa">וְ<milestone type="line" n="28"/>יַחְמַי</seg> <seg type="x-duvidosa">וְיִבְשָׂם</seg> <seg type="x-duvidosa">וּשְׁמוּאֵל</seg></verse>
 </chapter>
 </div>
 </osisText>

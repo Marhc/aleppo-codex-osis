@@ -18,8 +18,8 @@
 <verse osisID="1Chr.6.66">ואת חשבון ואת <milestone type="line" n="23"/>מגרשיה ואת יעזיר ואת <milestone type="line" n="24"/>מגרשיה</verse>
 </chapter>
 <chapter osisID="1Chr.7">
-<verse osisID="1Chr.7.1">ולבני <milestone type="line" n="25"/><seg type="x-duvidosa">יששכר</seg> תולע <seg type="x-duvidosa">ופואה</seg> <seg type="x-ketiv"><seg type="x-duvidosa">ישי</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישי</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">בו<milestone type="line" n="26"/>שמרון</seg> <seg type="x-duvidosa">ארדעה</seg></verse>
-<verse osisID="1Chr.7.2"><seg type="x-duvidosa">ובי</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">כלקע</seg> <seg type="x-duvidosa">עזי</seg> <seg type="x-duvidosa">ורפיהו</seg> <seg type="x-duvidosa">יריאלו<milestone type="line" n="28"/>יחמיויבשם</seg> <seg type="x-duvidosa">ושמואל</seg></verse>
+<verse osisID="1Chr.7.1">ולבני <milestone type="line" n="25"/><seg type="x-duvidosa">יששכר</seg> תולע <seg type="x-duvidosa">ופואה</seg> <seg type="x-ketiv"><seg type="x-duvidosa">ישיב</seg></seg><note type="variant" subType="x-incerta"><catchWord>ישיב</catchWord><rdg type="x-qere-sem-nota"/></note> <seg type="x-duvidosa">ו<milestone type="line" n="26"/>שמרון</seg> <seg type="x-duvidosa">ארדעה</seg></verse>
+<verse osisID="1Chr.7.2"><seg type="x-duvidosa">ובי</seg> <milestone type="line" n="27"/><seg type="x-duvidosa">כלקע</seg> <seg type="x-duvidosa">עזי</seg> <seg type="x-duvidosa">ורפיה</seg> <seg type="x-duvidosa">ויריאל</seg> <seg type="x-duvidosa">ו<milestone type="line" n="28"/>יחמי</seg> <seg type="x-duvidosa">ויבשם</seg> <seg type="x-duvidosa">ושמואל</seg></verse>
 </chapter>
 </div>
 </osisText>

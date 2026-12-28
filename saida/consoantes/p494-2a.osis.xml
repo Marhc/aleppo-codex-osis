@@ -20,13 +20,13 @@
 <verse osisID="Ps.38.14"><milestone type="line" n="23"/>ואני כחרש לא אשמע <milestone type="line" n="24"/>וכאלם לא יפתח פיו</verse>
 <verse osisID="Ps.38.15"><milestone type="line" n="25"/>ואהי כאיש אשר <seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">ש<milestone type="line" n="26"/>מע</seg> ואין בפיו תוכחות</verse>
 <verse osisID="Ps.38.16"><milestone type="line" n="27"/>כי לך יהוה הוחלתי <milestone type="line" n="28"/>אתה תענה <seg type="x-duvidosa">אדני</seg> אלהי</verse>
-<verse osisID="Ps.38.17"><milestone type="line" n="29"/>כי אמרתי פן ישמחו לי <milestone type="line" n="30"/>במו <seg type="x-duvidosa">טרגלי</seg> <milestone type="line" n="31"/>עלי הגדילו</verse>
+<verse osisID="Ps.38.17"><milestone type="line" n="29"/>כי אמרתי פן ישמחו לי <milestone type="line" n="30"/><seg type="x-duvidosa">במוט</seg> <seg type="x-duvidosa">רגלי</seg> <milestone type="line" n="31"/>עלי הגדילו</verse>
 <verse osisID="Ps.38.18"><milestone type="line" n="32"/>כי אני לצלע <seg type="x-duvidosa">נכון</seg> <milestone type="line" n="33"/>ומכאובי נגדי תמיד</verse>
 <verse osisID="Ps.38.19"><milestone type="line" n="34"/>כי עוני אגיד <milestone type="line" n="35"/>אדאג <seg type="x-duvidosa">מחטאתי</seg></verse>
-<verse osisID="Ps.38.20"><milestone type="line" n="36"/><seg type="x-duvidosa">ואיבי</seg> חיים עצמו <milestone type="line" n="37"/>ורבו <seg type="x-duvidosa">שנאישקר</seg></verse>
+<verse osisID="Ps.38.20"><milestone type="line" n="36"/><seg type="x-duvidosa">ואיבי</seg> חיים עצמו <milestone type="line" n="37"/>ורבו <seg type="x-duvidosa">שנאי</seg> <seg type="x-duvidosa">שקר</seg></verse>
 <verse osisID="Ps.38.21"><milestone type="line" n="38"/>ומשלמי רעה <seg type="x-duvidosa">תחת</seg> <seg type="x-duvidosa">טובה</seg> <milestone type="line" n="39"/>ישטנוני תחת <seg type="x-ketiv"><seg type="x-duvidosa">רה<milestone type="line" n="40"/>בופי</seg></seg><note type="variant" subType="x-incerta"><catchWord>רהבופי</catchWord><rdg type="x-qere-sem-nota"/></note> טוב</verse>
 <verse osisID="Ps.38.22">אל <seg type="x-duvidosa">תעזבני</seg> יהוה <milestone type="line" n="41"/>אלהי אל תרחק ממני</verse>
-<verse osisID="Ps.38.23">חושה <milestone type="line" n="42"/><seg type="x-duvidosa">לעזרתי</seg> אדניתשו</verse>
+<verse osisID="Ps.38.23">חושה <milestone type="line" n="42"/><seg type="x-duvidosa">לעזרתי</seg> אדני תשו</verse>
 </chapter>
 </div>
 </osisText>

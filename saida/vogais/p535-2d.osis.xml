@@ -8,7 +8,7 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.135">
 <verse osisID="Ps.135.1"><milestone type="line" n="39"/>הַלְלוּ יָהּ <milestone type="line" n="40"/><seg type="x-duvidosa">זּנִת<milestone type="line" n="41"/>וַלְלוּ</seg> אֶת <seg type="x-duvidosa">שם</seg> יְהוָה <milestone type="line" n="42"/><seg type="x-duvidosa">הַלְלוּ</seg> עַבְדֵי <seg type="x-duvidosa">יְהוֹה</seg></verse>
-<verse osisID="Ps.135.2"><milestone type="line" n="43"/><seg type="x-duvidosa">שֶׁעֹמְדִים</seg> בְּבֵית <seg type="x-duvidosa">יְי<milestone type="line" n="44"/>אדֵּית</seg> אֱלֹהֵינוּ</verse>
+<verse osisID="Ps.135.2"><milestone type="line" n="43"/><seg type="x-duvidosa">שֶׁעֹמְדִים</seg> בְּבֵית <seg type="x-duvidosa">יְ</seg> <seg type="x-duvidosa">י<milestone type="line" n="44"/>אדֵּ</seg> ית אֱלֹהֵינוּ</verse>
 </chapter>
 </div>
 </osisText>

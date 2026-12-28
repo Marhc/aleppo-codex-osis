@@ -20,13 +20,13 @@
 <verse osisID="Ps.38.14"><milestone type="line" n="23"/>וַאֲנִ֣י כְ֭חֵרֵשׁ לֹ֣א אֶשְׁמָ֑ע <milestone type="line" n="24"/>וּ֝כְאִלֵּ֗ם לֹ֣א יִפְתַּח־פִּֽיו</verse>
 <verse osisID="Ps.38.15"><milestone type="line" n="25"/>וָאֱהִ֗י כְּ֭אִישׁ אֲשֶׁ֣ר <seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">שֹׁ<milestone type="line" n="26"/>מֵ֑עַ</seg> וְאֵ֥ין בְּ֝פִ֗יו תּוֹכָחֽוֹת</verse>
 <verse osisID="Ps.38.16"><milestone type="line" n="27"/>כִּֽי־לְךָ֣ יְהוָ֣ה הוֹחָ֑לְתִּי <milestone type="line" n="28"/>אַתָּ֥ה תַ֝עֲנֶ֗ה <seg type="x-duvidosa">אֲדֹנָ֥י</seg> אֱלֹהָֽי</verse>
-<verse osisID="Ps.38.17"><milestone type="line" n="29"/>כִּֽי־אָ֭מַרְתִּי פֶּן־יִשְׂמְחוּ־לִ֑י <milestone type="line" n="30"/>בְּמ֥וֹ <seg type="x-duvidosa">טרַ֝גְלִ֗י</seg> <milestone type="line" n="31"/>עָלַ֥י הִגְדִּֽילוּ</verse>
+<verse osisID="Ps.38.17"><milestone type="line" n="29"/>כִּֽי־אָ֭מַרְתִּי פֶּן־יִשְׂמְחוּ־לִ֑י <milestone type="line" n="30"/><seg type="x-duvidosa">בְּמ֥וֹט</seg> <seg type="x-duvidosa">רַ֝גְלִ֗י</seg> <milestone type="line" n="31"/>עָלַ֥י הִגְדִּֽילוּ</verse>
 <verse osisID="Ps.38.18"><milestone type="line" n="32"/>כִּֽי־אֲ֭נִי לְצֶ֣לַע <seg type="x-duvidosa">נָכ֑וֹן</seg> <milestone type="line" n="33"/>וּמַכְאוֹבִ֖י נֶגְדִּ֣י תָמִֽיד</verse>
 <verse osisID="Ps.38.19"><milestone type="line" n="34"/>כִּֽי־עֲוֺנִ֥י אַגִּ֑יד <milestone type="line" n="35"/>אֶ֝דְאַ֗ג <seg type="x-duvidosa">מֵֽחַטָּאתִֽי</seg></verse>
-<verse osisID="Ps.38.20"><milestone type="line" n="36"/><seg type="x-duvidosa">וְ֭אֹיְבַי</seg> חַיִּ֣ים עָצֵ֑מוּ <milestone type="line" n="37"/>וְרַבּ֖וּ <seg type="x-duvidosa">שֹׂנְאַ֣ישָֽׁקֶר</seg></verse>
+<verse osisID="Ps.38.20"><milestone type="line" n="36"/><seg type="x-duvidosa">וְ֭אֹיְבַי</seg> חַיִּ֣ים עָצֵ֑מוּ <milestone type="line" n="37"/>וְרַבּ֖וּ <seg type="x-duvidosa">שֹׂנְאַ֣י</seg> <seg type="x-duvidosa">שָֽׁקֶר</seg></verse>
 <verse osisID="Ps.38.21"><milestone type="line" n="38"/>וּמְשַׁלְּמֵ֣י רָ֭עָה <seg type="x-duvidosa">תַּ֣חַת</seg> <seg type="x-duvidosa">טוֹבָ֑ה</seg> <milestone type="line" n="39"/>יִ֝שְׂטְנ֗וּנִי תַּ֣חַת <seg type="x-ketiv"><seg type="x-duvidosa">רָֽהְ<milestone type="line" n="40"/>בְופִי־</seg></seg><note type="variant" subType="x-incerta"><catchWord>רהבופי</catchWord><rdg type="x-qere-sem-nota"/></note>טֽוֹב</verse>
 <verse osisID="Ps.38.22">אַל־<seg type="x-duvidosa">תַּעַזְבֵ֥נִי</seg> יְהוָ֑ה <milestone type="line" n="41"/>אֱ֝לֹהַ֗י אַל־תִּרְחַ֥ק מִמֶּֽנִּי</verse>
-<verse osisID="Ps.38.23">ח֥וּשָׁה <milestone type="line" n="42"/><seg type="x-duvidosa">לְעֶזְרָתִ֑י</seg> אֲ֝דֹנָ֗יתְּשׁוּ</verse>
+<verse osisID="Ps.38.23">ח֥וּשָׁה <milestone type="line" n="42"/><seg type="x-duvidosa">לְעֶזְרָתִ֑י</seg> אֲ֝דֹנָ֗י תְּשׁוּ</verse>
 </chapter>
 </div>
 </osisText>

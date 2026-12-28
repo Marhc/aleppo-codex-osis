@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.92">
-<verse osisID="Ps.92.1"><milestone type="line" n="42"/>מזמורשיר ליום השבת</verse>
+<verse osisID="Ps.92.1"><milestone type="line" n="42"/>מזמור שיר ליום השבת</verse>
 <verse osisID="Ps.92.2"><milestone type="line" n="43"/><seg type="x-duvidosa">טוב</seg> <seg type="x-duvidosa">להדות</seg> ליהוה <milestone type="line" n="44"/>ולזמר לשמך <seg type="x-duvidosa">עליו<milestone type="line" n="45"/>ן</seg></verse>
-<verse osisID="Ps.92.3"><seg type="x-duvidosa">להגיד</seg> <seg type="x-duvidosa">בבקר</seg> <seg type="x-duvidosa">חסדך<milestone type="line" n="46"/>יבבועגךפל</seg></verse>
-<verse osisID="Ps.92.4"><milestone type="line" n="47"/><seg type="x-duvidosa">עלי</seg> ע <milestone type="line" n="48"/><seg type="x-duvidosa">שור</seg> <seg type="x-duvidosa">ועלי</seg> נבל <milestone type="line" n="49"/>עלי <seg type="x-duvidosa">הגיון</seg> <seg type="x-duvidosa">בכנור</seg></verse>
+<verse osisID="Ps.92.3"><seg type="x-duvidosa">להגיד</seg> <seg type="x-duvidosa">בבקר</seg> <seg type="x-duvidosa">חסדך</seg> <milestone type="line" n="46"/><seg type="x-duvidosa">יבבועגךפל</seg></verse>
+<verse osisID="Ps.92.4"><milestone type="line" n="47"/><seg type="x-duvidosa">עלי</seg> <seg type="x-duvidosa">ע<milestone type="line" n="48"/>שור</seg> <seg type="x-duvidosa">ועלי</seg> נבל <milestone type="line" n="49"/>עלי <seg type="x-duvidosa">הגיון</seg> <seg type="x-duvidosa">בכנור</seg></verse>
 </chapter>
 </div>
 </osisText>

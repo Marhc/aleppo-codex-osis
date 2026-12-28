@@ -14,7 +14,7 @@
 <verse osisID="Ruth.1.5">וַיָּמֻ֥תוּ גַם־<milestone type="line" n="16"/>שְׁנֵיהֶ֖ם מַחְל֣וֹן וְכִלְי֑וֹן וַתִּשָּׁאֵר֙ <milestone type="line" n="17"/>הָֽאִשָּׁ֔ה מִשְּׁנֵ֥י יְלָדֶ֖יהָ <milestone type="line" n="18"/>וּמֵאִישָֽׁהּ</verse>
 <verse osisID="Ruth.1.6">וַתָּ֤קָם הִיא֙ וְכַלֹּתֶ֔יהָ <milestone type="line" n="19"/>וַתָּ֖שָׁב מִשְּׂדֵ֣י מוֹאָ֑ב כִּ֤י <milestone type="line" n="20"/>שָֽׁמְעָה֙ בִּשְׂדֵ֣ה מוֹאָ֔ב כִּֽי־<milestone type="line" n="21"/>פָקַ֤ד יְהוָה֙ אֶת־עַמּ֔וֹ לָתֵ֥ת <milestone type="line" n="22"/>לָהֶ֖ם לָֽחֶם</verse>
 <verse osisID="Ruth.1.7">וַתֵּצֵ֗א מִן־הַמָּקוֹם֙ <milestone type="line" n="23"/>אֲשֶׁ֣ר <seg type="x-duvidosa">הָ֥יְתָה־</seg>שָׁ֔מָּה וּשְׁתֵּ֥י <milestone type="line" n="24"/><seg type="x-duvidosa">כַלּוֹתֶ֖יהָ</seg> עִמָּ֑הּ וַתֵּלַ֣כְנָה בַדֶּ֔רֶךְ <milestone type="line" n="25"/>לָשׁ֖וּב אֶל־אֶ֥רֶץ יְהוּדָֽה</verse>
-<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>וַתֹּ֤אמֶר נָעֳמִי֙ לִשְׁתֵּ֣י כַלֹּתֶ֔יהָ <milestone type="line" n="27"/>לֵ֣כְנָה שֹּׁ֔בְנָה אִשָּׁ֖ה לְבֵ֣ית <seg type="x-ketiv">אִמָּ֑הּ<milestone type="line" n="28"/>עַשׂה</seg><note type="variant" subType="x-incerta"><catchWord>אמהעשה</catchWord><rdg type="x-qere-sem-nota"/></note> יְהוָ֤ה עִמָּכֶם֙ חֶ֔סֶד</verse>
+<verse osisID="Ruth.1.8"><milestone type="line" n="26"/>וַתֹּ֤אמֶר נָעֳמִי֙ לִשְׁתֵּ֣י כַלֹּתֶ֔יהָ <milestone type="line" n="27"/>לֵ֣כְנָה שֹּׁ֔בְנָה אִשָּׁ֖ה לְבֵ֣ית <seg type="x-ketiv">אִמָּ֑הּ</seg><note type="variant" subType="x-incerta"><catchWord>אמה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="28"/>עַשׂה יְהוָ֤ה עִמָּכֶם֙ חֶ֔סֶד</verse>
 </chapter>
 </div>
 </osisText>

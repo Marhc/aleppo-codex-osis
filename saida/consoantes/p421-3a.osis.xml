@@ -8,7 +8,7 @@
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.9">
 <verse osisID="1Chr.9.34"><milestone type="line" n="1"/>האבות ללוים לתלדותם <milestone type="line" n="2"/>ראשים אלה ישבו בירושלם</verse>
-<verse osisID="1Chr.9.35"><milestone type="line" n="3"/>ובגבעון ישבו אבי <seg type="x-ketiv"><seg type="x-duvidosa">גבעון<milestone type="line" n="4"/>יעואל</seg></seg><note type="variant" subType="x-incerta"><catchWord>גבעוןיעואל</catchWord><rdg type="x-qere-sem-nota"/></note> ושם אשתו מעכה</verse>
+<verse osisID="1Chr.9.35"><milestone type="line" n="3"/>ובגבעון ישבו אבי <seg type="x-ketiv">גבעון</seg><note type="variant" subType="x-incerta"><catchWord>גבעון</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/><seg type="x-duvidosa">יעואל</seg> ושם אשתו מעכה</verse>
 <verse osisID="1Chr.9.36"><milestone type="line" n="5"/>ובנו הבכור עבדון וצור <milestone type="line" n="6"/>וקיש ובעל ונר ונדב</verse>
 <verse osisID="1Chr.9.37">וגדור <milestone type="line" n="7"/>ואחיו וזכריה ומקלות</verse>
 <verse osisID="1Chr.9.38"><milestone type="line" n="8"/>ומקלות הוליד את שמאם <milestone type="line" n="9"/>ואף הם נגד אחיהם ישבו <milestone type="line" n="10"/>בירושלם עם אחיהם</verse>
