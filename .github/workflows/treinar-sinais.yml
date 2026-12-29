@@ -1,4 +1,4 @@
-# Maqqef e sof pasuq na prosa (leitor/sinais.py). Os recortes ficam no cache das automações, que não é público; em "Artifacts" saem só as
+# Maqqef, paseq e sof pasuq na prosa (leitor/sinais.py). Os recortes ficam no cache das automações, que não é público; em "Artifacts" saem só as
 # certezas e os pesos do classificador. Nada entra no texto nem é publicado.
 name: treinar-sinais
 on:
@@ -107,5 +107,5 @@ jobs:
           sha256sum baixado/*.pt | sed 's/baixado.//' >> leitor/sinais/pesos.sha256
           git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add leitor/sinais
-          git commit -m 'Maqqef e sof pasuq na prosa: certezas do classificador'
+          git commit -m 'Sinais entre palavras na prosa: certezas do classificador'
           for v in 1 2 3 4 5; do git pull -q --rebase && git push && exit 0; sleep 5; done; exit 1

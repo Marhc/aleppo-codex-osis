@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Maqqef e sof pasuq na foto, nos livros de prosa. Um classificador pequeno, à parte dos leitores, olha o espaço depois de cada palavra.
+"""Maqqef, paseq e sof pasuq na foto, nos livros de prosa. Um classificador pequeno, à parte dos leitores, olha o espaço depois de cada palavra.
 
     sinais.py lugares SAIDA.csv                 onde acaba cada palavra, e o que Leningrado e o near-Aleppo (ou o MAM) trazem ali
     sinais.py recortar LUGARES.csv SAIDA.npz    os recortes, tirados do PDF do códice (leitor/codice.py obter); não são publicados
     sinais.py treinar LUGARES.csv RECORTES.npz PASTA SINAL PARTE    treina e escreve PASTA/SINAL-PARTE.csv, com a certeza de cada lugar
 
-SINAL é maqqef ou sof-pasuq; PARTE, de 0 a 4, diz que páginas ficam de fora do treino e são julgadas.
+SINAL é maqqef, paseq ou sof-pasuq; PARTE, de 0 a 4, diz que páginas ficam de fora do treino e são julgadas.
 
-Ninguém precisa marcar exemplos. Para o maqqef, servem os lugares em que as edições concordam, que são quase todos. Para o sof pasuq, as
+Ninguém precisa marcar exemplos. Para o maqqef e o paseq, servem os lugares em que as edições concordam, que são quase todos. Para o sof pasuq, as
 edições o trazem em todo fim de versículo, e Alepo não. Mas onde ele falta, o recorte é igual ao de um espaço no meio do versículo, e
 desses há muitos: o classificador aprende a pôr os dois do mesmo lado. O recorte mostra só a altura das letras: o acento de baixo diria que
 o versículo acabou, e não se o sinal está lá. O espaço mais largo no fim do versículo ainda o engana um pouco. Por isso há uma segunda volta
@@ -184,7 +184,7 @@ def treinar(arq, recortes, pasta, sinal, k):
     solta = np.array([not x['seguinte'] for x in ls])       # última palavra da linha
     rng = np.random.default_rng(1)
     nome, k = sinal, int(k)
-    y, quais, ver = {'maqqef': (maq, igual & ~fim, ~fim), 'sof-pasuq': (fim, igual | fim, fim | (rng.random(len(ls)) < .05))}[sinal.removesuffix('-2')]
+    y, quais, ver = {'maqqef': (maq, igual & ~fim, ~fim), 'paseq': (np.array(['paseq' in x['leningrado'] for x in ls]), igual & ~fim, ~fim), 'sof-pasuq': (fim, igual | fim, fim | (rng.random(len(ls)) < .05))}[sinal.removesuffix('-2')]
     sem = np.zeros(len(ls), bool)                           # fins de versículo sem o sinal, segundo a primeira volta
     if sinal.endswith('-2'):
         antes = {(x['coluna'], x['verso'], x['letra']): float(x['certeza']) for x in A.ler_csv(os.path.join(AQUI, 'sinais', 'sof-pasuq.csv')) if x['fim'] == '1'}
@@ -194,10 +194,12 @@ def treinar(arq, recortes, pasta, sinal, k):
     pos = np.flatnonzero(quais & y & (parte != k))
     neg = np.flatnonzero(quais & ~y & (parte != k) & (~maq | (rng.random(len(ls)) < .2)))
     peso = np.where(solta[neg], 3., 1.)                     # o fim de linha em branco precisa de exemplos dos dois lados
-    neg = rng.choice(neg, min(len(neg), 3 * len(pos)), replace=False, p=peso / peso.sum())
+    neg = rng.choice(neg, min(len(neg), (20 if sinal == 'paseq' else 3) * len(pos)), replace=False, p=peso / peso.sum())
     neg = np.union1d(neg, np.flatnonzero(sem & (parte != k)))
+    if sinal == 'paseq':                                    # são poucos: cada um entra cinco vezes, e há muito mais espaços sem ele
+        pos = np.repeat(pos, 5)
     print(nome, 'parte', k, len(pos), len(neg), flush=True)
-    net = ajustar(R, y, np.concatenate([pos, neg]), semente=k)
+    net = ajustar(R, y, np.concatenate([pos, neg]), epocas=10 if sinal == 'paseq' else 6, semente=k)
     torch.save(net.state_dict(), os.path.join(pasta, f'{nome}-{k}.pt'))
     q = np.flatnonzero(ver & (parte == k))
     p = prever(net, R, q)
