@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p489-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.27">
@@ -15,7 +15,7 @@
 <verse osisID="Ps.27.6"><milestone type="line" n="39"/>ועתה ירום ראשי <milestone type="line" n="40"/>על איבי סביבותי <milestone type="line" n="41"/>ואזבחה באהלו <milestone type="line" n="42"/>זבחי תרועה <milestone type="line" n="43"/>אשירה ואזמרה ליהוה</verse>
 <verse osisID="Ps.27.7"><milestone type="line" n="44"/>שמע יהוה קולי אקרא <milestone type="line" n="45"/>וחנני וענני</verse>
 <verse osisID="Ps.27.8"><milestone type="line" n="46"/>לך אמר לבי בקשו פני <milestone type="line" n="47"/>את פניך יהוה אבקש</verse>
-<verse osisID="Ps.27.9"><milestone type="line" n="48"/>אל תסתר פניך ממני <milestone type="line" n="49"/>אל תט באף עבדך <milestone type="line" n="50"/>עזרתי היית <milestone type="line" n="51"/>אל תטשני ואל ת<milestone type="line" n="52"/>עזבני <seg type="x-duvidosa">אלהי</seg> <seg type="x-duvidosa">יש<milestone type="line" n="53"/>עי</seg></verse>
+<verse osisID="Ps.27.9"><milestone type="line" n="48"/>אל תסתר פניך ממני <milestone type="line" n="49"/>אל תט באף עבדך <milestone type="line" n="50"/>עזרתי היית <milestone type="line" n="51"/>אל תטשני ואל ת<milestone type="line" n="52"/>עזבני אלהי <seg type="x-duvidosa">יש<milestone type="line" n="53"/>עי</seg><note type="x-leitura" xml:lang="pt">O pergaminho está manchado, e não se vê nenhum sinal sob o ayin. Leningrado: יִשְׁעִֽי.</note><note type="x-leitura" xml:lang="en">The parchment is stained, and no sign is visible under the ayin. Leningrad: יִשְׁעִֽי.</note></verse>
 <verse osisID="Ps.27.10">כי אבי ואמי עזבוני <milestone type="line" n="54"/>ויהוה יאספני</verse>
 <verse osisID="Ps.27.11"><milestone type="line" n="55"/>הורני יהוה דרכך <milestone type="line" n="56"/>ונחני בארח מישור</verse>
 </chapter>

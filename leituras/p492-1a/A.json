@@ -4,7 +4,8 @@
  "data": "2026-12-28",
  "instrucao": "leitor/modelo-s1-a.json sha256:45117bf7b5e7773d69c717ae167891b21a127931faee415cbb1a7d5143b65cb8",
  "imagem_hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:492",
- "sha256_leitura": "199eaff96345f836124e8cb8f203832d791567bc3a75287e51860990c80766cb",
+ "sha256_leitura": "886f96fc1f32b684fba10ff5d8a15ba8839ad791d2024712420fe8e0214a3958",
  "escrita_continua": true,
- "treinado_com": "mam"
+ "treinado_com": "mam",
+ "nota": "A linha 1 foi retirada: era o título da página (קדש ליהוה), fora do texto."
 }

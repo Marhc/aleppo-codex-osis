@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p492-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.34">
@@ -15,7 +15,7 @@
 <verse osisID="Ps.34.6">הִבִּיטוּ אֵלָיו <milestone type="line" n="36"/>וְנָהָרוּ וּפְנֵיהֶם אַל יֶחְפָּרוּ</verse>
 <verse osisID="Ps.34.7"><milestone type="line" n="37"/>זֶה עָנִי קָרָא <milestone type="line" n="38"/>וַיהוָה שָׁמֵעַ וּמִכָּל <milestone type="line" n="39"/>צָרוֹתָיו הוֹשִׁיעוֹ</verse>
 <verse osisID="Ps.34.8">חֹנֶה <milestone type="line" n="40"/>מַלְאַךְ יְהוָה <milestone type="line" n="41"/>סָבִיב לִירֵאָיו וַיְחַלְּצֵם</verse>
-<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טַעֲמוּ וּרְאוּ <seg type="x-duvidosa">כִּי</seg> טוֹב יְהוָה <milestone type="line" n="43"/>אַשְׁרֵי הַגֶּבֶר יֶחֱסֶה בּוֹ</verse>
+<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טַעֲמוּ וּרְאוּ כִּי טוֹב יְהוָה <milestone type="line" n="43"/>אַשְׁרֵי הַגֶּבֶר יֶחֱסֶה בּוֹ</verse>
 <verse osisID="Ps.34.10"><milestone type="line" n="44"/>יְראוּ אֶת יְהוָה קְדֹשָׁיו <milestone type="line" n="45"/>כִּי אֵין מַחְסוֹר לִירֵאָיו</verse>
 <verse osisID="Ps.34.11"><milestone type="line" n="46"/>כְּפִירִים רָשׁוּ וְרָעֵבוּ וְדֹרְשֵׁי <milestone type="line" n="47"/>יְהוָה לֹא יַחְסְרוּ כָל טוֹ<milestone type="line" n="48"/>ב</verse>
 <verse osisID="Ps.34.12">לְכוּ בָנִים שִׁמְעוּ לִי <milestone type="line" n="49"/>יִרְאַת יְהוָה אֲלַמֶּדְכֶם</verse>

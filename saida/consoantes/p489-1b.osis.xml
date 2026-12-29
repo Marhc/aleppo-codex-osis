@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p489-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.25">
@@ -21,12 +21,12 @@
 <verse osisID="Ps.25.13"><milestone type="line" n="28"/>נפשו בטוב תלין <milestone type="line" n="29"/>וזרעו יירש ארץ</verse>
 <verse osisID="Ps.25.14"><milestone type="line" n="30"/>סוד יהוה ליראיו <milestone type="line" n="31"/>ובריתו להודיעם</verse>
 <verse osisID="Ps.25.15"><milestone type="line" n="32"/>עיני תמיד אל יהוה <milestone type="line" n="33"/>כי הוא יוציא מרשת רגלי</verse>
-<verse osisID="Ps.25.16"><milestone type="line" n="34"/><seg type="x-duvidosa">פנה</seg> אלי וחנני <milestone type="line" n="35"/>כי יחיד ועני אני</verse>
+<verse osisID="Ps.25.16"><milestone type="line" n="34"/>פנה אלי וחנני <milestone type="line" n="35"/>כי יחיד ועני אני</verse>
 <verse osisID="Ps.25.17"><milestone type="line" n="36"/>צרות לבבי הרחי<milestone type="line" n="37"/>בו ממצוקותי הוציאני</verse>
 <verse osisID="Ps.25.18"><milestone type="line" n="38"/>ראה עניי ועמלי <milestone type="line" n="39"/>ושא לכל חטאותי</verse>
 <verse osisID="Ps.25.19"><milestone type="line" n="40"/>ראה איבי כי רבו <milestone type="line" n="41"/>ושנאת חמס שנאוני</verse>
 <verse osisID="Ps.25.20"><milestone type="line" n="42"/>שמרה נפשי והצילני <milestone type="line" n="43"/>אל אבוש <milestone type="line" n="44"/>כי חסיתי בך</verse>
-<verse osisID="Ps.25.21"><milestone type="line" n="45"/>תם וישר יצרוני <seg type="x-duvidosa">כי</seg> קויתיך</verse>
+<verse osisID="Ps.25.21"><milestone type="line" n="45"/>תם וישר יצרוני כי קויתיך</verse>
 <verse osisID="Ps.25.22"><milestone type="line" n="46"/>פדה אלהים את ישראל <milestone type="line" n="47"/>מכל צרותיו</verse>
 </chapter>
 </div>

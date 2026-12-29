@@ -3,14 +3,14 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p489-1c (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.26">
 <verse osisID="Ps.26.1"><milestone type="line" n="48"/>לְדָוִ֨ד׀ שָׁפְטֵ֤נִי יְהוָ֗ה <milestone type="line" n="49"/>כִּֽי־אֲ֭נִי בְּתֻמִּ֣י הָלַ֑כְתִּי <milestone type="line" n="50"/>וּבַיהוָ֥ה בָּ֝טַ֗חְתִּי <milestone type="line" n="51"/>לֹ֣א אֶמְעָֽד</verse>
-<verse osisID="Ps.26.2">בְּחָנֵ֣נִי יְהוָ֣ה וְנַסֵּ֑נִי <milestone type="line" n="52"/><seg type="x-ketiv">צָרְופָ֖ה</seg><note type="variant" subType="x-incerta"><catchWord>צרופה</catchWord><rdg type="x-qere-sem-nota"/></note> כִלְיוֹתַ֣י וְלִבִּֽי</verse>
+<verse osisID="Ps.26.2">בְּחָנֵ֣נִי יְהוָ֣ה וְנַסֵּ֑נִי <milestone type="line" n="52"/><seg type="x-ketiv">צָרְופָ֖ה</seg><note type="variant"><catchWord>צרופה</catchWord><rdg type="x-qere">צרפה</rdg></note> כִלְיוֹתַ֣י וְלִבִּֽי</verse>
 <verse osisID="Ps.26.3"><milestone type="line" n="53"/>כִּֽי־חַ֭סְדְּךָ לְנֶ֣גֶד עֵינָ֑י <milestone type="line" n="54"/>וְ֝הִתְהַלַּ֗כְתִּי בַּאֲמִתֶּֽךָ</verse>
-<verse osisID="Ps.26.4"><milestone type="line" n="55"/><seg type="x-duvidosa">לֹ֥א־</seg>יָ֭שַׁבְתִּי עִם־מְתֵי־שָׁ֑וְא</verse>
+<verse osisID="Ps.26.4"><milestone type="line" n="55"/>לֹ֥א־יָ֭שַׁבְתִּי עִם־מְתֵי־שָׁ֑וְא</verse>
 </chapter>
 </div>
 </osisText>

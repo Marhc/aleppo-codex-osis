@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p493-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.37">
@@ -13,11 +13,11 @@
 <verse osisID="Ps.37.4"><milestone type="line" n="16"/>והתענג על יהוה <milestone type="line" n="17"/>ויתן לך משאלת <milestone type="line" n="18"/>לבך</verse>
 <verse osisID="Ps.37.5">גול על יהוה דרכך <milestone type="line" n="19"/>ובטח עליו והוא יעשה</verse>
 <verse osisID="Ps.37.6"><milestone type="line" n="20"/>והוציא כאור <milestone type="line" n="21"/>צדקך ומשפטך כצהרים</verse>
-<verse osisID="Ps.37.7"><milestone type="line" n="22"/>דום ליהוה <milestone type="line" n="23"/><seg type="x-duvidosa">והתחולל</seg> לו <milestone type="line" n="24"/>אל תתחר במצליח <milestone type="line" n="25"/>דרכו באיש עשה מזמות</verse>
+<verse osisID="Ps.37.7"><milestone type="line" n="22"/>דום ליהוה <milestone type="line" n="23"/>והתחולל לו <milestone type="line" n="24"/>אל תתחר במצליח <milestone type="line" n="25"/>דרכו באיש עשה מזמות</verse>
 <verse osisID="Ps.37.8"><milestone type="line" n="26"/>הרף מאף <milestone type="line" n="27"/>ועזב חמה <milestone type="line" n="28"/>אל תתחר אך להרע</verse>
 <verse osisID="Ps.37.9"><milestone type="line" n="29"/>כי מרעים יכרתון <milestone type="line" n="30"/>וקוי יהוה המה יירשו <milestone type="line" n="31"/>ארץ</verse>
 <verse osisID="Ps.37.10">ועוד מעט ואין רשע <milestone type="line" n="32"/>והתבוננת על <milestone type="line" n="33"/>מקומו ואיננו</verse>
-<verse osisID="Ps.37.11"><milestone type="line" n="34"/>וענוים יירשו ארץ <seg type="x-duvidosa">והתענגו</seg> <milestone type="line" n="35"/>על רב שלום</verse>
+<verse osisID="Ps.37.11"><milestone type="line" n="34"/>וענוים יירשו ארץ והתענגו <milestone type="line" n="35"/>על רב שלום</verse>
 <verse osisID="Ps.37.12"><milestone type="line" n="36"/>זמם רשע לצדיק <milestone type="line" n="37"/>וחרק עליו שניו</verse>
 <verse osisID="Ps.37.13"><milestone type="line" n="38"/>אדני ישחק לו <milestone type="line" n="39"/>כי ראה כי יבא יומו</verse>
 <verse osisID="Ps.37.14"><milestone type="line" n="40"/>חרב פתחו רשעים <milestone type="line" n="41"/>ודרכו קשתם <milestone type="line" n="42"/>להפיל עני ואביון <milestone type="line" n="43"/>לטבוח ישרי דרך</verse>

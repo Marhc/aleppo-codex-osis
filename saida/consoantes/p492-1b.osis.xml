@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p492-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.34">
@@ -15,7 +15,7 @@
 <verse osisID="Ps.34.6">הביטו אליו <milestone type="line" n="36"/>ונהרו ופניהם אל יחפרו</verse>
 <verse osisID="Ps.34.7"><milestone type="line" n="37"/>זה עני קרא <milestone type="line" n="38"/>ויהוה שמע ומכל <milestone type="line" n="39"/>צרותיו הושיעו</verse>
 <verse osisID="Ps.34.8">חנה <milestone type="line" n="40"/>מלאך יהוה <milestone type="line" n="41"/>סביב ליראיו ויחלצם</verse>
-<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טעמו וראו <seg type="x-duvidosa">כי</seg> טוב יהוה <milestone type="line" n="43"/>אשרי הגבר יחסה בו</verse>
+<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טעמו וראו כי טוב יהוה <milestone type="line" n="43"/>אשרי הגבר יחסה בו</verse>
 <verse osisID="Ps.34.10"><milestone type="line" n="44"/>יראו את יהוה קדשיו <milestone type="line" n="45"/>כי אין מחסור ליראיו</verse>
 <verse osisID="Ps.34.11"><milestone type="line" n="46"/>כפירים רשו ורעבו ודרשי <milestone type="line" n="47"/>יהוה לא יחסרו כל טו<milestone type="line" n="48"/>ב</verse>
 <verse osisID="Ps.34.12">לכו בנים שמעו לי <milestone type="line" n="49"/>יראת יהוה אלמדכם</verse>

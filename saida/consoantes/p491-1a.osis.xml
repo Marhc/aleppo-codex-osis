@@ -3,30 +3,30 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p491-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.31">
-<verse osisID="Ps.31.6"><milestone type="line" n="1"/>בידך אפקיד רוחי פדית אותי <milestone type="line" n="2"/>יהוה אל אמת</verse>
+<verse osisID="Ps.31.6"><milestone type="line" n="1"/>בידך אפקיד רוחי פדית<note type="x-leitura" xml:lang="pt">Escrito sem he no fim. Leningrado: פָּדִ֖יתָה.</note><note type="x-leitura" xml:lang="en">Written without he at the end. Leningrad: פָּדִ֖יתָה.</note> אותי <milestone type="line" n="2"/>יהוה אל אמת</verse>
 <verse osisID="Ps.31.7"><milestone type="line" n="3"/>שנאתי השמרים <milestone type="line" n="4"/>הבלי שוא ואני אל יהוה בטחתי</verse>
-<verse osisID="Ps.31.8"><milestone type="line" n="5"/>אגילה ואשמחה בחסדך <milestone type="line" n="6"/>אשר ראית את <seg type="x-duvidosa">עני<milestone type="line" n="7"/>י</seg> <seg type="x-duvidosa">רעת</seg> בצרות נפשי</verse>
-<verse osisID="Ps.31.9"><milestone type="line" n="8"/>ולא הסגרתני ביד אויב <milestone type="line" n="9"/><seg type="x-duvidosa">העמדת</seg> במרחב רגלי</verse>
+<verse osisID="Ps.31.8"><milestone type="line" n="5"/>אגילה ואשמחה בחסדך <milestone type="line" n="6"/>אשר ראית את עני<milestone type="line" n="7"/>י ידעת בצרות נפשי</verse>
+<verse osisID="Ps.31.9"><milestone type="line" n="8"/>ולא הסגרתני ביד אויב <milestone type="line" n="9"/>העמדת במרחב רגלי</verse>
 <verse osisID="Ps.31.10"><milestone type="line" n="10"/>חנני יהוה כי צר לי <milestone type="line" n="11"/>עששה בכעס עיני <milestone type="line" n="12"/>נפשי ובטני</verse>
 <verse osisID="Ps.31.11">כי כלו ביגון <milestone type="line" n="13"/>חיי ושנותי באנחה <milestone type="line" n="14"/>כשל בעוני כחי <milestone type="line" n="15"/>ועצמי עששו</verse>
-<verse osisID="Ps.31.12"><milestone type="line" n="16"/>מכל צררי הייתי חרפה <milestone type="line" n="17"/><seg type="x-duvidosa">ולשכני</seg> מאד ופחד <milestone type="line" n="18"/>למידעי <milestone type="line" n="19"/>ראי בחוץ <milestone type="line" n="20"/>נדדו ממני</verse>
+<verse osisID="Ps.31.12"><milestone type="line" n="16"/>מכל צררי הייתי חרפה <milestone type="line" n="17"/>ולשכני מאד ופחד <milestone type="line" n="18"/>למידעי <milestone type="line" n="19"/>ראי בחוץ <milestone type="line" n="20"/>נדדו ממני</verse>
 <verse osisID="Ps.31.13">נשכחתי <milestone type="line" n="21"/>כמת מלב הייתי ככלי אבד</verse>
 <verse osisID="Ps.31.14"><milestone type="line" n="22"/>כי שמעתי דבת רבים מגור <milestone type="line" n="23"/>מסביב בהוסדם יחד <milestone type="line" n="24"/>עלי לקחת נפשי זממו</verse>
 <verse osisID="Ps.31.15"><milestone type="line" n="25"/>ואני עליך בטחתי יהוה <milestone type="line" n="26"/>אמרתי אלהי אתה</verse>
-<verse osisID="Ps.31.16"><milestone type="line" n="27"/>בידך עתתי הצילני <milestone type="line" n="28"/>מיד אויבי <seg type="x-duvidosa">ומרדפי</seg></verse>
+<verse osisID="Ps.31.16"><milestone type="line" n="27"/>בידך עתתי הצילני <milestone type="line" n="28"/>מיד אויבי ומרדפי</verse>
 <verse osisID="Ps.31.17"><milestone type="line" n="29"/>האירה פניך על עבדך <milestone type="line" n="30"/>הושיעני בחסדך</verse>
-<verse osisID="Ps.31.18"><milestone type="line" n="31"/>יהוה אל אבושה כי קראתיך <milestone type="line" n="32"/>יבשו <seg type="x-duvidosa">רשעים</seg> <seg type="x-duvidosa">י<milestone type="line" n="33"/>דמו</seg> לשאול</verse>
+<verse osisID="Ps.31.18"><milestone type="line" n="31"/>יהוה אל אבושה כי קראתיך <milestone type="line" n="32"/>יבשו רשעים י<milestone type="line" n="33"/>דמו לשאול</verse>
 <verse osisID="Ps.31.19"><milestone type="line" n="34"/>תאלמנה <milestone type="line" n="35"/>שפתי שקר <milestone type="line" n="36"/>הדברות על צדיק עתק <milestone type="line" n="37"/>בגאוה ובוז</verse>
-<verse osisID="Ps.31.20"><milestone type="line" n="38"/>מה רב טובך <milestone type="line" n="39"/>אשר <seg type="x-duvidosa">צפנת</seg> <seg type="x-duvidosa">ליראיך</seg> <milestone type="line" n="40"/>פעלת לחסים בך <milestone type="line" n="41"/>נגד בני <seg type="x-duvidosa">אדם</seg></verse>
-<verse osisID="Ps.31.21"><milestone type="line" n="42"/>תסתירם בסתר פניך <seg type="x-duvidosa">מ<milestone type="line" n="43"/>רכסי</seg> איש תצפנם <seg type="x-duvidosa">בסכה</seg> <milestone type="line" n="44"/>מריב לשנות</verse>
+<verse osisID="Ps.31.20"><milestone type="line" n="38"/>מה רב טובך <milestone type="line" n="39"/>אשר צפנת ליראיך <milestone type="line" n="40"/>פעלת לחסים בך <milestone type="line" n="41"/>נגד בני אדם</verse>
+<verse osisID="Ps.31.21"><milestone type="line" n="42"/>תסתירם בסתר פניך מ<milestone type="line" n="43"/>רכסי איש תצפנם בסכה <milestone type="line" n="44"/>מריב לשנות</verse>
 <verse osisID="Ps.31.22"><milestone type="line" n="45"/>ברוך יהוה כי הפליא חסדו לי <milestone type="line" n="46"/>בעיר מצור</verse>
-<verse osisID="Ps.31.23"><milestone type="line" n="47"/>ואני אמרתי בחפזי <milestone type="line" n="48"/>נגרזתי מנגד עיניך <milestone type="line" n="49"/>אכן שמעת קול תחנוני <milestone type="line" n="50"/><seg type="x-duvidosa">בשועי</seg> אליך</verse>
-<verse osisID="Ps.31.24"><milestone type="line" n="51"/>אהבו את יהוה כל חסידיו <milestone type="line" n="52"/>אמונים נצר יהוה <milestone type="line" n="53"/><seg type="x-duvidosa">ומשלם</seg> על יתר עשה <seg type="x-duvidosa">גאאה</seg></verse>
-<verse osisID="Ps.31.25"><milestone type="line" n="54"/><seg type="x-duvidosa">היקו</seg> ויאמץ לבבכם <milestone type="line" n="55"/>כל המיחלים <seg type="x-duvidosa">ליהוה</seg></verse>
+<verse osisID="Ps.31.23"><milestone type="line" n="47"/>ואני אמרתי בחפזי <milestone type="line" n="48"/>נגרזתי מנגד עיניך <milestone type="line" n="49"/>אכן שמעת קול תחנוני <milestone type="line" n="50"/>בשועי אליך</verse>
+<verse osisID="Ps.31.24"><milestone type="line" n="51"/>אהבו את יהוה כל חסידיו <milestone type="line" n="52"/>אמונים נצר יהוה <milestone type="line" n="53"/>ומשלם על יתר עשה גאוה</verse>
+<verse osisID="Ps.31.25"><milestone type="line" n="54"/>חזקו ויאמץ לבבכם <milestone type="line" n="55"/>כל המיחלים ליהוה<note type="x-leitura" xml:lang="pt">O traço sob o lamed se inclina como um tipeḥa; transcrevemos como gaʿya, porque o acento da palavra está mais adiante. Leningrado: לַיהוָֽה.</note><note type="x-leitura" xml:lang="en">The stroke under the lamed slants like a ṭipeḥa; we transcribe it as gaʿya, because the accent of the word comes further on. Leningrad: לַיהוָֽה.</note></verse>
 </chapter>
 </div>
 </osisText>

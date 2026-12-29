@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p489-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.25">
@@ -21,12 +21,12 @@
 <verse osisID="Ps.25.13"><milestone type="line" n="28"/>נַ֭פְשׁוֹ בְּט֣וֹב תָּלִ֑ין <milestone type="line" n="29"/>וְ֝זַרְע֗וֹ יִ֣ירַשׁ אָֽרֶץ</verse>
 <verse osisID="Ps.25.14"><milestone type="line" n="30"/>ס֣וֹד יְ֭הוָה לִירֵאָ֑יו <milestone type="line" n="31"/>וּ֝בְרִית֗וֹ לְהוֹדִיעָֽם</verse>
 <verse osisID="Ps.25.15"><milestone type="line" n="32"/>עֵינַ֣י תָּ֭מִיד אֶל־יְהוָ֑ה <milestone type="line" n="33"/>כִּ֤י הֽוּא־יוֹצִ֖יא מֵרֶ֣שֶׁת רַגְלָֽי</verse>
-<verse osisID="Ps.25.16"><milestone type="line" n="34"/><seg type="x-duvidosa">פְּנֵ֥ה־</seg>אֵלַ֥י וְחָנֵּ֑נִי <milestone type="line" n="35"/>כִּֽי־יָחִ֖יד וְעָנִ֣י אָֽנִי</verse>
+<verse osisID="Ps.25.16"><milestone type="line" n="34"/>פְּנֵ֥ה־אֵלַ֥י וְחָנֵּ֑נִי <milestone type="line" n="35"/>כִּֽי־יָחִ֖יד וְעָנִ֣י אָֽנִי</verse>
 <verse osisID="Ps.25.17"><milestone type="line" n="36"/>צָר֣וֹת לְבָבִ֣י הִרְחִ֑י<milestone type="line" n="37"/>בוּ מִ֝מְּצוּקוֹתַ֗י הוֹצִיאֵֽנִי</verse>
 <verse osisID="Ps.25.18"><milestone type="line" n="38"/>רְאֵ֣ה עָ֭נְיִי וַעֲמָלִ֑י <milestone type="line" n="39"/>וְ֝שָׂ֗א לְכָל־חַטֹּאותָֽי</verse>
 <verse osisID="Ps.25.19"><milestone type="line" n="40"/>רְאֵֽה־אֹיְבַ֥י כִּי־רָ֑בּוּ <milestone type="line" n="41"/>וְשִׂנְאַ֖ת חָמָ֣ס שְׂנֵאֽוּנִי</verse>
 <verse osisID="Ps.25.20"><milestone type="line" n="42"/>שָׁמְרָ֣ה נַ֭פְשִׁי וְהַצִּילֵ֑נִי <milestone type="line" n="43"/>אַל־אֵ֝ב֗וֹשׁ <milestone type="line" n="44"/>כִּֽי־חָסִ֥יתִי בָֽךְ</verse>
-<verse osisID="Ps.25.21"><milestone type="line" n="45"/>תֹּם־וָיֹ֥שֶׁר יִצְּר֑וּנִי <seg type="x-duvidosa">כִּ֗֝י</seg> קִוִּיתִֽיךָ</verse>
+<verse osisID="Ps.25.21"><milestone type="line" n="45"/>תֹּם־וָיֹ֥שֶׁר יִצְּר֑וּנִי כִּ֗֝י קִוִּיתִֽיךָ</verse>
 <verse osisID="Ps.25.22"><milestone type="line" n="46"/>פְּדֵ֣ה אֱ֭לֹהִים אֶת־יִשְׂרָאֵ֑ל <milestone type="line" n="47"/>מִ֝כֹּ֗ל צָרוֹתָ֥יו</verse>
 </chapter>
 </div>

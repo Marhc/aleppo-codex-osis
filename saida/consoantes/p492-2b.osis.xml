@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p492-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.35">
@@ -12,12 +12,12 @@
 <verse osisID="Ps.35.3"><milestone type="line" n="21"/>והרק חנית וסגר <milestone type="line" n="22"/>לקראת רדפי אמר לנפשי <milestone type="line" n="23"/>ישעתך אני</verse>
 <verse osisID="Ps.35.4"><milestone type="line" n="24"/>יבשו ויכלמו מבקשי נפשי <milestone type="line" n="25"/>יסגו אחור ויח<milestone type="line" n="26"/>פרו חשבי רעתי</verse>
 <verse osisID="Ps.35.5">יהיו כמץ <milestone type="line" n="27"/>לפני רוח <milestone type="line" n="28"/>ומלאך יהוה דוחה</verse>
-<verse osisID="Ps.35.6"><milestone type="line" n="29"/>יהי דרכם חשך <seg type="x-duvidosa">וחלקלקת</seg> <milestone type="line" n="30"/>ומלאך יהוה רדפם</verse>
+<verse osisID="Ps.35.6"><milestone type="line" n="29"/>יהי דרכם חשך וחלקלקת <milestone type="line" n="30"/>ומלאך יהוה רדפם</verse>
 <verse osisID="Ps.35.7"><milestone type="line" n="31"/>כי חנם טמנו לי שחת <milestone type="line" n="32"/>רשתם חנם חפרו לנפשי</verse>
 <verse osisID="Ps.35.8"><milestone type="line" n="33"/>תבואהו שואה לא ידע <milestone type="line" n="34"/>ורשתו אשר טמן <milestone type="line" n="35"/>תלכדו בשואה יפל בה</verse>
 <verse osisID="Ps.35.9"><milestone type="line" n="36"/>ונפשי תגיל ביהוה <milestone type="line" n="37"/>תשיש בישועתו</verse>
-<verse osisID="Ps.35.10"><milestone type="line" n="38"/>כל עצמותי תאמרנה <milestone type="line" n="39"/>יהוה מי כמוך <milestone type="line" n="40"/>מציל עני מחזק ממנו <milestone type="line" n="41"/>ועני ואביון <seg type="x-duvidosa">מגזלו</seg></verse>
-<verse osisID="Ps.35.11"><milestone type="line" n="42"/>יקומון עדי חמס <milestone type="line" n="43"/>אשר <seg type="x-duvidosa">לא</seg> ידעתי <milestone type="line" n="44"/>ישאלוני</verse>
+<verse osisID="Ps.35.10"><milestone type="line" n="38"/>כל עצמותי תאמרנה <milestone type="line" n="39"/>יהוה מי כמוך <milestone type="line" n="40"/>מציל עני מחזק ממנו <milestone type="line" n="41"/>ועני ואביון מגזלו</verse>
+<verse osisID="Ps.35.11"><milestone type="line" n="42"/>יקומון עדי חמס <milestone type="line" n="43"/>אשר לא ידעתי <milestone type="line" n="44"/>ישאלוני</verse>
 <verse osisID="Ps.35.12">ישלמוני רעה <milestone type="line" n="45"/>תחת טובה שכול לנפשי</verse>
 <verse osisID="Ps.35.13"><milestone type="line" n="46"/>ואני בחלותם <milestone type="line" n="47"/>לבושי שק <milestone type="line" n="48"/>עניתי בצום נפשי ותפלתי <milestone type="line" n="49"/>על חיקי תשוב</verse>
 <verse osisID="Ps.35.14"><milestone type="line" n="50"/>כרע כאח לי התהלכתי <milestone type="line" n="51"/>כאבל אם קדר שחותי</verse>

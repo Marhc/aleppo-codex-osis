@@ -3,14 +3,14 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p489-1c (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.26">
 <verse osisID="Ps.26.1"><milestone type="line" n="48"/>לדוד שפטני יהוה <milestone type="line" n="49"/>כי אני בתמי הלכתי <milestone type="line" n="50"/>וביהוה בטחתי <milestone type="line" n="51"/>לא אמעד</verse>
-<verse osisID="Ps.26.2">בחנני יהוה ונסני <milestone type="line" n="52"/><seg type="x-ketiv">צרופה</seg><note type="variant" subType="x-incerta"><catchWord>צרופה</catchWord><rdg type="x-qere-sem-nota"/></note> כליותי ולבי</verse>
+<verse osisID="Ps.26.2">בחנני יהוה ונסני <milestone type="line" n="52"/><seg type="x-ketiv">צרופה</seg><note type="variant"><catchWord>צרופה</catchWord><rdg type="x-qere">צרפה</rdg></note> כליותי ולבי</verse>
 <verse osisID="Ps.26.3"><milestone type="line" n="53"/>כי חסדך לנגד עיני <milestone type="line" n="54"/>והתהלכתי באמתך</verse>
-<verse osisID="Ps.26.4"><milestone type="line" n="55"/><seg type="x-duvidosa">לא</seg> ישבתי עם מתי שוא</verse>
+<verse osisID="Ps.26.4"><milestone type="line" n="55"/>לא ישבתי עם מתי שוא</verse>
 </chapter>
 </div>
 </osisText>
