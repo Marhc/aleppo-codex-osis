@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p314-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.48">
@@ -16,7 +16,7 @@
 <verse osisID="Jer.48.8">וְיָבֹ֨א שֹׁדֵ֜ד <milestone type="line" n="16"/>אֶל־כָּל־עִ֗יר וְעִיר֙ לֹ֣א <milestone type="line" n="17"/>תִמָּלֵ֔ט וְאָבַ֥ד הָעֵ֖מֶק <milestone type="line" n="18"/>וְנִשְׁמַ֣ד הַמִּישֹׁ֑ר אֲשֶׁ֖ר <milestone type="line" n="19"/>אָמַ֥ר יְהוָֽה</verse>
 <verse osisID="Jer.48.9">תְּנוּ־צִ֣יץ <milestone type="line" n="20"/>לְמוֹאָ֔ב כִּ֥י נָצֹ֖א תֵּצֵ֑א וְעָרֶ֨יהָ֙ <milestone type="line" n="21"/>לְשַׁמָּ֣ה תִֽהְיֶ֔ינָה מֵאֵ֥ין יוֹשֵׁ֖ב <milestone type="line" n="22"/>בָּהֵֽן</verse>
 <verse osisID="Jer.48.10">אָר֗וּר עֹשֶׂ֛ה מְלֶ֥אכֶת <milestone type="line" n="23"/>יְהוָ֖ה רְמִיָּ֑ה וְאָר֕וּר מֹנֵ֥עַ <milestone type="line" n="24"/>חַרְבּ֖וֹ מִדָּֽם</verse>
-<verse osisID="Jer.48.11">שַׁאֲנַ֨ן מוֹאָ֜ב <milestone type="line" n="25"/>מִנְּעוּרָ֗יו וְשֹׁקֵ֥ט הוּא֙ אֶל־<milestone type="line" n="26"/>שְׁמָרָ֔יו וְלֹֽא־הוּרַ֤ק מִכְּלִי֙ <milestone type="line" n="27"/>אֶל־כֶּ֔לִי וּבַגּוֹלָ֖ה לֹ֣א הָלָ֑ךְ <milestone type="line" n="28"/>עַל־כֵּ֗ן עָמַ֤ד טַעְמוֹ֙ בּ֔וֹ</verse>
+<verse osisID="Jer.48.11">שַׁאֲנַ֨ן מוֹאָ֜ב <milestone type="line" n="25"/>מִנְּעוּרָ֗יו וְשֹׁקֵ֥ט הוּא֙ אֶל־<milestone type="line" n="26"/>שְׁמָרָ֔יו וְלֹֽא־הוּרַ֤ק מִכְּלִי֙ <milestone type="line" n="27"/>אֶל־כֶּ֔לִי וּבַגּוֹלָ֖ה לֹ֣א הָלָ֑ךְ <milestone type="line" n="28"/>עַל כֵּ֗ן עָמַ֤ד טַעְמוֹ֙ בּ֔וֹ</verse>
 </chapter>
 </div>
 </osisText>

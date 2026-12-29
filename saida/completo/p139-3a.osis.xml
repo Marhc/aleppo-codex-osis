@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p139-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Sam">
 <chapter osisID="2Sam.23">
@@ -13,7 +13,7 @@
 <verse osisID="2Sam.23.21"><seg type="x-duvidosa">וְהוּא־</seg>הִכָּה֩ אֶת־<milestone type="line" n="11"/>אִ֨ישׁ מִצְרִ֜י <seg type="x-ketiv">אִ֣שׁר</seg><note type="variant" subType="x-incerta"><catchWord>אשר</catchWord><rdg type="x-qere-sem-nota"/></note> מַרְאֶ֗ה <milestone type="line" n="12"/>וּבְיַ֤ד הַמִּצְרִי֙ חֲנִ֔ית וַיֵּ֥רֶד <milestone type="line" n="13"/>אֵלָ֖יו בַּשָּׁ֑בֶט וַיִּגְזֹ֤ל אֶֽת־<milestone type="line" n="14"/>הַחֲנִית֙ מִיַּ֣ד הַמִּצְרִ֔י וַיַּהַרְגֵ֖הוּ <milestone type="line" n="15"/>בַּחֲנִיתֽוֹ</verse>
 <verse osisID="2Sam.23.22">אֵ֣לֶּה עָשָׂ֔ה בְּנָיָ֖הוּ <milestone type="line" n="16"/>בֶּן־יְהוֹיָדָ֑ע וְלוֹ־שֵׁ֖ם בִּשְׁלֹשָׁ֥ה <milestone type="line" n="17"/>הַגִּבֹּרִֽים</verse>
 <verse osisID="2Sam.23.23">מִן־הַשְּׁלֹשִׁ֣ים נִכְבָּ֔ד <milestone type="line" n="18"/>וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א <milestone type="line" n="19"/>וַיְשִׂמֵ֥הוּ דָוִ֖ד אֶל־מִשְׁמַעְתּֽוֹ</verse>
-<verse osisID="2Sam.23.24"><milestone type="line" n="20"/>עֲשָׂה־אֵ֥ל אֲחִֽי־יוֹאָ֖ב <milestone type="line" n="21"/>בַּשְּׁלֹשִׁ֑ים אֶלְחָנָ֥ן בֶּן־דֹּד֖וֹ <milestone type="line" n="22"/>בֵּ֥ית לָֽחֶם</verse>
+<verse osisID="2Sam.23.24"><milestone type="line" n="20"/>עֲשָׂה אֵ֥ל אֲחִֽי־יוֹאָ֖ב <milestone type="line" n="21"/>בַּשְּׁלֹשִׁ֑ים אֶלְחָנָ֥ן בֶּן־דֹּד֖וֹ <milestone type="line" n="22"/>בֵּ֥ית לָֽחֶם</verse>
 <verse osisID="2Sam.23.25"><seg type="x-duvidosa">שַׁמָּה֙</seg> <milestone type="line" n="23"/><seg type="x-duvidosa">הַחֲרֹדִ֔י</seg> אֱלִיקָ֖א <milestone type="line" n="24"/>הַחֲרֹדִֽי</verse>
 <verse osisID="2Sam.23.26">חֶ֚לֶץ <milestone type="line" n="25"/>הַפַּלְטִ֔י עִירָ֥א <milestone type="line" n="26"/>בֶן־עִקֵּ֖שׁ <seg type="x-duvidosa">הַתְּקוֹעִֽי</seg></verse>
 <verse osisID="2Sam.23.27"><milestone type="line" n="27"/><seg type="x-duvidosa">אֲבִיעֶ֨זֶר֙</seg> <seg type="x-duvidosa">הָעַנְּתֹתִ֔י</seg> מְבֻנַּ֖י <milestone type="line" n="28"/><seg type="x-duvidosa">הַחֻשָׁתִֽי</seg></verse>

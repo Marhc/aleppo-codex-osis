@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p423-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.11">
-<verse osisID="1Chr.11.26"><milestone type="line" n="1"/>וְגִבּוֹרֵ֖י הַחֲיָלִ֑ים עֲשָׂה־אֵל֙ <milestone type="line" n="2"/>אֲחִ֣י יוֹאָ֔ב אֶלְחָנָ֥ן <milestone type="line" n="3"/>בֶּן־דּוֹד֖וֹ מִבֵּ֥ית לָֽחֶם</verse>
+<verse osisID="1Chr.11.26"><milestone type="line" n="1"/>וְגִבּוֹרֵ֖י הַחֲיָלִ֑ים עֲשָׂה אֵל֙ <milestone type="line" n="2"/>אֲחִ֣י יוֹאָ֔ב אֶלְחָנָ֥ן <milestone type="line" n="3"/>בֶּן־דּוֹד֖וֹ מִבֵּ֥ית לָֽחֶם</verse>
 <verse osisID="1Chr.11.27">שַׁמּוֹת֙ <milestone type="line" n="4"/>הַהֲרוֹרִ֔י חֶ֖לֶץ <milestone type="line" n="5"/>הַפְּלוֹנִֽי</verse>
 <verse osisID="1Chr.11.28">עִירָ֤א <seg type="x-duvidosa">בֶן־</seg><milestone type="line" n="6"/>עִקֵּשׁ֙ הַתְּקוֹעִ֔י אֲבִיעֶ֖זֶר <milestone type="line" n="7"/><seg type="x-duvidosa">הָעֲנְּתוֹתִֽי</seg></verse>
 <verse osisID="1Chr.11.29">סִבְּכַי֙ <milestone type="line" n="8"/>הַחֻ֣שָׁתִ֔י <seg type="x-duvidosa">עִילַ֖ו</seg> <milestone type="line" n="9"/><seg type="x-duvidosa">הָאֲחוֹחִֽי</seg></verse>

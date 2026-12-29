@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p146-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Kgs">
 <chapter osisID="1Kgs.2">
@@ -17,7 +17,7 @@
 <verse osisID="1Kgs.3.1">וַיִּתְחַתֵּ֣ן <milestone type="line" n="15"/>שְׁלֹמֹ֔ה אֶת־פַּרְעֹ֖ה מֶ֣לֶךְ <milestone type="line" n="16"/>מִצְרָ֑יִם וַיִּקַּ֣ח אֶת־בַּת־פַּרְעֹ֗ה <milestone type="line" n="17"/><seg type="x-duvidosa">וַיְבִיאֶ֨הָ֙</seg> אֶל־עִ֣יר דָּוִ֔ד עַ֣ד <milestone type="line" n="18"/>כַּלֹּת֗וֹ לִבְנ֤וֹת אֶת־בֵּיתוֹ֙ וְאֶת־<milestone type="line" n="19"/>בֵּ֣ית יְהוָ֔ה וְאֶת־חוֹמַ֥ת <milestone type="line" n="20"/>יְרוּשָׁלִַ֖ם סָבִֽיב</verse>
 <verse osisID="1Kgs.3.2">רַ֣ק הָעָ֔ם <milestone type="line" n="21"/>מְזַבְּחִ֖ים בַּבָּמ֑וֹת כִּ֠י <seg type="x-duvidosa">לֹא־</seg><milestone type="line" n="22"/>נִבְנָ֥ה בַ֨יִת֙ לְשֵׁ֣ם יְהוָ֔ה עַ֖ד <milestone type="line" n="23"/>הַיָּמִ֥ים הָהֵֽם</verse>
 <verse osisID="1Kgs.3.3"><milestone type="line" n="24"/><seg type="x-duvidosa">וַיֶּאֱהַ֤ב</seg> שְׁלֹמֹה֙ אֶת־יְהוָ֔ה <milestone type="line" n="25"/>לָלֶ֕כֶת בְּחֻקּ֖וֹת דָּוִ֣ד אָבִ֑יו <milestone type="line" n="26"/>רַ֚ק בַּבָּמ֔וֹת ה֥וּא מְזַבֵּ֖חַ <milestone type="line" n="27"/>וּמַקְטִֽיר</verse>
-<verse osisID="1Kgs.3.4">וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ גִּבְעֹ֨נָה֙ <milestone type="line" n="28"/><seg type="x-duvidosa">לִזְבֹּ֣חַ</seg> שָׁ֔ם כִּי הִ֖יא הַבָּמָ֣ה</verse>
+<verse osisID="1Kgs.3.4">וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ גִּבְעֹ֨נָה֙ <milestone type="line" n="28"/><seg type="x-duvidosa">לִזְבֹּ֣חַ</seg> שָׁ֔ם כִּי־הִ֖יא הַבָּמָ֣ה</verse>
 </chapter>
 </div>
 </osisText>

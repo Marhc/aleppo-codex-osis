@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p34-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.19">
@@ -20,7 +20,7 @@
 <verse osisID="Josh.19.46"><milestone type="line" n="16"/>ומי הירקון והרקון עם <milestone type="line" n="17"/>הגבול מול יפו</verse>
 <verse osisID="Josh.19.47">ויצא גבול <milestone type="line" n="18"/>בני דן מהם ויעלו <seg type="x-duvidosa">בני</seg> <seg type="x-duvidosa">דן</seg> <milestone type="line" n="19"/>וילחמו עם לשם וילכדו <milestone type="line" n="20"/>אותה ויכו אותה לפי חרב <milestone type="line" n="21"/>וירשו אותה וישבו בה <milestone type="line" n="22"/>ויקראו ללשם דן כשם <milestone type="line" n="23"/>דן אביהם</verse>
 <verse osisID="Josh.19.48">זאת נחלת <milestone type="line" n="24"/>מטה בני דן למשפחתם <milestone type="line" n="25"/>הערים האלה וחצריהן</verse>
-<verse osisID="Josh.19.49"><milestone type="line" n="26"/>ויכלו לנחל את <milestone type="line" n="27"/>הארץ לגבולתיה ויתנו <milestone type="line" n="28"/>בני ישראל נחלה <seg type="x-duvidosa">ליהושע</seg></verse>
+<verse osisID="Josh.19.49"><milestone type="line" n="26"/>ויכלו לנחל את <milestone type="line" n="27"/>הארץ לגבולתיה ויתנו <milestone type="line" n="28"/>בני<note type="x-leitura" xml:lang="pt">Entre as duas palavras há um ponto de tinta, que pode ser o resto de um maqqef; transcrevemos sem ele. Leningrado: בְנֵי־.</note><note type="x-leitura" xml:lang="en">Between the two words there is a dot of ink, which may be what is left of a maqqef; we transcribe without it. Leningrad: בְנֵי־.</note> ישראל נחלה <seg type="x-duvidosa">ליהושע</seg></verse>
 </chapter>
 </div>
 </osisText>

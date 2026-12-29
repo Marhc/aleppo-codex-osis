@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p411-2a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.2">
@@ -20,7 +20,7 @@
 <verse osisID="1Chr.2.13">וְאִישַׁ֛י הוֹלִ֥יד אֶת־<milestone type="line" n="22"/>בְּכֹר֖וֹ אֶת־אֱלִיאָ֑ב <seg type="x-duvidosa">וַאֲבִינָדָב֙</seg> <milestone type="line" n="23"/>הַשֵּׁנִ֔י וְשִׁמְעָ֖א <seg type="x-duvidosa">הַשְּׁלִישִֽׁי</seg></verse>
 <verse osisID="1Chr.2.14"><milestone type="line" n="24"/>נְתַנְאֵל֙ <seg type="x-duvidosa">הָרְבִיעִ֔י</seg> רַדַּ֖י <milestone type="line" n="25"/>הַחֲמִישִֽׁי</verse>
 <verse osisID="1Chr.2.15"><seg type="x-duvidosa">אֹ֚צֶם</seg> <seg type="x-duvidosa">הַשִּׁשִּׁ֔י</seg> <milestone type="line" n="26"/>דָּוִ֖יד הַשְּׁבִעִֽי</verse>
-<verse osisID="1Chr.2.16"><seg type="x-ketiv"><seg type="x-duvidosa">וְאַחְיֹתֵיהֶ֖ם</seg></seg><note type="variant" subType="x-incerta"><catchWord>ואחיתיהם</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="27"/><seg type="x-duvidosa">צְרוּיָ֣ה</seg> וַאֲבִיגָ֑יִל וּבְנֵ֣י צְרוּיָ֗ה <milestone type="line" n="28"/>אַבְשַׁ֛י וְיוֹאָ֥ב וַעֲשָׂה־אֵ֖ל</verse>
+<verse osisID="1Chr.2.16"><seg type="x-ketiv"><seg type="x-duvidosa">וְאַחְיֹתֵיהֶ֖ם</seg></seg><note type="variant" subType="x-incerta"><catchWord>ואחיתיהם</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="27"/><seg type="x-duvidosa">צְרוּיָ֣ה</seg> וַאֲבִיגָ֑יִל וּבְנֵ֣י צְרוּיָ֗ה <milestone type="line" n="28"/>אַבְשַׁ֛י וְיוֹאָ֥ב וַעֲשָׂה אֵ֖ל</verse>
 </chapter>
 </div>
 </osisText>

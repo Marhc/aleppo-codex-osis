@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p194-2a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.10">
@@ -16,7 +16,7 @@
 <verse osisID="2Kgs.10.36">וְהַיָּמִים <milestone type="line" n="20"/>אֲשֶׁר מָלַךְ יֵהוּא עַל יִשְׂרָאֵל <milestone type="line" n="21"/>עֶשְׂרִים וּשְׁמֹנֶה שָׁנָה <milestone type="line" n="22"/>בְּשֹׁמְרוֹן</verse>
 </chapter>
 <chapter osisID="2Kgs.11">
-<verse osisID="2Kgs.11.1"><milestone type="line" n="23"/>וַעֲתַלְיָה אֵם אֲחַזְיָהוּ <seg type="x-ketiv">ורָאֲתָה</seg><note type="variant" subType="x-incerta"><catchWord>וראתה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="24"/>כִּי מֵת בְּנָהּ וַתָּקָם וַתְּאַבֵּד <milestone type="line" n="25"/>אֵת כָּל זֶרַע הַמַּמְלָכָה</verse>
+<verse osisID="2Kgs.11.1"><milestone type="line" n="23"/>וַעֲתַלְיָה אֵם אֲחַזְיָהוּ <seg type="x-ketiv">ורָאֲתָה</seg><note type="variant" subType="x-incerta"><catchWord>וראתה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="24"/>כִּי מֵת בְּנָהּ<note type="x-leitura" xml:lang="pt">Um risco, que se estende por outras letras, liga as duas palavras e pode ser uma rachadura do pergaminho. Não foi transcrito como maqqef. Leningrado: בְּנָ֑הּ.</note><note type="x-leitura" xml:lang="en">A line that runs on across other letters joins the two words and may be a crack in the parchment. It was not transcribed as a maqqef. Leningrad: בְּנָ֑הּ.</note> וַתָּקָם וַתְּאַבֵּד <milestone type="line" n="25"/>אֵת כָּל זֶרַע הַמַּמְלָכָה</verse>
 <verse osisID="2Kgs.11.2">וַתִּקַּח <milestone type="line" n="26"/>יְהוֹשֶׁבַע בַּת הַמֶּלֶךְ יוֹרָם <milestone type="line" n="27"/>אֲחוֹת אֲחַזְיָהוּ אֶת יוֹאָשׁ <milestone type="line" n="28"/>בֶּן אֲחַזְיָה וַתִּגְנֹב אֹתוֹ מִתּוֹךְ</verse>
 </chapter>
 </div>

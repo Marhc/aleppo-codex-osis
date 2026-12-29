@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p88-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.14">
-<verse osisID="1Sam.14.52"><milestone type="line" n="1"/>כָּל־אִ֤ישׁ גִּבּוֹר֙ וְכָל־בֶּן־חַ֔יִל <milestone type="line" n="2"/>וַיַּאַסְפֵ֖הוּ אֵלָֽיו</verse>
+<verse osisID="1Sam.14.52"><milestone type="line" n="1"/>כָּל אִ֤ישׁ גִּבּוֹר֙ וְכָל־בֶּן־חַ֔יִל <milestone type="line" n="2"/>וַיַּאַסְפֵ֖הוּ אֵלָֽיו</verse>
 </chapter>
 <chapter osisID="1Sam.15">
 <verse osisID="1Sam.15.1"><milestone type="line" n="3"/>וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל <milestone type="line" n="4"/>אֹתִ֨י שָׁלַ֤ח יְהוָה֙ לִמְשָׁחֳךָ֣ <milestone type="line" n="5"/>לְמֶ֔לֶךְ עַל־עַמּ֖וֹ עַל־יִשְׂרָאֵ֑ל <milestone type="line" n="6"/>וְעַתָּ֣ה שְׁמַ֔ע לְק֖וֹל דִּבְרֵ֥י <milestone type="line" n="7"/>יְהוָֽה</verse>

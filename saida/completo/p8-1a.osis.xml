@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p8-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas que atravessam a página, com vãos: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.32">
-<verse osisID="Deut.32.14"><milestone type="line" n="1"/>וְדַם־עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר</verse>
+<verse osisID="Deut.32.14"><milestone type="line" n="1"/>וְדַם עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר</verse>
 <verse osisID="Deut.32.15"><milestone type="line" n="3"/>וַיִּשְׁמַ֤ן יְשֻׁרוּן֙ וַיִּבְעָ֔ט <milestone type="line" n="4"/>שָׁמַ֖נְתָּ עָבִ֣יתָ כָּשִׂ֑יתָ <milestone type="line" n="5"/>וַיִּטֹּשׁ֙ <seg type="x-duvidosa">אֱל֣וֹהַ</seg> עָשָׂ֔הוּ <milestone type="line" n="6"/>וַיְנַבֵּ֖ל צ֥וּר יְשֻׁעָתֽוֹ</verse>
 <verse osisID="Deut.32.16"><milestone type="line" n="7"/>יַקְנִאֻ֖הוּ בְּזָרִ֑ים <milestone type="line" n="8"/>בְּתוֹעֵבֹ֖ת יַכְעִיסֻֽהוּ</verse>
 <verse osisID="Deut.32.17"><milestone type="line" n="9"/>יִזְבְּח֗וּ לַשֵּׁדִים֙ לֹ֣א <seg type="x-duvidosa">אֱלֹ֔הַ</seg> <milestone type="line" n="10"/>אֱלֹהִ֖ים לֹ֣א יְדָע֑וּם <milestone type="line" n="11"/>חֲדָשִׁים֙ מִקָּרֹ֣ב בָּ֔אוּ <milestone type="line" n="12"/>לֹ֥א שְׂעָר֖וּם אֲבֹתֵיכֶֽם</verse>

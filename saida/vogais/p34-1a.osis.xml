@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p34-1a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Josh">
 <chapter osisID="Josh.19">
@@ -20,7 +20,7 @@
 <verse osisID="Josh.19.46"><milestone type="line" n="16"/>וּמֵי הַיַּרְקוֹן וְהָרַקּוֹן עִם <milestone type="line" n="17"/>הַגְּבוּל מוּל יָפוֹ</verse>
 <verse osisID="Josh.19.47">וַיֵּצֵא גְבוּל <milestone type="line" n="18"/>בְּנֵי דָן מֵהֶם וַיַּעֲלוּ <seg type="x-duvidosa">בְנֵי</seg> <seg type="x-duvidosa">דָן</seg> <milestone type="line" n="19"/>וַיִּלָּחֲמוּ עִם לֶשֶׁם וַיִּלְכְּדוּ <milestone type="line" n="20"/>אוֹתָהּ וַיַּכּוּ אוֹתָהּ לְפִי חֶרֶב <milestone type="line" n="21"/>וַיִּרְשׁוּ אוֹתָהּ וַיֵּשְׁבוּ בָהּ <milestone type="line" n="22"/>וַיִּקְרְאוּ לְלֶשֶׁם דָּן כְּשֵׁם <milestone type="line" n="23"/>דָּן אֲבִיהֶם</verse>
 <verse osisID="Josh.19.48">זֹאת נַחֲלַת <milestone type="line" n="24"/>מַטֵּה בְנֵי דָן לְמִשְׁפְּחֹתָם <milestone type="line" n="25"/>הֶעָרִים הָאֵלֶּה וְחַצְרֵיהֶן</verse>
-<verse osisID="Josh.19.49"><milestone type="line" n="26"/>וַיְכַלּוּ לִנְחֹל אֶת <milestone type="line" n="27"/>הָאָרֶץ לִגְבוּלֹתֶיהָ וַיִּתְּנוּ <milestone type="line" n="28"/>בְנֵי יִשְׂרָאֵל נַחֲלָה <seg type="x-duvidosa">לִיהוֹשֻׁעַ</seg></verse>
+<verse osisID="Josh.19.49"><milestone type="line" n="26"/>וַיְכַלּוּ לִנְחֹל אֶת <milestone type="line" n="27"/>הָאָרֶץ לִגְבוּלֹתֶיהָ וַיִּתְּנוּ <milestone type="line" n="28"/>בְנֵי<note type="x-leitura" xml:lang="pt">Entre as duas palavras há um ponto de tinta, que pode ser o resto de um maqqef; transcrevemos sem ele. Leningrado: בְנֵי־.</note><note type="x-leitura" xml:lang="en">Between the two words there is a dot of ink, which may be what is left of a maqqef; we transcribe without it. Leningrad: בְנֵי־.</note> יִשְׂרָאֵל נַחֲלָה <seg type="x-duvidosa">לִיהוֹשֻׁעַ</seg></verse>
 </chapter>
 </div>
 </osisText>

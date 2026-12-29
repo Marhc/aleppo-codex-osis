@@ -3,7 +3,7 @@
 # CC0 1.0. https://github.com/Marhc/aleppo-codex-osis
 # [?] depois da palavra: leitura incerta / uncertain reading
 # […]: folha perdida / lost leaf; ou trecho não achado / or passage not found
-# Nenhuma pessoa reviu este texto / No person has reviewed this text
+# Uma pessoa conferiu só alguns sinais entre palavras / A person has checked only some signs between words
 
 Ruth 1:1	וַיְהִ֗י בִּימֵי֙ שְׁפֹ֣ט הַשֹּׁפְטִ֔ים וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨לֶךְ אִ֜ישׁ מִבֵּ֧ית לֶ֣חֶם יְהוּדָ֗ה לָגוּר֙ בִּשְׂדֵ֣י מוֹאָ֔ב ה֥וּא וְאִשְׁתּ֖וֹ וּשְׁנֵ֥י בָנָֽיו
 Ruth 1:2	וְשֵׁ֣ם הָאִ֣ישׁ אֱלִימֶ֡לֶךְ וְשֵׁם֩ אִשְׁתּ֨וֹ נָעֳמִ֜י וְשֵׁ֥ם שְׁנֵֽי־בָנָ֣יו׀ מַחְל֤וֹן וְכִלְיוֹן֙ אֶפְרָתִ֔ים מִבֵּ֥ית לֶ֖חֶם יְהוּדָ֑ה וַיָּבֹ֥אוּ שְׂדֵ֥י־[?] מוֹאָ֖ב וַיִּֽהְיוּ־שָֽׁם

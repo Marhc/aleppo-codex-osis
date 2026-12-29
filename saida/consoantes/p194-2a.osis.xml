@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p194-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.10">
@@ -16,7 +16,7 @@
 <verse osisID="2Kgs.10.36">והימים <milestone type="line" n="20"/>אשר מלך יהוא על ישראל <milestone type="line" n="21"/>עשרים ושמנה שנה <milestone type="line" n="22"/>בשמרון</verse>
 </chapter>
 <chapter osisID="2Kgs.11">
-<verse osisID="2Kgs.11.1"><milestone type="line" n="23"/>ועתליה אם אחזיהו <seg type="x-ketiv">וראתה</seg><note type="variant" subType="x-incerta"><catchWord>וראתה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="24"/>כי מת בנה ותקם ותאבד <milestone type="line" n="25"/>את כל זרע הממלכה</verse>
+<verse osisID="2Kgs.11.1"><milestone type="line" n="23"/>ועתליה אם אחזיהו <seg type="x-ketiv">וראתה</seg><note type="variant" subType="x-incerta"><catchWord>וראתה</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="24"/>כי מת בנה<note type="x-leitura" xml:lang="pt">Um risco, que se estende por outras letras, liga as duas palavras e pode ser uma rachadura do pergaminho. Não foi transcrito como maqqef. Leningrado: בְּנָ֑הּ.</note><note type="x-leitura" xml:lang="en">A line that runs on across other letters joins the two words and may be a crack in the parchment. It was not transcribed as a maqqef. Leningrad: בְּנָ֑הּ.</note> ותקם ותאבד <milestone type="line" n="25"/>את כל זרע הממלכה</verse>
 <verse osisID="2Kgs.11.2">ותקח <milestone type="line" n="26"/>יהושבע בת המלך יורם <milestone type="line" n="27"/>אחות אחזיהו את יואש <milestone type="line" n="28"/>בן אחזיה ותגנב אתו מתוך</verse>
 </chapter>
 </div>

@@ -54,7 +54,8 @@ FORMA = {'\u05bd': '\u05a5',           # gaʿya e silluq como merkha
 ORDEM = '\u05c1\u05c2\u05bc'
 GUTURAIS = 'אהחע'
 SEM_NOTA, ILEGIVEL, NAO_LIDO = 'sem nota', 'ilegível', 'não se lê'
-AVISO_CONTINUA = 'A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. '
+AVISO_CONTINUA = ('A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. ',
+                  'A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. ')
 AVISO_SOF = ('O sof pasuq não foi transcrito. ', 'O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. ')
 AVISO_MARGEM = 'Da margem, só se conferiram os lugares em que o controle tem qere. '
 SHEVAS = set('\u05b0\u05b1\u05b2\u05b3')
@@ -644,14 +645,57 @@ def divisao(coluna, final, completa=lambda x, k: x):
         sinal = x['votos'].get('desempate', x['sinal'])
         if x['nota'] and sinal == x['sinal']:
             final[b - 1]['notas'] = final[b - 1].get('notas', []) + [completa((x['nota'], x['nota_en']), b - 1)]
-        tinha = '\u05be' in final[b - 1]['s']
         if sinal == 'maqqef':
             final[b - 1]['s'] = final[b - 1]['s'] | {'\u05be'}
             continue
-        final[b - 1]['s'] = final[b - 1]['s'] - {'\u05be'}
-        traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
-        if tinha and len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
-            final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+        sem_maqqef(final, a, b)
+
+
+def sem_maqqef(final, a, b):
+    """Tira o maqqef da palavra a:b, que passa a ter acento próprio: o traço sob a tônica, que o controle conta como gaʿya, é merkha."""
+    tinha = '\u05be' in final[b - 1]['s']
+    final[b - 1]['s'] = final[b - 1]['s'] - {'\u05be'}
+    traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
+    if tinha and len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
+        final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+
+
+ENTRE = {'maqqef': '\u05be', 'espaço': '', 'paseq': '\u05c0', 'sem paseq': ''}
+
+
+def entre_palavras(col, final, C, dono, mapa, completa=lambda x, k: x):
+    """Põe ou tira o maqqef e o paseq dos lugares de maqqef.csv, lidos na foto por uma pessoa ou pelo classificador (leitor/sinais.py).
+
+    A letra é a última da palavra e conta no versículo inteiro do controle, a partir de 0."""
+    onde = {j: k for k, j in mapa.items()}
+    junta = lambda t: ''.join(s['c'] for s in t)
+    for x in ler_csv(P('maqqef.csv')):
+        if x['coluna'] != col['coluna']:
+            continue
+        lugar = f'maqqef.csv: {x["coluna"]}, {x["verso"]}, {x["palavra"]}'
+        js = [j for j, v in enumerate(dono) if v == x['verso']]
+        if not js or x['sinal'] not in ENTRE:
+            raise SystemExit(f'{lugar}: versículo ou sinal que não existe')
+        inteiro = junta(controle(x['verso'], x['verso'], None, arranjo(col)['controle'])[0][1])
+        k = onde.get(js[0] + int(x['letra']) - inteiro.find(junta(C[j] for j in js)))
+        a, b = next(((a, b) for a, b in palavras(final) if k == b - 1), (0, 0))
+        if junta(final[a:b]) != x['palavra']:
+            raise SystemExit(f'{lugar}: a palavra não se acha ali')
+        if x['sinal'] == 'espaço':
+            sem_maqqef(final, a, b)
+        else:
+            final[k]['s'] = final[k]['s'] - ({'\u05be', '\u05c0'} if x['sinal'] == 'maqqef' else {'\u05c0'}) | set(ENTRE[x['sinal']])
+        if x['nota']:
+            final[k]['notas'] = final[k].get('notas', []) + [completa((x['nota'], x['nota_en']), k)]
+
+
+def aviso_divisao(cs):
+    return AVISO_CONTINUA[bool({x['coluna'] for x in ler_csv(P('maqqef.csv'))} & set(cs))] + AVISO_SOF[tem_sof_pasuq(cs)]
+
+
+def por_pessoa(cs):
+    """Num livro automático: se uma pessoa conferiu nele algum maqqef ou paseq."""
+    return any(x['coluna'] in cs and x['por'] != 'classificador' for x in ler_csv(P('maqqef.csv')))
 
 
 def tem_sof_pasuq(cs):
@@ -1153,11 +1197,11 @@ def inverter(ops):
     return [(troca.get(op, op), j1, j2, i1, i2) for op, i1, i2, j1, j2 in ops]
 
 
-def com_controle(nota, col, C, j, ate=None):
+def com_controle(nota, col, C, j, ate=None, fins='\u05c0'):
     """Toda nota termina com a palavra do controle naquele lugar, para comparar."""
     nome = {'leningrado': ('Leningrado', 'Leningrad')}.get(arranjo(col)['controle'], (arranjo(col)['controle'],) * 2)
     ps = [(a, b) for a, b in palavras(C) if a <= max(j, ate or j) and j < b]                  # o ponto pode pegar duas palavras
-    palavra = ' '.join(''.join(grupo(dict(s, s=s['s'] - set(FINAIS) | s['s'] & {'\u05c0'})) for s in C[a:b]) for a, b in ps)
+    palavra = ' '.join(''.join(grupo(dict(s, s=s['s'] - set(FINAIS) | s['s'] & set(fins))) for s in C[a:b]) for a, b in ps)
     return tuple(f'{t} {n}: {palavra}.' for t, n in zip(nota, nome))
 
 
@@ -1290,7 +1334,9 @@ def _resolver(col, ev=None):
                         s['s'] = (s['s'] - {y}) | {x}
         donos.append(verso)
     divisao_do_controle(final, C, mapa)
-    divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
+    entre = lambda x, k: com_controle(x, col, C, mapa.get(k, 0), fins='\u05be\u05c0')     # a nota é sobre esses sinais: a palavra os leva
+    divisao(col['coluna'], final, entre)
+    entre_palavras(col, final, C, dono, mapa, entre)
     no_fim = lambda x, k: tuple(re.sub(r'\.$', '\u05c3.', y) for y in com_controle(x, col, C, mapa.get(k, 0)))      # Leningrado o traz ali
     sof_pasuq(col['coluna'], final, donos, no_fim)
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
@@ -1318,7 +1364,7 @@ def nota_osis(ketiv, q):
 def osis(col, camada, res=None):
     final, donos, nivel, _, regra = res or resolver(col)
     return em_osis(final, donos, camada, f'Códice de Alepo: {col["coluna"]} ({camada})',
-                   f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA + AVISO_SOF[tem_sof_pasuq([col['coluna']])] if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
+                   f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (aviso_divisao([col['coluna']]) if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
 
 
 FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'   # nos livros lidos por programa, também trecho não achado
@@ -1562,6 +1608,9 @@ def _versos(livro, texto):
     return _VERSOS[livro, texto]
 
 
+SO_SINAIS = '# Uma pessoa conferiu só alguns sinais entre palavras / A person has checked only some signs between words'
+
+
 def saidas_livro(livro, ev=None):
     m = montar(livro, ev)
     if not m:
@@ -1569,10 +1618,10 @@ def saidas_livro(livro, ev=None):
     final, donos, nivel, q = m
     for cam in ('consoantes', 'vogais', 'completo'):
         desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
-                + ''.join(a for a, ha in ((AVISO_CONTINUA + AVISO_SOF[tem_sof_pasuq(livro['colunas'].split())], any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
+                + ''.join(a for a, ha in ((aviso_divisao(livro['colunas'].split()), any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'], True)
-    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *(['# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
+    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *([SO_SINAIS if por_pessoa(livro['colunas'].split()) else '# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
     porv = {}
     for a, b in palavras(final):
         t = ('[…] ' if final[a].get('buraco') else '') + grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
@@ -1659,8 +1708,9 @@ def notas_sozinho(livro, m):
     n = sum(len(releituras(c['coluna'])) for c in cs)
     reler = (f'- {n} linhas foram lidas por uma IA geral, comparando a leitura com Leningrado. A lista está em releituras.csv.\n',
              f'- {n} lines were read by a general AI, comparing the reading with Leningrad. They are listed in releituras.csv.\n') if n else ('', '')
-    print(f"""**Situação: automático** (lido e decidido por programas; nenhuma pessoa reviu).
-**Status: automatic** (read and decided by programs; no person has reviewed it).
+    pessoa = ('uma pessoa conferiu só alguns sinais entre palavras', 'a person has checked only some signs between words') if por_pessoa(livro['colunas'].split()) else ('nenhuma pessoa reviu', 'no person has reviewed it')
+    print(f"""**Situação: automático** (lido e decidido por programas; {pessoa[0]}).
+**Status: automatic** (read and decided by programs; {pessoa[1]}).
 
 ## Português
 
@@ -1669,7 +1719,7 @@ def notas_sozinho(livro, m):
 - **Pode ter erros.** Serve para consulta e para quem quiser ajudar a rever; não o cite como leitura segura do códice.
 - Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
 - Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}{f' O códice não traz {OMITIDOS[L][0]}, e não é folha perdida: o texto passa direto ao versículo seguinte.' if L in OMITIDOS else ''}
-""" + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado, que também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
+""" + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir{' e para escolher que maqqef conferir na foto' if por_pessoa(livro['colunas'].split()) else ''}.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado{', salvo onde a foto mostrou outra coisa' if por_pessoa(livro['colunas'].split()) else ''}. Leningrado também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
 {reler[0]}- O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
 
 ## English
@@ -1679,7 +1729,7 @@ def notas_sozinho(livro, m):
 - **It may contain errors.** Use it for consultation, or to help review it; do not cite it as a secure reading of the codex.
 - Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
 - Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}{f' The codex does not have {OMITIDOS[L][0]}, and no leaf is lost there: the text goes straight on to the next verse.' if L in OMITIDOS else ''}
-""" + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex, which also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
+""" + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring{' and for choosing which maqqefs to check in the photograph' if por_pessoa(livro['colunas'].split()) else ''}.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex{', except where the photograph showed otherwise' if por_pessoa(livro['colunas'].split()) else ''}. Leningrad also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
 {reler[1]}- The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
 
 ## Arquivos / Files

@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p431-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Chr">
 <chapter osisID="1Chr.18">
@@ -15,7 +15,7 @@
 <verse osisID="1Chr.18.14">וַיִּמְלֹ֥ךְ דָּוִ֖יד עַל־כָּל־<milestone type="line" n="19"/>יִשְׂרָאֵ֑ל וַיְהִ֗י עֹשֶׂ֛ה מִשְׁפָּ֥ט <milestone type="line" n="20"/>וּצְדָקָ֖ה לְכָל־עַמּֽוֹ</verse>
 <verse osisID="1Chr.18.15">וְיוֹאָ֥ב בֶּן־<milestone type="line" n="21"/>צְרוּיָ֖ה עַל־הַצָּבָ֑א וִיהוֹשָׁפָ֥ט <milestone type="line" n="22"/>בֶּן־אֲחִיל֖וּד מַזְכִּֽיר</verse>
 <verse osisID="1Chr.18.16">וְצָד֧וֹק <milestone type="line" n="23"/>בֶּן־אֲחִיט֛וּב וַאֲבִימֶ֥לֶךְ בֶּן־<milestone type="line" n="24"/>אֶבְיָתָ֖ר כֹּהֲנִ֑ים וְשַׁוְשָׁ֖א סוֹפֵֽר</verse>
-<verse osisID="1Chr.18.17"><milestone type="line" n="25"/>וּבְנָיָ֨הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע עַל־הַכְּרֵתִ֖י <milestone type="line" n="26"/>וְהַפְּלֵתִ֑י וּבְנֵי־דָוִ֥יד <seg type="x-duvidosa">הָרִאשֹׁנִ֖ים</seg> <milestone type="line" n="27"/>לְיַ֥ד הַמֶּֽלֶךְ</verse>
+<verse osisID="1Chr.18.17"><milestone type="line" n="25"/>וּבְנָיָ֨הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע עַל־הַכְּרֵתִ֖י <milestone type="line" n="26"/>וְהַפְּלֵתִ֑י וּבְנֵי־דָוִ֥יד <seg type="x-duvidosa">הָרִאשֹׁנִ֖ים</seg> <milestone type="line" n="27"/>לְיַ֥ד־הַמֶּֽלֶךְ</verse>
 </chapter>
 <chapter osisID="1Chr.19">
 <verse osisID="1Chr.19.1"><milestone type="line" n="28"/><seg type="x-duvidosa">וַיְהִי֙</seg> אַחֲרֵי־כֵ֔ן וַיָּ֕מָת נָחָ֖שׁ מֶ֣לֶךְ</verse>
