@@ -668,9 +668,9 @@ def pendencias_divisao(coluna):
 
 
 def prosa(col, S):
-    """{letra de A: sinais} em que os dois leitores de prosa, treinados com o near-Aleppo, viram um ḥatef, ou o ḥolam do Nome no he.
+    """{letra de A: sinais} em que os dois leitores de prosa, treinados com o near-Aleppo, viram um ḥatef, ou o ḥolam do Nome no he; vazio no dalet de אדני sem ḥolam.
 
-    Os leitores dos livros poéticos aprenderam de outros textos dois hábitos que não são do códice: o ḥolam em todo Nome (MAM) e o sheva
+    Os leitores dos livros poéticos aprenderam de outros textos hábitos que não são do códice: o ḥolam em todo Nome (MAM) e em אדני, e o sheva
     simples onde Alepo põe ḥatef (Leningrado). Nisso, e só nisso, ouvem-se os de prosa (leituras/COLUNA/prosa.json)."""
     p = P('leituras', col['coluna'], 'prosa.json')
     if not arranjo(col).get('prosa') or not os.path.exists(p):
@@ -697,6 +697,9 @@ def prosa(col, S):
                 out[i] = {'\u05b9'}
         elif ver[0][i] & hatef and ver[0][i] & hatef == ver[1][i] & hatef and not S[i]['s'] & hatef:
             out[i] = ver[0][i] & hatef
+    for i, s in enumerate(S):
+        if 0 < i and tudo[i - 1:i + 3] == 'אדני' and '\u05b9' in s['s'] and S[i + 1]['s'] & {'\u05b7', '\u05b8'} and not all('\u05b9' in x.get(i, ()) for x in ver):
+            out[i] = set()                                  # אדני, que o códice escreve sem ḥolam; não o plural אדני, com tsere no nun
     return out
 
 
@@ -712,6 +715,9 @@ def ouvir_prosa(col, div):
         if nome and '\u05b9' in a[0]['s'] and i not in ps:
             a[0]['s'] -= {'\u05b9'}
             d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_NOME, _prosa='nome')
+        elif i in ps and not ps[i]:
+            a[0]['s'] -= {'\u05b9'}
+            d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_NOME, _prosa='adonai')
         elif i in ps and not nome:
             a[0]['s'] = a[0]['s'] - SHEVAS | ps[i]
             d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_HATEF, _prosa='hatef')

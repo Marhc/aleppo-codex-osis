@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.90">
-<verse osisID="Ps.90.1"><milestone type="line" n="15"/>תְּפִלָּה לְמֹשֶׁה אִישׁ הָאֱלֹהִים <milestone type="line" n="16"/>אֲדֹנָי מָעוֹן אַתָּה <milestone type="line" n="17"/>הָיִיתָ לָּנוּ בְּדֹר וָדֹר</verse>
+<verse osisID="Ps.90.1"><milestone type="line" n="15"/>תְּפִלָּה לְמֹשֶׁה אִישׁ הָאֱלֹהִים <milestone type="line" n="16"/>אֲדנָי מָעוֹן אַתָּה <milestone type="line" n="17"/>הָיִיתָ לָּנוּ בְּדֹר וָדֹר</verse>
 <verse osisID="Ps.90.2"><milestone type="line" n="18"/>בְּטֶרֶם הָרִים יֻלָּדוּ <milestone type="line" n="19"/>וַתְּחוֹלֵל אֶרֶץ וְתֵבֵל <milestone type="line" n="20"/>וּמֵעוֹלָם עַד עוֹלָם <milestone type="line" n="21"/>אַתָּה אֵל</verse>
 <verse osisID="Ps.90.3"><milestone type="line" n="22"/>תָּשֵׁב אֱנוֹשׁ עַד דַּכָּא <milestone type="line" n="23"/>וַתֹּאמֶר שׁוּבוּ <seg type="x-duvidosa">בְנֵי</seg> אָדָם</verse>
 <verse osisID="Ps.90.4"><milestone type="line" n="24"/>כִּי אֶלֶף שָׁנִים בְּעֵינֶיךָ <milestone type="line" n="25"/>כְּיוֹם אֶתְמוֹל כִּי יַעֲבֹר <milestone type="line" n="26"/>וְאַשְׁמוּרָה בַלָּיְלָה</verse>

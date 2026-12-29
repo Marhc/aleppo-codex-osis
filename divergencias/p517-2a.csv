@@ -4,10 +4,12 @@ id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 1fce53e82c,leitura,acentos,2,יְמַ[לֵּ֡]ט,לֵּ֡,לֵּ֬,לֵּ֨,,certeza
 1000454878,conferir,,4,[חֲ]סָדֶ֖יךָ,חֲ,חֲ,חֲ,,certeza
 bfb8197a9e,conferir,,5,[אֲ]דֹנָ֑י,אֲ,אֲ,אֲ,,certeza
+c2f98d8e3b,apontado,,5,אֲ[דֹ]נָ֑י,דֹ,דֹ,דֹ,,certeza
 04e809734b,conferir,,6,נִשְׁבַּ֥[עְ]תָּ,עְ,עְ,עְ,,certeza
 758ee3ddbc,conferir,,6,בֶּ[אֱ]מוּנָתֶ֑ךָ,אֱ,אֱ,אֱ,,certeza
 4c52fc4fb8,variante?,acentos,6,בֶּאֱמוּנָ[תֶ֑]ךָ,תֶ֑,תֶ֑,תֶֽ,,certeza
 4fef68a606,conferir,,7,[אֲ֖]דֹנָי,אֲ֖,אֲ֖,אֲ֭,,certeza
+7be7f8ca0b,apontado,,7,אֲ֖[דֹ]נָי,דֹ,דֹ,דֹ,,certeza
 13a489ec81,conferir,,7,[עֲ]בָדֶ֑יךָ,עֲ,עֲ,עֲ,,certeza
 1815043cad,conferir,,10,[אֲ]שֶׁ֤ר,אֲ,אֲ,אֲ,,certeza
 89cec6dfe3,leitura,vogais,11,יְ[הֹ]וָ֑ה,הֹ,ה,ה,,certeza

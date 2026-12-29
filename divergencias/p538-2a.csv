@@ -4,6 +4,7 @@ id,tipo,camadas,linha,contexto,A,B,controle,classe,triagem
 81a5788f12,leitura,vogais,2,יְ[הֹ]וִ֣ה,הֹ,ה,הֹ,,certeza
 2783cca381,leitura,vogais,2,יְהֹ[וִ֣]ה,וִ֣,וֹ֣,וִ֣,,certeza
 5476866e36,conferir,,3,[אֲ]דֹנָ֣י,אֲ,אֲ,אֲ,,certeza
+7a4097ee95,apontado,,3,אֲ[דֹ]נָ֣י,דֹ,דֹ,דֹ,,certeza
 695f26b786,conferir,,7,פֹּ֣[עֲ]לֵי,עֲ,עֲ,עֲ,,certeza
 42b3b776fc,conferir,,9,אֶ[עֱ]ב֥וֹר,עֱ,עֱ,עֱ,,certeza
 937528f39d,variante?,vogais,10,לְדָ[וִּ֑]ד,וִּ֑,וִּ֑,וִ֑,,certeza
