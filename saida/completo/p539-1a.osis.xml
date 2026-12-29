@@ -8,13 +8,13 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.143">
 <verse osisID="Ps.143.5"><milestone type="line" n="1"/>בְּֽמַעֲשֵׂ֖ה יָדֶ֣יךָ אֲשׂוֹחֵֽחַ</verse>
-<verse osisID="Ps.143.6"><milestone type="line" n="2"/>פֵּרַ֣שְׂתִּי יָדַ֣י אֵלֶ֑יךָ <milestone type="line" n="3"/><seg type="x-duvidosa">נַפְשִׁ֓י׀</seg> <seg type="x-duvidosa">כְּאֶרֶץ־</seg><seg type="x-duvidosa">עֲיֵפָ֖ה</seg> לְךָ֣ סֶֽלָה</verse>
+<verse osisID="Ps.143.6"><milestone type="line" n="2"/>פֵּרַ֣שְׂתִּי יָדַ֣י אֵלֶ֑יךָ <milestone type="line" n="3"/>נַפְשִׁ֓י׀ כְּאֶרֶץ־עֲיֵפָ֖ה לְךָ֣ סֶֽלָה</verse>
 <verse osisID="Ps.143.7"><milestone type="line" n="4"/>מַ֘הֵ֤ר עֲנֵ֨נִי׀ <milestone type="line" n="5"/>יְהוָה֮ כָּלְתָ֪ה ר֫וּחִ֥י <milestone type="line" n="6"/>אַל־תַּסְתֵּ֣ר פָּנֶ֣יךָ מִמֶּ֑נִּי <milestone type="line" n="7"/>וְ֝נִמְשַׁ֗לְתִּי עִם־יֹ֥רְדֵי בֽוֹר</verse>
-<verse osisID="Ps.143.8"><milestone type="line" n="8"/>הַשְׁמִ֘יעֵ֤נִי בַבֹּ֨קֶר׀ <milestone type="line" n="9"/>חַסְדֶּךָ֮ כִּֽי־בְךָ֪ בָ֫טָ֥חְתִּי <milestone type="line" n="10"/>הוֹדִיעֵ֗נִי <seg type="x-duvidosa">דֶּרֶךְ־</seg>ז֥וּ <seg type="x-duvidosa">אֵלֵ֑ךְ</seg> <milestone type="line" n="11"/><seg type="x-duvidosa">כִּי־</seg><seg type="x-duvidosa">אֵ֝לֶיךָ</seg> נָשָׂ֥אתִי נַפְשִֽׁי</verse>
+<verse osisID="Ps.143.8"><milestone type="line" n="8"/>הַשְׁמִ֘יעֵ֤נִי בַבֹּ֨קֶר׀ <milestone type="line" n="9"/>חַסְדֶּךָ֮ כִּֽי־בְךָ֪ בָ֫טָ֥חְתִּי <milestone type="line" n="10"/>הוֹדִיעֵ֗נִי דֶּרֶךְ־ז֥וּ אֵלֵ֑ךְ <milestone type="line" n="11"/>כִּי־אֵ֝לֶ֗יךָ נָשָׂ֥אתִי נַפְשִֽׁי</verse>
 <verse osisID="Ps.143.9"><milestone type="line" n="12"/>הַצִּילֵ֖נִי מֵאֹיְבַ֥י׀ יְהוָ֗ה <milestone type="line" n="13"/>אֵלֶ֥יךָ כִסִּֽתִי</verse>
 <verse osisID="Ps.143.10"><milestone type="line" n="14"/>לַמְּדֵ֤נִי׀ לַֽעֲשׂ֣וֹת רְצוֹנֶךָ֮ <milestone type="line" n="15"/>כִּֽי־אַתָּ֪ה אֱל֫וֹהָ֥י <milestone type="line" n="16"/>רוּחֲךָ֥ טוֹבָ֑ה תַּ֝נְחֵ֗נִי בְּאֶ֣רֶץ מִישֽׁוֹר</verse>
-<verse osisID="Ps.143.11"><milestone type="line" n="17"/><seg type="x-duvidosa">לְמַעַן־</seg>שִׁמְךָ֣ יְהוָ֣ה תְּחַיֵּ֑נִי <milestone type="line" n="18"/><seg type="x-duvidosa">בְּצִדְקָתְךָ֓׀</seg> <seg type="x-duvidosa">תּוֹצִ֖יא</seg> <milestone type="line" n="19"/>מִצָּרָ֣ה נַפְשִֽׁי</verse>
-<verse osisID="Ps.143.12"><milestone type="line" n="20"/>וּֽבְחַסְדְּךָ֮ תַּצְמִ֪ית אֹ֫יְבָ֥י <milestone type="line" n="21"/>וְֽ֭הַאֲבַדְתָּ כָּל־<seg type="x-duvidosa">צֹרֲרֵ֣י</seg> נַפְשִׁ֑י <milestone type="line" n="22"/>כִּ֗֝י אֲנִ֣י עַבְדֶּֽךָ</verse>
+<verse osisID="Ps.143.11"><milestone type="line" n="17"/>לְמַעַן־שִׁמְךָ֣ יְהוָ֣ה תְּחַיֵּ֑נִי <milestone type="line" n="18"/>בְּצִדְקָתְךָ֓׀ תּוֹצִ֖יא <milestone type="line" n="19"/>מִצָּרָ֣ה נַפְשִֽׁי</verse>
+<verse osisID="Ps.143.12"><milestone type="line" n="20"/>וּֽבְחַסְדְּךָ֮ תַּצְמִ֪ית אֹ֫יְבָ֥י <milestone type="line" n="21"/>וְֽ֭הַאֲבַדְתָּ כָּל־צֹרֲרֵ֣י נַפְשִׁ֑י <milestone type="line" n="22"/>כִּ֗֝י אֲנִ֣י עַבְדֶּֽךָ</verse>
 </chapter>
 </div>
 </osisText>

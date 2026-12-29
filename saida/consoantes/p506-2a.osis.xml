@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.69">
-<verse osisID="Ps.69.1"><milestone type="line" n="1"/>למנצח על <seg type="x-duvidosa">שושנים</seg> <milestone type="line" n="2"/>לדוד</verse>
+<verse osisID="Ps.69.1"><milestone type="line" n="1"/>למנצח על שושנים <milestone type="line" n="2"/>לדוד</verse>
 <verse osisID="Ps.69.2"><milestone type="line" n="3"/>הושיעני אלהים <milestone type="line" n="4"/>כי באו מים עד נפש</verse>
-<verse osisID="Ps.69.3"><milestone type="line" n="5"/>טבעתי ביון מצולה <milestone type="line" n="6"/>ואין מעמד באתי <milestone type="line" n="7"/>במעמקי מים <milestone type="line" n="8"/>ושבלת <seg type="x-duvidosa">שטפתני</seg></verse>
+<verse osisID="Ps.69.3"><milestone type="line" n="5"/>טבעתי ביון מצולה <milestone type="line" n="6"/>ואין מעמד באתי <milestone type="line" n="7"/>במעמקי מים <milestone type="line" n="8"/>ושבלת שטפתני</verse>
 <verse osisID="Ps.69.4"><milestone type="line" n="9"/>יגעתי בקראי נחר גרוני <milestone type="line" n="10"/>כלו עיני <milestone type="line" n="11"/>מיחל לאלהי</verse>
-<verse osisID="Ps.69.5"><milestone type="line" n="12"/>רבו משערות ראשי <milestone type="line" n="13"/>שנאי חנם <milestone type="line" n="14"/><seg type="x-duvidosa">עצמו</seg> מצמיתי איבי שקר <milestone type="line" n="15"/>אשר <seg type="x-duvidosa">לא</seg> גזלתי <milestone type="line" n="16"/>אז אשיב</verse>
+<verse osisID="Ps.69.5"><milestone type="line" n="12"/>רבו משערות ראשי <milestone type="line" n="13"/>שנאי חנם <milestone type="line" n="14"/>עצמו מצמיתי איבי שקר <milestone type="line" n="15"/>אשר <seg type="x-duvidosa">לא</seg> גזלתי <milestone type="line" n="16"/>אז אשיב</verse>
 <verse osisID="Ps.69.6"><milestone type="line" n="17"/>אלהים אתה ידע<milestone type="line" n="18"/>ת לאולתי ואשמותי <milestone type="line" n="19"/>ממך <seg type="x-duvidosa">לא</seg> נכחדו</verse>
 <verse osisID="Ps.69.7"><milestone type="line" n="20"/>אל יבשו בי קויך <milestone type="line" n="21"/>אדני <seg type="x-duvidosa">יהוה</seg> צבאות <milestone type="line" n="22"/>אל יכלמו בי <milestone type="line" n="23"/>מבקשיך אלהי <milestone type="line" n="24"/>ישראל</verse>
 <verse osisID="Ps.69.8">כי עליך <milestone type="line" n="25"/>נשאתי חרפה <milestone type="line" n="26"/>כסתה כלמה פני</verse>
@@ -24,8 +24,8 @@
 <verse osisID="Ps.69.15"><milestone type="line" n="42"/>הצילני מטיט <milestone type="line" n="43"/>ואל אטבעה <milestone type="line" n="44"/><seg type="x-duvidosa">אנצלה</seg> <seg type="x-duvidosa">משנאי</seg> <milestone type="line" n="45"/><seg type="x-duvidosa">וממעמקי</seg> מים</verse>
 <verse osisID="Ps.69.16"><milestone type="line" n="46"/>אל תשטפני שבלת <milestone type="line" n="47"/>מים ואל תבלעני <milestone type="line" n="48"/>מצולה ואל תאטר <milestone type="line" n="49"/>עלי באר פיה</verse>
 <verse osisID="Ps.69.17"><milestone type="line" n="50"/>ענני יהוה כי <milestone type="line" n="51"/>טוב חסדך <milestone type="line" n="52"/>כרב רחמיך פנה אלי</verse>
-<verse osisID="Ps.69.18"><milestone type="line" n="53"/>ואל תסתר פניך מעבדך <milestone type="line" n="54"/><seg type="x-duvidosa">כי</seg> צר לי <milestone type="line" n="55"/>מהר ענני</verse>
-<verse osisID="Ps.69.19"><milestone type="line" n="56"/>קרבה אל נפשי <seg type="x-duvidosa">גאלה</seg></verse>
+<verse osisID="Ps.69.18"><milestone type="line" n="53"/>ואל תסתר פניך מעבדך <milestone type="line" n="54"/>כי צר לי <milestone type="line" n="55"/>מהר ענני</verse>
+<verse osisID="Ps.69.19"><milestone type="line" n="56"/>קרבה אל נפשי גאלה</verse>
 </chapter>
 </div>
 </osisText>
