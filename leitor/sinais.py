@@ -10,7 +10,8 @@ SINAL é maqqef ou sof-pasuq; PARTE, de 0 a 4, diz que páginas ficam de fora do
 Ninguém precisa marcar exemplos. Para o maqqef, servem os lugares em que as edições concordam, que são quase todos. Para o sof pasuq, as
 edições o trazem em todo fim de versículo, e Alepo não. Mas onde ele falta, o recorte é igual ao de um espaço no meio do versículo, e
 desses há muitos: o classificador aprende a pôr os dois do mesmo lado. O recorte mostra só a altura das letras: o acento de baixo diria que
-o versículo acabou, e não se o sinal está lá.
+o versículo acabou, e não se o sinal está lá. O espaço mais largo no fim do versículo ainda o engana um pouco. Por isso há uma segunda volta
+(SINAL sof-pasuq-2): servem de exemplo só os fins de versículo que a primeira julgou com clareza, os que têm o sinal e os que não têm.
 
 Cada página é julgada por um classificador que não a viu no treino (cinco partes). O resultado não entra no texto sozinho."""
 import collections, csv, os, re, sys
@@ -183,11 +184,18 @@ def treinar(arq, recortes, pasta, sinal, k):
     solta = np.array([not x['seguinte'] for x in ls])       # última palavra da linha
     rng = np.random.default_rng(1)
     nome, k = sinal, int(k)
-    y, quais, ver = {'maqqef': (maq, igual & ~fim, ~fim), 'sof-pasuq': (fim, igual | fim, fim | (rng.random(len(ls)) < .05))}[sinal]
+    y, quais, ver = {'maqqef': (maq, igual & ~fim, ~fim), 'sof-pasuq': (fim, igual | fim, fim | (rng.random(len(ls)) < .05))}[sinal.removesuffix('-2')]
+    sem = np.zeros(len(ls), bool)                           # fins de versículo sem o sinal, segundo a primeira volta
+    if sinal.endswith('-2'):
+        antes = {(x['coluna'], x['verso'], x['letra']): float(x['certeza']) for x in A.ler_csv(os.path.join(AQUI, 'sinais', 'sof-pasuq.csv')) if x['fim'] == '1'}
+        c = np.array([antes.get((x['coluna'], x['verso'], x['letra']), .5) if f else -1 for x, f in zip(ls, fim)])
+        sem = fim & (c < np.where(solta, .25, .12))
+        y, quais = c >= .95, ~fim & igual | sem | (c >= .95)
     pos = np.flatnonzero(quais & y & (parte != k))
     neg = np.flatnonzero(quais & ~y & (parte != k) & (~maq | (rng.random(len(ls)) < .2)))
     peso = np.where(solta[neg], 3., 1.)                     # o fim de linha em branco precisa de exemplos dos dois lados
     neg = rng.choice(neg, min(len(neg), 3 * len(pos)), replace=False, p=peso / peso.sum())
+    neg = np.union1d(neg, np.flatnonzero(sem & (parte != k)))
     print(nome, 'parte', k, len(pos), len(neg), flush=True)
     net = ajustar(R, y, np.concatenate([pos, neg]), semente=k)
     torch.save(net.state_dict(), os.path.join(pasta, f'{nome}-{k}.pt'))

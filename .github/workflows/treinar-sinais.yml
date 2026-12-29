@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       pronta: {description: execução já treinada, só para juntar o resultado (vazio para treinar)}
+      sinais: {description: o que treinar, default: '["maqqef", "sof-pasuq"]'}
 permissions:
   contents: write
   actions: read
@@ -62,7 +63,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        sinal: [maqqef, sof-pasuq]
+        sinal: ${{ fromJSON(inputs.sinais) }}
         parte: [0, 1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
@@ -99,11 +100,11 @@ jobs:
           github-token: ${{ github.token }}
       - run: |
           mkdir -p leitor/sinais
-          for s in maqqef sof-pasuq; do
+          for s in $(ls baixado/*-0.csv | sed 's/baixado.//;s/-0.csv//'); do
             [ "$(ls baixado/$s-?.csv | wc -l)" = 5 ]
             (head -1 baixado/$s-0.csv; for k in 0 1 2 3 4; do tail -n +2 baixado/$s-$k.csv; done) > leitor/sinais/$s.csv
           done
-          sha256sum baixado/*.pt | sed 's/baixado.//' > leitor/sinais/pesos.sha256
+          sha256sum baixado/*.pt | sed 's/baixado.//' >> leitor/sinais/pesos.sha256
           git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add leitor/sinais
           git commit -m 'Maqqef e sof pasuq na prosa: certezas do classificador'
