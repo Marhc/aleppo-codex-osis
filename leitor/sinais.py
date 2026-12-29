@@ -3,7 +3,9 @@
 
     sinais.py lugares SAIDA.csv                 onde acaba cada palavra, e o que Leningrado e o near-Aleppo (ou o MAM) trazem ali
     sinais.py recortar LUGARES.csv SAIDA.npz    os recortes, tirados do PDF do códice (leitor/codice.py obter); não são publicados
-    sinais.py treinar LUGARES.csv RECORTES.npz PASTA    treina e escreve PASTA/maqqef.csv e PASTA/sof-pasuq.csv, com a certeza de cada lugar
+    sinais.py treinar LUGARES.csv RECORTES.npz PASTA SINAL PARTE    treina e escreve PASTA/SINAL-PARTE.csv, com a certeza de cada lugar
+
+SINAL é maqqef ou sof-pasuq; PARTE, de 0 a 4, diz que páginas ficam de fora do treino e são julgadas.
 
 Ninguém precisa marcar exemplos. Para o maqqef, servem os lugares em que as edições concordam, que são quase todos. Para o sof pasuq, as
 edições o trazem em todo fim de versículo, e Alepo não. Mas onde ele falta, o recorte é igual ao de um espaço no meio do versículo, e
@@ -168,7 +170,7 @@ def prever(net, R, ks):
         return np.concatenate([torch.sigmoid(net(torch.from_numpy(R[q]).float() / 255)[:, 0]).numpy() for q in np.array_split(ks, len(ks) // 1024 + 1)])
 
 
-def treinar(arq, recortes, pasta):
+def treinar(arq, recortes, pasta, sinal, k):
     import numpy as np
     import torch
     torch.set_num_threads(os.cpu_count())
@@ -180,27 +182,25 @@ def treinar(arq, recortes, pasta):
     maq = np.array(['maqqef' in x['leningrado'] for x in ls])
     solta = np.array([not x['seguinte'] for x in ls])       # última palavra da linha
     rng = np.random.default_rng(1)
-    for nome, y, quais, ver in (('maqqef', maq, igual & ~fim, ~fim), ('sof-pasuq', fim, igual | fim, fim | (rng.random(len(ls)) < .05))):
-        p = np.zeros(len(ls))
-        for k in range(PARTES):
-            pos = np.flatnonzero(quais & y & (parte != k))
-            neg = np.flatnonzero(quais & ~y & (parte != k) & (~maq | (rng.random(len(ls)) < .2)))
-            peso = np.where(solta[neg], 3., 1.)              # o fim de linha em branco precisa de exemplos dos dois lados
-            neg = rng.choice(neg, min(len(neg), 3 * len(pos)), replace=False, p=peso / peso.sum())
-            print(nome, 'parte', k, len(pos), len(neg), flush=True)
-            net = ajustar(R, y, np.concatenate([pos, neg]), semente=k)
-            t = np.flatnonzero(ver & (parte == k))
-            p[t] = prever(net, R, t)
-            torch.save(net.state_dict(), os.path.join(pasta, f'{nome}-{k}.pt'))
-        with open(os.path.join(pasta, nome + '.csv'), 'w', encoding='utf-8', newline='') as f:
-            w = csv.writer(f, lineterminator='\n')
-            w.writerow(['coluna', 'verso', 'letra', 'linha', 'palavra', 'depois', 'fim', 'leningrado', 'outro', 'certeza'])
-            for i in np.flatnonzero(ver):
-                x = ls[i]
-                w.writerow([x['coluna'], x['verso'], x['letra'], x['linha'], x['palavra'], x['depois'], x['fim'], x['leningrado'], x['outro'], f'{p[i]:.4f}'])
-        q = ver & igual
-        for c in (.02, .1, .5, .9, .98):
-            print(nome, 'corte', c, 'sim onde se espera', round(float((p[q & y] >= c).mean()), 4), 'sim onde não', round(float((p[q & ~y] >= c).mean()), 5), flush=True)
+    nome, k = sinal, int(k)
+    y, quais, ver = {'maqqef': (maq, igual & ~fim, ~fim), 'sof-pasuq': (fim, igual | fim, fim | (rng.random(len(ls)) < .05))}[sinal]
+    pos = np.flatnonzero(quais & y & (parte != k))
+    neg = np.flatnonzero(quais & ~y & (parte != k) & (~maq | (rng.random(len(ls)) < .2)))
+    peso = np.where(solta[neg], 3., 1.)                     # o fim de linha em branco precisa de exemplos dos dois lados
+    neg = rng.choice(neg, min(len(neg), 3 * len(pos)), replace=False, p=peso / peso.sum())
+    print(nome, 'parte', k, len(pos), len(neg), flush=True)
+    net = ajustar(R, y, np.concatenate([pos, neg]), semente=k)
+    torch.save(net.state_dict(), os.path.join(pasta, f'{nome}-{k}.pt'))
+    q = np.flatnonzero(ver & (parte == k))
+    p = prever(net, R, q)
+    with open(os.path.join(pasta, f'{nome}-{k}.csv'), 'w', encoding='utf-8', newline='') as f:
+        w = csv.writer(f, lineterminator='\n')
+        w.writerow(['coluna', 'verso', 'letra', 'linha', 'palavra', 'depois', 'fim', 'leningrado', 'outro', 'certeza'])
+        for i, c in zip(q, p):
+            x = ls[i]
+            w.writerow([x[z] for z in ('coluna', 'verso', 'letra', 'linha', 'palavra', 'depois', 'fim', 'leningrado', 'outro')] + [f'{c:.4f}'])
+    for c in (.02, .1, .5, .9, .98):
+        print(nome, 'corte', c, 'sim onde se espera', round(float((p[igual[q] & y[q]] >= c).mean()), 4), 'sim onde não', round(float((p[igual[q] & ~y[q]] >= c).mean()), 5), flush=True)
 
 
 if __name__ == '__main__':
@@ -209,7 +209,7 @@ if __name__ == '__main__':
         lugares(a[1])
     elif a[:1] == ['recortar'] and len(a) == 3:
         recortar(*a[1:])
-    elif a[:1] == ['treinar'] and len(a) == 4:
+    elif a[:1] == ['treinar'] and len(a) == 6:
         treinar(*a[1:])
     else:
         raise SystemExit(__doc__)

@@ -5,9 +5,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-concurrency: treinar-sinais
+concurrency: treinar-sinais-partes
 jobs:
-  treinar:
+  recortar:
+    outputs:
+      h: ${{ steps.l.outputs.h }}
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     steps:
@@ -16,22 +18,24 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
           pip install --quiet numpy pypdfium2==5.16.0 opencv-python-headless==5.1.0.95 pillow
           mkdir -p trabalho
       - uses: actions/cache@v4
         with:
           path: .cache
           key: textos-${{ hashFiles('textos/*.json') }}
-      - run: |
+      - id: l
+        run: |
           for t in leningrado near-aleppo mam; do python aleppo.py controle $t; done
           python leitor/sinais.py lugares trabalho/lugares.csv
-          echo "h=$(sha256sum trabalho/lugares.csv | cut -c1-16)-$(sed -n '/^def recortar/,/^def rede/p' leitor/sinais.py | sha256sum | cut -c1-8)" >> "$GITHUB_ENV"
+          echo "h=$(sha256sum trabalho/lugares.csv | cut -c1-16)-$(sed -n '/^def recortar/,/^def rede/p' leitor/sinais.py | sha256sum | cut -c1-8)" >> "$GITHUB_OUTPUT"
       - id: r
         uses: actions/cache/restore@v4
         with:
-          path: trabalho/recortes.npz
-          key: recortes-sinais-${{ env.h }}
+          path: |
+            trabalho/recortes.npz
+            trabalho/lugares.csv
+          key: recortes-sinais-${{ steps.l.outputs.h }}
       - if: steps.r.outputs.cache-hit != 'true'
         uses: actions/cache/restore@v4
         with:
@@ -43,10 +47,36 @@ jobs:
       - if: steps.r.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: trabalho/recortes.npz
-          key: recortes-sinais-${{ env.h }}
-      - run: python leitor/sinais.py treinar trabalho/lugares.csv trabalho/recortes.npz trabalho/sinais
+          path: |
+            trabalho/recortes.npz
+            trabalho/lugares.csv
+          key: recortes-sinais-${{ steps.l.outputs.h }}
+  treinar:
+    needs: recortar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        sinal: [maqqef, sof-pasuq]
+        parte: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
+          pip install --quiet numpy
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            trabalho/recortes.npz
+            trabalho/lugares.csv
+          key: recortes-sinais-${{ needs.recortar.outputs.h }}
+          fail-on-cache-miss: true
+      - run: python leitor/sinais.py treinar trabalho/lugares.csv trabalho/recortes.npz trabalho/sinais ${{ matrix.sinal }} ${{ matrix.parte }}
       - uses: actions/upload-artifact@v4
         with:
-          name: sinais
+          name: sinais-${{ matrix.sinal }}-${{ matrix.parte }}
           path: trabalho/sinais
