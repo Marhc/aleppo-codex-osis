@@ -1895,8 +1895,15 @@ def pagina_livro(livro, ev=None, primeira=False):
             if b and i2 < len(S) and S[i2]['novo']:
                 b = ' ' + b
             (r_, h, l), *mais = caixas(col, S, onde, d['linha'], i1, i2)
+            if len(mais) == 1:                              # dois pedaços vizinhos da mesma linha: um retângulo só
+                q, _, z = mais[0]
+                if abs(q[1] - r_[1]) < h and r_[0] - q[2] < 2 * h and q[0] - r_[2] < 2 * h:
+                    r_, l, mais = [min(r_[0], q[0]), min(r_[1], q[1]), max(r_[2], q[2]), max(r_[3], q[3])], [min(l[0], z[0]), max(l[1], z[1])], []
             if arranjo(col).get('prosa'):                   # no Nome, o ḥolam que o leitor A põe por hábito não aparece em volta do ponto
                 a, b = (re.sub('(י[\u0591-\u05c7]*ה[\u0591-\u05c7]*?)\u05b9(?=[\u0591-\u05c7]*ו)', r'\1', x) for x in (a, b))
+                # com o revia, o geresh é o do revia mugrash, no começo da palavra: com o outro código, o desenho o esconde
+                mug = lambda x: re.sub('[\u0591-\u05c7]+', lambda m: m[0].replace('\u059c', '\u059d') if '\u0597' in m[0] else m[0], x)
+                ops = {k: (o[0] if o[0] == '∅' else ''.join(map(grupo, ler_sinais(mug(o[0])))), o[1]) for k, o in ops.items()}
             itens.append({'k': f'{n}:{d["id"]}', 'v': verso(i1), 'a': a, 'b': b, 'o': sorted(ops.values(), key=lambda o: sha256((d['id'] + o[0]).encode())),
                           'f': url, 'w': int(col['largura']), 'r': r_, 'h': h, 'l': l, **({'s': [{'r': x, 'l': z} for x, _, z in mais]} if mais else {})})
         for d in divergencias_qere(col, dados)[1]:
