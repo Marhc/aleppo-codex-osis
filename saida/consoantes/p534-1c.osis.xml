@@ -8,11 +8,11 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.126">
 <verse osisID="Ps.126.1"><milestone type="line" n="26"/>שיר המעלות <milestone type="line" n="27"/>בשוב יהוה את שיבת ציון <milestone type="line" n="28"/>היינו כחלמים</verse>
-<verse osisID="Ps.126.2"><milestone type="line" n="29"/>אז <seg type="x-duvidosa">ימלא</seg> שחוק פינו <milestone type="line" n="30"/>ולשוננו רנה <milestone type="line" n="31"/>אז יאמרו בגוים <milestone type="line" n="32"/>הגדיל יהוה לעשות עם אלה</verse>
+<verse osisID="Ps.126.2"><milestone type="line" n="29"/>אז ימלא שחוק פינו <milestone type="line" n="30"/>ולשוננו רנה <milestone type="line" n="31"/>אז יאמרו בגוים <milestone type="line" n="32"/>הגדיל יהוה לעשות עם אלה</verse>
 <verse osisID="Ps.126.3"><milestone type="line" n="33"/>הגדיל יהוה <milestone type="line" n="34"/>לעשות עמנו היינו שמחים</verse>
-<verse osisID="Ps.126.4"><milestone type="line" n="35"/>שובה יהוה את <seg type="x-ketiv"><seg type="x-duvidosa">שבותנו</seg></seg><note type="variant" subType="x-incerta"><catchWord>שבותנו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="36"/>כאפיקים <seg type="x-duvidosa">בנגב</seg></verse>
+<verse osisID="Ps.126.4"><milestone type="line" n="35"/>שובה יהוה את <seg type="x-ketiv">שבותנו</seg><note type="variant" subType="x-incerta"><catchWord>שבותנו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="36"/>כאפיקים בנגב</verse>
 <verse osisID="Ps.126.5"><milestone type="line" n="37"/>הזרעים בדמעה <milestone type="line" n="38"/>ברנה יקצרו</verse>
-<verse osisID="Ps.126.6"><milestone type="line" n="39"/>הלוך ילך <milestone type="line" n="40"/>ובכה נשא <seg type="x-duvidosa">משך</seg> הזרע <milestone type="line" n="41"/><seg type="x-duvidosa">בא</seg> <seg type="x-duvidosa">יבוא</seg> ברנה <milestone type="line" n="42"/>נשא אלמתיו</verse>
+<verse osisID="Ps.126.6"><milestone type="line" n="39"/>הלוך ילך <milestone type="line" n="40"/>ובכה נשא משך הזרע <milestone type="line" n="41"/>בא יבא ברנה <milestone type="line" n="42"/>נשא אלמתיו</verse>
 </chapter>
 </div>
 </osisText>

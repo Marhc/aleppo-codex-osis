@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.57"><milestone type="line" n="16"/>חלקי יהוה <seg type="x-duvidosa">אמרתי</seg> <milestone type="line" n="17"/>לשמר דבריך</verse>
-<verse osisID="Ps.119.58"><milestone type="line" n="18"/><seg type="x-duvidosa">חליתי</seg> <seg type="x-duvidosa">פנ<milestone type="line" n="19"/>יך</seg> בכל לב חנני כאמרתך</verse>
+<verse osisID="Ps.119.57"><milestone type="line" n="16"/>חלקי יהוה אמרתי <milestone type="line" n="17"/>לשמר דבריך</verse>
+<verse osisID="Ps.119.58"><milestone type="line" n="18"/><seg type="x-duvidosa">חליתי</seg> <seg type="x-duvidosa">פנ<milestone type="line" n="19"/>י</seg> בכל לב חנני כאמרתך</verse>
 <verse osisID="Ps.119.59"><milestone type="line" n="20"/>חשבתי דרכי <seg type="x-duvidosa">ואשי<milestone type="line" n="21"/>אניבה</seg> רגלי אל עדתיך</verse>
 <verse osisID="Ps.119.60"><milestone type="line" n="22"/>חשתי ולא <seg type="x-duvidosa">התמהמהתי</seg> <milestone type="line" n="23"/>לשמר מצותיך</verse>
-<verse osisID="Ps.119.61"><milestone type="line" n="24"/><seg type="x-duvidosa">חבלי</seg> <seg type="x-duvidosa">רשעים</seg> <seg type="x-duvidosa">עודני</seg> תורתך לא שכחתי</verse>
+<verse osisID="Ps.119.61"><milestone type="line" n="24"/>תורתך לא שכחתי</verse>
 <verse osisID="Ps.119.62"><milestone type="line" n="25"/><seg type="x-duvidosa">חצות</seg> לילה אקום <seg type="x-duvidosa">להוו<milestone type="line" n="26"/>חה</seg> <seg type="x-duvidosa">לך</seg> <seg type="x-duvidosa">על</seg> <seg type="x-duvidosa">משפטי</seg> <seg type="x-duvidosa">נלקו</seg></verse>
 <verse osisID="Ps.119.63"><milestone type="line" n="27"/><seg type="x-duvidosa">חבר</seg> אני לכל אשר יראוך <milestone type="line" n="28"/>ולשמרי <seg type="x-duvidosa">פקודיך</seg></verse>
 <verse osisID="Ps.119.64"><milestone type="line" n="29"/>חסדך יהוה מלאה <seg type="x-duvidosa">האמע</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">אסיך</seg> למדני</verse>

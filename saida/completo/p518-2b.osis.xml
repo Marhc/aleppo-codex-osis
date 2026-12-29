@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.93">
-<verse osisID="Ps.93.1"><milestone type="line" n="31"/>יְהוָ֣ה <seg type="x-duvidosa">מָלָךְ֮</seg> <seg type="x-duvidosa">גֵּא֪וּת</seg> לָ֫בֵ֥שׁ <milestone type="line" n="32"/>לָבֵ֣שׁ יְ֭הוָה עֹ֣ז הִתְאַזָּ֑ר <milestone type="line" n="33"/>אַף־תִּכּ֥וֹן תֵּ֝בֵ֗ל בַּל־תִּמּֽוֹ</verse>
-<verse osisID="Ps.93.2"><seg type="x-duvidosa">נ<milestone type="line" n="34"/>נָב֣וֹן</seg> כִּסְאֲךָ֣ <seg type="x-duvidosa">מֵאָ֑ז</seg> <milestone type="line" n="35"/><seg type="x-duvidosa">מֵֽעוֹלָ֣ם</seg> אָֽתָּה</verse>
-<verse osisID="Ps.93.3"><milestone type="line" n="36"/><seg type="x-duvidosa">נָשְׂא֤וּ</seg> <seg type="x-duvidosa">נְהָר֨וֹת׀</seg> יְֽהוָ֗ה <milestone type="line" n="37"/>נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם <milestone type="line" n="38"/>יִשְׂא֖וּ נְהָר֣וֹת דָּכְיָֽם</verse>
-<verse osisID="Ps.93.4"><milestone type="line" n="39"/><seg type="x-duvidosa">מִקֹּל֨וֹת׀</seg> מַ֤יִם רַבִּ֗ים <milestone type="line" n="40"/>אַדִּירִ֣ים <seg type="x-duvidosa">מִשְׁבְּרֵי־</seg><seg type="x-duvidosa">יָ֑ם</seg> <milestone type="line" n="41"/>אַדִּ֖יר בַּמָּר֣וֹם יְהוָֽה</verse>
+<verse osisID="Ps.93.1"><milestone type="line" n="31"/>יְהוָ֣ה מָלָךְ֮ <seg type="x-duvidosa">גֵּא֪וּת</seg> לָ֫בֵ֥שׁ <milestone type="line" n="32"/>לָבֵ֣שׁ יְ֭הוָה עֹ֣ז הִתְאַזָּ֑ר <milestone type="line" n="33"/>אַף־תִּכּ֥וֹן תֵּ֝בֵ֗ל בַּל־תִּמּֽוֹ</verse>
+<verse osisID="Ps.93.2"><seg type="x-duvidosa">נ<milestone type="line" n="34"/>נָב֣וֹן</seg> כִּסְאֲךָ֣ <seg type="x-duvidosa">מֵאָ֑ז</seg> <milestone type="line" n="35"/><seg type="x-duvidosa">מֵ֖עוֹלָ֣ם</seg> אָֽתָּה</verse>
+<verse osisID="Ps.93.3"><milestone type="line" n="36"/>נָשְׂא֤וּ נְהָר֨וֹת׀ יְֽהוָ֗ה <milestone type="line" n="37"/>נָשְׂא֣וּ נְהָר֣וֹת קוֹלָ֑ם <milestone type="line" n="38"/>יִשְׂא֖וּ נְהָר֣וֹת דָּכְיָֽם</verse>
+<verse osisID="Ps.93.4"><milestone type="line" n="39"/>מִקֹּל֨וֹת׀ מַ֤יִם רַבִּ֗ים <milestone type="line" n="40"/>אַדִּירִ֣ים <seg type="x-duvidosa">מִשְׁבְּרֵי־</seg><seg type="x-duvidosa">יָ֑ם</seg> <milestone type="line" n="41"/>אַדִּ֖יר בַּמָּר֣וֹם יְהוָֽה</verse>
 <verse osisID="Ps.93.5"><milestone type="line" n="42"/>עֵֽדֹתֶ֨יךָ׀ נֶאֶמְנ֬וּ <seg type="x-duvidosa">מְאד</seg> <milestone type="line" n="43"/>לְבֵיתְךָ֥ נַאֲוָה־קֹ֑דֶשׁ <milestone type="line" n="44"/>יְ֝הוָ֗ה לְאֹ֣רֶךְ יָמִֽים</verse>
 </chapter>
 </div>

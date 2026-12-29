@@ -7,9 +7,9 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.134">
-<verse osisID="Ps.134.1"><milestone type="line" n="33"/>הִנֵּה <seg type="x-duvidosa">בָּרֲכוּ</seg> אֶת יְהוָה <milestone type="line" n="34"/>כָּל עַבְדֵי יְהוָה <milestone type="line" n="35"/>הָעֹמְדִים בְּבֵית יְהוָה בַּלֵּילוֹת</verse>
+<verse osisID="Ps.134.1"><milestone type="line" n="33"/>הִנֵּה <seg type="x-duvidosa">בָּפֲנוּ</seg> אֶת יְהוָה <milestone type="line" n="34"/>כָּל עַבְדֵי יְהוָה <milestone type="line" n="35"/>הָעֹמְדִים בְּבֵית יְהוָה בַּלֵּילוֹת</verse>
 <verse osisID="Ps.134.2"><milestone type="line" n="36"/><seg type="x-duvidosa">שְׂאוּ</seg> <seg type="x-duvidosa">יְדֵכֶם</seg> קֹדֶשׁ <seg type="x-duvidosa">וּבָרֲכוּ</seg> <seg type="x-duvidosa">אֶת</seg> <seg type="x-duvidosa">יְהוָה</seg></verse>
-<verse osisID="Ps.134.3"><milestone type="line" n="37"/><seg type="x-duvidosa">יְבָרֶכְךָ</seg> <seg type="x-duvidosa">יְהוָה</seg> מִצִּיּוֹן <milestone type="line" n="38"/>עֹשֵׂה שָׁמַיִם <seg type="x-duvidosa">וָאָרֶץ</seg></verse>
+<verse osisID="Ps.134.3"><milestone type="line" n="37"/><seg type="x-duvidosa">יְבָרֶכְךָ</seg> <seg type="x-duvidosa">יְהוָה</seg> מִצִּיּוֹן <milestone type="line" n="38"/>עֹשֵׂה שָׁמַיִם וָאָרֶץ</verse>
 </chapter>
 </div>
 </osisText>

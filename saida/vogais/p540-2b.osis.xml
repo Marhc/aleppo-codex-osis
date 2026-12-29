@@ -7,19 +7,19 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.148">
-<verse osisID="Ps.148.1"><milestone type="line" n="21"/><seg type="x-duvidosa">הַלֲלוּ</seg> אֶת יְהוָה מִן הַשָּׁמַיִם <milestone type="line" n="22"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בַּמְּרוֹמִים</verse>
-<verse osisID="Ps.148.2"><milestone type="line" n="23"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> כָל מַלְאָכָיו <milestone type="line" n="24"/>הַלְלוּהוּ כָּל <seg type="x-ketiv">צְבָאָו</seg><note type="variant" subType="x-incerta"><catchWord>צבאו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
-<verse osisID="Ps.148.3"><milestone type="line" n="25"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> שֶׁמֶשׁ וְיָרֵחַ <milestone type="line" n="26"/><seg type="x-duvidosa">הַלְלוּהוּ</seg> כָּל כּוֹכְבֵי אוֹר</verse>
-<verse osisID="Ps.148.4"><milestone type="line" n="27"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> שְׁמֵי הַשָּׁמָיִם <milestone type="line" n="28"/>וְהַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם</verse>
-<verse osisID="Ps.148.5"><milestone type="line" n="29"/><seg type="x-duvidosa">יְהַלֲלוּ</seg> אֶת שֵׁם יְהוָה <milestone type="line" n="30"/>כִּי הוּא צִוָּה וְנִבְרָאוּ</verse>
+<verse osisID="Ps.148.1"><milestone type="line" n="21"/>הַלֲלוּ אֶת יְהוָה מִן הַשָּׁמַיִם <milestone type="line" n="22"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בַּמְּרוֹמִים</verse>
+<verse osisID="Ps.148.2"><milestone type="line" n="23"/>הַלֲלוּהוּ כָל מַלְאָכָיו <milestone type="line" n="24"/>הַלְלוּהוּ כָּל <seg type="x-ketiv">צְבָאָו</seg><note type="variant" subType="x-incerta"><catchWord>צבאו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ps.148.3"><milestone type="line" n="25"/>הַלֲלוּהוּ שֶׁמֶשׁ וְיָרֵחַ <milestone type="line" n="26"/><seg type="x-duvidosa">הַלְלוּהוּ</seg> כָּל כּוֹכְבֵי אוֹר</verse>
+<verse osisID="Ps.148.4"><milestone type="line" n="27"/>הַלֲלוּהוּ שְׁמֵי הַשָּׁמָיִם <milestone type="line" n="28"/>וְהַמַּיִם אֲשֶׁר מֵעַל הַשָּׁמָיִם</verse>
+<verse osisID="Ps.148.5"><milestone type="line" n="29"/>יְהַלֲלוּ אֶת שֵׁם יְהוָה <milestone type="line" n="30"/>כִּי הוּא צִוָּה וְנִבְרָאוּ</verse>
 <verse osisID="Ps.148.6"><milestone type="line" n="31"/>וַיַּעֲמִידֵם לָעַד לְעוֹלָם <milestone type="line" n="32"/>חָק נָתַן וְלֹא יַעֲבוֹר</verse>
-<verse osisID="Ps.148.7"><milestone type="line" n="33"/><seg type="x-duvidosa">הַלֲלוּ</seg> אֶת יְהוָה <milestone type="line" n="34"/>מִן הָאָרֶץ תַּנִּינִים וְכָל תְּהֹמוֹת</verse>
+<verse osisID="Ps.148.7"><milestone type="line" n="33"/>הַלֲלוּ אֶת יְהוָה <milestone type="line" n="34"/>מִן הָאָרֶץ תַּנִּינִים וְכָל תְּהֹמוֹת</verse>
 <verse osisID="Ps.148.8"><milestone type="line" n="35"/>אֵשׁ וּבָרָד שֶׁלֶג <milestone type="line" n="36"/>וְקִיטוֹר רוּחַ סְעָרָה עֹשָׂה דְבָרוֹ</verse>
 <verse osisID="Ps.148.9"><milestone type="line" n="37"/>הֶהָרִים וְכָל גְּבָעוֹת <milestone type="line" n="38"/>עֵץ פְּרִי וְכָל אֲרָזִים</verse>
 <verse osisID="Ps.148.10"><milestone type="line" n="39"/>הַחַיָּה וְכָל בְּהֵמָה <milestone type="line" n="40"/>רֶמֶשׂ וְצִפּוֹר כָּנָף</verse>
 <verse osisID="Ps.148.11"><milestone type="line" n="41"/>מַלְכֵי אֶרֶץ וְכָל לְאֻמִּים <milestone type="line" n="42"/>שָׂרִים וְכָל שֹׁפְטֵי אָרֶץ</verse>
 <verse osisID="Ps.148.12"><milestone type="line" n="43"/>בַּחוּרִים וְגַם בְּתוּלוֹת <milestone type="line" n="44"/>זְקֵנִים עִם נְעָרִים</verse>
-<verse osisID="Ps.148.13"><milestone type="line" n="45"/><seg type="x-duvidosa">יְהַלֲלוּ</seg> אֶת שֵׁם יְהוָה <milestone type="line" n="46"/>כִּי נִשְׂגָּב שְׁמוֹ לְבַדּוֹ <milestone type="line" n="47"/>הוֹדוֹ עַל אֶרֶץ וְשָׁמָיִם</verse>
+<verse osisID="Ps.148.13"><milestone type="line" n="45"/>יְהַלֲלוּ אֶת שֵׁם יְהוָה <milestone type="line" n="46"/>כִּי נִשְׂגָּב שְׁמוֹ לְבַדּוֹ <milestone type="line" n="47"/>הוֹדוֹ עַל אֶרֶץ וְשָׁמָיִם</verse>
 <verse osisID="Ps.148.14"><milestone type="line" n="48"/>וַיָּרֶם קֶרֶן לְעַמּוֹ <milestone type="line" n="49"/>תְּהִלָּה לְכָל חֲסִידָיו <milestone type="line" n="50"/>לִבְנֵי יִשְׂרָאֵל עַם קְרֹבוֹ</verse>
 </chapter>
 </div>

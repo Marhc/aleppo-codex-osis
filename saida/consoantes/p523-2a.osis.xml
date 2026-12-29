@@ -7,34 +7,34 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.105">
-<verse osisID="Ps.105.17"><milestone type="line" n="1"/><seg type="x-duvidosa">פניהם</seg> איש <milestone type="line" n="2"/>לעבד נמכר יוסף</verse>
+<verse osisID="Ps.105.17"><milestone type="line" n="1"/>פניהם איש <milestone type="line" n="2"/>לעבד נמכר יוסף</verse>
 <verse osisID="Ps.105.18"><milestone type="line" n="3"/>ענו בכבל <seg type="x-ketiv"><seg type="x-duvidosa">רגליו</seg></seg><note type="variant" subType="x-incerta"><catchWord>רגליו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="4"/>ברזל באה נפשו</verse>
 <verse osisID="Ps.105.19"><milestone type="line" n="5"/>עד <seg type="x-duvidosa">עת</seg> <seg type="x-duvidosa">בא</seg> <seg type="x-duvidosa">דברו</seg> <milestone type="line" n="6"/>אמרת יהוה צרפתהו</verse>
 <verse osisID="Ps.105.20"><milestone type="line" n="7"/>שלח מלך ויתירהו <seg type="x-duvidosa">משי</seg> <milestone type="line" n="8"/><seg type="x-duvidosa">עמים</seg> <seg type="x-duvidosa">ויפתחהו</seg></verse>
 <verse osisID="Ps.105.21"><milestone type="line" n="9"/>שמו אדון לביתו <milestone type="line" n="10"/>ומשל בכל קנינו</verse>
 <verse osisID="Ps.105.22"><milestone type="line" n="11"/>לאסר שריו בנפשו <milestone type="line" n="12"/>וזקניו יחכם</verse>
 <verse osisID="Ps.105.23"><milestone type="line" n="13"/>ויבא ישראל מצרים <seg type="x-duvidosa">וי</seg> <milestone type="line" n="14"/><seg type="x-duvidosa">גר</seg> בארץ חם</verse>
-<verse osisID="Ps.105.24"><milestone type="line" n="15"/>ויפר את עמו מאד <milestone type="line" n="16"/><seg type="x-duvidosa">ויעצמהו</seg> <seg type="x-duvidosa">מצרי<milestone type="line" n="17"/>ו</seg></verse>
-<verse osisID="Ps.105.25"><seg type="x-duvidosa">הפך</seg> <seg type="x-duvidosa">לבם</seg> לשנא עמו <milestone type="line" n="18"/><seg type="x-duvidosa">להתנכל</seg> <seg type="x-duvidosa">בעבדיו</seg></verse>
+<verse osisID="Ps.105.24"><milestone type="line" n="15"/>ויפר את עמו מאד <milestone type="line" n="16"/>ויעצמהו מצרי<milestone type="line" n="17"/>ו</verse>
+<verse osisID="Ps.105.25">הפך <seg type="x-duvidosa">לבם</seg> לשנא עמו <milestone type="line" n="18"/><seg type="x-duvidosa">להתא</seg> <seg type="x-duvidosa">בלךעבדיו</seg></verse>
 <verse osisID="Ps.105.26"><milestone type="line" n="19"/>שלח משה עבדו <milestone type="line" n="20"/>אהרן אשר <milestone type="line" n="21"/><seg type="x-duvidosa">בחר</seg> <seg type="x-duvidosa">בו</seg></verse>
-<verse osisID="Ps.105.27">שמו בם דברי <seg type="x-duvidosa">אתותיו</seg> ומפתים <milestone type="line" n="22"/><seg type="x-duvidosa">בארץ</seg> <seg type="x-duvidosa">חם</seg></verse>
-<verse osisID="Ps.105.28"><milestone type="line" n="23"/><seg type="x-duvidosa">שלח</seg> חשך ויחשך <milestone type="line" n="24"/><seg type="x-duvidosa">ולא</seg> מרו את <seg type="x-ketiv"><seg type="x-duvidosa">דבריו<milestone type="line" n="25"/>חמ</seg></seg><note type="variant" subType="x-incerta"><catchWord>דבריוחמ</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ps.105.27">שמו בם דברי אתותיו ומפתים <milestone type="line" n="22"/>בארץ <seg type="x-duvidosa">חם</seg></verse>
+<verse osisID="Ps.105.28"><milestone type="line" n="23"/>שלח חשך ויחשך <milestone type="line" n="24"/><seg type="x-duvidosa">ולא</seg> מרו את <seg type="x-ketiv"><seg type="x-duvidosa">דבריו<milestone type="line" n="25"/>חמ</seg></seg><note type="variant" subType="x-incerta"><catchWord>דבריוחמ</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
 <verse osisID="Ps.105.29"><seg type="x-duvidosa">ך</seg> את <seg type="x-duvidosa">מימיחה</seg> <milestone type="line" n="26"/><seg type="x-duvidosa">לדם</seg> וימת את דגתם</verse>
-<verse osisID="Ps.105.30"><milestone type="line" n="27"/>שרץ ארצם <seg type="x-duvidosa">צפרדעי<milestone type="line" n="28"/>ם</seg> <seg type="x-duvidosa">בחדרי</seg> <seg type="x-duvidosa">מלכיהם</seg></verse>
+<verse osisID="Ps.105.30"><milestone type="line" n="27"/>שרץ ארצם <seg type="x-duvidosa">צפרדעי<milestone type="line" n="28"/>כ</seg> חדרי <seg type="x-duvidosa">מלכיהם</seg></verse>
 <verse osisID="Ps.105.31"><milestone type="line" n="29"/>אמר <seg type="x-duvidosa">ויבא</seg> <seg type="x-duvidosa">ערב</seg> <seg type="x-duvidosa">כד</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">ל</seg> <seg type="x-duvidosa">אלי<milestone type="line" n="31"/>ט</seg></verse>
-<verse osisID="Ps.105.32"><seg type="x-duvidosa">נתן</seg> <seg type="x-duvidosa">גשמיהם</seg> <seg type="x-duvidosa">ברד</seg> <seg type="x-duvidosa">אש</seg> <milestone type="line" n="32"/>להבות <seg type="x-duvidosa">בארצם</seg></verse>
+<verse osisID="Ps.105.32"><seg type="x-duvidosa">נתן</seg> <seg type="x-duvidosa">גשמיהם</seg> <seg type="x-duvidosa">ברד</seg> <seg type="x-duvidosa">אש</seg> <milestone type="line" n="32"/>להבות בארצם</verse>
 <verse osisID="Ps.105.33"><milestone type="line" n="33"/><seg type="x-duvidosa">ויך</seg> <seg type="x-duvidosa">גפנם</seg> <seg type="x-duvidosa">ותאנתם</seg> <milestone type="line" n="34"/>וישבר עץ גבולם</verse>
 <verse osisID="Ps.105.34"><milestone type="line" n="35"/>אמר <seg type="x-duvidosa">ויבא</seg> <seg type="x-duvidosa">ארבה</seg> <seg type="x-duvidosa">וילק</seg> <seg type="x-duvidosa">ואין</seg> <seg type="x-duvidosa">מספר</seg></verse>
 <verse osisID="Ps.105.35"><milestone type="line" n="36"/>ויאכל כל עשב בארצם <milestone type="line" n="37"/>ויאכל פרי <seg type="x-duvidosa">אדמתם</seg></verse>
 <verse osisID="Ps.105.36"><milestone type="line" n="38"/>ויך כל בכור <seg type="x-duvidosa">בארצי</seg> <milestone type="line" n="39"/><seg type="x-duvidosa">מדשית</seg> לכל אונם</verse>
-<verse osisID="Ps.105.37"><milestone type="line" n="40"/><seg type="x-duvidosa">ויוציאם</seg> <seg type="x-duvidosa">בכסף</seg> וזהב ואין <seg type="x-duvidosa">בשב<milestone type="line" n="41"/>טיו</seg> כושל</verse>
-<verse osisID="Ps.105.38"><milestone type="line" n="42"/>שמח <seg type="x-duvidosa">מצרים</seg> בצאתם <milestone type="line" n="43"/>כי נפל פחדם עליהם</verse>
+<verse osisID="Ps.105.37"><milestone type="line" n="40"/><seg type="x-duvidosa">ויוציאם</seg> <seg type="x-duvidosa">בכסף</seg> וזהב ואין בשב<milestone type="line" n="41"/>טיו כושל</verse>
+<verse osisID="Ps.105.38"><milestone type="line" n="42"/>שמח מצרים בצאתם <milestone type="line" n="43"/>כי נפל פחדם עליהם</verse>
 <verse osisID="Ps.105.39"><milestone type="line" n="44"/>פרש ענן למסך <milestone type="line" n="45"/><seg type="x-duvidosa">ואש</seg> <seg type="x-duvidosa">להאיר</seg> <seg type="x-duvidosa">לילה</seg></verse>
 <verse osisID="Ps.105.40"><seg type="x-duvidosa">שאל</seg> <seg type="x-duvidosa">ויבא</seg> <seg type="x-duvidosa">שלו</seg> <milestone type="line" n="46"/>ולחם שמים ישביעם</verse>
 <verse osisID="Ps.105.41"><milestone type="line" n="47"/>פתח צור ויזו<milestone type="line" n="48"/>בו מים הלכו בציות נהר</verse>
 <verse osisID="Ps.105.42"><milestone type="line" n="49"/>כי זכר את דבר קדשו <milestone type="line" n="50"/>את אברהם עבדו</verse>
-<verse osisID="Ps.105.43"><milestone type="line" n="51"/><seg type="x-duvidosa">ויוצא</seg> <seg type="x-duvidosa">עמו</seg> בששון <milestone type="line" n="52"/>ברנה את <seg type="x-duvidosa">בחיריו</seg></verse>
-<verse osisID="Ps.105.44"><milestone type="line" n="53"/><seg type="x-duvidosa">ויתן</seg> <seg type="x-duvidosa">להם</seg> ארצות גוים <milestone type="line" n="54"/>ועמל לאמים יירשו</verse>
+<verse osisID="Ps.105.43"><milestone type="line" n="51"/><seg type="x-duvidosa">ויוצא</seg> <seg type="x-duvidosa">עמו</seg> בששון <milestone type="line" n="52"/>ברנה את בחיריו</verse>
+<verse osisID="Ps.105.44"><milestone type="line" n="53"/><seg type="x-duvidosa">יתן</seg> <seg type="x-duvidosa">להם</seg> ארצות גוים <milestone type="line" n="54"/>ועמל לאמים יירשו</verse>
 </chapter>
 </div>
 </osisText>

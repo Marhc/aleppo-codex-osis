@@ -8,10 +8,10 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.124">
 <verse osisID="Ps.124.1"><milestone type="line" n="39"/>שיר המעלות לדוד <milestone type="line" n="40"/>לולי יהוה שהיה לנו <milestone type="line" n="41"/>יאמר נא ישראל</verse>
-<verse osisID="Ps.124.2"><milestone type="line" n="42"/>לולי יהוה <seg type="x-duvidosa">שהיה</seg> לנו <milestone type="line" n="43"/>בקום עלינו אדם</verse>
+<verse osisID="Ps.124.2"><milestone type="line" n="42"/>לולי יהוה שהיה לנו <milestone type="line" n="43"/>בקום עלינו אדם</verse>
 <verse osisID="Ps.124.3"><milestone type="line" n="44"/>אזי חיים בלעונו <milestone type="line" n="45"/>בחרות אפם בנו</verse>
 <verse osisID="Ps.124.4"><milestone type="line" n="46"/>אזי המים שטפונו <milestone type="line" n="47"/>נחלה עבר על נפשנו</verse>
-<verse osisID="Ps.124.5"><milestone type="line" n="48"/>אזי <seg type="x-duvidosa">עבר</seg> על נפשנו <milestone type="line" n="49"/>המים <seg type="x-duvidosa">הזידונים</seg></verse>
+<verse osisID="Ps.124.5"><milestone type="line" n="48"/>אזי עבר על נפשנו <milestone type="line" n="49"/>המים הזידונים</verse>
 </chapter>
 </div>
 </osisText>

@@ -8,22 +8,22 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.139">
 <verse osisID="Ps.139.6"><milestone type="line" n="1"/><seg type="x-ketiv">פלאיה</seg><note type="variant" subType="x-incerta"><catchWord>פלאיה</catchWord><rdg type="x-qere-sem-nota"/></note> דעת <milestone type="line" n="2"/>ממני נשגבה לא אוכל לה</verse>
-<verse osisID="Ps.139.7"><milestone type="line" n="3"/><seg type="x-duvidosa">אנה</seg> אלך מרוחך <milestone type="line" n="4"/>ואנה מפניך אברח</verse>
+<verse osisID="Ps.139.7"><milestone type="line" n="3"/>אנה אלך מרוחך <milestone type="line" n="4"/>ואנה מפניך אברח</verse>
 <verse osisID="Ps.139.8"><milestone type="line" n="5"/>אם אסק שמים שם אתה <milestone type="line" n="6"/>ואציעה <milestone type="line" n="7"/>שאול הנך</verse>
 <verse osisID="Ps.139.9"><milestone type="line" n="8"/>אשא כנפי שחר <milestone type="line" n="9"/>אשכנה באחרית ים</verse>
 <verse osisID="Ps.139.10"><milestone type="line" n="10"/>גם שם ידך תנחני <milestone type="line" n="11"/>ותאחזני ימינך</verse>
 <verse osisID="Ps.139.11"><milestone type="line" n="12"/>ואמר אך חשך ישופני <milestone type="line" n="13"/>ולילה אור בעדני</verse>
-<verse osisID="Ps.139.12"><milestone type="line" n="14"/>גם חשך <seg type="x-duvidosa">לא</seg> יחשיך <milestone type="line" n="15"/><seg type="x-duvidosa">ממך</seg> ולילה כיום יאיר <milestone type="line" n="16"/>כחשיכה כאורה</verse>
+<verse osisID="Ps.139.12"><milestone type="line" n="14"/>גם חשך לא יחשיך <milestone type="line" n="15"/>ממך ולילה כיום יאיר <milestone type="line" n="16"/>כחשיכה כאורה</verse>
 <verse osisID="Ps.139.13"><milestone type="line" n="17"/>כי אתה קנית כליתי <milestone type="line" n="18"/>תסכני בבטן אמי</verse>
 <verse osisID="Ps.139.14"><milestone type="line" n="19"/>אודך על כי נוראות <milestone type="line" n="20"/>נפליתי נפלאים <milestone type="line" n="21"/>מעשיך ונפשי ידעת <milestone type="line" n="22"/>מאד</verse>
 <verse osisID="Ps.139.15"><seg type="x-duvidosa">לא</seg> נכחד <milestone type="line" n="23"/>עצמי ממך <milestone type="line" n="24"/>אשר עשיתי בסתר <milestone type="line" n="25"/>רקמתי בתחתיות ארץ</verse>
-<verse osisID="Ps.139.16"><milestone type="line" n="26"/>גלמי ראו עיניך <milestone type="line" n="27"/>ועל ספרך כלם יכתבו <milestone type="line" n="28"/>ימים יצרו <milestone type="line" n="29"/><seg type="x-ketiv"><seg type="x-duvidosa">ולא</seg></seg><note type="variant" subType="x-incerta"><catchWord>ולא</catchWord><rdg type="x-qere-sem-nota"/></note> אחד בהם</verse>
+<verse osisID="Ps.139.16"><milestone type="line" n="26"/>גלמי ראו עיניך <milestone type="line" n="27"/>ועל ספרך כלם יכתבו <milestone type="line" n="28"/>ימים יצרו <milestone type="line" n="29"/><seg type="x-ketiv">ולא</seg><note type="variant" subType="x-incerta"><catchWord>ולא</catchWord><rdg type="x-qere-sem-nota"/></note> אחד בהם</verse>
 <verse osisID="Ps.139.17"><milestone type="line" n="30"/>ולי מה יקרו רעיך אל <milestone type="line" n="31"/>מה <seg type="x-duvidosa">עצמו</seg> ראשיהם</verse>
 <verse osisID="Ps.139.18"><milestone type="line" n="32"/>אספרם <milestone type="line" n="33"/>מחול ירבון <milestone type="line" n="34"/>הקיצתי ועודי עמך</verse>
 <verse osisID="Ps.139.19"><milestone type="line" n="35"/>אם תקטל אלוה רשע <milestone type="line" n="36"/>ואנשי דמים <milestone type="line" n="37"/>סורו מני</verse>
-<verse osisID="Ps.139.20"><milestone type="line" n="38"/>אשר <seg type="x-duvidosa">יאמרך</seg> למזמה <seg type="x-duvidosa">נשא</seg> <milestone type="line" n="39"/>לשוא עריך</verse>
-<verse osisID="Ps.139.21"><milestone type="line" n="40"/>הלוא משנאיך <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="41"/>אשנא <seg type="x-duvidosa">ובתקוממיך</seg> <milestone type="line" n="42"/>אתקוטט</verse>
-<verse osisID="Ps.139.22">תכלית <milestone type="line" n="43"/>שנאה שנאתים <milestone type="line" n="44"/><seg type="x-duvidosa">לאויבים</seg> היו לי</verse>
+<verse osisID="Ps.139.20"><milestone type="line" n="38"/>אשר ימרוך למזמה <seg type="x-duvidosa">נשוא</seg> <milestone type="line" n="39"/>לשוא עריך</verse>
+<verse osisID="Ps.139.21"><milestone type="line" n="40"/>הלוא משנאיך <seg type="x-duvidosa">יהוה</seg> <milestone type="line" n="41"/>אשנא ובתקוממיך <milestone type="line" n="42"/>אתקוטט</verse>
+<verse osisID="Ps.139.22">תכלית <milestone type="line" n="43"/>שנאה שנאתים <milestone type="line" n="44"/>לאויבים היו לי</verse>
 <verse osisID="Ps.139.23"><milestone type="line" n="45"/>חקרני אל ודע לבבי <milestone type="line" n="46"/>בחנני ודע שרעפי</verse>
 <verse osisID="Ps.139.24"><milestone type="line" n="47"/>וראה אם דרך עצב בי <milestone type="line" n="48"/>ונחני בדרך עולם</verse>
 </chapter>

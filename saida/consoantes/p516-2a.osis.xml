@@ -7,13 +7,13 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.89">
-<verse osisID="Ps.89.1"><milestone type="line" n="1"/>משכיל לאיתן <seg type="x-duvidosa">האזרחי</seg></verse>
-<verse osisID="Ps.89.2"><milestone type="line" n="2"/>חסדי יהוה עולם אשירה <milestone type="line" n="3"/>לדר ודר <milestone type="line" n="4"/>אודיע <seg type="x-duvidosa">אמונתך</seg> בפי</verse>
-<verse osisID="Ps.89.3"><milestone type="line" n="5"/>כי אמרתי עולם <milestone type="line" n="6"/>חסד יבנה <milestone type="line" n="7"/><seg type="x-duvidosa">שמים</seg> תכן אמונתך בהם</verse>
+<verse osisID="Ps.89.1"><milestone type="line" n="1"/>משכיל לאיתן האזרחי</verse>
+<verse osisID="Ps.89.2"><milestone type="line" n="2"/>חסדי יהוה עולם אשירה <milestone type="line" n="3"/>לדר ודר <milestone type="line" n="4"/>אודיע אמונתך בפי</verse>
+<verse osisID="Ps.89.3"><milestone type="line" n="5"/>כי אמרתי עולם <milestone type="line" n="6"/>חסד יבנה <milestone type="line" n="7"/>שמים תכן אמונתך בהם</verse>
 <verse osisID="Ps.89.4"><milestone type="line" n="8"/>כרתי ברית לבחירי <milestone type="line" n="9"/>נשבעתי לדוד עבדי</verse>
 <verse osisID="Ps.89.5"><milestone type="line" n="10"/>עד עולם אכין זרעך <milestone type="line" n="11"/>ובניתי לדר ודור <milestone type="line" n="12"/>כסאך סלה</verse>
 <verse osisID="Ps.89.6"><milestone type="line" n="13"/><seg type="x-duvidosa">ויודו</seg> שמים פלאך יהוה <milestone type="line" n="14"/>אף אמונת<milestone type="line" n="15"/>ך בקהל קדשים</verse>
-<verse osisID="Ps.89.7"><milestone type="line" n="16"/>כי מי <milestone type="line" n="17"/>בשחק יערך ליהוה <milestone type="line" n="18"/>ידמה ליהוה <milestone type="line" n="19"/>בבני <seg type="x-duvidosa">אלים</seg></verse>
+<verse osisID="Ps.89.7"><milestone type="line" n="16"/>כי מי <milestone type="line" n="17"/>בשחק יערך ליהוה <milestone type="line" n="18"/>ידמה ליהוה <milestone type="line" n="19"/>בבני אלים</verse>
 <verse osisID="Ps.89.8"><milestone type="line" n="20"/>אל נערץ בסוד קדשים <milestone type="line" n="21"/>רבה ונורא על כל סביביו</verse>
 <verse osisID="Ps.89.9"><milestone type="line" n="22"/>יהוה אלהי <milestone type="line" n="23"/>צבאות מי כמוך <milestone type="line" n="24"/>חסין יה ואמונתך <seg type="x-duvidosa">סביבותיך</seg></verse>
 <verse osisID="Ps.89.10"><milestone type="line" n="25"/>אתה מושל בגאות הים <milestone type="line" n="26"/>בשוא גליו <milestone type="line" n="27"/>אתה תשבחם</verse>
@@ -22,11 +22,11 @@
 <verse osisID="Ps.89.13"><milestone type="line" n="33"/>צפון וימין אתה בראתם <milestone type="line" n="34"/>תבור וחרמון <milestone type="line" n="35"/>בשמך ירננו</verse>
 <verse osisID="Ps.89.14"><milestone type="line" n="36"/>לך זרוע עם גבורה <milestone type="line" n="37"/>תעז ידך <seg type="x-duvidosa">תרום</seg> ימינך</verse>
 <verse osisID="Ps.89.15"><milestone type="line" n="38"/>צדק ומשפט <milestone type="line" n="39"/>מכון כסאך <milestone type="line" n="40"/>חסד ואמת יקדמו פניך</verse>
-<verse osisID="Ps.89.16"><milestone type="line" n="41"/>אשרי העם <seg type="x-duvidosa">יודעי</seg> תרועה <milestone type="line" n="42"/>יהוה <milestone type="line" n="43"/>באור פניך יהלכון</verse>
+<verse osisID="Ps.89.16"><milestone type="line" n="41"/>אשרי העם ידעי תרועה <milestone type="line" n="42"/>יהוה <milestone type="line" n="43"/>באור פניך יהלכון</verse>
 <verse osisID="Ps.89.17"><milestone type="line" n="44"/>בשמך יגילון כל <seg type="x-duvidosa">היום</seg> <milestone type="line" n="45"/>ובצדקתך ירומו</verse>
-<verse osisID="Ps.89.18"><milestone type="line" n="46"/>כי תפארת עזמו אתה <milestone type="line" n="47"/><seg type="x-duvidosa">וברצנך</seg> <seg type="x-ketiv">תרים</seg><note type="variant" subType="x-incerta"><catchWord>תרים</catchWord><rdg type="x-qere-sem-nota"/></note> קרננו</verse>
+<verse osisID="Ps.89.18"><milestone type="line" n="46"/>כי תפארת עזמו אתה <milestone type="line" n="47"/><seg type="x-duvidosa">וברצונך</seg> <seg type="x-ketiv">תרים</seg><note type="variant" subType="x-incerta"><catchWord>תרים</catchWord><rdg type="x-qere-sem-nota"/></note> קרננו</verse>
 <verse osisID="Ps.89.19"><milestone type="line" n="48"/>כי ליהוה מגננו <milestone type="line" n="49"/>ולקדוש ישראל מלכנו</verse>
-<verse osisID="Ps.89.20"><milestone type="line" n="50"/>אז <seg type="x-duvidosa">דברת</seg> <seg type="x-duvidosa">בחזון</seg> <milestone type="line" n="51"/>לחסידיך ותאמר <milestone type="line" n="52"/>שויתי עזר על גבור <milestone type="line" n="53"/>הרימותי בחור מעם</verse>
+<verse osisID="Ps.89.20"><milestone type="line" n="50"/>אז <seg type="x-duvidosa">דברת</seg> בחזון <milestone type="line" n="51"/>לחסידיך ותאמר <milestone type="line" n="52"/>שויתי עזר על גבור <milestone type="line" n="53"/>הרימותי בחור מעם</verse>
 <verse osisID="Ps.89.21"><milestone type="line" n="54"/>מצאתי דוד עבדי <milestone type="line" n="55"/>בשמן קדשי משחתיו</verse>
 <verse osisID="Ps.89.22"><milestone type="line" n="56"/>אשר ידי</verse>
 </chapter>

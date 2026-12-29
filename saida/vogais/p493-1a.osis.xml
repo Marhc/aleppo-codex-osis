@@ -8,12 +8,12 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.35">
 <verse osisID="Ps.35.16"><milestone type="line" n="1"/>בְּחַנְפֵי לַעֲגֵי מָעוֹג <milestone type="line" n="2"/>חָרֹק עָלַי שִׁנֵּימוֹ</verse>
-<verse osisID="Ps.35.17"><milestone type="line" n="3"/>אֲדֹנָי כַּמָּה <seg type="x-duvidosa">תִרְאֶה</seg> <milestone type="line" n="4"/>הָשִׁיבָה נַפְשִׁי מִשֹּׁאֵיהֶם <milestone type="line" n="5"/><seg type="x-duvidosa">מִכְּפִירִים</seg> יְחִידָתִי</verse>
-<verse osisID="Ps.35.18"><milestone type="line" n="6"/>אוֹדְךָ בְּקָהָל רָב <milestone type="line" n="7"/>בְּעַם עָצוּם <seg type="x-duvidosa">אֲהַלֲלֶךָּ</seg></verse>
+<verse osisID="Ps.35.17"><milestone type="line" n="3"/>אֲדֹנָי כַּמָּה תִרְאֶה <milestone type="line" n="4"/>הָשִׁיבָה נַפְשִׁי מִשֹּׁאֵיהֶם <milestone type="line" n="5"/>מִכְּפִירִים יְחִידָתִי</verse>
+<verse osisID="Ps.35.18"><milestone type="line" n="6"/>אוֹדְךָ בְּקָהָל רָב <milestone type="line" n="7"/>בְּעַם עָצוּם אֲהַלֲלֶךָּ</verse>
 <verse osisID="Ps.35.19"><milestone type="line" n="8"/>אַל יִשְׂמְחוּ לִי אֹיְבַי שֶׁקֶר <milestone type="line" n="9"/>שֹׂנְאַי חִנָּם יִקְרְצוּ עָיִן</verse>
-<verse osisID="Ps.35.20"><milestone type="line" n="10"/>כִּי לֹא שָׁלוֹם יְדַבֵּרוּ <milestone type="line" n="11"/>וְעַל רִגְעֵי אֶרֶץ <milestone type="line" n="12"/>דִּבְרֵי <seg type="x-duvidosa">מִרְמוֹת</seg> יַחֲשֹׁבוּן</verse>
-<verse osisID="Ps.35.21"><milestone type="line" n="13"/>וַיַּרְחִיבוּ עָלַי פִּיהֶם <milestone type="line" n="14"/>אָמְרוּ הֶאָח הֶאָח <milestone type="line" n="15"/>רָאֲתָה <seg type="x-duvidosa">עֵינֵינוּ</seg></verse>
-<verse osisID="Ps.35.22"><milestone type="line" n="16"/>רָאִיתָה יְהוָה אַל תֶּחֱרַשׁ <milestone type="line" n="17"/>אֲדֹנָי <seg type="x-duvidosa">אַל</seg> תִּרְחַק מִמֶּנִּי</verse>
+<verse osisID="Ps.35.20"><milestone type="line" n="10"/>כִּי לֹא שָׁלוֹם יְדַבֵּרוּ <milestone type="line" n="11"/>וְעַל רִגְעֵי אֶרֶץ <milestone type="line" n="12"/>דִּבְרֵי מִרְמוֹת יַחֲשֹׁבוּן</verse>
+<verse osisID="Ps.35.21"><milestone type="line" n="13"/>וַיַּרְחִיבוּ עָלַי פִּיהֶם <milestone type="line" n="14"/>אָמְרוּ הֶאָח הֶאָח <milestone type="line" n="15"/>רָאֲתָה עֵינֵנוּ</verse>
+<verse osisID="Ps.35.22"><milestone type="line" n="16"/>רָאִיתָה יְהוָה אַל תֶּחֱרַשׁ <milestone type="line" n="17"/>אֲדֹנָי אַל תִּרְחַק מִמֶּנִּי</verse>
 <verse osisID="Ps.35.23"><milestone type="line" n="18"/>הָעִירָה וְהָקִיצָה <milestone type="line" n="19"/>לְמִשְׁפָּטִי אֱלֹהַי וַאדֹנָי <milestone type="line" n="20"/>לְרִיבִי</verse>
 <verse osisID="Ps.35.24">שָׁפְטֵנִי כְצִדְקְךָ <milestone type="line" n="21"/>יְהוָה אֱלֹהָי <milestone type="line" n="22"/>וְאַל יִשְׂמְחוּ לִי</verse>
 <verse osisID="Ps.35.25"><milestone type="line" n="23"/>אַל יֹאמְרוּ בְלִבָּם <milestone type="line" n="24"/>הֶאָח נַפְשֵׁנוּ אַל יֹאמְרוּ <seg type="x-duvidosa">בִּלַּעֲנוּהוּ</seg></verse>
@@ -22,13 +22,13 @@
 <verse osisID="Ps.35.28"><milestone type="line" n="32"/>וּלְשׁוֹנִי תֶּהְגֶּה צִדְקֶךָ <milestone type="line" n="33"/>כָּל <seg type="x-duvidosa">הַיּוֹם</seg> תְּהִלָּתֶךָ</verse>
 </chapter>
 <chapter osisID="Ps.36">
-<verse osisID="Ps.36.1"><milestone type="line" n="34"/>לַמְנַצֵּחַ <seg type="x-duvidosa">לְעֶבֶד</seg> יְהוָה לְדָוִד</verse>
+<verse osisID="Ps.36.1"><milestone type="line" n="34"/>לַמְנַצֵּחַ לְעֶבֶד יְהוָה לְדָוִד</verse>
 <verse osisID="Ps.36.2"><milestone type="line" n="35"/>נְאֻם פֶּשַׁע לָרָשָׁע <milestone type="line" n="36"/>בְּקֶרֶב לִבִּי אֵין פַּחַד אֱלֹהִים <milestone type="line" n="37"/>לְנֶגֶד עֵינָיו</verse>
 <verse osisID="Ps.36.3"><milestone type="line" n="38"/>כִּי הֶחֱלִיק אֵלָיו בְּעֵינָיו <milestone type="line" n="39"/>לִמְצֹא עֲוֺנוֹ לִשְׂנֹא</verse>
 <verse osisID="Ps.36.4"><milestone type="line" n="40"/>דִּבְרֵי פִיו אָוֶן וּמִרְמָה <milestone type="line" n="41"/>חָדַל לְהַשְׂכִּיל לְהֵיטִיב</verse>
 <verse osisID="Ps.36.5"><milestone type="line" n="42"/>אָוֶן יַחְשֹׁב <seg type="x-duvidosa">עַל</seg> <milestone type="line" n="43"/>מִשְׁכָּבוֹ יִתְיַצֵּב <milestone type="line" n="44"/>עַל דֶּרֶךְ לֹא טוֹב רָע לֹא יִמְאָס</verse>
-<verse osisID="Ps.36.6"><milestone type="line" n="45"/><seg type="x-duvidosa">יְהוָה</seg> בְּהַשָּׁמַיִם חַסְדֶּךָ <milestone type="line" n="46"/>אֱמוּנָתְךָ עַד שְׁחָקִים</verse>
-<verse osisID="Ps.36.7"><milestone type="line" n="47"/>צִדְקָתְךָ כְּהַרְרֵי אֵל <milestone type="line" n="48"/>מִשְׁפָּטֶךָ תְּהוֹם רַבָּה <milestone type="line" n="49"/>אָדָם וּבְהֵמָה תוֹשִׁיעַ <milestone type="line" n="50"/>יְהוָה</verse>
+<verse osisID="Ps.36.6"><milestone type="line" n="45"/>יְהוָה בְּהַשָּׁמַיִם חַסְדֶּךָ <milestone type="line" n="46"/>אֱמוּנָתְךָ עַד שְׁחָקִים</verse>
+<verse osisID="Ps.36.7"><milestone type="line" n="47"/>צִדְקָתְךָ כְּהַרְרֵי אֵל <milestone type="line" n="48"/><seg type="x-duvidosa">מִשְׁפָּטֶיךָ</seg> תְּהוֹם רַבָּה <milestone type="line" n="49"/>אָדָם וּבְהֵמָה תוֹשִׁיעַ <milestone type="line" n="50"/>יְהוָה</verse>
 <verse osisID="Ps.36.8">מַה יָּקָר חַסְדְּךָ אֱלֹהִים <milestone type="line" n="51"/>וּבְנֵי אָדָם בְּצֵל כְּנָפֶיךָ יֶחֱסָיוּן</verse>
 <verse osisID="Ps.36.9"><milestone type="line" n="52"/>יִרְוְיֻן <milestone type="line" n="53"/>מִדֶּשֶׁן בֵּיתֶךָ <milestone type="line" n="54"/>וְנַחַל עֲדָנֶיךָ תַשְׁקֵם</verse>
 </chapter>

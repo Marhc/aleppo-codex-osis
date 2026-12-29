@@ -7,15 +7,15 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.98">
-<verse osisID="Ps.98.1"><milestone type="line" n="29"/>מזמור שירו <seg type="x-duvidosa">ליהוה</seg> <milestone type="line" n="30"/>שיר חדש כי <milestone type="line" n="31"/>נפלאות עשה <milestone type="line" n="32"/><seg type="x-duvidosa">הושיעה</seg> לו ימינו <milestone type="line" n="33"/>וזרוע קדשו</verse>
+<verse osisID="Ps.98.1"><milestone type="line" n="29"/>מזמור שירו ליהוה <milestone type="line" n="30"/>שיר חדש כי <milestone type="line" n="31"/>נפלאות עשה <milestone type="line" n="32"/>הושיעה לו ימינו <milestone type="line" n="33"/>וזרוע קדשו</verse>
 <verse osisID="Ps.98.2"><milestone type="line" n="34"/>הודיע יהוה ישועתו <milestone type="line" n="35"/>לעיני הגוים גלה <milestone type="line" n="36"/>צדקתו</verse>
-<verse osisID="Ps.98.3">זכר חסדו <milestone type="line" n="37"/><seg type="x-duvidosa">ואמונתו</seg> לבית ישראל <milestone type="line" n="38"/>ראו כל אפסי <milestone type="line" n="39"/>ארץ את ישועת <milestone type="line" n="40"/>אלהינו</verse>
+<verse osisID="Ps.98.3">זכר חסדו <milestone type="line" n="37"/>ואמונתו לבית ישראל <milestone type="line" n="38"/>ראו כל אפסי <milestone type="line" n="39"/>ארץ את ישועת <milestone type="line" n="40"/>אלהינו</verse>
 <verse osisID="Ps.98.4">הריעו ליהוה <milestone type="line" n="41"/>כל הארץ <milestone type="line" n="42"/>פצחו ורננו וזמרו</verse>
 <verse osisID="Ps.98.5"><milestone type="line" n="43"/>זמרו <milestone type="line" n="44"/>ליהוה בכנור <milestone type="line" n="45"/>בכנור וקול זמרה</verse>
 <verse osisID="Ps.98.6"><milestone type="line" n="46"/>בחצצרות וקול שופר <milestone type="line" n="47"/>הריעו לפני <milestone type="line" n="48"/>המלך יהוה</verse>
 <verse osisID="Ps.98.7"><milestone type="line" n="49"/>ירעם הים ומלאו <milestone type="line" n="50"/>תבל וישבי בה</verse>
 <verse osisID="Ps.98.8"><milestone type="line" n="51"/>נהרות ימחאו כף <milestone type="line" n="52"/>יחד הרים <seg type="x-duvidosa">ירננו</seg></verse>
-<verse osisID="Ps.98.9"><milestone type="line" n="53"/><seg type="x-duvidosa">לפני</seg> יהוה כי בא <milestone type="line" n="54"/><seg type="x-duvidosa">לשפט</seg> הארץ <milestone type="line" n="55"/>ישפט תבל בצדק</verse>
+<verse osisID="Ps.98.9"><milestone type="line" n="53"/><seg type="x-duvidosa">לפני</seg> יהוה כי בא <milestone type="line" n="54"/>לשפט הארץ <milestone type="line" n="55"/>ישפט תבל בצדק</verse>
 </chapter>
 </div>
 </osisText>

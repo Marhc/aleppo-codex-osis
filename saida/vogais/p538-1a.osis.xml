@@ -8,13 +8,13 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.140">
 <verse osisID="Ps.140.3"><milestone type="line" n="1"/>כָּל יוֹם יָגוּרוּ מִלְחָמוֹת</verse>
-<verse osisID="Ps.140.4"><milestone type="line" n="2"/><seg type="x-duvidosa">שָׁנֲנוּ</seg> לְשׁוֹנָם כְּמוֹ <milestone type="line" n="3"/>נָחָשׁ חֲמַת עַכְשׁוּב <milestone type="line" n="4"/>תַּחַת שְׂפָתֵימוֹ סֶלָה</verse>
+<verse osisID="Ps.140.4"><milestone type="line" n="2"/>שָׁנֲנוּ לְשׁוֹנָם כְּמוֹ <milestone type="line" n="3"/>נָחָשׁ חֲמַת עַכְשׁוּב <milestone type="line" n="4"/>תַּחַת שְׂפָתֵימוֹ סֶלָה</verse>
 <verse osisID="Ps.140.5"><milestone type="line" n="5"/>שָׁמְרֵנִי יְהוָה מִידֵי רָשָׁע <milestone type="line" n="6"/>מֵאִישׁ חֲמָסִים <milestone type="line" n="7"/>תִּנְצְרֵנִי אֲשֶׁר חָשְׁבוּ <milestone type="line" n="8"/>לִדְחוֹת פְּעָמָי</verse>
-<verse osisID="Ps.140.6">טָמְנוּ <milestone type="line" n="9"/>גֵאִים פַּח לִי <milestone type="line" n="10"/>וַחֲבָלִים <seg type="x-duvidosa">פָּרְשׂוּ</seg> רֶשֶׁת <milestone type="line" n="11"/>לְיַד מַעְגָּל מֹקְשִׁים שָׁתוּ לִי <milestone type="line" n="12"/>סֶלָה</verse>
+<verse osisID="Ps.140.6">טָמְנוּ <milestone type="line" n="9"/>גֵאִים פַּח לִי <milestone type="line" n="10"/>וַחֲבָלִים פָּרְשׂוּ רֶשֶׁת <milestone type="line" n="11"/>לְיַד מַעְגָּל מֹקְשִׁים שָׁתוּ לִי <milestone type="line" n="12"/>סֶלָה</verse>
 <verse osisID="Ps.140.7">אָמַרְתִּי <milestone type="line" n="13"/>לַיהוָה אֵלִי אָתָּה <milestone type="line" n="14"/>הַאֲזִינָה יְהוָה קוֹל תַּחֲנוּנָי</verse>
 <verse osisID="Ps.140.8"><milestone type="line" n="15"/>יְהֹוִה אֲדֹנָי <milestone type="line" n="16"/>עֹז יְשׁוּעָתִי סַכֹּתָה לְרֹאשִׁי בְּיוֹם <milestone type="line" n="17"/>נָשֶׁק</verse>
 <verse osisID="Ps.140.9">אַל תִּתֵּן יְהוָה מַאֲוַיֵּי <milestone type="line" n="18"/><seg type="x-duvidosa">רָשָׁע</seg> זְמָמוֹ אַל <milestone type="line" n="19"/>תָּפֵק יָרוּמוּ סֶלָה</verse>
-<verse osisID="Ps.140.10"><milestone type="line" n="20"/>רֹאשׁ מְסִבָּי <milestone type="line" n="21"/>עֲמַל שְׂפָתֵימוֹ <milestone type="line" n="22"/><seg type="x-ketiv"><seg type="x-duvidosa">יְכַסֵּומוֹ</seg></seg><note type="variant" subType="x-incerta"><catchWord>יכסומו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
+<verse osisID="Ps.140.10"><milestone type="line" n="20"/>רֹאשׁ מְסִבָּי <milestone type="line" n="21"/>עֲמַל שְׂפָתֵימוֹ <milestone type="line" n="22"/><seg type="x-ketiv">יְכַסֵּומוֹ</seg><note type="variant" subType="x-incerta"><catchWord>יכסומו</catchWord><rdg type="x-qere-sem-nota"/></note></verse>
 <verse osisID="Ps.140.11"><seg type="x-ketiv">יִמּיטוּ</seg><note type="variant" subType="x-incerta"><catchWord>ימיטו</catchWord><rdg type="x-qere-sem-nota"/></note> עֲלֵיהֶם <seg type="x-duvidosa">גֶּחָלִים</seg> <milestone type="line" n="23"/>בָּאֵשׁ יַפִּלֵם <milestone type="line" n="24"/>בְּמַהֲמֹרוֹת בַּל יָקוּמוּ</verse>
 <verse osisID="Ps.140.12"><milestone type="line" n="25"/>אִישׁ לָשׁוֹן בַּל יִכּוֹן בָּאָרֶץ <milestone type="line" n="26"/>אִישׁ חָמָס רָע <milestone type="line" n="27"/>יְצוּדֶנּוּ לְמַדְחֵפֹת</verse>
 <verse osisID="Ps.140.13"><milestone type="line" n="28"/><seg type="x-ketiv">יָדַעְתִּ</seg><note type="variant" subType="x-incerta"><catchWord>ידעת</catchWord><rdg type="x-qere-sem-nota"/></note> כִּי יַעֲשֶׂה יְהוָה <milestone type="line" n="29"/>דִּין עָנִי מִשְׁפַּט אֶבְיֹנִים</verse>

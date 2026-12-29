@@ -51,7 +51,7 @@ label{display:block;margin:10px 0 4px}
 </div>
 <p id="aviso" role="status"></p>
 <script>
-const D={"coluna": "p540-2a", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page540-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:540", "regiao": [217, 333, 1451, 1330], "margem": [0, 1928], "linhas": [1, 20], "largura": 3840, "itens": [{"id": "f0891c2d72", "linha": "4", "contexto": "[ ]לְלִ֖י", "opcoes": ["הַ", "הַ֥", "הַֽ"]}, {"id": "7f42fcb7d6", "linha": "4", "contexto": "הַ֥[ ]לִ֖י", "opcoes": ["לְ"]}, {"id": "2c35be9b65", "linha": "4", "contexto": "צ[ ]וֹן", "opcoes": ["יּֽ", "וּ֥", "יּ"]}, {"id": "4feec5a2ce", "linha": "17", "contexto": "דְּבָרָ֣י", "opcoes": ["sem nota", "דבריו", "ilegível"], "qere": true}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
+const D={"coluna": "p540-2a", "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/1_Aleppo_Codex_FULL_high-resolution.pdf/page540-3840px-1_Aleppo_Codex_FULL_high-resolution.pdf.jpg", "hash": "pdf:62bae8ed9c6c1deff20e038114f93487914208fe:540", "regiao": [217, 333, 1451, 1330], "margem": [0, 1928], "linhas": [1, 20], "largura": 3840, "itens": [{"id": "2c35be9b65", "linha": "4", "contexto": "צ[ ]וֹן", "opcoes": ["יּֽ", "וּ֥", "יּ"]}, {"id": "4feec5a2ce", "linha": "17", "contexto": "דְּבָרָ֣י", "opcoes": ["sem nota", "דבריו", "ilegível"], "qere": true}]},$=i=>document.getElementById(i);let img=null,n=0,dec={},nome='';
 $('url').href=D.url;
 const aviso=t=>$('aviso').textContent=t,ch=()=>'aleppo:'+D.coluna+':'+nome;
 const guarda=()=>{try{localStorage.setItem(ch(),JSON.stringify(dec))}catch(e){}};

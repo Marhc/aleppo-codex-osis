@@ -8,7 +8,7 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.88">
 <verse osisID="Ps.88.1"><milestone type="line" n="3"/>שיר מזמור לבני קרח <milestone type="line" n="4"/>למנצח על מחלת לענות <milestone type="line" n="5"/>משכיל <milestone type="line" n="6"/>להימן האזרחי</verse>
-<verse osisID="Ps.88.2"><milestone type="line" n="7"/>יהוה אלהי ישועתי <milestone type="line" n="8"/>יום צעקתי בלילה <seg type="x-duvidosa">נגדך</seg></verse>
+<verse osisID="Ps.88.2"><milestone type="line" n="7"/>יהוה אלהי ישועתי <milestone type="line" n="8"/>יום צעקתי בלילה נגדך</verse>
 <verse osisID="Ps.88.3"><milestone type="line" n="9"/>תבוא לפניך <milestone type="line" n="10"/>תפלתי הטה אזנך לרנתי</verse>
 <verse osisID="Ps.88.4"><milestone type="line" n="11"/>כי שבעה <milestone type="line" n="12"/>ברעות נפשי <milestone type="line" n="13"/><seg type="x-duvidosa">וחיי</seg> לשאול הגיעו</verse>
 <verse osisID="Ps.88.5"><milestone type="line" n="14"/>נחשבתי עם יורדי בור <milestone type="line" n="15"/>הייתי כגבר אין איל</verse>
@@ -22,7 +22,7 @@
 <verse osisID="Ps.88.13"><milestone type="line" n="37"/>היודע בחשך פלאך <milestone type="line" n="38"/>וצדקתך בארץ נשיה</verse>
 <verse osisID="Ps.88.14"><milestone type="line" n="39"/>ואני אליך <milestone type="line" n="40"/>יהוה שועתי <milestone type="line" n="41"/>ובבקר תפלתי <seg type="x-duvidosa">תקדמך</seg></verse>
 <verse osisID="Ps.88.15"><milestone type="line" n="42"/>למה יהוה תזנח נפשי <milestone type="line" n="43"/>תסתיר פניך ממני</verse>
-<verse osisID="Ps.88.16"><milestone type="line" n="44"/><seg type="x-duvidosa">עני</seg> אני וגוע מנער <milestone type="line" n="45"/>נשאתי אמיך אפונה</verse>
+<verse osisID="Ps.88.16"><milestone type="line" n="44"/>עני אני וגוע מנער <milestone type="line" n="45"/>נשאתי אמיך אפונה</verse>
 <verse osisID="Ps.88.17"><milestone type="line" n="46"/>עלי עברו חרוניך <milestone type="line" n="47"/>בעותיך צמתותני</verse>
 <verse osisID="Ps.88.18"><milestone type="line" n="48"/>סבוני כמים כל היום <milestone type="line" n="49"/>הקיפו עלי יחד</verse>
 <verse osisID="Ps.88.19"><milestone type="line" n="50"/>הרחקת ממני <milestone type="line" n="51"/>אהב ורע מידעי מחשך</verse>

@@ -7,12 +7,12 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.150">
-<verse osisID="Ps.150.1"><milestone type="line" n="19"/><seg type="x-duvidosa">הַלֲלוּ</seg> אֵל בְּקָדְשׁוֹ <milestone type="line" n="20"/><seg type="x-duvidosa">הַלְלוּהוּ</seg> <seg type="x-duvidosa">בִּרְקִיעַ</seg> <seg type="x-duvidosa">עֻזּוֹ</seg></verse>
-<verse osisID="Ps.150.2"><milestone type="line" n="21"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בִגְבוּרֹתָיו <milestone type="line" n="22"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> כְּרֹב גֻּדְלוֹ</verse>
-<verse osisID="Ps.150.3"><milestone type="line" n="23"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בְּתֵקַע שׁוֹפָר <milestone type="line" n="24"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בְּנֵבֶל וְכִנּוֹר</verse>
-<verse osisID="Ps.150.4"><milestone type="line" n="25"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> <seg type="x-duvidosa">בְתֹף</seg> וּמָחוֹל <milestone type="line" n="26"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בְּמִנִּים <seg type="x-duvidosa">וְעוּגָב</seg></verse>
-<verse osisID="Ps.150.5"><milestone type="line" n="27"/><seg type="x-duvidosa">הַלֲלוּהוּ</seg> בְצִלְצְלֵי <seg type="x-duvidosa">שָׁמַע</seg> <seg type="x-duvidosa">הַ<milestone type="line" n="28"/>לֲלוּהוּ</seg> בְּצִלְצְלֵי תְרוּעָה</verse>
-<verse osisID="Ps.150.6"><milestone type="line" n="29"/>כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ <milestone type="line" n="30"/><seg type="x-duvidosa">הַלֲלוּ</seg> <seg type="x-duvidosa">יָהּ<milestone type="line" n="31"/>טסִכמםהַפְּסוֹאפַּםחִמִטְמִית<milestone type="line" n="32"/>וּעֹשֹרםּשֹׁבֹעה</seg></verse>
+<verse osisID="Ps.150.1"><milestone type="line" n="19"/>הַלֲלוּ אֵל בְּקָדְשׁוֹ <milestone type="line" n="20"/>הַלְלוּהוּ <seg type="x-duvidosa">בִּרְקִיַעַ</seg> <seg type="x-duvidosa">עֻזּוֹ</seg></verse>
+<verse osisID="Ps.150.2"><milestone type="line" n="21"/>הַלֲלוּהוּ בִגְבוּרֹתָיו <milestone type="line" n="22"/>הַלֲלוּהוּ כְּרֹב גֻּדְלוֹ</verse>
+<verse osisID="Ps.150.3"><milestone type="line" n="23"/>הַלֲלוּהוּ בְּתֵקַע שׁוֹפָר <milestone type="line" n="24"/>הַלֲלוּהוּ בְּנֵבֶל וְכִנּוֹר</verse>
+<verse osisID="Ps.150.4"><milestone type="line" n="25"/>הַלֲלוּהוּ <seg type="x-duvidosa">בְּתֹף</seg> וּמָחוֹל <milestone type="line" n="26"/>הַלֲלוּהוּ בְּמִנִּים <seg type="x-duvidosa">וְעֻגָב</seg></verse>
+<verse osisID="Ps.150.5"><milestone type="line" n="27"/>הַלֲלוּהוּ בְצִלְצְלֵי שָׁמַע הַ<milestone type="line" n="28"/>לֲלוּהוּ בְּצִלְצְלֵי תְרוּעָה</verse>
+<verse osisID="Ps.150.6"><milestone type="line" n="29"/>כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ <milestone type="line" n="30"/>הַלֲלוּ <seg type="x-duvidosa">יָהּ<milestone type="line" n="31"/>טסִכמםהַפְּסוֹאפַּםחִמִטְמִית<milestone type="line" n="32"/>וּעֹשֹרםּשֹׁבֹעה</seg></verse>
 </chapter>
 </div>
 </osisText>

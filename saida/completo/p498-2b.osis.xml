@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.49">
-<verse osisID="Ps.49.1"><milestone type="line" n="20"/>לַמְנַצֵּ֬חַ׀ לִבְנֵי־<seg type="x-duvidosa">קֹ֬רַח</seg> מִזְמֽוֹר</verse>
+<verse osisID="Ps.49.1"><milestone type="line" n="20"/>לַמְנַצֵּ֬חַ׀ לִבְנֵי־קֹ֬רַח מִזְמֽוֹר</verse>
 <verse osisID="Ps.49.2"><milestone type="line" n="21"/>שִׁמְעוּ־זֹ֭את כָּל־הָעַמִּ֑ים <milestone type="line" n="22"/>הַ֝אֲזִ֗ינוּ כָּל־יֹ֥שְׁבֵי <milestone type="line" n="23"/>חָֽלֶד</verse>
 <verse osisID="Ps.49.3">גַּם־בְּנֵ֣י אָ֭דָם <milestone type="line" n="24"/>גַּם־בְּנֵי־אִ֑ישׁ יַ֗֝חַד <milestone type="line" n="25"/>עָשִׁ֥יר וְאֶבְיֽוֹן</verse>
 <verse osisID="Ps.49.4"><milestone type="line" n="26"/>פִּ֭י יְדַבֵּ֣ר חָכְמ֑וֹת <milestone type="line" n="27"/>וְהָג֖וּת לִבִּ֣י תְבוּנֽוֹת</verse>
@@ -18,9 +18,9 @@
 <verse osisID="Ps.49.9">וְ֭יֵקַר פִּדְי֥וֹן נַפְשָׁ֗ם <milestone type="line" n="37"/>וְחָדַ֥ל לְעוֹלָֽם</verse>
 <verse osisID="Ps.49.10"><milestone type="line" n="38"/>וִיחִי־ע֥וֹד לָנֶ֑צַח <milestone type="line" n="39"/>לֹ֖א יִרְאֶ֣ה הַשָּֽׁחַת</verse>
 <verse osisID="Ps.49.11"><milestone type="line" n="40"/>כִּ֤י יִרְאֶ֨ה׀ חֲכָ֘מִ֤ים <milestone type="line" n="41"/>יָמ֗וּתוּ יַ֤חַד <milestone type="line" n="42"/>כְּסִ֣יל וָבַ֣עַר יֹאבֵ֑דוּ <milestone type="line" n="43"/>וְעָזְב֖וּ <milestone type="line" n="44"/>לַאֲחֵרִ֣ים חֵילָֽם</verse>
-<verse osisID="Ps.49.12"><milestone type="line" n="45"/>קִרְבָּ֤ם בָּתֵּ֨ימוֹ׀ לְֽעוֹלָ֗ם <milestone type="line" n="46"/>מִ֭שְׁכְּנֹתָם <seg type="x-duvidosa">לְד֣ר</seg> וָדֹ֑ר <milestone type="line" n="47"/>קָרְא֥וּ בִ֝שְׁמוֹתָ֗ם <milestone type="line" n="48"/>עֲלֵ֣י אֲדָמֽוֹת</verse>
-<verse osisID="Ps.49.13"><milestone type="line" n="49"/>וְאָדָ֣ם בִּ֭יקָר בַּל־יָלִ֑ין <milestone type="line" n="50"/>נִמְשַׁ֖ל <seg type="x-duvidosa">כַּבְּהֵמ֣וֹת</seg> נִדְמֽוּ</verse>
-<verse osisID="Ps.49.14"><milestone type="line" n="51"/>זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ <milestone type="line" n="52"/><seg type="x-duvidosa">וְאַחֲרֵיהֶ֓ם׀</seg> בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה</verse>
+<verse osisID="Ps.49.12"><milestone type="line" n="45"/>קִרְבָּ֤ם בָּתֵּ֨ימוֹ׀ לְֽעוֹלָ֗ם <milestone type="line" n="46"/>מִ֭שְׁכְּנֹתָם לְד֣וֹר וָדֹ֑ר <milestone type="line" n="47"/>קָרְא֥וּ בִ֝שְׁמוֹתָ֗ם <milestone type="line" n="48"/>עֲלֵ֣י אֲדָמֽוֹת</verse>
+<verse osisID="Ps.49.13"><milestone type="line" n="49"/>וְאָדָ֣ם בִּ֭יקָר בַּל־יָלִ֑ין <milestone type="line" n="50"/>נִמְשַׁ֖ל כַּבְּהֵמ֣וֹת נִדְמֽוּ</verse>
+<verse osisID="Ps.49.14"><milestone type="line" n="51"/>זֶ֣ה דַ֭רְכָּם כֵּ֣סֶל לָ֑מוֹ <milestone type="line" n="52"/>וְאַחֲרֵיהֶ֓ם׀ בְּפִיהֶ֖ם יִרְצ֣וּ סֶֽלָה</verse>
 <verse osisID="Ps.49.15"><milestone type="line" n="53"/>כַּצֹּ֤אן׀ לִֽשְׁא֣וֹ</verse>
 </chapter>
 </div>

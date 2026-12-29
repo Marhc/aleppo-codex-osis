@@ -8,7 +8,7 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.65">
 <verse osisID="Ps.65.1"><milestone type="line" n="47"/>למנצח מזמור לדוד שיר</verse>
-<verse osisID="Ps.65.2"><milestone type="line" n="48"/>לך <seg type="x-duvidosa">דמיה</seg> <seg type="x-duvidosa">תהלה</seg> <milestone type="line" n="49"/><seg type="x-duvidosa">אלהים</seg> בציון ולך ישלם נדר</verse>
+<verse osisID="Ps.65.2"><milestone type="line" n="48"/>לך דמיה תהלה <milestone type="line" n="49"/><seg type="x-duvidosa">אלהים</seg> בציון ולך ישלם נדר</verse>
 <verse osisID="Ps.65.3"><milestone type="line" n="50"/>שמע תפלה <milestone type="line" n="51"/>עדיך כל בשר יבאו</verse>
 </chapter>
 </div>

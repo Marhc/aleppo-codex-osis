@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.87">
-<verse osisID="Ps.87.7"><milestone type="line" n="1"/>ושרים <seg type="x-duvidosa">כחללים</seg> <milestone type="line" n="2"/>כל <seg type="x-duvidosa">מעיני</seg> בך</verse>
+<verse osisID="Ps.87.7"><milestone type="line" n="1"/>ושרים כחללים <milestone type="line" n="2"/>כל מעיני בך</verse>
 </chapter>
 </div>
 </osisText>

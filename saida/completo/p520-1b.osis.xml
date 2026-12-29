@@ -7,15 +7,15 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.98">
-<verse osisID="Ps.98.1"><milestone type="line" n="29"/>מִזְמ֡וֹר שִׁ֤ירוּ <seg type="x-duvidosa">לַיהוָ֨ה׀</seg> <milestone type="line" n="30"/>שִׁ֣יר חָ֭דָשׁ כִּֽי־<milestone type="line" n="31"/>נִפְלָא֣וֹת עָשָׂ֑ה <milestone type="line" n="32"/><seg type="x-duvidosa">הוֹשִׁיעָה־</seg>לּ֥וֹ יְ֝מִינ֗וֹ <milestone type="line" n="33"/>וּזְר֥וֹעַ קָדְשֽׁוֹ</verse>
+<verse osisID="Ps.98.1"><milestone type="line" n="29"/>מִזְמ֡וֹר שִׁ֤ירוּ לַיהוָ֨ה׀ <milestone type="line" n="30"/>שִׁ֣יר חָ֭דָשׁ כִּֽי־<milestone type="line" n="31"/>נִפְלָא֣וֹת עָשָׂ֑ה <milestone type="line" n="32"/>הוֹשִׁיעָה־לּ֥וֹ יְ֝מִינ֗וֹ <milestone type="line" n="33"/>וּזְר֥וֹעַ קָדְשֽׁוֹ</verse>
 <verse osisID="Ps.98.2"><milestone type="line" n="34"/>הוֹדִ֣יעַ יְ֭הוָה יְשׁוּעָת֑וֹ <milestone type="line" n="35"/>לְעֵינֵ֥י הַ֝גּוֹיִ֗ם גִּלָּ֥ה <milestone type="line" n="36"/>צִדְקָתֽוֹ</verse>
-<verse osisID="Ps.98.3">זָ֘כַ֤ר חַסְדּ֨וֹ׀ <milestone type="line" n="37"/><seg type="x-duvidosa">וֶֽאֱמוּנָתוֹ֮</seg> לְבֵ֪ית יִשְׂרָ֫אֵ֥ל <milestone type="line" n="38"/>רָא֥וּ כָל־אַפְסֵי־<milestone type="line" n="39"/>אָ֑רֶץ אֵ֗֝ת יְשׁוּעַ֥ת <milestone type="line" n="40"/>אֱלֹהֵֽינוּ</verse>
+<verse osisID="Ps.98.3">זָ֘כַ֤ר חַסְדּ֨וֹ׀ <milestone type="line" n="37"/>וֶֽאֱמוּנָתוֹ֮ לְבֵ֪ית יִשְׂרָ֫אֵ֥ל <milestone type="line" n="38"/>רָא֥וּ כָל־אַפְסֵי־<milestone type="line" n="39"/>אָ֑רֶץ אֵ֗֝ת יְשׁוּעַ֥ת <milestone type="line" n="40"/>אֱלֹהֵֽינוּ</verse>
 <verse osisID="Ps.98.4">הָרִ֣יעוּ לַ֭יהוָה <milestone type="line" n="41"/>כָּל־הָאָ֑רֶץ <milestone type="line" n="42"/>פִּצְח֖וּ וְרַנְּנ֣וּ וְזַמֵּֽרוּ</verse>
 <verse osisID="Ps.98.5"><milestone type="line" n="43"/>זַמְּר֣וּ <milestone type="line" n="44"/>לַיהוָ֣ה בְּכִנּ֑וֹר <milestone type="line" n="45"/>בְּ֝כִנּ֗וֹר וְק֣וֹל זִמְרָֽה</verse>
 <verse osisID="Ps.98.6"><milestone type="line" n="46"/>בַּ֭חֲצֹ֣צְרוֹת וְק֣וֹל שׁוֹפָ֑ר <milestone type="line" n="47"/>הָ֝רִ֗יעוּ לִפְנֵ֤י׀ <milestone type="line" n="48"/>הַמֶּ֬לֶךְ יְהוָֽה</verse>
 <verse osisID="Ps.98.7"><milestone type="line" n="49"/>יִרְעַ֣ם הַ֭יָּם וּמְלֹא֑וֹ <milestone type="line" n="50"/>תֵּ֝בֵ֗ל וְיֹ֣שְׁבֵי בָֽהּ</verse>
-<verse osisID="Ps.98.8"><milestone type="line" n="51"/>נְהָר֥וֹת יִמְחֲאוּ־כָ֑ף <milestone type="line" n="52"/>יַ֗֝חַד הָרִ֥ים <seg type="x-duvidosa">יְרַנֵּנוּ</seg></verse>
-<verse osisID="Ps.98.9"><milestone type="line" n="53"/><seg type="x-duvidosa">לִֽפְנֵי־</seg>יְהוָ֗ה כִּ֥י בָא֮ <milestone type="line" n="54"/><seg type="x-duvidosa">לִשְׁפֹּ֪ט</seg> הָ֫אָ֥רֶץ <milestone type="line" n="55"/>יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק</verse>
+<verse osisID="Ps.98.8"><milestone type="line" n="51"/>נְהָר֥וֹת יִמְחֲאוּ־כָ֑ף <milestone type="line" n="52"/>יַ֗֝חַד הָרִ֥ים <seg type="x-duvidosa">יְרַנֵּנ֥וּ</seg></verse>
+<verse osisID="Ps.98.9"><milestone type="line" n="53"/><seg type="x-duvidosa">לִֽפְֽנֵי־</seg>יְהוָ֗ה כִּ֥י בָא֮ <milestone type="line" n="54"/>לִשְׁפֹּ֪ט הָ֫אָ֥רֶץ <milestone type="line" n="55"/>יִשְׁפֹּֽט־תֵּבֵ֥ל בְּצֶ֑דֶק</verse>
 </chapter>
 </div>
 </osisText>

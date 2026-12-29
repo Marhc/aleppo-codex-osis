@@ -8,10 +8,10 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.124">
 <verse osisID="Ps.124.1"><milestone type="line" n="39"/>שִׁ֥יר הַֽמַּעֲל֗וֹת לְדָ֫וִ֥ד <milestone type="line" n="40"/>לוּלֵ֣י יְ֭הוָה שֶׁהָ֣יָה לָ֑נוּ <milestone type="line" n="41"/>יֹאמַר־נָ֝א יִשְׂרָאֵֽל</verse>
-<verse osisID="Ps.124.2"><milestone type="line" n="42"/>לוּלֵ֣י יְ֭הוָה <seg type="x-duvidosa">שֶׁהָ֣יָה</seg> לָ֑נוּ <milestone type="line" n="43"/>בְּק֖וּם עָלֵ֣ינוּ אָדָֽם</verse>
+<verse osisID="Ps.124.2"><milestone type="line" n="42"/>לוּלֵ֣י יְ֭הוָה שֶׁהָ֣יָה לָ֑נוּ <milestone type="line" n="43"/>בְּק֖וּם עָלֵ֣ינוּ אָדָֽם</verse>
 <verse osisID="Ps.124.3"><milestone type="line" n="44"/>אֲ֭זַי חַיִּ֣ים בְּלָע֑וּנוּ <milestone type="line" n="45"/>בַּחֲר֖וֹת אַפָּ֣ם בָּֽנוּ</verse>
 <verse osisID="Ps.124.4"><milestone type="line" n="46"/>אֲ֭זַי הַמַּ֣יִם שְׁטָפ֑וּנוּ <milestone type="line" n="47"/>נַ֗֜חְלָה עָבַ֥ר עַל־נַפְשֵֽׁנוּ</verse>
-<verse osisID="Ps.124.5"><milestone type="line" n="48"/>אֲ֭זַי <seg type="x-duvidosa">עָבַ֣ר</seg> עַל־נַפְשֵׁ֑נוּ <milestone type="line" n="49"/>הַ֝מַּ֗יִם <seg type="x-duvidosa">הַזֵּידוֹנִֽים</seg></verse>
+<verse osisID="Ps.124.5"><milestone type="line" n="48"/>אֲ֭זַי עָבַ֣ר עַל־נַפְשֵׁ֑נוּ <milestone type="line" n="49"/>הַ֝מַּ֗יִם הַזֵּידוֹנִֽים</verse>
 </chapter>
 </div>
 </osisText>

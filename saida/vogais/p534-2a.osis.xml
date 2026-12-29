@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.127">
-<verse osisID="Ps.127.2"><milestone type="line" n="1"/>שָׁוְא לָכֶם <seg type="x-duvidosa">מַשְׁכִּימֵי</seg> <seg type="x-duvidosa">קוּם</seg> <milestone type="line" n="2"/>מְאַחֲרֵי שֶׁבֶת <milestone type="line" n="3"/>אֹכְלֵי לֶחֶם הָעֲצָבִים <milestone type="line" n="4"/>כֵּן יִתֵּן לִידִידוֹ שֵׁנָא</verse>
+<verse osisID="Ps.127.2"><milestone type="line" n="1"/>שָׁוְא לָכֶם <seg type="x-duvidosa">מַשְׁכִּימֵי</seg> קוּם <milestone type="line" n="2"/>מְאַחֲרֵי שֶׁבֶת <milestone type="line" n="3"/>אֹכְלֵי לֶחֶם הָעֲצָבִים <milestone type="line" n="4"/>כֵּן יִתֵּן לִידִידוֹ שֵׁנָא</verse>
 <verse osisID="Ps.127.3"><milestone type="line" n="5"/>הִנֵּה נַחֲלַת יְהוָה בָּנִים <milestone type="line" n="6"/>שָׂכָר פְּרִי הַבָּטֶן</verse>
 <verse osisID="Ps.127.4"><milestone type="line" n="7"/>כְּחִצִּים בְּיַד גִּבּוֹר <milestone type="line" n="8"/>כֵּן בְּנֵי הַנְּעוּרִים</verse>
-<verse osisID="Ps.127.5"><milestone type="line" n="9"/>אַשְׁרֵי הַגֶּבֶר אֲשֶׁר מִלֵּא <milestone type="line" n="10"/>אֶת אַשְׁפָּתוֹ <milestone type="line" n="11"/>מֵהֶם <seg type="x-duvidosa">לֹא</seg> יֵבֹשׁוּ <milestone type="line" n="12"/>כִּי יְדַבְּרוּ אֶת אוֹיְבִים בַּשָּׁעַר</verse>
+<verse osisID="Ps.127.5"><milestone type="line" n="9"/>אַשְׁרֵי הַגֶּבֶר אֲשֶׁר מִלֵּא <milestone type="line" n="10"/>אֶת אַשְׁפָּתוֹ <milestone type="line" n="11"/>מֵהֶם לֹא יֵבֹשׁוּ <milestone type="line" n="12"/>כִּי יְדַבְּרוּ אֶת אוֹיְבִים בַּשָּׁעַר</verse>
 </chapter>
 </div>
 </osisText>

@@ -7,13 +7,13 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.104">
-<verse osisID="Ps.104.1"><milestone type="line" n="33"/><seg type="x-duvidosa">בָּרֲַכִי</seg> נַפְשִׁי אֶת יְהוָה <milestone type="line" n="34"/>יְהוָה אֱלֹהַי גָּדַלְתָּ <milestone type="line" n="35"/>מְּאֹד הוֹד וְהָדָר לָבָשְׁתָּ</verse>
+<verse osisID="Ps.104.1"><milestone type="line" n="33"/>בָּרֲַכִי נַפְשִׁי אֶת יְהוָה <milestone type="line" n="34"/>יְהוָה אֱלֹהַי גָּדַלְתָּ <milestone type="line" n="35"/>מְּאֹד הוֹד וְהָדָר לָבָשְׁתָּ</verse>
 <verse osisID="Ps.104.2">עֹטֶ<milestone type="line" n="36"/>ה אוֹר כַּשַּׂלְמָה <milestone type="line" n="37"/>נוֹטֶה שָׁמַיִם כַּיְרִיעָה</verse>
-<verse osisID="Ps.104.3"><milestone type="line" n="38"/><seg type="x-duvidosa">הַמֲקָרֶה</seg> בַמַּיִם <milestone type="line" n="39"/><seg type="x-duvidosa">עֲלִיּוֹתָיו</seg> הַשָּׂם עָבִים <milestone type="line" n="40"/>רְכוּבוֹ <seg type="x-duvidosa">הַמֲהַלֵּךְ</seg> עַל <milestone type="line" n="41"/>כַּנְפֵי רוּחַ</verse>
+<verse osisID="Ps.104.3"><milestone type="line" n="38"/>הַמֲקָרֶה בַמַּיִם <milestone type="line" n="39"/><seg type="x-duvidosa">עֲלִיּוֹתָיו</seg> הַשָּׂם עָבִים <milestone type="line" n="40"/>רְכוּבוֹ הַמֲהַלֵּךְ עַל <milestone type="line" n="41"/>כַּנְפֵי רוּחַ</verse>
 <verse osisID="Ps.104.4"><milestone type="line" n="42"/>עֹשֶׂה מַלְאָכָיו רוּחוֹת <milestone type="line" n="43"/>מְשָׁרְתָיו אֵשׁ לֹהֵט</verse>
 <verse osisID="Ps.104.5"><milestone type="line" n="44"/>יָסַד אֶרֶץ עַל <milestone type="line" n="45"/>מְכוֹנֶיהָ בַּל תִּמּוֹט <milestone type="line" n="46"/>עוֹלָם וָעֶד</verse>
 <verse osisID="Ps.104.6"><milestone type="line" n="47"/>תְּהוֹם כַּלְּבוּשׁ כִּסִּיתוֹ <milestone type="line" n="48"/>עַל הָרִים <seg type="x-duvidosa">יַעַמְדוּ</seg> <milestone type="line" n="49"/>מָיִם</verse>
-<verse osisID="Ps.104.7"><seg type="x-duvidosa">מִן</seg> גַּעֲרָתְךָ יְנוּסוּן <milestone type="line" n="50"/>מִן קוֹל רַעַמְךָ <milestone type="line" n="51"/>יֵחָפֵזוּן</verse>
+<verse osisID="Ps.104.7">מִן גַּעֲרָתְךָ יְנוּסוּן <milestone type="line" n="50"/>מִן קוֹל רַעַמְךָ <milestone type="line" n="51"/>יֵחָפֵזוּן</verse>
 <verse osisID="Ps.104.8"><milestone type="line" n="52"/>יַעֲלוּ הָרִים יֵרְדוּ בְקָעוֹת <milestone type="line" n="53"/>אֶל מְקוֹם זֶה <seg type="x-duvidosa">יָסַדְתָּ</seg> לָהֶם</verse>
 <verse osisID="Ps.104.9"><milestone type="line" n="54"/>גְּבוּל שַׂמְתָּ</verse>
 </chapter>

@@ -7,14 +7,14 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.89"><milestone type="line" n="33"/>לְעוֹלָ֥ם <seg type="x-duvidosa">יְהָֹ֑וָ֑ה</seg> <milestone type="line" n="34"/>דְּ֝בָרְךָ֗ נִצָּ֥ב בַּשָּׁמָֽיִם</verse>
-<verse osisID="Ps.119.90"><milestone type="line" n="35"/><seg type="x-duvidosa">לְדֹ֣ר</seg> <seg type="x-duvidosa">וֹדֹר</seg> אֱמוּנָתֶ֑ךָ <milestone type="line" n="36"/>כּוֹנַ֥נְתָּ <seg type="x-duvidosa">אֶ֗֝רֶץ</seg> וַֽתַּעֲמֹֽד</verse>
-<verse osisID="Ps.119.91"><milestone type="line" n="37"/><seg type="x-duvidosa">לְֽ֭מִשְׁפָּטֶיךָ</seg> עָמְד֣וּ הַיּ֑וֹם <milestone type="line" n="38"/>כִּ֖י <seg type="x-duvidosa">הַכֹּ֣ל</seg> עֲבָדֶֽיךָ</verse>
-<verse osisID="Ps.119.92"><milestone type="line" n="39"/>לוּלֵ֣י ת֭וֹרָתְךָ שַׁעֲשֻׁעָ֑י <milestone type="line" n="40"/>אָ֗֝ז אָבַ֥דְתִּי <seg type="x-duvidosa">בְעָנְיִֽי</seg></verse>
+<verse osisID="Ps.119.89"><milestone type="line" n="33"/>לְעוֹלָ֥ם <seg type="x-duvidosa">יְהָֹ֑ה</seg> <milestone type="line" n="34"/>דְּ֝בָרְךָ֗ נִצָּ֥ב בַּשָּׁמָֽיִם</verse>
+<verse osisID="Ps.119.90"><milestone type="line" n="35"/><seg type="x-duvidosa">לְדֹ֣ר</seg> <seg type="x-duvidosa">וֹדֹר</seg> אֱמוּנָתֶ֑ךָ <milestone type="line" n="36"/>כּוֹנַ֥נְתָּ אֶ֗֝רֶץ וַֽתַּעֲמֹֽד</verse>
+<verse osisID="Ps.119.91"><milestone type="line" n="37"/>לְֽ֭מִשְׁפָּטֶיךָ עָמְד֣וּ הַיּ֑וֹם <milestone type="line" n="38"/>כִּ֖י הַכֹּ֣ל עֲבָדֶֽיךָ</verse>
+<verse osisID="Ps.119.92"><milestone type="line" n="39"/>לוּלֵ֣י ת֭וֹרָתְךָ שַׁעֲשֻׁעָ֑י <milestone type="line" n="40"/>אָ֗֝ז אָבַ֥דְתִּי בְעָנְיִֽי</verse>
 <verse osisID="Ps.119.93"><milestone type="line" n="41"/><seg type="x-duvidosa">לְ֭עוֹלָם</seg> לֹא־אֶשְׁכַּ֣ח פִּקּוּדֶ֑יךָ <milestone type="line" n="42"/>כִּ֥י בָ֗֝ם חִיִּיתָֽנִי</verse>
 <verse osisID="Ps.119.94"><milestone type="line" n="43"/><seg type="x-duvidosa">לְךָ־</seg>אֲ֭נִי הוֹשִׁיעֵ֑נִי <milestone type="line" n="44"/>כִּ֖י פִקּוּדֶ֣יךָ דָרָֽשְׁתִּי</verse>
-<verse osisID="Ps.119.95"><milestone type="line" n="45"/>לִ֤י קִוּ֣וּ רְשָׁעִ֣ים <seg type="x-duvidosa">לְאַבְּדֵ֑נִי</seg> <milestone type="line" n="46"/>עֵ֝דֹתֶ֗יךָ אֶתְבּוֹנָֽן</verse>
-<verse osisID="Ps.119.96"><milestone type="line" n="47"/><seg type="x-duvidosa">לְֽכָל</seg> תִּ֭כְלָה רָאִ֣יתִי קֵ֑ץ</verse>
+<verse osisID="Ps.119.95"><milestone type="line" n="45"/>לִ֤י קִוּ֣וּ רְשָׁעִ֣ים לְאַבְּדֵ֑נִי <milestone type="line" n="46"/>עֵ֝דֹתֶ֗יךָ אֶתְבּוֹנָֽן</verse>
+<verse osisID="Ps.119.96"><milestone type="line" n="47"/>לְֽכָל תִּ֭כְלָה רָאִ֣יתִי קֵ֑ץ</verse>
 </chapter>
 </div>
 </osisText>

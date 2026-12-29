@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.77">
-<verse osisID="Ps.77.17"><milestone type="line" n="1"/>רָ֘א֤וּךָ מַּ֨יִם׀ <seg type="x-duvidosa">אֱֽלֹהִ֗ים</seg> <milestone type="line" n="2"/>רָא֣וּךָ מַּ֣יִם יָחִ֑ילוּ <milestone type="line" n="3"/>אַ֗֝ף יִרְגְּז֥וּ תְהֹמֽוֹת</verse>
+<verse osisID="Ps.77.17"><milestone type="line" n="1"/>רָ֘א֤וּךָ מַּ֨יִם׀ <seg type="x-duvidosa">אֱלֹהִ֗ים</seg> <milestone type="line" n="2"/>רָא֣וּךָ מַּ֣יִם יָחִ֑ילוּ <milestone type="line" n="3"/>אַ֗֝ף יִרְגְּז֥וּ תְהֹמֽוֹת</verse>
 <verse osisID="Ps.77.18"><milestone type="line" n="4"/>זֹ֤רְמוּ מַ֨יִם׀ עָב֗וֹת <milestone type="line" n="5"/>ק֭וֹל נָתְנ֣וּ שְׁחָקִ֑ים <milestone type="line" n="6"/>אַף־חֲ֝צָצֶ֗יךָ יִתְהַלָּֽכוּ</verse>
 <verse osisID="Ps.77.19"><milestone type="line" n="7"/>ק֤וֹל רַעַמְךָ֨׀ בַּגַּלְגַּ֗ל <milestone type="line" n="8"/>הֵאִ֣ירוּ בְרָקִ֣ים תֵּבֵ֑ל <milestone type="line" n="9"/>רָגְזָ֖ה וַתִּרְעַ֣שׁ הָאָֽרֶץ</verse>
 <verse osisID="Ps.77.20"><milestone type="line" n="10"/>בַּיָּ֤ם דַּרְכֶּ֗ךָ <seg type="x-ketiv">וּֽ֭שְׁבִילְיךָ</seg><note type="variant" subType="x-incerta"><catchWord>ושביליך</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="11"/>בְּמַ֣יִם רַבִּ֑ים <milestone type="line" n="12"/>וְ֝עִקְּבוֹתֶ֗יךָ לֹ֣א נֹדָֽעוּ</verse>

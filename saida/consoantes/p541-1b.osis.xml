@@ -7,12 +7,12 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.150">
-<verse osisID="Ps.150.1"><milestone type="line" n="19"/><seg type="x-duvidosa">הללו</seg> אל בקדשו <milestone type="line" n="20"/><seg type="x-duvidosa">הללוהו</seg> <seg type="x-duvidosa">ברקיע</seg> <seg type="x-duvidosa">עזו</seg></verse>
-<verse osisID="Ps.150.2"><milestone type="line" n="21"/><seg type="x-duvidosa">הללוהו</seg> בגבורתיו <milestone type="line" n="22"/><seg type="x-duvidosa">הללוהו</seg> כרב גדלו</verse>
-<verse osisID="Ps.150.3"><milestone type="line" n="23"/><seg type="x-duvidosa">הללוהו</seg> בתקע שופר <milestone type="line" n="24"/><seg type="x-duvidosa">הללוהו</seg> בנבל וכנור</verse>
-<verse osisID="Ps.150.4"><milestone type="line" n="25"/><seg type="x-duvidosa">הללוהו</seg> <seg type="x-duvidosa">בתף</seg> ומחול <milestone type="line" n="26"/><seg type="x-duvidosa">הללוהו</seg> במנים <seg type="x-duvidosa">ועוגב</seg></verse>
-<verse osisID="Ps.150.5"><milestone type="line" n="27"/><seg type="x-duvidosa">הללוהו</seg> בצלצלי <seg type="x-duvidosa">שמע</seg> <seg type="x-duvidosa">ה<milestone type="line" n="28"/>ללוהו</seg> בצלצלי תרועה</verse>
-<verse osisID="Ps.150.6"><milestone type="line" n="29"/>כל הנשמה תהלל יה <milestone type="line" n="30"/><seg type="x-duvidosa">הללו</seg> <seg type="x-duvidosa">יה<milestone type="line" n="31"/>טסכמםהפסואפםחמטמית<milestone type="line" n="32"/>ועשרםשבעה</seg></verse>
+<verse osisID="Ps.150.1"><milestone type="line" n="19"/>הללו אל בקדשו <milestone type="line" n="20"/>הללוהו <seg type="x-duvidosa">ברקיע</seg> <seg type="x-duvidosa">עזו</seg></verse>
+<verse osisID="Ps.150.2"><milestone type="line" n="21"/>הללוהו בגבורתיו <milestone type="line" n="22"/>הללוהו כרב גדלו</verse>
+<verse osisID="Ps.150.3"><milestone type="line" n="23"/>הללוהו בתקע שופר <milestone type="line" n="24"/>הללוהו בנבל וכנור</verse>
+<verse osisID="Ps.150.4"><milestone type="line" n="25"/>הללוהו <seg type="x-duvidosa">בתף</seg> ומחול <milestone type="line" n="26"/>הללוהו במנים <seg type="x-duvidosa">ועגב</seg></verse>
+<verse osisID="Ps.150.5"><milestone type="line" n="27"/>הללוהו בצלצלי שמע ה<milestone type="line" n="28"/>ללוהו בצלצלי תרועה</verse>
+<verse osisID="Ps.150.6"><milestone type="line" n="29"/>כל הנשמה תהלל יה <milestone type="line" n="30"/>הללו <seg type="x-duvidosa">יה<milestone type="line" n="31"/>טסכמםהפסואפםחמטמית<milestone type="line" n="32"/>ועשרםשבעה</seg></verse>
 </chapter>
 </div>
 </osisText>

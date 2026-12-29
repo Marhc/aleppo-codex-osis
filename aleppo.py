@@ -16,7 +16,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   examinar COLUNA     manda ao examinador do arranjo os pontos que a triagem não resolveu
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
-  primeira LIVRO [DE-ATÉ]  escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário; DE-ATÉ: só estas páginas do PDF
+  primeira LIVRO [PÁGINAS] escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário; PÁGINAS: só estas do PDF, como 489,491-494
   diferencas LIVRO    palavras do texto pronto com letra ou vogal diferente do controle, para a conferência gramatical
   segunda LIVRO       escreve a issue que chama um segundo revisor para o livro, em JSON
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
@@ -717,7 +717,7 @@ def ouvir_prosa(col, div):
             d.update(_valor=''.join(map(grupo, a)), certeza=PROSA_HATEF, _prosa='hatef')
 
 
-PROSA_NOME, PROSA_HATEF = .9, .6      # o ḥatef vai todo a revisão, até haver bastantes respostas; do Nome vai uma amostra
+PROSA_NOME, PROSA_HATEF = .9, .9      # dos dois vai a revisão só uma amostra: uma pessoa confirmou os 12 ḥatef dos Salmos 1 a 14
 
 
 def divergencias(col, dados=None):
@@ -1854,8 +1854,14 @@ def pagina_livro(livro, ev=None, primeira=False):
     limpa = lambda t: ''.join(grupo(dict(s, s=s['s'] - F)) for s in ler_sinais('' if t in ('', '∅') else t))
     amostra = set()
     if primeira:
-        regra = [d['id'] for n in livro['colunas'].split() for d in triar(cols[n], divergencias(cols[n]), ev) if d.get('_segue_a') or d.get('_prosa') == 'nome']
-        amostra = set(sorted(regra, key=lambda i: sha256(i.encode()))[:AMOSTRA_A])
+        # de cada regra, e do que só passou da marca por causa do examinador
+        regra = {}
+        for n in livro['colunas'].split():
+            for d in triar(cols[n], divergencias(cols[n]), ev):
+                q = 'a' if d.get('_segue_a') else d.get('_prosa') or (arranjo(cols[n]).get('prosa') and d.get('triagem') == 'certeza' and d['certeza_leitores'] < d['_marca'] <= d['certeza'] and 'exame')
+                if q:
+                    regra.setdefault(q, []).append(d['id'])
+        amostra = {i for q in regra.values() for i in sorted(q, key=lambda i: sha256(i.encode()))[:AMOSTRA_A]}
     for n in livro['colunas'].split():
         col = cols[n]
         dados = preparar(col)
@@ -2354,8 +2360,8 @@ def main(a):
         os.makedirs(P('revisao', 'primeira'), exist_ok=True)
         x = next(x for x in livros_sozinhos(True) + livros() if x['livro'] == r[0])
         if r[1:]:                                           # só as colunas destas páginas do PDF: um lote de cada vez
-            de, ate = map(int, r[1].split('-'))
-            x = dict(x, colunas=' '.join(c for c in x['colunas'].split() if (m := re.match(r'p(\d+)-', c)) and de <= int(m[1]) <= ate))
+            pgs = {n for q in r[1].split(',') for n in range(int(q.split('-')[0]), int(q.split('-')[-1]) + 1)}
+            x = dict(x, colunas=' '.join(c for c in x['colunas'].split() if (m := re.match(r'p(\d+)-', c)) and int(m[1]) in pgs))
         gravar(P('revisao', 'primeira', r[0] + '.html'), pagina_livro(x, {}, True))
     elif cmd == 'livro' and len(r) == 1:
         for caminho, texto in saidas_livro(next(x for x in livros() + livros_sozinhos() if x['livro'] == r[0])):

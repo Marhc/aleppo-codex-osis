@@ -7,13 +7,13 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.48">
-<verse osisID="Ps.48.1"><milestone type="line" n="36"/>שִׁ֥יר <seg type="x-duvidosa">מִ֝זְמוֹר</seg> לִבְנֵי־קֹֽרַח</verse>
+<verse osisID="Ps.48.1"><milestone type="line" n="36"/>שִׁ֥יר מִ֝זְמ֗וֹר לִבְנֵי־קֹֽרַח</verse>
 <verse osisID="Ps.48.2"><milestone type="line" n="37"/>גָּ֘ד֤וֹל יְהוָ֣ה וּמְהֻלָּ֣ל מְאֹ֑ד <milestone type="line" n="38"/>בְּעִ֥יר אֱ֝לֹהֵ֗ינוּ <milestone type="line" n="39"/>הַר־קָדְשֽׁוֹ</verse>
 <verse osisID="Ps.48.3"><milestone type="line" n="40"/>יְפֵ֥ה נוֹף֮ מְשׂ֪וֹשׂ כָּל־הָ֫אָ֥רֶץ <milestone type="line" n="41"/>הַר־צִ֭יּוֹן יַרְכְּתֵ֣י צָפ֑וֹן <milestone type="line" n="42"/>קִ֝רְיַ֗ת מֶ֣לֶךְ רָֽב</verse>
 <verse osisID="Ps.48.4"><milestone type="line" n="43"/>אֱלֹהִ֥ים בְּאַרְמְנוֹתֶ֗יהָ <milestone type="line" n="44"/>נוֹדַ֥ע לְמִשְׂגָּֽב</verse>
 <verse osisID="Ps.48.5"><milestone type="line" n="45"/>כִּֽי־הִנֵּ֣ה הַ֭מְּלָכִים <milestone type="line" n="46"/>נֽוֹעֲד֑וּ עָבְר֥וּ יַחְדָּֽו</verse>
 <verse osisID="Ps.48.6"><milestone type="line" n="47"/>הֵ֣מָּה רָ֭אוּ כֵּ֣ן תָּמָ֑הוּ <milestone type="line" n="48"/>נִבְהֲל֥וּ נֶחְפָּֽזוּ</verse>
-<verse osisID="Ps.48.7"><milestone type="line" n="49"/>רְ֭עָדָה אֲחָזָ֣תַם שָׁ֑ם <milestone type="line" n="50"/>חִ֗֝יל <seg type="x-duvidosa">כַּיּוֹלֵדָ֥ה</seg></verse>
+<verse osisID="Ps.48.7"><milestone type="line" n="49"/>רְ֭עָדָה אֲחָזָ֣תַם שָׁ֑ם <milestone type="line" n="50"/>חִ֗֝יל כַּיּוֹלֵדָ֥ה</verse>
 <verse osisID="Ps.48.8"><milestone type="line" n="51"/>בְּר֥וּחַ קָדִ֑ים <milestone type="line" n="52"/>תְּ֝שַׁבֵּ֗ר אֳנִיּ֥וֹת תַּרְשִֽׁישׁ</verse>
 </chapter>
 </div>

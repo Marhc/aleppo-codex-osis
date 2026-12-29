@@ -7,17 +7,17 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.34">
-<verse osisID="Ps.34.1"><milestone type="line" n="24"/>לדוד בשנותו <milestone type="line" n="25"/>את טעמו לפני אבימלך <milestone type="line" n="26"/><seg type="x-duvidosa">ויגרשהו</seg> וילך</verse>
-<verse osisID="Ps.34.2"><milestone type="line" n="27"/><seg type="x-duvidosa">אברכה</seg> את יהוה בכל <milestone type="line" n="28"/>עת תמיד תהלתו בפי</verse>
+<verse osisID="Ps.34.1"><milestone type="line" n="24"/>לדוד בשנותו <milestone type="line" n="25"/>את טעמו לפני אבימלך <milestone type="line" n="26"/>ויגרשהו וילך</verse>
+<verse osisID="Ps.34.2"><milestone type="line" n="27"/>אברכה את יהוה בכל <milestone type="line" n="28"/>עת תמיד תהלתו בפי</verse>
 <verse osisID="Ps.34.3"><milestone type="line" n="29"/>ביהוה תתהלל נפשי <milestone type="line" n="30"/>ישמעו ענוים וישמחו</verse>
-<verse osisID="Ps.34.4"><milestone type="line" n="31"/>גדלו ליהוה אתי <milestone type="line" n="32"/><seg type="x-duvidosa">ונרוממה</seg> שמו יחדו</verse>
+<verse osisID="Ps.34.4"><milestone type="line" n="31"/>גדלו ליהוה אתי <milestone type="line" n="32"/>ונרוממה שמו יחדו</verse>
 <verse osisID="Ps.34.5"><milestone type="line" n="33"/>דרשתי את יהוה <milestone type="line" n="34"/>וענני ומכל מגורותי <milestone type="line" n="35"/>הצילני</verse>
 <verse osisID="Ps.34.6">הביטו אליו <milestone type="line" n="36"/>ונהרו ופניהם אל יחפרו</verse>
-<verse osisID="Ps.34.7"><milestone type="line" n="37"/>זה עני קרא <milestone type="line" n="38"/>ויהוה שמע <seg type="x-duvidosa">ומכל</seg> <milestone type="line" n="39"/>צרותיו הושיעו</verse>
+<verse osisID="Ps.34.7"><milestone type="line" n="37"/>זה עני קרא <milestone type="line" n="38"/>ויהוה שמע ומכל <milestone type="line" n="39"/>צרותיו הושיעו</verse>
 <verse osisID="Ps.34.8">חנה <milestone type="line" n="40"/>מלאך יהוה <milestone type="line" n="41"/>סביב ליראיו ויחלצם</verse>
 <verse osisID="Ps.34.9"><milestone type="line" n="42"/>טעמו וראו <seg type="x-duvidosa">כי</seg> טוב יהוה <milestone type="line" n="43"/>אשרי הגבר יחסה בו</verse>
-<verse osisID="Ps.34.10"><milestone type="line" n="44"/><seg type="x-duvidosa">יראו</seg> את יהוה קדשיו <milestone type="line" n="45"/>כי אין מחסור ליראיו</verse>
-<verse osisID="Ps.34.11"><milestone type="line" n="46"/>כפירים רשו ורעבו ודרשי <milestone type="line" n="47"/>יהוה לא יחסרו כל <seg type="x-duvidosa">טו<milestone type="line" n="48"/>ב</seg></verse>
+<verse osisID="Ps.34.10"><milestone type="line" n="44"/>יראו את יהוה קדשיו <milestone type="line" n="45"/>כי אין מחסור ליראיו</verse>
+<verse osisID="Ps.34.11"><milestone type="line" n="46"/>כפירים רשו ורעבו ודרשי <milestone type="line" n="47"/>יהוה לא יחסרו כל טו<milestone type="line" n="48"/>ב</verse>
 <verse osisID="Ps.34.12">לכו בנים שמעו לי <milestone type="line" n="49"/>יראת יהוה אלמדכם</verse>
 <verse osisID="Ps.34.13"><milestone type="line" n="50"/>מי האיש החפץ חיים <milestone type="line" n="51"/>אהב ימים לראות טוב</verse>
 <verse osisID="Ps.34.14"><milestone type="line" n="52"/>נצר לשונך מרע <milestone type="line" n="53"/>ושפתיך מדבר מרמה</verse>

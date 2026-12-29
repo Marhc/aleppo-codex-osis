@@ -7,14 +7,14 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.146">
-<verse osisID="Ps.146.1"><milestone type="line" n="3"/><seg type="x-duvidosa">הַלֲלִ֥י</seg> נַ֝פְשִׁ֗י אֶת־<seg type="x-duvidosa">יְהוָֽה</seg></verse>
-<verse osisID="Ps.146.2"><milestone type="line" n="4"/><seg type="x-duvidosa">אֲהַלֲלָ֣ה</seg> יְהוָ֣ה בְּחַיָּ֑י <milestone type="line" n="5"/>אֲזַמְּרָ֖ה לֵאלֹהַ֣י בְּעוֹדִֽי</verse>
+<verse osisID="Ps.146.1"><milestone type="line" n="3"/><seg type="x-duvidosa">הַלֲלִ֥י</seg> נַ֝פְשִׁ֗י אֶת־יְהוָֽה</verse>
+<verse osisID="Ps.146.2"><milestone type="line" n="4"/>אֲהַלֲלָ֣ה יְהוָ֣ה בְּחַיָּ֑י <milestone type="line" n="5"/>אֲזַמְּרָ֖ה לֵאלֹהַ֣י בְּעוֹדִֽי</verse>
 <verse osisID="Ps.146.3"><milestone type="line" n="6"/>אַל־תִּבְטְח֥וּ בִנְדִיבִ֑ים <milestone type="line" n="7"/>בְּבֶן־אָדָ֓ם׀ שֶׁ֤אֵֽין ל֥וֹ תְשׁוּעָֽה</verse>
 <verse osisID="Ps.146.4"><milestone type="line" n="8"/>תֵּצֵ֣א ר֭וּחוֹ <milestone type="line" n="9"/>יָשֻׁ֣ב לְאַדְמָת֑וֹ <milestone type="line" n="10"/>בַּיּ֥וֹם הַ֝ה֗וּא אָבְד֥וּ עֶשְׁתֹּנֹתָֽיו</verse>
 <verse osisID="Ps.146.5"><milestone type="line" n="11"/>אַשְׁרֵ֗י שֶׁ֤אֵ֣ל יַעֲקֹ֣ב בְּעֶזְר֑וֹ <milestone type="line" n="12"/>שִׂ֝בְר֗וֹ עַל־יְהוָ֥ה אֱלֹהָֽיו</verse>
 <verse osisID="Ps.146.6"><milestone type="line" n="13"/>עֹשֶׂ֤ה׀ שָׁ֘מַ֤יִם וָאָ֗רֶץ <milestone type="line" n="14"/>אֶת־הַיָּ֥ם וְאֶת־כָּל־אֲשֶׁר־<milestone type="line" n="15"/>בָּ֑ם הַשֹּׁמֵ֖ר אֱמֶ֣ת לְעוֹלָֽם</verse>
 <verse osisID="Ps.146.7"><milestone type="line" n="16"/>עֹשֶׂ֤ה מִשְׁפָּ֨ט׀ <milestone type="line" n="17"/>לָעֲשׁוּקִ֗ים נֹתֵ֣ן לֶ֭חֶם <milestone type="line" n="18"/>לָרְעֵבִ֑ים יְ֝הוָ֗ה מַתִּ֥יר <milestone type="line" n="19"/>אֲסוּרִֽים</verse>
-<verse osisID="Ps.146.8">יְהוָ֤ה׀ <seg type="x-duvidosa">פֹּ֘קֵ֤חַ</seg> <milestone type="line" n="20"/>עִוְרִ֗ים יְ֭הוָה זֹקֵ֣ף כְּפוּפִ֑ים <milestone type="line" n="21"/>יְ֝הוָ֗ה אֹהֵ֥ב צַדִּיקִֽים</verse>
+<verse osisID="Ps.146.8">יְהוָ֤ה׀ פֹּ֘קֵ֤חַ <milestone type="line" n="20"/>עִוְרִ֗ים יְ֭הוָה זֹקֵ֣ף כְּפוּפִ֑ים <milestone type="line" n="21"/>יְ֝הוָ֗ה אֹהֵ֥ב צַדִּיקִֽים</verse>
 <verse osisID="Ps.146.9"><milestone type="line" n="22"/>יְהוָ֤ה׀ שֹׁ֘מֵ֤ר אֶת־גֵּרִ֗ים <milestone type="line" n="23"/>יָת֣וֹם וְאַלְמָנָ֣ה יְעוֹדֵ֑ד <milestone type="line" n="24"/>וְדֶ֖רֶךְ רְשָׁעִ֣ים יְעַוֵּֽת</verse>
 <verse osisID="Ps.146.10"><milestone type="line" n="25"/>יִמְלֹ֤ךְ יְהוָ֨ה׀ לְעוֹלָ֗ם <milestone type="line" n="26"/>אֱלֹהַ֣יִךְ צִ֭יּוֹן לְדֹ֥ר וָדֹ֗ר</verse>
 </chapter>

@@ -7,9 +7,9 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.131">
-<verse osisID="Ps.131.1"><milestone type="line" n="20"/>שִׁ֥יר <seg type="x-duvidosa">הַֽמַּֽעֲל֗וֹת</seg> לְדָ֫וִ֥ד <milestone type="line" n="21"/><seg type="x-duvidosa">יְהוָ֤ה׀</seg> <seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">גָבַ֣הּ</seg> לִ֭בִּי <milestone type="line" n="22"/>וְלֹא־רָמ֣וּ עֵינַ֑י <milestone type="line" n="23"/>וְלֹֽא־<seg type="x-duvidosa">הִלַּ֓כְתִּי׀</seg> <milestone type="line" n="24"/>בִּגְדֹל֖וֹת וּבְנִפְלָא֣וֹת מִמֶּֽנִּי</verse>
+<verse osisID="Ps.131.1"><milestone type="line" n="20"/>שִׁ֥יר <seg type="x-duvidosa">הַֽמַּֽעֲל֗וֹת</seg> לְדָ֫וִ֥ד <milestone type="line" n="21"/><seg type="x-duvidosa">יְהוָ֤ה׀</seg> <seg type="x-duvidosa">לֹא־</seg><seg type="x-duvidosa">גָבַ֣הּ</seg> לִ֭בִּי <milestone type="line" n="22"/>וְלֹא־רָמ֣וּ עֵינַ֑י <milestone type="line" n="23"/>וְלֹֽא־הִלַּ֓כְתִּי׀ <milestone type="line" n="24"/>בִּגְדֹל֖וֹת וּבְנִפְלָא֣וֹת מִמֶּֽנִּי</verse>
 <verse osisID="Ps.131.2"><milestone type="line" n="25"/>אִם־לֹ֤א <seg type="x-duvidosa">שִׁוִּ֨יתִי׀</seg> <seg type="x-duvidosa">גְד<milestone type="line" n="26"/>וֹמַ֗מְתִּי</seg> <seg type="x-duvidosa">נַ֫פְשִׁ֥י</seg> <seg type="x-duvidosa">כְּ֭גָמֻל</seg> עֲלֵ֣י אִמּ֑וֹ <milestone type="line" n="27"/>כַּגָּמֻ֖ל עָלַ֣י נַפְשִֽׁי</verse>
-<verse osisID="Ps.131.3"><milestone type="line" n="28"/>יַחֵ֣ל יִ֭שְׂרָאֵל <milestone type="line" n="29"/><seg type="x-duvidosa">אֶל־</seg><seg type="x-duvidosa">יְהוָ֑ה</seg> <milestone type="line" n="30"/>מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם</verse>
+<verse osisID="Ps.131.3"><milestone type="line" n="28"/>יַחֵ֣ל יִ֭שְׂרָאֵל <milestone type="line" n="29"/>אֶל־יְהוָ֑ה <milestone type="line" n="30"/>מֵ֝עַתָּ֗ה וְעַד־עוֹלָֽם</verse>
 </chapter>
 </div>
 </osisText>

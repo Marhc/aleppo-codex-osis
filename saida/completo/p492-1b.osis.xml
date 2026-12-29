@@ -7,17 +7,17 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.34">
-<verse osisID="Ps.34.1"><milestone type="line" n="24"/>לְדָוִ֗ד בְּשַׁנּוֹת֣וֹ <milestone type="line" n="25"/>אֶת־טַ֭עְמוֹ לִפְנֵ֣י אֲבִימֶ֑לֶךְ <milestone type="line" n="26"/><seg type="x-duvidosa">וַ֝יְגָרֲשֵׁ֗הוּ</seg> וַיֵּלַֽךְ</verse>
-<verse osisID="Ps.34.2"><milestone type="line" n="27"/><seg type="x-duvidosa">אֲבָרֲכָ֣ה</seg> אֶת־יְהוָ֣ה בְּכָל־<milestone type="line" n="28"/>עֵ֑ת תָּ֝מִ֗יד תְּֽהִלָּת֥וֹ בְּפִֽי</verse>
+<verse osisID="Ps.34.1"><milestone type="line" n="24"/>לְדָוִ֗ד בְּשַׁנּוֹת֣וֹ <milestone type="line" n="25"/>אֶת־טַ֭עְמוֹ לִפְנֵ֣י אֲבִימֶ֑לֶךְ <milestone type="line" n="26"/>וַ֝יְגָרֲשֵׁ֗הוּ וַיֵּלַֽךְ</verse>
+<verse osisID="Ps.34.2"><milestone type="line" n="27"/>אֲבָרֲכָ֣ה אֶת־יְהוָ֣ה בְּכָל־<milestone type="line" n="28"/>עֵ֑ת תָּ֝מִ֗יד תְּֽהִלָּת֥וֹ בְּפִֽי</verse>
 <verse osisID="Ps.34.3"><milestone type="line" n="29"/>בַּ֭יהוָה תִּתְהַלֵּ֣ל נַפְשִׁ֑י <milestone type="line" n="30"/>יִשְׁמְע֖וּ עֲנָוִ֣ים וְיִשְׂמָֽחוּ</verse>
-<verse osisID="Ps.34.4"><milestone type="line" n="31"/>גַּדְּל֣וּ לַיהוָ֣ה אִתִּ֑י <milestone type="line" n="32"/><seg type="x-duvidosa">וּנְרוֹמֲמָ֖ה</seg> שְׁמ֣וֹ יַחְדָּֽו</verse>
+<verse osisID="Ps.34.4"><milestone type="line" n="31"/>גַּדְּל֣וּ לַיהוָ֣ה אִתִּ֑י <milestone type="line" n="32"/>וּנְרוֹמֲמָ֖ה שְׁמ֣וֹ יַחְדָּֽו</verse>
 <verse osisID="Ps.34.5"><milestone type="line" n="33"/>דָּרַ֣שְׁתִּי אֶת־יְהוָ֣ה <milestone type="line" n="34"/>וְעָנָ֑נִי וּמִכָּל־מְ֝גוּרוֹתַ֗י <milestone type="line" n="35"/>הִצִּילָֽנִי</verse>
 <verse osisID="Ps.34.6">הִבִּ֣יטוּ אֵלָ֣יו <milestone type="line" n="36"/>וְנָהָ֑רוּ וּ֝פְנֵיהֶ֗ם אַל־יֶחְפָּֽרוּ</verse>
-<verse osisID="Ps.34.7"><milestone type="line" n="37"/>זֶ֤ה עָנִ֣י קָ֭רָא <milestone type="line" n="38"/>וַיהוָ֣ה שָׁמֵ֑עַ <seg type="x-duvidosa">וּמִכָּל־</seg><milestone type="line" n="39"/>צָ֝רוֹתָ֗יו הוֹשִׁיעֽוֹ</verse>
+<verse osisID="Ps.34.7"><milestone type="line" n="37"/>זֶ֤ה עָנִ֣י קָ֭רָא <milestone type="line" n="38"/>וַיהוָ֣ה שָׁמֵ֑עַ וּמִכָּל־<milestone type="line" n="39"/>צָ֝רוֹתָ֗יו הוֹשִׁיעֽוֹ</verse>
 <verse osisID="Ps.34.8">חֹנֶ֤ה <milestone type="line" n="40"/>מַלְאַךְ־יְהוָ֓ה <milestone type="line" n="41"/>סָ֘בִ֤יב לִירֵאָ֗יו וַֽיְחַלְּצֵֽם</verse>
-<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טַעֲמ֣וּ וּ֭רְאוּ <seg type="x-duvidosa">כִּי־</seg>ט֣וֹב יְהוָ֑ה <milestone type="line" n="43"/>אַֽשְׁרֵ֥י הַ֝גֶּ֗בֶר יֶחֱסֶה־בּֽוֹ</verse>
-<verse osisID="Ps.34.10"><milestone type="line" n="44"/><seg type="x-duvidosa">יְר֣אוּ</seg> אֶת־יְהוָ֣ה קְדֹשָׁ֑יו <milestone type="line" n="45"/>כִּי־אֵ֥ין מַ֝חְס֗וֹר לִירֵאָֽיו</verse>
-<verse osisID="Ps.34.11"><milestone type="line" n="46"/>כְּ֭פִירִים רָשׁ֣וּ וְרָעֵ֑בוּ וְדֹרְשֵׁ֥י <milestone type="line" n="47"/>יְ֝הוָ֗ה לֹא־יַחְסְר֥וּ כָל־<seg type="x-duvidosa">טֽוֹ<milestone type="line" n="48"/>ב</seg></verse>
+<verse osisID="Ps.34.9"><milestone type="line" n="42"/>טַעֲמ֣וּ וּ֭רְאוּ <seg type="x-duvidosa">כִּ֥י־</seg>ט֣וֹב יְהוָ֑ה <milestone type="line" n="43"/>אַֽשְׁרֵ֥י הַ֝גֶּ֗בֶר יֶחֱסֶה־בּֽוֹ</verse>
+<verse osisID="Ps.34.10"><milestone type="line" n="44"/>יְר֣אוּ אֶת־יְהוָ֣ה קְדֹשָׁ֑יו <milestone type="line" n="45"/>כִּי־אֵ֥ין מַ֝חְס֗וֹר לִירֵאָֽיו</verse>
+<verse osisID="Ps.34.11"><milestone type="line" n="46"/>כְּ֭פִירִים רָשׁ֣וּ וְרָעֵ֑בוּ וְדֹרְשֵׁ֥י <milestone type="line" n="47"/>יְ֝הוָ֗ה לֹא־יַחְסְר֥וּ כָל־טֽוֹ<milestone type="line" n="48"/>ב</verse>
 <verse osisID="Ps.34.12">לְֽכוּ־בָ֭נִים שִׁמְעוּ־לִ֑י <milestone type="line" n="49"/>יִֽרְאַ֥ת יְ֝הוָ֗ה אֲלַמֶּדְכֶֽם</verse>
 <verse osisID="Ps.34.13"><milestone type="line" n="50"/>מִֽי־הָ֭אִישׁ הֶחָפֵ֣ץ חַיִּ֑ים <milestone type="line" n="51"/>אֹהֵ֥ב יָ֝מִ֗ים לִרְא֥וֹת טֽוֹב</verse>
 <verse osisID="Ps.34.14"><milestone type="line" n="52"/>נְצֹ֣ר לְשׁוֹנְךָ֣ מֵרָ֑ע <milestone type="line" n="53"/>וּ֝שְׂפָתֶ֗יךָ מִדַּבֵּ֥ר מִרְמָֽה</verse>

@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.74">
-<verse osisID="Ps.74.23"><milestone type="line" n="1"/>אַל תִּשְׁכַּח קוֹל <seg type="x-duvidosa">צֹרֲרֶיךָ</seg> שְׁאוֹן <milestone type="line" n="2"/>קָמֶיךָ עֹלֶה תָמִיד</verse>
+<verse osisID="Ps.74.23"><milestone type="line" n="1"/>אַל תִּשְׁכַּח קוֹל צֹרֲרֶיךָ שְׁאוֹן <milestone type="line" n="2"/>קָמֶיךָ עֹלֶה תָמִיד</verse>
 </chapter>
 </div>
 </osisText>

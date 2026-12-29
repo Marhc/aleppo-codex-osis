@@ -7,11 +7,11 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.57"><milestone type="line" n="16"/>חֶלְקִ֖י יְהוָ֥ה <seg type="x-duvidosa">אָמַ֗רְתִּי</seg> <milestone type="line" n="17"/>לִשְׁמֹ֥ר דְּבָרֶֽיךָ</verse>
-<verse osisID="Ps.119.58"><milestone type="line" n="18"/><seg type="x-duvidosa">חִלִּ֣יתִי</seg> <seg type="x-duvidosa">פָנֶ֣<milestone type="line" n="19"/>יךָ</seg> בְכָל־לֵ֑ב חָ֝נֵּ֗נִי כְּאִמְרָתֶֽךָ</verse>
+<verse osisID="Ps.119.57"><milestone type="line" n="16"/>חֶלְקִ֖י יְהוָ֥ה אָמַ֗רְתִּי <milestone type="line" n="17"/>לִשְׁמֹ֥ר דְּבָרֶֽיךָ</verse>
+<verse osisID="Ps.119.58"><milestone type="line" n="18"/><seg type="x-duvidosa">חִלִּ֣יתִי</seg> <seg type="x-duvidosa">פָנֶ֣<milestone type="line" n="19"/>י</seg> בְכָל־לֵ֑ב חָ֝נֵּ֗נִי כְּאִמְרָתֶֽךָ</verse>
 <verse osisID="Ps.119.59"><milestone type="line" n="20"/>חִשַּׁ֥בְתִּי דְרָכָ֑י <seg type="x-duvidosa">וָאָשִׁ֥י<milestone type="line" n="21"/>אנִָּׁ֥יבָה</seg> רַ֝גְלַ֗י אֶל־עֵדֹתֶֽיךָ</verse>
 <verse osisID="Ps.119.60"><milestone type="line" n="22"/>חַ֭שְׁתִּי וְלֹ֣א <seg type="x-duvidosa">הִתְמַהְמָ֑הְתִּי</seg> <milestone type="line" n="23"/>לִ֝שְׁמֹ֗ר מִצְוֺתֶֽיךָ</verse>
-<verse osisID="Ps.119.61"><milestone type="line" n="24"/><seg type="x-duvidosa">חֶבְלֵ֣י</seg> <seg type="x-duvidosa">רְשָׁעִ֣ים</seg> <seg type="x-duvidosa">עִוְּדֻ֑נִי</seg> תּֽ֝וֹרָתְךָ֗ לֹ֣א שָׁכָֽחְתִּי</verse>
+<verse osisID="Ps.119.61"><milestone type="line" n="24"/>תּֽ֝וֹרָתְךָ֗ לֹ֣א שָׁכָֽחְתִּי</verse>
 <verse osisID="Ps.119.62"><milestone type="line" n="25"/><seg type="x-duvidosa">חֲצֽוֹת־</seg>לַ֗יְלָה אָ֭קוּם <seg type="x-duvidosa">לְהוֹוֹ<milestone type="line" n="26"/>חֹ֣ה</seg> <seg type="x-duvidosa">לָ֑ךְ</seg> <seg type="x-duvidosa">עַ֗֝ל</seg> <seg type="x-duvidosa">מִשְׁפְּטֵ֥י</seg> <seg type="x-duvidosa">נִלְקֽוֹ</seg></verse>
 <verse osisID="Ps.119.63"><milestone type="line" n="27"/><seg type="x-duvidosa">חָבֵ֣ר</seg> אָ֭נִי לְכָל־אֲשֶׁ֣ר יְרֵא֑וּךָ <milestone type="line" n="28"/>וּ֝לְשֹׁמְרֵ֗י <seg type="x-duvidosa">פִּקּוּדֶֽיךָ</seg></verse>
 <verse osisID="Ps.119.64"><milestone type="line" n="29"/>חַסְדְּךָ֣ יְ֭הוָה מָלְאָ֥ה <seg type="x-duvidosa">הָאָ֗מֶע</seg> <milestone type="line" n="30"/><seg type="x-duvidosa">אֻסֶּ֥יךָ</seg> לַמְּדֵֽנִי</verse>

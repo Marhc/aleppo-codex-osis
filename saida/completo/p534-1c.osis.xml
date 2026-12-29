@@ -8,11 +8,11 @@
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.126">
 <verse osisID="Ps.126.1"><milestone type="line" n="26"/>שִׁ֗יר הַֽמַּ֫עֲל֥וֹת <milestone type="line" n="27"/>בְּשׁ֣וּב יְ֭הוָה אֶת־שִׁיבַ֣ת צִיּ֑וֹן <milestone type="line" n="28"/>הָ֝יִ֗ינוּ כְּחֹלְמִֽים</verse>
-<verse osisID="Ps.126.2"><milestone type="line" n="29"/>אָ֤ז <seg type="x-duvidosa">יִמָּלֵ֪א</seg> שְׂח֡וֹק פִּינוּ֮ <milestone type="line" n="30"/>וּלְשׁוֹנֵ֪נוּ רִ֫נָּ֥ה <milestone type="line" n="31"/>אָ֭ז יֹאמְר֣וּ בַגּוֹיִ֑ם <milestone type="line" n="32"/>הִגְדִּ֥יל יְ֝הוָ֗ה לַעֲשׂ֥וֹת עִם־אֵֽלֶּה</verse>
+<verse osisID="Ps.126.2"><milestone type="line" n="29"/>אָ֤ז יִמָּלֵ֪א שְׂח֡וֹק פִּינוּ֮ <milestone type="line" n="30"/>וּלְשׁוֹנֵ֪נוּ רִ֫נָּ֥ה <milestone type="line" n="31"/>אָ֭ז יֹאמְר֣וּ בַגּוֹיִ֑ם <milestone type="line" n="32"/>הִגְדִּ֥יל יְ֝הוָ֗ה לַעֲשׂ֥וֹת עִם־אֵֽלֶּה</verse>
 <verse osisID="Ps.126.3"><milestone type="line" n="33"/>הִגְדִּ֣יל יְ֭הוָה <milestone type="line" n="34"/>לַעֲשׂ֥וֹת עִמָּ֗נוּ הָיִ֥ינוּ שְׂמֵחִֽים</verse>
-<verse osisID="Ps.126.4"><milestone type="line" n="35"/>שׁוּבָ֣ה יְ֭הוָה אֶת־<seg type="x-ketiv"><seg type="x-duvidosa">שְׁבִותֵ֑נוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>שבותנו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="36"/>כַּאֲפִיקִ֥ים <seg type="x-duvidosa">בַּנֶּֽגֶב</seg></verse>
+<verse osisID="Ps.126.4"><milestone type="line" n="35"/>שׁוּבָ֣ה יְ֭הוָה אֶת־<seg type="x-ketiv">שְׁבִותֵ֑נוּ</seg><note type="variant" subType="x-incerta"><catchWord>שבותנו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="36"/>כַּאֲפִיקִ֥ים בַּנֶּֽגֶב</verse>
 <verse osisID="Ps.126.5"><milestone type="line" n="37"/>הַזֹּרְעִ֥ים בְּדִמְעָ֗ה <milestone type="line" n="38"/>בְּרִנָּ֥ה יִקְצֹֽרוּ</verse>
-<verse osisID="Ps.126.6"><milestone type="line" n="39"/>הָ֘ל֤וֹךְ יֵלֵ֨ךְ׀ <milestone type="line" n="40"/>וּבָכֹה֮ נֹשֵׂ֪א <seg type="x-duvidosa">מֶשֶׁךְ־</seg>הַ֫זָּ֥רַע <milestone type="line" n="41"/><seg type="x-duvidosa">בֹּא־</seg><seg type="x-duvidosa">יָבֹ֥וֹא</seg> בְרִנָּ֑ה <milestone type="line" n="42"/>נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו</verse>
+<verse osisID="Ps.126.6"><milestone type="line" n="39"/>הָ֘ל֤וֹךְ יֵלֵ֨ךְ׀ <milestone type="line" n="40"/>וּבָכֹה֮ נֹשֵׂ֪א מֶשֶׁךְ־הַ֫זָּ֥רַע <milestone type="line" n="41"/>בֹּא־יָבֹ֥א בְרִנָּ֑ה <milestone type="line" n="42"/>נֹ֝שֵׂ֗א אֲלֻמֹּתָֽיו</verse>
 </chapter>
 </div>
 </osisText>

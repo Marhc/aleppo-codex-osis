@@ -7,9 +7,9 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.118">
-<verse osisID="Ps.118.2"><milestone type="line" n="1"/><seg type="x-duvidosa">יֹאמַר־</seg>נָ֥א יִשְׂרָאֵ֑ל <milestone type="line" n="2"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
-<verse osisID="Ps.118.3"><milestone type="line" n="3"/><seg type="x-duvidosa">יֹאמְרוּ־</seg>נָ֥א בֵֽית־אַהֲרֹ֑ן <milestone type="line" n="4"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
-<verse osisID="Ps.118.4"><milestone type="line" n="5"/><seg type="x-duvidosa">יֹאמְרוּ־</seg>נָ֭א יִרְאֵ֣י יְהוָ֑ה <milestone type="line" n="6"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+<verse osisID="Ps.118.2"><milestone type="line" n="1"/>יֹאמַר־נָ֥א יִשְׂרָאֵ֑ל <milestone type="line" n="2"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+<verse osisID="Ps.118.3"><milestone type="line" n="3"/>יֹאמְרוּ־נָ֥א בֵֽית־אַהֲרֹ֑ן <milestone type="line" n="4"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
+<verse osisID="Ps.118.4"><milestone type="line" n="5"/>יֹאמְרוּ־נָ֭א יִרְאֵ֣י יְהוָ֑ה <milestone type="line" n="6"/>כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ</verse>
 <verse osisID="Ps.118.5"><milestone type="line" n="7"/>מִֽן־הַ֭מֵּצַר קָרָ֣אתִי יָּ֑הּ <milestone type="line" n="8"/>עָנָ֖נִי בַמֶּרְחָ֣ב יָֽהּ</verse>
 <verse osisID="Ps.118.6"><milestone type="line" n="9"/>יְהוָ֣ה לִ֭י לֹ֣א אִירָ֑א <milestone type="line" n="10"/>מַה־יַּעֲשֶׂ֖ה לִ֣י אָדָֽם</verse>
 <verse osisID="Ps.118.7"><milestone type="line" n="11"/>יְהוָ֣ה לִ֭י בְּעֹזְרָ֑י <milestone type="line" n="12"/>וַ֝אֲנִ֗י אֶרְאֶ֥ה בְשֹׂנְאָֽי</verse>
@@ -18,15 +18,15 @@
 <verse osisID="Ps.118.10"><milestone type="line" n="17"/>כָּל־גּוֹיִ֥ם סְבָב֑וּנִי <milestone type="line" n="18"/><seg type="x-duvidosa">בְּשֵׁ֥ם</seg> יְ֝הוָ֗ה כִּ֣י אֲמִילַֽם</verse>
 <verse osisID="Ps.118.11"><milestone type="line" n="19"/>סַבּ֥וּנִי גַם־סְבָב֑וּנִי <milestone type="line" n="20"/>בְּשֵׁ֥ם יְ֝הוָ֗ה כִּ֣י אֲמִילַֽם</verse>
 <verse osisID="Ps.118.12"><milestone type="line" n="21"/>סַבּ֤וּנִי כִדְבוֹרִ֗ים <milestone type="line" n="22"/>דֹּ֭עֲכוּ כְּאֵ֣שׁ קוֹצִ֑ים <milestone type="line" n="23"/>בְּשֵׁ֥ם יְ֝הוָ֗ה כִּ֣י אֲמִילַֽם</verse>
-<verse osisID="Ps.118.13"><milestone type="line" n="24"/>דַּחֹ֣ה <seg type="x-duvidosa">דְחִיתַ֣נִי</seg> לִנְפֹּ֑ל <milestone type="line" n="25"/><seg type="x-duvidosa">וַ֖יהוָ֣ה</seg> עֲזָרָֽנִי</verse>
-<verse osisID="Ps.118.14"><milestone type="line" n="26"/>עָזִּ֣י וְזִמְרָ֣ת יָ֑הּ וַֽיְהִי־לִ֗֝י <seg type="x-duvidosa">לִישׁוּעָֽה</seg></verse>
-<verse osisID="Ps.118.15"><milestone type="line" n="27"/>ק֤וֹל׀ רִנָּ֬ה <seg type="x-duvidosa">וִישׁוּעָ֗ה</seg> <milestone type="line" n="28"/>בְּאָהֳלֵ֥י צַדִּיקִ֑ים <milestone type="line" n="29"/>יְמִ֥ין <seg type="x-duvidosa">יְ֝הוָה</seg> עֹ֣שָׂה חָֽיִל</verse>
-<verse osisID="Ps.118.16"><milestone type="line" n="30"/>יְמִ֣ין יְ֭הוָה רוֹמֵמָ֑ה <milestone type="line" n="31"/>יְמִ֥ין <seg type="x-duvidosa">יְ֝הוָה</seg> עֹ֣שָׂה חָֽיִל</verse>
-<verse osisID="Ps.118.17"><milestone type="line" n="32"/>לֹא אָמ֥וּת <seg type="x-duvidosa">כִּי־</seg>אֶחְיֶ֑ה <milestone type="line" n="33"/>וַ֝אֲסַפֵּ֗ר מַעֲשֵׂ֥י יָֽהּ</verse>
+<verse osisID="Ps.118.13"><milestone type="line" n="24"/>דַּחֹ֣ה דְחִיתַ֣נִי לִנְפֹּ֑ל <milestone type="line" n="25"/>וַ֖יהוָ֣ה עֲזָרָֽנִי</verse>
+<verse osisID="Ps.118.14"><milestone type="line" n="26"/>עָזִּ֣י וְזִמְרָ֣ת יָ֑הּ וַֽיְהִי־לִ֗֝י לִישׁוּעָֽה</verse>
+<verse osisID="Ps.118.15"><milestone type="line" n="27"/>ק֤וֹל׀ רִנָּ֬ה וִישׁוּעָ֗ה <milestone type="line" n="28"/>בְּאָהֳלֵ֥י צַדִּיקִ֑ים <milestone type="line" n="29"/>יְמִ֥ין <seg type="x-duvidosa">יְ֝הוָ֗ה</seg> עֹ֣שָׂה חָֽיִל</verse>
+<verse osisID="Ps.118.16"><milestone type="line" n="30"/>יְמִ֣ין יְ֭הוָה רוֹמֵמָ֑ה <milestone type="line" n="31"/>יְמִ֥ין יְ֝הוָ֗ה עֹ֣שָׂה חָֽיִל</verse>
+<verse osisID="Ps.118.17"><milestone type="line" n="32"/>לֹא אָמ֥וּת כִּ֥י־אֶחְיֶ֑ה <milestone type="line" n="33"/>וַ֝אֲסַפֵּ֗ר מַעֲשֵׂ֥י יָֽהּ</verse>
 <verse osisID="Ps.118.18"><milestone type="line" n="34"/>יַסֹּ֣ר יִסְּרַ֣נִּי יָּ֑הּ <milestone type="line" n="35"/>וְ֝לַמָּ֗וֶת לֹ֣א נְתָנָֽנִי</verse>
-<verse osisID="Ps.118.19"><milestone type="line" n="36"/>פִּתְחוּ־לִ֥י שַׁעֲרֵי־צֶ֑דֶק <milestone type="line" n="37"/><seg type="x-duvidosa">אָבֹא־</seg><seg type="x-duvidosa">בָ֝ם</seg> אוֹדֶ֥ה יָֽהּ</verse>
+<verse osisID="Ps.118.19"><milestone type="line" n="36"/>פִּתְחוּ־לִ֥י שַׁעֲרֵי־צֶ֑דֶק <milestone type="line" n="37"/>אָבֹא־בָ֝ם אוֹדֶ֥ה יָֽהּ</verse>
 <verse osisID="Ps.118.20"><milestone type="line" n="38"/>זֶה־הַשַּׁ֥עַר לַיהוָ֑ה <milestone type="line" n="39"/>צַ֝דִּיקִ֗ים יָבֹ֥אוּ בֽוֹ</verse>
-<verse osisID="Ps.118.21"><milestone type="line" n="40"/>א֭וֹדְךָ כִּ֣י עֲנִיתָ֑נִי <milestone type="line" n="41"/>וַתְּהִי־לִ֗֝י <seg type="x-duvidosa">לִישׁוּעָֽה</seg></verse>
+<verse osisID="Ps.118.21"><milestone type="line" n="40"/>א֭וֹדְךָ כִּ֣י עֲנִיתָ֑נִי <milestone type="line" n="41"/>וַתְּהִי־לִ֗֝י לִישׁוּעָֽה</verse>
 <verse osisID="Ps.118.22"><milestone type="line" n="42"/>אֶ֭בֶן מָאֲס֣וּ הַבּוֹנִ֑ים <milestone type="line" n="43"/>הָ֝יְתָ֗ה לְרֹ֣אשׁ פִּנָּֽה</verse>
 <verse osisID="Ps.118.23"><milestone type="line" n="44"/>מֵאֵ֣ת יְ֭הוָה <milestone type="line" n="45"/>הָ֣יְתָה זֹּ֑את <milestone type="line" n="46"/>הִ֖יא נִפְלָ֣את בְּעֵינֵֽינוּ</verse>
 <verse osisID="Ps.118.24"><milestone type="line" n="47"/>זֶה־הַ֭יּוֹם עָשָׂ֣ה יְהוָ֑ה <milestone type="line" n="48"/>נָגִ֖ילָה וְנִשְׂמְחָ֣ה בֽוֹ</verse>

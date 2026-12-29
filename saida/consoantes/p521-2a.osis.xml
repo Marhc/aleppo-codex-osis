@@ -16,21 +16,21 @@
 <verse osisID="Ps.102.21">לשמע <milestone type="line" n="15"/>אנקת אסיר <milestone type="line" n="16"/>לפתח בני תמותה</verse>
 <verse osisID="Ps.102.22"><milestone type="line" n="17"/>לספר בציון שם יהוה ות<milestone type="line" n="18"/>הלתו בירושלם</verse>
 <verse osisID="Ps.102.23"><milestone type="line" n="19"/>בהקבץ עמים יחדו <milestone type="line" n="20"/>וממלכות <milestone type="line" n="21"/>לעבד את יהוה</verse>
-<verse osisID="Ps.102.24"><milestone type="line" n="22"/>ענה בדרך <seg type="x-ketiv"><seg type="x-duvidosa">כחו</seg></seg><note type="variant" subType="x-incerta"><catchWord>כחו</catchWord><rdg type="x-qere-sem-nota"/></note> קצר ימי</verse>
+<verse osisID="Ps.102.24"><milestone type="line" n="22"/>ענה בדרך <seg type="x-ketiv">כחו</seg><note type="variant" subType="x-incerta"><catchWord>כחו</catchWord><rdg type="x-qere-sem-nota"/></note> קצר ימי</verse>
 <verse osisID="Ps.102.25"><milestone type="line" n="23"/>אמר אלי אל תעלני <milestone type="line" n="24"/>בחצי ימי <milestone type="line" n="25"/>בדור דורים שנותיך</verse>
-<verse osisID="Ps.102.26"><milestone type="line" n="26"/>לפנים הארץ <seg type="x-duvidosa">יסדת</seg> <milestone type="line" n="27"/>ומעשה ידיך שמים</verse>
-<verse osisID="Ps.102.27"><milestone type="line" n="28"/>המה יאבדו <milestone type="line" n="29"/>ואתה <seg type="x-duvidosa">תעמד</seg> <milestone type="line" n="30"/>וכלם כבגד יבלו <milestone type="line" n="31"/>כלבוש תחליפם ויחלפו</verse>
+<verse osisID="Ps.102.26"><milestone type="line" n="26"/>לפנים הארץ יסדת <milestone type="line" n="27"/>ומעשה ידיך שמים</verse>
+<verse osisID="Ps.102.27"><milestone type="line" n="28"/>המה יאבדו <milestone type="line" n="29"/>ואתה תעמד <milestone type="line" n="30"/>וכלם כבגד יבלו <milestone type="line" n="31"/>כלבוש תחליפם ויחלפו</verse>
 <verse osisID="Ps.102.28"><milestone type="line" n="32"/>ואתה הוא <milestone type="line" n="33"/>ושנותיך לא יתמו</verse>
 <verse osisID="Ps.102.29"><milestone type="line" n="34"/>בני עבדיך ישכונו <milestone type="line" n="35"/>וזרעם לפניך יכון</verse>
 </chapter>
 <chapter osisID="Ps.103">
-<verse osisID="Ps.103.1"><milestone type="line" n="37"/>לדוד <seg type="x-duvidosa">ברכי</seg> נפשי את יהוה <milestone type="line" n="38"/>וכל קרבי <milestone type="line" n="39"/>את שם קדשו</verse>
-<verse osisID="Ps.103.2"><milestone type="line" n="40"/><seg type="x-duvidosa">ברכי</seg> נפשי את יהוה <milestone type="line" n="41"/>ואל תשכחי כל גמוליו</verse>
-<verse osisID="Ps.103.3"><milestone type="line" n="42"/>הסלח לכל עונכי <milestone type="line" n="43"/>הרפא לכל <seg type="x-duvidosa">תחלאיכי</seg></verse>
-<verse osisID="Ps.103.4"><milestone type="line" n="44"/>הגואל משחת <seg type="x-duvidosa">חייכי</seg> <milestone type="line" n="45"/>המעטרכי חסד ורחמים</verse>
-<verse osisID="Ps.103.5"><milestone type="line" n="46"/><seg type="x-duvidosa">המשביע</seg> בטוב <milestone type="line" n="47"/>עדיך תתחדש <milestone type="line" n="48"/>כנשר נעוריכי</verse>
+<verse osisID="Ps.103.1"><milestone type="line" n="37"/>לדוד ברכי נפשי את יהוה <milestone type="line" n="38"/>וכל קרבי <milestone type="line" n="39"/>את שם קדשו</verse>
+<verse osisID="Ps.103.2"><milestone type="line" n="40"/>ברכי נפשי את יהוה <milestone type="line" n="41"/>ואל תשכחי כל גמוליו</verse>
+<verse osisID="Ps.103.3"><milestone type="line" n="42"/>הסלח לכל עונכי <milestone type="line" n="43"/>הרפא לכל תחלואיכי</verse>
+<verse osisID="Ps.103.4"><milestone type="line" n="44"/>הגואל משחת חייכי <milestone type="line" n="45"/>המעטרכי חסד ורחמים</verse>
+<verse osisID="Ps.103.5"><milestone type="line" n="46"/>המשביע בטוב <milestone type="line" n="47"/>עדיך תתחדש <milestone type="line" n="48"/>כנשר נעוריכי</verse>
 <verse osisID="Ps.103.6">עשה צדקות <milestone type="line" n="49"/>יהוה ומשפטים <milestone type="line" n="50"/>לכל עשוקים</verse>
-<verse osisID="Ps.103.7">יודיע דרכיו <milestone type="line" n="51"/>למשה לבני ישראל <milestone type="line" n="52"/><seg type="x-duvidosa">עלילותיו</seg></verse>
+<verse osisID="Ps.103.7">יודיע דרכיו <milestone type="line" n="51"/>למשה לבני ישראל <milestone type="line" n="52"/>עלילותיו</verse>
 <verse osisID="Ps.103.8">רחום וחנון <milestone type="line" n="53"/>יהוה ארך אפים ורב חסד</verse>
 <verse osisID="Ps.103.9"><milestone type="line" n="54"/><seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">לנצח</seg> יריב</verse>
 </chapter>

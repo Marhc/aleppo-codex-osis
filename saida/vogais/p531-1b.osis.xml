@@ -7,13 +7,13 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.81"><milestone type="line" n="17"/>כָּלְתָה לִתְשׁוּעָתְךָ נַפְשִׁי <milestone type="line" n="18"/>לִדְבָרְךָ יִחָלְתִּי</verse>
-<verse osisID="Ps.119.82"><milestone type="line" n="19"/>כָּלוּ עֵינַי לְאִמְרָתֶךָ <milestone type="line" n="20"/><seg type="x-duvidosa">לֵאמֹר</seg> מָתַי תְּנַחֲמֵנִי</verse>
+<verse osisID="Ps.119.81"><milestone type="line" n="17"/>כָּלְתָה <seg type="x-duvidosa">לִתְשׁוּעָתְנְךָ</seg> נַפְשִׁי <milestone type="line" n="18"/>לִדְבָרְךָ יִחָלְתִּי</verse>
+<verse osisID="Ps.119.82"><milestone type="line" n="19"/>כָּלוּ עֵינַי לְאִמְרָתֶךָ <milestone type="line" n="20"/>לֵאמֹר מָתַי תְּנַחֲמֵנִי</verse>
 <verse osisID="Ps.119.83"><milestone type="line" n="21"/>כִּי הָיִיתִי כְּנֹאד בְּקִיטוֹר <milestone type="line" n="22"/>חֻקֶּיךָ לֹא שָׁכָחְתִּי</verse>
 <verse osisID="Ps.119.84"><milestone type="line" n="23"/>כַּמָּה יְמֵי עַבְדֶּךָ מָ<milestone type="line" n="24"/>תַי תַּעֲשֶׂה בְרֹדְפַי מִשְׁפָּט</verse>
-<verse osisID="Ps.119.85"><milestone type="line" n="25"/><seg type="x-duvidosa">כָּרוּ</seg> לִי זֵדִים שִׁיחוֹת <milestone type="line" n="26"/>אֲשֶׁר לֹא כְתוֹרָתֶךָ</verse>
+<verse osisID="Ps.119.85"><milestone type="line" n="25"/>כָּרוּ לִי זֵדִים שִׁיחוֹת <milestone type="line" n="26"/>אֲשֶׁר לֹא כְתוֹרָתֶךָ</verse>
 <verse osisID="Ps.119.86"><milestone type="line" n="27"/>כָּל מִצְוֺתֶיךָ אֱמוּנָה <milestone type="line" n="28"/>שֶׁקֶר רְדָפוּנִי עָזְרֵנִי</verse>
-<verse osisID="Ps.119.87"><milestone type="line" n="29"/>כִּמְעַט כִּלּוּנִי בָאָרֶץ וַאֲנִי <milestone type="line" n="30"/>לֹא עָזַבְתִּי <seg type="x-duvidosa">פִקֻּודֶיךָ</seg></verse>
+<verse osisID="Ps.119.87"><milestone type="line" n="29"/>כִּמְעַט כִּלּוּנִי בָאָרֶץ וַאֲנִי <milestone type="line" n="30"/>לֹא עָזַבְתִּי פִקֻּודֶיךָ</verse>
 <verse osisID="Ps.119.88"><milestone type="line" n="31"/>כְּחַסְדְּךָ חַיֵּנִי <milestone type="line" n="32"/>וְאֶשְׁמְרָה עֵדוּת פִּיךָ</verse>
 </chapter>
 </div>

@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.41"><milestone type="line" n="35"/><seg type="x-duvidosa">וִיבֹאֻנִי</seg> חֲסָדֶךָ יְהוָה <milestone type="line" n="36"/>תְּשׁוּעָתְךָ כְּאִמְרָתֶךָ</verse>
-<verse osisID="Ps.119.42"><milestone type="line" n="37"/><seg type="x-duvidosa">וְאֶעֱנֶה</seg> <seg type="x-duvidosa">חֹרְפִי</seg> דָבָר <milestone type="line" n="38"/>כִּי <seg type="x-duvidosa">בָטַחְתִּי</seg> בִּדְבָרֶךָ</verse>
-<verse osisID="Ps.119.43"><milestone type="line" n="39"/>וְאַל <seg type="x-duvidosa">תַּצֵּל</seg> מִפִּי דְבַר אֱמֶת <milestone type="line" n="40"/>עַד מְאֹד <seg type="x-duvidosa">כִּי</seg> <seg type="x-duvidosa">לְמִשְׁפָּטֶךָ</seg> יִחָלְתִּי</verse>
-<verse osisID="Ps.119.44"><milestone type="line" n="41"/>וְאֶשְׁמְרָה תוֹרָתְךָ תָמִיד <milestone type="line" n="42"/>לְעוֹלָם <seg type="x-duvidosa">וָעֶד</seg></verse>
+<verse osisID="Ps.119.41"><milestone type="line" n="35"/>וִיבֹאֻנִי חֲסָדֶךָ יְהוָה <milestone type="line" n="36"/>תְּשׁוּעָתְךָ כְּאִמְרָתֶךָ</verse>
+<verse osisID="Ps.119.42"><milestone type="line" n="37"/>וְאֶעֱנֶה חֹרְפִי דָבָר <milestone type="line" n="38"/>כִּי בָטַחְתִּי בִּדְבָרֶךָ</verse>
+<verse osisID="Ps.119.43"><milestone type="line" n="39"/>וְאַל תַּצֵּל מִפִּי דְבַר אֱמֶת <milestone type="line" n="40"/>עַד מְאֹד כִּי <seg type="x-duvidosa">לְמִשְׁפָּטֶךָ</seg> יִחָלְתִּי</verse>
+<verse osisID="Ps.119.44"><milestone type="line" n="41"/>וְאֶשְׁמְרָה תוֹרָתְךָ תָמִיד <milestone type="line" n="42"/>לְעוֹלָם וָעֶד</verse>
 <verse osisID="Ps.119.45"><milestone type="line" n="43"/>וְאֶתְהַלְּכָה בָרְחָבָה <milestone type="line" n="44"/>כִּי פִקֻּדֶיךָ דָרָשְׁתִּי</verse>
 </chapter>
 </div>

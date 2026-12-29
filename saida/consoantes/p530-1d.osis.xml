@@ -7,10 +7,10 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.119">
-<verse osisID="Ps.119.41"><milestone type="line" n="35"/><seg type="x-duvidosa">ויבאני</seg> חסדך יהוה <milestone type="line" n="36"/>תשועתך כאמרתך</verse>
-<verse osisID="Ps.119.42"><milestone type="line" n="37"/><seg type="x-duvidosa">ואענה</seg> <seg type="x-duvidosa">חרפי</seg> דבר <milestone type="line" n="38"/>כי <seg type="x-duvidosa">בטחתי</seg> בדברך</verse>
-<verse osisID="Ps.119.43"><milestone type="line" n="39"/>ואל <seg type="x-duvidosa">תצל</seg> מפי דבר אמת <milestone type="line" n="40"/>עד מאד <seg type="x-duvidosa">כי</seg> <seg type="x-duvidosa">למשפטך</seg> יחלתי</verse>
-<verse osisID="Ps.119.44"><milestone type="line" n="41"/>ואשמרה תורתך תמיד <milestone type="line" n="42"/>לעולם <seg type="x-duvidosa">ועד</seg></verse>
+<verse osisID="Ps.119.41"><milestone type="line" n="35"/>ויבאני חסדך יהוה <milestone type="line" n="36"/>תשועתך כאמרתך</verse>
+<verse osisID="Ps.119.42"><milestone type="line" n="37"/>ואענה חרפי דבר <milestone type="line" n="38"/>כי בטחתי בדברך</verse>
+<verse osisID="Ps.119.43"><milestone type="line" n="39"/>ואל תצל מפי דבר אמת <milestone type="line" n="40"/>עד מאד כי <seg type="x-duvidosa">למשפטך</seg> יחלתי</verse>
+<verse osisID="Ps.119.44"><milestone type="line" n="41"/>ואשמרה תורתך תמיד <milestone type="line" n="42"/>לעולם ועד</verse>
 <verse osisID="Ps.119.45"><milestone type="line" n="43"/>ואתהלכה ברחבה <milestone type="line" n="44"/>כי פקדיך דרשתי</verse>
 </chapter>
 </div>
