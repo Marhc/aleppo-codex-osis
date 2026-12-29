@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p393-1a (consoantes)</title>
-<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Amos">
 <chapter osisID="Amos.5">
-<verse osisID="Amos.5.19"><milestone type="line" n="1"/>איש מפני הארי ופגעו הדב <milestone type="line" n="2"/>ובא הבית וסמך ידו על הקיר <milestone type="line" n="3"/>ונשכו הנחש</verse>
+<verse osisID="Amos.5.19"><milestone type="line" n="1"/>איש מפני הארי ופגעו הדב <milestone type="line" n="2"/>ובא הבית וסמך ידו על הקיר <milestone type="line" n="3"/>ונשכו הנחש<note type="x-leitura" xml:lang="pt">Do sof pasuq só se vê com clareza o ponto de baixo. Leningrado: הַנָּחָֽשׁ׃.</note><note type="x-leitura" xml:lang="en">Only the lower dot of the sof pasuq is clearly visible. Leningrad: הַנָּחָֽשׁ׃.</note></verse>
 <verse osisID="Amos.5.20">הלא חשך יום <milestone type="line" n="4"/>יהוה ולא אור ואפל ולא <milestone type="line" n="5"/>נגה<note type="x-leitura" xml:lang="pt">O traço sob o guímel é inclinado e pode parecer um tipeḥa; transcrevemos como gaʿya, porque o acento da palavra já está no nun. Leningrado: נֹ֥גַֽהּ.</note><note type="x-leitura" xml:lang="en">The stroke under the gimel is slanted and may look like a ṭipeḥa; we transcribe it as gaʿya, because the accent of the word is already on the nun. Leningrad: נֹ֥גַֽהּ.</note> לו</verse>
 <verse osisID="Amos.5.21">שנאתי מאסתי <milestone type="line" n="6"/>חגיכם ולא אריח בעצרתיכם</verse>
 <verse osisID="Amos.5.22"><milestone type="line" n="7"/>כי אם תעלו לי עלות <milestone type="line" n="8"/>ומנחתיכם לא ארצה ושלם <milestone type="line" n="9"/>מריאיכם לא אביט</verse>

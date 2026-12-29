@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p395-2a (consoantes)</title>
-<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
 <verse osisID="Mic.5.9"><milestone type="line" n="1"/>והיה ביום ההוא נאם יהוה <milestone type="line" n="2"/>והכרתי סוסיך מקרבך <milestone type="line" n="3"/>והאבדתי מרכבתיך</verse>
-<verse osisID="Mic.5.10"><milestone type="line" n="4"/>והכרתי ערי ארצך והרסתי <milestone type="line" n="5"/>כל מבצריך</verse>
+<verse osisID="Mic.5.10"><milestone type="line" n="4"/>והכרתי ערי ארצך והרסתי <milestone type="line" n="5"/>כל מבצריך<note type="x-leitura" xml:lang="pt">Do sof pasuq só resta um ponto, muito descascado. Leningrado: מִבְצָרֶֽיךָ׃.</note><note type="x-leitura" xml:lang="en">Only one dot of the sof pasuq remains, badly flaked. Leningrad: מִבְצָרֶֽיךָ׃.</note></verse>
 <verse osisID="Mic.5.11">והכרתי <milestone type="line" n="6"/>כשפים מידך <seg type="x-duvidosa">ומעוננים</seg><note type="x-leitura" xml:lang="pt">A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים.</note><note type="x-leitura" xml:lang="en">The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.</note> <milestone type="line" n="7"/>לא יהיו לך</verse>
 <verse osisID="Mic.5.12">והכרתי פסיליך <milestone type="line" n="8"/>ומצבותך מקרבך ולא <milestone type="line" n="9"/>תשתחוה עוד למעשה <milestone type="line" n="10"/>ידיך</verse>
 <verse osisID="Mic.5.13">ונתשתי אשיריך <milestone type="line" n="11"/>מקרבך והשמדתי עריך</verse>

@@ -54,7 +54,8 @@ FORMA = {'\u05bd': '\u05a5',           # gaʿya e silluq como merkha
 ORDEM = '\u05c1\u05c2\u05bc'
 GUTURAIS = 'אהחע'
 SEM_NOTA, ILEGIVEL, NAO_LIDO = 'sem nota', 'ilegível', 'não se lê'
-AVISO_CONTINUA = 'A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. '
+AVISO_CONTINUA = 'A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. '
+AVISO_SOF = ('O sof pasuq não foi transcrito. ', 'O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. ')
 AVISO_MARGEM = 'Da margem, só se conferiram os lugares em que o controle tem qere. '
 SHEVAS = set('\u05b0\u05b1\u05b2\u05b3')
 
@@ -651,6 +652,23 @@ def divisao(coluna, final, completa=lambda x, k: x):
         traco = [i for i in range(a, b) if '\u05bd' in final[i]['s']]
         if tinha and len(traco) == 1 and not any(s['s'] & (ACENTOS - set(FINAIS) - {'\u05bd'}) for s in final[a:b]):
             final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
+
+
+def tem_sof_pasuq(cs):
+    return bool({x['coluna'] for x in ler_csv(P('sof-pasuq.csv'))} & set(cs))
+
+
+def sof_pasuq(coluna, final, donos, completa=lambda x, k: x):
+    """Põe ou tira o sof pasuq no fim dos versículos de sof-pasuq.csv, lidos na foto por uma pessoa ou pelo classificador (leitor/sinais.py)."""
+    for x in ler_csv(P('sof-pasuq.csv')):
+        if x['coluna'] != coluna:
+            continue
+        ks = [k for k, v in enumerate(donos) if v == x['verso']]
+        if not ks or x['sinal'] not in ('sof pasuq', 'sem sinal'):
+            raise SystemExit(f'sof-pasuq.csv: {coluna}, {x["verso"]}: versículo ou sinal que não existe')
+        final[ks[-1]]['s'] = final[ks[-1]]['s'] - {'\u05c3'} | ({'\u05c3'} if x['sinal'] == 'sof pasuq' else set())
+        if x['nota']:
+            final[ks[-1]]['notas'] = final[ks[-1]].get('notas', []) + [completa((x['nota'], x['nota_en']), ks[-1])]
 
 
 def pendencias_divisao(coluna):
@@ -1273,6 +1291,8 @@ def _resolver(col, ev=None):
         donos.append(verso)
     divisao_do_controle(final, C, mapa)
     divisao(col['coluna'], final, lambda x, k: com_controle(x, col, C, mapa.get(k, 0)))
+    no_fim = lambda x, k: tuple(re.sub(r'\.$', '\u05c3.', y) for y in com_controle(x, col, C, mapa.get(k, 0)))      # Leningrado o traz ali
+    sof_pasuq(col['coluna'], final, donos, no_fim)
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
         nivel = 2 if visto else 1
     falta = pendencias_divisao(col['coluna'])
@@ -1298,7 +1318,7 @@ def nota_osis(ketiv, q):
 def osis(col, camada, res=None):
     final, donos, nivel, _, regra = res or resolver(col)
     return em_osis(final, donos, camada, f'Códice de Alepo: {col["coluna"]} ({camada})',
-                   f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
+                   f'Nível: {nivel}. ' + (f'{regra} ponto(s) aceito(s) por regra, sem revisor. ' if regra else '') + (AVISO_CONTINUA + AVISO_SOF[tem_sof_pasuq([col['coluna']])] if continua(col['coluna'], 'A') else '') + (AVISO_MARGEM if arranjo(col).get('margem') else '') + col['nota'])
 
 
 FOLHA_PERDIDA = '<seg type="x-lacuna" subType="x-folha-perdida">[…]</seg>'   # nos livros lidos por programa, também trecho não achado
@@ -1549,7 +1569,7 @@ def saidas_livro(livro, ev=None):
     final, donos, nivel, q = m
     for cam in ('consoantes', 'vogais', 'completo'):
         desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
-                + ''.join(a for a, ha in ((AVISO_CONTINUA, any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
+                + ''.join(a for a, ha in ((AVISO_CONTINUA + AVISO_SOF[tem_sof_pasuq(livro['colunas'].split())], any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'], True)
     L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *(['# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
