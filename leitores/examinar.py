@@ -99,7 +99,9 @@ def pontos(col, nome=None):
     if A.arranjo(col).get('certeza'):                       # aqui quem separa é a certeza dos leitores; no texto de calibração, um corte só
         corte = .95 if col['coluna'].startswith('cal') else A.arranjo(col)['examinadores'].get(nome, .95)
         corte = float(os.environ.get('CORTE') or corte)      # exame extra, até outra certeza
-        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and 0 < d['certeza_leitores'] < corte and len(opcoes(d)) > 1]
+        # nos poéticos, o ḥatef e o Nome não esperam por ele, e abaixo de .5 ele não mudou nada nos Salmos 1 a 14
+        piso, fora = (.5, lambda d: d.get('_prosa')) if A.arranjo(col).get('prosa') else (0, lambda d: False)
+        return dados[0], [d for d in div if d.get('triagem') == 'certeza' and max(piso, 1e-9) <= d['certeza_leitores'] < corte and not fora(d) and len(opcoes(d)) > 1]
     return dados[0], [d for d in div if d['tipo'] != 'lacuna' and not A.pelas_leituras(d, col)[0]]
 
 
