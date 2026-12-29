@@ -1,0 +1,52 @@
+# Maqqef e sof pasuq na prosa (leitor/sinais.py). Os recortes ficam no cache das automações, que não é público; em "Artifacts" saem só as
+# certezas e os pesos do classificador. Nada entra no texto nem é publicado.
+name: treinar-sinais
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: treinar-sinais
+jobs:
+  treinar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install --quiet --index-url https://download.pytorch.org/whl/cpu torch
+          pip install --quiet numpy pypdfium2==5.16.0 opencv-python-headless==5.1.0.95 pillow
+          mkdir -p trabalho
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: textos-${{ hashFiles('textos/*.json') }}
+      - run: |
+          for t in leningrado near-aleppo mam; do python aleppo.py controle $t; done
+          python leitor/sinais.py lugares trabalho/lugares.csv
+          echo "h=$(sha256sum trabalho/lugares.csv | cut -c1-16)-$(sed -n '/^def recortar/,/^def rede/p' leitor/sinais.py | sha256sum | cut -c1-8)" >> "$GITHUB_ENV"
+      - id: r
+        uses: actions/cache/restore@v4
+        with:
+          path: trabalho/recortes.npz
+          key: recortes-sinais-${{ env.h }}
+      - if: steps.r.outputs.cache-hit != 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: fotos-do-codice
+          key: codice-pdf
+          fail-on-cache-miss: true
+      - if: steps.r.outputs.cache-hit != 'true'
+        run: python leitor/sinais.py recortar trabalho/lugares.csv trabalho/recortes.npz
+      - if: steps.r.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: trabalho/recortes.npz
+          key: recortes-sinais-${{ env.h }}
+      - run: python leitor/sinais.py treinar trabalho/lugares.csv trabalho/recortes.npz trabalho/sinais
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sinais
+          path: trabalho/sinais
