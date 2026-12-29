@@ -3,11 +3,15 @@
 name: treinar-sinais
 on:
   workflow_dispatch:
+    inputs:
+      pronta: {description: execução já treinada, só para juntar o resultado (vazio para treinar)}
 permissions:
-  contents: read
+  contents: write
+  actions: read
 concurrency: treinar-sinais-partes
 jobs:
   recortar:
+    if: inputs.pronta == ''
     outputs:
       h: ${{ steps.l.outputs.h }}
     runs-on: ubuntu-24.04
@@ -80,3 +84,27 @@ jobs:
         with:
           name: sinais-${{ matrix.sinal }}-${{ matrix.parte }}
           path: trabalho/sinais
+  juntar:
+    needs: treinar
+    if: always() && (inputs.pronta != '' || needs.treinar.result == 'success')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sinais-*
+          path: baixado
+          merge-multiple: true
+          run-id: ${{ inputs.pronta || github.run_id }}
+          github-token: ${{ github.token }}
+      - run: |
+          mkdir -p leitor/sinais
+          for s in maqqef sof-pasuq; do
+            [ "$(ls baixado/$s-?.csv | wc -l)" = 5 ]
+            (head -1 baixado/$s-0.csv; for k in 0 1 2 3 4; do tail -n +2 baixado/$s-$k.csv; done) > leitor/sinais/$s.csv
+          done
+          sha256sum baixado/*.pt | sed 's/baixado.//' > leitor/sinais/pesos.sha256
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add leitor/sinais
+          git commit -m 'Maqqef e sof pasuq na prosa: certezas do classificador'
+          for v in 1 2 3 4 5; do git pull -q --rebase && git push && exit 0; sleep 5; done; exit 1
