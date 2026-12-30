@@ -1280,4 +1280,4 @@ Ezek 48:34	פְּאַת־יָ֗מָּה חֲמֵ֤שׁ מֵאוֹת֙ וְאַר
 Ezek 48:35	סָבִ֕יב שְׁמֹנָ֥ה עָשָׂ֖ר אָ֑לֶף וְשֵׁם־הָעִ֥יר מִיּ֖וֹם יְהוָ֥ה׀ שָֽׁמָּה
 
 # Notas / Notes
-# Ezek 10:4 מֵעַ֣ל: Há um risco fino entre as palavras, numa região borrada. Não foi transcrito como maqqef, porque a primeira tem acento próprio. Leningrado: מֵעַ֣ל. / There is a thin line between the words, in a smudged area. It was not transcribed as a maqqef, because the first has its own accent. Leningrad: מֵעַ֣ל.
+# Ezek 10:4 מֵעַ֣ל: Há um risco fino entre as palavras, numa região borrada. Não foi transcrito como maqqef, porque não se distingue do borrão. Leningrado: מֵעַ֣ל. / There is a thin line between the words, in a smudged area. It was not transcribed as a maqqef, because it cannot be told apart from the smudge. Leningrad: מֵעַ֣ל.
