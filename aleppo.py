@@ -1618,7 +1618,7 @@ def saidas_livro(livro, ev=None):
     final, donos, nivel, q = m
     for cam in ('consoantes', 'vogais', 'completo'):
         desc = (f'Situação: {nivel} / Status: {SITUACAO[nivel]}. ' + (f'{q["regra"]} ponto(s) aceito(s) por regra, sem revisor. ' if q['regra'] else '')
-                + ''.join(a for a, ha in ((aviso_divisao(livro['colunas'].split()), any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
+                + ''.join(a for a, ha in ((aviso_divisao(livro['colunas'].split()), livro.get('sozinho') and any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, livro.get('sozinho') and any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'], True)
     L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *([SO_SINAIS if por_pessoa(livro['colunas'].split()) else '# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
