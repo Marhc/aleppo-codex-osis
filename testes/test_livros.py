@@ -53,7 +53,7 @@ class Livros(unittest.TestCase):
             col = next(c for c in A.colunas() if c['coluna'] == ms[0].split(':')[0])
             f = A.resolver(col)[0]
             x = next(x for x in A.lugares_divisao(col['coluna']) if x['id'] == ms[0].split(':')[1])
-            self.assertIn('\u05be', f[A.acha_palavra(col['coluna'], f, x)[1] - 1]['s'])
+            self.assertEqual('\u05be' in f[A.acha_palavra(col['coluna'], f, x)[1] - 1]['s'], troca[certo[ms[0]]] == 'maqqef')
         finally:
             for p in pastas:
                 shutil.rmtree(p, ignore_errors=True)
