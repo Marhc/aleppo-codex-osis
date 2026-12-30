@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p11-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.33">
@@ -16,7 +16,7 @@
 <verse osisID="Deut.34.4">ויאמר <milestone type="line" n="15"/>יהוה <seg type="x-duvidosa">אליו</seg> זאת הארץ אשר <milestone type="line" n="16"/>נשבעתי לאברהם ליצחק <milestone type="line" n="17"/>וליעקב לאמר לזרעך <milestone type="line" n="18"/>אתננה הראיתיך בעיניך <milestone type="line" n="19"/>ושמה לא תעבר</verse>
 <verse osisID="Deut.34.5">וימת שם <milestone type="line" n="20"/>משה עבד יהוה בארץ מואב <milestone type="line" n="21"/>על פי יהוה</verse>
 <verse osisID="Deut.34.6">ויקבר אתו <seg type="x-duvidosa">בגי</seg> <milestone type="line" n="22"/>בארץ מואב מול בית פעור <milestone type="line" n="23"/>ולא ידע איש את קברתו <milestone type="line" n="24"/>עד היום הזה</verse>
-<verse osisID="Deut.34.7">ומשה בן מאה <milestone type="line" n="25"/>ועשרים שנה במתו לא <milestone type="line" n="26"/>כהתה <seg type="x-duvidosa">עינו</seg> ולא נס לחה</verse>
+<verse osisID="Deut.34.7">ומשה בן מאה <milestone type="line" n="25"/>ועשרים שנה במתו לא <milestone type="line" n="26"/>כהתה <seg type="x-duvidosa">עינו</seg> ולא נס לחה<note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: לֵחֹֽה׃.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: לֵחֹֽה׃.</note></verse>
 <verse osisID="Deut.34.8"><milestone type="line" n="27"/>ויבכו <seg type="x-duvidosa">בני</seg> ישראל את משה <milestone type="line" n="28"/>בערבת מואב שלשים יום</verse>
 </chapter>
 </div>

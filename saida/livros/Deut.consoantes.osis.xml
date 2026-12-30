@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: Deuteronômio / Aleppo Codex: Deuteronomy (consoantes)</title>
-<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
+<description>Situação: automatico / Status: automatic. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. Texto lido e decidido por programas, sem revisão humana. […] marca o que falta: folha perdida ou trecho que os leitores não acharam.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><identifier type="URL">https://github.com/Marhc/aleppo-codex-osis</identifier><rights>CC0 1.0</rights><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Deut">
 <chapter osisID="Deut.28">
@@ -237,7 +237,7 @@
 <verse osisID="Deut.34.4">ויאמר <milestone type="line" n="15"/>יהוה <seg type="x-duvidosa">אליו</seg> זאת הארץ אשר <milestone type="line" n="16"/>נשבעתי לאברהם ליצחק <milestone type="line" n="17"/>וליעקב לאמר לזרעך <milestone type="line" n="18"/>אתננה הראיתיך בעיניך <milestone type="line" n="19"/>ושמה לא תעבר</verse>
 <verse osisID="Deut.34.5">וימת שם <milestone type="line" n="20"/>משה עבד יהוה בארץ מואב <milestone type="line" n="21"/>על פי יהוה</verse>
 <verse osisID="Deut.34.6">ויקבר אתו <seg type="x-duvidosa">בגי</seg> <milestone type="line" n="22"/>בארץ מואב מול בית פעור <milestone type="line" n="23"/>ולא ידע איש את קברתו <milestone type="line" n="24"/>עד היום הזה</verse>
-<verse osisID="Deut.34.7">ומשה בן מאה <milestone type="line" n="25"/>ועשרים שנה במתו לא <milestone type="line" n="26"/>כהתה <seg type="x-duvidosa">עינו</seg> ולא נס לחה</verse>
+<verse osisID="Deut.34.7">ומשה בן מאה <milestone type="line" n="25"/>ועשרים שנה במתו לא <milestone type="line" n="26"/>כהתה <seg type="x-duvidosa">עינו</seg> ולא נס לחה<note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: לֵחֹֽה׃.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: לֵחֹֽה׃.</note></verse>
 <verse osisID="Deut.34.8"><milestone type="line" n="27"/>ויבכו <seg type="x-duvidosa">בני</seg> ישראל את משה <milestone type="line" n="28"/>בערבת מואב שלשים יום <milestone type="column" n="11.2"/><milestone type="line" n="1"/>ויתמו ימי בכי אבל משה</verse>
 <verse osisID="Deut.34.9"><milestone type="line" n="2"/>ויהושע בן נון מלא רוח <milestone type="line" n="3"/>חכמה כי סמך משה את ידיו <milestone type="line" n="4"/>עליו וישמעו אליו בני <milestone type="line" n="5"/>ישראל ויעשו כאשר צוה <milestone type="line" n="6"/>יהוה את משה</verse>
 <verse osisID="Deut.34.10">ולא קם <milestone type="line" n="7"/>נביא עוד בישראל כמשה <milestone type="line" n="8"/>אשר ידעו יהוה פנים אל <milestone type="line" n="9"/>פנים</verse>

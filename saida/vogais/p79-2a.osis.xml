@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p79-2a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.8">
@@ -16,7 +16,7 @@
 <verse osisID="1Sam.8.17">צֹאנְכֶם <milestone type="line" n="15"/>יַעְשֹׂר וְאַתֶּם <seg type="x-duvidosa">תִּהְיוּ</seg> לוֹ לַעֲבָדִים</verse>
 <verse osisID="1Sam.8.18"><milestone type="line" n="16"/>וּזְעַקְתֶּם בַּיּוֹם הַהוּא מִלִּפְנֵי <milestone type="line" n="17"/>מַלְכְּכֶם אֲשֶׁר בְּחַרְתֶּם לָכֶם <milestone type="line" n="18"/><seg type="x-duvidosa">וְלֹא</seg> יַעֲנֶה יְהוָה אֶתְכֶם בַּיּוֹם <milestone type="line" n="19"/>הַהוּא</verse>
 <verse osisID="1Sam.8.19">וַיְמָאֲנוּ הָעָם לִשְׁמֹעַ <milestone type="line" n="20"/>בְּקוֹל שְׁמוּאֵל וַיֹּאמְרוּ <milestone type="line" n="21"/>לֹּא כִּי <seg type="x-duvidosa">אִם</seg> <seg type="x-duvidosa">מֶלֶךְ</seg> <seg type="x-duvidosa">יִהְיֶה</seg> עָלֵינוּ</verse>
-<verse osisID="1Sam.8.20"><milestone type="line" n="22"/>וְהָיִינוּ גַם<note type="x-leitura" xml:lang="pt">O lugar está manchado, e não se distingue se há maqqef. Leningrado: גַם־.</note><note type="x-leitura" xml:lang="en">The place is stained, and it cannot be made out whether there is a maqqef. Leningrad: גַם־.</note> <seg type="x-duvidosa">אֲנַחְנוּ</seg> <seg type="x-duvidosa">כְּכָל</seg> הַגּוֹיִם <milestone type="line" n="23"/>וּשְׁפָטָנוּ <seg type="x-duvidosa">מַלְכַנוּ</seg> <seg type="x-duvidosa">וְיָצָא</seg> <seg type="x-duvidosa">לְפָנֵינוּ</seg> <milestone type="line" n="24"/>וְנִלְחַם אֶת <seg type="x-duvidosa">מִלְחֲמֹתֵנוּ</seg></verse>
+<verse osisID="1Sam.8.20"><milestone type="line" n="22"/>וְהָיִינוּ גַם<note type="x-leitura" xml:lang="pt">O lugar está manchado, e não se distingue se há maqqef. Leningrado: גַם־.</note><note type="x-leitura" xml:lang="en">The place is stained, and it cannot be made out whether there is a maqqef. Leningrad: גַם־.</note> <seg type="x-duvidosa">אֲנַחְנוּ</seg> <seg type="x-duvidosa">כְּכָל</seg> הַגּוֹיִם <milestone type="line" n="23"/>וּשְׁפָטָנוּ <seg type="x-duvidosa">מַלְכַנוּ</seg> <seg type="x-duvidosa">וְיָצָא</seg> <seg type="x-duvidosa">לְפָנֵינוּ</seg> <milestone type="line" n="24"/>וְנִלְחַם אֶת <seg type="x-duvidosa">מִלְחֲמֹתֵנוּ</seg><note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: מִלְחֲמֹתֵֽנוּ׃.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: מִלְחֲמֹתֵֽנוּ׃.</note></verse>
 <verse osisID="1Sam.8.21"><seg type="x-duvidosa">וַישְׁמַע</seg> <milestone type="line" n="25"/>שְׁמוּאֵל אֵת כָּל דִּבְרֵי הָעָם <milestone type="line" n="26"/>וַיְדַבְּרֵם בְּאָזְנֵי יְהוָה</verse>
 </chapter>
 </div>
