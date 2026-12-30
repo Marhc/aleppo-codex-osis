@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p89-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.16">
@@ -13,7 +13,7 @@
 <verse osisID="1Sam.16.4">וַיַּ֣עַשׂ <milestone type="line" n="16"/>שְׁמוּאֵ֗ל אֵ֚ת אֲשֶׁ֣ר דִּבֶּ֣ר <milestone type="line" n="17"/>יְהוָ֔ה וַיָּבֹ֖א בֵּ֣ית לָ֑חֶם וַיֶּחֶרְד֞וּ <milestone type="line" n="18"/>זִקְנֵ֤י הָעִיר֙ לִקְרָאת֔וֹ <milestone type="line" n="19"/>וַיֹּ֖אמֶר שָׁלֹ֥ם בּוֹאֶֽךָ</verse>
 <verse osisID="1Sam.16.5">וַיֹּ֣אמֶר׀ <milestone type="line" n="20"/>שָׁל֗וֹם לִזְבֹּ֤חַ לַֽיהוָה֙ בָּ֔אתִי <milestone type="line" n="21"/>הִֽתְקַדְּשׁ֔וּ וּבָאתֶ֥ם אִתִּ֖י בַּזָּ֑בַח <milestone type="line" n="22"/>וַיְקַדֵּ֤שׁ אֶת־יִשַׁי֙ וְאֶת־בָּנָ֔יו <milestone type="line" n="23"/>וַיִּקְרָ֥א לָהֶ֖ם לַזָּֽבַח</verse>
 <verse osisID="1Sam.16.6">וַיְהִ֣י <milestone type="line" n="24"/>בְּבוֹאָ֔ם וַיַּ֖רְא אֶת־אֱלִיאָ֑ב <milestone type="line" n="25"/>וַיֹּ֕אמֶר אַ֛ךְ נֶ֥גֶד יְהוָ֖ה <milestone type="line" n="26"/>מְשִׁיחֽוֹ</verse>
-<verse osisID="1Sam.16.7">וַיֹּ֨אמֶר <milestone type="line" n="27"/>יְהוָ֜ה אֶל־שְׁמוּאֵ֗ל אַל־תַּבֵּ֧ט <milestone type="line" n="28"/>אֶל־מַרְאֵ֛הוּ וְאֶל־גְּבֹ֥הַּ קוֹמָת֖וֹ</verse>
+<verse osisID="1Sam.16.7">וַיֹּ֨אמֶר <milestone type="line" n="27"/>יְהוָ֜ה אֶל־שְׁמוּאֵ֗ל אַל־תַּבֵּ֧ט <milestone type="line" n="28"/>אֶל־מַרְאֵ֛הוּ וְאֶל גְּבֹ֥הַּ קוֹמָת֖וֹ</verse>
 </chapter>
 </div>
 </osisText>

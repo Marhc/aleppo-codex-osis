@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p205-3a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.23">
@@ -13,7 +13,7 @@
 <verse osisID="2Kgs.23.17">וַיֹּאמֶר מָה <milestone type="line" n="15"/>הַצִּיּוּן הַלָּז אֲשֶׁר אֲנִי רֹאֶה <milestone type="line" n="16"/>וַיֹּאמְרוּ אֵלָיו אַנְשֵׁי הָעִיר <milestone type="line" n="17"/>הַקֶּבֶר אִישׁ הָאֱלֹהִים אֲשֶׁר <milestone type="line" n="18"/>בָּא מִיהוּדָה וַיִּקְרָא אֶת <milestone type="line" n="19"/>הַדְּבָרִים הָאֵלֶּה אֲשֶׁר עָשִׂיתָ <milestone type="line" n="20"/>עַל הַמִּזְבַּח בֵּית אֵל</verse>
 <verse osisID="2Kgs.23.18">וַיֹּאמֶר <milestone type="line" n="21"/>הַנִּיחוּ לוֹ אִישׁ אַל יָנַע <seg type="x-duvidosa">עַצְמוֹתָיו</seg> <milestone type="line" n="22"/>וַיְמַלְּטוּ <seg type="x-duvidosa">עַצְמוֹתָיו</seg> אֵת עַצְמוֹת <milestone type="line" n="23"/>הַנָּבִיא אֲשֶׁר בָּא מִשֹּׁמְרוֹן</verse>
 <verse osisID="2Kgs.23.19">וְגַם <milestone type="line" n="24"/>אֶת כָּל בָּתֵּי הַבָּמוֹת אֲשֶׁר בְּעָרֵי <milestone type="line" n="25"/>שֹׁמְרוֹן אֲשֶׁר עָשׂוּ מַלְכֵי יִשְׂרָאֵל <milestone type="line" n="26"/>לְהַכְעִיס הֵסִיר יֹאשִׁיָּהוּ וַיַּעַשׂ <milestone type="line" n="27"/>לָהֶם כְּכָל הַמַּעֲשִׂים אֲשֶׁר <milestone type="line" n="28"/>עָשָׂה בְּבֵית אֵל</verse>
-<verse osisID="2Kgs.23.20">וַיִּזְבַּח אֶת</verse>
+<verse osisID="2Kgs.23.20">וַיִּזְבַּח אֶת<note type="x-leitura" xml:lang="pt">O lugar está manchado, e não se distingue se há maqqef. Leningrado: אֶת־.</note><note type="x-leitura" xml:lang="en">The place is stained, and it cannot be made out whether there is a maqqef. Leningrad: אֶת־.</note></verse>
 </chapter>
 </div>
 </osisText>

@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p217-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.11">
@@ -17,7 +17,7 @@
 <chapter osisID="Isa.12">
 <verse osisID="Isa.12.1">וְאָֽמַרְתָּ֙ בַּיּ֣וֹם הַה֔וּא <milestone type="line" n="24"/>אוֹדְךָ֣ יְהוָ֔ה כִּ֥י אָנַ֖פְתָּ בִּ֑י יָשֹׁ֥ב <milestone type="line" n="25"/>אַפְּךָ֖ <seg type="x-duvidosa">וּֽתְנַחֲמֵֽנִי</seg></verse>
 <verse osisID="Isa.12.2">הִנֵּ֨ה אֵ֧ל <milestone type="line" n="26"/>יְשׁוּעָתִ֛י אֶבְטַ֖ח וְלֹ֣א אֶפְחָ֑ד <milestone type="line" n="27"/>כִּֽי־<seg type="x-duvidosa">עָזִּ֤י</seg> וְזִמְרָת֙ יָ֣הּ יְהוָ֔ה <seg type="x-duvidosa">וַיְהִי־</seg><milestone type="line" n="28"/>לִ֖י לִישׁוּעָֽה</verse>
-<verse osisID="Isa.12.3">וּשְׁאַבְתֶּם־<seg type="x-duvidosa">מַיִם</seg></verse>
+<verse osisID="Isa.12.3">וּשְׁאַבְתֶּם <seg type="x-duvidosa">מַיִם</seg></verse>
 </chapter>
 </div>
 </osisText>

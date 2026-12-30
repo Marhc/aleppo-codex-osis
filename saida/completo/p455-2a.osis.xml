@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p455-2a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Linhas achadas uma a uma pela leitura (leitor/lugares.csv).</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Chr">
 <chapter osisID="2Chr.11">
 <verse osisID="2Chr.11.9"><milestone type="line" n="1"/>וְאֶת־<seg type="x-duvidosa">עֲזֵקָֽה</seg></verse>
-<verse osisID="2Chr.11.10">וְאֶת־צָרְעָה֙ וְאֶת־<milestone type="line" n="2"/><seg type="x-duvidosa">אַיָּל֔וֹן</seg> וְאֶת־חֶבְר֔וֹן אֲשֶׁ֥ר <milestone type="line" n="3"/><seg type="x-duvidosa">בִּיהוּדָ֖ה</seg> וּבְבִנְיָמִ֑ן עָרֵ֖י <milestone type="line" n="4"/>מְצֻרֽוֹת</verse>
+<verse osisID="2Chr.11.10">וְאֶת<note type="x-leitura" xml:lang="pt">O lugar está desgastado, e não se distingue se há maqqef. Leningrado: וְאֶת־.</note><note type="x-leitura" xml:lang="en">The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.</note> צָרְעָה֙ וְאֶת־<milestone type="line" n="2"/><seg type="x-duvidosa">אַיָּל֔וֹן</seg> וְאֶת־חֶבְר֔וֹן אֲשֶׁ֥ר <milestone type="line" n="3"/><seg type="x-duvidosa">בִּיהוּדָ֖ה</seg> וּבְבִנְיָמִ֑ן עָרֵ֖י <milestone type="line" n="4"/>מְצֻרֽוֹת</verse>
 <verse osisID="2Chr.11.11"><seg type="x-duvidosa">וַיְחַזֵּ֖ק</seg> אֶת־<seg type="x-duvidosa">הַמְּצר֑וֹת</seg> <milestone type="line" n="5"/>וַיִּתֵּ֤ן בָּהֶם֙ נְגִידִ֔ים וְאֹצְר֥וֹת <milestone type="line" n="6"/>מַאֲכָ֖ל וְשֶׁ֥מֶן וָיָֽיִן</verse>
 <verse osisID="2Chr.11.12">וּבְכָל־<seg type="x-duvidosa">עִ֤יר</seg> <milestone type="line" n="7"/>וָעִיר֙ צִנּ֣וֹת וּרְמָחִ֔ים וַֽיְחַזְּקֵ֖ם <milestone type="line" n="8"/><seg type="x-duvidosa">לְהַרְבֵּ֣ה</seg> מְאֹ֑ד וַיְהִי־ל֖וֹ יְהוּדָ֥ה <milestone type="line" n="9"/>וּבִנְיָמִֽן</verse>
 <verse osisID="2Chr.11.13"><seg type="x-duvidosa">וְהַכֹּהֲנִים֙</seg> <milestone type="line" n="10"/>וְהַלְוִיִּ֔ם אֲשֶׁ֖ר בְּכָל־יִשְׂרָאֵ֑ל <milestone type="line" n="11"/><seg type="x-duvidosa">הִתְיַצְּב֥וּ</seg> עָלָ֖יו מִכָּל־גְּבוּלָֽם</verse>

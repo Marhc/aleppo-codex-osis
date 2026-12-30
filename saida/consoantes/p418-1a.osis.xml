@@ -13,7 +13,7 @@
 <verse osisID="1Chr.6.61"><milestone type="line" n="6"/>וממטה נפתלי את <milestone type="line" n="7"/>קדש בגליל ואת מגרשיה <milestone type="line" n="8"/>ואת חמון ואת מגרשיה <milestone type="line" n="9"/>ואת קריתים ואת <seg type="x-duvidosa">מגרשיה</seg></verse>
 <verse osisID="1Chr.6.62"><milestone type="line" n="10"/>לבני מררי הנותרים <milestone type="line" n="11"/>ממטה <seg type="x-duvidosa">זבלן</seg> את רמונו ואת <milestone type="line" n="12"/>מגרשיה את תבור ואת <milestone type="line" n="13"/>מגרשיה</verse>
 <verse osisID="1Chr.6.63">ומעבר <seg type="x-duvidosa">לירדן</seg> <milestone type="line" n="14"/><seg type="x-duvidosa">יתהו</seg> למזרח הירדן ממטה <milestone type="line" n="15"/>ראובן את בצר במדבר ואת <milestone type="line" n="16"/>מגרשיה ואת יהצה ואת <milestone type="line" n="17"/>מגרשיה</verse>
-<verse osisID="1Chr.6.64">ואת קדמות <milestone type="line" n="18"/>ואת מגרשיה ואת מיפעת <milestone type="line" n="19"/>ואת מגרשיה</verse>
+<verse osisID="1Chr.6.64">ואת קדמות <milestone type="line" n="18"/>ואת מגרשיה ואת מיפעת <milestone type="line" n="19"/>ואת<note type="x-leitura" xml:lang="pt">O lugar está desgastado, e não se distingue se há maqqef. Leningrado: וְאֶת־.</note><note type="x-leitura" xml:lang="en">The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.</note> מגרשיה</verse>
 <verse osisID="1Chr.6.65">וממטה גד <milestone type="line" n="20"/>את ראמות בגלעד ואת <milestone type="line" n="21"/>מגרשיה ואת מחנים ואת <milestone type="line" n="22"/>מגרשיה</verse>
 <verse osisID="1Chr.6.66">ואת חשבון ואת <milestone type="line" n="23"/>מגרשיה ואת יעזיר ואת <milestone type="line" n="24"/>מגרשיה</verse>
 </chapter>

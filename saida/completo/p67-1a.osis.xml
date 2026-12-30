@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p67-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Judg">
 <chapter osisID="Judg.19">
 <verse osisID="Judg.19.10"><milestone type="line" n="1"/>הָאִישׁ֙ לָל֔וּן וַיָּ֣קָם וַיֵּ֗לֶךְ וַיָּבֹא֙ <milestone type="line" n="2"/>עַד־נֹ֣כַח יְב֔וּס הִ֖יא יְרוּשָׁלִָ֑ם <milestone type="line" n="3"/>וְעִמּ֗וֹ צֶ֤מֶד חֲמוֹרִים֙ חֲבוּשִׁ֔ים <milestone type="line" n="4"/>וּפִילַגְשׁ֖וֹ עִמּֽוֹ</verse>
-<verse osisID="Judg.19.11">הֵ֣ם עִם־יְב֔וּס <milestone type="line" n="5"/>וְהַיּ֖וֹם רַ֣ד מְאֹ֑ד וַיֹּ֨אמֶר הַנַּ֜עַר <milestone type="line" n="6"/>אֶל־אֲדֹנָ֗יו לְכָה־נָּ֛א וְנָס֛וּרָה <milestone type="line" n="7"/>אֶל־עִֽיר־הַיְבוּסִ֥י הַזֹּ֖את וְנָלִ֥ין <milestone type="line" n="8"/>בָּֽהּ</verse>
+<verse osisID="Judg.19.11">הֵ֣ם עִם־יְב֔וּס <milestone type="line" n="5"/>וְהַיּ֖וֹם רַ֣ד מְאֹ֑ד וַיֹּ֨אמֶר הַנַּ֜עַר <milestone type="line" n="6"/>אֶל־אֲדֹנָ֗יו לְכָה־נָּ֛א וְנָס֛וּרָה <milestone type="line" n="7"/>אֶל עִֽיר־הַיְבוּסִ֥י הַזֹּ֖את וְנָלִ֥ין <milestone type="line" n="8"/>בָּֽהּ</verse>
 <verse osisID="Judg.19.12">וַיֹּ֤אמֶר אֵלָיו֙ אֲדֹנָ֔יו לֹ֤א <milestone type="line" n="9"/>נָסוּר֙ אֶל־עִ֣יר נָכְרִ֔י אֲשֶׁ֛ר <milestone type="line" n="10"/>לֹא־מִבְּנֵ֥י יִשְׂרָאֵ֖ל הֵ֑נָּה <milestone type="line" n="11"/>וְעָבַ֖רְנוּ עַד־גִּבְעָֽה</verse>
 <verse osisID="Judg.19.13">וַיֹּ֣אמֶר <milestone type="line" n="12"/><seg type="x-duvidosa">לְנַעֲר֔וֹ</seg> לְךָ֥ וְנִקְרְבָ֖ה בְּאַחַ֣ד <milestone type="line" n="13"/>הַמְּקֹמ֑וֹת וְלַ֥נּוּ בַגִּבְעָ֖ה א֥וֹ <milestone type="line" n="14"/>בָרָמָֽה</verse>
 <verse osisID="Judg.19.14">וַיַּעַבְר֖וּ וַיֵּלֵ֑כוּ וַתָּבֹ֤א <milestone type="line" n="15"/>לָהֶם֙ הַשֶּׁ֔מֶשׁ אֵ֥צֶל הַגִּבְעָ֖ה <milestone type="line" n="16"/>אֲשֶׁ֥ר <seg type="x-duvidosa">לְבִנְיָמִֽן</seg></verse>

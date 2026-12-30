@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p204-1a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="2Kgs">
 <chapter osisID="2Kgs.22">
@@ -15,7 +15,7 @@
 <verse osisID="2Kgs.22.9">וַיָּבֹ֞א שָׁפָ֤ן הַסֹּפֵר֙ אֶל־<milestone type="line" n="16"/>הַמֶּ֔לֶךְ וַיָּ֥שֶׁב אֶת־הַמֶּ֖לֶךְ דָּבָ֑ר <milestone type="line" n="17"/>וַיֹּ֗אמֶר הִתִּ֤יכוּ עֲבָדֶ֨יךָ֙ אֶת־<milestone type="line" n="18"/>הַכֶּ֨סֶף֙ הַנִּמְצָ֣א בַבַּ֔יִת וַֽיִּתְּנֻ֗הוּ <milestone type="line" n="19"/>עַל־יַד֙ עֹשֵׂ֣י הַמְּלָאכָ֔ה הַמֻּפְקָדִ֖ים <milestone type="line" n="20"/>בֵּ֥ית יְהוָֽה</verse>
 <verse osisID="2Kgs.22.10">וַיַּגֵּ֞ד שָׁפָ֤ן הַסֹּפֵר֙ <milestone type="line" n="21"/>לַמֶּ֣לֶךְ לֵאמֹ֔ר סֵ֚פֶר נָ֣תַן לִ֔י <milestone type="line" n="22"/>חִלְקִיָּ֖ה הַכֹּהֵ֑ן וַיִּקְרָאֵ֥הוּ שָׁפָ֖ן <milestone type="line" n="23"/>לִפְנֵ֥י הַמֶּֽלֶךְ</verse>
 <verse osisID="2Kgs.22.11">וַֽיְהִי֙ כִּשְׁמֹ֣עַ הַמֶּ֔לֶךְ <milestone type="line" n="24"/>אֶת־דִּבְרֵ֖י סֵ֣פֶר הַתּוֹרָ֑ה וַיִּקְרַ֖ע <milestone type="line" n="25"/>אֶת־בְּגָדָֽיו</verse>
-<verse osisID="2Kgs.22.12">וַיְצַ֣ו הַמֶּ֡לֶךְ אֶת־<milestone type="line" n="26"/>חִלְקִיָּ֣ה הַכֹּהֵ֡ן וְאֶת־אֲחִיקָ֣ם <milestone type="line" n="27"/>בֶּן־שָׁ֠פָן וְאֶת־עַכְבּ֨וֹר בֶּן־מִיכָיָ֜ה <milestone type="line" n="28"/>וְאֵ֣ת׀ שָׁפָ֣ן הַסֹּפֵ֗ר וְאֵ֛ת עֲשָׂיָ֥ה</verse>
+<verse osisID="2Kgs.22.12">וַיְצַ֣ו הַמֶּ֡לֶךְ אֶת־<milestone type="line" n="26"/>חִלְקִיָּ֣ה הַכֹּהֵ֡ן וְאֶת־אֲחִיקָ֣ם <milestone type="line" n="27"/>בֶּן־<note type="x-leitura" xml:lang="pt">O maqqef é um traço curto, ligado à letra. Leningrado: בֶּן־.</note><note type="x-leitura" xml:lang="en">The maqqef is a short stroke, joined to the letter. Leningrad: בֶּן־.</note>שָׁ֠פָן וְאֶת־עַכְבּ֨וֹר בֶּן־מִיכָיָ֜ה <milestone type="line" n="28"/>וְאֵ֣ת׀ שָׁפָ֣ן הַסֹּפֵ֗ר וְאֵ֛ת עֲשָׂיָ֥ה</verse>
 </chapter>
 </div>
 </osisText>

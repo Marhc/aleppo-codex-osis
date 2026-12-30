@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p237-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Isa">
 <chapter osisID="Isa.38">
@@ -14,7 +14,7 @@
 <verse osisID="Isa.38.8">הנני משיב את <milestone type="line" n="15"/>צל המעלות אשר ירדה <milestone type="line" n="16"/>במעלות אחז בשמש <milestone type="line" n="17"/>אחרנית עשר מעלות ותשב <milestone type="line" n="18"/>השמש עשר מעלות <milestone type="line" n="19"/>במעלות אשר ירדה</verse>
 <verse osisID="Isa.38.9"><milestone type="line" n="20"/>מכתב לחזקיהו <seg type="x-duvidosa">מלך</seg> <milestone type="line" n="21"/><seg type="x-duvidosa">יהודה</seg> בחלתו ויחי מחליו</verse>
 <verse osisID="Isa.38.10"><milestone type="line" n="22"/>אני <seg type="x-duvidosa">אמרתי</seg> בדמי ימי <milestone type="line" n="23"/><seg type="x-duvidosa">אלכה</seg> בשערי שאול <milestone type="line" n="24"/>פקדתי יתר שנותי</verse>
-<verse osisID="Isa.38.11">אמרתי <milestone type="line" n="25"/>לא אראה יה יה בארץ <milestone type="line" n="26"/>החיים לא אביט אדם עוד <milestone type="line" n="27"/>עם יושבי חדל</verse>
+<verse osisID="Isa.38.11">אמרתי <milestone type="line" n="25"/>לא אראה יה יה בארץ <milestone type="line" n="26"/>החיים לא אביט אדם עוד <milestone type="line" n="27"/>עם<note type="x-leitura" xml:lang="pt">O maqqef é um traço muito fino. Leningrado: עִם־.</note><note type="x-leitura" xml:lang="en">The maqqef is a very thin stroke. Leningrad: עִם־.</note> יושבי חדל</verse>
 <verse osisID="Isa.38.12"><seg type="x-duvidosa">דורי</seg> נסע <milestone type="line" n="28"/>ונגלה מני כאהל רעי <milestone type="line" n="29"/>קפדתי כארג חיי מדלה</verse>
 </chapter>
 </div>

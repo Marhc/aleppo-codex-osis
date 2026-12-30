@@ -14,7 +14,7 @@
 <verse osisID="Jer.5.9">העל אלה <seg type="x-duvidosa">לוא</seg> <milestone type="line" n="17"/>אפקד נאם <seg type="x-duvidosa">יהוה</seg> ואם <milestone type="line" n="18"/>בגוי אשר כזה לא תתנקם <milestone type="line" n="19"/>נפשי</verse>
 <verse osisID="Jer.5.10">עלו <milestone type="line" n="20"/>בשרותיה ושחתו וכלה <milestone type="line" n="21"/>אל תעשו הסירו <milestone type="line" n="22"/>נטישותיה כי לוא ליהוה <milestone type="line" n="23"/>המה</verse>
 <verse osisID="Jer.5.11">כי בגוד בגדו בי <milestone type="line" n="24"/>בית ישראל ובית יהודה <milestone type="line" n="25"/>נאם יהוה</verse>
-<verse osisID="Jer.5.12">כחשו ביהוה <milestone type="line" n="26"/>ויאמרו <seg type="x-duvidosa">לא</seg> הוא <seg type="x-duvidosa">ולא</seg> <milestone type="line" n="27"/>תבוא עלינו רעה וחרב</verse>
+<verse osisID="Jer.5.12">כחשו ביהוה <milestone type="line" n="26"/>ויאמרו <seg type="x-duvidosa">לא</seg> הוא <seg type="x-duvidosa">ולא</seg><note type="x-leitura" xml:lang="pt">O maqqef está quase apagado. Leningrado: וְלֹא־.</note><note type="x-leitura" xml:lang="en">The maqqef is almost worn away. Leningrad: וְלֹא־.</note> <milestone type="line" n="27"/>תבוא עלינו רעה וחרב</verse>
 </chapter>
 </div>
 </osisText>

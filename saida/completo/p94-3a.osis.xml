@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p94-3a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="1Sam">
 <chapter osisID="1Sam.18">
-<verse osisID="1Sam.18.28"><milestone type="line" n="1"/>יְהוָ֖ה עִם־דָּוִ֑ד וּמִיכַ֥ל בַּת־<milestone type="line" n="2"/>שָׁא֖וּל אֲהֵבַֽתְהוּ</verse>
+<verse osisID="1Sam.18.28"><milestone type="line" n="1"/>יְהוָ֖ה עִם דָּוִ֑ד וּמִיכַ֥ל בַּת־<milestone type="line" n="2"/>שָׁא֖וּל אֲהֵבַֽתְהוּ</verse>
 <verse osisID="1Sam.18.29">וַיֹּ֣אסֶף <milestone type="line" n="3"/>שָׁא֗וּל לֵרֹ֛א מִפְּנֵ֥י דָוִ֖ד ע֑וֹד <milestone type="line" n="4"/>וַיְהִ֥י שָׁא֛וּל אֹיֵ֥ב אֶת־דָּוִ֖ד <milestone type="line" n="5"/>כָּל־הַיָּמִֽים</verse>
 <verse osisID="1Sam.18.30"><milestone type="line" n="6"/>וַיֵּצְא֖וּ שָׂרֵ֣י פְלִשְׁתִּ֑ים וַיְהִ֣י׀ <milestone type="line" n="7"/>מִדֵּ֣י צֵאתָ֗ם שָׂכַ֤ל דָּוִד֙ מִכֹּל֙ <milestone type="line" n="8"/>עַבְדֵ֣י שָׁא֔וּל וַיִּיקַ֥ר שְׁמ֖וֹ <milestone type="line" n="9"/>מְאֹֽד</verse>
 </chapter>
