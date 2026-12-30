@@ -663,5 +663,6 @@ Josh 24:32	וְאֶת־עַצְמ֣וֹת י֠וֹסֵף אֲשֶׁר־הֶעֱ�
 Josh 24:33	וְאֶלְעָזָ֥ר בֶּֽן־אַהֲרֹ֖ן מֵ֑ת וַיִּקְבְּר֣וּ אֹת֗וֹ בְּגִבְעַת֙ פִּֽינְחָ֣ס בְּנ֔וֹ אֲשֶׁ֥ר נִתַּן־ל֖וֹ בְּהַ֥ר אֶפְרָֽיִם
 
 # Notas / Notes
+# Josh 10:27 לְעֵ֣ת׀: O paseq está quase apagado. Leningrado: לְעֵ֣ת׀. / The paseq is almost worn away. Leningrad: לְעֵ֣ת׀.
 # Josh 11:11 הַחֲרֵ֔ם: Um risco fino liga as duas palavras. Não foi transcrito como maqqef, porque a primeira tem acento próprio. Leningrado: הַֽחֲרֵ֔ם. / A thin line joins the two words. It was not transcribed as a maqqef, because the first has its own accent. Leningrad: הַֽחֲרֵ֔ם.
 # Josh 19:49 בְנֵי: Entre as duas palavras há um ponto de tinta, que pode ser o resto de um maqqef; transcrevemos sem ele. Leningrado: בְנֵי־. / Between the two words there is a dot of ink, which may be what is left of a maqqef; we transcribe without it. Leningrad: בְנֵי־.

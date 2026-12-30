@@ -825,4 +825,5 @@
 
 # Notas / Notes
 # 1Kgs 3:18 גַּם־: O traço transcrito como maqqef pode ser um borrão. Leningrado: גַּם־. / The stroke transcribed as a maqqef may be a smudge. Leningrad: גַּם־.
+# 1Kgs 3:26 וַתֹּ֣אמֶר׀: O paseq está quase apagado. Leningrado: וַתֹּ֣אמֶר׀. / The paseq is almost worn away. Leningrad: וַתֹּ֣אמֶר׀.
 # 1Kgs 17:20 אֶת־: O maqqef está quase apagado. Leningrado: אֶת־. / The maqqef is almost worn away. Leningrad: אֶת־.

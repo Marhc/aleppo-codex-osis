@@ -608,3 +608,4 @@
 
 # Notas / Notes
 # 2Kgs 11:1 בְּנָ֑הּ: Um risco, que se estende por outras letras, liga as duas palavras e pode ser uma rachadura do pergaminho. Não foi transcrito como maqqef. Leningrado: בְּנָ֑הּ. / A line that runs on across other letters joins the two words and may be a crack in the parchment. It was not transcribed as a maqqef. Leningrad: בְּנָ֑הּ.
+# 2Kgs 23:12 עָשׂ֣וּ׀: O paseq está escrito no alto, acima das letras. Leningrado: עָשׂ֣וּ׀. / The paseq is written high up, above the letters. Leningrad: עָשׂ֣וּ׀.
