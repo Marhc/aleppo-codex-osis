@@ -55,3 +55,4 @@ Nah 3:19	אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַ
 # Notas / Notes
 # Nah 2:3 יְהוָה֙: Depois da palavra há mais um he, cortado por um traço; omitido nesta transcrição. Leningrado: יְהוָה֙. / After the word there is one more he, crossed by a stroke; it is omitted in this transcription. Leningrad: יְהוָה֙.
 # Nah 3:12 [.]אֵנִ֖ים: O pergaminho está danificado, e duas letras não se leem. Leningrado: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים. / The parchment is damaged, and two letters cannot be read. Leningrad: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים.
+# Nah 3:12 אִם־: O maqqef está quase apagado. Leningrado: אִם־. / The maqqef is almost worn away. Leningrad: אִם־.

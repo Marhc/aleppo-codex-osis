@@ -58,12 +58,17 @@ Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְ�
 # Notas / Notes
 # Mic 5:2 בְּנֵ֥י־: Entre esta palavra e a seguinte há um resto de tinta castanha, parecendo um maqqef apagado; transcrevemos com ele, porque a tinta está na altura do maqqef. Leningrado: בְּנֵ֥י. / Between this word and the next there is a remnant of brown ink, looking like a faded maqqef; we transcribe it, because the ink is at the height of the maqqef. Leningrad: בְּנֵ֥י.
 # Mic 5:3 וְישָׁ[..]: A linha está muito borrada, e as duas letras depois do shin não se leem. O yod está sem sinais legíveis. Leningrado: וְיָשָׁ֕בוּ. / The line is badly blurred, and the two letters after the shin cannot be read. No signs are legible on the yod. Leningrad: וְיָשָׁ֕בוּ.
+# Mic 5:3 אַפְסֵי־: O maqqef está quase apagado. Leningrado: אַפְסֵי־. / The maqqef is almost worn away. Leningrad: אַפְסֵי־.
 # Mic 5:6 וְהָיָ֣ה׀: O paseq está apagado no meio e pode parecer um sof pasuq. Leningrado: וְהָיָ֣ה׀. / The paseq is worn away in the middle and may look like a sof pasuq. Leningrad: וְהָיָ֣ה׀.
 # Mic 5:7 אִם־: Um fio de tinta liga esta palavra à seguinte, parecendo um maqqef; transcrevemos com ele, porque a palavra não tem acento próprio. Leningrado: אִם. / A thread of ink joins this word to the next, looking like a maqqef; we transcribe it, because the word has no accent of its own. Leningrad: אִם.
 # Mic 5:8 עַל־: O maqqef está quase apagado. Leningrado: עַל־. / The maqqef is almost worn away. Leningrad: עַל־.
+# Mic 5:8 וְכָל־: O maqqef está quase apagado. Leningrado: וְכָל־. / The maqqef is almost worn away. Leningrad: וְכָל־.
 # Mic 5:10 מִבְצָרֶֽיךָ׃: Do sof pasuq só resta um ponto, muito descascado. Leningrado: מִבְצָרֶֽיךָ׃. / Only one dot of the sof pasuq remains, badly flaked. Leningrad: מִבְצָרֶֽיךָ׃.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
+# Mic 6:1 שִׁמְעוּ־: O maqqef está quase apagado. Leningrado: שִׁמְעוּ־. / The maqqef is almost worn away. Leningrad: שִׁמְעוּ־.
 # Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere; transcrevemos como ḥireq, porque o segundo ponto é de outra cor. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere; we transcribe it as ḥireq, because the second dot is of another colour. Leningrad: כִּ֣י.
+# Mic 6:3 מֶה־: O maqqef está quase apagado, e há uma mancha castanha logo abaixo dele. Leningrado: מֶה־. / The maqqef is almost worn away, and there is a brown stain just below it. Leningrad: מֶה־.
+# Mic 6:5 זְכָר־: O maqqef está quase apagado. Leningrado: זְכָר־. / The maqqef is almost worn away. Leningrad: זְכָר־.
 # Mic 6:10 זְעוּמָֽה׃: Do sof pasuq só se vê o ponto de baixo; o de cima parece unido ao he. Leningrado: זְעוּמָֽה׃. / Only the lower dot of the sof pasuq is visible; the upper one seems joined to the he. Leningrad: זְעוּמָֽה׃.
 # Mic 6:12 בְּפִיהֶֽם: A tinta está borrada aqui, e não se distingue se há sof pasuq. Leningrado: בְּפִיהֶֽם׃. / The ink is smudged here, and it cannot be made out whether there is a sof pasuq. Leningrad: בְּפִיהֶֽם׃.
 # Mic 6:15 וְלא־: Nenhum ḥolam se vê na palavra. Leningrado: וְלֹא. / No ḥolam is visible in the word. Leningrad: וְלֹא.

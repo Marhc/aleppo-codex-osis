@@ -70,6 +70,15 @@ class Livros(unittest.TestCase):
         A.divisao_do_controle(F, C, {0: 0, 1: 1})
         self.assertEqual([s['novo'] for s in F], [True, False, True, False])
 
+    def test_tabelas_sem_colunas_a_mais(self):
+        """Vírgula sem aspas desloca as colunas seguintes: já deixou errado o "O que mudou" de três livros."""
+        import csv, glob, os
+        raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for arq in glob.glob(os.path.join(raiz, '*.csv')):
+            with open(arq, encoding='utf-8', newline='') as f:
+                linhas = [r for r in csv.reader(f) if r]
+            for n, r in enumerate(linhas, 1):
+                self.assertEqual(len(r), len(linhas[0]), f'{os.path.basename(arq)}, linha {n}')
 
 if __name__ == '__main__':
     unittest.main()

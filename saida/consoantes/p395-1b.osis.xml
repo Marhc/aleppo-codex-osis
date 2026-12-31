@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mic">
 <chapter osisID="Mic.5">
-<verse osisID="Mic.5.3"><milestone type="line" n="5"/>עתה יגדל עד אפסי ארץ</verse>
+<verse osisID="Mic.5.3"><milestone type="line" n="5"/>עתה יגדל עד אפסי<note type="x-leitura" xml:lang="pt">O maqqef está quase apagado. Leningrado: אַפְסֵי־.</note><note type="x-leitura" xml:lang="en">The maqqef is almost worn away. Leningrad: אַפְסֵי־.</note> ארץ</verse>
 <verse osisID="Mic.5.4"><milestone type="line" n="6"/>והיה זה שלום אשור כי <milestone type="line" n="7"/>יבוא בארצנו וכי ידרך <milestone type="line" n="8"/>בארמנותינו והקמנו עליו <milestone type="line" n="9"/>שבעה רעים ושמנה <milestone type="line" n="10"/>נסיכי אדם</verse>
 <verse osisID="Mic.5.5">ורעו את ארץ <milestone type="line" n="11"/>אשור בחרב ואת ארץ <milestone type="line" n="12"/>נמרד בפתחיה והציל <milestone type="line" n="13"/>מאשור כי יבוא בארצנו <milestone type="line" n="14"/>וכי ידרך בגבולנו</verse>
 </chapter>
