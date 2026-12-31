@@ -60,6 +60,19 @@ class Livros(unittest.TestCase):
                 if os.path.isdir(os.path.dirname(p)) and not os.listdir(os.path.dirname(p)):
                     os.rmdir(os.path.dirname(p))
 
+    def test_gaya_secundaria(self):
+        def f(palavra, controle, inteira=True, livro='Amos'):
+            s, c = A.ler_sinais(palavra), A.ler_sinais(controle)
+            A.gaya_secundaria(s, [f'{livro}.1.1'] * len(s), c, {i: i for i in range(len(s))}, inteira)
+            return ''.join(map(A.grupo, s))
+        g = lambda x: ''.join(map(A.grupo, A.ler_sinais(x)))
+        self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה'), g('תִֽהְיֶ֖ה'))
+        self.assertEqual(f('כִּ֥י־אָבַ֨ל', 'כִּי־אָבַ֨ל'), g('כִּֽי־אָבַ֨ל'))
+        self.assertEqual(f('יִ֥חְיֶֽה', 'יִחְיֶֽה'), g('יִֽחְיֶֽה'))                 # silluq no fim do versículo
+        for igual in (('תִ֥הְיֶ֖ה', 'תִ֥הְיֶ֖ה'), ('הֶ֥בֶל', 'הֶבֶל'), ('יֵ֥לְכ֛וּ', 'יֵלְכ֛וּ')):    # o controle tem merkha; é o acento da palavra; tevir
+            self.assertEqual(f(*igual), g(igual[0]))
+        self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה', livro='Ps'), g('תִ֥הְיֶ֖ה'))
+
     def test_divisao_do_controle(self):
         sinais = lambda t: [{'c': c, 's': {'\u05be'} if q == '-' else set(), 'novo': n} for c, q, n in t]
         C = sinais([('א', '', True), ('ב', '-', False), ('ג', '', True), ('ד', '', False)])

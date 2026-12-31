@@ -661,6 +661,31 @@ def sem_maqqef(final, a, b):
         final[traco[0]]['s'] = final[traco[0]]['s'] - {'\u05bd'} | {'\u05a5'}
 
 
+POETICOS = ('Ps', 'Prov', 'Job')
+
+
+def gaya_secundaria(final, donos, C, mapa, inteira=True):
+    """Merkha que o controle não tem, em palavra que já tem o seu acento ou que o maqqef liga à seguinte: marca tom secundário, e o código é o da gaʿya.
+
+    Só nos livros de prosa. Fica de fora a palavra com tevir, em que há merkha de tom secundário. inteira: a última letra acaba o versículo?"""
+    outros, i = ACENTOS - set(FINAIS) - {'\u05bd', '\u05c4', '\u05c5'}, 0
+    ps = palavras(final)
+    while i < len(ps):
+        u = [ps[i]]                                         # a palavra e as que o maqqef lhe junta
+        while '\u05be' in final[u[-1][1] - 1]['s'] and i + len(u) < len(ps):
+            u.append(ps[i + len(u)])
+        i, fim = i + len(u), u[-1][1]
+        if donos[fim - 1].split('.')[0] in POETICOS or any('\u059b' in s['s'] for s in final[u[0][0]:fim]):
+            continue
+        acaba_verso = donos[fim] != donos[fim - 1] if fim < len(final) else inteira      # ali o traço que o código chama gaʿya é silluq
+        acento = outros | ({'\u05bd'} if acaba_verso else set())
+        solto = '\u05be' in final[fim - 1]['s']             # a palavra seguinte está na outra coluna
+        troca = [k for a, b in u for k in range(a, b) if '\u05a5' in final[k]['s'] and k in mapa and not C[mapa[k]]['s'] & {'\u05a5', '\u05bd'}
+                 and (solto or any(s['s'] & acento for s in final[k + 1:fim]) or any(s['s'] & (outros - {'\u05a5'}) for s in final[a:k]))]
+        for k in troca:
+            final[k]['s'] = final[k]['s'] - {'\u05a5'} | {'\u05bd'}
+
+
 ENTRE = {'maqqef': '\u05be', 'espaço': '', 'paseq': '\u05c0', 'sem paseq': ''}
 
 
@@ -1414,6 +1439,7 @@ def _resolver(col, ev=None):
     divisao(col['coluna'], final, entre)
     entre_palavras(col, final, C, dono, mapa, entre)
     final, donos, mapa = trechos(col, final, donos, mapa)
+    gaya_secundaria(final, donos, C, mapa, col['parcial_fim'] != '1')
     no_fim = lambda x, k: tuple(re.sub(r'\.$', '\u05c3.', y) for y in com_controle(x, col, C, mapa.get(k, 0)))      # Leningrado o traz ali
     sof_pasuq(col['coluna'], final, donos, no_fim)
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
