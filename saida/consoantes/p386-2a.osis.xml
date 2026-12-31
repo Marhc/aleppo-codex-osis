@@ -15,7 +15,7 @@
 <verse osisID="Hos.13.15">כי הוא בין <milestone type="line" n="12"/>אחים יפריא יבוא קדים <milestone type="line" n="13"/>רוח יהוה ממדבר עלה <milestone type="line" n="14"/>ויבוש מקורו ויחרב מעינו <milestone type="line" n="15"/>הוא ישסה אוצר כל כלי <milestone type="line" n="16"/>חמדה</verse>
 </chapter>
 <chapter osisID="Hos.14">
-<verse osisID="Hos.14.1">תאשם שמרון <milestone type="line" n="17"/>כי מרתה באלהיה בחרב <milestone type="line" n="18"/>יפלו עלליהם ירטשו <milestone type="line" n="19"/>והריותיו יבקעו</verse>
+<verse osisID="Hos.14.1">תאשם שמרון <milestone type="line" n="17"/>כי מרתה באלהיה בחרב <milestone type="line" n="18"/>יפלו<note type="x-leitura" xml:lang="pt">O ponto dentro do lamed é castanho, e os outros são pretos. Não foi transcrito como daguesh. Leningrado: יִפֹּ֔לוּ.</note><note type="x-leitura" xml:lang="en">The dot inside the lamed is brown, while the others are black. It is not transcribed as a dagesh. Leningrad: יִפֹּ֔לוּ.</note> עלליהם ירטשו <milestone type="line" n="19"/>והריותיו יבקעו</verse>
 </chapter>
 </div>
 </osisText>

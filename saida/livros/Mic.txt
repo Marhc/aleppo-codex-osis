@@ -14,7 +14,7 @@ Mic 5:7	וְהָיָה֩ שְׁאֵרִ֨ית יַעֲקֹ֜ב בַּגּוֹי�
 Mic 5:8	תָּרֹ֥ם יָדְךָ֖ עַל־צָרֶ֑יךָ וְכָל־אֹיְבֶ֖יךָ יִכָּרֵֽתוּ׃
 Mic 5:9	וְהָיָ֤ה בַיּוֹם־הַהוּא֙ נְאֻם־יְהוָ֔ה וְהִכְרַתִּ֥י סוּסֶ֖יךָ מִקִּרְבֶּ֑ךָ וְהַאֲבַדְתִּ֖י מַרְכְּבֹתֶֽיךָ׃
 Mic 5:10	וְהִכְרַתִּ֖י עָרֵ֣י אַרְצֶ֑ךָ וְהָרַסְתִּ֖י כָּל־מִבְצָרֶֽיךָ׃
-Mic 5:11	וְ֗הִכְרַתִּ֥י כְשָׁפִ֖ים מִיָּדֶ֑ךָ וֽמְעוֹנֲנִ֖ים[?] לֹ֥א יִֽהְיוּ־לָֽךְ׃
+Mic 5:11	וְהִכְרַתִּ֥י כְשָׁפִ֖ים מִיָּדֶ֑ךָ וֽמְעוֹנֲנִ֖ים[?] לֹ֥א יִֽהְיוּ־לָֽךְ׃
 Mic 5:12	וְהִכְרַתִּ֧י פְסִילֶ֛יךָ וּמַצֵּבוֹתֶ֖ךָ מִקִּרְבֶּ֑ךָ וְלֹא־תִשְׁתַּחֲוֶ֥ה ע֖וֹד לְמַעֲשֵׂ֥ה יָדֶֽיךָ׃
 Mic 5:13	וְנָתַשְׁתִּ֥י אֲשֵׁירֶ֖יךָ מִקִּרְבֶּ֑ךָ וְהִשְׁמַדְתִּ֖י עָרֶֽיךָ
 Mic 5:14	וְעָשִׂ֜יתִי בְּאַ֧ף וּבְחֵמָ֛ה נָקָ֖ם אֶת־הַגּוֹיִ֑ם אֲשֶׁ֖ר לֹ֥א שָׁמֵֽעוּ
@@ -64,6 +64,7 @@ Mic 7:20	תִּתֵּ֤ן אֱמֶת֙ לְיַֽעֲקֹ֔ב חֶ֖סֶד לְ�
 # Mic 5:8 עַל־: O maqqef está quase apagado. Leningrado: עַל־. / The maqqef is almost worn away. Leningrad: עַל־.
 # Mic 5:8 וְכָל־: O maqqef está quase apagado. Leningrado: וְכָל־. / The maqqef is almost worn away. Leningrad: וְכָל־.
 # Mic 5:10 מִבְצָרֶֽיךָ׃: Do sof pasuq só resta um ponto, muito descascado. Leningrado: מִבְצָרֶֽיךָ׃. / Only one dot of the sof pasuq remains, badly flaked. Leningrad: מִבְצָרֶֽיךָ׃.
+# Mic 5:11 וְהִכְרַתִּ֥י: Há um ponto sobre o vav, que não foi transcrito. Não pode ser revia: ela marca a sílaba tônica, que aqui é a do tav, já com merkha, e o vav só tem sheva. Leningrado: וְהִכְרַתִּ֥י. / There is a dot above the vav, which is not transcribed. It cannot be a revia: that accent marks the stressed syllable, which here is that of the tav, already with a merkha, and the vav has only a sheva. Leningrad: וְהִכְרַתִּ֥י.
 # Mic 5:11 וֽמְעוֹנֲנִ֖ים: A primeira letra está muito borrada, e não se vê ponto dentro dela; o sinal abaixo parece um gaʿya gasto. Leningrado: וּֽמְעוֹנְנִ֖ים. / The first letter is badly blurred, and no dot is visible inside it; the sign below looks like a worn gaʿya. Leningrad: וּֽמְעוֹנְנִ֖ים.
 # Mic 6:1 שִׁמְעוּ־: O maqqef está quase apagado. Leningrado: שִׁמְעוּ־. / The maqqef is almost worn away. Leningrad: שִׁמְעוּ־.
 # Mic 6:2 כִּ֣י: À esquerda do ponto sob o kaf há outro, castanho, e o sinal pode parecer um tsere; transcrevemos como ḥireq, porque o segundo ponto é de outra cor. Leningrado: כִּ֣י. / To the left of the dot under the kaf there is another, brown one, and the sign may look like a tsere; we transcribe it as ḥireq, because the second dot is of another colour. Leningrad: כִּ֣י.

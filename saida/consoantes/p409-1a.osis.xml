@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Mal">
 <chapter osisID="Mal.3">
-<verse osisID="Mal.3.24"><milestone type="line" n="1"/>בנים על אבותם פן אבוא <milestone type="line" n="2"/>והכיתי <milestone type="line" n="3"/>את <milestone type="line" n="4"/>הארץ חרם</verse>
+<verse osisID="Mal.3.24"><milestone type="line" n="1"/>בנים על אבותם פן אבוא <milestone type="line" n="2"/>והכיתי <milestone type="line" n="3"/>את <milestone type="line" n="4"/>הארץ חרם<note type="x-leitura" xml:lang="pt">O traço sob o ḥet é curvo como o de uma tipeḥa. Foi transcrito como silluq, porque é a última palavra do versículo, e a tipeḥa já está na palavra anterior. Leningrado: חֵֽרֶם.</note><note type="x-leitura" xml:lang="en">The stroke under the ḥet is curved like a tipeḥa. It is transcribed as a silluq, because this is the last word of the verse, and the tipeḥa is already on the previous word. Leningrad: חֵֽרֶם.</note></verse>
 </chapter>
 </div>
 </osisText>

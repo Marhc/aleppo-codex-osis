@@ -19,7 +19,7 @@ Nah 1:12	כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אִם־שְׁלֵמִים֙ �
 Nah 1:13	וְעַתָּ֕ה אֶשְׁבֹּ֥ר מֹטֵ֖הוּ מֵעָלָ֑יִךְ וּמוֹסְרֹתַ֖יִךְ אֲנַתֵּֽק
 Nah 1:14	וְצִוָּ֤ה עָלֶ֨יךָ֙ יְהוָ֔ה לֹא־יִזָּרַ֥ע מִשִּׁמְךָ֖ ע֑וֹד מִבֵּ֨ית אֱלֹהֶ֜יךָ אַכְרִ֨ית פֶּ֧סֶל וּמַסֵּכָ֛ה אָשִׂ֥ים קִבְרֶ֖ךָ כִּ֥י קַלּֽוֹתָ׃
 Nah 2:1	הִנֵּ֨ה עַל־הֶהָרִ֜ים רַגְלֵ֤י מְבַשֵּׂר֙ מַשְׁמִ֣יעַ שָׁל֔וֹם חָגִּ֧י יְהוּדָ֛ה חַגַּ֖יִךְ שַׁלְּמִ֣י נְדָרָ֑יִךְ כִּי֩ לֹ֨א יוֹסִ֥יף ע֛וֹד לַעֲבָור־בָּ֥ךְ בְּלִיַּ֖עַל כֻּלֹּ֥ה נִכְרָֽת׃
-Nah 2:2	עָלָ֥ה מֵפִ֛יץ עַל־פָּנַ֖יִךְ נָצ֣וֹר מְצוּרָ֑ה צַפֵּ֖ה־דֶ֨רֶךְ֙ חַזֵּ֣ק מָתְנַ֔יִם אַמֵּ֥ץ כֹּ֖חַ מְאֹֽד׃
+Nah 2:2	עָלָ֥ה מֵפִ֛יץ עַל־פָּנַ֖יִךְ נָצ֣וֹר מְצוּרָ֑ה צַפֵּֽה־דֶ֨רֶךְ֙ חַזֵּ֣ק מָתְנַ֔יִם אַמֵּ֥ץ כֹּ֖חַ מְאֹֽד׃
 Nah 2:3	כִּ֣י שָׁ֤ב יְהוָה֙ אֶת־גְּא֣וֹן יַעֲקֹ֔ב כִּגְא֖וֹן יִשְׂרָאֵ֑ל כִּ֤י בְקָקוּם֙ בֹּֽקֲקִ֔ים וּזְמֹרֵיהֶ֖ם שִׁחֵֽתוּ
 Nah 2:4	מָגֵ֨ן גִּבֹּרֵ֜יהוּ מְאָדָּ֗ם אַנְשֵׁ֥י־חַ֨יִל֙ מְתֻלָּעִ֔ים בְּאֵשׁ־פְּלָדֹ֥ת הָרֶ֖כֶב בְּי֣וֹם הֲכִינ֑וֹ וְהַבְּרֹשִׁ֖ים הָרְעָֽלוּ
 Nah 2:5	בַּחוּצוֹת֙ יִתְהוֹלֲל֣וּ הָרֶ֔כֶב יִֽשְׁתַּקְשְׁק֖וּן בָּרְחֹב֑וֹת מַרְאֵיהֶן֙ כַּלַּפִּידִ֔ים כַּבְּרָקִ֖ים יְרוֹצֵֽצוּ׃
@@ -54,5 +54,5 @@ Nah 3:19	אֵין־כֵּהָ֣ה לְשִׁבְרֶ֔ךָ נַחְלָ֖ה מַ
 
 # Notas / Notes
 # Nah 2:3 יְהוָה֙: Depois da palavra há mais um he, cortado por um traço; omitido nesta transcrição. Leningrado: יְהוָה֙. / After the word there is one more he, crossed by a stroke; it is omitted in this transcription. Leningrad: יְהוָה֙.
-# Nah 3:12 [.]אֵנִ֖ים: O pergaminho está danificado, e duas letras não se leem. Leningrado: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים. / The parchment is damaged, and two letters cannot be read. Leningrad: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים.
+# Nah 3:12 [.]אֵנִ֖ים: O pergaminho está danificado. Duas letras não se leem, e o lugar do acento também se perdeu. Leningrado: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים. / The parchment is damaged. Two letters cannot be read, and the place of the accent is lost too. Leningrad: מִבְצָרַ֔יִךְ תְּאֵנִ֖ים.
 # Nah 3:12 אִם־: O maqqef está quase apagado. Leningrado: אִם־. / The maqqef is almost worn away. Leningrad: אִם־.

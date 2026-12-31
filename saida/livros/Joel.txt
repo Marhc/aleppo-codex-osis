@@ -54,7 +54,7 @@ Joel 2:27	וִידַעְתֶּ֗ם כִּ֣י בְקֶ֤רֶב יִשְׂרָא�
 Joel 3:1	וְהָיָ֣ה אַחֲרֵי־כֵ֗ן אֶשְׁפּ֤וֹךְ אֶת־רוּחִי֙ עַל־כָּל־בָּשָׂ֔ר וְנִבְּא֖וּ בְּנֵיכֶ֣ם וּבְנוֹתֵיכֶ֑ם זִקְנֵיכֶם֙ חֲלֹמ֣וֹת יַחֲלֹמ֔וּן בַּח֣וּרֵיכֶ֔ם חֶזְיֹנ֖וֹת יִרְאֽוּ׃
 Joel 3:2	וְגַ֥ם עַל־הָעֲבָדִ֖ים וְעַל־הַשְּׁפָח֑וֹת בַּיָּמִ֣ים הָהֵ֔מָּה אֶשְׁפּ֖וֹךְ אֶת־רוּחִֽי׃
 Joel 3:3	וְנָֽתַתִּי֙ מֽוֹפְתִ֔ים בַּשָּׁמַ֖יִם וּבָאָ֑רֶץ דָּ֣ם וָאֵ֔שׁ וְתִֽימֲר֖וֹת עָשָֽׁן׃
-Joel 3:4	הַשֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְחֹ֔שֶׁךְ וְהַיָּרֵ֖חַ לְדָ֑ם לִפְנֵ֨י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא׃
+Joel 3:4	הַשֶּׁ֨מֶשׁ֙ יֵהָפֵ֣ךְ לְחֹ֔שֶׁךְ וְהַיָּרֵ֖חַ לְדָ֑ם לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא׃
 Joel 3:5	וְהָיָ֗ה כֹּ֧ל אֲשֶׁר־יִקְרָ֛א בְּשֵׁ֥ם יְהוָ֖ה יִמָּלֵ֑ט כִּ֠י בְּהַר־צִיּ֨וֹן וּבִירוּשָׁלִַ֜ם תִּהְיֶ֣ה פְלֵיטָ֗ה כַּֽאֲשֶׁר֙ אָמַ֣ר יְהוָ֔ה וּבַ֨שְׂרִידִ֔ים אֲשֶׁ֥ר יְהוָ֖ה קֹרֵֽא׃
 Joel 4:1	כִּ֗י הִנֵּ֛ה בַּיָּמִ֥ים הָהֵ֖מָּה וּבָעֵ֣ת הַהִ֑יא אֲשֶׁ֥ר אָשִׁ֛וב אֶת־שְׁב֥וּת יְהוּדָ֖ה וִירוּשָׁלִָֽם׃
 Joel 4:2	וְקִבַּצְתִּי֙ אֶת־כָּל־הַגּוֹיִ֔ם וְה֣וֹרַדְתִּ֔ים אֶל־עֵ֖מֶק יְהוֹשָׁפָ֑ט וְנִשְׁפַּטְתִּ֨י עִמָּ֜ם שָׁ֗ם עַל־עַמִּ֨י וְנַחֲלָתִ֤י יִשְׂרָאֵל֙ אֲשֶׁ֣ר פִּזְּר֣וּ בַגּוֹיִ֔ם וְאֶת־אַרְצִ֖י חִלֵּֽקוּ׃
@@ -85,5 +85,6 @@ Joel 4:21	וְנִקֵּ֖יתִי דָּמָ֣ם לֹֽא־נִקֵּ֑יתִי
 # Joel 2:25 לָכֶם֙: Uma mancha cobre o lugar do sinal sob o lamed; vê-se nela a sombra de um qamats. Leningrado: לָכֶם֙. / A stain covers the place of the sign under the lamed; the shadow of a qamats is visible in it. Leningrad: לָכֶם֙.
 # Joel 2:25 [..]ל: Uma mancha cobre as duas primeiras letras, que não se leem. Leningrado: אָכַ֣ל. / A stain covers the first two letters, which cannot be read. Leningrad: אָכַ֣ל.
 # Joel 2:26 וְהִלַּלְתֶּ֗ם: A forma do acento sobre o tav é incerta; transcrito como revia. Leningrado: וְהִלַּלְתֶּ֗ם. / The shape of the accent above the tav is uncertain; transcribed as revia. Leningrad: וְהִלַּלְתֶּ֗ם.
+# Joel 3:4 לִפְנֵ֗י: O ponto está encostado no alto do nun e lembra um qadma. Foi transcrito como revia, porque a palavra seguinte tem yetiv, que não vem depois de acento conjuntivo. Leningrado: לִפְנֵ֗י. / The dot touches the top of the nun and resembles a qadma. It is transcribed as a revia, because the next word has a yetiv, which does not follow a conjunctive accent. Leningrad: לִפְנֵ֗י.
 # Joel 4:10 וּמַזְמְרֹתֵיכֶ֖ם: A área sob o resh está danificada, e não se vê se há ali um gaʿya. Leningrado: וּמַזְמְרֹֽתֵיכֶ֖ם. / The area under the resh is damaged, and it cannot be seen whether there is a gaʿya there. Leningrad: וּמַזְמְרֹֽתֵיכֶ֖ם.
 # Joel 4:18 הֶהָ[...]: Uma mancha cobre as três últimas letras; embaixo delas se veem um ḥireq e um munaḥ. Leningrado: הֶהָרִ֣ים. / A stain covers the last three letters; a ḥireq and a munaḥ are visible under them. Leningrad: הֶהָרִ֣ים.

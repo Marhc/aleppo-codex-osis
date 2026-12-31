@@ -5,7 +5,7 @@
 # […]: folha perdida / lost leaf
 
 Mal 1:1	מַשָּׂ֥א דְבַר־יְהוָ֖ה אֶל־יִשְׂרָאֵ֑ל בְּיַ֖ד מַלְאָכִֽי׃
-Mal 1:2	אָהַ֤בְתִּי אֶתְכֶם֙ אָמַ֣ר יְהוָ֔ה וַאֲמַרְתֶּ֖ם בַּמָּ֣ה אֲהַבְתָּ֑נוּ הֲלוֹא־אָ֨ח עֵשָׂ֤ו לְיַֽעֲקֹב֙ נְאֻם־יְהוָ֔ה וָאֹהַ֖ב אֶ֖ת־יַעֲקֹֽב׃
+Mal 1:2	אָהַ֤בְתִּי אֶתְכֶם֙ אָמַ֣ר יְהוָ֔ה וַאֲמַרְתֶּ֖ם בַּמָּ֣ה אֲהַבְתָּ֑נוּ הֲלוֹא־אָ֨ח עֵשָׂ֤ו לְיַֽעֲקֹב֙ נְאֻם־יְהוָ֔ה וָאֹהַ֖ב אֶֽת־יַעֲקֹֽב׃
 Mal 1:3	וְאֶת־עֵשָׂ֖ו שָׂנֵ֑אתִי וָאָשִׂ֤ים אֶת־הָרָיו֙ שְׁמָמָ֔ה וְאֶת־נַחֲלָת֖וֹ לְתַנּ֥וֹת מִדְבָּֽר׃
 Mal 1:4	כִּי־תֹאמַ֨ר אֱד֜וֹם רֻשַּׁ֗שְׁנוּ וְנָשׁוּב֙ וְנִבְנֶ֣ה חֳרָב֔וֹת כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת הֵ֥מָּה יִבְנ֖וּ וַאֲנִ֣י אֶהֱר֑וֹס וְקָרְא֤וּ לָהֶם֙ גְּב֣וּל רִשְׁעָ֔ה וְהָעָ֛ם אֲשֶׁר־זָעַ֥ם יְהוָ֖ה[?] עַד־עוֹלָֽם׃
 Mal 1:5	וְעֵינֵיכֶ֖ם תִּרְאֶ֑ינָה וְאַתֶּ֤ם תֹּֽאמְרוּ֙ יִגְדַּ֣ל יְהוָ֔ה מֵעַ֖ל לִגְב֥וּל יִשְׂרָאֵֽל׃
@@ -28,7 +28,7 @@ Mal 2:7	כִּֽי־שִׂפְתֵ֤י כֹהֵן֙[?] יִשְׁמְרוּ־ד�
 Mal 2:8	וְאַתֶּם֙ סַרְתֶּ֣ם מִן־הַדֶּ֔רֶךְ הִכְשַׁלְתֶּ֥ם רַבִּ֖ים בַּתּוֹרָ֑ה שִֽׁחַתֶּם֙ בְּרִ֣ית הַלֵּוִ֔י אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת׃
 Mal 2:9	וְגַם־אֲנִ֞י נָתַ֧תִּי אֶתְכֶ֛ם נִבְזִ֥ים וּשְׁפָלִ֖ים לְכָל־הָעָ֑ם כְּפִ֗י אֲשֶׁ֤ר אֵֽינְכֶם֙ שֹׁמְרִ֣ים אֶת־דְּרָכַ֔י וְנֹשְׂאִ֥ים פָּנִ֖ים בַּתּוֹרָֽה׃
 Mal 2:10	הֲל֨וֹא אָ֤ב אֶחָד֙ לְכֻלָּ֔נוּ הֲל֛וֹא אֵ֥ל אֶחָ֖ד בְּרָאָ֑נוּ מַדּ֗וּעַ נִבְגַּד֙ אִ֣ישׁ בְּאָחִ֔יו לְחַלֵּ֖ל בְּרִ֥ית אֲבֹתֵֽינוּ
-Mal 2:11	בָּגְדָ֣ה יְהוּדָ֔ה וְתוֹעֵבָ֛ה נֶעֶשְׂתָ֥ה בְיִשְׂרָאֵ֖ל וּבִיר֩וּשָׁלִָ֑ם כִּ֣י׀ חִלֵּ֣ל יְהוּדָ֗ה קֹ֤דֶשׁ יְהוָה֙ אֲשֶׁ֣ר אָהֵ֔ב וּבָעַ֖ל בַּת־אֵ֥ל נֵכָֽר׃
+Mal 2:11	בָּגְדָ֣ה יְהוּדָ֔ה וְתוֹעֵבָ֛ה נֶעֶשְׂתָ֥ה בְיִשְׂרָאֵ֖ל וּבִירוּשָׁלִָ֑ם כִּ֣י׀ חִלֵּ֣ל יְהוּדָ֗ה קֹ֤דֶשׁ יְהוָה֙ אֲשֶׁ֣ר אָהֵ֔ב וּבָעַ֖ל בַּת־אֵ֥ל נֵכָֽר׃
 Mal 2:12	יַכְרֵ֨ת יְהוָ֜ה לָאִ֨ישׁ אֲשֶׁ֤ר יַעֲשֶׂ֨נָּה֙ עֵ֣ר וְעֹנֶ֔ה מֵאָהֳלֵ֖י יַעֲקֹ֑ב וּמַגִּ֣ישׁ מִנְחָ֔ה לַיהוָ֖ה צְבָאֽוֹת׃
 Mal 2:13	וְזֹאת֙ שֵׁנִ֣ית תַּעֲשׂ֔וּ כַּסּ֤וֹת דִּמְעָה֙ אֶת־מִזְבַּ֣ח יְהוָ֔ה בְּכִ֖י וַאֲנָקָ֑ה מֵאֵ֣ין ע֗וד פְּנוֹת֙ אֶל־הַמִּנְחָ֔ה וְלָקַ֥חַת רָצ֖וֹן מִיֶּדְכֶֽם׃
 Mal 2:14	וַאֲמַרְתֶּ֖ם עַל־מָ֑ה עַ֡ל כִּ֥י־יְהוָה֩ הֵעִ֨יד בֵּינְךָ֜ וּבֵ֣ין׀ אֵ֣שֶׁת נְעוּרֶ֗יךָ אֲשֶׁ֤ר אַתָּה֙ בָּגַ֣דְתָּה בָּ֔הּ וְהִ֥יא חֲבֶרְתְּךָ֖ וְאֵ֥שֶׁת בְּרִיתֶֽךָ
@@ -58,9 +58,10 @@ Mal 3:20	וְזָרְחָ֨ה לָכֶ֜ם יִרְאֵ֤י שְׁמִי֙ שׁ�
 Mal 3:21	וְעַסּוֹתֶ֣ם רְשָׁעִ֔ים כִּֽי־יִהְי֣וּ אֵ֔פֶר תַּ֖חַת כַּפּ֣וֹת רַגְלֵיכֶ֑ם בַּיּוֹם֙ אֲשֶׁ֣ר אֲנִ֣י עֹשֶׂ֔ה אָמַ֖ר יְהוָ֥ה צְבָאֽוֹת׃
 Mal 3:22	זִכְר֕וּ תּוֹרַ֖ת מֹשֶׁ֣ה עַבְדִּ֑י אֲשֶׁר֩ צִוִּ֨יתִי אוֹת֤וֹ בְחֹרֵב֙ עַל־כָּל־יִשְׂרָאֵ֔ל חֻקִּ֖ים וּמִשְׁפָּטִֽים׃
 Mal 3:23	הִנֵּ֤ה אָנֹכִי֙ שֹׁלֵ֣חַ לָכֶ֔ם אֵ֖ת אֵלִיָּ֣ה הַנָּבִ֑יא לִפְנֵ֗י בּ֚וֹא י֣וֹם יְהוָ֔ה הַגָּד֖וֹל וְהַנּוֹרָֽא׃
-Mal 3:24	וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵ֖רֶם׃
+Mal 3:24	וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים וְלֵ֥ב בָּנִ֖ים עַל־אֲבוֹתָ֑ם פֶּן־אָב֕וֹא וְהִכֵּיתִ֥י אֶת־הָאָ֖רֶץ חֵֽרֶם׃
 
 # Notas / Notes
+# Mal 1:2 אֶֽת־: O traço sob o alef é curvo como o de uma tipeḥa. Foi transcrito como gaʿya, porque a palavra se liga por maqqef à que traz o silluq, e a tipeḥa já está na palavra anterior. Leningrado: אֶֽת. / The stroke under the alef is curved like a tipeḥa. It is transcribed as a gaʿya, because a maqqef joins the word to the one that bears the silluq, and the tipeḥa is already on the previous word. Leningrad: אֶֽת.
 # Mal 1:4 יְהוָ֖ה: As letras estão muito borradas; a terceira foi lida como vav. Leningrado: יְהוָ֖ה. / The letters are badly blurred; the third is read as vav. Leningrad: יְהוָ֖ה.
 # Mal 1:8 צְבָאֽות׃: O vav está gasto, e não é certo se traz um ponto; ponto omitido nesta transcrição. Leningrado: צְבָאֽוֹת. / The vav is worn and it is uncertain whether it has a dot; the dot is omitted in this transcription. Leningrad: צְבָאֽוֹת.
 # Mal 1:10 מִ֤י: O pergaminho está manchado, e do mahpakh só se vê uma parte. Leningrado: מִ֤י. / The parchment is stained, and only part of the mahpakh is visible. Leningrad: מִ֤י.
@@ -69,7 +70,9 @@ Mal 3:24	וְהֵשִׁ֤יב לֵב־אָבוֹת֙ עַל־בָּנִ֔ים ו
 # Mal 1:13 הַפִּסֵּחַ֙: A área sobre o sâmekh está muito borrada. Pode haver ali um segundo acento, omitido nesta transcrição. Leningrado: הַפִּסֵּ֨חַ֙. / The area above the samekh is badly blurred. There may be a second accent there, omitted in this transcription. Leningrad: הַפִּסֵּ֨חַ֙.
 # Mal 2:5 וְהַ֨שָּׁל֔וֹם: A forma do acento sobre o he é incerta; transcrito como qadma. Leningrado: וְהַ֨שָּׁל֔וֹם. / The shape of the accent above the he is uncertain; transcribed as qadma. Leningrad: וְהַ֨שָּׁל֔וֹם.
 # Mal 2:7 כֹהֵן֙: A segunda letra tem as duas pernas ligadas ao teto e pode parecer um ḥet; transcrevemos como he, porque com ḥet a palavra não existiria. Leningrado: כֹהֵן֙. / The second letter has both legs joined to the roof and may look like a ḥet; we transcribe it as he, because with ḥet the word would not exist. Leningrad: כֹהֵן֙.
+# Mal 2:13 ע֗וד: Só se vê um ponto sobre a palavra. Foi transcrito como revia, porque a palavra precisa de acento, e o ḥolam não se vê. Leningrado: ע֗וֹד. / Only one dot is visible above the word. It is transcribed as a revia, because the word needs an accent, and the ḥolam is not visible. Leningrad: ע֗וֹד.
 # Mal 2:17 הוּא: A área sob o he está muito apagada, e nenhum acento se vê com clareza. Leningrado: ה֣וּא. / The area under the he is badly faded, and no accent is clearly visible. Leningrad: ה֣וּא.
 # Mal 3:1 צְבָאֽוֹת: Uma mancha cobre o fim da palavra; a última letra foi lida como tav. Leningrado: צְבָאֽוֹת. / A stain covers the end of the word; the last letter is read as tav. Leningrad: צְבָאֽוֹת.
 # Mal 3:2 כִּי־: Pode haver um daguesh no kaf, muito apagado; incluído nesta transcrição. Leningrado: כִּֽי. / There may be a badly faded dagesh in the kaf; it is included in this transcription. Leningrad: כִּֽי.
 # Mal 3:4 קַדְמֹנִיֹּֽת׃: O ḥolam está sobre o yod, e a palavra não traz vav depois dele. Leningrado: קַדְמֹנִיּֽוֹת. / The ḥolam stands above the yod, and the word has no vav after it. Leningrad: קַדְמֹנִיּֽוֹת.
+# Mal 3:24 חֵֽרֶם׃: O traço sob o ḥet é curvo como o de uma tipeḥa. Foi transcrito como silluq, porque é a última palavra do versículo, e a tipeḥa já está na palavra anterior. Leningrado: חֵֽרֶם. / The stroke under the ḥet is curved like a tipeḥa. It is transcribed as a silluq, because this is the last word of the verse, and the tipeḥa is already on the previous word. Leningrad: חֵֽרֶם.
