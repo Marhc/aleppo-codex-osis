@@ -1561,7 +1561,7 @@ PRONTO = (0.47, 0.4)       # abaixo do primeiro corte, o ponto pede um examinado
 def faltam(livro, cs):
     """(versículos achados, os que faltam, como '22:51-22:54, 23:1') num livro lido por programa."""
     vs, g = _versos(livro['livro'], arranjo(cs[0])['controle']), []
-    vistos = {v for c in cs for v in vs[vs.index(c['inicio']):vs.index(c['fim']) + 1]}
+    vistos = {v for c in cs for v in vs[vs.index(c['inicio']):vs.index(c['fim']) + 1]} | {x['verso'] for x in ler_csv(P('trechos.csv')) if x['coluna'] in {c['coluna'] for c in cs}}
     for i, v in enumerate(vs):
         if v not in vistos:
             g = g[:-1] + [[g[-1][0], i]] if g and g[-1][1] == i - 1 else g + [[i, i]]
