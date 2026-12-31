@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.32">
-<verse osisID="Jer.32.24"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="1"/>כשדים <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="2"/>מפני <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="3"/>והדבר <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="4"/><seg type="x-duvidosa">ת</seg> היה והנך</verse>
+<verse osisID="Jer.32.24"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="0"/>ללכדה <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="1"/>כשדים <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="2"/>מפני <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg> <milestone type="line" n="3"/>והדבר <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="4"/><seg type="x-duvidosa">ת</seg> היה והנך</verse>
 <verse osisID="Jer.32.25"><seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="5"/>ה אמרת אלי <seg type="x-lacuna" subType="x-folha-perdida">[…]</seg><milestone type="line" n="6"/>הוה קנה לך השדה <milestone type="line" n="7"/>בכסף והעד עדים והעיר <milestone type="line" n="8"/>נתנה ביד הכשדים</verse>
 <verse osisID="Jer.32.26"><milestone type="line" n="9"/><seg type="x-duvidosa">ויהי</seg> דבר יהוה <seg type="x-duvidosa">אל</seg> <milestone type="line" n="10"/>ירמיהו לאמר</verse>
 <verse osisID="Jer.32.27">הנה אני <milestone type="line" n="11"/>יהוה אלהי כל בשר <milestone type="line" n="12"/>הממני יפלא כל דבר</verse>

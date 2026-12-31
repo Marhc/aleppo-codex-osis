@@ -722,11 +722,11 @@ def sof_pasuq(coluna, final, donos, completa=lambda x, k: x):
 
 def ler_trecho(texto, lugar=''):
     """[(sinais, nº da linha a partir de 0, nota aqui?)] ou o nº por palavra, de trechos.csv. '=2' repete a segunda palavra de 'de' como está; '/' passa à linha
-    seguinte; '…' é pergaminho perdido, ligado à palavra quando não há espaço entre os dois; '*' marca a palavra que leva a nota."""
+    seguinte, e '/0', '/-1' são linhas acima da primeira que os programas leram; '…' é pergaminho perdido, ligado à palavra quando não há espaço entre os dois; '*' marca a palavra que leva a nota."""
     out, linha, antes = [], 0, None
     for t in texto.split():
-        if t == '/':
-            linha += 1
+        if t[0] == '/':
+            linha = t[1:] or linha + 1
             continue
         if t == '…':
             if out and out[-1][1] == linha:
@@ -755,15 +755,17 @@ def trechos(col, final, donos, mapa):
             raise SystemExit(f'{lugar}: o trecho não se acha uma única vez')
         velhas = ps[achadas[0]:achadas[0] + len(de)]
         a, b = velhas[0][0], velhas[-1][1]
-        linhas, novo, onde = list(dict.fromkeys(s['linha'] for s in final[a:b])), [], []
+        linhas, novo, onde, de_quem = list(dict.fromkeys(s['linha'] for s in final[a:b])), [], [], []
         for S, n, com_nota, marca in ler_trecho(x['texto'], lugar):
-            if n >= len(linhas):
+            if isinstance(n, int) and n >= len(linhas):
                 raise SystemExit(f'{lugar}: linhas demais')
+            n = n if isinstance(n, str) else linhas[n]
             if isinstance(S, int):
                 c, d = velhas[S - 1]
                 S, ks = [dict(s) for s in final[c:d]], list(range(c, d))
+                S[0]['novo'] = True
             else:
-                S, ks = [dict(s, linha=linhas[n], novo=not k or s['novo'], qere=[]) for k, s in enumerate(S)], [None] * len(S)
+                S, ks = [dict(s, linha=n, novo=not k or s['novo'], qere=[]) for k, s in enumerate(S)], [None] * len(S)
             if marca['antes']:
                 S[0]['buraco'] = marca['antes']
             if marca['fim']:
@@ -779,11 +781,12 @@ def trechos(col, final, donos, mapa):
                 S[-1]['notas'] = S[-1].get('notas', []) + [nota]
             novo += S
             onde += ks
+            de_quem += [x['verso'] if k is None else donos[k] for k in ks]
         if not a:
             novo[0]['novo'] = True
         antigos = list(range(a)) + onde + list(range(b, len(final)))
         final = final[:a] + novo + final[b:]
-        donos = donos[:a] + [x['verso']] * len(novo) + donos[b:]
+        donos = donos[:a] + de_quem + donos[b:]
         mapa = {k: mapa[i] for k, i in enumerate(antigos) if i in mapa}
     return final, donos, mapa
 
