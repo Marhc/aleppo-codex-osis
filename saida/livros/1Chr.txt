@@ -950,9 +950,9 @@
 1Chr 29:30	עִ֥ם כָּל־מַלְכוּת֖וֹ וּגְבוּרָת֑וֹ וְהָעִתִּ֗ים אֲשֶׁ֨ר עָבְר֤וּ עָלָיו֙ וְעַל־יִשְׂרָאֵ֔ל וְעַ֖ל כָּל־מַמְלְכ֥וֹת הָאֲרָצֽוֹת
 
 # Notas / Notes
-# 1Chr 6:64 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.
+# 1Chr 6:64 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem silluq. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has silluq. Leningrad: וְאֶת־.
 # 1Chr 7:9 וְהִתְיַחְשָׂ֣ם: A tinta está muito gasta; o sheva sob o ḥet não se vê. Leningrado: וְהִתְיַחְשָׂ֣ם. / The ink is badly worn; the sheva under the ḥet cannot be seen. Leningrad: וְהִתְיַחְשָׂ֣ם.
 # 1Chr 7:9 לְתֹלְדוֹתָ֗ם: Uma mancha cobre o meio da palavra: do segundo lamed só se vê bem o sheva, e o dalet e o vav mal se distinguem. Leningrado: לְתֹלְדוֹתָ֗ם. / A stain covers the middle of the word: of the second lamed only the sheva is clear, and the dalet and the vav can hardly be made out. Leningrad: לְתֹלְדוֹתָ֗ם.
-# 1Chr 11:2 אֶת: O lugar está desgastado, e não se distingue se há maqqef. Leningrado: אֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: אֶת־.
+# 1Chr 11:2 אֶת: O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento visível. O acento da palavra seguinte também não se distingue. Leningrado: אֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because את has no visible accent. The accent of the next word cannot be made out either. Leningrad: אֶת־.
 # 1Chr 11:7 קָרְאוּ־: O maqqef está quase apagado. Leningrado: קָרְאוּ־. / The maqqef is almost worn away. Leningrad: קָרְאוּ־.
 # 1Chr 11:22 בֶּן־: Do maqqef só se vê um ponto. Leningrado: בֶּן־. / Only a dot of the maqqef can be seen. Leningrad: בֶּן־.

@@ -829,7 +829,7 @@
 2Chr 36:23	כֹּה־[?] אָמַ֞ר כּ֣וֹרֶשׁ׀ מֶ֣לֶךְ פָּרַ֗ס כָּל־מַמְלְכ֤וֹת הָאָ֨רֶץ֙ נָ֣תַן לִ֗י[?] יְהוָה֙ אֱלֹהֵ֣י הַשָּׁמַ֔יִם וְהֽוּא־פָקַ֤ד עָלַי֙ לִבְנֽוֹת־[?] ל֣וֹ בַ֔יִת בִּירוּשָׁלִַ֖ם אֲשֶׁ֣ר בִּיהוּדָ֑ה[?] מִי־בָכֶ֣ם מִכָּל־עַמּ֗וֹ יְהוָ֧ה אֱלֹהָ֛יו עִמּ֖וֹ וְיָֽעַל
 
 # Notas / Notes
-# 2Chr 11:10 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.
+# 2Chr 11:10 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem pashta. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has pashta. Leningrad: וְאֶת־.
 # 2Chr 20:8 וַיֵּשְׁב֖וּ־: O maqqef está quase apagado. Leningrado: וַיֵּשְׁב֖וּ־. / The maqqef is almost worn away. Leningrad: וַיֵּשְׁב֖וּ־.
-# 2Chr 28:19 כִּ֥י: O lugar está borrado, e não se distingue se há maqqef. Leningrado: כִּֽי־. / The place is smudged, and it cannot be made out whether there is a maqqef. Leningrad: כִּֽי־.
-# 2Chr 35:7 לְכָל: O lugar está desgastado, e não se distingue se há maqqef. Leningrado: לְכָל־. / The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: לְכָל־.
+# 2Chr 28:19 כִּ֥י: O lugar está borrado, e não se distingue se há maqqef. O traço sob o kaf pode ser gaʿya, e então se esperaria o maqqef. Sem ele, é merkha, como está transcrito. Leningrado: כִּֽי־. / The place is smudged, and it cannot be made out whether there is a maqqef. The stroke under the kaf may be a gaʿya, and then a maqqef would be expected. Without it, the stroke is a merkha, as transcribed. Leningrad: כִּֽי־.
+# 2Chr 35:7 לְכָל: O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque לכל não tem acento próprio e a palavra seguinte tem reviaʿ. Leningrado: לְכָל־. / The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because לכל has no accent of its own and the next word has reviaʿ. Leningrad: לְכָל־.

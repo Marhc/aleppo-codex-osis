@@ -7,7 +7,7 @@
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.5">
-<verse osisID="Jer.5.28"><milestone type="line" n="27"/><seg type="x-duvidosa">דִבְרֵי</seg><note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há maqqef. Leningrado: דִבְרֵי־.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a maqqef. Leningrad: דִבְרֵי־.</note> <seg type="x-duvidosa">רָ֔ע</seg> <seg type="x-duvidosa">דִּ֣ין</seg> לֹא־דָ֔נוּ דִּ֥ין</verse>
+<verse osisID="Jer.5.28"><milestone type="line" n="27"/><seg type="x-duvidosa">דִבְרֵי</seg><note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque דברי não tem acento próprio e a palavra seguinte tem zaqef. Leningrado: דִבְרֵי־.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because דברי has no accent of its own and the next word has zaqef. Leningrad: דִבְרֵי־.</note> <seg type="x-duvidosa">רָ֔ע</seg> <seg type="x-duvidosa">דִּ֣ין</seg> לֹא־דָ֔נוּ דִּ֥ין</verse>
 </chapter>
 </div>
 </osisText>

@@ -821,7 +821,7 @@
 # 1Sam 1:3 מִיָּמִ֣ים׀: O fim da palavra está borrado; o traço que vem depois foi transcrito como paseq. Leningrado: מִיָּמִ֣ים׀. / The end of the word is smudged; the stroke that follows it was transcribed as a paseq. Leningrad: מִיָּמִ֣ים׀.
 # 1Sam 7:11 כָּֽר: O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: כָּֽר׃. / The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: כָּֽר׃.
 # 1Sam 8:9 עֲלֵיהֶם׃: O sof pasuq está quase apagado. Leningrado: עֲלֵיהֶֽם׃. / The sof pasuq has almost faded away. Leningrad: עֲלֵיהֶֽם׃.
-# 1Sam 8:20 גַם: O lugar está manchado, e não se distingue se há maqqef. Leningrado: גַם־. / The place is stained, and it cannot be made out whether there is a maqqef. Leningrad: גַם־.
+# 1Sam 8:20 גַם: O lugar está manchado, e não se distingue se há maqqef. Esperava-se um, porque גם não tem acento visível. O acento da palavra seguinte também não se distingue. Leningrado: גַם־. / The place is stained, and it cannot be made out whether there is a maqqef. One would be expected, because גם has no visible accent. The accent of the next word cannot be made out either. Leningrad: גַם־.
 # 1Sam 8:20 מִלְחֲמֹתֵֽנוּ: O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: מִלְחֲמֹתֵֽנוּ׃. / The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: מִלְחֲמֹתֵֽנוּ׃.
 # 1Sam 9:17 בְּעַמִּֽי: O lugar está manchado, e não se distingue se há sof pasuq. Leningrado: בְּעַמִּֽי׃. / The place is stained, and it cannot be made out whether there is a sof pasuq. Leningrad: בְּעַמִּֽי׃.
 # 1Sam 21:15 אֵלָֽי׃: O ponto de cima do sof pasuq toca o yod. Leningrado: אֵלָֽי׃. / The upper dot of the sof pasuq touches the yod. Leningrad: אֵלָֽי׃.

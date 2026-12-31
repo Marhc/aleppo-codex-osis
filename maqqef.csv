@@ -127,7 +127,7 @@ p76-1a,1Sam.4.21,10,אי,espaço,classificador,0.0052,,
 p77-3a,1Sam.6.18,109,בית,espaço,classificador,0.0000,,
 p80-3a,1Sam.9.24,100,ביום,sem paseq,revisor-1,,,
 p80-3a,1Sam.9.25,4,וירדו,sem paseq,revisor-1,,,
-p79-2a,1Sam.8.20,7,גם,espaço,revisor-1,,"O lugar está manchado, e não se distingue se há maqqef.","The place is stained, and it cannot be made out whether there is a maqqef."
+p79-2a,1Sam.8.20,7,גם,espaço,revisor-1,,"O lugar está manchado, e não se distingue se há maqqef. Esperava-se um, porque גם não tem acento visível. O acento da palavra seguinte também não se distingue.","The place is stained, and it cannot be made out whether there is a maqqef. One would be expected, because גם has no visible accent. The accent of the next word cannot be made out either."
 p79-3b,1Sam.9.1,9,מבן,espaço,classificador,0.0011,,
 p78-2a,1Sam.7.10,49,יהוה,sem paseq,revisor-1,,,
 p78-2a,1Sam.7.10,65,ההוא,sem paseq,revisor-1,,,
@@ -256,11 +256,11 @@ p178-1a,1Kgs.22.15,50,אם,espaço,revisor-1,,,
 p178-3a,1Kgs.22.28,26,לא,maqqef,revisor-1,,,
 p176-1b,1Kgs.21.2,14,נבות,paseq,revisor-1,,,
 p182-1a,2Kgs.2.23,15,והוא,paseq,revisor-1,,,
-p182-3a,2Kgs.3.13,30,אל,espaço,revisor-1,,"Só se vê um ponto entre as palavras, e não se distingue se é resto de um maqqef.","Only a dot can be seen between the words, and it cannot be made out whether it is the remains of a maqqef."
+p182-3a,2Kgs.3.13,30,אל,espaço,revisor-1,,"Só se vê um ponto entre as palavras, e não se distingue se é resto de um maqqef. Esperava-se um, porque אל não tem acento próprio e a palavra seguinte tem munaḥ.","Only a dot can be seen between the words, and it cannot be made out whether it is the remains of a maqqef. One would be expected, because אל has no accent of its own and the next word has munaḥ."
 p181-1a,2Kgs.2.2,9,אליהו,sem paseq,revisor-1,,,
 p181-2a,2Kgs.2.9,61,ויהי,espaço,classificador,0.0000,,
 p187-1a,2Kgs.6.10,25,אמר,maqqef,revisor-1,,,
-p187-1a,2Kgs.6.13,33,ויגד,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p187-1a,2Kgs.6.13,33,ויגד,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque ויגד não tem acento próprio e a palavra seguinte tem merkha.","The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because ויגד has no accent of its own and the next word has merkha."
 p185-2a,2Kgs.5.3,6,אל,espaço,revisor-1,,,
 p185-3a,2Kgs.5.11,28,אלי,paseq,revisor-1,,,
 p186-1a,2Kgs.5.16,25,אם,maqqef,revisor-1,,,
@@ -276,7 +276,7 @@ p190-2a,2Kgs.8.18,42,היתה,espaço,revisor-1,,,
 p190-2a,2Kgs.8.24,22,עם,maqqef,revisor-1,,,
 p190-3a,2Kgs.8.28,23,עם,maqqef,revisor-1,,,
 p190-3a,2Kgs.8.29,75,בן,espaço,revisor-1,,,
-p196-2a,2Kgs.12.15,25,את,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p196-2a,2Kgs.12.15,25,את,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento próprio e a palavra seguinte tem merkha.","The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because את has no accent of its own and the next word has merkha."
 p196-3b,2Kgs.13.1,53,על,espaço,revisor-1,,,
 p194-1b,2Kgs.10.30,78,על,maqqef,revisor-1,,,
 p194-2a,2Kgs.10.33,52,אשר,maqqef,classificador,0.9999,,
@@ -299,13 +299,13 @@ p201-1a,2Kgs.19.24,37,יארי,sem paseq,revisor-1,,,
 p205-2a,2Kgs.23.12,30,עשו,paseq,revisor-1,,"O paseq está escrito no alto, acima das letras.","The paseq is written high up, above the letters."
 p205-2a,2Kgs.23.13,10,אשר,paseq,revisor-1,,,
 p205-3a,2Kgs.23.19,4,את,maqqef,revisor-1,,,
-p205-3a,2Kgs.23.20,6,את,espaço,revisor-1,,"O lugar está manchado, e não se distingue se há maqqef.","The place is stained, and it cannot be made out whether there is a maqqef."
+p205-3a,2Kgs.23.20,6,את,espaço,revisor-1,,"O lugar está manchado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento visível. O acento da palavra seguinte também não se distingue.","The place is stained, and it cannot be made out whether there is a maqqef. One would be expected, because את has no visible accent. The accent of the next word cannot be made out either."
 p200-2a,2Kgs.19.4,26,רב,espaço,classificador,0.0018,,
 p200-2a,2Kgs.19.8,5,רב,espaço,classificador,0.0002,,
 p200-2a,2Kgs.19.11,2,הנה,paseq,revisor-1,,,
 p202-1a,2Kgs.20.8,25,כי,maqqef,revisor-1,,,
 p202-2a,2Kgs.20.14,41,אמרו,paseq,revisor-1,,,
-p202-3b,2Kgs.21.3,79,לכל,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p202-3b,2Kgs.21.3,79,לכל,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque לכל não tem acento próprio e a palavra seguinte tem munaḥ.","The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because לכל has no accent of its own and the next word has munaḥ."
 p204-1a,2Kgs.22.12,28,בן,maqqef,revisor-1,,"O maqqef é um traço curto, ligado à letra.","The maqqef is a short stroke, joined to the letter."
 p204-2a,2Kgs.22.13,29,כל,espaço,revisor-1,,,
 p204-2a,2Kgs.22.13,98,על,espaço,revisor-1,,,
@@ -313,7 +313,7 @@ p204-3a,2Kgs.23.1,24,זקני,sem paseq,revisor-1,,,
 p208-1a,2Kgs.25.7,24,ואת,maqqef,revisor-1,,,
 p208-2a,2Kgs.25.19,2,ומן,maqqef,revisor-1,,,
 p208-3a,2Kgs.25.22,37,מלך,sem paseq,revisor-1,,,
-p208-3a,2Kgs.25.23,36,מלך,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p208-3a,2Kgs.25.23,36,מלך,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. O traço sob o mem pode ser gaʿya, e então se esperaria o maqqef. Sem ele, é merkha, como está transcrito.","The place is smudged, and it cannot be made out whether there is a maqqef. The stroke under the mem may be a gaʿya, and then a maqqef would be expected. Without it, the stroke is a merkha, as transcribed."
 p206-2b,2Kgs.23.30,55,את,espaço,revisor-1,,,
 p206-3a,2Kgs.24.1,53,וימרד,espaço,revisor-1,,,
 p210-1a,Isa.2.1,17,בן,maqqef,revisor-1,,,
@@ -359,7 +359,7 @@ p265-3a,Jer.5.7,10,אסלוח,maqqef,revisor-1,,,
 p265-3a,Jer.5.12,22,ולא,maqqef,revisor-1,,O maqqef está quase apagado.,The maqqef is almost worn away.
 p270-2a,Jer.8.9,38,וחכמת,espaço,classificador,0.0001,,
 p274-2a,Jer.11.14,39,כי,paseq,revisor-1,,,
-p277-2b,Jer.14.15,4,כה,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
+p277-2b,Jer.14.15,4,כה,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque כה não tem acento próprio e a palavra seguinte tem munaḥ.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because כה has no accent of its own and the next word has munaḥ."
 p273-3a,Jer.11.3,46,את,espaço,revisor-1,,,
 p280-3b,Jer.17.16,9,אצתי,paseq,revisor-1,,A região está manchada; o traço fino antes do mem foi transcrito como paseq.,The area is stained; the thin stroke before the mem was transcribed as a paseq.
 p278-2a,Jer.15.11,35,בעת,espaço,classificador,0.0000,,
@@ -374,8 +374,8 @@ p293-2b,Jer.28.1,3,ויהי,paseq,revisor-1,,,
 p293-3a,Jer.28.2,1,כה,maqqef,revisor-1,,,
 p295-3a,Jer.32.12,72,המקנה,espaço,revisor-1,,,
 p295-3a,Jer.32.13,6,את,maqqef,classificador,1.0000,,
-p296-1a,Jer.32.19,31,על,espaço,revisor-1,,"O pergaminho está cortado aqui, e não se distingue se há maqqef.","The parchment is cut here, and it cannot be made out whether there is a maqqef."
-p296-1a,Jer.32.19,33,כל,espaço,revisor-1,,"O pergaminho está cortado aqui, e não se distingue se há maqqef.","The parchment is cut here, and it cannot be made out whether there is a maqqef."
+p296-1a,Jer.32.19,31,על,espaço,revisor-1,,"O pergaminho está cortado aqui, e não se distingue se há maqqef. Esperava-se um, porque על não tem acento visível. O acento da palavra seguinte também não se distingue.","The parchment is cut here, and it cannot be made out whether there is a maqqef. One would be expected, because על has no visible accent. The accent of the next word cannot be made out either."
+p296-1a,Jer.32.19,33,כל,espaço,revisor-1,,"O pergaminho está cortado aqui, e não se distingue se há maqqef. Esperava-se um, porque כל não tem acento visível. O acento da palavra seguinte também não se distingue.","The parchment is cut here, and it cannot be made out whether there is a maqqef. One would be expected, because כל has no visible accent. The accent of the next word cannot be made out either."
 p298-2a,Jer.33.18,47,ועשה,espaço,classificador,0.0011,,
 p301-1a,Jer.36.4,55,אשר,maqqef,revisor-1,,,
 p303-2a,Jer.37.10,35,ונשארו,maqqef,classificador,1.0000,,
@@ -527,7 +527,7 @@ p465-3a,2Chr.21.19,28,לימים,paseq,revisor-1,,,
 p469-2a,2Chr.25.5,98,שלש,maqqef,revisor-1,,,
 p470-1b,2Chr.25.20,45,אלהי,sem paseq,revisor-1,,,
 p471-3b,2Chr.27.4,10,בהר,espaço,revisor-1,,,
-p473-1b,2Chr.28.19,1,כי,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p473-1b,2Chr.28.19,1,כי,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. O traço sob o kaf pode ser gaʿya, e então se esperaria o maqqef. Sem ele, é merkha, como está transcrito.","The place is smudged, and it cannot be made out whether there is a maqqef. The stroke under the kaf may be a gaʿya, and then a maqqef would be expected. Without it, the stroke is a merkha, as transcribed."
 p588-1a,Ruth.3.3,4,ורחצת,paseq,revisor-1,,,
 p588-2a,Ruth.3.13,3,ליני,paseq,revisor-1,,,
 p589-1a,Ruth.4.11,55,כרחל,paseq,revisor-1,,,
@@ -542,7 +542,7 @@ p586-1a,Ruth.1.2,33,בניו,paseq,revisor-1,,,
 p586-2a,Ruth.1.13,3,הלהן,paseq,revisor-1,,,
 p395-1e,Mic.5.3,25,יהוה,sem paseq,revisor-1,,,
 p395-1e,Mic.5.3,37,כי,maqqef,revisor-1,,,
-p266-3c,Jer.5.28,17,דברי,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
+p266-3c,Jer.5.28,17,דברי,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque דברי não tem acento próprio e a palavra seguinte tem zaqef.","The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because דברי has no accent of its own and the next word has zaqef."
 p396-3d,Mic.7.17,11,כנחש,sem paseq,revisor-1,,,
 p366-2a,Ezek.38.22,64,ועל,espaço,revisor-1,,,
 p366-3a,Ezek.39.10,52,את,espaço,revisor-1,,,
@@ -572,8 +572,8 @@ p484-3a,2Chr.36.19,7,את,maqqef,revisor-1,,,
 p360-2a,Ezek.34.2,40,כה,maqqef,revisor-1,,,
 p360-2a,Ezek.34.2,43,אמר,paseq,revisor-1,,,
 p360-2a,Ezek.34.3,39,לא,sem paseq,revisor-1,,,
-p360-2a,Ezek.34.4,46,ואת,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef.","The place is smudged, and it cannot be made out whether there is a maqqef."
-p360-2a,Ezek.34.4,61,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
+p360-2a,Ezek.34.4,46,ואת,espaço,revisor-1,,"O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem pashta.","The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has pashta."
+p360-2a,Ezek.34.4,61,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem tipeḥa.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has tipeḥa."
 p377-3a,Ezek.47.19,34,אל,maqqef,revisor-1,,"O maqqef é um traço curto, ligado à letra.","The maqqef is a short stroke, joined to the letter."
 p483-2a,2Chr.35.17,21,את,maqqef,revisor-1,,,
 p471-1a,2Chr.26.8,48,עד,maqqef,revisor-1,,,
@@ -588,8 +588,8 @@ p423-1a,1Chr.11.14,10,בתוך,espaço,revisor-1,,,
 p423-1a,1Chr.11.17,30,בית,espaço,revisor-1,,,
 p418-1a,1Chr.6.60,2,ואת,espaço,revisor-1,,,
 p418-1a,1Chr.6.64,19,ואת,espaço,revisor-1,,,
-p418-1a,1Chr.6.64,27,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
-p455-2a,2Chr.11.10,2,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
+p418-1a,1Chr.6.64,27,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem silluq.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has silluq."
+p455-2a,2Chr.11.10,2,ואת,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem pashta.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has pashta."
 p455-2a,2Chr.11.14,1,כי,maqqef,revisor-1,,,
 p150-2a,1Kgs.6.23,20,עצי,maqqef,revisor-1,,,
 p483-3a,2Chr.35.20,36,מלך,espaço,revisor-1,,,
@@ -597,7 +597,7 @@ p483-3a,2Chr.35.21,18,לאמר,paseq,revisor-1,,,
 p483-3a,2Chr.35.25,72,על,maqqef,revisor-1,,,
 p418-2a,1Chr.7.8,67,בני,maqqef,revisor-1,,,
 p418-2a,1Chr.7.9,20,בית,sem paseq,revisor-1,,,
-p483-1a,2Chr.35.7,44,לכל,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
+p483-1a,2Chr.35.7,44,לכל,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque לכל não tem acento próprio e a palavra seguinte tem reviaʿ.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because לכל has no accent of its own and the next word has reviaʿ."
 p483-1a,2Chr.35.10,36,על,maqqef,revisor-1,,,
 p422-1a,1Chr.10.1,24,איש,espaço,revisor-1,,,
 p422-1a,1Chr.10.4,24,חרבך,paseq,revisor-1,,,
@@ -614,7 +614,7 @@ p466-1a,2Chr.22.6,18,כי,sem paseq,revisor-1,,,
 p439-1a,1Chr.26.28,60,יד,maqqef,revisor-1,,,
 p439-1b,1Chr.26.32,7,בני,maqqef,revisor-1,,,
 p422-2a,1Chr.10.13,43,וגם,espaço,revisor-1,,,
-p422-2b,1Chr.11.2,43,את,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef.","The place is worn, and it cannot be made out whether there is a maqqef."
+p422-2b,1Chr.11.2,43,את,espaço,revisor-1,,"O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento visível. O acento da palavra seguinte também não se distingue.","The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because את has no visible accent. The accent of the next word cannot be made out either."
 p200-3a,2Kgs.19.13,5,מלך,espaço,revisor-1,,,
 p200-3a,2Kgs.19.15,92,ואת,espaço,revisor-1,,,
 p163-1a,1Kgs.12.27,5,יעלה,paseq,revisor-1,,,

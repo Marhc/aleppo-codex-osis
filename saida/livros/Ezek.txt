@@ -1281,7 +1281,7 @@ Ezek 48:35	סָבִ֕יב שְׁמֹנָ֥ה עָשָׂ֖ר אָ֑לֶף וְש�
 
 # Notas / Notes
 # Ezek 10:4 מֵעַ֣ל: Há um risco fino entre as palavras, numa região borrada. Não foi transcrito como maqqef, porque não se distingue do borrão. Leningrado: מֵעַ֣ל. / There is a thin line between the words, in a smudged area. It was not transcribed as a maqqef, because it cannot be told apart from the smudge. Leningrad: מֵעַ֣ל.
-# Ezek 34:4 וְאֶת: O lugar está borrado, e não se distingue se há maqqef. Leningrado: וְאֶת־. / The place is smudged, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.
-# Ezek 34:4 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. Leningrad: וְאֶת־.
+# Ezek 34:4 וְאֶת: O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem pashta. Leningrado: וְאֶת־. / The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has pashta. Leningrad: וְאֶת־.
+# Ezek 34:4 וְאֶת: O lugar está desgastado, e não se distingue se há maqqef. Esperava-se um, porque ואת não tem acento próprio e a palavra seguinte tem tipeḥa. Leningrado: וְאֶת־. / The place is worn, and it cannot be made out whether there is a maqqef. One would be expected, because ואת has no accent of its own and the next word has tipeḥa. Leningrad: וְאֶת־.
 # Ezek 46:13 בֶּן־: O maqqef é um traço curto, ligado à letra. Leningrado: בֶּן־. / The maqqef is a short stroke, joined to the letter. Leningrad: בֶּן־.
 # Ezek 47:19 אֶל־: O maqqef é um traço curto, ligado à letra. Leningrado: אֶל־. / The maqqef is a short stroke, joined to the letter. Leningrad: אֶל־.
