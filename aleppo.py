@@ -17,6 +17,7 @@ Uso: python3 aleppo.py <comando> [argumentos]
   fila exame          colunas já lidas que esperam exame, na ordem de colunas.csv
   prontos             livros lidos por programa que já podem ir a revisão, um JSON por linha
   primeira LIVRO [PÁGINAS] escreve revisao/primeira/LIVRO.html, a página da primeira revisão, que é só do proprietário; PÁGINAS: só estas do PDF, como 489,491-494
+  omissoes LIVRO      trechos que o controle tem e o texto pronto não, sem aviso, para olhar na foto
   diferencas LIVRO    palavras do texto pronto com letra ou vogal diferente do controle, para a conferência gramatical
   segunda LIVRO       escreve a issue que chama um segundo revisor para o livro, em JSON
   importar ARQUIVO LOGIN [--conferir]   grava em decisoes/ o resultado de uma página de revisao/livros/; LOGIN é a conta do
@@ -698,6 +699,10 @@ def por_pessoa(cs):
     return any(x['coluna'] in cs and x['por'] != 'classificador' for x in ler_csv(P('maqqef.csv')))
 
 
+def tem_trechos(cs):
+    return bool({x['coluna'] for x in ler_csv(P('trechos.csv'))} & set(cs))
+
+
 def tem_sof_pasuq(cs):
     return bool({x['coluna'] for x in ler_csv(P('sof-pasuq.csv'))} & set(cs))
 
@@ -713,6 +718,74 @@ def sof_pasuq(coluna, final, donos, completa=lambda x, k: x):
         final[ks[-1]]['s'] = final[ks[-1]]['s'] - {'\u05c3'} | ({'\u05c3'} if x['sinal'] == 'sof pasuq' else set())
         if x['nota']:
             final[ks[-1]]['notas'] = final[ks[-1]].get('notas', []) + [completa((x['nota'], x['nota_en']), ks[-1])]
+
+
+def ler_trecho(texto, lugar=''):
+    """[(sinais, nº da linha a partir de 0, nota aqui?)] ou o nº por palavra, de trechos.csv. '=2' repete a segunda palavra de 'de' como está; '/' passa à linha
+    seguinte; '…' é pergaminho perdido, ligado à palavra quando não há espaço entre os dois; '*' marca a palavra que leva a nota."""
+    out, linha, antes = [], 0, None
+    for t in texto.split():
+        if t == '/':
+            linha += 1
+            continue
+        if t == '…':
+            if out and out[-1][1] == linha:
+                out[-1][3]['fim'] = 'solto'
+            else:
+                antes = 'solto'
+            continue
+        marca = {'antes': 'junto' if t.startswith('…') else antes, 'fim': 'junto' if t.endswith('…') else None}
+        antes, t = None, t.strip('…')
+        out.append([int(t[1:]) if t[0] == '=' else ler_sinais(t.replace('*', ''), lugar), linha, '*' in t, marca])
+    return out
+
+
+def trechos(col, final, donos, mapa):
+    """(final, donos, mapa) com os trechos de trechos.csv, em que uma pessoa leu na foto o que os programas perderam ou completaram sem ver.
+
+    Troca as palavras 'de', que têm de estar uma única vez na coluna, pelas de 'texto'. A nota termina com as palavras do controle que
+    'controle' numera, a partir de 1, porque o trecho pode não ter lugar no alinhamento."""
+    for x in ler_csv(P('trechos.csv')):
+        if x['coluna'] != col['coluna']:
+            continue
+        lugar, de, ps = f'trechos.csv: {x["coluna"]}, {x["verso"]}, {x["de"]}', x['de'].split(), palavras(final)
+        junta = [''.join(s['c'] for s in final[a:b]) for a, b in ps]
+        achadas = [i for i in range(len(ps)) if junta[i:i + len(de)] == de]
+        if len(achadas) != 1:
+            raise SystemExit(f'{lugar}: o trecho não se acha uma única vez')
+        velhas = ps[achadas[0]:achadas[0] + len(de)]
+        a, b = velhas[0][0], velhas[-1][1]
+        linhas, novo, onde = list(dict.fromkeys(s['linha'] for s in final[a:b])), [], []
+        for S, n, com_nota, marca in ler_trecho(x['texto'], lugar):
+            if n >= len(linhas):
+                raise SystemExit(f'{lugar}: linhas demais')
+            if isinstance(S, int):
+                c, d = velhas[S - 1]
+                S, ks = [dict(s) for s in final[c:d]], list(range(c, d))
+            else:
+                S, ks = [dict(s, linha=linhas[n], novo=not k or s['novo'], qere=[]) for k, s in enumerate(S)], [None] * len(S)
+            if marca['antes']:
+                S[0]['buraco'] = marca['antes']
+            if marca['fim']:
+                S[-1]['buraco_fim'] = marca['fim']
+            if com_nota:
+                nota = (x['nota'], x['nota_en'])
+                if x['controle']:
+                    C = controle(x['verso'], x['verso'], None, arranjo(col)['controle'])[0][1]
+                    i, j = [int(z) for z in (x['controle'].split('-') * 2)[:2]]
+                    C = C[palavras(C)[i - 1][0]:palavras(C)[j - 1][1]]
+                    C[0]['novo'] = True
+                    nota = com_controle(nota, col, C, 0, len(C) - 1, fins='\u05be\u05c0')
+                S[-1]['notas'] = S[-1].get('notas', []) + [nota]
+            novo += S
+            onde += ks
+        if not a:
+            novo[0]['novo'] = True
+        antigos = list(range(a)) + onde + list(range(b, len(final)))
+        final = final[:a] + novo + final[b:]
+        donos = donos[:a] + [x['verso']] * len(novo) + donos[b:]
+        mapa = {k: mapa[i] for k, i in enumerate(antigos) if i in mapa}
+    return final, donos, mapa
 
 
 def pendencias_divisao(coluna):
@@ -1337,6 +1410,7 @@ def _resolver(col, ev=None):
     entre = lambda x, k: com_controle(x, col, C, mapa.get(k, 0), fins='\u05be\u05c0')     # a nota é sobre esses sinais: a palavra os leva
     divisao(col['coluna'], final, entre)
     entre_palavras(col, final, C, dono, mapa, entre)
+    final, donos, mapa = trechos(col, final, donos, mapa)
     no_fim = lambda x, k: tuple(re.sub(r'\.$', '\u05c3.', y) for y in com_controle(x, col, C, mapa.get(k, 0)))      # Leningrado o traz ali
     sof_pasuq(col['coluna'], final, donos, no_fim)
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna
@@ -1406,7 +1480,7 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', ''), origem=Fals
                     L.append('</chapter>')
                 cap = aberto.split('.')[1]
                 L.append(f'<chapter osisID="{livro}.{cap}">')
-        p, dentro = FOLHA_PERDIDA + ' ' if final[i].get('buraco') else '', ''
+        p, dentro = FOLHA_PERDIDA + ' ' * (final[i]['buraco'] != 'junto') if final[i].get('buraco') else '', ''
         for s in final[i:k]:
             if (s.get('pagina'), s['linha']) != (onde, linha):
                 marco = f'<milestone type="column" n="{escape(s["pagina"])}"/>' if s.get('pagina') != onde else ''
@@ -1416,10 +1490,12 @@ def em_osis(final, donos, camada, titulo, descricao, corte=('', ''), origem=Fals
                     dentro += marco
                 else:
                     p += marco
-            dentro += LACUNA if s['c'] == LACUNA else s['c'] + ordenar(s['s'] & ver)
+            dentro += LACUNA + ordenar(s['s'] & ver & set(FINAIS)) if s['c'] == LACUNA else s['c'] + ordenar(s['s'] & ver)
         dentro = re.sub(LACUNA + '+', lambda m: f'<seg type="x-lacuna" subType="x-{len(m[0])}">[{"." * len(m[0])}]</seg>', dentro)
         if any(s['duvida'] for s in final[i:k]):
             dentro = f'<seg type="x-duvidosa">{dentro}</seg>'
+        if final[k - 1].get('buraco_fim'):
+            dentro += ' ' * (final[k - 1]['buraco_fim'] != 'junto') + FOLHA_PERDIDA
         novas = [q for s in final[i:k] for q in s.get('qere', []) if q[2] != SEM_NOTA or q[3]]
         espera += [[q[1], '', q] for q in novas]
         so_letras = ''.join(s['c'] for s in final[i:k]).replace(LACUNA, '.')
@@ -1565,7 +1641,10 @@ def montar(livro, ev=None):
         f, d, n, pend, r = resolver(c, ev)
         disc += sum(p[1] in (DISCORDA, MAIORIA) for p in pend)
         if livro.get('sozinho') and f:
-            f[0]['buraco'] = bool(donos) and not emenda(livro, anterior, c, partes)
+            if donos and not emenda(livro, anterior, c, partes):
+                f[0].update(buraco=f[0].get('buraco') or 'solto', novo=True)
+                if anterior['parcial_fim'] and donos[-1] != d[0] and not acaba(final, donos[-1], arranjo(c)['controle']):       # a folha acaba no meio de um versículo, e o resto dele se perdeu
+                    final[-1]['buraco_fim'] = final[-1].get('buraco_fim') or 'solto'
             anterior = c
         pg = re.search(r'/page(\d+)-', c['imagem_url'])
         k = 3 - int((int(c['x']) + int(c['l']) / 2) / int(c['largura']) * 3)
@@ -1592,6 +1671,11 @@ def montar(livro, ev=None):
     return final, donos, nivel, {'versiculos': len(set(vistos)), 'palavras': len(palavras(final)), 'decididos': dec, 'regra': regra, 'certeza': cert, 'duvidas': duv, 'lacunas': lac, 'discordam': disc, 'corte': (inteiro('inicio', partes[0], todos[0]), inteiro('fim', partes[-1], todos[-1]))}
 
 
+def acaba(final, verso, texto):
+    """O texto chega às últimas letras do versículo?"""
+    return ''.join(s['c'] for s in final[-4:]) == ''.join(s['c'] for s in controle(verso, verso, None, texto)[0][1][-4:])
+
+
 def emenda(livro, a, b, partes):
     """A coluna b continua a coluna a, sem que falte versículo entre as duas?"""
     ids = _versos(livro['livro'], arranjo(partes[0])['controle'])
@@ -1609,6 +1693,7 @@ def _versos(livro, texto):
 
 
 SO_SINAIS = '# Uma pessoa conferiu só alguns sinais entre palavras / A person has checked only some signs between words'
+SO_SINAIS_E_TRECHOS = '# Uma pessoa conferiu só alguns sinais entre palavras e poucos trechos / A person has checked only some signs between words and a few passages'
 
 
 def saidas_livro(livro, ev=None):
@@ -1621,10 +1706,11 @@ def saidas_livro(livro, ev=None):
                 + ''.join(a for a, ha in ((aviso_divisao(livro['colunas'].split()), livro.get('sozinho') and any(continua(c, 'A') for c in livro['colunas'].split())), (AVISO_MARGEM, livro.get('sozinho') and any(arranjo(c).get('margem') for c in colunas() if c['coluna'] in livro['colunas'].split()))) if ha)
                 + 'Marcos de coluna: página do PDF do Commons e coluna, da direita para a esquerda. ' + livro['nota'])
         yield P('saida', 'livros', f'{livro["livro"]}.{cam}.osis.xml'), em_osis(final, donos, cam, f'Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]} ({cam})', desc, q['corte'], True)
-    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *([SO_SINAIS if por_pessoa(livro['colunas'].split()) else '# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
+    L = [f'# Códice de Alepo: {livro["nome"]} / Aleppo Codex: {livro["nome_en"]}', f'# Situação: {nivel} / Status: {SITUACAO[nivel]}', f'# {DIREITOS}. {REPO}', '# [?] depois da palavra: leitura incerta / uncertain reading', '# […]: folha perdida / lost leaf' + ('; ou trecho não achado / or passage not found' if livro.get('sozinho') else ''), *([(SO_SINAIS_E_TRECHOS if tem_trechos(livro['colunas'].split()) else SO_SINAIS) if por_pessoa(livro['colunas'].split()) else '# Nenhuma pessoa reviu este texto / No person has reviewed this text'] if livro.get('sozinho') else []), '']
     porv = {}
     for a, b in palavras(final):
-        t = ('[…] ' if final[a].get('buraco') else '') + grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '')
+        antes, fim = final[a].get('buraco'), final[b - 1].get('buraco_fim')
+        t = (('[…]' if antes == 'junto' else '[…] ') if antes else '') + grupo_texto(final[a:b]) + ('[?]' if any(s['duvida'] for s in final[a:b]) else '') + (('[…]' if fim == 'junto' else ' […]') if fim else '')
         v = porv.setdefault(donos[a], '')
         porv[donos[a]] = v + ('' if not v or v.endswith('\u05be') else ' ') + t
     rodape = [f'# {donos[a].replace(".", " ", 1).replace(".", ":")} {grupo_texto(final[a:b])}: {pt} / {en}' for a, b in palavras(final) for s in final[a:b] for pt, en in s.get('notas', [])]
@@ -1662,6 +1748,21 @@ def diferencas(livro):
             print(r, palavras_[i], '; '.join(x)[:100], sep='\t')
 
 
+def omissoes(livro):
+    """Trechos de duas letras ou mais que o controle tem e saida/livros/ não, em versículos sem […] nem [.]: a pessoa olha a foto."""
+    with open(P('saida', 'livros', livro + '.txt'), encoding='utf-8') as f:
+        linhas = [l.rstrip('\n').split('\t') for l in f if l.startswith(livro + ' ') and '\t' in l]
+    letras_ = lambda t: ''.join(c for c in t if 'א' <= c <= 'ת')
+    for r, t in linhas:
+        v = r.replace(' ', '.').replace(':', '.')
+        a, b = ''.join(s['c'] for s in controle(v, v, None, 'leningrado')[0][1]), letras_(re.sub(r'\{.*?\}', '', t))
+        if '…' in t or '[.' in t:
+            continue
+        for op, i, j, k, m in difflib.SequenceMatcher(None, a, b, False).get_opcodes():
+            if op != 'equal' and (j - i) - (m - k) >= 2:
+                print(f'{r}\t{a[max(0, i - 8):i]}[{a[i:j]}]{a[j:j + 8]}\t{b[k:m]}')
+
+
 def edicao(livro, n, pasta):
     """Copia para a pasta os arquivos do livro com a citação desta versão no cabeçalho, e escreve a citação para o texto da publicação."""
     nivel, ano = montar(livro)[2], datetime.date.today().year
@@ -1689,7 +1790,7 @@ A CC0 não exige crédito, mas pedimos que cite a versão usada. / CC0 does not 
 
 
 def grupo_texto(S):
-    return re.sub(LACUNA + '+', lambda m: f'[{"." * len(m[0])}]', ''.join(LACUNA if s['c'] == LACUNA else grupo(s) for s in S))
+    return re.sub(LACUNA + '+', lambda m: f'[{"." * len(m[0])}]', ''.join(LACUNA + ordenar(s['s'] & set(FINAIS)) if s['c'] == LACUNA else grupo(s) for s in S))
 
 
 def notas_sozinho(livro, m):
@@ -1701,7 +1802,7 @@ def notas_sozinho(livro, m):
     cs = [cols[n] for n in livro['colunas'].split()]
     _, falta = faltam(livro, cs)
     ler = falta and por_ler(livro, cs, [int(re.match(r'p(\d+)', c['coluna'])[1]) for c in cs])
-    cortes, inc, mil = sum(bool(s.get('buraco')) for s in final), len(q['duvidas']), lambda n, p: f'{n:,}'.replace(',', p)
+    cortes, inc, mil = sum(bool(s.get('buraco')) + bool(s.get('buraco_fim') and not t.get('buraco')) for s, t in zip(final, final[1:] + [{}])), len(q['duvidas']), lambda n, p: f'{n:,}'.replace(',', p)
     x = next((x for x in ler_csv(P('medidas.csv')) if x['livro'] == L), None)
     pc = lambda n: f'{100 - 100 * int(n) / int(x["sinais"]):.2f}%'
     mam = x and x.get('por') == 'mam'
@@ -1709,6 +1810,8 @@ def notas_sozinho(livro, m):
     reler = (f'- {n} linhas foram lidas por uma IA geral, comparando a leitura com Leningrado. A lista está em releituras.csv.\n',
              f'- {n} lines were read by a general AI, comparing the reading with Leningrad. They are listed in releituras.csv.\n') if n else ('', '')
     pessoa = ('uma pessoa conferiu só alguns sinais entre palavras', 'a person has checked only some signs between words') if por_pessoa(livro['colunas'].split()) else ('nenhuma pessoa reviu', 'no person has reviewed it')
+    if tem_trechos(livro['colunas'].split()):
+        pessoa = ('uma pessoa conferiu só alguns sinais entre palavras e poucos trechos', 'a person has checked only some signs between words and a few passages')
     print(f"""**Situação: automático** (lido e decidido por programas; {pessoa[0]}).
 **Status: automatic** (read and decided by programs; {pessoa[1]}).
 
@@ -2435,6 +2538,8 @@ def main(a):
         importar(r[0], r[1], r[2:] == ['--conferir'], r[2:] == ['--reexame'])
     elif cmd == 'reexame' and len(r) == 1:
         reexaminar(next(x for x in livros() if x['livro'] == r[0]))
+    elif cmd == 'omissoes' and len(r) == 1:
+        omissoes(r[0])
     elif cmd == 'diferencas' and len(r) == 1:
         diferencas(r[0])
     elif cmd == 'segunda' and len(r) == 1:

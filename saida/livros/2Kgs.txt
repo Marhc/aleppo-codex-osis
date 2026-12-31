@@ -3,7 +3,7 @@
 # CC0 1.0. https://github.com/Marhc/aleppo-codex-osis
 # [?] depois da palavra: leitura incerta / uncertain reading
 # […]: folha perdida / lost leaf; ou trecho não achado / or passage not found
-# Uma pessoa conferiu só alguns sinais entre palavras / A person has checked only some signs between words
+# Uma pessoa conferiu só alguns sinais entre palavras e poucos trechos / A person has checked only some signs between words and a few passages
 
 2Kgs 1:1	[…] מוֹאָב֙ בְּיִשְׂרָאֵ֔ל אַחֲרֵ֖י מ֥וֹת אַחְאָֽב
 2Kgs 1:2	וַיִּפֹּ֨ל אֲחַזְיָ֜ה בְּעַ֣ד הַשְּׂבָכָ֗ה בַּעֲלִית֛וֹ[?] אֲשֶׁ֥ר[?] בְּשֹׁמְר֖וֹן וַיָּ֑חַל וַיִּשְׁלַ֣ח מַלְאָכִ֔ים וַיֹּ֤אמֶר אֲלֵהֶם֙ לְכ֣וּ דִרְשׁ֗וּ בְּבַ֤עַל זְבוּב֙ אֱלֹהֵ֣י עֶקְר֔וֹן אִם־אֶחְיֶ֖ה מֵחֳלִ֥י[?] זֶֽה
@@ -129,7 +129,7 @@
 2Kgs 5:8	וַיְהִ֞י כִּשְׁמֹ֣עַ׀ אֱלִישָׁ֣ע אִישׁ־הָאֱלֹהִ֗ים כִּֽי־קָרַ֤ע מֶֽלֶךְ־יִשְׂרָאֵל֙ אֶת־בְּגָדָ֔יו וַיִּשְׁלַח֙ אֶל־הַמֶּ֣לֶךְ לֵאמֹ֔ר לָ֥מָּה קָרַ֖עְתָּ בְּגָדֶ֑יךָ יָבֹא־נָ֣א אֵלַ֔י וְיֵדַ֕ע כִּ֛י יֵ֥שׁ נָבִ֖יא בְּיִשְׂרָאֵֽל[?]
 2Kgs 5:9	וַיָּבֹ֥א נַעֲמָ֖ן בְּסוּסָ֣ו וּבְרִכְבּ֑וֹ וַיַּעֲמֹ֥ד פֶּֽתַח־הַבַּ֖יִת לֶאֱלִישָֽׁע
 2Kgs 5:10	וַיִּשְׁלַ֥ח אֵלָ֛יו אֱלִישָׁ֖ע מַלְאָ֣ךְ לֵאמֹ֑ר הָל֗וֹךְ וְרָחַצְתָּ֤ שֶֽׁבַע־פְּעָמִים֙ בַּיַּרְדֵּ֔ן וְיָשֹׁ֧ב בְּשָׂרְךָ֛ לְךָ֖ וּטְהָֽר
-2Kgs 5:11	וַיִּקְצֹ֥ף נַעֲמָ֖ן וַיֵּלַ֑ךְ וַיֹּאמֶר֩ הִנֵּ֨ה אָמַ֜רְתִּי אֵלַ֣י׀ יֵצֵ֣אעָמַד֙ וְקָרָא֙ בְּשֵׁם־יְהוָ֣ה אֱלֹהָ֔יו וְהֵנִ֥יף יָד֛וֹ אֶל־הַמָּק֖וֹם וְאָסַ֥ף הַמְּצֹרָֽע
+2Kgs 5:11	וַיִּקְצֹ֥ף נַעֲמָ֖ן וַיֵּלַ֑ךְ וַיֹּאמֶר֩ הִנֵּ֨ה אָמַ֜רְתִּי אֵלַ֣י׀ יֵצֵ֣א [....] [....] וְקָרָא֙ בְּשֵׁם־יְהוָ֣ה אֱלֹהָ֔יו וְהֵנִ֥יף יָד֛וֹ אֶל־הַמָּק֖וֹם וְאָסַ֥ף הַמְּצֹרָֽע
 2Kgs 5:12	הֲלֹ֡א טוֹב֩ אֲבָנָ֨ה[?] וּפַרְפַּ֜ר נַהֲר֣וֹת דַּמֶּ֗שֶׂק מִכֹּל֙ מֵימֵ֣י יִשְׂרָאֵ֔ל הֲלֹֽא־אֶרְחַ֥ץ בָּהֶ֖ם וְטָהָ֑רְתִּי וַיִּ֖פֶן וַיֵּ֥לֶךְ בְּחֵמָֽה
 2Kgs 5:13	וַיִּגְּשׁ֣וּ עֲבָדָיו֮ וַיְדַבְּר֣וּ אֵלָיו֒ וַיֹּאמְר֗וּ אָבִי֙ דָּבָ֣ר גָּד֗וֹל הַנָּבִ֛יא דִּבֶּ֥ר אֵלֶ֖יךָ הֲל֣וֹא תַעֲשֶׂ֑ה וְאַ֛ף כִּי־אָמַ֥ר אֵלֶ֖יךָ רְחַ֥ץ וּטְהָֽר
 2Kgs 5:14	וַיֵּ֗רֶד וַיִּטְבֹּ֤ל בַּיַּרְדֵּן֙ שֶׁ֣בַע פְּעָמִ֔ים כִּדְבַ֖ר אִ֣ישׁ הָאֱלֹהִ֑ים וַיָּ֣שָׁב בְּשָׂר֗וֹ כִּבְשַׂ֛ר נַ֥עַר קָטֹ֖ן וַיִּטְהָֽר
@@ -388,12 +388,12 @@
 2Kgs 14:18	וְיֶ֖תֶר דִּבְרֵ֣י אֲמַצְיָ֑הוּ הֲלֹא־[?] הֵ֣ם כְּתֻבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה
 2Kgs 14:19	וַיִּקְשְׁר֨וּ עָלָ֥יו קֶ֛שֶׁר בִּירוּשָׁלִַ֖ם[?] וַיָּ֣נָס לָכִ֑ישָׁה וַיִּשְׁלְח֤וּ אַחֲרָיו֙ לָכִ֔ישָׁה וַיְמִתֻ֖הוּ שָֽׁם
 2Kgs 14:20	וַיִּשְׂא֥וּ אֹת֖וֹ עַל־הַסּוּסִ֑ים וַיִּקָּבֵ֧ר בִּירוּשָׁלִַ֛ם עִם־אֲבֹתָ֖יו בְּעִ֥יר דָּוִֽד
-2Kgs 14:21	וַיִּקְח֞וּ כָּל־עַ֤ם יְהוּדָה֙
+2Kgs 14:21	וַיִּקְח֞וּ כָּל־עַ֤ם יְהוּדָה֙ […]
 2Kgs 18:13	[…] לַמֶּ֣לֶךְ חִזְקִיָּ֗ה עָלָ֞ה סַנְחֵרִ֤יב מֵֽלֶךְ־[?] אַשּׁוּר֙ עַ֣ל כָּל־עָרֵ֧י יְהוּדָ֛ה הַבְּצֻר֖וֹת וַֽיִּתְפְּשֵֽׂם
 2Kgs 18:14	וַיִּשְׁלַ֣ח חִזְקִיָּ֣ה מֶלֶךְ־יְהוּדָ֣ה אֶל־מֶֽלֶךְ־אַשּׁוּר֩׀ לָכִ֨ישָׁה׀ לֵאמֹ֤ר׀ חָטָ֨אתִי֙ שׁ֣וּב מֵֽעָלַ֔י אֵ֛ת אֲשֶׁר־תִּתֵּ֥ן עָלַ֖י אֶשָּׂ֑א וַיָּ֨שֶׂם מֶלֶךְ־אַשּׁ֜וּר עַל־חִזְקִיָּ֣ה מֶלֶךְ־[?] יְהוּדָ֗ה שְׁלֹ֤שׁ מֵאוֹת֙ כִּכַּר־כֶּ֔סֶף וּשְׁלֹשִׁ֖ים כִּכַּ֥ר זָהָֽב
 2Kgs 18:15	וַיִּתֵּן֙ חִזְקִיָּ֔ה אֶת־כָּל־הַכֶּ֖סֶף הַנִּמְצָ֣א בֵית־יְהוָ֑ה וּבְאֹצְר֖וֹת בֵּ֥ית הַמֶּֽלֶךְ
 2Kgs 18:16	בָּעֵ֣ת הַהִ֗יא קִצַּ֨ץ חִזְקִיָּ֜ה אֶת־דַּלְת֨וֹת הֵיכַ֤ל יְהוָה֙ וְאֶת־הָאֹ֣מְנ֔וֹת אֲשֶׁ֣ר צִפָּ֔ה חִזְקִיָּ֖ה מֶ֣לֶךְ יְהוּדָ֑ה וַֽיִּתְּנֵ֖ם לְמֶ֥לֶךְ אַשּֽׁוּר
-2Kgs 18:17	וַיִּשְׁלַ֣ח[?] מֶלֶךְ־[?] אַשּׁ֡וּר אֶת־תַּרְתָּ֣ן[?] וְאֶת־[?] רַב־סָרִ֣יס׀ וְאֶת־רַבְ[?] שָׁקֵ֨ה לָכִ֜ישׁ אֶל־הַמֶּ֧לֶךְ חִזְקִיָּ֛הוּ בְּחֵ֥יל כָּבֵ֖ד יְרוּשָׁלִָ֑ם וַֽיַּעֲלוּ֙ וַיָּבֹ֣אוּ יְרוּשָׁלִַ֔ם וַיַּעֲל֣וּ וַיָּבֹ֗אוּ וַיַּֽעַמְדוּ֙ בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה אֲשֶׁ֕ר בִּמְסִלַּ֖ת שְׂדֵ֥ה כֹבֵֽס[?]
+2Kgs 18:17	וַיִּשְׁלַ֣ח[?] מֶלֶךְ־[?] אַשּׁ֡וּר אֶת־תַּרְתָּ֣ן[?] וְאֶת־[?] רַב־סָרִ֣יס׀ וְאֶת־רַבְ[?] שָׁקֵ֨ה מ[.]־לָכִ֜ישׁ אֶל־הַמֶּ֧לֶךְ חִזְקִיָּ֛הוּ בְּחֵ֥יל כָּבֵ֖ד יְרוּשָׁלִָ֑ם וַֽיַּעֲלוּ֙ וַיָּבֹ֣אוּ יְרוּשָׁלִַ֔ם וַיַּעֲל֣וּ וַיָּבֹ֗אוּ וַיַּֽעַמְדוּ֙ בִּתְעָלַת֙ הַבְּרֵכָ֣ה הָעֶלְיוֹנָ֔ה אֲשֶׁ֕ר בִּמְסִלַּ֖ת שְׂדֵ֥ה כֹבֵֽס[?]
 2Kgs 18:18	וַֽיִּקְרְאוּ֙ אֶל־הַמֶּ֔לָךְ[?] וַיֵּצֵ֧א אֲלֵהֶ֛ם אֶלְיָקִ֥ים בֶּן־חִלְקִיָּ֖הוּ אֲשֶׁ֣ר עַל־הַבָּ֑יִת וְשֶׁבְנָה֙ הַסֹּפֵ֔ר וְיוֹאָ֥ח בֶּן־אָסָ֖ף הַמַּזְכִּֽיר
 2Kgs 18:19	וַיֹּ֤אמֶר אֲלֵהֶם֙ רַבְ[?] שָׁקֵ֔ה אִמְרוּ־נָ֖א אֶל־חִזְקִיָּ֑הוּ כֹּֽה־אָמַ֞ר הַמֶּ֤לֶךְ הַגָּדוֹל֙ מֶ֣לֶךְ אַשּׁ֔וּר מָ֧ה הַבִּטָּח֛וֹן הַזֶּ֖ה אֲשֶׁ֥ר בָּטָֽחְתָּ
 2Kgs 18:20	אָמַ֨רְתָּ֙ אַךְ־דְּבַר־שְׂפָתַ֔יִם עֵצָ֥ה וּגְבוּרָ֖ה לַמִּלְחָמָ֑ה עַתָּה֙ עַל־מִ֣י בָטַ֔חְתָּ כִּ֥י מָרַ֖דְתָּ בִּֽי
@@ -416,7 +416,7 @@
 2Kgs 18:37	וַיָּבֹ֣א אֶלְיָקִ֣ים בֶּן־חִלְקִיָּ֣ה אֲשֶׁר־עַל־הַ֠בַּיִת וְשֶׁבְנָ֨א הַסֹּפֵ֜ר וְיוֹאָ֨ח בֶּן־אָסָ֧ף הַמַּזְכִּ֛יר אֶל־חִזְקִיָּ֖הוּ קְרוּעֵ֣י בְגָדִ֑ים וַיַּגִּ֣דוּ ל֔וֹ דִּבְרֵ֖י רַבְ־[?] שָׁקֵֽה
 2Kgs 19:1	וַיְהִ֗י כִּשְׁמֹעַ֙[?] הַמֶּ֣לֶךְ חִזְקִיָּ֔הוּ וַיִּקְרַ֖ע אֶת־בְּגָדָ֑יו וַיִּתְכַּ֣ס בַּשָּׂ֔ק וַיָּבֹ֖א בֵּ֥ית יְהוָֽה
 2Kgs 19:2	וַ֠יִּשְׁלַח אֶת־אֶלְיָקִ֨ים אֲשֶׁר־עַל־הַבַּ֜יִת וְשֶׁבְנָ֣א הַסֹּפֵ֗ר וְאֵת֙ זִקְנֵ֣י הַכֹּֽהֲנִ֔ים[?] מִתְכַּסִּ֖ים בַּשַּׂקִּ֑ים אֶל־יְשַׁעְיָ֥ה֥וּ[?] הַנָּבִ֖יא בֶּן־אָמֽוֹץ
-2Kgs 19:3	וַיֹּאמְר֣וּ אֵלָ֗יו כֹּ֚ה אָמַ֣ר חִזְקִיָּ֔הוּ יוֹם־צָרָ֧ה וְתוֹכֵחָ֛ה וּנְאָצָ֖ה הַיּ֣וֹם הַזֶּ֑ה[?] כִּ֣י בָ֤אוּ בָנִים֙ עַד־מַשְׁבֵּ֔ר וְכֹ֥חַ אַ֖ לְלֵדָֽה
+2Kgs 19:3	וַיֹּאמְר֣וּ אֵלָ֗יו כֹּ֚ה אָמַ֣ר חִזְקִיָּ֔הוּ יוֹם־צָרָ֧ה וְתוֹכֵחָ֛ה וּנְאָצָ֖ה הַיּ֣וֹם הַזֶּ֑ה[?] כִּ֣י בָ֤אוּ בָנִים֙ עַד־מַשְׁבֵּ֔ר וְכֹ֥חַ אַ֖ין לְלֵדָֽה
 2Kgs 19:4	אוּלַ֡י יִשְׁמַע֩ יְהוָ֨ה אֱלֹהֶ֜יךָ אֵ֣ת׀ כָּל־דִּבְרֵ֣י רַבְ[?] שָׁקֵ֗ה אֲשֶׁר֩ שְׁלָח֨וֹ מֶֽלֶךְ־אַשּׁ֤וּר׀ אֲדֹנָיו֙ לְחָרֵף֙ אֱלֹהִ֣ים חַ֔י וְהוֹכִ֨יחַ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר שָׁמַ֖ע יְהוָ֣ה אֱלֹהֶ֑יךָ וְנָשָׂ֣אתָ תְפִלָּ֔ה בְּעַ֥ד הַשְּׁאֵרִ֖ית הַנִּמְצָאָֽה
 2Kgs 19:5	וַיָּבֹ֗אוּ עַבְדֵ֛י הַמֶּ֥לֶךְ חִזְקִיָּ֖הוּ אֶ֥ל־[?] יְשַׁעְיָֽהוּ
 2Kgs 19:6	וַיֹּ֤אמֶר לָהֶם֙ יְשַֽׁעְיָ֔הוּ כֹּ֥ה תֹאמְר֖וּן אֶל־אֲדֹנֵיכֶ֑ם כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אַל־תִּירָא֙ מִפְּנֵ֤י הַדְּבָרִים֙ אֲשֶׁ֣ר שָׁמַ֔עְתָּ[?] אֲשֶׁ֧ר גִּדְּפ֛וּ נַעֲרֵ֥י מֶלֶךְ־אַשּׁ֖וּר אֹתִֽי
@@ -537,7 +537,7 @@
 2Kgs 23:17	וַיֹּ֕אמֶר מָ֚ה הַצִּיּ֣וּן הַלָּ֔ז אֲשֶׁ֖ר אֲנִ֣י רֹאֶ֑ה וַיֹּאמְר֨וּ אֵלָ֜יו אַנְשֵׁ֣י הָעִ֗יר הַקֶּ֤בֶר אִישׁ־הָֽאֱלֹהִים֙ אֲשֶׁר־בָּ֣א מִֽיהוּדָ֔ה וַיִּקְרָ֗א אֶת־הַדְּבָרִ֤ים הָאֵ֨לֶּה֙ אֲשֶׁ֣ר עָשִׂ֔יתָ עַ֖ל הַמִּזְבַּ֥ח בֵּֽית־אֵֽל
 2Kgs 23:18	וַיֹּ֨אמֶר֙ הַנִּ֣יחוּ ל֔וֹ אִ֖ישׁ אַל־יָנַ֣ע עַצְמוֹתָ֑יו[?] וַֽיְמַלְּטוּ֙ עַצְמוֹתָ֔יו[?] אֵ֚ת עַצְמ֣וֹת הַנָּבִ֔יא אֲשֶׁר־בָּ֖א מִשֹּׁמְרֽוֹן
 2Kgs 23:19	וְגַם֩ אֶת־כָּל־בָּתֵּ֨י הַבָּמ֜וֹת אֲשֶׁ֣ר׀ בְּעָרֵ֣י שֹׁמְר֗וֹן אֲשֶׁ֨ר עָשׂ֜וּ מַלְכֵ֤י יִשְׂרָאֵל֙ לְהַכְעִ֔יס הֵסִ֖יר יֹאשִׁיָּ֑הוּ וַיַּ֣עַשׂ לָהֶ֔ם כְּכָל־הַֽמַּעֲשִׂ֔ים אֲשֶׁ֥ר עָשָׂ֖ה בְּבֵֽית־אֵֽל
-2Kgs 23:20	וַ֠יִּזְבַּח אֶת כֹּהֲנֵ֨י הַבָּמ֤וֹת אֲשֶׁר־שָׁם֙ עַל־הַֽמִּזְבְּח֔וֹת וַיִּשְׂרֹ֛ף אֶת־עַצְמ֥וֹת אָדָ֖ם עֲלֵיהֶ֑ם וַיָּ֖שָׁב יְרוּשָׁלִָֽם
+2Kgs 23:20	וַ֠יִּזְבַּח אֶת [..] כֹּהֲנֵ֨י הַבָּמ֤וֹת אֲשֶׁר־שָׁם֙ עַל־הַֽמִּזְבְּח֔וֹת וַיִּשְׂרֹ֛ף אֶת־עַצְמ֥וֹת אָדָ֖ם עֲלֵיהֶ֑ם וַיָּ֖שָׁב יְרוּשָׁלִָֽם
 2Kgs 23:21	וַיְצַ֤ו הַמֶּ֨לֶךְ֙ אֶת־כָּל־הָעָ֣ם לֵאמֹ֔ר עֲשׂ֣וּ פֶ֔סַח לַיהוָ֖ה אֱלֹהֵיכֶ֑ם כַּכָּת֕וּב עַ֛ל סֵ֥פֶר הַבְּרִ֖ית הַזֶּֽה
 2Kgs 23:22	כִּ֣י לֹ֤א נַֽעֲשָׂה֙ כַּפֶּ֣סַח הַזֶּ֔ה מִימֵי֙ הַשֹּׁ֣פְטִ֔ים אֲשֶׁ֥ר שָׁפְט֖וּ אֶת־יִשְׂרָאֵ֑ל וְכֹ֗ל יְמֵ֛י מַלְכֵ֥י יִשְׂרָאֵ֖ל וּמַלְכֵ֥י יְהוּדָֽה
 2Kgs 23:23	כִּ֗י אִם־בִּשְׁמֹנֶ֤ה עֶשְׂרֵה֙ שָׁנָ֔ה לַמֶּ֖לֶךְ יֹאשִׁיָּ֑הוּ נַעֲשָׂ֞ה הַפֶּ֧סַח הַזֶּ֛ה לַיהוָ֖ה בִּירוּשָׁלִָֽם
@@ -608,12 +608,16 @@
 
 # Notas / Notes
 # 2Kgs 3:13 אֶל: Só se vê um ponto entre as palavras, e não se distingue se é resto de um maqqef. Esperava-se um, porque אל não tem acento próprio e a palavra seguinte tem munaḥ. Leningrado: אֶל־. / Only a dot can be seen between the words, and it cannot be made out whether it is the remains of a maqqef. One would be expected, because אל has no accent of its own and the next word has munaḥ. Leningrad: אֶל־.
+# 2Kgs 5:11 [....]: Há um buraco no pergaminho. Da segunda palavra só se veem três vogais: sheva, qamats e pataḥ. Leningrado: יָצ֗וֹא וְעָמַד֙. / There is a hole in the parchment. Of the second word only three vowels are visible: sheva, qamats and pataḥ. Leningrad: יָצ֗וֹא וְעָמַד֙.
 # 2Kgs 6:13 וַיֻּגַּד: O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque ויגד não tem acento próprio e a palavra seguinte tem merkha. Leningrado: וַיֻּגַּד־. / The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because ויגד has no accent of its own and the next word has merkha. Leningrad: וַיֻּגַּד־.
 # 2Kgs 11:1 בְּנָ֑הּ: Um risco, que se estende por outras letras, liga as duas palavras e pode ser uma rachadura do pergaminho. Não foi transcrito como maqqef. Leningrado: בְּנָ֑הּ. / A line that runs on across other letters joins the two words and may be a crack in the parchment. It was not transcribed as a maqqef. Leningrad: בְּנָ֑הּ.
 # 2Kgs 11:8 עַל־: O maqqef é um traço curto, ligado à letra. Leningrado: עַל־. / The maqqef is a short stroke, joined to the letter. Leningrad: עַל־.
 # 2Kgs 12:15 אֶת: O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento próprio e a palavra seguinte tem merkha. Leningrado: אֶת־. / The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because את has no accent of its own and the next word has merkha. Leningrad: אֶת־.
+# 2Kgs 18:17 מ[.]־: O mem está quase apagado. Da letra seguinte só se vê uma haste, que não se identifica. Leningrado: מִן־. / The mem is almost worn away. Of the next letter only a stem is visible, which cannot be identified. Leningrad: מִן־.
+# 2Kgs 19:3 אַ֖ין: As duas últimas letras estão quase apagadas, e não se vê o ḥireq. Leningrado: אַ֖יִן. / The last two letters are almost worn away, and the ḥireq is not visible. Leningrad: אַ֖יִן.
 # 2Kgs 21:3 לְכָל: O lugar está borrado, e não se distingue se há maqqef. Esperava-se um, porque לכל não tem acento próprio e a palavra seguinte tem munaḥ. Leningrado: לְכָל־. / The place is smudged, and it cannot be made out whether there is a maqqef. One would be expected, because לכל has no accent of its own and the next word has munaḥ. Leningrad: לְכָל־.
 # 2Kgs 22:12 בֶּן־: O maqqef é um traço curto, ligado à letra. Leningrado: בֶּן־. / The maqqef is a short stroke, joined to the letter. Leningrad: בֶּן־.
 # 2Kgs 23:12 עָשׂ֣וּ׀: O paseq está escrito no alto, acima das letras. Leningrado: עָשׂ֣וּ׀. / The paseq is written high up, above the letters. Leningrad: עָשׂ֣וּ׀.
 # 2Kgs 23:20 אֶת: O lugar está manchado, e não se distingue se há maqqef. Esperava-se um, porque את não tem acento visível. O acento da palavra seguinte também não se distingue. Leningrado: אֶת־. / The place is stained, and it cannot be made out whether there is a maqqef. One would be expected, because את has no visible accent. The accent of the next word cannot be made out either. Leningrad: אֶת־.
+# 2Kgs 23:20 [..]: O lugar está manchado, e a palavra não se lê. Leningrado: כָּל־. / The place is stained, and the word cannot be read. Leningrad: כָּל־.
 # 2Kgs 25:23 מֶ֥לֶךְ: O lugar está borrado, e não se distingue se há maqqef. O traço sob o mem pode ser gaʿya, e então se esperaria o maqqef. Sem ele, é merkha, como está transcrito. Leningrado: מֶֽלֶךְ־. / The place is smudged, and it cannot be made out whether there is a maqqef. The stroke under the mem may be a gaʿya, and then a maqqef would be expected. Without it, the stroke is a merkha, as transcribed. Leningrad: מֶֽלֶךְ־.

@@ -80,5 +80,22 @@ class Livros(unittest.TestCase):
             for n, r in enumerate(linhas, 1):
                 self.assertEqual(len(r), len(linhas[0]), f'{os.path.basename(arq)}, linha {n}')
 
+    def test_trechos(self):
+        S = lambda t: [dict(s, linha='1', qere=[]) for s in A.ler_sinais(t)]
+        col = {'coluna': 'p1-1a'}
+        linhas = [{'coluna': 'p1-1a', 'verso': 'Jer.32.5', 'de': 'ושם יהיה עד', 'texto': '=1 מ[1]־… … הו*', 'controle': '', 'nota': 'n', 'nota_en': 'n'}]
+        antes = A.ler_csv
+        A.ler_csv = lambda p: linhas if p.endswith('trechos.csv') else antes(p)
+        try:
+            f, d, m = A.trechos(col, S('אב ושם יהיה עד גד'), ['Jer.32.5'] * 13, {i: i for i in range(13)})
+            self.assertEqual([A.grupo_texto(f[a:b]) for a, b in A.palavras(f)], ['אב', 'ושם', 'מ[.]־', 'הו', 'גד'])
+            self.assertEqual([(s.get('buraco'), s.get('buraco_fim')) for s in f if s.get('buraco') or s.get('buraco_fim')], [(None, 'solto')])
+            self.assertEqual((len(d), m[9], m[10], 5 in m), (11, 11, 12, False))
+            self.assertEqual(f[8]['notas'], [('n', 'n')])
+            with self.assertRaises(SystemExit):
+                A.trechos(col, S('אב גד'), ['x'] * 4, {})
+        finally:
+            A.ler_csv = antes
+
 if __name__ == '__main__':
     unittest.main()
