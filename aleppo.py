@@ -2289,13 +2289,18 @@ def importar(caminho, login, conferir=False, reexame=False):
     print(f'{livro["nome_en"]}: {n} of {len(ha)} points decided. Could not tell: {lista(cegos)}. Answers that are not a Hebrew reading: {lista(ruins)}. Points no longer on the page: {fora}.')
 
 
+COPIAS = ('auto-', 'cal1-', 'cal2-')      # releituras de Sofonias: dão o lugar das letras na foto e calibram a certeza; o texto delas não se gera
+
+
 def saidas(col, ev=None):
     ev = evidencias() if ev is None else ev
     div, divq = triar(col, divergencias(col), ev), triar(col, divergencias_qere(col)[1], ev)
     dec = decisoes(col['coluna'])
     yield P('divergencias', col['coluna'] + '.csv'), csv_divergencias(div + divq)
     yield P('revisao', col['coluna'] + '.html'), pagina(col, [d for d in div if d['id'] in dec or d['triagem'] != 'regra' and not (d['triagem'] == 'certeza' and d['certeza'] >= d['_marca'])], divq)
-    res = resolver(col, ev)
+    res = resolver(col, ev)                                 # roda sempre: acusa decisões inválidas
+    if col['coluna'].startswith(COPIAS):
+        return
     for cam in ('consoantes', 'vogais', 'completo'):
         yield P('saida', cam, col['coluna'] + '.osis.xml'), osis(col, cam, res)
 
