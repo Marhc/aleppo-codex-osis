@@ -667,7 +667,7 @@ POETICOS = ('Ps', 'Prov', 'Job')
 def gaya_secundaria(final, donos, C, mapa, inteira=True):
     """Merkha que o controle não tem, em palavra que já tem o seu acento ou que o maqqef liga à seguinte: marca tom secundário, e o código é o da gaʿya.
 
-    Só nos livros de prosa. Fica de fora a palavra com tevir, em que há merkha de tom secundário. inteira: a última letra acaba o versículo?"""
+    Só nos livros de prosa. A palavra com tevir segue depois a regra dela (merkha_do_tevir). inteira: a última letra acaba o versículo?"""
     outros, i = ACENTOS - set(FINAIS) - {'\u05bd', '\u05c4', '\u05c5'}, 0
     ps = palavras(final)
     while i < len(ps):
@@ -675,7 +675,7 @@ def gaya_secundaria(final, donos, C, mapa, inteira=True):
         while '\u05be' in final[u[-1][1] - 1]['s'] and i + len(u) < len(ps):
             u.append(ps[i + len(u)])
         i, fim = i + len(u), u[-1][1]
-        if donos[fim - 1].split('.')[0] in POETICOS or any('\u059b' in s['s'] for s in final[u[0][0]:fim]):
+        if donos[fim - 1].split('.')[0] in POETICOS:
             continue
         acaba_verso = donos[fim] != donos[fim - 1] if fim < len(final) else inteira      # ali o traço que o código chama gaʿya é silluq
         acento = outros | ({'\u05bd'} if acaba_verso else set())
@@ -684,6 +684,26 @@ def gaya_secundaria(final, donos, C, mapa, inteira=True):
                  and (solto or any(s['s'] & acento for s in final[k + 1:fim]) or any(s['s'] & (outros - {'\u05a5'}) for s in final[a:k]))]
         for k in troca:
             final[k]['s'] = final[k]['s'] - {'\u05a5'} | {'\u05bd'}
+
+
+def merkha_do_tevir(final, donos, comeca=True):
+    """Traço antes do tevir, na mesma palavra: é merkha, serva do tevir, e não gaʿya, sob ṣere, ḥolam ou qamats antes de sheva ou ḥatef.
+
+    Só se a palavra anterior do versículo não tem acento conjuntivo, que já seria o servo. A regra é da Horayat ha-Qore e de Heidenheim
+    (Mishpete ha-Teʿamim). comeca: a primeira letra começa o versículo? Se não, não se sabe qual é a palavra anterior."""
+    ps, conjuntivos = palavras(final), set(map(chr, range(0x5A3, 0x5AA))) - {'\u05aa'}
+    for w, (a, b) in enumerate(ps):
+        t = next((i for i in range(a, b) if '\u059b' in final[i]['s']), a)
+        if donos[a].split('.')[0] in POETICOS or not w and not comeca:
+            continue
+        x, y = ps[w - 1] if w and donos[ps[w - 1][0]] == donos[a] else (a, a)
+        if any(s['s'] & conjuntivos for s in final[x:y]):
+            continue
+        for i in range(a, t):
+            n = i + 1 + (final[i + 1]['c'] in 'וי' and not final[i + 1]['s'] - {'\u05b9'})       # a mater lectionis não conta
+            vogal = final[i]['s'] | (final[i + 1]['s'] if n == i + 2 else set())
+            if final[i]['s'] & {'\u05a5', '\u05bd'} and vogal & set('\u05b5\u05b8\u05b9\u05ba') and final[n]['s'] & SHEVAS:
+                final[i]['s'] = final[i]['s'] - {'\u05bd'} | {'\u05a5'}
 
 
 ENTRE = {'maqqef': '\u05be', 'espaço': '', 'paseq': '\u05c0', 'sem paseq': ''}
@@ -1440,6 +1460,7 @@ def _resolver(col, ev=None):
     entre_palavras(col, final, C, dono, mapa, entre)
     final, donos, mapa = trechos(col, final, donos, mapa)
     gaya_secundaria(final, donos, C, mapa, col['parcial_fim'] != '1')
+    merkha_do_tevir(final, donos, col['parcial_inicio'] != '1')
     no_fim = lambda x, k: tuple(re.sub(r'\.$', '\u05c3.', y) for y in com_controle(x, col, C, mapa.get(k, 0)))      # Leningrado o traz ali
     sof_pasuq(col['coluna'], final, donos, no_fim)
     if arranjo(col).get('certeza') and not div + divq:      # nada a decidir nesta coluna

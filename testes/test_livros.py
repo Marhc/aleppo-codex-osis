@@ -69,9 +69,21 @@ class Livros(unittest.TestCase):
         self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה'), g('תִֽהְיֶ֖ה'))
         self.assertEqual(f('כִּ֥י־אָבַ֨ל', 'כִּי־אָבַ֨ל'), g('כִּֽי־אָבַ֨ל'))
         self.assertEqual(f('יִ֥חְיֶֽה', 'יִחְיֶֽה'), g('יִֽחְיֶֽה'))                 # silluq no fim do versículo
-        for igual in (('תִ֥הְיֶ֖ה', 'תִ֥הְיֶ֖ה'), ('הֶ֥בֶל', 'הֶבֶל'), ('יֵ֥לְכ֛וּ', 'יֵלְכ֛וּ')):    # o controle tem merkha; é o acento da palavra; tevir
+        for igual in (('תִ֥הְיֶ֖ה', 'תִ֥הְיֶ֖ה'), ('הֶ֥בֶל', 'הֶבֶל')):    # o controle tem merkha; é o acento da palavra
             self.assertEqual(f(*igual), g(igual[0]))
         self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה', livro='Ps'), g('תִ֥הְיֶ֖ה'))
+
+    def test_merkha_do_tevir(self):
+        def f(texto, comeca=True):
+            s = A.ler_sinais(texto)
+            A.merkha_do_tevir(s, ['Hos.5.6'] * len(s), comeca)
+            return ''.join(map(A.grupo, s))
+        g = lambda x: ''.join(map(A.grupo, A.ler_sinais(x)))
+        for a, b in (('יֵֽלְכ֛וּ', 'יֵ֥לְכ֛וּ'), ('הָאֽוֹצְרִ֛ים', 'הָא֥וֹצְרִ֛ים'), ('תִּלָּֽחֲמ֛וּ', 'תִּלָּ֥חֲמ֛וּ')):
+            self.assertEqual(f(a), g(b))
+        for igual in ('נִֽאֲצ֛וּ', 'הַֽמֲמַלְאִ֛ים', 'אֲשֶׁ֧ר יֵֽלְכ֛וּ', 'יֵֽלְכ֖וּ'):          # vogal breve; servo na palavra anterior; não é tevir
+            self.assertEqual(f(igual), g(igual))
+        self.assertEqual(f('יֵֽלְכ֛וּ', False), g('יֵֽלְכ֛וּ'))
 
     def test_divisao_do_controle(self):
         sinais = lambda t: [{'c': c, 's': {'\u05be'} if q == '-' else set(), 'novo': n} for c, q, n in t]
