@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p502-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.58">
@@ -12,13 +12,13 @@
 <verse osisID="Ps.58.3"><milestone type="line" n="17"/>אַף בְּלֵב עוֹלֹת תִּפְעָלוּן <milestone type="line" n="18"/>בָּאָרֶץ חֲמַס יְדֵיכֶם <milestone type="line" n="19"/>תְּפַלֵּסוּן</verse>
 <verse osisID="Ps.58.4">זֹרוּ רְשָׁעִים <milestone type="line" n="20"/>מֵרָחֶם תָּעוּ מִבֶּטֶן דֹּבְרֵי כָזָב</verse>
 <verse osisID="Ps.58.5"><milestone type="line" n="21"/>חֲמַת לָמוֹ <milestone type="line" n="22"/>כִּדְמוּת חֲמַת נָחָשׁ <milestone type="line" n="23"/>כְּמוֹ פֶתֶן חֵרֵשׁ יַאְטֵם אָזְנוֹ</verse>
-<verse osisID="Ps.58.6"><milestone type="line" n="24"/>אֲשֶׁר <seg type="x-duvidosa">לֹא</seg> יִשְׁמַע <milestone type="line" n="25"/>לְקוֹל מְלַחֲשִׁים <milestone type="line" n="26"/>חוֹבֵר חֲבָרִים מְחֻכָּם</verse>
-<verse osisID="Ps.58.7"><milestone type="line" n="27"/>אֱלֹהִים הֲרָס <seg type="x-duvidosa">שִׁנֵּימוֹ</seg> <milestone type="line" n="28"/>בְּפִימוֹ מַלְתְּעוֹת כְּפִירִים <milestone type="line" n="29"/>נְתֹץ יְהוָה</verse>
-<verse osisID="Ps.58.8"><milestone type="line" n="30"/>יִמָּאֲסוּ כְמוֹ מַיִם יִתְהַ<milestone type="line" n="31"/>לְּכוּ לָמוֹ יִדְרֹךְ <seg type="x-ketiv">חִצָּו</seg><note type="variant" subType="x-incerta"><catchWord>חצו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="32"/>כְּמוֹ יִתְמֹלָלוּ</verse>
+<verse osisID="Ps.58.6"><milestone type="line" n="24"/>אֲשֶׁר לֹא יִשְׁמַע <milestone type="line" n="25"/>לְקוֹל מְלַחֲשִׁים <milestone type="line" n="26"/>חוֹבֵר חֲבָרִים מְחֻכָּם</verse>
+<verse osisID="Ps.58.7"><milestone type="line" n="27"/>אֱלֹהִים הֲרָס שִׁנֵּימוֹ <milestone type="line" n="28"/>בְּפִימוֹ מַלְתְּעוֹת כְּפִירִים <milestone type="line" n="29"/>נְתֹץ יְהוָה</verse>
+<verse osisID="Ps.58.8"><milestone type="line" n="30"/>יִמָּאֲסוּ כְמוֹ מַיִם יִתְהַ<milestone type="line" n="31"/>לְּכוּ לָמוֹ יִדְרֹךְ <seg type="x-ketiv">חִצָּו</seg><note type="variant"><catchWord>חצו</catchWord><rdg type="x-qere">חציו</rdg></note> <milestone type="line" n="32"/>כְּמוֹ יִתְמֹלָלוּ</verse>
 <verse osisID="Ps.58.9"><milestone type="line" n="33"/>כְּמוֹ שַׁבְּלוּל תֶּמֶס יַהֲלֹךְ <milestone type="line" n="34"/>נֵפֶל אֵשֶׁת בַּל חָזוּ שָׁמֶשׁ</verse>
-<verse osisID="Ps.58.10"><milestone type="line" n="35"/>בְּטֶרֶם יָבִינוּ <milestone type="line" n="36"/><seg type="x-duvidosa">סִּירֹתֵיכֶם</seg> אָטָד <milestone type="line" n="37"/>כְּמוֹ חַי כְּמוֹ חָרוֹן יִשְׂעָרֶנּוּ</verse>
-<verse osisID="Ps.58.11"><milestone type="line" n="38"/>יִשְׂמַח צַדִּיק כִּי <seg type="x-duvidosa">חָזָה</seg> נָקָם <milestone type="line" n="39"/>פְּעָמָיו יִרְחַץ <milestone type="line" n="40"/>בְּדַם הָרָשָׁע</verse>
-<verse osisID="Ps.58.12"><milestone type="line" n="41"/>וְיֹאמַר אָדָם אַךְ פְּרִי <milestone type="line" n="42"/>לַצַּדִּיק אַךְ <seg type="x-duvidosa">יֵשׁ</seg> <seg type="x-duvidosa">אֱלְהִים</seg> <milestone type="line" n="43"/>שֹׁפְטִים בָּאָרֶץ</verse>
+<verse osisID="Ps.58.10"><milestone type="line" n="35"/>בְּטֶרֶם יָבִינוּ <milestone type="line" n="36"/>סִּירֹתֵכֶם אָטָד <milestone type="line" n="37"/>כְּמוֹ חַי כְּמוֹ חָרוֹן יִשְׂעָרֶנּוּ</verse>
+<verse osisID="Ps.58.11"><milestone type="line" n="38"/>יִשְׂמַח צַדִּיק כִּי חָזָה נָקָם <milestone type="line" n="39"/>פְּעָמָיו יִרְחַץ <milestone type="line" n="40"/>בְּדַם הָרָשָׁע</verse>
+<verse osisID="Ps.58.12"><milestone type="line" n="41"/>וְיֹאמַר אָדָם אַךְ פְּרִי <milestone type="line" n="42"/>לַצַּדִּיק אַךְ יֵשׁ אֱלֹהִים <milestone type="line" n="43"/>שֹׁפְטִים בָּאָרֶץ</verse>
 </chapter>
 </div>
 </osisText>

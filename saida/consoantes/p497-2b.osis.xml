@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p497-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.46">
 <verse osisID="Ps.46.1"><milestone type="line" n="35"/>למנצח לבני קרח <milestone type="line" n="36"/>על עלמות שיר</verse>
 <verse osisID="Ps.46.2"><milestone type="line" n="37"/>אלהים לנו מחסה ועז <milestone type="line" n="38"/>עזרה בצרות <milestone type="line" n="39"/>נמצא מאד</verse>
-<verse osisID="Ps.46.3"><milestone type="line" n="40"/>על כן <seg type="x-duvidosa">לא</seg> נירא בהמיר <milestone type="line" n="41"/>ארץ ובמוט הרים בלב ימים</verse>
+<verse osisID="Ps.46.3"><milestone type="line" n="40"/>על כן לא נירא בהמיר <milestone type="line" n="41"/>ארץ ובמוט הרים בלב ימים</verse>
 <verse osisID="Ps.46.4"><milestone type="line" n="42"/>יהמו <milestone type="line" n="43"/>יחמרו מימיו <milestone type="line" n="44"/>ירעשו הרים בגאותו סלה</verse>
 <verse osisID="Ps.46.5"><milestone type="line" n="45"/>נהר פלגיו ישמחו <milestone type="line" n="46"/>עיר אלהים <milestone type="line" n="47"/>קדש <milestone type="line" n="48"/>משכני עליון</verse>
 <verse osisID="Ps.46.6"><milestone type="line" n="49"/>אלהים בקרבה בל תמוט <milestone type="line" n="50"/>יעזרה אלהים <milestone type="line" n="51"/>לפנות בקר</verse>
-<verse osisID="Ps.46.7">המו גוים <milestone type="line" n="52"/>מטו <seg type="x-duvidosa">ממלכות</seg> <milestone type="line" n="53"/>נתן בקולו תמוג ארץ</verse>
-<verse osisID="Ps.46.8"><milestone type="line" n="54"/>יהוה צבאות עמנו <milestone type="line" n="55"/>משגב לנו אלהי יעקב <seg type="x-duvidosa">סלה</seg></verse>
+<verse osisID="Ps.46.7">המו גוים <milestone type="line" n="52"/>מטו ממלכות<note type="x-leitura" xml:lang="pt">Uma mancha cobre o lugar da vogal sob o segundo mem. Leningrado: מַמְלָכ֑וֹת.</note><note type="x-leitura" xml:lang="en">A stain covers the place of the vowel under the second mem. Leningrad: מַמְלָכ֑וֹת.</note> <milestone type="line" n="53"/>נתן בקולו תמוג ארץ</verse>
+<verse osisID="Ps.46.8"><milestone type="line" n="54"/>יהוה צבאות עמנו <milestone type="line" n="55"/>משגב לנו אלהי יעקב סלה</verse>
 </chapter>
 </div>
 </osisText>

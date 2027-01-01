@@ -3,17 +3,17 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p495-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.40">
 <verse osisID="Ps.40.10"><milestone type="line" n="1"/>הנה שפתי לא אכלא <milestone type="line" n="2"/>יהוה אתה ידעת</verse>
-<verse osisID="Ps.40.11"><milestone type="line" n="3"/>צדקתך <seg type="x-duvidosa">לא</seg> כסיתי <milestone type="line" n="4"/>בתוך לבי אמונתך <milestone type="line" n="5"/>ותשועתך אמרתי <milestone type="line" n="6"/>לא כחדתי חסדך <milestone type="line" n="7"/>ואמתך לקהל רב</verse>
-<verse osisID="Ps.40.12"><milestone type="line" n="8"/>אתה יהוה <seg type="x-duvidosa">לא</seg> <milestone type="line" n="9"/>תכלא רחמיך ממני <milestone type="line" n="10"/>חסדך ואמתך תמיד יצרוני</verse>
-<verse osisID="Ps.40.13"><milestone type="line" n="11"/>כי אפפו עלי רעות <milestone type="line" n="12"/>עד אין מספר <milestone type="line" n="13"/><seg type="x-duvidosa">השיגוני</seg> עונתי <milestone type="line" n="14"/>ולא יכלתי לראות <milestone type="line" n="15"/>עצמו משערות ראשי <milestone type="line" n="16"/>ולבי עזבני</verse>
+<verse osisID="Ps.40.11"><milestone type="line" n="3"/>צדקתך לא כסיתי <milestone type="line" n="4"/>בתוך לבי אמונתך <milestone type="line" n="5"/>ותשועתך אמרתי <milestone type="line" n="6"/>לא כחדתי חסדך <milestone type="line" n="7"/>ואמתך לקהל רב</verse>
+<verse osisID="Ps.40.12"><milestone type="line" n="8"/>אתה יהוה לא <milestone type="line" n="9"/>תכלא רחמיך ממני <milestone type="line" n="10"/>חסדך ואמתך תמיד יצרוני</verse>
+<verse osisID="Ps.40.13"><milestone type="line" n="11"/>כי אפפו עלי רעות <milestone type="line" n="12"/>עד אין מספר <milestone type="line" n="13"/>השיגוני עונתי <milestone type="line" n="14"/>ולא יכלתי לראות <milestone type="line" n="15"/>עצמו משערות ראשי <milestone type="line" n="16"/>ולבי עזבני</verse>
 <verse osisID="Ps.40.14"><milestone type="line" n="17"/>רצה יהוה להצילני <milestone type="line" n="18"/>יהוה לעזרתי חושה</verse>
 <verse osisID="Ps.40.15"><milestone type="line" n="19"/>יבשו ויחפרו יחד מבק<milestone type="line" n="20"/>שי נפשי לספותה <milestone type="line" n="21"/>יסגו אחור ויכלמו <milestone type="line" n="22"/>חפצי רעתי</verse>
-<verse osisID="Ps.40.16"><milestone type="line" n="23"/>ישמו על עקב <milestone type="line" n="24"/>בשתם האמרים <seg type="x-duvidosa">לי</seg> האח האח</verse>
+<verse osisID="Ps.40.16"><milestone type="line" n="23"/>ישמו על עקב <milestone type="line" n="24"/>בשתם האמרים לי האח האח</verse>
 <verse osisID="Ps.40.17"><milestone type="line" n="25"/>ישישו וישמחו <milestone type="line" n="26"/>בך כל מבקשיך <milestone type="line" n="27"/>יאמרו תמיד יגדל יהוה <milestone type="line" n="28"/>אהבי תשועתך</verse>
 <verse osisID="Ps.40.18"><milestone type="line" n="29"/>ואני עני ואביון <milestone type="line" n="30"/>אדני יחשב לי <milestone type="line" n="31"/>עזרתי ומפלטי אתה <milestone type="line" n="32"/>אלהי אל תאחר</verse>
 </chapter>

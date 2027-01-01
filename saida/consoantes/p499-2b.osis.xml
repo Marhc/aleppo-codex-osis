@@ -3,14 +3,14 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p499-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.51">
 <verse osisID="Ps.51.1"><milestone type="line" n="21"/>למנצח מזמור לדוד</verse>
 <verse osisID="Ps.51.2"><milestone type="line" n="22"/>בבוא אליו נתן הנביא <milestone type="line" n="23"/>כאשר בא <milestone type="line" n="24"/>אל בת שבע</verse>
 <verse osisID="Ps.51.3"><milestone type="line" n="25"/>חנני אלהים כחסדך <milestone type="line" n="26"/>כרב רחמיך מחה פשעי</verse>
-<verse osisID="Ps.51.4"><milestone type="line" n="27"/><seg type="x-ketiv">הרבה</seg><note type="variant" subType="x-incerta"><catchWord>הרבה</catchWord><rdg type="x-qere-sem-nota"/></note> כבסני <milestone type="line" n="28"/>מעוני ומחטאתי <milestone type="line" n="29"/>טהרני</verse>
+<verse osisID="Ps.51.4"><milestone type="line" n="27"/><seg type="x-ketiv">הרבה</seg><note type="variant"><catchWord>הרבה</catchWord><rdg type="x-qere">הרב</rdg></note> כבסני <milestone type="line" n="28"/>מעוני ומחטאתי <milestone type="line" n="29"/>טהרני</verse>
 <verse osisID="Ps.51.5">כי פשעי אני אדע <milestone type="line" n="30"/>וחטאתי נגדי תמיד</verse>
 <verse osisID="Ps.51.6"><milestone type="line" n="31"/>לך לבדך חטאתי <milestone type="line" n="32"/>והרע בעיניך עשיתי <milestone type="line" n="33"/>למען תצדק בדברך <milestone type="line" n="34"/>תזכה בשפטך</verse>
 <verse osisID="Ps.51.7"><milestone type="line" n="35"/>הן בעוון חוללתי <milestone type="line" n="36"/>ובחטא יחמתני אמי</verse>

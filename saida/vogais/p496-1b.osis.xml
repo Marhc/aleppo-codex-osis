@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p496-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.42">
@@ -13,9 +13,9 @@
 <verse osisID="Ps.42.4"><milestone type="line" n="25"/>הָיְתָה לִּי דִמְעָתִי לֶחֶם <milestone type="line" n="26"/>יוֹמָם וָלָיְלָה <milestone type="line" n="27"/>בֶּאֱמֹר אֵלַי כָּל הַיּוֹם <milestone type="line" n="28"/>אַיֵּה אֱלֹהֶיךָ</verse>
 <verse osisID="Ps.42.5"><milestone type="line" n="29"/>אֵלֶּה אֶזְכְּרָה וְאֶשְׁפְּכָה <milestone type="line" n="30"/>עָלַי נַפְשִׁי כִּי אֶעֱבֹר בַּסָּךְ <milestone type="line" n="31"/>אֶדַּדֵּם עַד בֵּית <milestone type="line" n="32"/>אֱלֹהִים בְּקוֹל רִנָּה וְתוֹדָה <milestone type="line" n="33"/>הָמוֹן חוֹגֵג</verse>
 <verse osisID="Ps.42.6"><milestone type="line" n="34"/>מַה תִּשְׁתּוֹחֲחִי נַפְשִׁי <milestone type="line" n="35"/>וַתֶּהֱמִי עָלָי <milestone type="line" n="36"/>הוֹחִלִי לֵאלֹהִים <milestone type="line" n="37"/>כִּי עוֹד אוֹדֶנּוּ יְשׁוּעוֹת <milestone type="line" n="38"/>פָּנָיו</verse>
-<verse osisID="Ps.42.7"><seg type="x-duvidosa">אֱלֹהַי</seg> עָלַי נַפְשִׁי <milestone type="line" n="39"/>תִשְׁתּוֹחָח עַל כֵּן <milestone type="line" n="40"/>אֶזְכָּרְךָ מֵאֶרֶץ יַרְדֵּן <milestone type="line" n="41"/>וְחֶרְמוֹנִים מֵהַר מִצְעָר</verse>
+<verse osisID="Ps.42.7">אֱלֹהַי עָלַי נַפְשִׁי <milestone type="line" n="39"/>תִשְׁתּוֹחָח עַל כֵּן <milestone type="line" n="40"/>אֶזְכָּרְךָ מֵאֶרֶץ יַרְדֵּן <milestone type="line" n="41"/>וְחֶרְמוֹנִים מֵהַר מִצְעָר</verse>
 <verse osisID="Ps.42.8"><milestone type="line" n="42"/>תְּהוֹם אֶל תְּהוֹם קוֹרֵא <milestone type="line" n="43"/>לְקוֹל צִנּוֹרֶיךָ <milestone type="line" n="44"/>כָּל מִשְׁבָּרֶיךָ וְגַלֶּיךָ <milestone type="line" n="45"/>עָלַי עָבָרוּ</verse>
-<verse osisID="Ps.42.9"><milestone type="line" n="46"/>יוֹמָם <milestone type="line" n="47"/>יְצַוֶּה יְהוָה חַסְדּוֹ <milestone type="line" n="48"/>וּבַלַּיְלָה <seg type="x-ketiv">שִׁירֹה</seg><note type="variant" subType="x-incerta"><catchWord>שירה</catchWord><rdg type="x-qere-sem-nota"/></note> עִמִּי <milestone type="line" n="49"/>תְּפִלָּה לְאֵל חַיָּי</verse>
+<verse osisID="Ps.42.9"><milestone type="line" n="46"/>יוֹמָם <milestone type="line" n="47"/>יְצַוֶּה יְהוָה חַסְדּוֹ <milestone type="line" n="48"/>וּבַלַּיְלָה שִׁירֹה עִמִּי <milestone type="line" n="49"/>תְּפִלָּה לְאֵל חַיָּי</verse>
 <verse osisID="Ps.42.10"><milestone type="line" n="50"/>אוֹמְרָה לְאֵל סַלְעִי <milestone type="line" n="51"/>לָמָה שְׁכַחְתָּנִי <milestone type="line" n="52"/>לָמָּה קֹדֵר אֵלֵךְ בְּלַחַץ אוֹיֵב</verse>
 </chapter>
 </div>

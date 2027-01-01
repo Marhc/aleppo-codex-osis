@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p500-2c (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.55">
 <verse osisID="Ps.55.1"><milestone type="line" n="41"/>לַמְנַצֵּ֥חַ בִּנְ<milestone type="line" n="42"/>גִינֹ֗ת מַשְׂכִּ֥יל לְדָוִֽד</verse>
-<verse osisID="Ps.55.2"><milestone type="line" n="43"/>הַאֲזִ֣ינָה <seg type="x-duvidosa">אֱ֭לֹהִ֗ים</seg> <milestone type="line" n="44"/>תְּפִלָּתִ֑י וְאַל־תִּ֝תְעַלַּ֗ם מִתְּחִנָּתִֽי</verse>
+<verse osisID="Ps.55.2"><milestone type="line" n="43"/>הַאֲזִ֣ינָה אֱ֭לֹהִים <milestone type="line" n="44"/>תְּפִלָּתִ֑י וְאַל־תִּ֝תְעַלַּ֗ם מִתְּחִנָּתִֽי</verse>
 <verse osisID="Ps.55.3"><milestone type="line" n="45"/>הַקְשִׁ֣יבָה לִּ֣י וַעֲנֵ֑נִי <milestone type="line" n="46"/>אָרִ֖יד בְּשִׂיחִ֣י וְאָהִֽימָה</verse>
 <verse osisID="Ps.55.4"><milestone type="line" n="47"/>מִקּ֤וֹל אוֹיֵ֗ב מִ֖פְּנֵי עָקַ֣ת <milestone type="line" n="48"/>רָשָׁ֑ע כִּ֥י־יָמִ֥יטוּ עָלַ֥י <milestone type="line" n="49"/>אָ֗֝וֶן וּבְאַ֥ף יִשְׂטְמֽוּנִי</verse>
 <verse osisID="Ps.55.5"><milestone type="line" n="50"/>לִ֭בִּי יָחִ֣יל בְּקִרְבִּ֑י <milestone type="line" n="51"/>וְאֵימ֥וֹת מָ֗֝וֶת נָפְל֥וּ עָלָֽי</verse>

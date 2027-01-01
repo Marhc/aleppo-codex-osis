@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p502-2b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.60">
 <verse osisID="Ps.60.1"><milestone type="line" n="46"/>לַמְנַצֵּחַ עַל שׁוּשַׁן עֵדוּת <milestone type="line" n="47"/>מִכְתָּם לְדָוִד לְלַמֵּד</verse>
-<verse osisID="Ps.60.2"><milestone type="line" n="48"/><seg type="x-duvidosa">בְּהַצּוֹר<milestone type="line" n="49"/>תוֹ</seg> אֶת אֲרַם נַהֲרַיִם <milestone type="line" n="50"/>וְאֶת אֲרַם <milestone type="line" n="51"/>צוֹבָה וַיָּשָׁב יוֹאָב <milestone type="line" n="52"/>וַיַּךְ אֶת אֱדוֹם בְּגֵיא <milestone type="line" n="53"/>מֶלַח שְׁנֵים עָשָׂר אָלֶף</verse>
+<verse osisID="Ps.60.2"><milestone type="line" n="48"/>בְּהַצּוֹת<milestone type="line" n="49"/>וֹ אֶת אֲרַם נַהֲרַיִם <milestone type="line" n="50"/>וְאֶת אֲרַם <milestone type="line" n="51"/>צוֹבָה וַיָּשָׁב יוֹאָב <milestone type="line" n="52"/>וַיַּךְ אֶת אֱדוֹם בְּגֵיא <milestone type="line" n="53"/>מֶלַח שְׁנֵים עָשָׂר אָלֶף</verse>
 <verse osisID="Ps.60.3"><milestone type="line" n="54"/>אֱלֹהִים <milestone type="line" n="55"/>זְנַחְתָּנוּ פְרַצְתָּנוּ <milestone type="line" n="56"/>אָנַפְתָּ תְּשׁוֹבֵב לָנוּ</verse>
 </chapter>
 </div>

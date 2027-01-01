@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p495-2b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.41">
 <verse osisID="Ps.41.1"><milestone type="line" n="33"/>לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד</verse>
 <verse osisID="Ps.41.2"><milestone type="line" n="34"/>אַ֭שְׁרֵי מַשְׂכִּ֣יל אֶל־דָּ֑ל <milestone type="line" n="35"/>בְּי֥וֹם רָ֝עָ֗ה <milestone type="line" n="36"/>יְֽמַלְּטֵ֥הוּ יְהוָֽה</verse>
-<verse osisID="Ps.41.3"><milestone type="line" n="37"/>יְהוָ֤ה׀ יִשְׁמְרֵ֣הוּ וִ֭יחַיֵּהוּ <milestone type="line" n="38"/><seg type="x-ketiv">יְאֻשַּׁ֣ר</seg><note type="variant" subType="x-incerta"><catchWord>יאשר</catchWord><rdg type="x-qere-sem-nota"/></note> בָּאָ֑רֶץ <milestone type="line" n="39"/>וְאַֽל־תִּ֝תְּנֵ֗הוּ בְּנֶ֣פֶשׁ אֹיְבָֽיו</verse>
+<verse osisID="Ps.41.3"><milestone type="line" n="37"/>יְהוָ֤ה׀ יִשְׁמְרֵ֣הוּ וִ֭יחַיֵּהוּ <milestone type="line" n="38"/><seg type="x-ketiv">יְאֻשַּׁ֣ר</seg><note type="variant"><catchWord>יאשר</catchWord><rdg type="x-qere">ואשר</rdg></note> בָּאָ֑רֶץ <milestone type="line" n="39"/>וְאַֽל־תִּ֝תְּנֵ֗הוּ בְּנֶ֣פֶשׁ אֹיְבָֽיו</verse>
 <verse osisID="Ps.41.4"><milestone type="line" n="40"/>יְֽהוָ֗ה יִ֭סְעָדֶנּוּ עַל־עֶ֣רֶשׂ <milestone type="line" n="41"/>דְּוָ֑י כָּל־מִ֝שְׁכָּב֗וֹ <milestone type="line" n="42"/>הָפַ֥כְתָּ בְחָלְיֽוֹ</verse>
 <verse osisID="Ps.41.5"><milestone type="line" n="43"/>אֲֽנִי־אָ֭מַרְתִּי יְהוָ֣ה חָנֵּ֑נִי <milestone type="line" n="44"/>רְפָאָ֥ה נַ֝פְשִׁ֗י כִּי־חָטָ֥אתִי לָֽךְ</verse>
 <verse osisID="Ps.41.6"><milestone type="line" n="45"/>אוֹיְבַ֗י <milestone type="line" n="46"/>יֹאמְר֣וּ רַ֣ע לִ֑י <milestone type="line" n="47"/>מָתַ֥י יָ֝מ֗וּת וְאָבַ֥ד שְׁמֽוֹ</verse>
-<verse osisID="Ps.41.7"><milestone type="line" n="48"/>וְאִם־בָּ֤א לִרְא֨וֹת׀ שָׁ֤וְא יְדַבֵּ֗ר <milestone type="line" n="49"/><seg type="x-duvidosa">לִבּ֗וֹ</seg> יִקְבָּץ־<seg type="x-duvidosa">אָ֥וֶן</seg> <seg type="x-duvidosa">ל֑וֹ</seg> <milestone type="line" n="50"/>יֵצֵ֖א לַח֣וּץ יְדַבֵּֽר</verse>
-<verse osisID="Ps.41.8"><milestone type="line" n="51"/>יַ֗חַד <seg type="x-duvidosa">עָלַ֣י</seg> <seg type="x-duvidosa">לְלַחֲשׁוּ</seg> <milestone type="line" n="52"/>כָּל־שֹׂנְאָ֑י עָלַ֓י׀ יַחְשְׁב֖וּ רָעָ֣ה לִֽי</verse>
+<verse osisID="Ps.41.7"><milestone type="line" n="48"/>וְאִם־בָּ֤א לִרְא֨וֹת׀ שָׁ֤וְא יְדַבֵּ֗ר <milestone type="line" n="49"/><seg type="x-lacuna" subType="x-2">[..]</seg>וֹ<note type="x-leitura" xml:lang="pt">O pergaminho está danificado; da segunda letra só se vê a base. Leningrado: לִבּ֗וֹ.</note><note type="x-leitura" xml:lang="en">The parchment is damaged; of the second letter only the base is visible. Leningrad: לִבּ֗וֹ.</note> יִקְבָּץ־אָ֥וֶן ל֑וֹ <milestone type="line" n="50"/>יֵצֵ֖א לַח֣וּץ יְדַבֵּֽר</verse>
+<verse osisID="Ps.41.8"><milestone type="line" n="51"/>יַ֗חַד <seg type="x-lacuna" subType="x-3">[...]</seg><note type="x-leitura" xml:lang="pt">O pergaminho está danificado; restam sinais soltos e traços que não formam letras seguras. Leningrado: עָלַ֣י.</note><note type="x-leitura" xml:lang="en">The parchment is damaged; loose signs and strokes remain that do not form certain letters. Leningrad: עָלַ֣י.</note> <seg type="x-lacuna" subType="x-1">[.]</seg>תְלַחֲשׁוּ <milestone type="line" n="52"/>כָּל־שֹׂנְאָ֑י עָלַ֓י׀ יַחְשְׁב֖וּ רָעָ֣ה לִֽי</verse>
 <verse osisID="Ps.41.9"><milestone type="line" n="53"/>דְּֽבַר־בְּ֭לִיַּעַ</verse>
 </chapter>
 </div>

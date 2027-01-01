@@ -3,15 +3,15 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p490-2a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.29">
 <verse osisID="Ps.29.7"><milestone type="line" n="1"/>חֹצֵ֗ב לַהֲב֥וֹת אֵֽשׁ</verse>
-<verse osisID="Ps.29.8"><milestone type="line" n="2"/>ק֣וֹל <seg type="x-duvidosa">יְ֭הוָה</seg> יָחִ֣יל מִדְבָּ֑ר <milestone type="line" n="3"/>יָחִ֥יל יְ֝הוָ֗ה מִדְבַּ֥ר קָדֵֽשׁ</verse>
-<verse osisID="Ps.29.9"><milestone type="line" n="4"/>ק֤וֹל יְהוָ֨ה׀ יְחוֹלֵ֣ל <milestone type="line" n="5"/>אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֪ף <seg type="x-duvidosa">יְעָ֫ר֥<milestone type="line" n="6"/>ר֥וֹת</seg> וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ אֹמֵ֥ר כָּבֽוֹד</verse>
+<verse osisID="Ps.29.8"><milestone type="line" n="2"/>ק֣וֹל יְהוָה יָחִ֣יל מִדְבָּ֑ר <milestone type="line" n="3"/>יָחִ֥יל יְ֝הוָ֗ה מִדְבַּ֥ר קָדֵֽשׁ</verse>
+<verse osisID="Ps.29.9"><milestone type="line" n="4"/>ק֤וֹל יְהוָ֨ה׀ יְחוֹלֵ֣ל <milestone type="line" n="5"/>אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֪ף יְעָ֫ר֥<milestone type="line" n="6"/>וֹת וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ אֹמֵ֥ר כָּבֽוֹד</verse>
 <verse osisID="Ps.29.10"><milestone type="line" n="7"/>יְ֭הוָה לַמַּבּ֣וּל יָשָׁ֑ב <milestone type="line" n="8"/>וַיֵּ֥שֶׁב יְ֝הוָ֗ה מֶ֣לֶךְ לְעוֹלָֽם</verse>
-<verse osisID="Ps.29.11"><milestone type="line" n="9"/>יְֽהוָ֗ה <seg type="x-duvidosa">ע֭וֹ</seg> לְעַמּ֣וֹ יִתֵּ֑ן יְהוָ֓ה׀ יְבָרֵ֖ךְ <milestone type="line" n="10"/>אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם</verse>
+<verse osisID="Ps.29.11"><milestone type="line" n="9"/>יְֽהוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהוָ֓ה׀ יְבָרֵ֖ךְ <milestone type="line" n="10"/>אֶת־עַמּ֣וֹ בַשָּׁלֽוֹם</verse>
 </chapter>
 </div>
 </osisText>

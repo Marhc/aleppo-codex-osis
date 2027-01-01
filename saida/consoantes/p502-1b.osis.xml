@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p502-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.58">
@@ -12,13 +12,13 @@
 <verse osisID="Ps.58.3"><milestone type="line" n="17"/>אף בלב עולת תפעלון <milestone type="line" n="18"/>בארץ חמס ידיכם <milestone type="line" n="19"/>תפלסון</verse>
 <verse osisID="Ps.58.4">זרו רשעים <milestone type="line" n="20"/>מרחם תעו מבטן דברי כזב</verse>
 <verse osisID="Ps.58.5"><milestone type="line" n="21"/>חמת למו <milestone type="line" n="22"/>כדמות חמת נחש <milestone type="line" n="23"/>כמו פתן חרש יאטם אזנו</verse>
-<verse osisID="Ps.58.6"><milestone type="line" n="24"/>אשר <seg type="x-duvidosa">לא</seg> ישמע <milestone type="line" n="25"/>לקול מלחשים <milestone type="line" n="26"/>חובר חברים מחכם</verse>
-<verse osisID="Ps.58.7"><milestone type="line" n="27"/>אלהים הרס <seg type="x-duvidosa">שנימו</seg> <milestone type="line" n="28"/>בפימו מלתעות כפירים <milestone type="line" n="29"/>נתץ יהוה</verse>
-<verse osisID="Ps.58.8"><milestone type="line" n="30"/>ימאסו כמו מים יתה<milestone type="line" n="31"/>לכו למו ידרך <seg type="x-ketiv">חצו</seg><note type="variant" subType="x-incerta"><catchWord>חצו</catchWord><rdg type="x-qere-sem-nota"/></note> <milestone type="line" n="32"/>כמו יתמללו</verse>
+<verse osisID="Ps.58.6"><milestone type="line" n="24"/>אשר לא ישמע <milestone type="line" n="25"/>לקול מלחשים <milestone type="line" n="26"/>חובר חברים מחכם</verse>
+<verse osisID="Ps.58.7"><milestone type="line" n="27"/>אלהים הרס שנימו <milestone type="line" n="28"/>בפימו מלתעות כפירים <milestone type="line" n="29"/>נתץ יהוה</verse>
+<verse osisID="Ps.58.8"><milestone type="line" n="30"/>ימאסו כמו מים יתה<milestone type="line" n="31"/>לכו למו ידרך <seg type="x-ketiv">חצו</seg><note type="variant"><catchWord>חצו</catchWord><rdg type="x-qere">חציו</rdg></note> <milestone type="line" n="32"/>כמו יתמללו</verse>
 <verse osisID="Ps.58.9"><milestone type="line" n="33"/>כמו שבלול תמס יהלך <milestone type="line" n="34"/>נפל אשת בל חזו שמש</verse>
-<verse osisID="Ps.58.10"><milestone type="line" n="35"/>בטרם יבינו <milestone type="line" n="36"/><seg type="x-duvidosa">סירתיכם</seg> אטד <milestone type="line" n="37"/>כמו חי כמו חרון ישערנו</verse>
-<verse osisID="Ps.58.11"><milestone type="line" n="38"/>ישמח צדיק כי <seg type="x-duvidosa">חזה</seg> נקם <milestone type="line" n="39"/>פעמיו ירחץ <milestone type="line" n="40"/>בדם הרשע</verse>
-<verse osisID="Ps.58.12"><milestone type="line" n="41"/>ויאמר אדם אך פרי <milestone type="line" n="42"/>לצדיק אך <seg type="x-duvidosa">יש</seg> <seg type="x-duvidosa">אלהים</seg> <milestone type="line" n="43"/>שפטים בארץ</verse>
+<verse osisID="Ps.58.10"><milestone type="line" n="35"/>בטרם יבינו <milestone type="line" n="36"/>סירתכם אטד <milestone type="line" n="37"/>כמו חי כמו חרון ישערנו</verse>
+<verse osisID="Ps.58.11"><milestone type="line" n="38"/>ישמח צדיק כי חזה נקם <milestone type="line" n="39"/>פעמיו ירחץ <milestone type="line" n="40"/>בדם הרשע</verse>
+<verse osisID="Ps.58.12"><milestone type="line" n="41"/>ויאמר אדם אך פרי <milestone type="line" n="42"/>לצדיק אך יש אלהים <milestone type="line" n="43"/>שפטים בארץ</verse>
 </chapter>
 </div>
 </osisText>

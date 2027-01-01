@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p500-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.52">
@@ -13,7 +13,7 @@
 <verse osisID="Ps.52.4"><milestone type="line" n="27"/>הוות תחשב לשונך <milestone type="line" n="28"/>כתער מלטש עשה <milestone type="line" n="29"/>רמיה</verse>
 <verse osisID="Ps.52.5">אהבת רע מטוב <milestone type="line" n="30"/>שקר מדבר צדק סלה</verse>
 <verse osisID="Ps.52.6"><milestone type="line" n="31"/>אהבת כל דברי בלע <milestone type="line" n="32"/>לשון מרמה</verse>
-<verse osisID="Ps.52.7"><milestone type="line" n="33"/>גם <seg type="x-duvidosa">אל</seg> <seg type="x-duvidosa">יתצך</seg> לנצח <milestone type="line" n="34"/>יחתך ויסחך מאהל <milestone type="line" n="35"/>ושרשך מארץ <milestone type="line" n="36"/>חיים סלה</verse>
+<verse osisID="Ps.52.7"><milestone type="line" n="33"/>גם אל יתצך לנצח <milestone type="line" n="34"/>יחתך ויסחך מאהל <milestone type="line" n="35"/>ושרשך מארץ <milestone type="line" n="36"/>חיים סלה</verse>
 <verse osisID="Ps.52.8">ויראו צדיקים <milestone type="line" n="37"/>וייראו ועליו ישחקו</verse>
 <verse osisID="Ps.52.9"><milestone type="line" n="38"/>הנה הגבר לא <milestone type="line" n="39"/>ישים אלהים מעוזו <milestone type="line" n="40"/>ויבטח ברב עשרו <milestone type="line" n="41"/>יעז בהותו</verse>
 <verse osisID="Ps.52.10"><milestone type="line" n="42"/>ואני כזית רענן בבית אלהים <milestone type="line" n="43"/>בטחתי בחסד אלהים <milestone type="line" n="44"/>עולם ועד</verse>

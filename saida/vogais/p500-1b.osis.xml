@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p500-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.52">
@@ -13,7 +13,7 @@
 <verse osisID="Ps.52.4"><milestone type="line" n="27"/>הַוּוֹת תַּחְשֹׁב לְשׁוֹנֶךָ <milestone type="line" n="28"/>כְּתַעַר מְלֻטָּשׁ עֹשֵׂה <milestone type="line" n="29"/>רְמִיָּה</verse>
 <verse osisID="Ps.52.5">אָהַבְתָּ רָּע מִטּוֹב <milestone type="line" n="30"/>שֶׁקֶר מִדַּבֵר צֶדֶק סֶלָה</verse>
 <verse osisID="Ps.52.6"><milestone type="line" n="31"/>אָהַבְתָּ כָל דִּבְרֵי בָלַע <milestone type="line" n="32"/>לְשׁוֹן מִרְמָה</verse>
-<verse osisID="Ps.52.7"><milestone type="line" n="33"/>גַּם <seg type="x-duvidosa">אֵל</seg> <seg type="x-duvidosa">יִתָּצְךָ</seg> לָנֶצַח <milestone type="line" n="34"/>יַחְתְּךָ וְיִסָּחֲךָ מֵאֹהֶל <milestone type="line" n="35"/>וְשֵׁרֶשְׁךָ מֵאֶרֶץ <milestone type="line" n="36"/>חַיִּים סֶלָה</verse>
+<verse osisID="Ps.52.7"><milestone type="line" n="33"/>גַּם אֵל יִתָּצְךָ לָנֶצַח <milestone type="line" n="34"/>יַחְתְּךָ וְיִסָּחֲךָ מֵאֹהֶל <milestone type="line" n="35"/>וְשֵׁרֶשְׁךָ מֵאֶרֶץ <milestone type="line" n="36"/>חַיִּים סֶלָה</verse>
 <verse osisID="Ps.52.8">וְיִרְאוּ צַדִּיקִים <milestone type="line" n="37"/>וְיִירָאוּ וְעָלָיו יִשְׂחָקוּ</verse>
 <verse osisID="Ps.52.9"><milestone type="line" n="38"/>הִנֵּה הַגֶּבֶר לֹא <milestone type="line" n="39"/>יָשִׂים אֱלֹהִים מָעוּזּוֹ <milestone type="line" n="40"/>וַיִּבְטַח בְּרֹב עָשְׁרוֹ <milestone type="line" n="41"/>יָעֹז בְּהַוָּתוֹ</verse>
 <verse osisID="Ps.52.10"><milestone type="line" n="42"/>וַאֲנִי כְּזַיִת רַעֲנָן בְּבֵית אֱלֹהִים <milestone type="line" n="43"/>בָּטַחְתִּי בְחֶסֶד אֱלֹהִים <milestone type="line" n="44"/>עוֹלָם וָעֶד</verse>

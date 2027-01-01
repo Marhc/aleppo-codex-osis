@@ -3,12 +3,12 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p499-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.50">
 <verse osisID="Ps.50.1"><milestone type="line" n="17"/>אֵל אֱלֹהִים יְהוָה <milestone type="line" n="18"/>דִּבֶּר וַיִּקְרָא אָרֶץ <milestone type="line" n="19"/>מִמִּזְרַח שֶׁמֶשׁ עַד מְבֹאוֹ</verse>
-<verse osisID="Ps.50.2"><milestone type="line" n="20"/>מִצִּיּוֹן מִכְלַל <seg type="x-duvidosa">יֹפִי</seg> <milestone type="line" n="21"/>אֱלֹהִים הוֹפִיעַ</verse>
+<verse osisID="Ps.50.2"><milestone type="line" n="20"/>מִצִּיּוֹן מִכְלַל יֹפִי <milestone type="line" n="21"/>אֱלֹהִים הוֹפִיעַ</verse>
 <verse osisID="Ps.50.3"><milestone type="line" n="22"/>יָבֹא אֱלֹהֵינוּ וְאַל יֶחֱרַשׁ <milestone type="line" n="23"/>אֵשׁ לְפָנָיו תֹּאכֵל <milestone type="line" n="24"/>וּסְבִיבָיו נִשְׂעֲרָה מְאֹד</verse>
 <verse osisID="Ps.50.4"><milestone type="line" n="25"/>יִקְרָא אֶל הַשָּׁמַיִם מֵעָל <milestone type="line" n="26"/>וְאֶל הָאָרֶץ לָדִין עַמּוֹ</verse>
 <verse osisID="Ps.50.5"><milestone type="line" n="27"/>אִסְפוּ לִי חֲסִידָי <milestone type="line" n="28"/>כֹּרְתֵי בְרִיתִי עֲלֵי זָבַח</verse>

@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p499-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.50">
@@ -12,7 +12,7 @@
 <verse osisID="Ps.50.18"><milestone type="line" n="4"/>אם ראית גנב <milestone type="line" n="5"/>ותרץ עמו ועם <milestone type="line" n="6"/>מנאפים חלקך</verse>
 <verse osisID="Ps.50.19">פיך <milestone type="line" n="7"/>שלחת ברעה <milestone type="line" n="8"/>ולשונך תצמיד מרמה</verse>
 <verse osisID="Ps.50.20"><milestone type="line" n="9"/>תשב באחיך <milestone type="line" n="10"/>תדבר <milestone type="line" n="11"/>בבן אמך תתן דפי</verse>
-<verse osisID="Ps.50.21"><milestone type="line" n="12"/>אלה עשית והחרשת <milestone type="line" n="13"/>דמית היות אהיה <milestone type="line" n="14"/>כמוך אוכיחך ואערכה <milestone type="line" n="15"/>לעיניך</verse>
+<verse osisID="Ps.50.21"><milestone type="line" n="12"/>אלה עשית והחרשת<milestone type="line" n="13"/>י דמית היות אהיה <milestone type="line" n="14"/>כמוך אוכיחך ואערכה <milestone type="line" n="15"/>לעיניך</verse>
 <verse osisID="Ps.50.22"><milestone type="line" n="16"/>בינו נא זאת שכחי אלוה <milestone type="line" n="17"/>פן אטרף ואין מציל</verse>
 <verse osisID="Ps.50.23"><milestone type="line" n="18"/>זבח תודה <milestone type="line" n="19"/>יכבדנני ושם דרך <milestone type="line" n="20"/>אראנו בישע אלהים</verse>
 </chapter>

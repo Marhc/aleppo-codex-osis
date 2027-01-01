@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p495-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.41">
 <verse osisID="Ps.41.1"><milestone type="line" n="33"/>למנצח מזמור לדוד</verse>
 <verse osisID="Ps.41.2"><milestone type="line" n="34"/>אשרי משכיל אל דל <milestone type="line" n="35"/>ביום רעה <milestone type="line" n="36"/>ימלטהו יהוה</verse>
-<verse osisID="Ps.41.3"><milestone type="line" n="37"/>יהוה ישמרהו ויחיהו <milestone type="line" n="38"/><seg type="x-ketiv">יאשר</seg><note type="variant" subType="x-incerta"><catchWord>יאשר</catchWord><rdg type="x-qere-sem-nota"/></note> בארץ <milestone type="line" n="39"/>ואל תתנהו בנפש איביו</verse>
+<verse osisID="Ps.41.3"><milestone type="line" n="37"/>יהוה ישמרהו ויחיהו <milestone type="line" n="38"/><seg type="x-ketiv">יאשר</seg><note type="variant"><catchWord>יאשר</catchWord><rdg type="x-qere">ואשר</rdg></note> בארץ <milestone type="line" n="39"/>ואל תתנהו בנפש איביו</verse>
 <verse osisID="Ps.41.4"><milestone type="line" n="40"/>יהוה יסעדנו על ערש <milestone type="line" n="41"/>דוי כל משכבו <milestone type="line" n="42"/>הפכת בחליו</verse>
 <verse osisID="Ps.41.5"><milestone type="line" n="43"/>אני אמרתי יהוה חנני <milestone type="line" n="44"/>רפאה נפשי כי חטאתי לך</verse>
 <verse osisID="Ps.41.6"><milestone type="line" n="45"/>אויבי <milestone type="line" n="46"/>יאמרו רע לי <milestone type="line" n="47"/>מתי ימות ואבד שמו</verse>
-<verse osisID="Ps.41.7"><milestone type="line" n="48"/>ואם בא לראות שוא ידבר <milestone type="line" n="49"/><seg type="x-duvidosa">לבו</seg> יקבץ <seg type="x-duvidosa">און</seg> <seg type="x-duvidosa">לו</seg> <milestone type="line" n="50"/>יצא לחוץ ידבר</verse>
-<verse osisID="Ps.41.8"><milestone type="line" n="51"/>יחד <seg type="x-duvidosa">עלי</seg> <seg type="x-duvidosa">ללחשו</seg> <milestone type="line" n="52"/>כל שנאי עלי יחשבו רעה לי</verse>
+<verse osisID="Ps.41.7"><milestone type="line" n="48"/>ואם בא לראות שוא ידבר <milestone type="line" n="49"/><seg type="x-lacuna" subType="x-2">[..]</seg>ו<note type="x-leitura" xml:lang="pt">O pergaminho está danificado; da segunda letra só se vê a base. Leningrado: לִבּ֗וֹ.</note><note type="x-leitura" xml:lang="en">The parchment is damaged; of the second letter only the base is visible. Leningrad: לִבּ֗וֹ.</note> יקבץ און לו <milestone type="line" n="50"/>יצא לחוץ ידבר</verse>
+<verse osisID="Ps.41.8"><milestone type="line" n="51"/>יחד <seg type="x-lacuna" subType="x-3">[...]</seg><note type="x-leitura" xml:lang="pt">O pergaminho está danificado; restam sinais soltos e traços que não formam letras seguras. Leningrado: עָלַ֣י.</note><note type="x-leitura" xml:lang="en">The parchment is damaged; loose signs and strokes remain that do not form certain letters. Leningrad: עָלַ֣י.</note> <seg type="x-lacuna" subType="x-1">[.]</seg>תלחשו <milestone type="line" n="52"/>כל שנאי עלי יחשבו רעה לי</verse>
 <verse osisID="Ps.41.9"><milestone type="line" n="53"/>דבר בליע</verse>
 </chapter>
 </div>
