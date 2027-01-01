@@ -3,16 +3,16 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p526-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.109">
 <verse osisID="Ps.109.1"><milestone type="line" n="38"/>לַמְנַצֵּחַ לְדָוִד מִזְמוֹר <milestone type="line" n="39"/>אֱלֹהֵי תְהִלָּתִי אַל תֶּחֱרַשׁ</verse>
 <verse osisID="Ps.109.2"><milestone type="line" n="40"/>כִּי פִי רָשָׁע <milestone type="line" n="41"/>וּפִי מִרְמָה עָלַי פָּתָחוּ <milestone type="line" n="42"/>דִּבְּרוּ אִתִּי <milestone type="line" n="43"/>לְשׁוֹן שָׁקֶר</verse>
-<verse osisID="Ps.109.3"><milestone type="line" n="44"/>וְדִבְרֵי שִׂנְאָה סְבָבוּנִי <milestone type="line" n="45"/>וַיִּלָּחֲמוּנִי <seg type="x-duvidosa">חִנָּ</seg> <seg type="x-duvidosa">ר<milestone type="line" n="46"/>קַּ</seg></verse>
-<verse osisID="Ps.109.4"><seg type="x-duvidosa">אַיבאַזְדָבָתִי</seg> <seg type="x-duvidosa">יִשְׂטְנוּנִי</seg> <milestone type="line" n="47"/>וַאֲנִי תְפִלָּה</verse>
-<verse osisID="Ps.109.5">וַיָּשִׂי<milestone type="line" n="48"/>מוּ עָלַי רָעָה תַּחַת טוֹבָה <milestone type="line" n="49"/>וְשִׂנְאָה תַּחַת <seg type="x-duvidosa">אַהֲבָתִים</seg></verse>
-<verse osisID="Ps.109.6"><milestone type="line" n="50"/><seg type="x-duvidosa">הַפְקֵד</seg> עָלָיו רָשָׁע</verse>
+<verse osisID="Ps.109.3"><milestone type="line" n="44"/>וְדִבְרֵי שִׂנְאָה סְבָבוּנִי <milestone type="line" n="45"/>וַיִּלָּחֲמוּנִי חִנָּם</verse>
+<verse osisID="Ps.109.4"><milestone type="line" n="46"/>תַּחַת אַהֲבָתִי יִשְׂטְנוּנִי <milestone type="line" n="47"/>וַאֲנִי תְפִלָּה</verse>
+<verse osisID="Ps.109.5">וַיָּשִׂי<milestone type="line" n="48"/>מוּ עָלַי רָעָה תַּחַת טוֹבָה <milestone type="line" n="49"/>וְשִׂנְאָה תַּחַת אַהֲבָתִי</verse>
+<verse osisID="Ps.109.6">הַ<milestone type="line" n="50"/>פְקֵד עָלָיו רָשָׁע</verse>
 </chapter>
 </div>
 </osisText>

@@ -3,25 +3,25 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p526-2a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.109">
-<verse osisID="Ps.109.7"><milestone type="line" n="1"/>יֵצֵא רָשָׁע <milestone type="line" n="2"/>וּתְפִלָּתוֹ <seg type="x-duvidosa">תִּהְיֶה</seg> לַחֲטָאָה</verse>
+<verse osisID="Ps.109.7"><milestone type="line" n="1"/>יֵצֵא רָשָׁע <milestone type="line" n="2"/>וּתְפִלָּתוֹ תִּהְיֶה לַחֲטָאָה</verse>
 <verse osisID="Ps.109.8"><milestone type="line" n="3"/>יִהְיוּ יָמָיו מְעַטִּים <milestone type="line" n="4"/>פְּקֻדָּתוֹ יִקַּח אַחֵר</verse>
-<verse osisID="Ps.109.9"><milestone type="line" n="5"/>יִהְיוּ בָנָיו יְתוֹמִים <milestone type="line" n="6"/><seg type="x-duvidosa">וְאִשְׁתּוֹ</seg> אַלְמָנָה</verse>
-<verse osisID="Ps.109.10"><milestone type="line" n="7"/>וְנוֹעַ יָנוּעוּ בָנָיו וְשִׁאֵל <milestone type="line" n="8"/>וְדָרְשׁוּ <seg type="x-duvidosa">מֵחָרְבוֹתֵיהֶם</seg></verse>
+<verse osisID="Ps.109.9"><milestone type="line" n="5"/>יִהְיוּ בָנָיו יְתוֹמִים <milestone type="line" n="6"/>וְאִשְׁתּוֹ אַלְמָנָה</verse>
+<verse osisID="Ps.109.10"><milestone type="line" n="7"/>וְנוֹעַ יָנוּעוּ בָנָיו וְשִׁאֵל<milestone type="line" n="8"/>וּ וְדָרְשׁוּ מֵחָרְבוֹתֵיהֶם</verse>
 <verse osisID="Ps.109.11"><milestone type="line" n="9"/>יְנַקֵּשׁ נוֹשֶׁה <milestone type="line" n="10"/>לְכָל אֲשֶׁר לוֹ <milestone type="line" n="11"/>וְיָבֹזּוּ <milestone type="line" n="12"/>זָרִים יְגִיעוֹ</verse>
 <verse osisID="Ps.109.12"><milestone type="line" n="13"/>אַל יְהִי לוֹ מֹשֵׁךְ חָסֶד <milestone type="line" n="14"/>וְאַל יְהִי חוֹנֵן <milestone type="line" n="15"/>לִיתוֹמָיו</verse>
 <verse osisID="Ps.109.13">יְהִי אַחֲרִיתוֹ לְהַכְרִית <milestone type="line" n="16"/>בְּדוֹר אַחֵר יִמַּח שְׁמָם</verse>
-<verse osisID="Ps.109.14"><milestone type="line" n="17"/><seg type="x-duvidosa">יִזָּכֵר</seg> <seg type="x-duvidosa">עֲרוֺ</seg> אֲבֹתָיו <milestone type="line" n="18"/>אֶל יְהוָה <milestone type="line" n="19"/>וְחַטַּאת אִמּוֹ אַל תִּמָּח</verse>
-<verse osisID="Ps.109.15"><milestone type="line" n="20"/>יִהְיוּ <seg type="x-duvidosa">נֶגֶד</seg> יְהוָה תָּמִיד <milestone type="line" n="21"/>וְיַכְרֵת מֵאֶרֶץ זִכְרָם</verse>
-<verse osisID="Ps.109.16"><milestone type="line" n="22"/>יַעַן אֲשֶׁר לֹא זָכַר <milestone type="line" n="23"/>עֲשׂוֹת חָסֶד <milestone type="line" n="24"/>וַיִּרְדֹּף אִישׁ עָנִי <seg type="x-duvidosa">וְאֶבְיוֹ<milestone type="line" n="25"/>ן</seg> וְנִכְאֵה לֵבָב לְמוֹתֵת</verse>
-<verse osisID="Ps.109.17"><milestone type="line" n="26"/>וַיֶּאֱהַב קְלָלָה וַתְּבוֹאֵהוּ <milestone type="line" n="27"/>וְלֹא <seg type="x-duvidosa">חָפֵץ</seg> בִּבְרָכָה <milestone type="line" n="28"/>וַתִּרְחַק מִמֶּנּוּ</verse>
+<verse osisID="Ps.109.14"><milestone type="line" n="17"/>יִזָּכֵר עֲוֺן אֲבֹתָיו <milestone type="line" n="18"/>אֶל יְהוָה <milestone type="line" n="19"/>וְחַטַּאת אִמּוֹ אַל תִּמָּח</verse>
+<verse osisID="Ps.109.15"><milestone type="line" n="20"/>יִהְיוּ נֶגֶד יְהוָה תָּמִיד <milestone type="line" n="21"/>וְיַכְרֵת מֵאֶרֶץ זִכְרָם</verse>
+<verse osisID="Ps.109.16"><milestone type="line" n="22"/>יַעַן אֲשֶׁר לֹא זָכַר <milestone type="line" n="23"/>עֲשׂוֹת חָסֶד <milestone type="line" n="24"/>וַיִּרְדֹּף אִישׁ עָנִי וְאֶבְיוֹ<milestone type="line" n="25"/>ן וְנִכְאֵה לֵבָב לְמוֹתֵת</verse>
+<verse osisID="Ps.109.17"><milestone type="line" n="26"/>וַיֶּאֱהַב קְלָלָה וַתְּבוֹאֵהוּ <milestone type="line" n="27"/>וְלֹא חָפֵץ בִּבְרָכָה <milestone type="line" n="28"/>וַתִּרְחַק מִמֶּנּוּ</verse>
 <verse osisID="Ps.109.18"><milestone type="line" n="29"/>וַיִּלְבַּשׁ קְלָלָה כְּמַדּוֹ <milestone type="line" n="30"/>וַתָּבֹא כַמַּיִם בְּקִרְבּוֹ <milestone type="line" n="31"/>וְכַשֶּׁמֶן בְּעַצְמוֹתָיו</verse>
 <verse osisID="Ps.109.19"><milestone type="line" n="32"/>תְּהִי לוֹ כְּבֶגֶד יַעְטֶה <milestone type="line" n="33"/>וּלְמֵזַח תָּמִיד יַחְגְּרֶהָ</verse>
-<verse osisID="Ps.109.20"><milestone type="line" n="34"/>זֹאת פְּעֻלַּת <seg type="x-duvidosa">שֹׂטְנַ<milestone type="line" n="35"/>י</seg> מֵאֵת יְהוָה וְהַדֹּבְרִים <milestone type="line" n="36"/>רָע עַל נַפְשִׁי</verse>
-<verse osisID="Ps.109.21"><milestone type="line" n="37"/>וְאַתָּה <seg type="x-duvidosa">יְהֹוִה</seg> אֲדנָי <milestone type="line" n="38"/>עֲשֵׂה אִתִּי לְמַעַן שְׁמֶךָ <milestone type="line" n="39"/>כִּי טוֹב <seg type="x-duvidosa">חַסְדְּךָ</seg> הַצִּילֵנִי</verse>
+<verse osisID="Ps.109.20"><milestone type="line" n="34"/>זֹאת פְּעֻלַּת שֹׂטְנַ<milestone type="line" n="35"/>י מֵאֵת יְהוָה וְהַדֹּבְרִים <milestone type="line" n="36"/>רָע עַל נַפְשִׁי</verse>
+<verse osisID="Ps.109.21"><milestone type="line" n="37"/>וְאַתָּה יְהֹוִה אֲדנָי <milestone type="line" n="38"/>עֲשֵׂה אִתִּי לְמַעַן שְׁמֶךָ <milestone type="line" n="39"/>כִּי טוֹב חָסְדְּךָ<note type="x-leitura" xml:lang="pt">O códice traz qamats sob o ḥet, e não o pataḥ habitual da palavra. Leningrado: חַ֝סְדְּךָ֗.</note><note type="x-leitura" xml:lang="en">The codex has qamats under the ḥet, not the usual pataḥ of this word. Leningrad: חַ֝סְדְּךָ֗.</note> הַצִּילֵנִי</verse>
 <verse osisID="Ps.109.22"><milestone type="line" n="40"/>כִּי עָנִי וְאֶבְיוֹן אָנֹכִי <milestone type="line" n="41"/>וְלִבִּי חָלַל בְּקִרְבִּי</verse>
 <verse osisID="Ps.109.23"><milestone type="line" n="42"/>כְּצֵל כִּנְטוֹתוֹ נֶהֱלָכְתִּי <milestone type="line" n="43"/>נִנְעַרְתִּי כָּאַרְבֶּה</verse>
 <verse osisID="Ps.109.24"><milestone type="line" n="44"/>בִּרְכַּי כָּשְׁלוּ מִצּוֹם <milestone type="line" n="45"/>וּבְשָׂרִי כָּחַשׁ מִשָּׁמֶן</verse>

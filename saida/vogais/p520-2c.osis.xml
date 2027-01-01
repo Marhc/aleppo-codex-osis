@@ -3,13 +3,13 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p520-2c (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.100">
 <verse osisID="Ps.100.1"><milestone type="line" n="34"/>מִזְמוֹר לְתוֹדָה <milestone type="line" n="35"/>הָרִיעוּ לַיהוָה כָּל הָאָרֶץ</verse>
 <verse osisID="Ps.100.2"><milestone type="line" n="36"/>עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה <milestone type="line" n="37"/>בֹּאוּ לְפָנָיו בִּרְנָנָה</verse>
-<verse osisID="Ps.100.3"><milestone type="line" n="38"/>דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים <milestone type="line" n="39"/>הוּא עָשָׂנוּ <milestone type="line" n="40"/><seg type="x-ketiv">וְלֹא</seg><note type="variant" subType="x-incerta"><catchWord>ולא</catchWord><rdg type="x-qere-sem-nota"/></note> אֲנַחְנוּ עַמּוֹ וְצֹאן <milestone type="line" n="41"/>מַרְעִיתוֹ</verse>
+<verse osisID="Ps.100.3"><milestone type="line" n="38"/>דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים <milestone type="line" n="39"/>הוּא עָשָׂנוּ <milestone type="line" n="40"/><seg type="x-ketiv">וְלֹא</seg><note type="variant"><catchWord>ולא</catchWord><rdg type="x-qere">ולו</rdg></note> אֲנַחְנוּ עַמּוֹ וְצֹאן <milestone type="line" n="41"/>מַרְעִיתוֹ</verse>
 <verse osisID="Ps.100.4">בֹּאוּ שְׁעָרָיו <milestone type="line" n="42"/>בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה <milestone type="line" n="43"/>הוֹדוּ לוֹ <milestone type="line" n="44"/>בָּרֲכוּ שְׁמוֹ</verse>
 <verse osisID="Ps.100.5"><milestone type="line" n="45"/>כִּי טוֹב יְהוָה <milestone type="line" n="46"/>לְעוֹלָם חַסְדּוֹ <milestone type="line" n="47"/>וְעַד דֹּר וָדֹר אֱמוּנָתוֹ</verse>
 </chapter>

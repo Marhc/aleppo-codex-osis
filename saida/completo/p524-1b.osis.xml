@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p524-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.106">
@@ -16,7 +16,7 @@
 <verse osisID="Ps.106.7"><milestone type="line" n="16"/>אֲב֘וֹתֵ֤ינוּ <milestone type="line" n="17"/>בְמִצְרַ֨יִם׀ לֹא־הִשְׂכִּ֬ילוּ <milestone type="line" n="18"/>נִפְלְאוֹתֶ֗יךָ <milestone type="line" n="19"/>לֹ֣א זָ֭כְרוּ אֶת־רֹ֣ב חֲסָדֶ֑יךָ <milestone type="line" n="20"/>וַיַּמְר֖וּ עַל־<milestone type="line" n="21"/>יָ֣ם בְּיַם־סֽוּף</verse>
 <verse osisID="Ps.106.8"><milestone type="line" n="22"/>וַֽ֭יּוֹשִׁיעֵם לְמַ֣עַן שְׁמ֑וֹ <milestone type="line" n="23"/>לְ֝הוֹדִ֗יעַ אֶת־גְּבוּרָתֽוֹ</verse>
 <verse osisID="Ps.106.9"><milestone type="line" n="24"/>וַיִּגְעַ֣ר בְּיַם־ס֭וּף <milestone type="line" n="25"/>וַֽיֶּחֱרָ֑ב <milestone type="line" n="26"/>וַיּוֹלִיכֵ֥ם <milestone type="line" n="27"/>בַּ֝תְּהֹמ֗וֹת כַּמִּדְבָּֽר</verse>
-<verse osisID="Ps.106.10"><milestone type="line" n="28"/><seg type="x-duvidosa">וַ֭יּוֹשִׁיעֵם</seg> מִיַּ֣ד שׂוֹנֵ֑א <milestone type="line" n="29"/>וַ֝יִּגְאָלֵ֗ם מִיַּ֥ד אוֹיֵֽב</verse>
+<verse osisID="Ps.106.10"><milestone type="line" n="28"/>וַֽ֭יּוֹשִׁיעֵם מִיַּ֣ד שׂוֹנֵ֑א <milestone type="line" n="29"/>וַ֝יִּגְאָלֵ֗ם מִיַּ֥ד אוֹיֵֽב</verse>
 <verse osisID="Ps.106.11"><milestone type="line" n="30"/>וַיְכַסּוּ־מַ֥יִם צָרֵיהֶ֑ם <milestone type="line" n="31"/>אֶחָ֥ד מֵ֝הֶ֗ם לֹ֣א נוֹתָֽר</verse>
 <verse osisID="Ps.106.12"><milestone type="line" n="32"/>וַיַּאֲמִ֥ינוּ בִדְבָרָ֑יו <milestone type="line" n="33"/>יָ֝שִׁ֗ירוּ תְּהִלָּתֽוֹ</verse>
 <verse osisID="Ps.106.13"><milestone type="line" n="34"/>מִ֭הֲרוּ שָׁכְח֣וּ מַעֲשָׂ֑יו <milestone type="line" n="35"/>לֹא־חִ֝כּ֗וּ לַעֲצָתֽוֹ</verse>

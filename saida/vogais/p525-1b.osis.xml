@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p525-1b (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.107">
@@ -13,7 +13,7 @@
 <verse osisID="Ps.107.4"><milestone type="line" n="20"/>תָּעוּ בַמִּדְבָּר בִּישִׁימוֹן <milestone type="line" n="21"/>דָּרֶךְ עִיר מוֹשָׁב לֹא מָצָאוּ</verse>
 <verse osisID="Ps.107.5"><milestone type="line" n="22"/>רְעֵבִים <milestone type="line" n="23"/>גַּם צְמֵאִים <milestone type="line" n="24"/>נַפְשָׁם בָּהֶם תִתְעַטָּף</verse>
 <verse osisID="Ps.107.6"><milestone type="line" n="25"/>וַיִּצְעֲקוּ אֶל יְהוָה <milestone type="line" n="26"/>בַּצַּר לָהֶם מִמְּצוּקוֹתֵי<milestone type="line" n="27"/>הֶם יַצִּילֵם</verse>
-<verse osisID="Ps.107.7"><milestone type="line" n="28"/><seg type="x-duvidosa">וַיַּדְרִיכֵם</seg> בְּדֶרֶךְ יְשָׁרָה <milestone type="line" n="29"/>לָלֶכֶת אֶל עִיר מוֹשָׁב</verse>
+<verse osisID="Ps.107.7"><milestone type="line" n="28"/>וַיַּדְרִיכֵם בְּדֶרֶךְ יְשָׁרָה <milestone type="line" n="29"/>לָלֶכֶת אֶל עִיר מוֹשָׁב</verse>
 <verse osisID="Ps.107.8"><milestone type="line" n="30"/>יוֹדוּ לַיהוָה חַסְדּוֹ <milestone type="line" n="31"/>וְנִפְלְאוֹתָיו לִבְנֵי אָדָם</verse>
 <verse osisID="Ps.107.9"><milestone type="line" n="32"/>כִּי הִשְׂבִּיעַ <milestone type="line" n="33"/>נֶפֶשׁ שֹׁקֵקָה <milestone type="line" n="34"/>וְנֶפֶשׁ רְעֵבָה מִלֵּא טוֹב</verse>
 <verse osisID="Ps.107.10"><milestone type="line" n="35"/>יֹשְׁבֵי חֹשֶׁךְ וְצַלְמָוֶת <milestone type="line" n="36"/>אֲסִירֵי עֳנִי וּבַרְזֶל</verse>

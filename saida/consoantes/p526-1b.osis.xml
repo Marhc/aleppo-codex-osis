@@ -3,16 +3,16 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p526-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.109">
 <verse osisID="Ps.109.1"><milestone type="line" n="38"/>למנצח לדוד מזמור <milestone type="line" n="39"/>אלהי תהלתי אל תחרש</verse>
 <verse osisID="Ps.109.2"><milestone type="line" n="40"/>כי פי רשע <milestone type="line" n="41"/>ופי מרמה עלי פתחו <milestone type="line" n="42"/>דברו אתי <milestone type="line" n="43"/>לשון שקר</verse>
-<verse osisID="Ps.109.3"><milestone type="line" n="44"/>ודברי שנאה סבבוני <milestone type="line" n="45"/>וילחמוני <seg type="x-duvidosa">חנ</seg> <seg type="x-duvidosa">ר<milestone type="line" n="46"/>ק</seg></verse>
-<verse osisID="Ps.109.4"><seg type="x-duvidosa">איבאזדבתי</seg> <seg type="x-duvidosa">ישטנוני</seg> <milestone type="line" n="47"/>ואני תפלה</verse>
-<verse osisID="Ps.109.5">וישי<milestone type="line" n="48"/>מו עלי רעה תחת טובה <milestone type="line" n="49"/>ושנאה תחת <seg type="x-duvidosa">אהבתים</seg></verse>
-<verse osisID="Ps.109.6"><milestone type="line" n="50"/><seg type="x-duvidosa">הפקד</seg> עליו רשע</verse>
+<verse osisID="Ps.109.3"><milestone type="line" n="44"/>ודברי שנאה סבבוני <milestone type="line" n="45"/>וילחמוני חנם</verse>
+<verse osisID="Ps.109.4"><milestone type="line" n="46"/>תחת אהבתי ישטנוני <milestone type="line" n="47"/>ואני תפלה</verse>
+<verse osisID="Ps.109.5">וישי<milestone type="line" n="48"/>מו עלי רעה תחת טובה <milestone type="line" n="49"/>ושנאה תחת אהבתי</verse>
+<verse osisID="Ps.109.6">ה<milestone type="line" n="50"/>פקד עליו רשע</verse>
 </chapter>
 </div>
 </osisText>

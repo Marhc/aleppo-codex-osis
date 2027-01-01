@@ -3,15 +3,15 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p519-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.95">
-<verse osisID="Ps.95.1"><milestone type="line" n="41"/><seg type="x-duvidosa">לכת</seg> רננה ליהוה <milestone type="line" n="42"/>נריעה לצור ישענו</verse>
+<verse osisID="Ps.95.1"><milestone type="line" n="41"/>לכו נרננה ליהוה <milestone type="line" n="42"/>נריעה לצור ישענו</verse>
 <verse osisID="Ps.95.2"><milestone type="line" n="43"/>נקדמה פניו בתודה <milestone type="line" n="44"/>בזמרות נריע לו</verse>
 <verse osisID="Ps.95.3"><milestone type="line" n="45"/>כי אל גדול יהוה <milestone type="line" n="46"/>ומלך גדול על כל אלהים</verse>
-<verse osisID="Ps.95.4"><milestone type="line" n="47"/>אשר בידו מח<milestone type="line" n="48"/>קרי ארץ <seg type="x-duvidosa">ותועפת</seg> הרים לו</verse>
-<verse osisID="Ps.95.5"><milestone type="line" n="49"/>אשר לו הים והוא עשהו <milestone type="line" n="50"/>ויבשת ידיו <seg type="x-duvidosa">יצרו</seg></verse>
+<verse osisID="Ps.95.4"><milestone type="line" n="47"/>אשר בידו מח<milestone type="line" n="48"/>קרי ארץ ותועפת הרים לו</verse>
+<verse osisID="Ps.95.5"><milestone type="line" n="49"/>אשר לו הים והוא עשהו <milestone type="line" n="50"/>ויבשת ידיו יצרו</verse>
 <verse osisID="Ps.95.6"><milestone type="line" n="51"/>באו נשתחוה ונכרעה <milestone type="line" n="52"/>נברכה <milestone type="line" n="53"/>לפני יהוה עשנו</verse>
 <verse osisID="Ps.95.7"><milestone type="line" n="54"/>כי הוא אלהינו</verse>
 </chapter>

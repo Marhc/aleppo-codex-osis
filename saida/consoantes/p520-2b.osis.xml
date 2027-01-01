@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p520-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.98">
@@ -14,11 +14,11 @@
 <verse osisID="Ps.99.2"><milestone type="line" n="7"/>יהוה בציון גדול ורם <milestone type="line" n="8"/>הוא על כל העמים</verse>
 <verse osisID="Ps.99.3"><milestone type="line" n="9"/>יודו שמך <milestone type="line" n="10"/>גדול ונורא קדוש הוא</verse>
 <verse osisID="Ps.99.4"><milestone type="line" n="11"/>ועז מלך <milestone type="line" n="12"/>משפט אהב <milestone type="line" n="13"/>אתה כוננת מישרים <milestone type="line" n="14"/>משפט וצדקה <milestone type="line" n="15"/>ביעקב אתה עשית</verse>
-<verse osisID="Ps.99.5"><milestone type="line" n="16"/>רוממו <seg type="x-duvidosa">יהוה</seg> אלהינו <milestone type="line" n="17"/>והשתחוו <milestone type="line" n="18"/>להדם רגליו קדוש הוא</verse>
+<verse osisID="Ps.99.5"><milestone type="line" n="16"/>רוממו יהוה אלהינו <milestone type="line" n="17"/>והשתחוו <milestone type="line" n="18"/>להדם רגליו קדוש הוא</verse>
 <verse osisID="Ps.99.6"><milestone type="line" n="19"/>משה ואהרן <milestone type="line" n="20"/>בכהניו ושמואל <milestone type="line" n="21"/>בקראי שמו <milestone type="line" n="22"/>קראים אל יהוה <milestone type="line" n="23"/>והוא יענם</verse>
 <verse osisID="Ps.99.7"><milestone type="line" n="24"/>בעמוד ענן ידבר <milestone type="line" n="25"/>אליהם שמרו עדתיו <milestone type="line" n="26"/>וחק נתן למו</verse>
 <verse osisID="Ps.99.8"><milestone type="line" n="27"/>יהוה אלהינו אתה עניתם <milestone type="line" n="28"/>אל נשא היית להם <milestone type="line" n="29"/>ונקם על עלילותם</verse>
-<verse osisID="Ps.99.9"><milestone type="line" n="30"/>רוממו <seg type="x-duvidosa">יהוה</seg> אלהינו <milestone type="line" n="31"/>והשתחוו <milestone type="line" n="32"/>להר קדשו <milestone type="line" n="33"/>כי קדוש יהוה אלהינו</verse>
+<verse osisID="Ps.99.9"><milestone type="line" n="30"/>רוממו יהוה אלהינו <milestone type="line" n="31"/>והשתחוו <milestone type="line" n="32"/>להר קדשו <milestone type="line" n="33"/>כי קדוש יהוה אלהינו</verse>
 </chapter>
 </div>
 </osisText>

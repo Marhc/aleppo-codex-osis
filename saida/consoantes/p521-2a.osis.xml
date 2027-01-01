@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p521-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.102">
@@ -16,7 +16,7 @@
 <verse osisID="Ps.102.21">לשמע <milestone type="line" n="15"/>אנקת אסיר <milestone type="line" n="16"/>לפתח בני תמותה</verse>
 <verse osisID="Ps.102.22"><milestone type="line" n="17"/>לספר בציון שם יהוה ות<milestone type="line" n="18"/>הלתו בירושלם</verse>
 <verse osisID="Ps.102.23"><milestone type="line" n="19"/>בהקבץ עמים יחדו <milestone type="line" n="20"/>וממלכות <milestone type="line" n="21"/>לעבד את יהוה</verse>
-<verse osisID="Ps.102.24"><milestone type="line" n="22"/>ענה בדרך <seg type="x-ketiv">כחו</seg><note type="variant" subType="x-incerta"><catchWord>כחו</catchWord><rdg type="x-qere-sem-nota"/></note> קצר ימי</verse>
+<verse osisID="Ps.102.24"><milestone type="line" n="22"/>ענה בדרך <seg type="x-ketiv">כחו</seg><note type="variant"><catchWord>כחו</catchWord><rdg type="x-qere">כחי</rdg></note> קצר ימי</verse>
 <verse osisID="Ps.102.25"><milestone type="line" n="23"/>אמר אלי אל תעלני <milestone type="line" n="24"/>בחצי ימי <milestone type="line" n="25"/>בדור דורים שנותיך</verse>
 <verse osisID="Ps.102.26"><milestone type="line" n="26"/>לפנים הארץ יסדת <milestone type="line" n="27"/>ומעשה ידיך שמים</verse>
 <verse osisID="Ps.102.27"><milestone type="line" n="28"/>המה יאבדו <milestone type="line" n="29"/>ואתה תעמד <milestone type="line" n="30"/>וכלם כבגד יבלו <milestone type="line" n="31"/>כלבוש תחליפם ויחלפו</verse>
@@ -32,7 +32,7 @@
 <verse osisID="Ps.103.6">עשה צדקות <milestone type="line" n="49"/>יהוה ומשפטים <milestone type="line" n="50"/>לכל עשוקים</verse>
 <verse osisID="Ps.103.7">יודיע דרכיו <milestone type="line" n="51"/>למשה לבני ישראל <milestone type="line" n="52"/>עלילותיו</verse>
 <verse osisID="Ps.103.8">רחום וחנון <milestone type="line" n="53"/>יהוה ארך אפים ורב חסד</verse>
-<verse osisID="Ps.103.9"><milestone type="line" n="54"/><seg type="x-duvidosa">לא</seg> <seg type="x-duvidosa">לנצח</seg> יריב</verse>
+<verse osisID="Ps.103.9"><milestone type="line" n="54"/>לא לנצח יריב</verse>
 </chapter>
 </div>
 </osisText>

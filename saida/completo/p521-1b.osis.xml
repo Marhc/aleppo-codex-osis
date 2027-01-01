@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p521-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.102">
@@ -11,7 +11,7 @@
 <verse osisID="Ps.102.2">יְ֭הוָה שִׁמְעָ֣ה <milestone type="line" n="24"/>תְפִלָּתִ֑י וְ֝שַׁוְעָתִ֗י <milestone type="line" n="25"/>אֵלֶ֥יךָ תָבֽוֹא</verse>
 <verse osisID="Ps.102.3"><milestone type="line" n="26"/>אַל־תַּסְתֵּ֬ר פָּנֶ֨יךָ׀ מִמֶּנִּי֮ <milestone type="line" n="27"/>בְּי֪וֹם צַ֫ר לִ֥י <milestone type="line" n="28"/>הַטֵּֽה־אֵלַ֥י אָזְנֶ֑ךָ בְּי֥וֹם <milestone type="line" n="29"/>אֶ֝קְרָ֗א מַהֵ֥ר עֲנֵֽנִי</verse>
 <verse osisID="Ps.102.4"><milestone type="line" n="30"/>כִּֽי־כָל֣וּ בְעָשָׁ֣ן יָמָ֑י <milestone type="line" n="31"/>וְ֝עַצְמוֹתַ֗י כְּמוֹ־קֵ֥ד נִחָֽרוּ</verse>
-<verse osisID="Ps.102.5"><milestone type="line" n="32"/>הוּכָּה־<seg type="x-duvidosa">כָעֵ֣שֶׂב</seg> <milestone type="line" n="33"/>וַיִּבַ֣שׁ לִבִּ֑י כִּֽי־שָׁ֝כַ֗חְתִּי מֵאֲכֹ֥ל <milestone type="line" n="34"/>לַחְמִֽי</verse>
+<verse osisID="Ps.102.5"><milestone type="line" n="32"/>הוּכָּה־כָעֵ֣שֶׂב <milestone type="line" n="33"/>וַיִּבַ֣שׁ לִבִּ֑י כִּֽי־שָׁ֝כַ֗חְתִּי מֵאֲכֹ֥ל <milestone type="line" n="34"/>לַחְמִֽי</verse>
 <verse osisID="Ps.102.6">מִקּ֥וֹל <milestone type="line" n="35"/>אַנְחָתִ֑י דָּבְקָ֥ה עַ֝צְמִ֗י <milestone type="line" n="36"/>לִבְשָׂרִֽי</verse>
 <verse osisID="Ps.102.7"><milestone type="line" n="37"/>דָּ֭מִיתִי <milestone type="line" n="38"/>לִקְאַ֣ת מִדְבָּ֑ר <milestone type="line" n="39"/>הָ֝יִ֗יתִי כְּכ֣וֹס חֳרָבֽוֹת</verse>
 <verse osisID="Ps.102.8"><milestone type="line" n="40"/>שָׁקַ֥דְתִּי וָאֶהְיֶ֑ה <milestone type="line" n="41"/>כְּ֝צִפּ֗וֹר בּוֹדֵ֥ד עַל־גָּֽג</verse>

@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p522-2a (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.104">
-<verse osisID="Ps.104.9"><milestone type="line" n="1"/>בַּל־<seg type="x-duvidosa">יַעֲבֹר֑וּן</seg> בַּל־<milestone type="line" n="2"/><seg type="x-duvidosa">יְ֝שֻׁב֗וּן</seg> לְכַסּ֥וֹת הָאָֽרֶץ</verse>
+<verse osisID="Ps.104.9"><milestone type="line" n="1"/>בַּל־יַעֲבֹר֑וּן בַּל־<milestone type="line" n="2"/>יְ֝שֻׁב֗וּן לְכַסּ֥וֹת הָאָֽרֶץ</verse>
 <verse osisID="Ps.104.10"><milestone type="line" n="3"/>הַֽמֲשַׁלֵּ֣חַ מַ֭עְיָנִים בַּנְּחָלִ֑ים <milestone type="line" n="4"/>בֵּ֥ין הָ֝רִ֗ים <milestone type="line" n="5"/>יְהַלֵּכֽוּן</verse>
 <verse osisID="Ps.104.11">יַ֭שְׁקוּ <milestone type="line" n="6"/>כָּל־חַיְת֣וֹ שָׂדָ֑י יִשְׁבְּר֖וּ <milestone type="line" n="7"/>פְרָאִ֣ים צְמָאָֽם</verse>
 <verse osisID="Ps.104.12"><milestone type="line" n="8"/>עֲ֭לֵיהֶם עוֹף־הַשָּׁמַ֣יִם <milestone type="line" n="9"/>יִשְׁכּ֑וֹן מִבֵּ֥ין עֳ֝פָאיִ֗ם <milestone type="line" n="10"/>יִתְּנוּ־קֽוֹל</verse>
@@ -16,17 +16,17 @@
 <verse osisID="Ps.104.15"><milestone type="line" n="18"/>וְיַ֤יִן׀ יְשַׂמַּ֬ח לְֽבַב־אֱנ֗וֹשׁ <milestone type="line" n="19"/>לְהַצְהִ֣יל פָּנִ֣ים מִשָּׁ֑מֶן <milestone type="line" n="20"/>וְ֝לֶ֗חֶם לְֽבַב־אֱנ֥וֹשׁ <milestone type="line" n="21"/>יִסְעָֽד</verse>
 <verse osisID="Ps.104.16">יִ֭שְׂבְּעוּ עֲצֵ֣י <milestone type="line" n="22"/>יְהוָ֑ה אַֽרְזֵ֥י לְ֝בָנ֗וֹן <milestone type="line" n="23"/>אֲשֶׁ֣ר נָטָֽע</verse>
 <verse osisID="Ps.104.17"><milestone type="line" n="24"/>אֲשֶׁר־שָׁ֭ם צִפֳּרִ֣ים יְקַנֵּ֑נוּ <milestone type="line" n="25"/>חֲ֝סִידָ֗ה בְּרוֹשִׁ֥ים בֵּיתָֽהּ</verse>
-<verse osisID="Ps.104.18"><milestone type="line" n="26"/>הָרִ֣ים <seg type="x-duvidosa">הַ֭גְּבֹהִים</seg> <milestone type="line" n="27"/>לַיְּעֵלִ֑ים <milestone type="line" n="28"/>סְ֝לָעִ֗ים מַחְסֶ֥ה <seg type="x-duvidosa">לַֽשְׁפַנִֽים</seg></verse>
-<verse osisID="Ps.104.19"><milestone type="line" n="29"/>עָשָׂ֣ה <seg type="x-duvidosa">יָ֭רֵח</seg> לְמוֹעֲדִ֑ים <milestone type="line" n="30"/>שֶׁ֗֝מֶשׁ יָדַ֥ע מְבוֹאֽוֹ</verse>
+<verse osisID="Ps.104.18"><milestone type="line" n="26"/>הָרִ֣ים הַ֭גְּבֹהִיִם <milestone type="line" n="27"/>לַיְּעֵלִ֑ים <milestone type="line" n="28"/>סְ֝לָעִ֗ים מַחְסֶ֥ה לַֽשְׁפַנִֽים</verse>
+<verse osisID="Ps.104.19"><milestone type="line" n="29"/>עָשָׂ֣ה יָ֭רֵחַ לְמוֹעֲדִ֑ים <milestone type="line" n="30"/>שֶׁ֗֝מֶשׁ יָדַ֥ע מְבוֹאֽוֹ</verse>
 <verse osisID="Ps.104.20"><milestone type="line" n="31"/>תָּֽשֶׁת־חֹ֭שֶׁךְ וִ֣יהִי לָ֑יְלָה <milestone type="line" n="32"/>בּוֹ־תִ֝רְמֹ֗שׂ <milestone type="line" n="33"/>כָּל־חַיְתוֹ־יָֽעַר</verse>
 <verse osisID="Ps.104.21"><milestone type="line" n="34"/>הַ֭כְּפִירִים שֹׁאֲגִ֣ים לַטָּ֑רֶף <milestone type="line" n="35"/>וּלְבַקֵּ֖שׁ מֵאֵ֣ל אָכְלָֽם</verse>
 <verse osisID="Ps.104.22"><milestone type="line" n="36"/>תִּזְרַ֣ח הַ֭שֶּׁמֶשׁ <milestone type="line" n="37"/>יֵאָסֵפ֑וּן וְאֶל־מְ֝עוֹנֹתָ֗ם יִ<milestone type="line" n="38"/>רְבָּצֽוּן</verse>
 <verse osisID="Ps.104.23">יֵצֵ֣א אָדָ֣ם <milestone type="line" n="39"/>לְפָעֳל֑וֹ וְֽלַעֲבֹ֖דָת֣וֹ עֲדֵי־עָֽרֶב</verse>
 <verse osisID="Ps.104.24"><milestone type="line" n="40"/>מָה־רַבּ֬וּ <milestone type="line" n="41"/>מַעֲשֶׂ֨יךָ׀ יְֽהוָ֗ה <milestone type="line" n="42"/>כֻּ֭לָּם בְּחָכְמָ֣ה עָשִׂ֑יתָ <milestone type="line" n="43"/>מָלְאָ֥ה הָ֝אָ֗רֶץ קִנְיָנֶֽךָ</verse>
 <verse osisID="Ps.104.25"><milestone type="line" n="44"/>זֶ֤ה׀ הַיָּ֥ם גָּדוֹל֮ <milestone type="line" n="45"/>וּרְחַ֪ב יָ֫דָ֥יִם <milestone type="line" n="46"/>שָֽׁם־רֶ֭מֶשׂ וְאֵ֣ין מִסְפָּ֑ר <milestone type="line" n="47"/>חַיּ֥וֹת קְ֝טַנּ֗וֹת <milestone type="line" n="48"/>עִם־גְּדֹלֽוֹת</verse>
-<verse osisID="Ps.104.26">שָׁ֭ם אֳנִיּ֣וֹת יְהַלֵּכ֑וּ <milestone type="line" n="49"/>לִ֝וְיָתָ֗ן זֶֽה־יָצַ֥רְתָּ לְשַֽׂחֶק־בּֽוֹ</verse>
+<verse osisID="Ps.104.26">שָׁ֭ם אֳנִיּ֣וֹת יְהַלֵּכ֑וּ<milestone type="line" n="49"/>ן לִ֝וְיָתָ֗ן זֶֽה־יָצַ֥רְתָּ לְשַֽׂחֶק־בּֽוֹ</verse>
 <verse osisID="Ps.104.27"><milestone type="line" n="50"/>כֻּ֭לָּם אֵלֶ֣יךָ <milestone type="line" n="51"/>יְשַׂבֵּר֑וּן <milestone type="line" n="52"/>לָתֵ֖ת אָכְלָ֣ם בְּעִתּֽוֹ</verse>
-<verse osisID="Ps.104.28"><milestone type="line" n="53"/>תִּתֵּ֣ן <milestone type="line" n="54"/>לָ֭הֶם יִלְקֹט֑וּן <milestone type="line" n="55"/>תִּפְתַּ֥ח יָ֝דְךָ֗ <seg type="x-duvidosa">יִשְׂבְע֥וּן</seg> טֽוֹב</verse>
+<verse osisID="Ps.104.28"><milestone type="line" n="53"/>תִּתֵּ֣ן <milestone type="line" n="54"/>לָ֭הֶם יִלְקֹט֑וּן <milestone type="line" n="55"/>תִּפְתַּ֥ח יָ֝דְךָ֗ יִשְׂבְע֥וּן טֽוֹב</verse>
 <verse osisID="Ps.104.29"><milestone type="line" n="56"/>תַּסְתִּ֥יר פָּנֶיךָ֮ יִֽבָּהֵ֫ל֥וּן <milestone type="line" n="57"/>תֹּסֵ֣ף ר֭וּחָם יִגְוָע֑וּן</verse>
 </chapter>
 </div>

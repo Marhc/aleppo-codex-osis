@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p525-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.107">
-<verse osisID="Ps.107.17"><milestone type="line" n="1"/>פשעם <seg type="x-duvidosa">ומעונתיהם</seg> יתענו</verse>
+<verse osisID="Ps.107.17"><milestone type="line" n="1"/>פשעם ומעונתיהם יתענו</verse>
 <verse osisID="Ps.107.18"><milestone type="line" n="2"/>כל אכל <milestone type="line" n="3"/>תתעב נפשם <milestone type="line" n="4"/>ויגיעו עד שערי מות</verse>
 <verse osisID="Ps.107.19"><milestone type="line" n="5"/>ויזעקו אל יהוה <milestone type="line" n="6"/>בצר להם <milestone type="line" n="7"/>ממצקותיהם יושיעם</verse>
 <verse osisID="Ps.107.20"><milestone type="line" n="8"/>ישלח דברו <milestone type="line" n="9"/>וירפאם וימלט <milestone type="line" n="10"/>משחיתותם</verse>
@@ -16,18 +16,18 @@
 <verse osisID="Ps.107.23"><milestone type="line" n="15"/>יורדי הים באניות <milestone type="line" n="16"/>עשי מלאכה במים רבים</verse>
 <verse osisID="Ps.107.24"><milestone type="line" n="17"/>המה ראו מעשי יהוה <milestone type="line" n="18"/>ונפלאותיו במצולה</verse>
 <verse osisID="Ps.107.25"><milestone type="line" n="19"/>ויאמר ויעמד רוח סערה <milestone type="line" n="20"/>ותרומם גליו</verse>
-<verse osisID="Ps.107.26"><milestone type="line" n="21"/>יעלו שמים ירדו תהומות <milestone type="line" n="22"/>נפשם ברעה <seg type="x-duvidosa">תתמוגג</seg></verse>
+<verse osisID="Ps.107.26"><milestone type="line" n="21"/>יעלו שמים ירדו תהומות <milestone type="line" n="22"/>נפשם ברעה תתמוגג</verse>
 <verse osisID="Ps.107.27"><milestone type="line" n="23"/>יחוגו וינועו כשכור <milestone type="line" n="24"/>וכל חכמתם תתבלע</verse>
 <verse osisID="Ps.107.28"><milestone type="line" n="25"/>ויצעקו אל יהוה בצר <milestone type="line" n="26"/>להם וממצוקתיהם <milestone type="line" n="27"/>יוציאם</verse>
 <verse osisID="Ps.107.29">יקם סערה לדממה <milestone type="line" n="28"/>ויחשו גליהם</verse>
 <verse osisID="Ps.107.30"><milestone type="line" n="29"/>וישמחו כי ישתקו <milestone type="line" n="30"/>וינחם <milestone type="line" n="31"/>אל מחוז חפצם</verse>
 <verse osisID="Ps.107.31"><milestone type="line" n="32"/>יודו ליהוה חסדו <milestone type="line" n="33"/>ונפלאותיו לבני אדם</verse>
-<verse osisID="Ps.107.32"><milestone type="line" n="34"/><seg type="x-duvidosa">וירוממוהו</seg> <milestone type="line" n="35"/>בקהל עם <milestone type="line" n="36"/>ובמושב זקנים יהללוהו</verse>
+<verse osisID="Ps.107.32"><milestone type="line" n="34"/>וירוממוהו <milestone type="line" n="35"/>בקהל עם <milestone type="line" n="36"/>ובמושב זקנים יהללוהו</verse>
 <verse osisID="Ps.107.33"><milestone type="line" n="37"/>ישם נהרות למדבר <milestone type="line" n="38"/>ומצאי מים לצמאון</verse>
 <verse osisID="Ps.107.34"><milestone type="line" n="39"/>ארץ פרי למלחה <milestone type="line" n="40"/>מרעת יושבי בה</verse>
 <verse osisID="Ps.107.35"><milestone type="line" n="41"/>ישם מדבר לאגם מים <milestone type="line" n="42"/>וארץ ציה <milestone type="line" n="43"/>למצאי מים</verse>
 <verse osisID="Ps.107.36"><milestone type="line" n="44"/>ויושב שם רעבים <milestone type="line" n="45"/>ויכוננו עיר מושב</verse>
-<verse osisID="Ps.107.37"><milestone type="line" n="46"/>ויזרעו שדות <milestone type="line" n="47"/>ויטעו כרמים <milestone type="line" n="48"/>ויעשו פרי <seg type="x-duvidosa">תבואה</seg></verse>
+<verse osisID="Ps.107.37"><milestone type="line" n="46"/>ויזרעו שדות <milestone type="line" n="47"/>ויטעו כרמים <milestone type="line" n="48"/>ויעשו פרי תבואה</verse>
 <verse osisID="Ps.107.38"><milestone type="line" n="49"/>ויברכם וירבו מאד <milestone type="line" n="50"/>ובהמתם לא ימעיט</verse>
 <verse osisID="Ps.107.39"><milestone type="line" n="51"/>וימעטו וישחו <milestone type="line" n="52"/>מעצר רעה ויגון</verse>
 <verse osisID="Ps.107.40"><milestone type="line" n="53"/>שפך בוז על נדיבים <milestone type="line" n="54"/>ויתעם בתהו לא דרך</verse>
