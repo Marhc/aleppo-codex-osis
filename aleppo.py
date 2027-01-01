@@ -1347,6 +1347,9 @@ def divisao_do_controle(final, C, mapa):
         if not ks:
             perdida = True
             continue
+        # o códice traz אדני onde o controle traz o Nome: só o yod tem par, e as outras letras são da mesma palavra
+        if ''.join(s['c'] for s in C[a:b]) == 'יהוה' and len(ks) == 1 and ks[0] >= 3 and ''.join(s['c'] for s in final[ks[0] - 3:ks[0] + 1]) == 'אדני' and not any(k in mapa for k in range(ks[0] - 3, ks[0])):
+            ks = [*range(ks[0] - 3, ks[0]), ks[0]]
         for k in range(ks[0], ks[-1] + 1):
             final[k]['novo'], final[k]['s'] = not k and final[k]['novo'], final[k]['s'] - fins
         if perdida and antes + 1 < ks[0]:       # no lugar da palavra que falta há outra coisa, uma lacuna por exemplo: é palavra à parte
