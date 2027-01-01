@@ -1381,8 +1381,8 @@ def _resolver(col, ev=None):
     if orfas:
         raise SystemExit(f'{col["coluna"]}: decisões sem divergência correspondente: {", ".join(sorted(orfas))}')
     explica = {x['id']: (x['nota'], x['nota_en']) for x in ler_csv(P('notas.csv')) if x['coluna'] == col['coluna']}
-    if set(explica) - {d['id'] for d in div}:
-        raise SystemExit(f'notas.csv, {col["coluna"]}: nota sem ponto correspondente: {", ".join(sorted(set(explica) - {d["id"] for d in div}))}')
+    if set(explica) - {d['id'] for d in div + divq}:
+        raise SystemExit(f'notas.csv, {col["coluna"]}: nota sem ponto correspondente: {", ".join(sorted(set(explica) - {d["id"] for d in div + divq}))}')
     igual = lambda x, y: [(s['c'], forma(s['s'] - set(FINAIS))) for s in x] == [(s['c'], forma(s['s'] - set(FINAIS))) for s in y]      # a marca de incerto não é desacordo
     final, pos, nivel, pend = [], 0, 4 if div or divq else 0, []
     for d in divq:
@@ -1391,6 +1391,9 @@ def _resolver(col, ev=None):
             n, falta = 2 if visto else 1, None
         q, incerto = q if isinstance(q, tuple) else (q, '?' in q)
         notas[d['_ch']] = (d['_n'], q, incerto)
+        if d['id'] in explica:                          # nota sobre a margem: fica na letra que leva o qere
+            i = d['_ch'][0]
+            A[i] = dict(A[i], notas=A[i].get('notas', []) + [com_controle(explica[d['id']], col, C, projetar(inverter(ac), i))])
         nivel = min(nivel, n)
         if falta:
             pend.append((d['id'], falta))
