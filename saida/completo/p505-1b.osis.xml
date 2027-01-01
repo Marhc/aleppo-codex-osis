@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p505-1b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.67">
 <verse osisID="Ps.67.1"><milestone type="line" n="33"/>לַמְנַצֵּ֥חַ בִּנְ<milestone type="line" n="34"/>גִינֹ֗ת מִזְמ֥וֹר שִֽׁיר</verse>
-<verse osisID="Ps.67.2"><milestone type="line" n="35"/><seg type="x-duvidosa">אֱ֥לֹהִ֗ים</seg> יְחָנֵּ֥נוּ וִיבָרֲכֵ֑נוּ <milestone type="line" n="36"/>יָ֤אֵ֥ר פָּנָ֖יו <milestone type="line" n="37"/>אִתָּ֣נוּ סֶֽלָה</verse>
-<verse osisID="Ps.67.3"><milestone type="line" n="38"/>לָדַ֣עַת <seg type="x-duvidosa">בָּאָ֣רֶץ</seg> דַּרְכֶּ֑ךָ <milestone type="line" n="39"/>בְּכָל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ</verse>
+<verse osisID="Ps.67.2"><milestone type="line" n="35"/>אֱ֥לֹהִ֗ים יְחָנֵּ֥נוּ וִיבָרֲכֵ֑נוּ <milestone type="line" n="36"/>יָ֤אֵ֥ר פָּנָ֖יו <milestone type="line" n="37"/>אִתָּ֣נוּ סֶֽלָה</verse>
+<verse osisID="Ps.67.3"><milestone type="line" n="38"/>לָדַ֣עַת בָּאָ֣רֶץ דַּרְכֶּ֑ךָ <milestone type="line" n="39"/>בְּכָל־גּ֝וֹיִ֗ם יְשׁוּעָתֶֽךָ</verse>
 <verse osisID="Ps.67.4"><milestone type="line" n="40"/>יוֹד֖וּךָ עַמִּ֥ים׀ אֱלֹהִ֑ים <milestone type="line" n="41"/>י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם</verse>
-<verse osisID="Ps.67.5"><milestone type="line" n="42"/>יִֽשְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים <milestone type="line" n="43"/>כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים <seg type="x-duvidosa">מִישֹׁ֑ר</seg> <milestone type="line" n="44"/>וּלְאֻמִּ֓ים׀ <milestone type="line" n="45"/>בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה</verse>
+<verse osisID="Ps.67.5"><milestone type="line" n="42"/>יִֽשְׂמְח֥וּ וִירַנְּנ֗וּ לְאֻ֫מִּ֥ים <milestone type="line" n="43"/>כִּֽי־תִשְׁפֹּ֣ט עַמִּ֣ים מִישֹׁ֑ר <milestone type="line" n="44"/>וּלְאֻמִּ֓ים׀ <milestone type="line" n="45"/>בָּאָ֖רֶץ תַּנְחֵ֣ם סֶֽלָה</verse>
 <verse osisID="Ps.67.6"><milestone type="line" n="46"/>יוֹד֖וּךָ עַמִּ֥ים׀ אֱלֹהִ֑ים <milestone type="line" n="47"/>י֝וֹד֗וּךָ עַמִּ֥ים כֻּלָּֽם</verse>
 <verse osisID="Ps.67.7"><milestone type="line" n="48"/>אֶ֭רֶץ נָתְנָ֣ה יְבוּלָ֑הּ <milestone type="line" n="49"/>יְ֝בָרֲכֵ֗נוּ אֱלֹהִ֥ים אֱלֹהֵֽינוּ</verse>
-<verse osisID="Ps.67.8"><milestone type="line" n="50"/>יְבָרֲכֵ֥נוּ אֱלֹהִ֑ים <milestone type="line" n="51"/>וְיִֽירְא֥וּ <seg type="x-duvidosa">א֝וֹת֗וֹ</seg> כָּל־אַפְסֵי־אָֽרֶץ</verse>
+<verse osisID="Ps.67.8"><milestone type="line" n="50"/>יְבָרֲכֵ֥נוּ אֱלֹהִ֑ים <milestone type="line" n="51"/>וְיִֽירְא֥וּ א֝וֹת֗וֹ כָּל־אַפְסֵי־אָֽרֶץ</verse>
 </chapter>
 <chapter osisID="Ps.68">
 <verse osisID="Ps.68.1"><milestone type="line" n="52"/>לַמְנַצֵּ֥חַ לְדָוִ֗ד מִזְמ֥וֹר שִֽׁיר</verse>

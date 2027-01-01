@@ -3,18 +3,18 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p505-1b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.67">
 <verse osisID="Ps.67.1"><milestone type="line" n="33"/>למנצח בנ<milestone type="line" n="34"/>גינת מזמור שיר</verse>
-<verse osisID="Ps.67.2"><milestone type="line" n="35"/><seg type="x-duvidosa">אלהים</seg> יחננו ויברכנו <milestone type="line" n="36"/>יאר פניו <milestone type="line" n="37"/>אתנו סלה</verse>
-<verse osisID="Ps.67.3"><milestone type="line" n="38"/>לדעת <seg type="x-duvidosa">בארץ</seg> דרכך <milestone type="line" n="39"/>בכל גוים ישועתך</verse>
+<verse osisID="Ps.67.2"><milestone type="line" n="35"/>אלהים יחננו ויברכנו <milestone type="line" n="36"/>יאר פניו <milestone type="line" n="37"/>אתנו סלה</verse>
+<verse osisID="Ps.67.3"><milestone type="line" n="38"/>לדעת בארץ דרכך <milestone type="line" n="39"/>בכל גוים ישועתך</verse>
 <verse osisID="Ps.67.4"><milestone type="line" n="40"/>יודוך עמים אלהים <milestone type="line" n="41"/>יודוך עמים כלם</verse>
-<verse osisID="Ps.67.5"><milestone type="line" n="42"/>ישמחו וירננו לאמים <milestone type="line" n="43"/>כי תשפט עמים <seg type="x-duvidosa">מישר</seg> <milestone type="line" n="44"/>ולאמים <milestone type="line" n="45"/>בארץ תנחם סלה</verse>
+<verse osisID="Ps.67.5"><milestone type="line" n="42"/>ישמחו וירננו לאמים <milestone type="line" n="43"/>כי תשפט עמים מישר <milestone type="line" n="44"/>ולאמים <milestone type="line" n="45"/>בארץ תנחם סלה</verse>
 <verse osisID="Ps.67.6"><milestone type="line" n="46"/>יודוך עמים אלהים <milestone type="line" n="47"/>יודוך עמים כלם</verse>
 <verse osisID="Ps.67.7"><milestone type="line" n="48"/>ארץ נתנה יבולה <milestone type="line" n="49"/>יברכנו אלהים אלהינו</verse>
-<verse osisID="Ps.67.8"><milestone type="line" n="50"/>יברכנו אלהים <milestone type="line" n="51"/>וייראו <seg type="x-duvidosa">אותו</seg> כל אפסי ארץ</verse>
+<verse osisID="Ps.67.8"><milestone type="line" n="50"/>יברכנו אלהים <milestone type="line" n="51"/>וייראו אותו כל אפסי ארץ</verse>
 </chapter>
 <chapter osisID="Ps.68">
 <verse osisID="Ps.68.1"><milestone type="line" n="52"/>למנצח לדוד מזמור שיר</verse>

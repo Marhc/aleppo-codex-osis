@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p507-1a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.69">
@@ -22,7 +22,7 @@
 <verse osisID="Ps.69.31"><milestone type="line" n="29"/>אֲהַלֲלָה שֵׁם אֱלֹהִים <milestone type="line" n="30"/>בְּשִׁיר וַאֲגַדְּלֶנּוּ בְתוֹדָה</verse>
 <verse osisID="Ps.69.32"><milestone type="line" n="31"/>וְתִיטַב לַיהוָה מִשּׁוֹר פָּר <milestone type="line" n="32"/>מַקְרִן מַפְרִיס</verse>
 <verse osisID="Ps.69.33"><milestone type="line" n="33"/>רָאוּ עֲנָוִים יִשְׂמָחוּ <milestone type="line" n="34"/>דֹּרְשֵׁי אֱלֹהִים וִיחִי לְבַבְכֶם</verse>
-<verse osisID="Ps.69.34"><milestone type="line" n="35"/><seg type="x-duvidosa">כִּי</seg> שֹׁמֵעַ אֶל אֶבְיוֹנִים יְהוָה <milestone type="line" n="36"/>וְאֶת אֲסִירָיו <milestone type="line" n="37"/>לֹא בָזָה</verse>
+<verse osisID="Ps.69.34"><milestone type="line" n="35"/>כִּי שֹׁמֵעַ אֶל אֶבְיוֹנִים יְהוָה <milestone type="line" n="36"/>וְאֶת אֲסִירָיו <milestone type="line" n="37"/>לֹא בָזָה</verse>
 <verse osisID="Ps.69.35"><milestone type="line" n="38"/>יְהַלֲלוּהוּ שָׁמַיִם וָאָרֶץ <milestone type="line" n="39"/>יַמִּים וְכָל רֹמֵשׂ בָּם</verse>
 <verse osisID="Ps.69.36"><milestone type="line" n="40"/>כִּי אֱלֹהִים יוֹשִׁיעַ <milestone type="line" n="41"/>צִיּוֹן וְיִבְנֶה עָרֵי יְהוּדָה <milestone type="line" n="42"/>וְיָשְׁבוּ שָׁם וִירֵשׁוּהָ</verse>
 <verse osisID="Ps.69.37"><milestone type="line" n="43"/>וְזֶרַע עֲבָדָיו יִנְחָלוּהָ <milestone type="line" n="44"/>וְאֹהֲבֵי שְׁמוֹ יִשְׁכְּנוּ בָהּ</verse>

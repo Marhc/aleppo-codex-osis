@@ -3,17 +3,17 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p504-2b (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.66">
-<verse osisID="Ps.66.1"><milestone type="line" n="35"/>למנצח שיר מזמור <milestone type="line" n="36"/>הריעו <seg type="x-duvidosa">לאלהים</seg> <milestone type="line" n="37"/>כל הארץ</verse>
+<verse osisID="Ps.66.1"><milestone type="line" n="35"/>למנצח שיר מזמור <milestone type="line" n="36"/>הריעו לאלהים <milestone type="line" n="37"/>כל הארץ</verse>
 <verse osisID="Ps.66.2"><milestone type="line" n="38"/>זמרו כבוד שמו <milestone type="line" n="39"/>שימו כבוד תהלתו</verse>
 <verse osisID="Ps.66.3"><milestone type="line" n="40"/>אמרו לאלהים <milestone type="line" n="41"/>מה נורא מעשיך <milestone type="line" n="42"/>ברב עזך יכחשו <milestone type="line" n="43"/>לך איביך</verse>
 <verse osisID="Ps.66.4"><milestone type="line" n="44"/>כל הארץ ישתחוו לך <milestone type="line" n="45"/>ויזמרו לך <milestone type="line" n="46"/>יזמרו שמך סלה</verse>
 <verse osisID="Ps.66.5"><milestone type="line" n="47"/>לכו וראו מפעלות <milestone type="line" n="48"/>אלהים נורא עלילה <milestone type="line" n="49"/>על בני אדם</verse>
 <verse osisID="Ps.66.6"><milestone type="line" n="50"/>הפך ים ליבשה <milestone type="line" n="51"/>בנהר יעברו ברגל <milestone type="line" n="52"/>שם נשמחה בו</verse>
-<verse osisID="Ps.66.7"><milestone type="line" n="53"/>משל בגבורתו עולם <milestone type="line" n="54"/>עיניו בגוים <seg type="x-duvidosa">תצפינ</seg></verse>
+<verse osisID="Ps.66.7"><milestone type="line" n="53"/>משל בגבורתו עולם <milestone type="line" n="54"/>עיניו בגוים תצפינה</verse>
 </chapter>
 </div>
 </osisText>

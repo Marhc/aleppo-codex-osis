@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p505-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.68">
@@ -18,8 +18,8 @@
 <verse osisID="Ps.68.10"><milestone type="line" n="29"/>גשם נדבות תניף אלהים <milestone type="line" n="30"/>נחלתך ונלאה <milestone type="line" n="31"/>אתה כוננתה</verse>
 <verse osisID="Ps.68.11"><milestone type="line" n="32"/>חיתך ישבו בה <milestone type="line" n="33"/>תכין בטובתך לעני <milestone type="line" n="34"/>אלהים</verse>
 <verse osisID="Ps.68.12">אדני יתן <milestone type="line" n="35"/>אמר המבשרות צבא רב</verse>
-<verse osisID="Ps.68.13"><milestone type="line" n="36"/>מלכי צבאות <milestone type="line" n="37"/>ידדון <seg type="x-duvidosa">ידדון</seg> ונות בית <milestone type="line" n="38"/>תחלק שלל</verse>
-<verse osisID="Ps.68.14"><milestone type="line" n="39"/>אם תשכבון <seg type="x-duvidosa">בין</seg> שפתים <milestone type="line" n="40"/>כנפי יונה <milestone type="line" n="41"/>נחפה בכסף <milestone type="line" n="42"/>ואברותיה בירקרק <milestone type="line" n="43"/>חרוץ</verse>
+<verse osisID="Ps.68.13"><milestone type="line" n="36"/>מלכי צבאות <milestone type="line" n="37"/>ידדון ידדון ונות בית <milestone type="line" n="38"/>תחלק שלל</verse>
+<verse osisID="Ps.68.14"><milestone type="line" n="39"/>אם תשכבון בין שפתים <milestone type="line" n="40"/>כנפי יונה <milestone type="line" n="41"/>נחפה בכסף <milestone type="line" n="42"/>ואברותיה בירקרק <milestone type="line" n="43"/>חרוץ</verse>
 <verse osisID="Ps.68.15"><milestone type="line" n="44"/>בפרש שדי <milestone type="line" n="45"/>מלכים בה תשלג <milestone type="line" n="46"/>בצלמון</verse>
 <verse osisID="Ps.68.16"><milestone type="line" n="47"/>הר אלהים הר בשן <milestone type="line" n="48"/>הר גבננים הר בשן</verse>
 <verse osisID="Ps.68.17"><milestone type="line" n="49"/>למה תרצדון <milestone type="line" n="50"/>הרים גבננים <milestone type="line" n="51"/>ההר חמד אלהים לשבתו <milestone type="line" n="52"/>אף יהוה ישכן לנצח</verse>

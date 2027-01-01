@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p507-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.69">
@@ -22,7 +22,7 @@
 <verse osisID="Ps.69.31"><milestone type="line" n="29"/>אהללה שם אלהים <milestone type="line" n="30"/>בשיר ואגדלנו בתודה</verse>
 <verse osisID="Ps.69.32"><milestone type="line" n="31"/>ותיטב ליהוה משור פר <milestone type="line" n="32"/>מקרן מפריס</verse>
 <verse osisID="Ps.69.33"><milestone type="line" n="33"/>ראו ענוים ישמחו <milestone type="line" n="34"/>דרשי אלהים ויחי לבבכם</verse>
-<verse osisID="Ps.69.34"><milestone type="line" n="35"/><seg type="x-duvidosa">כי</seg> שמע אל אביונים יהוה <milestone type="line" n="36"/>ואת אסיריו <milestone type="line" n="37"/>לא בזה</verse>
+<verse osisID="Ps.69.34"><milestone type="line" n="35"/>כי שמע אל אביונים יהוה <milestone type="line" n="36"/>ואת אסיריו <milestone type="line" n="37"/>לא בזה</verse>
 <verse osisID="Ps.69.35"><milestone type="line" n="38"/>יהללוהו שמים וארץ <milestone type="line" n="39"/>ימים וכל רמש בם</verse>
 <verse osisID="Ps.69.36"><milestone type="line" n="40"/>כי אלהים יושיע <milestone type="line" n="41"/>ציון ויבנה ערי יהודה <milestone type="line" n="42"/>וישבו שם וירשוה</verse>
 <verse osisID="Ps.69.37"><milestone type="line" n="43"/>וזרע עבדיו ינחלוה <milestone type="line" n="44"/>ואהבי שמו ישכנו בה</verse>
