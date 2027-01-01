@@ -667,7 +667,8 @@ POETICOS = ('Ps', 'Prov', 'Job')
 def gaya_secundaria(final, donos, C, mapa, inteira=True):
     """Merkha que o controle não tem, em palavra que já tem o seu acento ou que o maqqef liga à seguinte: marca tom secundário, e o código é o da gaʿya.
 
-    Só nos livros de prosa. A palavra com tevir segue depois a regra dela (merkha_do_tevir). inteira: a última letra acaba o versículo?"""
+    Nos livros de prosa e nos Salmos. Nos Salmos, só o traço que vem antes do acento da palavra: depois do ole, por exemplo, a merkha é o
+    próprio acento (ole we-yored). A palavra com tevir segue depois a regra dela (merkha_do_tevir). inteira: a última letra acaba o versículo?"""
     outros, i = ACENTOS - set(FINAIS) - {'\u05bd', '\u05c4', '\u05c5'}, 0
     ps = palavras(final)
     while i < len(ps):
@@ -675,13 +676,14 @@ def gaya_secundaria(final, donos, C, mapa, inteira=True):
         while '\u05be' in final[u[-1][1] - 1]['s'] and i + len(u) < len(ps):
             u.append(ps[i + len(u)])
         i, fim = i + len(u), u[-1][1]
-        if donos[fim - 1].split('.')[0] in POETICOS:
+        livro = donos[fim - 1].split('.')[0]
+        if livro in POETICOS and livro != 'Ps':
             continue
         acaba_verso = donos[fim] != donos[fim - 1] if fim < len(final) else inteira      # ali o traço que o código chama gaʿya é silluq
         acento = outros | ({'\u05bd'} if acaba_verso else set())
         solto = '\u05be' in final[fim - 1]['s']             # a palavra seguinte está na outra coluna
         troca = [k for a, b in u for k in range(a, b) if '\u05a5' in final[k]['s'] and k in mapa and not C[mapa[k]]['s'] & {'\u05a5', '\u05bd'}
-                 and (solto or any(s['s'] & acento for s in final[k + 1:fim]) or any(s['s'] & (outros - {'\u05a5'}) for s in final[a:k]))]
+                 and (solto or any(s['s'] & acento for s in final[k + 1:fim]) or livro != 'Ps' and any(s['s'] & (outros - {'\u05a5'}) for s in final[a:k]))]
         for k in troca:
             final[k]['s'] = final[k]['s'] - {'\u05a5'} | {'\u05bd'}
 
