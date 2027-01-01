@@ -71,7 +71,9 @@ class Livros(unittest.TestCase):
         self.assertEqual(f('יִ֥חְיֶֽה', 'יִחְיֶֽה'), g('יִֽחְיֶֽה'))                 # silluq no fim do versículo
         for igual in (('תִ֥הְיֶ֖ה', 'תִ֥הְיֶ֖ה'), ('הֶ֥בֶל', 'הֶבֶל')):    # o controle tem merkha; é o acento da palavra
             self.assertEqual(f(*igual), g(igual[0]))
-        self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה', livro='Ps'), g('תִ֥הְיֶ֖ה'))
+        self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה', livro='Ps'), g('תִֽהְיֶ֖ה'))      # nos Salmos também
+        self.assertEqual(f('הַגּ֫וֹיִ֥ם', 'הַגּ֫וֹיִם', livro='Ps'), g('הַגּ֫וֹיִ֥ם'))      # depois do ole, a merkha é o acento
+        self.assertEqual(f('תִ֥הְיֶ֖ה', 'תִהְיֶ֖ה', livro='Job'), g('תִ֥הְיֶ֖ה'))
 
     def test_merkha_do_tevir(self):
         def f(texto, comeca=True):
