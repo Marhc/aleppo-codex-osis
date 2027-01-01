@@ -2120,7 +2120,9 @@ def pagina_livro(livro, ev=None, primeira=False):
             ops = {}
             for t in (d['A'], d['B'], d['controle'], d['_valor']) if d.get('_prosa') else (d['A'], d['B'], d['controle']) if len({str(v(t)) for t in (d['A'], d['B'], d['controle'])}) > 1 else (d['A'], outra_leitura(col, d)):
                 m = limpa(t)
-                if m and fim:                               # o fim da palavra (maqqef, paseq) não está em questão
+                if any(s['s'] & F for s in ler_sinais('' if t in ('', '∅') else t)[:-1]):      # o maqqef está no meio da opção: fica no lugar dele
+                    ops.setdefault(tuple(v(t)), (m, ''.join(map(grupo, ler_sinais(t)))))
+                elif m and fim:                             # o fim da palavra (maqqef, paseq) não está em questão
                     g = ler_sinais(m)
                     g[-1]['s'] |= set(fim)
                     ops.setdefault(tuple(v(t)), (m, ''.join(map(grupo, g))))
