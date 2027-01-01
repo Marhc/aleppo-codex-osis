@@ -4,7 +4,7 @@
     medidas.py LIVRO [LIVRO ...]
 
 Conta letras, vogais e acentos do livro e, letra a letra, em quantas a letra ou os sinais dela diferem. Só entram os versículos que o
-livro tem; o que falta dentro deles conta como diferença, menos nas pontas cortadas por folha perdida. Os livros que o near-Aleppo não traz (Rute, Cântico, Salmos,
+livro tem; o que falta dentro deles conta como diferença, menos onde o texto traz […]. Os livros que o near-Aleppo não traz (Rute, Cântico, Salmos,
 Provérbios e Jó) se comparam com o MAM. Os dois servem só para medir: nada deles vai para o texto."""
 import datetime, os, sys
 
@@ -18,7 +18,8 @@ F, CAMPOS = set(A.FINAIS), ['livro', 'sinais', 'near', 'leningrado', 'data', 'po
 def diferencas(S, K, corte=('', '')):
     n = 0
     for op, i1, i2, j1, j2 in A.alinhar(''.join(s['c'] for s in S), ''.join(s['c'] for s in K)):
-        if op == 'insert' and (corte[0] and not i1 or corte[1] and i1 == len(S)):      # a folha perdida cortou o versículo
+        if op == 'insert' and (corte[0] and not i1 or corte[1] and i1 == len(S)
+                               or i1 < len(S) and S[i1].get('buraco') or i1 and S[i1 - 1].get('buraco_fim')):      # a folha perdida cortou o versículo
             continue
         if op != 'equal':
             n += max(i2 - i1, j2 - j1)
