@@ -85,6 +85,16 @@ class Livros(unittest.TestCase):
             self.assertEqual(f(igual), g(igual))
         self.assertEqual(f('יֵֽלְכ֛וּ', False), g('יֵֽלְכ֛וּ'))
 
+    def test_notas_de_livro_automatico(self):
+        """A descrição não pode negar o sof pasuq que o texto traz."""
+        import contextlib, io
+        l = next(x for x in A.livros_sozinhos() if x['livro'] == 'Ruth')
+        with contextlib.redirect_stdout(io.StringIO()) as s:
+            A.notas_livro('Ruth')
+        tem = A.tem_sof_pasuq(l['colunas'].split())
+        self.assertEqual('O sof pasuq não foi transcrito' in s.getvalue(), not tem)
+        self.assertEqual('The sof pasuq was read on the photograph' in s.getvalue(), tem)
+
     def test_divisao_do_controle(self):
         sinais = lambda t: [{'c': c, 's': {'\u05be'} if q == '-' else set(), 'novo': n} for c, q, n in t]
         C = sinais([('א', '', True), ('ב', '-', False), ('ג', '', True), ('ד', '', False)])

@@ -1862,6 +1862,15 @@ def notas_sozinho(livro, m):
     pessoa = ('uma pessoa conferiu só alguns sinais entre palavras', 'a person has checked only some signs between words') if por_pessoa(livro['colunas'].split()) else ('nenhuma pessoa reviu', 'no person has reviewed it')
     if tem_trechos(livro['colunas'].split()):
         pessoa = ('uma pessoa conferiu só alguns sinais entre palavras e poucos trechos', 'a person has checked only some signs between words and a few passages')
+    sof = ('O sof pasuq não foi transcrito, e as notas', 'The sof pasuq is not transcribed, and the marginal')
+    mudou = ('', '')
+    if tem_sof_pasuq(livro['colunas'].split()):
+        vistos = sum(y['coluna'] in cs_ and y['por'] != 'classificador' for cs_ in [set(livro['colunas'].split())] for y in ler_csv(P('sof-pasuq.csv')))
+        sof = (f'O sof pasuq foi lido na foto: em {vistos} fins de versículo por uma pessoa, e nos demais por um classificador treinado no próprio códice. Onde o códice não o traz, o texto também não. As notas',
+               f'The sof pasuq was read on the photograph: at {vistos} verse ends by a person, and at the others by a classifier trained on the codex itself. Where the codex does not have it, neither does the text. The marginal')
+        tr = (', e trechos que os leitores tinham pulado entraram ou levam […]', ', and passages that the readers had skipped were added or carry […]') if tem_trechos(livro['colunas'].split()) else ('', '')
+        mudou = (f'- **Mudou, em relação às versões de dezembro de 2026:** entrou o sof pasuq; maqqef e paseq duvidosos foram conferidos na foto{tr[0]}. O traço de tom secundário recebe o código de gaʿya ou de merkha conforme a acentuação da palavra, como explica o METODO.md.\n',
+                 f'- **Changed since the December 2026 versions:** the sof pasuq was added; doubtful maqqefs and paseqs were checked on the photograph{tr[1]}. The stroke of secondary stress is encoded as gaʿya or merkha according to the accentuation of the word, as METODO.md explains.\n')
     print(f"""**Situação: automático** (lido e decidido por programas; {pessoa[0]}).
 **Status: automatic** (read and decided by programs; {pessoa[1]}).
 
@@ -1873,7 +1882,7 @@ def notas_sozinho(livro, m):
 - Palavras incertas (certeza calculada abaixo de 90%): {mil(inc, '.')}, {f"{100 * inc / q['palavras']:.1f}".replace('.', ',')}% do total. Levam [?] no texto.
 - Versículos que faltam: {falta + (' (folha perdida, ou trecho que os leitores não acharam)' if ler else ' (folhas perdidas do códice)') if falta else 'nenhum'}.{f' Há ainda {cortes} ponto(s) marcados com […], onde pode faltar uma linha ou mais.' if cortes else ''}{f' O códice não traz {OMITIDOS[L][0]}, e não é folha perdida: o texto passa direto ao versículo seguinte.' if L in OMITIDOS else ''}
 """ + (f"- Medida: {pc(x['near']).replace('.', ',')} de concordância com o {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} e {pc(x['leningrado']).replace('.', ',')} com o Códice de Leningrado, em {mil(int(x['sinais']), '.')} letras, vogais e acentos ({x['data']}). O {'MAM' if mam else 'near-Aleppo'} serviu só para medir{' e para escolher que maqqef conferir na foto' if por_pessoa(livro['colunas'].split()) else ''}.\n" if x else '') + f"""- Dois modelos treinados em Alepo fizeram as leituras, e IAs gerais examinaram os pontos menos certos. A divisão de palavras, o maqqef e o paseq vêm do Códice de Leningrado{', salvo onde a foto mostrou outra coisa' if por_pessoa(livro['colunas'].split()) else ''}. Leningrado também pesa na escolha: onde Alepo difere dele, o risco de erro é maior.
-{reler[0]}- O sof pasuq não foi transcrito, e as notas da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
+{reler[0]}{mudou[0]}- {sof[0]} da margem não foram lidas: o qere, quando há, vem de Leningrado e sai como não conferido.
 
 ## English
 
@@ -1883,7 +1892,7 @@ def notas_sozinho(livro, m):
 - Uncertain words (computed certainty below 90%): {mil(inc, ',')}, {100 * inc / q['palavras']:.1f}% of the total. They carry [?] in the text.
 - Missing verses: {falta + (' (a lost leaf, or a passage the readers did not find)' if ler else ' (lost leaves of the codex)') if falta else 'none'}.{f' There are also {cortes} place(s) marked […], where one or more lines may be missing.' if cortes else ''}{f' The codex does not have {OMITIDOS[L][0]}, and no leaf is lost there: the text goes straight on to the next verse.' if L in OMITIDOS else ''}
 """ + (f"- Measure: {pc(x['near'])} agreement with {'MAM (Miqra according to the Masorah)' if mam else 'near-Aleppo'} and {pc(x['leningrado'])} with the Leningrad Codex, over {mil(int(x['sinais']), ',')} letters, vowels and accents ({x['data']}). {'MAM' if mam else 'Near-Aleppo'} was used only for measuring{' and for choosing which maqqefs to check in the photograph' if por_pessoa(livro['colunas'].split()) else ''}.\n" if x else '') + f"""- Two models trained on Aleppo made the readings, and general AIs examined the least certain points. Word division, maqqef and paseq come from the Leningrad Codex{', except where the photograph showed otherwise' if por_pessoa(livro['colunas'].split()) else ''}. Leningrad also weighs in the choice: where Aleppo differs from it, the risk of error is higher.
-{reler[1]}- The sof pasuq is not transcribed, and the marginal notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
+{reler[1]}{mudou[1]}- {sof[1]} notes were not read: qere, where present, comes from Leningrad and is marked as unchecked.
 
 ## Arquivos / Files
 
