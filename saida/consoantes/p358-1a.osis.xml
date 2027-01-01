@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p358-1a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.32">
-<verse osisID="Ezek.32.12"><milestone type="line" n="1"/>גוים כלם <seg type="x-duvidosa">ושדדו</seg> את גאון <milestone type="line" n="2"/>מצרים ונשמד כל המונה</verse>
+<verse osisID="Ezek.32.12"><milestone type="line" n="1"/>גוים כלם <seg type="x-duvidosa">ושדדו</seg> את גאון <milestone type="line" n="2"/>מצרים ונשמד כל המונה<note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: הֲמוֹנָֽהּ׃.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: הֲמוֹנָֽהּ׃.</note></verse>
 <verse osisID="Ezek.32.13"><milestone type="line" n="3"/>והאבדתי את כל בהמתה <milestone type="line" n="4"/>מעל מים רבים ולא תדלחם <milestone type="line" n="5"/>רגל אדם עוד ופרסות בהמה <milestone type="line" n="6"/>לא תדלחם</verse>
 <verse osisID="Ezek.32.14">אז אשקיע <milestone type="line" n="7"/>מימיהם ונהרותם כשמן <milestone type="line" n="8"/>אוליך נאם אדני יהוה</verse>
 <verse osisID="Ezek.32.15"><seg type="x-duvidosa">בתתי</seg> <milestone type="line" n="9"/>את ארץ מצרים שממה <milestone type="line" n="10"/>ונשמה ארץ ממלאה <milestone type="line" n="11"/>בהכותי את כל יושבי בה <milestone type="line" n="12"/>וידעו כי אני יהוה</verse>

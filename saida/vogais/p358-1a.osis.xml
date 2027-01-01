@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p358-1a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ezek">
 <chapter osisID="Ezek.32">
-<verse osisID="Ezek.32.12"><milestone type="line" n="1"/>גוֹיִם כֻּלָּם <seg type="x-duvidosa">וְשָׁדֲדוּ</seg> אֶת גְּאוֹן <milestone type="line" n="2"/>מִצְרַיִם וְנִשְׁמַד כָּל הֲמוֹנָהּ</verse>
+<verse osisID="Ezek.32.12"><milestone type="line" n="1"/>גוֹיִם כֻּלָּם <seg type="x-duvidosa">וְשָׁדֲדוּ</seg> אֶת גְּאוֹן <milestone type="line" n="2"/>מִצְרַיִם וְנִשְׁמַד כָּל הֲמוֹנָהּ<note type="x-leitura" xml:lang="pt">O lugar está borrado, e não se distingue se há sof pasuq. Leningrado: הֲמוֹנָֽהּ׃.</note><note type="x-leitura" xml:lang="en">The place is smudged, and it cannot be made out whether there is a sof pasuq. Leningrad: הֲמוֹנָֽהּ׃.</note></verse>
 <verse osisID="Ezek.32.13"><milestone type="line" n="3"/>וְהַאֲבַדְתִּי אֶת כָּל בְּהֶמְתָּהּ <milestone type="line" n="4"/>מֵעַל מַיִם רַבִּים וְלֹא תִדְלָחֵם <milestone type="line" n="5"/>רֶגֶל אָדָם עוֹד וּפַרְסוֹת בְּהֵמָה <milestone type="line" n="6"/>לֹא תִדְלָחֵם</verse>
 <verse osisID="Ezek.32.14">אָז אַשְׁקִיעַ <milestone type="line" n="7"/>מֵימֵיהֶם וְנַהֲרוֹתָם כַּשֶּׁמֶן <milestone type="line" n="8"/>אוֹלִיךְ נְאֻם אֲדנָי יְהֹוִה</verse>
 <verse osisID="Ezek.32.15"><seg type="x-duvidosa">בְּתִתִּי</seg> <milestone type="line" n="9"/>אֶת אֶרֶץ מִצְרַיִם שְׁמָמָה <milestone type="line" n="10"/>וּנְשַׁמָּה אֶרֶץ מִמְּלֹאָהּ <milestone type="line" n="11"/>בְּהַכּוֹתִי אֶת כָּל יוֹשְׁבֵי בָהּ <milestone type="line" n="12"/>וְיָדְעוּ כִּי אֲנִי יְהוָה</verse>

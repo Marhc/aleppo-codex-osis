@@ -3,11 +3,11 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p309-1a (vogais)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
+<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, salvo onde a foto mostrou outra coisa. O sof pasuq foi lido na foto, por uma pessoa ou por um classificador. Da margem, só se conferiram os lugares em que o controle tem qere. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Jer">
 <chapter osisID="Jer.42">
-<verse osisID="Jer.42.4"><milestone type="line" n="1"/>דָּבָר</verse>
+<verse osisID="Jer.42.4"><milestone type="line" n="1"/>דָּבָר<note type="x-leitura" xml:lang="pt">O sof pasuq está muito borrado. Leningrado: דָּבָֽר׃.</note><note type="x-leitura" xml:lang="en">The sof pasuq is badly smudged. Leningrad: דָּבָֽר׃.</note></verse>
 <verse osisID="Jer.42.5">וְהֵמָּה אָמְרוּ אֶל יִרְמְיָהוּ <milestone type="line" n="2"/>יְהִי יְהוָה בָּנוּ לְעֵד אֱמֶת <milestone type="line" n="3"/>וְנֶאֱמָן אִם לֹא <seg type="x-duvidosa">כְּכָל</seg> הַדָּבָר <milestone type="line" n="4"/>אֲשֶׁר יִשְׁלָחֲךָ יְהוָה אֱלֹהֶיךָ <milestone type="line" n="5"/>אֵלֵינוּ כֵּן נַעֲשֶׂה</verse>
 <verse osisID="Jer.42.6">אִם טוֹב <milestone type="line" n="6"/>וְאִם רָע בְּקוֹל יְהוָה אֱלֹהֵינוּ <milestone type="line" n="7"/>אֲשֶׁר <seg type="x-ketiv"><seg type="x-duvidosa">אֲנַוּ</seg></seg><note type="variant" subType="x-incerta"><catchWord>אנו</catchWord><rdg type="x-qere-sem-nota"/></note> שֹׁלְחִים אֹתְךָ <milestone type="line" n="8"/>אֵלָיו נִשְׁמָע לְמַעַן אֲשֶׁר <milestone type="line" n="9"/>יִיטַב לָנוּ כִּי נִשְׁמַע בְּקוֹל <milestone type="line" n="10"/>יְהוָה אֱלֹהֵינוּ</verse>
 <verse osisID="Jer.42.7"><milestone type="line" n="11"/>וַיְהִי מִקֵּץ עֲשֶׂרֶת יָמִים <milestone type="line" n="12"/>וַיְהִי דְבַר יְהוָה אֶל יִרְמְיָהוּ</verse>
