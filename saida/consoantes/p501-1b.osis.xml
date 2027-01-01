@@ -17,7 +17,7 @@
 <verse osisID="Ps.55.13"><milestone type="line" n="16"/>כי לא אויב יחרפני ואשא <milestone type="line" n="17"/>לא משנאי עלי <milestone type="line" n="18"/>הגדיל ואסתר ממנו</verse>
 <verse osisID="Ps.55.14"><milestone type="line" n="19"/>ואתה אנוש כערכי <milestone type="line" n="20"/>אלופי ומידעי</verse>
 <verse osisID="Ps.55.15"><milestone type="line" n="21"/>אשר יחדו נמתיק סוד <milestone type="line" n="22"/>בבית אלהים נהלך ברגש</verse>
-<verse osisID="Ps.55.16"><milestone type="line" n="23"/>ישימות <milestone type="line" n="24"/>עלימו ירדו שאול חיים <milestone type="line" n="25"/>כי רעות <milestone type="line" n="26"/>במגורם בקרבם</verse>
+<verse osisID="Ps.55.16"><milestone type="line" n="23"/><seg type="x-ketiv">ישימות</seg><note type="variant"><catchWord>ישימות</catchWord><rdg type="x-qere">ישי מות</rdg></note><note type="x-leitura" xml:lang="pt">A margem diz: escrito como uma palavra, lido como duas. Leningrado: יַשִּׁ֤ימָ֨וֶת.</note><note type="x-leitura" xml:lang="en">The margin says: written as one word, read as two. Leningrad: יַשִּׁ֤ימָ֨וֶת.</note> <milestone type="line" n="24"/>עלימו ירדו שאול חיים <milestone type="line" n="25"/>כי רעות <milestone type="line" n="26"/>במגורם בקרבם</verse>
 <verse osisID="Ps.55.17"><milestone type="line" n="27"/>אני אל אלהים אקרא <milestone type="line" n="28"/>ויהוה יושיעני</verse>
 <verse osisID="Ps.55.18"><milestone type="line" n="29"/>ערב ובקר וצהרים <milestone type="line" n="30"/>אשיחה ואהמה וישמע <milestone type="line" n="31"/>קולי</verse>
 <verse osisID="Ps.55.19">פדה בשלום <milestone type="line" n="32"/>נפשי מקרב לי <milestone type="line" n="33"/>כי ברבים היו עמדי</verse>

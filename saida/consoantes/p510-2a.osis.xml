@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p510-2a (consoantes)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.76">
@@ -11,7 +11,7 @@
 <verse osisID="Ps.76.9">משמים השמעת דין <milestone type="line" n="2"/>ארץ <milestone type="line" n="3"/>יראה ושקטה</verse>
 <verse osisID="Ps.76.10"><milestone type="line" n="4"/>בקום למשפט אלהים <milestone type="line" n="5"/>להושיע כל ע<milestone type="line" n="6"/>נוי ארץ סלה</verse>
 <verse osisID="Ps.76.11"><milestone type="line" n="7"/>כי <milestone type="line" n="8"/>חמת אדם תודך <milestone type="line" n="9"/>שארית חמת תחגר</verse>
-<verse osisID="Ps.76.12"><milestone type="line" n="10"/>נדרו ושלמו <milestone type="line" n="11"/>ליהוה אלהיכם כל סביביו <milestone type="line" n="12"/><seg type="x-duvidosa">יבילו</seg> שי למורא</verse>
+<verse osisID="Ps.76.12"><milestone type="line" n="10"/>נדרו ושלמו <milestone type="line" n="11"/>ליהוה אלהיכם כל סביביו <milestone type="line" n="12"/>יבילו שי למורא</verse>
 <verse osisID="Ps.76.13"><milestone type="line" n="13"/>יבצר <milestone type="line" n="14"/>רוח נגידים <milestone type="line" n="15"/>נורא למלכי ארץ</verse>
 </chapter>
 </div>

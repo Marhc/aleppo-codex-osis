@@ -3,7 +3,7 @@
 <osisText osisIDWork="AleppoImg" osisRefWork="Bible" xml:lang="he">
 <header><work osisWork="AleppoImg">
 <title>Códice de Alepo: p512-2b (completo)</title>
-<description>Nível: automatico. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
+<description>Nível: triado. A divisão de palavras, o maqqef e o paseq são do controle, não lidos no manuscrito. O sof pasuq não foi transcrito. Da margem, só se conferiram os lugares em que o controle tem qere. Página de duas colunas, em que cada linha tem duas metades: cada pedaço conta como uma linha. Região e versículos achados por programa.</description>
 <identifier type="OSIS">Bible.AleppoImg</identifier><refSystem>Bible</refSystem></work></header>
 <div type="book" osisID="Ps">
 <chapter osisID="Ps.79">
@@ -11,8 +11,8 @@
 <verse osisID="Ps.79.2"><milestone type="line" n="36"/>נָתְנ֡וּ אֶת־נִבְלַ֬ת עֲבָדֶ֗יךָ <milestone type="line" n="37"/>מַ֭אֲכָל <milestone type="line" n="38"/>לְע֣וֹף הַשָּׁמָ֑יִם <milestone type="line" n="39"/>בְּשַׂ֥ר חֲ֝סִידֶ֗יךָ לְחַיְתוֹ־<milestone type="line" n="40"/>אָֽרֶץ</verse>
 <verse osisID="Ps.79.3">שָׁפְכ֬וּ דָמָ֨ם׀ כַּמַּ֗יִם <milestone type="line" n="41"/>סְֽבִ֘יב֤וֹת <milestone type="line" n="42"/>יְֽרוּשָׁלִָ֗ם וְאֵ֣ין קוֹבֵֽר</verse>
 <verse osisID="Ps.79.4"><milestone type="line" n="43"/>הָיִ֣ינוּ חֶ֭רְפָּה <milestone type="line" n="44"/>לִשְׁכֵנֵ֑ינוּ לַ֥עַג וָ֝קֶ֗לֶס <milestone type="line" n="45"/>לִסְבִיבוֹתֵֽינוּ</verse>
-<verse osisID="Ps.79.5"><milestone type="line" n="46"/>עַד־מָ֣ה יְ֭הוָה תֶּאֱנַ֣ף לָנֶ֑צַח <milestone type="line" n="47"/><seg type="x-duvidosa">תִּ֥בְעַ֥ר</seg> <milestone type="line" n="48"/>כְּמוֹ־אֵ֗֝שׁ קִנְאָתֶֽךָ</verse>
-<verse osisID="Ps.79.6"><milestone type="line" n="49"/>שְׁפֹ֤ךְ חֲמָתְךָ֨ <milestone type="line" n="50"/><seg type="x-duvidosa">אֶל־</seg>הַגּוֹיִם֮ אֲשֶׁ֪ר לֹא־יְדָ֫ע֥וּךָ <milestone type="line" n="51"/>וְעַ֥ל מַמְלָכ֑וֹת <milestone type="line" n="52"/>אֲשֶׁ֥ר בְּ֝שִׁמְךָ֗ לֹ֣א קָרָֽאוּ</verse>
+<verse osisID="Ps.79.5"><milestone type="line" n="46"/>עַד־מָ֣ה יְ֭הוָה תֶּאֱנַ֣ף לָנֶ֑צַח <milestone type="line" n="47"/>תִּ֥בְעַ֥ר <milestone type="line" n="48"/>כְּמוֹ־אֵ֗֝שׁ קִנְאָתֶֽךָ</verse>
+<verse osisID="Ps.79.6"><milestone type="line" n="49"/>שְׁפֹ֤ךְ חֲמָתְךָ֨ <milestone type="line" n="50"/>אֶֽל־הַגּוֹיִם֮ אֲשֶׁ֪ר לֹא־יְדָ֫ע֥וּךָ <milestone type="line" n="51"/>וְעַ֥ל מַמְלָכ֑וֹת <milestone type="line" n="52"/>אֲשֶׁ֥ר בְּ֝שִׁמְךָ֗ לֹ֣א קָרָֽאוּ</verse>
 <verse osisID="Ps.79.7"><milestone type="line" n="53"/>כִּ֭י אָכַ֣ל אֶֽת־יַעֲקֹ֑ב</verse>
 </chapter>
 </div>
